@@ -182,7 +182,7 @@ P:NPC {
       },
     },
     jansen_honest = {
-      lines = { { id = "jah_default", text = "Of course, pal, because an honest man in a goblin port is either a saint or the longest swindle I've ever seen, and I can't work out which. I've been watching him for six years, and I'll let you know." } },
+      lines = { { id = "jah_default", text = "You bet, pal, because an honest man in a goblin port is either a saint or the longest swindle I've ever seen, and I can't work out which. I've been watching him for six years, and I'll let you know." } },
       choices = {
         { text = "Maybe he's just honest, Brikk.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Keep watching him. Nobody's that clean.", next = "BACK", fx = { trait = { skeptical = 1 } } },
@@ -570,7 +570,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know plate and mail, I know the jungle, and I know what Kurzen's column looked like before it went bad. Ask me about any of it." } },
+    knows = { { id = "tp_knows", text = "Plate and mail, the jungle, and what Kurzen's column looked like before it went bad: I know them all. Ask me about any of it." } },
     background = { { id = "tp_bg", text = "I was armorer to Kurzen's column, and I walked away from it, and I've been fitting armor in Booty Bay ever since.", next = "past" } },
     advice = { { id = "tp_ad", text = "Linen under your plate, never wool, and have it fitted by somebody who isn't in a hurry." } },
     kurzen = { { id = "tp_kurzen", text = "I fitted most of the men in that compound with their mail, and some nights I wonder whose shoulders it hangs on now." } },
@@ -595,9 +595,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back again. Rivet climbed out of his helm when he heard you, and he does not do that for many people." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back. Fargon is busy, so I will help you, but I do not think Rivet likes you very much." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You are back. Fargon is busy, so I will help you, but I do not think Rivet likes you very much." },
     { id = "g_default", text = "Hello. Fargon is fitting somebody in the back, so you will have to talk to me, and I hope that is all right." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back. Rivet will be glad, because he likes the people who come back." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello again. Rivet will be glad, because he likes the people who come back." },
     { id = "g_away", when = { away = 14 }, text = "You were gone {away}. I wondered about you sometimes, when I was hammering, and I am glad you are not one of the ones who stays in the jungle." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde or Alliance, it makes no difference at this bench, because everybody's armor dents the same way." },
   },
@@ -1030,7 +1030,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know cloth, I know fashion, and I know every Goodstitch in this cove, which is most of the cloth and all of the gossip." } },
+    knows = { { id = "tp_knows", text = "Cloth, fashion, and every Goodstitch in this cove: that's what I know, which is most of the cloth and all of the gossip." } },
     background = { { id = "tp_bg", text = "Fourth generation of Goodstitch tailors, eldest of the lot, and the only one with a shop name you'll remember.", next = "name" } },
     advice = { { id = "tp_ad", text = "Gold thread on the inside, sweetheart, and never let a customer see you measure twice." } },
     bloodsail = { { id = "tp_bloodsail", text = "Red is a difficult color, sweetheart, and the Bloodsail wear it very badly." } },
@@ -1227,7 +1227,7 @@ P:NPC {
     knows = { { id = "tp_knows", text = "I know hides, salt, tanning and which hunter's lying about where a pelt came from, pal." } },
     background = { { id = "tp_bg", text = "Born a Goodstitch, raised on silk, and ran off to the tanning vats the first chance I got.", next = "family" } },
     advice = { { id = "tp_ad", text = "Salt your hides the same day you skin 'em, chum, or don't bother bringing 'em to me." } },
-    _none = { { id = "tp_none", text = "Never heard of it, pal, and if it doesn't have a hide, I don't much care." } },
+    _none = { { id = "tp_none", text = "Not a clue, pal, and if it doesn't have a hide, I don't much care." } },
   },
 }
 

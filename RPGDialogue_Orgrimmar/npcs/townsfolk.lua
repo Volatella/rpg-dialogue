@@ -202,7 +202,7 @@ P:NPC {
     internment = { { id = "tp_internment", text = "In the camps, no orc owned anything, not even a name. Now they bring me gold and heirlooms, and every time I lock one away I remember that." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's got a bank too, run by goblins who'll take your gold whether you're Horde or Alliance. I'd never let an enemy deposit here, but I respect a good ledger." } },
     steamwheedle = { { id = "tp_steamwheedle", text = "The Cartel's banks are neutral, which means they'll hold your gold and your enemy's in the same vault. That's not how I'd run things, but it seems to work for them." } },
-    _none = { { id = "tp_none", text = "I keep coin and keepsakes, not answers. Ask Gryshka at the inn; grunts tell her everything." } },
+    _none = { { id = "tp_none", text = "Coin and keepsakes are my trade, not answers. Ask Gryshka at the inn; grunts tell her everything." } },
   },
 }
 
@@ -852,7 +852,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back from the field, {name}? Still in one piece, I see. Good; the Horde needs you that way." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, citizen, and nobody filed a report. Next time you vanish from the Warchief's city, at least tell a guard." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "The last time I saw you, you couldn't hold a shield level, and now you walk like a veteran. The Horde makes warriors out of the ones who keep at it." },
-    { id = "g_word_intimidated", when = { word = "intimidated" }, text = "I hear you stared somebody down in the city and they backed off. Good; a soldier of the Horde should be able to settle things without drawing steel inside these walls." },
+    { id = "g_word_intimidated", when = { word = "intimidated" }, text = "Reports say you stared somebody down in the city and they backed off. Good; a soldier of the Horde should be able to settle things without drawing steel inside these walls." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word in the Valley is that you told somebody a lie and got caught at it. I'll be watching you, and I don't miss much." },
   },
 
@@ -1127,8 +1127,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Mind the pups, friend, but they love you. Come, let them nip you kindly." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the pups. They nip, and they mean it, around you." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Easy with the pups, friend, though they love you. Come, let them nip you kindly." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Keep your hands from the pups. They nip, and they mean it, around you." },
     { id = "g_hi", text = "Mind the pups; they nip, but they mean it kindly, the way a good orc does." },
     { id = "g_orc", when = { race = "Orc" }, text = "{g:Brother|Sister}! Come and meet the new litter. There's a grey one that looks at you like an old chieftain." },
     { id = "g_back", when = { metBefore = true }, text = "Back to visit the wolves, are you? They remember your smell, and a wolf doesn't bother remembering just anyone." },
@@ -1295,7 +1295,7 @@ P:NPC {
     thrall = { { id = "tp_thrall", text = "The Warchief rides a frost wolf from the mountains of Alterac. That beast is the finest I've ever seen, and I've seen a great many wolves." } },
     forsaken = { { id = "tp_forsaken", text = "Few Forsaken ride my wolves, because most wolves won't have them until they've earned it. I don't blame the wolf, and the Forsaken don't seem to mind." } },
     darkspear = { { id = "tp_darkspear", text = "The trolls ride raptors, and they love them the way I love my wolves. I've never understood it, but I respect it." } },
-    _none = { { id = "tp_none", text = "I know wolves, and that's about all. Ask the wolves; they're better company than half this city." } },
+    _none = { { id = "tp_none", text = "Wolves are what I know, and that's about all. Ask the wolves; they're better company than half this city." } },
   },
 }
 
@@ -1683,8 +1683,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Mind the sparks, friend, but you always do. Come, let's work." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the sparks. One burned a grunt's breeches, and I wouldn't mind if one found you." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "The sparks are flying, friend, but you never flinch. Come, let's work." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stand back from the sparks. One burned a grunt's breeches, and I wouldn't mind if one found you." },
     { id = "g_hi", text = "Mind the sparks. One burned a hole in a grunt's breeches last week, and he's still looking for whoever laughed." },
     { id = "g_back", when = { metBefore = true }, text = "Back at my forge. Did that blade hold, or have you come to tell me otherwise?" },
   },
@@ -2062,7 +2062,7 @@ P:NPC {
     ratchet = { { id = "tp_ratchet", text = "Ratchet's got Gazlowe, and Gazlowe's got the docks, and the docks have got every part you'd ever need. I order from him twice a month, and he still overcharges me, which is how you know he likes me." } },
     venture_company = { { id = "tp_venture_company", text = "The Venture Company's engineers are cheap, sloppy, and dangerous, and they make the rest of us look bad. I blow things up on purpose, and there's a difference." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's got cannons on every pier, and they're beautiful. I'd like to build one, but the Warchief says no, which seems unreasonable." } },
-    _none = { { id = "tp_none", text = "Never heard of it, chum, but if you find out what it's worth, let me know first, before anybody else gets the chance to sell it!" } },
+    _none = { { id = "tp_none", text = "Beats me, chum, but if you find out what it's worth, let me know first, before anybody else gets the chance to sell it!" } },
   },
 }
 
@@ -2105,7 +2105,7 @@ P:NPC {
     },
     xhpriest = {
       big = true,
-      lines = { { id = "xhpriest_default", text = "Of course they do, mon, the loa be beasts as much as anything. My grandmother say every animal got a spirit lookin' after it, and if you treat the beast bad, the spirit remember you long after the beast be gone." } },
+      lines = { { id = "xhpriest_default", text = "They do, mon, for the loa be beasts as much as anything. My grandmother say every animal got a spirit lookin' after it, and if you treat the beast bad, the spirit remember you long after the beast be gone." } },
       choices = {
         { text = "Then every beast deserves a priest's care too.", next = "BACK", reply = "My grandmother on the Echo Isles would have hugged you for sayin' dat, mon.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A beast is a beast. Spirits have better things to do.", next = "BACK", reply = "The spirits got plenty of time, mon. Treat the beast well anyway.", fx = { align = { light = -1 } } },

@@ -182,7 +182,7 @@ P:NPC {
       },
       choices = {
         { text = "Gnomeregan will be yours again. I'm sure of it.", next = "BACK", reply = "Oh, you've got me all misty now, and gnomes don't do misty, we do steam. When the gates open, I'll save you a spot on the first tram down.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Some places are lost for good. Make your home here.", next = "BACK", reply = "I know you mean it kindly, but a gnome without Gnomeregan is like a cog without a gear. I'll make do here, and I'll keep the toothbrush ready all the same.", fx = { align = { light = -1 } } },
+        { text = "Some places are lost for good. Make your home here.", next = "BACK", reply = "That's kind of you to say, but a gnome without Gnomeregan is like a cog without a gear. I'll make do here, and I'll keep the toothbrush ready all the same.", fx = { align = { light = -1 } } },
       },
     },
   },
@@ -616,7 +616,7 @@ P:NPC {
     },
     buyers_defias = {
       lines = {
-        { id = "bd_default", text = "Aye, an' I'd do it again tomorrow. A dwarf has his limits, an' pointin' my own guns at the folk who buy 'em is past mine. Business is business, but I'll not arm bandits." },
+        { id = "bd_default", text = "I'd do it again tomorrow. A dwarf has his limits, an' pointin' my own guns at the folk who buy 'em is past mine. Business is business, but I'll not arm bandits." },
       },
       choices = {
         { text = "Some of them are just hungry men.", next = "BACK", reply = "Hungry men can buy bread, an' I'll not sell a hungry man a rifle so he can rob the baker. Pity's fine, but it doesnae belong behind a trigger.", fx = { align = { light = 1 } } },
@@ -880,7 +880,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back! The peacebloom by the vineyard's flowering, and I've been waiting to show you the best patch." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the peacebloom, and say what you need. I'll teach you, but I'll not be cheerful about it today." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Don't crush the peacebloom, and say what you need. I'll teach you, but I'll not be cheerful about it today." },
     { id = "g_default", text = "Hello there! Mind the peacebloom by your boot, please; it's only just come up." },
     { id = "g_back", when = { metBefore = true }, text = "Hello, dear! The silverleaf's coming in nicely by the vineyard, if you've been looking." },
     { id = "g_herb", when = { profession = "Herbalism" }, text = "An herbalist! I can smell the earthroot on your gloves from here." },
@@ -1338,7 +1338,7 @@ P:NPC {
     hp_rare = {
       lines = { { id = "hpr_default", text = "Not many, no, which is why the Abbey sent for a dwarf. Humans have hunted wi' bows for ages, but keepin' a beast at yer side was always a dwarf's an' an elf's way, an' now Stormwind wants its own, so here ye are an' here I am." } },
       choices = {
-        { text = "Then I'll be one of the first.", next = "BACK", reply = "Aye, an' one day ye'll be teachin' the next lot.", fx = { affinity = 1 } },
+        { text = "Then I'll be one of the first.", next = "BACK", reply = "Ye will, an' one day ye'll be teachin' the next lot.", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1385,7 +1385,7 @@ P:NPC {
     },
     quiet_follow = {
       lines = {
-        { id = "qf_default", text = "Aye, an' that's the whole lesson. Patience gets ye more than an arrow ever will, an' if ye can follow a kobold without bein' seen, ye can follow anythin'." },
+        { id = "qf_default", text = "That's the whole lesson, right there. Patience gets ye more than an arrow ever will, an' if ye can follow a kobold without bein' seen, ye can follow anythin'." },
       },
       choices = {
         { text = "Patience wins the hunt.", next = "BACK", reply = "Ye're learnin' faster than most of the lads I get, an' that's the truth. Keep that in yer head an' ye'll come home from more hunts than ye don't.", fx = { align = { order = 1 } } },
@@ -1425,7 +1425,7 @@ P:NPC {
         { id = "ko_default", text = "Vermin, but clever vermin. They've candles on their heads an' no sense in them, but they dig like miners an' they'll defend a tunnel to the last rat. I've seen worse foes, but not many more stubborn.", fx = { learn = { "kobolds" } } },
       },
       choices = {
-        { text = "They're only trying to survive, same as us.", next = "BACK", reply = "Aye, an' so's a wolf, but I'll still not let a wolf into the pen. They chose to fight for that mine, an' the miners have bairns to feed.", fx = { align = { light = 1 } } },
+        { text = "They're only trying to survive, same as us.", next = "BACK", reply = "True enough, an' so's a wolf, but I'll still not let a wolf into the pen. They chose to fight for that mine, an' the miners have bairns to feed.", fx = { align = { light = 1 } } },
         { text = "Vermin is vermin. Clear them out.", next = "BACK", reply = "That's the job, but don't go in thinkin' it'll be easy. Clever vermin have killed better hunters than ye, so mind yer back in them tunnels.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, you. Lean as close as you like, friend. Even the green jar likes you." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the jars, {class}. The green one bites, and I've no reason to stop it." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Watch the jars, {class}. The green one bites, and I've no reason to stop it." },
     { id = "g_default", text = "Mind the jars, {class}, because the green one bites if you lean too close. You want something from Jeeda, or did you just climb the wrong stairs?" },
     { id = "g_back", when = { metBefore = true }, text = "Climbed up to see me again? Jayka says you ask a lot of questions downstairs, which means you'll fit right in up here." },
     { id = "g_jinzil", when = { questActive = TODO_QUEST("Jin'Zil's Forest Magic") }, text = "You're running an errand for Jin'Zil? Then tell him Jeeda of Sun Rock is still waiting for an answer to her letters, and mean it." },
@@ -174,10 +174,10 @@ P:NPC {
     pots2 = {
       big = true,
       lines = {
-        { id = "pt2_default", text = "Of course I do, and one day I'll have a hut of my own and an apprentice to grind the roots. If Jin'Zil won't have me, I'll learn it alone up here, because an orc who waits for permission waits forever." },
+        { id = "pt2_default", text = "Obviously I do, and one day I'll have a hut of my own and an apprentice to grind the roots. If Jin'Zil won't have me, I'll learn it alone up here, because an orc who waits for permission waits forever." },
       },
       choices = {
-        { text = "Find a real master first. Rushing gets apprentices killed.", next = "BACK", reply = "I know, and I've the scorch marks to prove it. I'll keep writing to Jin'Zil, then, and keep my hands on the safe jars.", fx = { align = { order = 1 } } },
+        { text = "Find a real master first. Rushing gets apprentices killed.", next = "BACK", reply = "Don't I know it, and I've the scorch marks to prove it. I'll keep writing to Jin'Zil, then, and keep my hands on the safe jars.", fx = { align = { order = 1 } } },
         { text = "Don't wait for anyone's blessing. Teach yourself.", next = "BACK", reply = "Ha! That's how an orc talks, and the orc in me agrees. When my chance comes, I'll take it with both hands.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

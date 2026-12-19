@@ -50,7 +50,7 @@ P:NPC {
       },
     },
     keep = {
-      lines = { { id = "k_default", text = "That the old castle was destroyed by the Horde in the First War, and that the Keep was raised upon its ruins when our people came home. I want them to understand that every stone they walk on was laid by somebody who refused to give the city up." } },
+      lines = { { id = "k_default", text = "I teach them that the old castle was destroyed by the Horde in the First War, and that the Keep was raised upon its ruins when our people came home. I want them to understand that every stone they walk on was laid by somebody who refused to give the city up." } },
       choices = {
         { text = "And what of the young king?", next = "king" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -146,7 +146,7 @@ P:NPC {
         { id = "q7_room2_l0", text = "Drawn before the Second War, so Lordaeron is still painted as a kingdom upon it. Pat asked me last week whether it still is one, and I found that I had to think a long while before I answered him." },
       },
       choices = {
-        { text = "What did you tell him?", next = "BACK", reply = "That the map shows what was, and that our part is to remember it honestly, which is not the same as pretending." },
+        { text = "What did you tell him?", next = "BACK", reply = "I told him that the map shows what was, and that our part is to remember it honestly, which is not the same as pretending." },
         { text = "A hard question from a small boy. I'll ask another.", next = "BACK" },
       },
     },
@@ -175,7 +175,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I have taught Stormwind's children their letters and their history for many years, and I walk them round the city every season." } },
     advice = { { id = "tp_advice_x", text = "Answer a child's question honestly, and you'll find you have to know a great deal more than you thought." } },
-    _none = { { id = "tp_none", text = "I am afraid that is outside my lessons. The royal library would be the place to enquire." } },
+    _none = { { id = "tp_none", text = "That, I fear, is outside my lessons. The royal library would be the place to enquire." } },
   },
 }
 
@@ -522,7 +522,7 @@ P:NPC {
     },
     x_dwarf = {
       lines = {
-        { id = "x_dwarf_l0", text = "You have? Did you see the gryphons, like the one Kurdran rode, and do they bite? Tell me quickly before Miss Danna moves us on." },
+        { id = "x_dwarf_l0", text = "Really? Did you see the gryphons, like the one Kurdran rode, and do they bite? Tell me quickly before Miss Danna moves us on." },
       },
       choices = {
         { text = "They don't bite friends. Something else.", next = "BACK", fx = { affinity = 1 } },
@@ -638,7 +638,7 @@ P:NPC {
       choices = { { text = "The words do help. Something else.", next = "BACK" } },
     },
     keep = {
-      lines = { { id = "k_default", text = "I know, and it's better than the drawings in the book, I did say so. But the king's only a boy like us, and he doesn't glow, so it isn't the same." } },
+      lines = { { id = "k_default", text = "It is, and it's better than the drawings in the book, I did say so. But the king's only a boy like us, and he doesn't glow, so it isn't the same." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     inside = {
@@ -1241,7 +1241,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a face I'm glad tae see! Come in by the heat, {g:lad|lass}, for ye know good dwarven work when ye see it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's yerself. The forge is hot an' so's my temper, so say what ye want an' be off." },
-    { id = "g_default", text = "Mind the sparks, {g:lad|lass}! Stand over there where it's only warm, an' tell me what ye're after." },
+    { id = "g_default", text = "Watch yerself near the sparks, {g:lad|lass}! Stand over there where it's only warm, an' tell me what ye're after." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the forge, are ye? I knew ye'd come round tae proper dwarven work in the end." },
   },
   notice = {
@@ -1282,8 +1282,8 @@ P:NPC {
     },
     barrels = {
       lines = {
-        { id = "b_default", text = "Aye, an' they're the hardest work in the shop. A barrel has tae be bored true or it bursts in yer face, an' I've nae wish tae explain that tae some {g:lad|lass}'s mother." },
-        { id = "b_hunter", when = { class = "HUNTER" }, text = "Aye, an' ye'll know why they matter, carryin' what ye carry. Keep yer barrel clean an' dry, hunter, an' if it ever rings wrong when ye tap it, bring it tae a dwarf before ye fire it again." },
+        { id = "b_default", text = "Och, they're the hardest work in the shop. A barrel has tae be bored true or it bursts in yer face, an' I've nae wish tae explain that tae some {g:lad|lass}'s mother." },
+        { id = "b_hunter", when = { class = "HUNTER" }, text = "Ye'll ken why they matter, carryin' what ye carry. Keep yer barrel clean an' dry, hunter, an' if it ever rings wrong when ye tap it, bring it tae a dwarf before ye fire it again." },
       },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
@@ -1362,7 +1362,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the dwarves talk about in there?", next = "q7_stone2" },
-        { text = "One mug is enough for most humans.", next = "BACK", reply = "Aye, an' that's no fault o' the humans, only their bellies." },
+        { text = "One mug is enough for most humans.", next = "BACK", reply = "True, but that's no fault o' the humans, only their bellies." },
       },
     },
     q7_stone2 = {

@@ -261,7 +261,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "I believe so, though I can't prove it, because they grow a little differently each night, as if they'd been somewhere and come back changed. A warrior who walks gently here might find the plants lean toward them, and I've seen it happen." } },
       choices = {
         { text = "Then I'll walk gently here. A warrior can be careful.", next = "BACK", reply = "Watch the herbs behind you, then; I'd wager they grow a little greener. I'll tell you if they do.", fx = { align = { order = 1 } } },
-        { text = "Plants are plants. I'll walk where I like.", next = "BACK", reply = "Of course, and they'll grow back, as they always do. But I'll walk behind you and straighten them, if you don't mind.", fx = { align = { order = -1 } } },
+        { text = "Plants are plants. I'll walk where I like.", next = "BACK", reply = "As you like, and they'll grow back, as they always do. But I'll walk behind you and straighten them, if you don't mind.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Malvor.", next = "BACK" },
       },
     },
@@ -535,7 +535,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "Claws and moonfire are all a druid carries, so you'll not need a bow, I suppose, but the roads out of Moonglade are cruel ones, and I'd still feel better if you carried something." },
       },
       again = {
-        { id = "h_again", text = "Mind the roads out when we're done; Felwood has not been kind since the Legion came." },
+        { id = "h_again", text = "Take care on the roads out when we're done; Felwood has not been kind since the Legion came." },
         { id = "h_again2", text = "A sanctuary is a good place for questions, if not for bows." },
       },
       choices = {
@@ -682,7 +682,7 @@ P:NPC {
     kal_bows = {
       lines = { { id = "kbo_d", text = "Some do, the old ones who learned before the Sundering, with sinew and moonwell-soaked yew, and they look down their noses at anything else. The younger Sentinels buy whatever shoots straight, and I don't blame them, because a war on two borders doesn't leave time for a hundred-year apprenticeship." } },
       choices = {
-        { text = "The old ways are worth keeping.", next = "BACK", reply = "I keep a few old bows in the back for anyone who asks properly.", fx = { align = { order = 1 } } },
+        { text = "The old ways are worth keeping.", next = "BACK", reply = "There are a few old bows in the back for anyone who asks properly.", fx = { align = { order = 1 } } },
         { text = "A bow that shoots straight is all a soldier needs.", next = "BACK", reply = "A Sentinel on the Warsong border would say the same, and I'll sell you one gladly.", fx = { align = { order = -1 } } },
       },
     },
@@ -896,7 +896,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_background", text = "I keep the inn's table in Nighthaven. Elf and tauren eat from the same pot here, and I see that it is full." } },
+    background = { { id = "tp_background", text = "The inn's table in Nighthaven is mine to set. Elf and tauren eat from the same pot here, and I see that it is full." } },
     cenarion_circle = { { id = "tp_cenarion_circle", text = "The Circle is the one house I know where both peoples sit down together. I am proud to lay its table." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw keep the tunnel, and they let through whom they please. Those who arrive that way are always hungry and seldom talkative." } },
     advice = { { id = "tp_advice", text = "In the Glade, keep your weapon sheathed and your voice low. Everything else is forgiven." } },

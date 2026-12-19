@@ -557,7 +557,7 @@ P:NPC {
         { id = "cr_default", text = "Balance first, then the temper o' the steel, an' only then the edge. Most folk buy for the edge an' the shine, an' then wonder why their arm aches after ten swings." },
       },
       choices = {
-        { text = "A plain weapon, well made, beats any fancy one.", next = "BACK", reply = "Aye, an' ye've the sense tae see it. Most folk walk out o' here wi' shiny steel that bends on the first trogg skull.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "A plain weapon, well made, beats any fancy one.", next = "BACK", reply = "Spoken like a fighter. Ye've the sense tae see it. Most folk walk out o' here wi' shiny steel that bends on the first trogg skull.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "A weapon is only as good as the one swinging it.", next = "BACK", reply = "True enough, an' I'll no' argue. But a good arm deserves a good blade, an' a bad blade can ruin a good arm.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -609,7 +609,7 @@ P:NPC {
   topics = {
     morhan = { { id = "tp_morhan", text = "Morhan Coppertongue has the forge now, an' he's worthy o' it. He talks tae his customers more than I ever did, an' they seem tae like it." } },
     troggs = { { id = "tp_troggs", text = "Thick skulls, the lot o' them. A cheap edge turns on a trogg, so buy the good steel or dinnae bother." } },
-    knows = { { id = "tp_knows", text = "I know steel an' the folk who swing it. Ask about either." } },
+    knows = { { id = "tp_knows", text = "Steel an' the folk who swing it, that's me. Ask about either." } },
     background = { { id = "tp_bg", text = "I've had forty years at the forge in Thelsamar, an' a few before that in Ironforge." } },
     _none = { { id = "tp_none", text = "That's no' about steel, so I've no opinion worth hearin'." } },
   },

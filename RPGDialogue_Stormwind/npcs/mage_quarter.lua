@@ -155,7 +155,7 @@ P:NPC {
     },
     xpt_maginor = {
       big = true,
-      lines = { { id = "xpt_maginor_default", text = "That they will read every book you find before you can sell it, and that they will be right about the dangerous ones, so let them. A mage in a company can turn a whole fight, provided someone else is minding the door while they're thinking." } },
+      lines = { { id = "xpt_maginor_default", text = "Know that they will read every book you find before you can sell it, and that they will be right about the dangerous ones, so let them. A mage in a company can turn a whole fight, provided someone else is minding the door while they're thinking." } },
       choices = {
         { text = "Every tome we find should go to the Quarter.", next = "BACK", reply = "A sensible company, then. Bring them up the Sanctum stairs, and I'll see that the dangerous ones never reach a market stall.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "What we find, we sell. Scholars can bid like anyone.", next = "BACK", reply = "Then some scholar will bid on a book that ends him, and you'll have sold it. I'd ask you to think again.", fx = { align = { order = -1 } } },
@@ -439,7 +439,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back. You've kept your eyebrows, I see, and your curiosity too, which pleases me more than I'll admit." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I teach all who come to me, as Quel'Thalas taught me, but I find my patience with you is thin." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, you come again. I teach all who come to me, as Quel'Thalas taught me, but I find my patience with you is thin." },
     { id = "g_well", text = "Welcome to the Mage Quarter. Touch nothing that hums, and you'll leave with your eyebrows." },
     { id = "g_mage", when = { class = "MAGE" }, text = "Greetings, mage. Shall I give you a little more insight today?" },
   },
@@ -1022,7 +1022,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Of course they do, and we let them, because there's nothing in our ledgers that Shaw hasn't read already. He knows exactly what we are, and he's decided we're worth more to him alive and indoors." } },
+      lines = { { id = "xrogue_default", text = "Certainly they do, and we let them, because there's nothing in our ledgers that Shaw hasn't read already. He knows exactly what we are, and he's decided we're worth more to him alive and indoors." } },
       choices = {
         { text = "Then I'll keep the watch honest and report what I see.", next = "BACK", reply = "By all means, report what you see, though Shaw already knows most of it.", fx = { align = { order = 1 } } },
         { text = "Then I'll keep your secrets, Zardeth, if the price is right.", next = "BACK", reply = "Prices are always right, my friend, if you ask the right man, and I'll keep that in mind.", fx = { align = { order = -1 } } },
@@ -1521,8 +1521,8 @@ P:NPC {
     },
     imp = {
       lines = {
-        { id = "imp_l", text = "Of course it won't, because it's testing you, and every time you let it sulk or dawdle you've told it something useful. An imp is small and spiteful and very, very patient." },
-        { id = "imp_pet", when = { pet = { family = "Imp" } }, text = "Of course it won't, and it's sitting on your shoulder smirking at me while you complain. Tell {pet} to get down, and say it once, and don't say please." },
+        { id = "imp_l", text = "It won't, naturally, because it's testing you, and every time you let it sulk or dawdle you've told it something useful. An imp is small and spiteful and very, very patient." },
+        { id = "imp_pet", when = { pet = { family = "Imp" } }, text = "No, it won't, and it's sitting on your shoulder smirking at me while you complain. Tell {pet} to get down, and say it once, and don't say please." },
       },
       choices = {
         { text = "What happens if I let it keep testing me?", next = "imp_test" },

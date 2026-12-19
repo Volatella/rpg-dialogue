@@ -132,6 +132,6 @@ P:NPC {
     trade = { { id = "tp_trade", text = "Food, drink, fireworks, elixirs and weapon lessons, pal. One-stop shop, and the stop moves." } },
     steamwheedle = { { id = "tp_sw", text = "Best employer in the world, if you like workin' for yourself and payin' your boss for the privilege. I wouldn't trade it for a throne." } },
     gadgetzan = { { id = "tp_gz", text = "Home, sweet home, if home was a sandpit full of salesmen. I love it, and I love it best from far away." } },
-    _none = { { id = "tp_none", text = "Never heard of it, sweetheart, and if I can't sell it, I don't need to." } },
+    _none = { { id = "tp_none", text = "Doesn't ring a bell, sweetheart, and if I can't sell it, I don't need to." } },
   },
 }

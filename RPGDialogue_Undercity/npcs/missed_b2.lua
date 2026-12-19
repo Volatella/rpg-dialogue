@@ -47,7 +47,7 @@ P:NPC {
     },
     x3_house = {
       lines = {
-        { id = "x3_house_1", text = "Of course I do, since it's the only thing about a person one can look up. So, {class}, I must ask: of what house are you, or what clan, as I suppose your sort would say?" },
+        { id = "x3_house_1", text = "I do indeed, since it's the only thing about a person one can look up. So, {class}, I must ask: of what house are you, or what clan, as I suppose your sort would say?" },
       },
       choices = {
         { text = "My clan is my house, and it's an old one.", next = "BACK", when = { race = "Orc" }, reply = "An old clan! Then you understand precedence, and I shall treat you with the courtesy due to it. Do sit, if there were chairs." },
@@ -317,7 +317,7 @@ P:NPC {
     forsaken = { { id = "tp_forsaken_x", text = "We're hard on our tools, and harder on ourselves. Good steel's the only thing down here that stays honest." } },
     advice = { { id = "tp_advice_x", text = "Listen to your blade, friend. It'll tell you it's failing before it does, if you know the sound." } },
     background = { { id = "tp_bg", text = "The Van Brunts were smiths in Lordaeron and we're smiths below it. I'm the one who watches the work get used." } },
-    _none = { { id = "tp_none", text = "I know steel and fighting, friend, and that's neither one. Try somebody who reads." } },
+    _none = { { id = "tp_none", text = "Steel and fighting I know, friend, and that's neither one. Try somebody who reads." } },
   },
 }
 
@@ -487,7 +487,7 @@ P:NPC {
     third = "{name} met Robert Gossom, Tyler's loudest supporter in the Undercity's War Quarter.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Stand with me and yell for Tyler; he fights better when there's two of us." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Stand with me and yell for Tyler; he fights better when there's two of us." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You! You said Tyler was slow. I heard it, and I haven't forgotten it." },
     { id = "g_default", text = "Did you see that? Tyler had it by the throat! Well, he had it, anyway, and that's what counts." },
     { id = "g_back", when = { metBefore = true }, text = "Over here, friend! Come and stand on my side, Van Brunt's got too many people agreeing with him today." },
@@ -885,7 +885,7 @@ P:NPC {
       },
     },
     told = {
-      lines = { { id = "t_default", text = "That the apothecaries are sending more couriers to the bat handlers than they did a month ago, and that the mages have noticed and are pretending they haven't. I also know which auctioneer waters her ink, but I'm saving that one." } },
+      lines = { { id = "t_default", text = "The apothecaries are sending more couriers to the bat handlers than they did a month ago, and the mages have noticed and are pretending they haven't. I also know which auctioneer waters her ink, but I'm saving that one." } },
       choices = {
         { text = "What do you do with all this?", next = "do_with" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1031,7 +1031,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     dummies = {
-      lines = { { id = "d_default", text = "That they won't, and I tell the recruits so twice a day. Straw can afford to be merciful, and nothing they'll meet at the Bulwark will be, so once they stop missing the straw they go down to Brother Malach's pit and meet something with teeth." } },
+      lines = { { id = "d_default", text = "They won't, and I tell the recruits so twice a day. Straw can afford to be merciful, and nothing they'll meet at the Bulwark will be, so once they stop missing the straw they go down to Brother Malach's pit and meet something with teeth." } },
       choices = { { text = "A sensible order of things. Something else.", next = "BACK" } },
     },
     warrior = {

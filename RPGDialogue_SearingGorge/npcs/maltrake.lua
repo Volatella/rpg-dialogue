@@ -63,7 +63,7 @@ P:NPC {
     },
 
     w9_day = {
-      lines = { { id = "w9_day_d", text = "I keep his fire lit and his blade oiled, and I watch the road for travellers worthy of his attention, which are fewer than you'd think. At night I sit beside him while he looks toward Blackrock Mountain, and I don't speak, because he doesn't need me to." } },
+      lines = { { id = "w9_day_d", text = "His fire stays lit and his blade oiled by my hand, and I watch the road for travellers worthy of his attention, which are fewer than you'd think. At night I sit beside him while he looks toward Blackrock Mountain, and I don't speak, because he doesn't need me to." } },
       choices = {
         { text = "What does he look for, at the mountain?", next = "w9_day2" },
         { text = "That sounds lonely.", next = "BACK", reply = "Lonely is for squires without a master. I have one, and that's enough." },

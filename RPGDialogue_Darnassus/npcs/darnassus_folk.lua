@@ -363,7 +363,7 @@ P:NPC {
     friend = {
       lines = { { id = "fr_default", text = "Whichever you make of it, and it will make the same of you. I've seen hunters lose a companion and grieve like a sister, and I've seen others buy a new one the same afternoon." } },
       choices = {
-        { text = "A friend, and I'd grieve mine.", next = "BACK", reply = "You have already chosen well, and your companion will know it before you do. I once saw a cat drag her wounded hunter half a league, because he had sat up all night with her when she was a cub.", fx = { align = { light = 1 } } },
+        { text = "A friend, and I'd grieve mine.", next = "BACK", reply = "Already you have chosen well, and your companion will know it before you do. I once saw a cat drag her wounded hunter half a league, because he had sat up all night with her when she was a cub.", fx = { align = { light = 1 } } },
         { text = "A tool, and a good one. Tools can be replaced.", next = "BACK", reply = "Many hunters think so, until the day they cannot replace one. I hope you never learn it the way they did.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -380,7 +380,7 @@ P:NPC {
       choices = { { text = "I'll be patient with it. Something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
     first = {
-      lines = { { id = "fi_default", text = "Of course I did; it was the one who'd walked further to get here. You came because you chose to, and it came because it trusts you, and I think that deserves a hello first." } },
+      lines = { { id = "fi_default", text = "I certainly did; it was the one who'd walked further to get here. You came because you chose to, and it came because it trusts you, and I think that deserves a hello first." } },
       choices = { { text = "Fair enough. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     stubborn = {
@@ -608,7 +608,7 @@ P:NPC {
       big = true,
       lines = { { id = "eda_default", text = "Under the tree, near the Temple, in a circle the priestesses agreed to only after I promised it would never be used during prayer, which in this city is most of the time. I'd ask you to keep that promise too, because it was very hard to win and would be very easy to lose." } },
       choices = {
-        { text = "I'll keep it, Elissa. Their trust matters.", next = "BACK", reply = "You have my gratitude. I'll tell the sisters a mage gave me {g:his|her} word, and they'll pretend not to be pleased.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll keep it, Elissa. Their trust matters.", next = "BACK", reply = "My thanks, then. I'll tell the sisters a mage gave me {g:his|her} word, and they'll pretend not to be pleased.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Their rules seem foolish for a doorway.", next = "BACK", reply = "Foolish, until you remember that a doorway is how the Legion came in last time.", fx = { align = { honor = -1 } } },
         { text = "How did you win their agreement?", next = "ed_anchor2" },
       },
@@ -685,7 +685,7 @@ P:NPC {
     elves = {
       lines = { { id = "el_default", text = "Politely, and with great care, the way you'd treat a guest who's brought a lit torch to a library. After what their own mages did to them long ago, I can't really blame them." } },
       choices = {
-        { text = "They're right to be wary of the arcane.", next = "BACK", reply = "I am glad someone understands. I came here to learn the gateways, not to repeat my forebears' arrogance, and they remember far better than I do.", fx = { align = { order = 1 } } },
+        { text = "They're right to be wary of the arcane.", next = "BACK", reply = "Finally, someone understands. I came here to learn the gateways, not to repeat my forebears' arrogance, and they remember far better than I do.", fx = { align = { order = 1 } } },
         { text = "The arcane is a tool. Their fear is old superstition.", next = "BACK", reply = "Careful saying that too loudly in this city. Their fear has ten thousand years behind it and a whole sunken continent to show for it.", fx = { align = { order = -1 } } },
         { text = "What did their mages do?", next = "elves_highborne" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -923,7 +923,7 @@ P:NPC {
 
   topics = {
     advice = { { id = "tp_ad", text = "Leave what you can't afford to lose with us before you go to Ashenvale. The orcs don't return what they take." } },
-    background = { { id = "tp_bg", text = "I keep the vaults with Garryeth and Idriana. I count slowly and I'm never wrong, and that's all a banker should be." } },
+    background = { { id = "tp_bg", text = "The vaults are mine to keep, with Garryeth and Idriana. I count slowly and I'm never wrong, and that's all a banker should be." } },
     _none = { { id = "tp_none", text = "That isn't in any ledger of mine, I'm afraid." } },
   },
 }
@@ -966,7 +966,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Try another bow while you think." },
-        { id = "h_again2", text = "Mind the strings on that rack as you lean." },
+        { id = "h_again2", text = "Watch the strings on that rack as you lean." },
         { id = "h_again3", text = "String that one properly while you ask, if you would." },
       },
       choices = {

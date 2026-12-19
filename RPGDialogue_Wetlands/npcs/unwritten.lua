@@ -228,7 +228,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Grugelm, mountaineer of Ironforge, and I guard Dun Algaz with that great lump Rharen. The pass is the only road between Loch Modan and the Wetlands, and the Dragonmaw would dearly love to own it." } },
       again = { { id = "h_again", text = "Say it plain, {g:lad|lass}; the pass doesn't watch itself." } },
       choices = {
-        { text = "A pass this important should be held by strict orders.", next = "BACK", reply = "Aye, an' that's how we've held it, though Rharen thinks the orders are optional.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "A pass this important should be held by strict orders.", next = "BACK", reply = "That's how we've held it, though Rharen thinks the orders are optional.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "A good guard trusts his own judgement over any order.", next = "BACK", reply = "Rharen likes that sort o' talk, an' ye'll notice he's the one who keeps gettin' in trouble.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Tell me about the Dragonmaw.", next = "dragonmaw" },
         { text = "You and Rharen don't get along?", next = "rharen" },

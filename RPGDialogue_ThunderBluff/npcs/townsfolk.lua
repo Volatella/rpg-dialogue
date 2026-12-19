@@ -375,7 +375,7 @@ P:NPC {
   },
 
   topics = {
-    _none = { { id = "tp_none", text = "I know the wind and the routes it takes. For anything else, ask someone whose hooves stay on the ground." } },
+    _none = { { id = "tp_none", text = "The wind and the routes it takes, those I know. For anything else, ask someone whose hooves stay on the ground." } },
     cairne = { { id = "tp_cairne", text = "Cairne flew with me once, and he held on so tightly that my wind rider complained for a week. He is a great chieftain, but a poor flyer." } },
     thrall = { { id = "tp_thrall", text = "The Warchief flies often, and he flies well. I think he likes the sky as much as I do." } },
     ratchet = { { id = "tp_ratchet", text = "The flight to Ratchet is long and windy, but the sea at the end is worth it. I go there sometimes to remember that the world is bigger than Mulgore." } },
@@ -1161,7 +1161,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, you. Good. You've proved you're not slow. Come, let's work." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "I've heard things about you that I don't like. Let's see how quick you are." },
     { id = "o_tau_soft", when = { gossip = { topic = "tauren", stance = "soft" } }, text = "I'm told you think the tauren are slow and sentimental. Perhaps we are, traveller, but we're still standing, and we're still kind to people who say so." },
-    { id = "g_hi", text = "Mind the vials. Some of them are still warm." },
+    { id = "g_hi", text = "Careful of the vials. Some of them are still warm." },
     { id = "g_back", when = { metBefore = true }, text = "Back to the cauldron, then. Have you been practising, or only buying potions from merchants?" },
   },
 

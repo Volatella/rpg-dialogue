@@ -114,7 +114,7 @@ P:NPC {
           text = "A rogue, here at Westbrook. If you've come about the bounty, Hogger's the one on the notice, not me." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "You're not from around here, and something about you sets my teeth on edge. Keep whatever that is away from my lads, because they're nervous enough with Hogger in the woods." },
-        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I know a warlock when one walks up to my gate. Westbrook needs help, but not your kind of help, so keep your business short." },
+        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "A warlock at my gate, is it? Westbrook needs help, but not your kind of help, so keep your business short." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You again. You've earned a place at the gate, I'll give you that, but I still count the lads after you've gone." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter at Westbrook. The gnolls cross the river at night, and I could use someone who sees in the dark better than my lads." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf, and you came in from the trees, not the road. That's a skill I'd sooner have on my side than out there with the gnolls." },

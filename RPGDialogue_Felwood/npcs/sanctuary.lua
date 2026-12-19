@@ -14,8 +14,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back to Felwood again, and I'm glad. Come and see; the seed I planted the morning you left has finally sprouted." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back. Look past the sickness, if you can, and keep your business short; I've a great deal of planting to do." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "I'm glad you've returned to Felwood. Come and see; the seed I planted the morning you left has finally sprouted." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, you're here again. Look past the sickness, if you can, and keep your business short; I've a great deal of planting to do." },
     { id = "g_green", text = "Ishnu-alah, traveler. Look past the sickness, if you can, for there's still green under it, as there was before the Legion ever came." },
     { id = "g_back", when = { metBefore = true }, text = "You came back to Felwood, when most don't once they've seen it. Thank you." },
     { id = "g_away", when = { away = 14 }, text = "While you were gone {away}, three of my seeds came up green, which I'll count as a welcome. I'm glad you came back to Felwood." },
@@ -321,7 +321,7 @@ P:NPC {
     { id = "g_welcome", text = "The Emerald Circle welcomes you, and the Earth Mother with it. Stay on the path, and don't touch anything that glows." },
     { id = "g_back", when = { metBefore = true }, text = "Still clean? Good; Felwood gets into people, so watch for it." },
     { id = "g_away", when = { away = 14 }, text = "Stop there. You've been gone {away}, and I'd like a look at your eyes before you come any closer, because Felwood has a way of following people home." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear someone here caught you in a lie, and that's the first thing I watch for, because the forest's rot often starts with a small one. Stay honest, and stay on the path." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Someone here caught you in a lie, so the sanctuary says, and that's the first thing I watch for, because the forest's rot often starts with a small one. Stay honest, and stay on the path." },
     { id = "g_word_threat", when = { word = "intimidated" }, text = "Word is you put fear into someone at the sanctuary, and I'll ask you plainly not to do it again, because we have enough frightened things in Felwood already." },
   },
 
@@ -746,7 +746,7 @@ P:NPC {
     },
     alliance = {
       lines = {
-        { id = "a_default", text = "Of course, though not from my hands; our peoples aren't ready for that, and the Sentinels would have words. Arathandris to the south makes the same salve, and the plants won't care whose banner you fly." },
+        { id = "a_default", text = "Yes, though not from my hands; our peoples aren't ready for that, and the Sentinels would have words. Arathandris to the south makes the same salve, and the plants won't care whose banner you fly." },
       },
       choices = { { text = "Thank you, Maybess.", next = "BACK", fx = { affinity = 1, opinion = { peace = "for" } } } },
     },

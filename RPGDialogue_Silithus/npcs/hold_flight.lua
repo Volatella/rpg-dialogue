@@ -145,7 +145,7 @@ P:NPC {
     cairne = { { id = "tp_cairne", text = "Cairne rode a kodo, not a wind rider, and I've always thought it a waste of a good chief. Imagine him in the air!" } },
     thrall = { { id = "tp_thrall", text = "The Warchief flew a wind rider once, they say, and didn't care for it. I don't hold it against him." } },
     gadgetzan = { { id = "tp_gadgetzan", text = "The flight to Gadgetzan is long and hot, and the wind riders hate the goblins' landing pads. I hate the goblins' prices, so we're even." } },
-    _none = { { id = "tp_none", text = "I know riders and wind, and the winds were my teachers. Ask someone else about the rest." } },
+    _none = { { id = "tp_none", text = "Riders and wind are my whole knowledge, and the winds were my teachers. Ask someone else about the rest." } },
   },
 }
 
@@ -254,7 +254,7 @@ P:NPC {
       },
     },
     feathermoon2 = {
-      lines = { { id = "fm2_default", text = "That the hives are restless, that the Circle is worried, and that the Hold still stands. They want to know about the wall most of all, and I tell them what I see from the sky, which is mostly sand and the shapes moving in it at dusk." } },
+      lines = { { id = "fm2_default", text = "I tell them the hives are restless, that the Circle is worried, and that the Hold still stands. They want to know about the wall most of all, and I tell them what I see from the sky, which is mostly sand and the shapes moving in it at dusk." } },
       choices = {
         { text = "Shapes moving at dusk?", next = "feathermoon3" },
         { text = "Let me take this another way, Cloud.", next = "BACK" },

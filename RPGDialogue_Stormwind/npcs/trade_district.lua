@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_wine", text = "My friend! You have the look of someone who knows a good glass of wine when it's put in front of them." },
     { id = "g_back", when = { metBefore = true }, text = "My friend! Did my sister treat you well? Tell everyone you meet, and tell them twice." },
     { id = "g_away", when = { away = 14 }, text = "My friend, you've been gone {away}! The wine has aged without you, and I confess it aged rather well, so you must come and taste it." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone round in the city! A silver tongue, my friend, and I could use one like it shouting for the winery." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "The whole city says you talked someone round! A silver tongue, my friend, and I could use one like it shouting for the winery." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "There's talk in the square that somebody bought a fine story from you. In my trade we call that salesmanship, but my sister calls it something worse." },
   },
 
@@ -450,7 +450,7 @@ P:NPC {
       },
     },
     upstairs_cover = {
-      lines = { { id = "uc_default", text = "Of course. The guard's officers are very fond of surprises, and surprises have to be kept somewhere. You've a good ear for how things are said; Elling would like you." } },
+      lines = { { id = "uc_default", text = "Why, certainly. The guard's officers are very fond of surprises, and surprises have to be kept somewhere. You've a good ear for how things are said; Elling would like you." } },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK", fx = { affinity = 2, trait = { discreet = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -684,7 +684,7 @@ P:NPC {
     gadgetzan = { { id = "tp_gadgetzan", text = "Water in Gadgetzan costs more than ale in Stormwind, so I'm told, and the goblins don't apologise for it. I've added an extra waterskin to my list, for anyone going that way." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's a long way from here, and travellers forget half their kit on the way. I keep a list of what they forget, and I'll read it to you, if you've a minute." } },
     camping = { { id = "tp_camping", text = "Everyone forgets a bedroll, and everyone regrets it on the first cold night. I've sold more bedrolls than anything else, and I've never once been thanked for the warning, only for the bedroll." } },
-    knows = { { id = "tp_knows", text = "I hear what people say while they count their coins, and folk say all sorts with their purse open. Ask away." } },
+    knows = { { id = "tp_knows", text = "Folk say all sorts with their purse open, and I'm the one counting the coins. Ask away." } },
     background = { { id = "tp_bg", text = "A shopkeeper on a corner, and glad of it. Not much of a story, but it's a steady one." } },
     advice = { { id = "tp_ad", text = "Two waterskins, always. You'll drink one and spill the other, and you'll thank me for both." } },
     _none = { { id = "tp_none", text = "I sell bags, friend, not answers. Try the crier; he'll tell you anything at all." } },
@@ -1213,7 +1213,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "The Harbor Master reads it for the tariffs, and now and then a quiet fellow from Old Town reads it for reasons of his own. I don't mind, because a gryphon master who keeps honest books has nothing to fear from SI:7." } },
       choices = {
-        { text = "Honest books are the best defence. You're wise.", next = "BACK", reply = "Aye, an' mine are as honest as a Dun Morogh summer's day is long.", fx = { align = { honor = 1 } } },
+        { text = "Honest books are the best defence. You're wise.", next = "BACK", reply = "Ye've the right of it, an' mine are as honest as a Dun Morogh summer's day is long.", fx = { align = { honor = 1 } } },
         { text = "Every ledger has a page that ought to go missing.", next = "BACK", reply = "No' in my books, friend. Every page stays put.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1262,7 +1262,7 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "A rogue, so you'll want to fly at night with nobody watching. My birds don't gossip, but I do keep a ledger." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Mind ye don't wear too much plate, {g:lad|lass}, for my birds can carry a dwarf in full armour, but they'll complain about it." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "I hear your lot run faster on four legs than my gryphons fly, which I'll believe when I see it." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Rumour has it your lot run faster on four legs than my gryphons fly, which I'll believe when I see it." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "There's brimstone on ye! Whatever follows ye stays on the ground, an' so does anythin' else that smells of it, because my gryphons won't fly with it." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman, and I'm not one, whatever my name says. The gryphons have gone quiet looking at you; I think they can smell the wind on you." },
       },
@@ -1493,7 +1493,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "I've always wondered whether your spirits make my powders work differently on you than on most folk." },
       },
       again = {
-        { id = "h_again", text = "Mind the bench as you go; I've a flask on the heat." },
+        { id = "h_again", text = "Give the bench a wide berth as you go; I've a flask on the heat." },
         { id = "h_again2", text = "Briefly, if you would." },
       },
       choices = {

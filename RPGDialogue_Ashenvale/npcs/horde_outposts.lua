@@ -417,7 +417,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I keep da watch on da strand at Zoram'gar, mon. It not be exciting till it be too exciting." } },
+    background = { { id = "tp_bg", text = "Da strand at Zoram'gar be my watch, mon. It not be exciting till it be too exciting." } },
     blackfathom = { { id = "tp_bfd", text = "Da Deeps be north along da cliff, and something old be sleeping in dem. Go with friends or don't go, mon." } },
     _none = { { id = "tp_none", text = "Don't know dat one, mon. Ask Karang, or ask da sea, and da sea be more likely to answer." } },
   },
@@ -971,7 +971,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I keep the supplies moving from Splintertree out to the Warsong camps. If it's on a wagon, it's on my list." } },
+    background = { { id = "tp_bg", text = "My job's moving supplies from Splintertree out to the Warsong camps. If it's on a wagon, it's on my list." } },
     warsong = { { id = "tp_warsong", text = "The Warsong cut the timber and I keep them in saws to do it. They're hard to like and harder to do without." } },
     _none = { { id = "tp_none", text = "That's not on any list of mine. Ask Mastok, or ask Kaylisk at the inn, who hears more than both of us." } },
   },

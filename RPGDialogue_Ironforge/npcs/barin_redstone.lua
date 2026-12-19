@@ -141,7 +141,7 @@ P:NPC {
       },
     },
     reports_say = {
-      lines = { { id = "rs_default", text = "Aye, an' thank ye. A king who signs whatever's put in front o' him is a king wi' a very short reign, an' the Senate exists so Ironforge doesnae have tae learn that the hard way." } },
+      lines = { { id = "rs_default", text = "Thank ye for sayin' it. A king who signs whatever's put in front o' him is a king wi' a very short reign, an' the Senate exists so Ironforge doesnae have tae learn that the hard way." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" }, { text = "I'll be on my way.", next = "BUSINESS" } },
     },
     reports_trolls = {
@@ -205,7 +205,7 @@ P:NPC {
         { id = "dm_default", text = "Taken on the road through the Burning Steppes, wi' twenty o' our best around her. The King willnae say her name in the Senate, an' the Senate willnae say it in front o' him, an' meanwhile she's somewhere under that mountain in the hands o' Thaurissan's heir." },
       },
       choices = {
-        { text = "Ironforge should march on Blackrock.", next = "BACK", reply = "Aye, an' I've said it in the Senate a dozen times, but nobody wants tae be the one who marches the King's army past the King's silence.", fx = { align = { honor = 1 } } },
+        { text = "Ironforge should march on Blackrock.", next = "BACK", reply = "Ye'll get no argument from me. I've said it in the Senate a dozen times, but nobody wants tae be the one who marches the King's army past the King's silence.", fx = { align = { honor = 1 } } },
         { text = "Better to send someone quiet, not an army.", next = "BACK", reply = "Quiet, aye, there's sense in that, an' fewer graves, but I'd want tae know who ye'd send, because Blackrock eats quiet folk for breakfast.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -465,7 +465,7 @@ P:NPC {
     },
     _gated = {
       { id = "gt1", text = "That's no' a matter I'll open tae someone the Senate barely knows. Come back when ye've given me reason tae think it's safe wi' ye." },
-      { id = "gt2", text = "I know well enough, an' I'll keep it behind my teeth for now. A Senator doesnae hand out the mountain's business tae every stranger who asks." },
+      { id = "gt2", text = "Oh, I ken well enough, an' I'll keep it behind my teeth for now. A Senator doesnae hand out the mountain's business tae every stranger who asks." },
     },
     knows = {
       { id = "tp_knows", text = "Every report that reaches the Senate crosses my desk, an' I read them, which is more than some o' my colleagues can say. Ask, an' I'll tell ye what's in them, or what should be." },

@@ -1130,7 +1130,7 @@ P:NPC {
     third = "{name} met Draz'Zilb, the ogre mage advisor at Brackenwall Village.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have returned, friend, and Brackenwall is better for it. Come, we may speak freely while the overlord sleeps." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend, and Brackenwall is better for it. Come, we may speak freely while the overlord sleeps." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Speak softly and briefly, stranger, for I have my own work and the overlord has ears." },
     { id = "g_main", text = "Well met, stranger, but speak softly, for the overlord does not like competition." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you have returned. Brackenwall still has need of capable hands." },
@@ -1163,8 +1163,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "That they are not simply wild beasts, and that something in the Wyrmbog wants the Stonemaul gone from this marsh entirely. The black dragon killed our chieftain, and I have studied every scale and claw your kind have brought back since." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That they are not simply wild beasts, and that something in the Wyrmbog wants the Stonemaul gone from this marsh entirely. The black dragon killed our chieftain, and I have studied every scale and claw your kind have brought back since. Your {pet} keeps looking south, toward the Wyrmbog." },
+        { id = "xhuntcl_default", text = "Know that they are not simply wild beasts, and that something in the Wyrmbog wants the Stonemaul gone from this marsh entirely. The black dragon killed our chieftain, and I have studied every scale and claw your kind have brought back since." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Remember that they are not simply wild beasts, and that something in the Wyrmbog wants the Stonemaul gone from this marsh entirely. The black dragon killed our chieftain, and I have studied every scale and claw your kind have brought back since. Your {pet} keeps looking south, toward the Wyrmbog." },
       },
       choices = {
         { text = "Then I'll hunt the brood until the Stonemaul are avenged.", next = "BACK", reply = "The Stonemaul will thank you, and the overlord too, if he remembers it. Bring me every scale you find.", fx = { align = { honor = 1 } } },

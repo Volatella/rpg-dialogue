@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, young one, and my old heart is glad of it. Sit, and let an elder tell you another story." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. An elder's patience is long, young one, but it is not endless, so speak plainly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, back again. An elder's patience is long, young one, but it is not endless, so speak plainly." },
     { id = "o_war_trust", when = { gossip = { topic = "warchief", stance = "trust" } }, text = "Rok Orhan tells me you think well of the Warchief. So do I, young one. Thrall's orcs stood with us when the centaur hunted us across the plains." },
     { id = "g_default", text = "Sit, young one. An elder's stories are long, but they are rarely wasted." },
     { id = "g_north", when = { questActive = TODO_QUEST("Vengeance on the Northspring") }, text = "The Northspring harpies' wings are black as night, so do not take your eyes from them, or they vanish into the dark." },

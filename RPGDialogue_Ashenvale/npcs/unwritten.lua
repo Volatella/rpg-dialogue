@@ -233,7 +233,7 @@ P:NPC {
       },
     },
     xgood = {
-      lines = { { id = "xgood_default", text = "That the animal ran free and ate well, and that whoever took it did it quickly. You can feel it in the grain. You can feel fear in it too, if you know how to look." } },
+      lines = { { id = "xgood_default", text = "It says the animal ran free and ate well, and that whoever took it did it quickly. You can feel it in the grain. You can feel fear in it too, if you know how to look." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     xwarsong = {
@@ -276,7 +276,7 @@ P:NPC {
       lines = { { id = "hi_default", text = "From the beasts of these hills, taken cleanly and never more than we need. The forest gives, and we don't take advantage of it." } },
       choices = {
         { text = "That's the right way to hunt.", next = "BACK", reply = "It is. Tell that to the Warsong lumber camps.", fx = { align = { light = 1 } } },
-        { text = "The forest has plenty. Take what you can sell.", next = "BACK", reply = "You have never seen it run out, then.", fx = { align = { light = -1 } } },
+        { text = "The forest has plenty. Take what you can sell.", next = "BACK", reply = "Then you've never watched it run out.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -365,7 +365,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xhome = {
-      lines = { { id = "xhome_default", text = "I keep a room there, near the moonwell. Shindrell says I spend more nights here than in my bed, and she is right, but the shrine is quieter than any inn." } },
+      lines = { { id = "xhome_default", text = "There's a room of mine near the moonwell. Shindrell says I spend more nights here than in my bed, and she is right, but the shrine is quieter than any inn." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xkin = {
@@ -1306,7 +1306,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     xtauren = {
-      lines = { { id = "xtauren_default", text = "I know it. Your shamans spoke to my father's spirit long before the kaldorei found you again. It grieves me that your people now march beside the axes, but I do not forget that they once walked with him." } },
+      lines = { { id = "xtauren_default", text = "Well do I remember. Your shamans spoke to my father's spirit long before the kaldorei found you again. It grieves me that your people now march beside the axes, but I do not forget that they once walked with him." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
@@ -1619,7 +1619,7 @@ P:NPC {
     raynewood_retreat = { { id = "tp_yraynewood_retreat", text = "The keeper's grove. The satyrs creep closer every season." } },
     cenarius = { { id = "tp_xcenarius", text = "My father, slain in this very forest. His sons keep his woods now." } },
     satyrs = { { id = "tp_xsatyrs", text = "Felfire Hill festers with them. One day the keepers will go there, and the hill will be quiet again." } },
- _none = { { id = "tp_none", text = "I know only the grove. Ask the Sentinels for the rest." } } },
+ _none = { { id = "tp_none", text = "The grove is all I tend. Ask the Sentinels for the rest." } } },
 }
 
 ---------------------------------------------------------------------------

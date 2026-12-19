@@ -16,11 +16,11 @@ P:NPC {
 
   greetings = {
     { id = "g_op_dragons", when = { opinion = { topic = "dragons", stance = "distrust" } }, text = "You hold that dragons meddle in mortal affairs, mortal. Then observe how I meddle now, by asking for your help instead of commanding it." },
-    { id = "g_default", text = "You have come far into my cave, mortal, past whelps who would have eaten you had I allowed it. Speak, and be brief." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The whelps remember your scent, and so do I." },
+    { id = "g_default", text = "Far into my cave you have come, mortal, past whelps who would have eaten you had I allowed it. Speak, and be brief." },
+    { id = "g_back", when = { metBefore = true }, text = "Again you seek me out. The whelps remember your scent, and so do I." },
     { id = "g_away", when = { away = 30 }, text = "A month and more, {away} by your counting. To me it was a blink, but the whelps grew in it." },
     { id = "g_oath", when = { questDone = TODO_QUEST("The Essence of Eranikus") }, text = "You carry the Oathstone's charge still, I can feel it. Your choices thus far have been correct ones." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I am told you lie to those who trust you. The Dream is woven of truths, mortal, and lies tear it." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Whispers reach me that you lie to those who trust you. The Dream is woven of truths, mortal, and lies tear it." },
   },
 
   notice = {
@@ -337,7 +337,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "You are less brief than most of your kind, mortal, though you do not live any longer. You pause before you act, and in a dragon's eyes that is the beginning of wisdom." },
-      { id = "rg_earned", when = { fondness = "earned" }, text = "You have gone into the temple on my behalf and come back unchanged, which many of my own flight could not manage. I have not forgotten it, and I do not intend to." },
+      { id = "rg_earned", when = { fondness = "earned" }, text = "Into the temple you went on my behalf, and you came back unchanged, which many of my own flight could not manage. I have not forgotten it, and I do not intend to." },
       { id = "rg_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "There is a clarity in you that the Dream recognises, mortal. When you sleep, I expect its edges are kinder to you than to most." },
       { id = "rg_druid", when = { class = "DRUID" }, text = "You walk the Dream's paths with the Cenarion Circle's blessing, and the whelps grow quiet when you enter, as they do for my own kin. That is no small thing." },
     },
@@ -355,7 +355,7 @@ P:NPC {
       { id = "wo_2", text = "Beware the Pool of Tears after dark. The Atal'ai have laced its waters with something, and those who drink from it begin to hear voices they will later wish they had not." },
     },
     worries = {
-      { id = "wy_1", text = "That the silence of my kin is spreading. Those I sent to ask after Eranikus have not returned, and the Dream itself feels further away than it should." },
+      { id = "wy_1", text = "The silence of my kin is spreading. Those I sent to ask after Eranikus have not returned, and the Dream itself feels further away than it should." },
       { id = "wy_2", text = "That I am too proud to ask my mistress for help, and too few to manage without it. A dragon should not have to admit such a thing to a mortal, and yet here I am." },
     },
     hopes = {
@@ -377,7 +377,7 @@ P:NPC {
     },
     grievance = {
       { id = "gv_al_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "There is a shadow in you that the Dream recoils from, mortal, and I feel the recoil each time you enter my cave. My mistress would not suffer you near her, and I am less patient than she is." },
-      { id = "gv1", text = "You have given me no reason to think well of you, mortal, and dragons do not hand out good opinion for nothing. That is the whole of it." },
+      { id = "gv1", text = "Not once have you given me reason to think well of you, mortal, and dragons do not hand out good opinion for nothing. That is the whole of it." },
       { id = "gv_tone_b", when = { grudge = "tone", tone = "blunt" }, text = "You speak to me as you would to a tavern keeper, mortal. I have watched your kingdoms rise and fall, and I will be addressed accordingly." },
       { id = "gv_wronged", when = { grudge = "wronged" }, text = "You spoke lightly of my flight and my mistress in my own cave. I do not forget such things, and I have a very long time in which to remember them." },
       { id = "gv_values", when = { grudge = "values" }, text = "I have seen how you walk the world, taking what you wish and caring little what it costs. The Dream feels such carelessness, even when you do not." },

@@ -22,9 +22,9 @@ P:NPC {
     { id = "g_elune", text = "Elune be with you. The Temple is quiet at this hour, so speak softly and you'll be heard." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "Welcome to the Temple, young priest. Sit, if you have time; the lessons keep." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and I'm glad of it. The moon notices who comes back to her." },
-    { id = "g_away", when = { away = 14 }, text = "You have been away {away}, and the Temple kept its quiet in your absence. Sit a while, and let it settle you again." },
+    { id = "g_away", when = { away = 14 }, text = "Gone {away}, and the Temple kept its quiet in your absence. Sit a while, and let it settle you again." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You have grown much since your last lesson here, and I can see the road in how you carry yourself. Elune has watched over you, it seems, and so has your own resolve." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I hear harsh words have passed between you and one of our people. Anger is a poor companion in the Temple, so leave it at the door if you can." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "Harsh words have passed between you and one of our people, I am told. Anger is a poor companion in the Temple, so leave it at the door if you can." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone in the city has spoken kindly of you, and such words travel softly but far among the branches. Elune smiles on gentleness." },
   },
 
@@ -260,7 +260,7 @@ P:NPC {
       },
       choices = {
         { text = "Your priests must pray differently, then.", next = "light_pray" },
-        { text = "Some questions should stay open.", next = "BACK", reply = "I am glad to hear you say it. Some answers are better found slowly, over many lifetimes.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
+        { text = "Some questions should stay open.", next = "BACK", reply = "Wisely said. Some answers are better found slowly, over many lifetimes.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
         { text = "The Church would want a firmer answer than that.", next = "BACK", reply = "It would, and Laurena tells me so in nearly every letter. I give her the same answer every time, and we are still friends.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
       },
     },
@@ -270,7 +270,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll try it your way tonight.", next = "BACK", reply = "May your knees fare better than mine did. Stand by the pool and listen, and see what you hear.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "I'll keep to my Church's way.", next = "BACK", reply = "Of course, and Elune will not be offended in the least. A prayer said in any shape is still a prayer.", fx = { align = { light = -1 }, affinity = 1 } },
+        { text = "I'll keep to my Church's way.", next = "BACK", reply = "As you should, and Elune will not be offended in the least. A prayer said in any shape is still a prayer.", fx = { align = { light = -1 }, affinity = 1 } },
       },
     },
 
@@ -518,7 +518,7 @@ P:NPC {
     },
     friendship = {
       { id = "fr_1", text = "I count you a friend, {name}, and I am careful with that word. A priestess hears a great many confessions and makes very few friends." },
-      { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "You have been kind to my students and patient with an old teacher's lectures, so yes, you are a friend of this Temple and of mine." },
+      { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "Kind to my students and patient with an old teacher's lectures; yes, you are a friend of this Temple and of mine." },
       { id = "fr_al", when = { fondness = "alignment" }, text = "Elune's light rests on us both, and I have found that friends who share a light seldom lose each other in the dark." },
     },
     never_told = {
@@ -885,7 +885,7 @@ P:NPC {
         { id = "h_default", text = "I am Jandria, and I teach the practical side of things here: how to keep your mana when the fight runs long, and how to heal a Sentinel who won't stop moving." },
         { id = "h_night", when = { timeOfDay = "night" }, text = "Night is when the wounded come up from the portal, so I keep my hands busy and my lessons short." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Mana's a practical matter, mage, and you burn through it faster than any priest I train. Want some advice for the long fights?" },
-        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I know a demon-caller when one walks in, and I won't pretend otherwise for courtesy's sake. Keep that creature away from my students." },
+        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "A demon-caller has walked in, and I won't pretend otherwise for courtesy's sake. Keep that creature away from my students." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Here again, and as quiet as last time. Good. Ask what you need, and keep your company away from the pool." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "I teach healing, not banishing, but I've read enough to know what is sitting at your heel. Let's not pretend otherwise." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. Good, you're the one who'll be bleeding while my students learn to work quickly." },
@@ -936,7 +936,7 @@ P:NPC {
       },
       choices = {
         { text = "The Horde should answer for that.", next = "BACK", reply = "They should, and the Sentinels make them answer every day. I would still rather they stopped cutting.", fx = { align = { honor = 1 }, learn = { "warsong" } } },
-        { text = "Every war has two sets of wounded.", next = "BACK", reply = "I know it, though I never see theirs. That does not make ours bleed any less.", fx = { align = { honor = -1 }, learn = { "warsong" } } },
+        { text = "Every war has two sets of wounded.", next = "BACK", reply = "True, though I never see theirs. That does not make ours bleed any less.", fx = { align = { honor = -1 }, learn = { "warsong" } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -953,7 +953,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I hear what the wounded say while I'm patching them up. Ask, and be quick about it." } },
+    knows = { { id = "tp_knows", text = "The wounded talk while I patch them up, and I listen. Ask, and be quick about it." } },
     background = { { id = "tp_bg", text = "I teach priests to heal without wasting themselves. That's all there is to me, and it's enough." } },
     advice = { { id = "tp_ad", text = "Save your strongest prayer for the wound that needs it. You'll know it when you see it." } },
     warsong = { { id = "tp_warsong", text = "Orcs with axes in Ashenvale, cutting down a forest older than their whole history. I mend what they leave behind." } },
@@ -1068,7 +1068,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "That the tree is restless, though I couldn't tell you why, and the druids who come here look more tired every season. You would know better than I whether Teldrassil sleeps well, and I won't make you say so if it doesn't." } },
+      lines = { { id = "xdruid_default", text = "I hear the tree is restless, though I couldn't tell you why, and the druids who come here look more tired every season. You would know better than I whether Teldrassil sleeps well, and I won't make you say so if it doesn't." } },
       choices = {
         { text = "The Archdruid tends the tree, and I trust him to.", next = "BACK", reply = "For your sake, and for the tree's, I will trust him as well. I hope we are both right.", fx = { align = { order = 1 } } },
         { text = "It doesn't sleep well, and someone ought to say so aloud.", next = "BACK", reply = "Then say it, druid, and I will stand beside you when you do. Someone ought to.", fx = { affinity = 1, align = { order = -1 } } },
@@ -1259,7 +1259,7 @@ P:NPC {
       },
       choices = {
         { text = "Listen to them. They lived through it.", next = "BACK", reply = "Mostly, though it is hard when they speak of things so long ago. I will try to listen harder.", fx = { align = { order = 1 } } },
-        { text = "Old fear shouldn't decide what you think, Aquinne.", next = "BACK", reply = "I keep thinking so, though I am never brave enough to say it. Perhaps one day I will.", fx = { align = { order = -1 } } },
+        { text = "Old fear shouldn't decide what you think, Aquinne.", next = "BACK", reply = "I think so too, often, though I am never brave enough to say it. Perhaps one day I will.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1297,7 +1297,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Once, when I was very young, but I couldn't bear the thought of sleeping for years while the world went on without me. The Sisterhood stays awake, and I think I would rather keep watch than dream." } },
       choices = {
-        { text = "The Sisterhood's watch is the more needed duty right now.", next = "BACK", reply = "I keep telling myself the same, and it helps to hear you say it too. The lamps still want lighting while the druids sleep, and my hands are steady.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The Sisterhood's watch is the more needed duty right now.", next = "BACK", reply = "Every night I tell myself the same, and it helps to hear you say it too. The lamps still want lighting while the druids sleep, and my hands are steady.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The Dream holds answers no watch on this side ever will.", next = "BACK", reply = "I am sure of it, and I would love to hear them someday. But not yet, I think, not yet.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1308,7 +1308,7 @@ P:NPC {
         { id = "xrogue_default", text = "Not of rogues, exactly, but of anything done in the dark that couldn't bear Elune's light on it. I think a quiet step can serve her as well as a loud one, though I'd never say so in front of A'moora." },
       },
       choices = {
-        { text = "My work could stand in her light.", next = "BACK", reply = "I am glad of it, and I hope the light finds you kindly. Elune will be pleased.", fx = { align = { light = 1 } } },
+        { text = "My work could stand in her light.", next = "BACK", reply = "Then I hope the light finds you kindly. Elune will be pleased.", fx = { align = { light = 1 } } },
         { text = "Some work is best done in the dark.", next = "BACK", reply = "Perhaps it is, but please do not tell me about it. I would only have to pray for you even harder.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, then.", next = "BACK" },
       },
@@ -1361,7 +1361,7 @@ P:NPC {
       },
       choices = {
         { text = "It's strange that a holy creature would go mad.", next = "sathrah2" },
-        { text = "Then ending her suffering is a mercy.", next = "BACK", reply = "I keep hoping so, though it hurts to think it. She was so beautiful once.", fx = { align = { light = 1 }, trait = { kind = 1 } } },
+        { text = "Then ending her suffering is a mercy.", next = "BACK", reply = "I hope so, every day, though it hurts to think it. She was so beautiful once.", fx = { align = { light = 1 }, trait = { kind = 1 } } },
         { text = "Then she's a danger, and must be stopped.", next = "BACK", reply = "She is, I know, and it breaks my heart to say it. I wish someone could save her instead.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
       },
     },
@@ -1480,7 +1480,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Everything that leaves my vault does. Your spirits might not need reasons, but my ledgers do." } },
       choices = {
-        { text = "Good records protect us all, Idriana.", next = "BACK", reply = "I am glad you see it. Every ledger is a little act of trust.", fx = { align = { order = 1 } } },
+        { text = "Good records protect us all, Idriana.", next = "BACK", reply = "Just so. Every ledger is a little act of trust.", fx = { align = { order = 1 } } },
         { text = "Reasons are overrated.", next = "BACK", reply = "Not to me, and not to my ledgers either. Please give me a reason anyway, if you can.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

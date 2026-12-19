@@ -298,7 +298,7 @@ P:NPC {
       lines = { { id = "da_default", text = "Aye, it is. The elves who wrote these runes thought magic was as holy as their moon goddess, an' look what became of their land. Some o' my friends say I should burn the rubbin's an' study somethin' safe, like rocks, but ye cannae learn from a mistake ye refuse to read." } },
       choices = {
         { text = "Some knowledge is better left buried. Burn them.", next = "BACK", reply = "Ye sound like my friends, an' they mean well, but burnin' them wouldnae make the danger go away, it would only make sure we didnae know it was comin'.", fx = { align = { order = 1 }, learn = { "highborne" } } },
-        { text = "Read everything. Ignorance is the real danger.", next = "BACK", reply = "I keep sayin' so, an' it's good tae hear it from somebody who's seen the world, so I'll keep rubbin' runes until my fingers turn black.", fx = { align = { order = -1 }, learn = { "highborne" } } },
+        { text = "Read everything. Ignorance is the real danger.", next = "BACK", reply = "Been sayin' so fer years, an' it's good tae hear it from somebody who's seen the world, so I'll keep rubbin' runes until my fingers turn black.", fx = { align = { order = -1 }, learn = { "highborne" } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

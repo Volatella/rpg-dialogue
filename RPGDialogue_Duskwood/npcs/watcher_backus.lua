@@ -47,7 +47,7 @@ P:NPC {
     },
     x6_brownell2 = {
       lines = {
-        { id = "x6_brownell2_l0", text = "I know, and it worries me more than the worgen do. Tell her, if you see her, that the bravest thing on this road is coming home at dawn, and that I'd like her to be good at that before she's good at anything else." },
+        { id = "x6_brownell2_l0", text = "Aye, and it worries me more than the worgen do. Tell her, if you see her, that the bravest thing on this road is coming home at dawn, and that I'd like her to be good at that before she's good at anything else." },
       },
       choices = {
         { text = "I'll tell her.", next = "BACK", fx = { affinity = 1 } },

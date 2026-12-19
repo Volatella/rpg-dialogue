@@ -516,7 +516,7 @@ P:NPC {
     thrall = { { id = "tp_thrall_x", text = "Son of Durotan, raised to the clan's name by Drek'Thar. The Frostwolves will follow him anywhere." } },
     alterac = { { id = "tp_alterac_x", text = "The mountains are ours by right of exile and blood. The Stormpike will learn it." } },
     advice = { { id = "tp_advice_x", text = "Dress warm and kill the riflemen first." } },
-    _none = { { id = "tp_none", text = "I know snow and battle. Ask someone else about that." } },
+    _none = { { id = "tp_none", text = "Snow and battle I know. Ask someone else about that." } },
   },
 }
 
@@ -1046,7 +1046,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are. Come, mind the satchel, and I'll let you smell the good perfume before it's all gone." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stand back from the satchel. I'd hate for the wrong half to break near you." },
-    { id = "g_default", text = "Mind the satchel, {class}. Half of it heals and half of it doesn't, and I'd rather not find out which half broke." },
+    { id = "g_default", text = "Careful with the satchel, {class}. Half of it heals and half of it doesn't, and I'd rather not find out which half broke." },
   },
   start = "hello",
   nodes = {

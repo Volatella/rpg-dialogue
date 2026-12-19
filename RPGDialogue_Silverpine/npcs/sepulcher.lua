@@ -342,7 +342,7 @@ P:NPC {
       { id = "wo_3", text = "Watch Fenris Isle, where the gnolls answer to Thule Ravenclaw. They're stupid, but he isn't, and he knows how the dead move." },
     },
     worries = {
-      { id = "wy_1", text = "That the worgen will one day stop howling at the walls and come over them all at once. I've counted their numbers, and I don't like the sum." },
+      { id = "wy_1", text = "I fear the worgen will one day stop howling at the walls and come over them all at once. I've counted their numbers, and I don't like the sum." },
       { id = "wy_2", text = "Whatever Dalaran's wizards are building at Ambermill. Mages don't guard a village that closely unless they're making something they'll regret." },
     },
     hopes = {
@@ -417,7 +417,7 @@ P:NPC {
     { id = "g_lab", text = "Don't touch anything green, or anything that glows, or anything at all, really. The last deathguard who did is the stain by the door." },
     { id = "g_xcult", when = { origin = "forsaken_cult_remnant" }, text = "You were with the Cult before you died? Then you've seen what a properly made plague can do, so you'll understand why I'm so particular about my bottles." },
     { id = "g_away", when = { away = 14 }, text = "Back after {away}, and the damp hasn't rotted you yet, I see. It's rotting my reagents, so do try to be useful." },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear someone at the Sepulcher swallowed one of your stories whole. A neat bit of work, and frankly more refined than anything else in this wretched forest." },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "Word from the Sepulcher is that someone swallowed one of your stories whole. A neat bit of work, and frankly more refined than anything else in this wretched forest." },
   },
 
   notice = {
@@ -614,7 +614,7 @@ P:NPC {
     { id = "g_mage", text = "You may address me as Archmage, if you like. The Kirin Tor stopped doing so when I died, which I thought rude of them." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, good, it's you. You're the only one here who listens." },
     { id = "g_away", when = { away = 14 }, text = "For {away} nobody here has listened to a word I've said. Do sit down; I've been saving it all up for someone who still has ears." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone round to your view not long ago. I could have used that talent when I warned Dalaran, because they certainly never listened to me." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Someone was talked round to your view not long ago, they say. I could have used that talent when I warned Dalaran, because they certainly never listened to me." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone here spoke well of you, which in the Sepulcher is practically a public honour. I'm pleased to hear it, and I'm not easily pleased." },
   },
 
@@ -684,7 +684,7 @@ P:NPC {
     },
     xhpriest = {
       big = true,
-      lines = { { id = "xhpriest_default", text = "That the Light would protect the city, which it did not, and that I was too fond of dark predictions, which I was not. They prayed very beautifully while Kel'Thuzad's cult grew fat in the farmlands around them. I hope your faith listens better than theirs did, priest, because faith that doesn't listen is only noise." } },
+      lines = { { id = "xhpriest_default", text = "They told me the Light would protect the city, which it did not, and that I was too fond of dark predictions, which I was not. They prayed very beautifully while Kel'Thuzad's cult grew fat in the farmlands around them. I hope your faith listens better than theirs did, priest, because faith that doesn't listen is only noise." } },
       choices = {
         { text = "They failed, Dalar, not faith itself.", next = "BACK", reply = "Faith itself, no, I'll grant you that. The people holding it, though, were quite as bad as I said.", fx = { align = { light = 1 } } },
         { text = "Faith is noise. You were right to scorn it.", next = "BACK", reply = "You flatter me, but I'll accept it. Being right was never much consolation.", fx = { affinity = 1, align = { light = -1 } } },
@@ -947,7 +947,7 @@ P:NPC {
       big = true,
       lines = { { id = "wa3_default", text = "Then I have learned something true about the watcher, which is often worth more than the report. Some I correct, and some I go on using, because a liar whose lies I can read is a better instrument than an honest fool. You may think that cold." } },
       choices = {
-        { text = "It's sound. Use every tool the Dark Lady has.", next = "BACK", reply = "I am glad you see it. Sentiment is a luxury the Forsaken put down with our coffin lids.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "It's sound. Use every tool the Dark Lady has.", next = "BACK", reply = "Precisely. Sentiment is a luxury the Forsaken put down with our coffin lids.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "A servant who lies to you deserves better than use.", next = "BACK", reply = "Better, or worse? You have a tidy conscience, and I shall make a note of it, without malice.", fx = { align = { honor = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -961,7 +961,7 @@ P:NPC {
     },
     ambermill2 = {
       lines = {
-        { id = "am2_default", text = "That they draw on the old ley lines that run under Silverpine, and that the wards are fed from within the town hall. Dalar Dawnweaver reads their runes for me, and he was one of them once, so he tells me what they mean and I decide what they are for." },
+        { id = "am2_default", text = "They draw on the old ley lines that run under Silverpine, and the wards are fed from within the town hall. Dalar Dawnweaver reads their runes for me, and he was one of them once, so he tells me what they mean and I decide what they are for." },
         { id = "am2_done", when = { questDone = TODO_QUEST("The Weaver") }, text = "A good deal more than I knew before you went there. With their Weaver dead the wards have thinned, and Dalar Dawnweaver believes they meant to draw the ley lines under Silverpine into some great working of their own, which is a thing the Dark Lady will want to hear." },
       },
       choices = {
@@ -999,7 +999,7 @@ P:NPC {
     },
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "That there are a handful of you, and that the Scarlet Crusade would pay very well to learn your names, because a dead paladin is an insult to everything they stand for. I keep those names to myself, {class}, but I do keep them, and you'd be wise to remember that." } },
+      lines = { { id = "xfpala_default", text = "I know there are a handful of you, and that the Scarlet Crusade would pay very well to learn your names, because a dead paladin is an insult to everything they stand for. I keep those names to myself, {class}, but I do keep them, and you'd be wise to remember that." } },
       choices = {
         { text = "Keep them, then. I trust the Dark Lady's servants.", next = "BACK", reply = "Good. Your trust is well placed, and I'll see that it stays that way.", fx = { align = { order = 1 } } },
         { text = "My name is my own. I'll guard it myself.", next = "BACK", reply = "Guard it well, then. The Scarlets are patient, and so am I.", fx = { align = { order = -1 } } },
@@ -1118,7 +1118,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xmage_default", text = "They could, and I'd like to know how far you can see, since my watchers tell me the Dalaran mages at Ambermill are scrying in our direction. A mage who can feel the edge of a scrying spell would be worth a dozen spies at a window." },
-        { id = "xmage_scourge", when = { race = "Scourge" }, text = "I know a few who studied in Dalaran and now study for us, and not one has stopped flinching when the Violet Citadel is mentioned. You'll learn I don't judge loyalty by where it began." },
+        { id = "xmage_scourge", when = { race = "Scourge" }, text = "A few who studied in Dalaran now study for us, and not one has stopped flinching when the Violet Citadel is mentioned. You'll learn I don't judge loyalty by where it began." },
       },
       choices = {
         { text = "I'll serve the Dark Lady's watchers gladly.", next = "BACK", reply = "Gladly is the right word. They'll find a use for your eyes.", fx = { affinity = 1, align = { order = 1 } } },
@@ -1352,7 +1352,7 @@ P:NPC {
     xhhunt = {
       big = true,
       lines = {
-        { id = "xhhunt_default", text = "Of course it can, since there's a slab in the east crypt going spare, and the spiders will learn to keep their distance. Just don't let it howl back at the worgen, because then they howl louder and nobody gets any rest." },
+        { id = "xhhunt_default", text = "It can indeed, since there's a slab in the east crypt going spare, and the spiders will learn to keep their distance. Just don't let it howl back at the worgen, because then they howl louder and nobody gets any rest." },
         { id = "xhhunt_pet", when = { pet = { type = "Beast" } }, text = "{pet} can have the east crypt, and the spiders will learn to keep their distance. Don't let it answer the worgen, though, because then they howl louder and nobody gets any rest." },
       },
       choices = {
@@ -1408,6 +1408,6 @@ P:NPC {
     forsaken = { { id = "tp_forsaken", text = "The Forsaken don't sleep, but they like a slab of their own to lie on, all the same. I keep them clean, and I keep the spiders out, mostly." } },
     shadowfang = { { id = "tp_shadowfang", text = "I can tell the worgen apart by their howls now, and the ones from Shadowfang Keep are the worst. They sound like they're laughing." } },
     scourge = { { id = "tp_scourge", text = "The Scourge comes knocking at the crypt door sometimes, and we answer with the Deathguard. My guests sleep through it, or they would, if they slept." } },
-    _none = { { id = "tp_none", text = "I keep the fire. Ask the High Executor for the rest." } },
+    _none = { { id = "tp_none", text = "The fire's mine to tend. Ask the High Executor for the rest." } },
   },
 }

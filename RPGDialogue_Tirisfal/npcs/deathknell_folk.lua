@@ -159,7 +159,7 @@ P:NPC {
 
     xwarlock = {
       lines = {
-        { id = "xw_default", text = "Of course he won't, because you've been asking. Tell him, flatly, and give him a reason to want what you want, such as the promise of something to set on fire later." },
+        { id = "xw_default", text = "He won't, because you've been asking. Tell him, flatly, and give him a reason to want what you want, such as the promise of something to set on fire later." },
         { id = "xw_scourge", when = { race = "Scourge" }, text = "Of course he won't, because you've been asking, and he can hear the Lich King's old habits in your voice, waiting to be told. You're nobody's servant now, so stop sounding like one, and give him something to burn later." },
       },
       choices = {

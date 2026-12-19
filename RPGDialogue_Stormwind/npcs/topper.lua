@@ -30,7 +30,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "Well, look who's back after {away}! I kept your spot warm on the step, though in fairness it's my spot, and I keep it warm anyway." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Evening, friend, or morning, or whatever it is when the lamps are lit and the canal smells its worst. Come and talk, because talking keeps me warm." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Oh, my. Now, I'm not going to shout for the guards, friend, because a copper is the same colour whoever drops it, and you look like you've got a few." },
-    { id = "g_word_helped", when = { word = "helped" }, text = "I hear from {source} that you did somebody a good turn in this city. That's the sort of news that makes an old beggar hopeful, and hopeful beggars are terrible for business." },
+    { id = "g_word_helped", when = { word = "helped" }, text = "A word from {source} says you did somebody a good turn in this city. That's the sort of news that makes an old beggar hopeful, and hopeful beggars are terrible for business." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Word on the step is you put somebody's back up today. Don't worry, friend, I've been chased out of better places than this, and I always found my way back." },
   },
 

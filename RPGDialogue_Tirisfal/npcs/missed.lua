@@ -28,7 +28,7 @@ P:NPC {
   nodes = {
     x3_sarvis = {
       lines = {
-        { id = "x3_sarvis_1", text = "That the Light they prayed to in life didn't come for them, and that what came instead was the Dark Lady, which is a hard sermon for a parish that sang hymns every Sunday. Sarvis says it gently, though, and he lets them grieve before he asks them to choose." },
+        { id = "x3_sarvis_1", text = "He teaches them that the Light they prayed to in life didn't come for them, and that what came instead was the Dark Lady, which is a hard sermon for a parish that sang hymns every Sunday. Sarvis says it gently, though, and he lets them grieve before he asks them to choose." },
       },
       choices = {
         { text = "Do any of them refuse what he teaches?", next = "x3_sarvis2" },
@@ -1134,7 +1134,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Late, as before. Sit at the back and say nothing, because I've a lesson to teach and little patience left for you." },
     { id = "g_default", text = "You've wandered into a lesson, {class}. Sit quietly at the back, or better still, don't sit at all." },
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "Ah, one of mine. Come in, and let us find out whether death has left you with any talent worth the trouble of teaching." },
-    { id = "g_scroll", when = { questActive = TODO_QUEST("Tainted Scroll") }, text = "You have my scroll, I see, and you had the sense to bring it rather than read it. That is a promising start." },
+    { id = "g_scroll", when = { questActive = TODO_QUEST("Tainted Scroll") }, text = "My scroll, I see, and you had the sense to bring it rather than read it. That is a promising start." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and in one piece. I confess I had a small wager with Kayla on the matter." },
   },
   notice = {

@@ -398,7 +398,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know Dalaran's history, case by case, and a fair bit of gossip that never made it behind glass. What d'ye want to hear?" } },
+    knows = { { id = "tp_knows", text = "Dalaran's history is here, case by case, and a fair bit of gossip that never made it behind glass. What d'ye want to hear?" } },
     background = { { id = "tp_bg", text = "Born under Ironforge, came up here to look after old things, and stayed because nobody else would. That's the whole of it, {g:lad|lass}." } },
     advice = { { id = "tp_ad", text = "Pick things up and learn how they feel. Ye'll know a fake by the weight long before ye know it by the look." } },
     explorers_league = { { id = "tp_league", text = "Grand folk, if a little too fond of holes. They find the old things; I'd like to think I'm the one who keeps 'em from bein' sold." } },
@@ -610,7 +610,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know old words and older grudges, and a little of what happened in between. Choose carefully; I answer at length." } },
+    knows = { { id = "tp_knows", text = "Old words and older grudges are my study, and a little of what happened in between. Choose carefully; I answer at length." } },
     background = { { id = "tp_bg", text = "Highborne, a scholar, and dead. The rest belongs to me, and I have had a long time to grow fond of keeping it." } },
     advice = { { id = "tp_ad", text = "Learn the words before you learn the spells. A spell is only a word that someone finally understood." } },
     highborne = { { id = "tp_hb", text = "We were the finest scholars this world has seen and the worst neighbours, both at once. I would not choose to be anything else, and I would not wish it on anyone." } },

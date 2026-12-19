@@ -128,7 +128,7 @@ P:NPC {
       lines = { { id = "wg_default", text = "I've told them, and they come and look, and the men are gone, and the guards go home. If you were me, would you keep complaining, or keep your head down and your boy safe?" },
       },
       choices = {
-        { text = "Keep complaining. The guards owe you protection.", next = "BACK", reply = "I know it, I do, though it's hard to keep knocking on a door that never opens. I'll go to the Marshal again tomorrow, and I'll keep on going until somebody listens.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Keep complaining. The guards owe you protection.", next = "BACK", reply = "You're right, I know, though it's hard to keep knocking on a door that never opens. I'll go to the Marshal again tomorrow, and I'll keep on going until somebody listens.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Keep your head down. The law won't save you here.", next = "BACK", reply = "My head knows you're right, though my heart hates hearing it. I'll keep the shutters closed and my boy close, and pray the Light keeps watch where the guards won't.", fx = { align = { order = -1 } } },
         { text = "I don't know, Clara.", next = "BACK" },
       },
@@ -172,7 +172,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I keep a farm and a boy and an apple tree, and that's all there is to tell." } },
+    background = { { id = "tp_bg", text = "A farm, a boy and an apple tree, and that's all there is to tell." } },
     advice = { { id = "tp_ad", text = "Don't walk past a hedge without looking at it twice. Not on this road." } },
     defias = { { id = "tp_defias", text = "They're by my well most days, and I've learned to pretend they aren't.", next = "well" } },
     _none = { { id = "tp_none", text = "I wouldn't know, dear. I don't get to the city as often as I'd like." } },

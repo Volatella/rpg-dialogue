@@ -59,7 +59,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Be quick, for de priests in Zul'Gurub are not waiting for us to finish talking." },
         { id = "h_again2", text = "Use plain words, for I have little patience for riddles dat are not mine." },
-        { id = "h_again3", text = "I am listening, and I am counting de hours." },
+        { id = "h_again3", text = "I hear you, and I am counting de hours." },
       },
       choices = {
         { text = "Who is Hakkar the Soulflayer?", next = "hakkar" },
@@ -94,7 +94,7 @@ P:NPC {
       lines = { { id = "pr_default", text = "Yes, every one of dem, and when they fall the power they stole goes back to de loa, and Hakkar grows weaker. Some of my people would rather capture the priests and free them of the god's grip, but I have seen what a man becomes when Hakkar has held him, and dere is nothing left to save." } },
       choices = {
         { text = "Then kill them cleanly. Mercy is wasted on them now.", next = "BACK", reply = "Dat is de warrior's answer, and maybe de right one, but de priests were our brothers once. I will remember dem as dey were, even as I cut dem down.", fx = { align = { light = -1 } } },
-        { text = "If any can be saved, they should be. Try first.", next = "BACK", reply = "You have a gentle heart for dis work, and I will not mock it, for some of my elders say de same. Try if you can, but do not die trying, because Hakkar will not wait.", fx = { align = { light = 1 } } },
+        { text = "If any can be saved, they should be. Try first.", next = "BACK", reply = "A gentle heart for dis work, I see, and I will not mock it, for some of my elders say de same. Try if you can, but do not die trying, because Hakkar will not wait.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -245,7 +245,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and de Servitor of Rastakhan is pleased. De king hears of dose who serve de Zandalar well, and he has heard of you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Exzhal speaks for de king, and de king is not impressed by what he has seen of you so far." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you come before me. Exzhal speaks for de king, and de king is not impressed by what he has seen of you so far." },
     { id = "dp_rep_zt_h", when = { rep = { faction = "Zandalar Tribe", min = "Honored" } }, text = "De Zandalar honour you, mon, and I see why. Come, I teach you a little more today." },
     { id = "g_default", text = "Greetings, {class}. I am Exzhal, Servitor of Rastakhan, and when I speak, de king of de Zandalar has spoken first." },
     { id = "g_back", when = { metBefore = true }, text = "You return. I hope you have brought me something heavier dan your excuses." },

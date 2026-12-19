@@ -133,7 +133,7 @@ P:NPC {
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Look at you, all in shining plate! You'll be glad of a gryphon here, I'd wager, because there's nothing in the Gorge a knight can charge that doesn't either bite back or burst into flames." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" },
           text = "A priest of the Light, and a fellow Alliance face besides! Thorium Point's a long way from the Cathedral, so if you've a blessing to spare, my birds and I won't turn it down." },
-        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "You have quiet hands, rogue. If you're here to read the letters my birds carry, they're sealed, they're dull, and the birds bite." },
+        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "Quiet hands on you, rogue. If you're here to read the letters my birds carry, they're sealed, they're dull, and the birds bite." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage, flying? Most of your lot teleport off to Ironforge or Stormwind in a flash of light, and leave my birds wondering what they did wrong." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID" },
           text = "A night elf druid! The gryphons don't trust the Gorge any more than you would, and they'll fly you out of here gladly, back to where things still grow." },
@@ -189,7 +189,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_ba", text = "I keep gryphons, and Ironforge sent me where they were needed, though I'd trade this ash for a mug of Thunderbrew in a heartbeat. That's the long and the short of it." } },
+    background = { { id = "tp_ba", text = "Gryphons are my lot, and Ironforge sent me where they were needed, though I'd trade this ash for a mug of Thunderbrew in a heartbeat. That's the long and the short of it." } },
     advice = { { id = "tp_ad", text = "Tie a wet cloth over your face if you're walking the Gorge for long. Your lungs will thank you." } },
     magni = {
       { id = "tp_magni", text = "King Magni sent me to keep gryphons among Dark Irons, an' I've done it. I'd like to know what he was thinkin', but I don't ask." },

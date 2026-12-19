@@ -194,7 +194,7 @@ P:NPC {
     },
 
     felstone = {
-      lines = { { id = "fe_default", text = "Keep your voice down. Yes, I was, on a farm out in the west of Lordaeron with my sister Janice, and then the plague came and I wasn't anybody for a while." } },
+      lines = { { id = "fe_default", text = "Not so loud. Yes, I was, on a farm out in the west of Lordaeron with my sister Janice, and then the plague came and I wasn't anybody for a while." } },
       choices = {
         { text = "Your sister still thinks of you.", next = "felstone_sister" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -960,7 +960,7 @@ P:NPC {
   },
 
   topics = {
-    _none = { { id = "tp_none", text = "Never heard of it, and I don't care to, if it's anything Graham's interested in. Those things tend to end with me sweeping." } },
+    _none = { { id = "tp_none", text = "Doesn't ring a bell, and I'd rather it didn't, if it's anything Graham's interested in. Those things tend to end with me sweeping." } },
   },
 }
 
@@ -978,7 +978,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I've a stack of cured hides on the left, set by for someone who knows their worth." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back! I've a stack of cured hides on the left, set by for someone who knows their worth." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in the shop? Hides on the left, tools on the right, and your hands in your pockets, if you please." },
     { id = "g_default", text = "Hides on the left, tools on the right, and don't touch either without asking." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Bring me anything worth tanning?" },
@@ -1181,7 +1181,7 @@ P:NPC {
         { id = "bbll_default", text = "Once, when the first banner was hung in the Royal Quarter, and she looked at it for a very long while without saying a word. I've decided that silence from a banshee is the highest praise there is, because the alternative doesn't bear thinking about." },
       },
       choices = {
-        { text = "Silence from her sounds like praise indeed.", next = "BACK", reply = "I keep telling Arthur Moore so, and he keeps laughing at me.", fx = { affinity = 1 } },
+        { text = "Silence from her sounds like praise indeed.", next = "BACK", reply = "Every day I tell Arthur Moore so, and he keeps laughing at me.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

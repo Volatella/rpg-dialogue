@@ -272,7 +272,7 @@ P:NPC {
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Stormwind hasn't sent me a paladin in years, so I'll not ask who did; I'll just put you to work." },
         { id = "h_druidx", when = { class = "DRUID" },
           text = "A druid, good. This forest was green once, and I'd like to hear from someone who can tell me if it can be again." },
-        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I know what you are, and I've buried too many watchmen to pretend otherwise. You can help Darkshire, but you'll do it on my terms." },
+        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "Don't think I can't see what you are; I've buried too many watchmen to pretend otherwise. You can help Darkshire, but you'll do it on my terms." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You've kept your darkness pointed at the woods and away from my town. That's enough for me to listen to you." },
         { id = "h_default", text = "I'm Commander Ebonlocke of the Night Watch. We're sworn to keep Darkshire's people alive, and some nights that's the whole of the oath, and plenty." },
         { id = "h_watch", tags = { "news" }, when = { questActive = TODO_QUEST("The Night Watch") },
@@ -528,7 +528,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "wn_default", text = "Nine since the thaw, and I can name each one and where they fell, because I'm the one who knocks on the door afterwards. I don't let the council do it; they make speeches." },
-        { id = "wn_after", text = "I keep the roster with the dead names still on it, crossed through but not scratched out. Ello thinks it's morbid, and maybe it is, but I'll not have anyone in this town forget they stood a watch." },
+        { id = "wn_after", text = "The roster still has the dead names on it, crossed through but not scratched out. Ello thinks it's morbid, and maybe it is, but I'll not have anyone in this town forget they stood a watch." },
         { id = "wn_priest", when = { class = "PRIEST" }, text = "If you're staying the night, there are two mothers on the Raven Hill road who'd take a priest at the door better than they took me. I'd count it a kindness." },
       },
       choices = {

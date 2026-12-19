@@ -53,13 +53,13 @@ P:NPC {
         { id = "q4_herbs2_he", when = { profession = "Herbalism" }, text = "Then ye'll ken silverleaf grows thin in the cold, an' a good bundle fetches more in Ironforge than anywhere warmer. Bring Mistress Tally a clean sack, roots trimmed, an' she'll look at ye like ye're the best thing since the boilin' flask." },
       },
       choices = {
-        { text = "Good to know where the coin is.", next = "BACK", reply = "Aye, an' tell her I sent ye, so she thinks I'm useful." },
+        { text = "Good to know where the coin is.", next = "BACK", reply = "Just tell her I sent ye, so she thinks I'm useful." },
         { text = "Your brother's weeds sound like trouble.", next = "BACK", reply = "Trouble, aye, but now an' then there's a fadeleaf in among the dandelions." },
       },
     },
     q4_drinks = {
       lines = {
-        { id = "q4_drinks_l", text = "Aye, an' that's my real value tae the shop, if I'm honest. The gnomes make fizzy concoctions that taste like a lightnin' storm, an' when a dwarf comes in askin' for somethin' proper, Mistress Tally sends him tae me." },
+        { id = "q4_drinks_l", text = "That's my real value tae the shop, if I'm honest. The gnomes make fizzy concoctions that taste like a lightnin' storm, an' when a dwarf comes in askin' for somethin' proper, Mistress Tally sends him tae me." },
       },
       choices = {
         { text = "So you're the shop's barman.", next = "q4_drinks2" },
@@ -98,7 +98,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "This has tae steep a while yet, so ask." },
-        { id = "h_again2", text = "Mind the flask, I've both hands on it. Go on, though, I can listen an' pour." },
+        { id = "h_again2", text = "Careful o' the flask, I've both hands on it. Go on, though, I can listen an' pour." },
         { id = "h_again_x0", when = { profession = "Alchemy" }, text = "Good timin'. Come an' smell this, an' tell me if it's ready." },
       },
       choices = {
@@ -180,7 +180,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a citizen I dinnae have tae watch! Walk wi' me a step, then, for it makes a change from the pickpockets." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I know that walk, an' I know yer name now as well. One step out o' line an' ye'll be explainin' yerself tae the guard." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yer walk gives ye away, an' I've yer name now as well. One step out o' line an' ye'll be explainin' yerself tae the guard." },
     { id = "g_default", text = "Keep movin', citizen, an' keep a hand on yer coin. I've a round tae walk, so make it quick." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "I know that walk. Whatever ye're thinkin' o' doin', do it in some other city, an' we'll get on fine." },
     { id = "g_back", when = { metBefore = true }, text = "Back on my beat, eh? Yer purse is still on yer belt, so my day's goin' well enough." },
@@ -243,7 +243,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you do?", next = "w2_hard_do" },
-        { text = "The law is the law.", next = "BACK", reply = "Aye, an' I keep it, every time. But I dinnae have tae like it.", fx = { align = { order = 1 } } },
+        { text = "The law is the law.", next = "BACK", reply = "That it is, an' I keep it, every time. But I dinnae have tae like it.", fx = { align = { order = 1 } } },
         { text = "Let the hungry ones go.", next = "BACK", reply = "An' then the next hungry one, an' the next? Nae, friend. But I'll see they're fed after.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -391,7 +391,7 @@ P:NPC {
         { text = "What's the worst you've ever caught?", next = "worst" },
         { text = "What does the King think of your past?", next = "king" },
         { text = "Teach me how you spot the darker shadow.", next = "BACK", when = { class = "ROGUE" }, reply = "It's no' a thing ye teach, it's a thing ye learn by bein' caught. Get caught a few times, an' ye'll see it too." },
-        { text = "Night elves walk quieter still.", next = "BACK", when = { race = "NightElf" }, reply = "Aye, an' I've chased one or two through the Mystic Ward. They're quiet, but they're tall, an' tall shows." },
+        { text = "Night elves walk quieter still.", next = "BACK", when = { race = "NightElf" }, reply = "They do, an' I've chased one or two through the Mystic Ward. They're quiet, but they're tall, an' tall shows." },
         { text = "Which part of the city sees the most thieving?", next = "d0_where" },
         { text = "You never stand with your back to a door.", next = "d0_back" },
         { text = "Do you ever miss the other side of the work?", next = "w2_miss" },
@@ -439,7 +439,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     walk = {
-      lines = { { id = "w_default", text = "Aye, an' I'll no' say where I learned it. King Magni's law has room for a dwarf who changes his trade, an' there's nae better catcher than one who knows where he'd have hidden himself." } },
+      lines = { { id = "w_default", text = "I'll no' say where I learned it. King Magni's law has room for a dwarf who changes his trade, an' there's nae better catcher than one who knows where he'd have hidden himself." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     worst = {
@@ -538,7 +538,7 @@ P:NPC {
         { id = "q4_steal2_l", text = "The thief walked it out the front gate past the guards, wearin' a stable-hand's apron an' whistlin', which ye'll notice is my trick. I caught him halfway tae Kharanos, for the ram wouldnae go a step further without a carrot, an' he'd brought none." },
       },
       choices = {
-        { text = "The ram caught him, really.", next = "BACK", reply = "Aye, an' I've told the ram so. It's had a carrot every week since." },
+        { text = "The ram caught him, really.", next = "BACK", reply = "So it did, an' I've told the ram so. It's had a carrot every week since." },
         { text = "So whistling isn't always innocent.", next = "BACK", reply = "Never, friend. Never trust a whistlin' dwarf. Except me." },
       },
     },
@@ -1022,7 +1022,7 @@ P:NPC {
       },
     },
     d0_herd = {
-      lines = { { id = "d0he_default", text = "Aye, an' they'll be a herder's hands till I die, for ye cannae shear rams for fifteen years an' come out soft. They're good for heavy canvas, though, an' Poranna says I can pull a needle through leather wi'out a thimble." } },
+      lines = { { id = "d0he_default", text = "They'll be a herder's hands till I die, for ye cannae shear rams for fifteen years an' come out soft. They're good for heavy canvas, though, an' Poranna says I can pull a needle through leather wi'out a thimble." } },
       choices = {
         { text = "Do you miss the herds?", next = "d0_herd_miss" },
         { text = "My kin keep rams too, out past Kharanos.", next = "BACK", when = { race = "Dwarf" }, reply = "Then ye ken the smell o' a wet fleece an' why I left it. Give the rams a scratch from me." },

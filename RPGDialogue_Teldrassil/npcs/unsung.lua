@@ -1347,7 +1347,7 @@ P:NPC {
       },
       choices = {
         { text = "Good. I'll keep my eyes open for you.", next = "BACK", reply = "I will be grateful for any word, rogue. The boats are honest, mostly.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Closely isn't the same as closely enough.", next = "BACK", reply = "I know, but I do my best. Tell me if you see anything.", fx = { align = { honor = -1 } } },
+        { text = "Closely isn't the same as closely enough.", next = "BACK", reply = "Yes, but I do my best. Tell me if you see anything.", fx = { align = { honor = -1 } } },
         { text = "What's the village like?", next = "village" },
       },
     },
@@ -1554,7 +1554,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "That the fight comes when it comes and not before, however hard you stare at the water. Warriors who learn to wait here tend to wait better on the field, and they don't go charging at shadows." } },
+      lines = { { id = "xwarcl_default", text = "Fishing teaches you that the fight comes when it comes and not before, however hard you stare at the water. Warriors who learn to wait here tend to wait better on the field, and they don't go charging at shadows." } },
       choices = {
         { text = "I'll learn to wait. Patience wins fights.", next = "BACK", reply = "Then sit with me a while and practise. The fish are good teachers.", fx = { align = { order = 1 } } },
         { text = "I'd rather make the fight come to me.", next = "BACK", reply = "A very short fishing career, warrior. The fish do not come when called.", fx = { align = { order = -1 } } },

@@ -738,7 +738,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Come in, then; you've been in and out of here a dozen times and nobody's died, which makes you my favourite visitor." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh dear, back again? Quickly and quietly, please, for I've a Stockade to keep and I don't need you making my letters worse." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "No. No, not in my Stockade. The last warlock in these cells called up something that killed one of my guards, and I'm still writing the reports." },
-    { id = "g_prejlock2", when = { prejudiced = true }, text = "I know what you are, and I want you out of here before something follows you in. Say it quickly, please." },
+    { id = "g_prejlock2", when = { prejudiced = true }, text = "I can see what you are, and I want you out of here before something follows you in. Say it quickly, please." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've been in and out of here a dozen times, and nobody's died. I'll take that, though I'd still like you nearer the door." },
     { id = "g_quiet", text = "Yes? Quickly, and quietly, please, because everything about this place should be quiet, especially lately." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you, good. No, I mean it: you're the only one who's ever made things better down there." },

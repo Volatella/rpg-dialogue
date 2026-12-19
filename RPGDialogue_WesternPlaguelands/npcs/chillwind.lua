@@ -31,7 +31,7 @@ P:NPC {
     { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "I counted you out of that gate {away} ago, and I'm glad to count you back in. Get some food, then report." },
     { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "After {away} out there, you've come back a good deal tougher than you left. Chillwind can use every bit of that, soldier." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've come a long way since we last spoke, soldier, and it shows. I've harder work for you now, if you'll have it." },
-    { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear you put the fear into someone in camp. Save it for the Scourge, soldier, because everyone in Chillwind is on your side." },
+    { id = "g_word_scared", when = { word = "intimidated" }, text = "Word around camp is you put the fear into someone. Save it for the Scourge, soldier, because everyone in Chillwind is on your side." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The whole camp's talking about what you did for us. That's the sort of talk I like to hear around my fires." },
   },
 
@@ -143,7 +143,7 @@ P:NPC {
           reply = "The Alliance spirit, soldier, the one that won the Second War. Report to MacDonnell and she'll find you a cauldron.",
           fx = { align = { honor = 1 }, opinion = { lordaeron = "debt" } } },
         { text = "Lordaeron's lost. Hold the south and let the north burn.", next = "BACK",
-          reply = "I hear that from the High Command more than I'd like. Maybe it's sense, but I'll not be the one to tell those dead farmers they're on their own.",
+          reply = "The High Command tells me that more than I'd like. Maybe it's sense, but I'll not be the one to tell those dead farmers they're on their own.",
           fx = { align = { honor = -1 }, opinion = { lordaeron = "lost" } } },
         { text = "Do the dead remember who they were?", next = "hu_val_3" },
       },
@@ -477,7 +477,7 @@ P:NPC {
       { id = "wo_3", text = "Watch the Scarlet scouts from Hearthglen, who don't want our help and shoot at my people to prove it. Give them a wide berth if you can." },
     },
     worries = {
-      { id = "wy_1", text = "That the Scourge will come down from Andorhal in force before I've the soldiers to meet it. I asked for a regiment and got mercenaries, and I've stopped expecting better." },
+      { id = "wy_1", text = "I fear the Scourge will come down from Andorhal in force before I've the soldiers to meet it. I asked for a regiment and got mercenaries, and I've stopped expecting better." },
       { id = "wy_2", text = "That I'll write one letter too many and stop feeling it. A commander who stops feeling the letters has stopped being any use." },
     },
     hopes = {
@@ -559,7 +559,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "You're back! Tell me a cauldron coughed and choked out there, and you'll have made my whole day." },
     { id = "g_away", when = { away = 14 }, text = "The Light be thanked, you're back after {away} away! I kept you in my prayers the whole time, and I meant every one." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Someone in camp is hurt and angry after speaking with you. The Light asks us to mend what we break, so perhaps you'll find them before you go." },
-    { id = "g_word_pleased", when = { word = "pleased" }, text = "I hear you lifted someone's heart in camp today. Out here that's worth as much as a broken cauldron, though do break those too." },
+    { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone in camp says you lifted their heart today. Out here that's worth as much as a broken cauldron, though do break those too." },
   },
 
   notice = {
@@ -910,7 +910,7 @@ P:NPC {
     { id = "g_busy", text = "Mind the cauldron, and mind the bottles, and actually, if you'd just stand right there and not move, I'd be ever so grateful." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, you're back! You're a terrible influence, you know. Every time you visit I end up doing something brave by proxy." },
     { id = "g_away", when = { away = 14 }, text = "Oh, you're back! It's been {away}, and I've done nothing brave at all in the meantime, which I'm rather ashamed of." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone round to your way of thinking. Please don't do it to me, because I'm very easily talked round, and I'd end up in Andorhal." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Oh, you talked someone round to your way of thinking? Please don't do it to me, because I'm very easily talked round, and I'd end up in Andorhal." },
   },
 
   notice = {
@@ -980,7 +980,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "That the Barovs gave Caer Darrow to the Cult of the Damned, and that the cult teaches necromancy there the way Dalaran once taught arithmetic. They raise the dead as homework, and some of the dead they practise on were knights of your order." } },
+      lines = { { id = "xapala_default", text = "I've read that the Barovs gave Caer Darrow to the Cult of the Damned, and that the cult teaches necromancy there the way Dalaran once taught arithmetic. They raise the dead as homework, and some of the dead they practise on were knights of your order." } },
       choices = {
         { text = "Then the place must be cleansed, whatever it costs.", next = "BACK", reply = "It must, and I'd like to be very far away when it happens. Do go carefully.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Knowing their methods matters more than cleansing their halls.", next = "BACK", reply = "Their methods matter, yes, but so does sleeping at night. I'd cleanse it first and study the ashes.", fx = { align = { light = -1 } } },
@@ -1314,7 +1314,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Well? You're still here, so you must want something else." },
-        { id = "h_again2", text = "Keep your voice down, the soldiers listen." },
+        { id = "h_again2", text = "Not so loud; the soldiers listen." },
       },
       choices = {
         { text = "What happened at Caer Darrow?", next = "darrow" },
@@ -1461,7 +1461,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "I know my family's business better than anyone living, which isn't a large field these days. Ask me about any of this, quietly." },
+      { id = "tp_knows", text = "Nobody living knows my family's business better than I do, which isn't a large field these days. Ask me about any of this, quietly." },
       { id = "tp_knows_cold", when = { disposition = { max = 34 } }, text = "I'll tell you only what anyone in this mud camp could, and keep your hands where I can see them while I do." },
     },
     background = { { id = "tp_ba", text = "The Barovs of Caer Darrow are down to one living member, and you're talking to him. Whatever else you've heard was put about by my brother.", next = "darrow" } },
@@ -1806,7 +1806,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "That they'd stood longer than any kingdom and would outlast this one, which turned out truer than he'd have liked. The Scarlet Crusade is cutting them now, and if those trees have spirits, I'd hate to know what they think of us." } },
+      lines = { { id = "xdsham_default", text = "He used to say they'd stood longer than any kingdom and would outlast this one, which turned out truer than he'd have liked. The Scarlet Crusade is cutting them now, and if those trees have spirits, I'd hate to know what they think of us." } },
       choices = {
         { text = "The mill's yours, but the forest deserves respect, Nathaniel.", next = "BACK", reply = "My father would agree. He always said the trees were older than the deed.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Trees are timber. Take back the mill and cut freely.", next = "BACK", reply = "Freely, perhaps, but not foolishly. My father planted two for every one he cut.", fx = { align = { light = -1 } } },

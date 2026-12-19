@@ -55,7 +55,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Aye, an' a good one, though he'd say so himself before anyone else could. His last letter said the Dark Irons press them hard by the Span an' they need every shield they can get, so if ye go north, they'd be glad o' yours." } },
+      lines = { { id = "xwarcl_default", text = "A good one, too, though he'd say so himself before anyone else could. His last letter said the Dark Irons press them hard by the Span an' they need every shield they can get, so if ye go north, they'd be glad o' yours." } },
       choices = {
         { text = "I'll go north and stand beside him.", next = "BACK", reply = "Would ye? Then tell him his wife says tae keep his head down an' his beard dry, an' tae write more than four words at a time.", fx = { align = { honor = 1 } } },
         { text = "I'll go where the pay's better than the Wetlands.", next = "BACK", reply = "Well, that's yer business, I suppose, but if ye ever pass the Span on yer way tae better pay, look for a broad dwarf laughin' too loud.", fx = { align = { honor = -1 } } },
@@ -320,7 +320,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I'd train anyone who can stand straight an' take orders, which most shamans I've met cannae. They want tae stop in the middle o' a charge an' ask the wind its opinion. If ye can keep in line an' save yer chattin' wi' the elements for after the fight, I'll make somethin' o' ye." } },
       choices = {
-        { text = "A warrior keeps the rules of the yard, even when no one's watching.", next = "BACK", reply = "Aye, an' the ones who don't are the first tae die when the real fightin' starts.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A warrior keeps the rules of the yard, even when no one's watching.", next = "BACK", reply = "True enough, an' the ones who don't are the first tae die when the real fightin' starts.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "The yard's for winning. A kick to the knee is still a win.", next = "BACK", reply = "It's a win in the yard, aye, an' a habit that'll get yer whole line killed on the field.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll keep the line, Kelstrum. Orders first.", next = "BACK", reply = "Good answer, an' ye'll last longer in my yard than most, which isnae sayin' much, but it's a start.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The wind's opinion has saved more lives than your orders.", next = "BACK", reply = "Has it now? Then ye'd best ask it tae fight for ye in my yard, for I'll be askin' ye tae do a hundred swings either way.", fx = { align = { order = -1 } } },
@@ -565,7 +565,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I hear a fair bit from the soldiers comin' back through the Ward. Here's what's worth knowin'." } },
+    knows = { { id = "tp_knows", text = "Soldiers tell me a fair bit, comin' back through the Ward. Here's what's worth knowin'." } },
     background = { { id = "tp_bg", text = "I train warriors in the Hall o' Arms, an' that's my whole story, though it's got a great deal o' shoutin' in it." } },
     advice = { { id = "tp_ad", text = "Get up, whatever knocks ye down, an' get up before it comes back for a second look." } },
     second_war = { { id = "tp_second_war", text = "The Second War taught me that soldiers who train hard come home, an' soldiers who dinnae, don't. That's the whole o' my regimen." } },

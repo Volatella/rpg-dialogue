@@ -123,7 +123,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Have an apple, shaman, polished, of course, from orchards that were old friends of mine before the orcs came." },
       },
       again = {
-        { id = "h_again", text = "Mind the basket; it's my last good one." },
+        { id = "h_again", text = "Careful with the basket; it's my last good one." },
         { id = "h_again2", text = "The apples need polishing either way, friend." },
       },
       choices = {
@@ -283,7 +283,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Can't blame them, I suppose, since a horse with no shoes hurts nobody and a guard with no sword hurts everybody. But Verner shoes the patrol horses too, and they forget that when they're carting his bars off." } },
       choices = {
-        { text = "The Guard's need comes first. That's how a town survives.", next = "BACK", reply = "I know it. I'd just like the Guard to say thank you once.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The Guard's need comes first. That's how a town survives.", next = "BACK", reply = "That's so. I'd just like the Guard to say thank you once.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The Guard takes too much. Verner deserves his iron.", next = "BACK", reply = "Verner's been short all season, and the Guard knows it. Say it louder than I can.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Karen.", next = "BACK" },
       },
@@ -565,7 +565,7 @@ P:NPC {
     third = "{name} met Vernon Hale, who sells fishing supplies on the Lakeshire docks.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you, friend. The perch have been biting near the bridge, if you've an hour and some patience." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, friend, you're back. The perch have been biting near the bridge, if you've an hour and some patience." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hooks are on the left and bait's in the bucket. Buy what you need, and fish somewhere far from me." },
     { id = "g_default", text = "Hooks, line, bait and patience. I only sell the first three." },
     { id = "g_back", when = { metBefore = true }, text = "Lost your line to the lake again? It happens to the best of us." },
@@ -864,7 +864,7 @@ P:NPC {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest at my block. You'll not want to watch the cleaver, I'd guess, but you're welcome to a bit of sausage." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Holy work in heavy armour needs meat that lasts all day, and I've just the shank for it." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Before you start, druid: not one of the beasts on this block was killed cruelly, I'll have you know, so you can save the look." },
-        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "I know a rogue's eyes. The knives on this block are mine, friend, and I count them every night." },
+        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "Those are a rogue's eyes. The knives on this block are mine, friend, and I count them every night." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Mage, you couldn't keep my meat cold, could you? The ice house was the first thing the gnolls broke into." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Don't ask me for anything strange, mind. I sell boar, bear and condor, and that's all, whatever you've heard." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Sit down, shaman; I'll tell you about the hills' wildlife while I cut. The cleaver does the punctuating." },
@@ -921,7 +921,7 @@ P:NPC {
     gurubashi_arena = { { id = "tp_gurubashi_arena", text = "A hunter back from Stranglethorn told me the goblins at the Gurubashi Arena hang a chest of gold over a pit and let people kill each other for it. I said that's just a butcher's shop with fewer rules." } },
     background = { { id = "tp_bg", text = "Lakeshire born, and I've cut meat at this inn longer than Brianna's kept it." } },
     advice = { { id = "tp_ad", text = "Cook it through, friend. Whatever it was, cook it through." } },
-    _none = { { id = "tp_none", text = "Never heard of it, and unless you can roast it, I doubt I ever will." } },
+    _none = { { id = "tp_none", text = "Not something I know, and unless you can roast it, I doubt I ever will." } },
   },
 }
 
@@ -965,7 +965,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "The ones posted out by Alther's Mill and the ridge past it, and that's not like them, because they always come for supper. I'd go myself, but Chef Breanna would skin me, so I'm asking anyone with a sword." } },
       choices = {
         { text = "I'll check on them, and bring you word.", next = "BACK", reply = "Bless you for it, and come back quick, if you can. They always come for supper.", fx = { align = { honor = 1 } } },
-        { text = "Soldiers go missing in war. I'll not chase them.", next = "BACK", reply = "I know, but these are mine. I'll keep asking.", fx = { align = { honor = -1 } } },
+        { text = "Soldiers go missing in war. I'll not chase them.", next = "BACK", reply = "Maybe so, but these are mine. I'll keep asking.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Gretchen?", next = "BACK" },
       },
     },

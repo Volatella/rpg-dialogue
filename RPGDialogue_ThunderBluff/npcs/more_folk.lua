@@ -20,9 +20,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and I've found a little more red since. Sit among the shavings, friend, and see what I've carved." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Mind the drying poles, and mind your tongue as well; I've had enough careless visitors for one season." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here you are again. Mind the drying poles, and mind your tongue as well; I've had enough careless visitors for one season." },
     { id = "g_hi", text = "Come in, and mind the drying poles. The paint on that one is still wet, and it is the last of my red." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Sit, if you can find a place among the shavings." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. Sit, if you can find a place among the shavings." },
     { id = "g_pig", when = { questActive = TODO_QUEST("Pigments for Paints") }, text = "Have you found the pigments? The totems stand pale and waiting, and so do I." },
     { id = "g_pigdone", when = { questDone = TODO_QUEST("Pigments for Paints") }, text = "Look at the colour in them now. A totem without paint is only wood, and you helped make these something more." },
   },
@@ -150,7 +150,7 @@ P:NPC {
       big = true,
       lines = { { id = "pb_default", text = "The goblins sell paint in little jars, bright as a fire and twice as foul. It flakes in a season and smells of the Barrens oil pits, and I will not put it on anything an ancestor must look upon." } },
       choices = {
-        { text = "Then the work deserves pigments gathered by hand.", next = "BACK", reply = "I am glad you see it. A slow thing done well lasts longer than a quick thing done cheaply.", fx = { align = { order = 1 } } },
+        { text = "Then the work deserves pigments gathered by hand.", next = "BACK", reply = "Then you understand. A slow thing done well lasts longer than a quick thing done cheaply.", fx = { align = { order = 1 } } },
         { text = "Goblin paint is still paint. Use what works.", next = "BACK", reply = "I have seen goblin paint run in the first rain, friend. I will keep my own ways a while yet.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -708,7 +708,7 @@ P:NPC {
   topics = {
     advice = { { id = "tp_ad", text = "Skin while the beast is still warm, and keep your blade shallow. The hide wants to come away, if you let it." } },
     background = { { id = "tp_bg", text = "I skin, and I teach skinning. Everything else is talk." } },
-    _none = { { id = "tp_none", text = "I know hides and knives. That isn't either." } },
+    _none = { { id = "tp_none", text = "Hides and knives I know. That isn't either." } },
   },
 }
 
@@ -1385,7 +1385,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "The bluff speaks of you, and not all of it well. Your coin is still accepted." },
     { id = "g_rep1", when = { rep = { faction = "Thunder Bluff", min = "Friendly" } }, text = "The bluff speaks well of you, so your coin is welcome here, and so are you." },
     { id = "g_hi", text = "Be welcome to the bank of Thunder Bluff. What you leave with us will be here when you return, however long the road." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned, and so has everything you left. I checked it myself this morning." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome home, and everything you left is still here. I checked it myself this morning." },
     { id = "g_away", when = { away = 14 }, text = "{away} since you last stood at this counter. Nothing of yours has moved by so much as a finger's width." },
   },
   notice = {
@@ -1577,7 +1577,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Well met, friend. You walk with honor, and that's well." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Well met. Do you walk alone, or do you walk with trouble?" },
     { id = "g_hi", text = "Well met. Do you walk alone, or do you walk with others? It is my business to ask." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Tell me, have you found companions worth a charter yet?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the road, I see. Tell me, have you found companions worth a charter yet?" },
     { id = "g_guild", when = { guild = true }, text = "You wear a guild's name, and I am glad to see it. May your fellowship stand as long as these bluffs." },
     { id = "g_away", when = { away = 14 }, text = "{away} on the road. I hope you did not walk all of it alone." },
   },
@@ -2540,7 +2540,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome to the bank of Thunder Bluff, friend! Your goods are safe and sound with me." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome to the bank of Thunder Bluff. Your goods are safe. Kindly don't linger." },
     { id = "g_hi", text = "Welcome to the bank of Thunder Bluff. Whatever you set down here will be waiting when you come back for it." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned, and I have your tally by heart already. What shall I fetch for you?" },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. I have your tally by heart already. What shall I fetch for you?" },
     { id = "g_away", when = { away = 14 }, text = "{away} have passed since you leaned on this counter, and nothing of yours has moved by so much as a finger's width." },
   },
   notice = {
@@ -2733,7 +2733,7 @@ P:NPC {
       },
     },
     w5_finest2 = {
-      lines = { { id = "w5_finest2_l", text = "Of course he does. He will tell you that his ink made them a guild. But I watched them put on my tabards and stand in a row on the bridge, and it was the cloth that made them one, not the book. Ask any of them which they remember." } },
+      lines = { { id = "w5_finest2_l", text = "Naturally he does. He will tell you that his ink made them a guild. But I watched them put on my tabards and stand in a row on the bridge, and it was the cloth that made them one, not the book. Ask any of them which they remember." } },
       choices = {
         { text = "Perhaps it took both, the ink and the cloth.", next = "BACK", reply = "Perhaps. Do not tell Krumn I let you say it." },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -2824,7 +2824,7 @@ P:NPC {
     horde = { { id = "tp_horde", text = "The Horde has one banner over all of us, and I am glad of it. The small ones underneath are how we tell our friends apart in the dust." } },
     cairne = { { id = "tp_cairne", text = "The High Chieftain wears no tabard and needs none, since every tauren knows him by his shadow. The rest of us must manage with cloth." } },
     advice = { { id = "tp_advice", text = "Keep your tabard for the days that matter, and it will still be bright when your guild has a name worth showing." } },
-    _none = { { id = "tp_none", text = "I know cloth and colours, friend, and little else worth your time. Ask Krumn, who believes he knows everything." } },
+    _none = { { id = "tp_none", text = "Cloth and colours are what I know, friend, and little else worth your time. Ask Krumn, who believes he knows everything." } },
   },
 }
 
@@ -2906,7 +2906,7 @@ P:NPC {
       },
     },
     buyers = {
-      lines = { { id = "buyers_d", text = "Of course, friend, for the buyer tells you more than the lot ever will. A trapper from Feralas pays for silk and a hunter from the Barrens pays for arrows, and when the orcs start buying linen in bundles, I know there is fighting somewhere and the healers are short." } },
+      lines = { { id = "buyers_d", text = "Always, friend, for the buyer tells you more than the lot ever will. A trapper from Feralas pays for silk and a hunter from the Barrens pays for arrows, and when the orcs start buying linen in bundles, I know there is fighting somewhere and the healers are short." } },
       choices = {
         { text = "You read the war in the bidding.", next = "buyers_war" },
         { text = "That's a sharp eye for a quiet tauren.", next = "BACK", reply = "Quiet is how I keep it sharp. Stampi's eye is just as good, but he is too busy talking to use it." },
@@ -3199,7 +3199,7 @@ P:NPC {
       },
     },
     hard_stories = {
-      lines = { { id = "hard_stories_d", text = "That the forests of the north are sick, and that the night elves blame the orcs and the orcs blame the demons. I do not know who is right, only that the seeds come smaller and fewer, and that the trees are speaking of it to anyone who listens." } },
+      lines = { { id = "hard_stories_d", text = "They say the forests of the north are sick, and that the night elves blame the orcs and the orcs blame the demons. I do not know who is right, only that the seeds come smaller and fewer, and that the trees are speaking of it to anyone who listens." } },
       choices = {
         { text = "Then someone should listen.", next = "BACK", reply = "The Arch Druid does, on Elder Rise. I pray he is listening now." },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -3746,9 +3746,9 @@ P:NPC {
     third = "{name} met Thrag Stonehoof, a smith at Karn's Smithy in Thunder Bluff.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Mind the sparks, friend! Come to learn the forge? I've been hoping you would!" },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Watch out for sparks, friend! Come to learn the forge? I've been hoping you would!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the sparks. Come to learn the forge? Then pay attention, for once." },
-    { id = "g_hi", text = "Mind the sparks, friend! Have you come to learn the hammer, or only to watch a Stonehoof swing one?" },
+    { id = "g_hi", text = "Stand back from the sparks, friend! Have you come to learn the hammer, or only to watch a Stonehoof swing one?" },
     { id = "g_back", when = { metBefore = true }, text = "There you are again. Show me your hands, and I will know whether you have been practising." },
   },
   notice = {
@@ -4816,7 +4816,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I have woven since I was small enough to sit inside my teacher's baskets. I came up to the bluff with the first families and have not wanted to leave." } },
     advice = { { id = "tp_ad", text = "Carry the weight in two small baskets and not in one great one. Your back will tell you why by evening." } },
     cairne = { { id = "tp_cairne", text = "When the High Chieftain's lodge was raised, they carried the earth for its floor in my baskets. I think of that when the smiths are boasting." } },
-    _none = { { id = "tp_none", text = "I am afraid I know reeds and little beyond them. Kuruk at the general goods hears more than I do." } },
+    _none = { { id = "tp_none", text = "Reeds I know, and little beyond them. Kuruk at the general goods hears more than I do." } },
   },
 }
 
@@ -4907,7 +4907,7 @@ P:NPC {
     hut = {
       lines = { { id = "hut_d", text = "I built it so on purpose. The little ones want to see grass and sky, even from up here, and I find that I do as well. Cairne's lodge is behind us and the bridge to Hunter Rise is beside us, and neither troubles us much." } },
       choices = {
-        { text = "The hunters' rise, right beside prairie dogs.", next = "BACK", reply = "I know it. The Earth Mother has her own sense of humour, and I have learned to share it." },
+        { text = "The hunters' rise, right beside prairie dogs.", next = "BACK", reply = "True enough. The Earth Mother has her own sense of humour, and I have learned to share it." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -4919,7 +4919,7 @@ P:NPC {
       },
     },
     why_learn = {
-      lines = { { id = "why_learn_d", text = "That they post a watcher who whistles when a hawk comes over, and that the watcher is the last one into the hole. There is a whole tribe under the grass living as ours does, and I think the Earth Mother made them to remind us." } },
+      lines = { { id = "why_learn_d", text = "Watch them and you'll see they post a watcher who whistles when a hawk comes over, and that the watcher is the last one into the hole. There is a whole tribe under the grass living as ours does, and I think the Earth Mother made them to remind us." } },
       choices = {
         { text = "A small tribe with its own bluffwatchers.", next = "BACK", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
@@ -4944,7 +4944,7 @@ P:NPC {
       big = true,
       lines = { { id = "turn_d", text = "I have turned away a few. There was an orc who wanted one to feed to his wolf, and a Forsaken who wanted one for some purpose he would not name. They offered a great deal of gold, both of them." } },
       choices = {
-        { text = "You were right. Some things aren't for sale.", next = "BACK", reply = "I am glad you think so. The little ones seem to think so too, for they have come out to look at you.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You were right. Some things aren't for sale.", next = "BACK", reply = "Then we agree. The little ones seem to think so too, for they have come out to look at you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Gold is gold. A wolf has to eat.", next = "BACK", reply = "A wolf may hunt for itself on the plains, as the Earth Mother intended. It will not be handed its meal from my hut.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -4983,7 +4983,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome to the hall of the Ragetotem, friend. Pick up any weapon you like." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome to the hall of the Ragetotem. Pick up any weapon. Carefully." },
     { id = "g_hi", text = "Welcome to the hall of the Ragetotem. Pick up any blade you like, and I will learn more about you from that than from your name." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned. Is the blade blooded yet, or has it only been admired?" },
+    { id = "g_back", when = { metBefore = true }, text = "So, you return. Is the blade blooded yet, or has it only been admired?" },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
@@ -5820,7 +5820,7 @@ P:NPC {
     },
     elders_honor = {
       big = true,
-      lines = { { id = "elders_honor_d", text = "That the honor is in why you shoot and in what you do with the kill. I thank every beast I take, as my father did with his spear, and the Earth Mother has not yet struck my powder wet." } },
+      lines = { { id = "elders_honor_d", text = "I tell them the honor is in why you shoot and in what you do with the kill. I thank every beast I take, as my father did with his spear, and the Earth Mother has not yet struck my powder wet." } },
       choices = {
         { text = "The old ways must bend, or the tribes will break.", next = "BACK", reply = "Yes, exactly! I wish you would say it on Elder Rise, for they are tired of hearing it from me.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "The elders are right. Some old ways should hold.", next = "BACK", reply = "Some should, and I keep most of them. I only think that this one was made for a world with fewer enemies in it.", fx = { align = { order = 1 } } },
@@ -6124,7 +6124,7 @@ P:NPC {
     fela_scout = {
       lines = { { id = "fela_scout_d", text = "Soft kodo hide rubbed with ash and grass, so that the centaur's hounds would smell only the plain. It stopped nothing, but I was never where the spear came down, and I am here to sell you its grandchildren." } },
       choices = {
-        { text = "The best armor is not being there.", next = "BACK", reply = "You have it. I ought to hang that over the tent.", fx = { affinity = 1 } },
+        { text = "The best armor is not being there.", next = "BACK", reply = "That's it exactly. I ought to hang that over the tent.", fx = { affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -6292,7 +6292,7 @@ P:NPC {
       big = true,
       lines = { { id = "weave_buy_d", text = "I do. A young weaver whose first robe is refused will go back to hides and never try again. So I pay for it, and I sell it cheaply to some calf going out to the Barrens, and both of them are better off." } },
       choices = {
-        { text = "That's how a craft is kept alive.", next = "BACK", reply = "I know no other way. Tepa does it with thread, and I do it with coin.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's how a craft is kept alive.", next = "BACK", reply = "There is no other way I know. Tepa does it with thread, and I do it with coin.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Poor work should be refused, or it stays poor.", next = "BACK", reply = "Poor work is unpicked and shown again, and I see to that as well. But I pay for the trying.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -6473,7 +6473,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Keep your first piece, however poor it is. On a bad day it will show you how far you have come." } },
     una = { { id = "tp_una", text = "Una taught me, and she teaches the ones who are ready for harder truths than mine. Go to her when your stitches are even." } },
     veren = { { id = "tp_veren", text = "Veren Tallstrider tans in his own fashion and argues about ours. He is good company and usually half right." } },
-    _none = { { id = "tp_none", text = "I am sorry, I do not know. Una might, if you catch her between hides." } },
+    _none = { { id = "tp_none", text = "I do not know, I'm afraid. Una might, if you catch her between hides." } },
   },
 }
 
@@ -6646,7 +6646,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Oh, welcome, friend! Sit anywhere, even on that pile, I don't mind for you!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh, welcome. Sit down, only not on that pile. Or that one. Or any of them." },
     { id = "g_hi", text = "Oh, welcome! Sit down, only not on that pile, for I have just finished counting it and I do not want to begin again." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! I was telling Tepa about you, and now I have lost my row, but never mind that." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, you're back! I was telling Tepa about you, and now I have lost my row, but never mind that." },
   },
   notice = {
     { id = "n_tailor", cat = "craft", when = { profession = "Tailoring" },
@@ -6736,7 +6736,7 @@ P:NPC {
     talk_story = {
       lines = { { id = "talk_story_d", text = "A troll told me that in Stranglethorn there are spiders whose silk is as strong as bowstring, and that goblins pay gold for it by the spool. I dropped an entire row, and Tepa made me unpick it, and I still think it was worth the hearing." } },
       choices = {
-        { text = "It's true. I've seen that silk.", next = "BACK", when = { minLevel = 30 }, reply = "You have? Oh, sit down again, and tell me how it feels between the fingers!", fx = { affinity = 1 } },
+        { text = "It's true. I've seen that silk.", next = "BACK", when = { minLevel = 30 }, reply = "Have you really? Oh, sit down again, and tell me how it feels between the fingers!", fx = { affinity = 1 } },
         { text = "A story worth a dropped row.", next = "BACK", fx = { trait = { kind = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -6944,7 +6944,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Be welcome at the tent of the Dawnstriders, friend. Touch what you wish." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Be welcome at the tent of the Dawnstriders. Touch nothing." },
     { id = "g_hi", text = "Be welcome at the tent of the Dawnstriders. Touch nothing that glows until I have told you what it is." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Hold out your hands, and I will see what you have been asking of the world." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back, traveller. Hold out your hands, and I will see what you have been asking of the world." },
     { id = "g_dawn", when = { timeOfDay = "dawn" }, text = "You come at An'she's rising, which is the proper hour for this work. Be welcome." },
   },
   notice = {
@@ -7046,9 +7046,9 @@ P:NPC {
     },
     asked_students = {
       big = true,
-      lines = { { id = "asked_students_d", text = "That they unmake nothing idly, and nothing that somebody still has need of. A sword that could arm a young warrior is worth more whole than as a pinch of dust, however brightly the dust may shine." } },
+      lines = { { id = "asked_students_d", text = "I ask that they unmake nothing idly, and nothing that somebody still has need of. A sword that could arm a young warrior is worth more whole than as a pinch of dust, however brightly the dust may shine." } },
       choices = {
-        { text = "I'll unmake only what has no better use.", next = "BACK", reply = "You have understood the first lesson, and the last. Everything between them is only practice.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll unmake only what has no better use.", next = "BACK", reply = "Then you have understood the first lesson, and the last. Everything between them is only practice.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power is power. Dust serves me better than charity.", next = "BACK", reply = "I will still teach you, for that is my duty to the Horde. I will also hope that the craft itself teaches you better than I can.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -7710,8 +7710,8 @@ P:NPC {
     third = "{name} met Birgitte Cranston, the portal trainer in Thunder Bluff.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Mind the pool, if you please, friend, though you always do." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the pool. It is damp enough down here without you splashing about." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Careful by the pool, if you please, friend, though you always are." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Watch your step by the pool. It is damp enough down here without you splashing about." },
     { id = "g_hi", text = "Mind the pool, if you please. It is damp enough down here without visitors falling in." },
     { id = "g_back", when = { metBefore = true }, text = "You again. You arrived on foot, I notice, which tells me how your studies are going." },
   },
@@ -7942,7 +7942,7 @@ P:NPC {
       },
     },
     elves_see = {
-      lines = { { id = "elves_see_d", text = "I know, and I do not care. The Silverwing Sentinels shoot from the trees and vanish before you can see them, and they have killed more of my kin than I can count, so let them see whatever they like." } },
+      lines = { { id = "elves_see_d", text = "I am aware, and I do not care. The Silverwing Sentinels shoot from the trees and vanish before you can see them, and they have killed more of my kin than I can count, so let them see whatever they like." } },
       choices = {
         { text = "Then the gulch is where it's settled.", next = "BACK", reply = "It is. Come and settle it with us." },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -8001,7 +8001,7 @@ P:NPC {
   topics = {
     grom = { { id = "tp_grom", text = "Grom Hellscream died freeing our people from the demon's blood. Every Warsong fights in his name, and so do I." } },
     background = { { id = "tp_bg", text = "I was at Hyjal with the Warsong. The clan sent me here afterward, because I get on with tauren and because I am loud enough for the work." } },
-    _none = { { id = "tp_none", text = "I know war and lumber, {class}. Ask someone else about that." } },
+    _none = { { id = "tp_none", text = "War and lumber are what I know, {class}. Ask someone else about that." } },
   },
 }
 
@@ -8020,7 +8020,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "You. Good. You're one of the few I don't want to hit. Sit down." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You look like you want to hit something. Try me." },
-    { id = "g_hi", text = "You have the look of someone who wants to hit the Alliance. How fortunate, for I have a basin full of them." },
+    { id = "g_hi", text = "There's a look about you of someone who wants to hit the Alliance. How fortunate, for I have a basin full of them." },
     { id = "g_back", when = { metBefore = true }, text = "Back so soon? The Defilers will be pleased, in so far as they are pleased by anything." },
   },
   notice = {
@@ -8488,7 +8488,7 @@ P:NPC {
   topics = {
     venture_company = { { id = "tp_venture", text = "My chair says they're up to no good at the mine. My chair says a lot of things, mind you." } },
     grimtotem = { { id = "tp_grim", text = "I've braided too many red beads because of them. That's all I'll say." } },
-    _none = { { id = "tp_none", text = "I hear every rumor in this chair, friend, but not that one. Sit down and maybe it'll come to me." } },
+    _none = { { id = "tp_none", text = "Every rumor in this place passes this chair, friend, but not that one. Sit down and maybe it'll come to me." } },
   },
 }
 
@@ -8627,7 +8627,7 @@ P:NPC {
   },
   topics = {
     advice = { { id = "tp_ad", text = "Wear cloth under everything. You'll thank me on the first cold night in the Barrens." } },
-    _none = { { id = "tp_none", text = "I know stitches, not stories, friend. Ask at the inn." } },
+    _none = { { id = "tp_none", text = "Stitches, not stories, that's my trade, friend. Ask at the inn." } },
   },
 }
 

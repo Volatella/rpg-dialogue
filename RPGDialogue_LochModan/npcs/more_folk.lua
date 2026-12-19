@@ -204,7 +204,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'll train ye, for it's my job, but dinnae expect me tae enjoy it." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the Lodge. Did ye hit what ye aimed at, or what was standin' next tae it?" },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Nae shootin' in this light. Sit by the fire an' I'll talk, if talk's what ye're after." },
-    { id = "g_hi", text = "Mind the trophies; Marek's very proud o' them. What brings ye tae the Lodge?" },
+    { id = "g_hi", text = "Hands off the trophies; Marek's very proud o' them. What brings ye tae the Lodge?" },
     { id = "g_hunt", when = { class = "HUNTER" }, text = "Well met, hunter! Come in, an' let's see how yer aim's improved." },
   },
   notice = {
@@ -373,7 +373,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! I recalibrated the number three sluice by four percent since your visit, and I've been dying to show someone who'll appreciate it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm! The dam is very busy, and so am I, so please state your engineering business." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! Nobody comes back, they say the wind's too much. Come and see what I've done to the number three sluice." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back! Nobody comes back, they say the wind's too much. Come and see what I've done to the number three sluice." },
     { id = "g_hi", text = "Hello, hello! Isn't the dam marvellous? Six thousand tons of stone, and every gear in it calculated to the last tooth!" },
     { id = "g_eng", when = { profession = "Engineering" }, text = "A fellow engineer! Come, come, I've something to show you." },
   },
@@ -619,7 +619,7 @@ P:NPC {
         { id = "h_again2", text = "The loaves are coolin' in the basket, but I can spare ye a minute." },
       },
       choices = {
-        { text = "Day-old bread should be sold as day-old, not fresh.", next = "BACK", reply = "Aye, an' it is, every loaf. A baker's word ought tae be as good as his crust.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Day-old bread should be sold as day-old, not fresh.", next = "BACK", reply = "It is, every loaf, an' a baker's word ought tae be as good as his crust.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Call it fresh. Nobody on the road knows the difference.", next = "BACK", reply = "The mountaineers know, believe me, for they've tasted every loaf I've ever baked.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your bread.", next = "BUSINESS" },
         { text = "Isn't the road dangerous?", next = "road" },
@@ -752,7 +752,7 @@ P:NPC {
         { id = "h_again3", text = "Aye? I'm listenin', an' combin', but mostly listenin'." },
       },
       choices = {
-        { text = "A shopkeeper should tell a hunter what they truly need.", next = "BACK", reply = "Aye, an' that's how I've kept my customers alive these twenty years.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A shopkeeper should tell a hunter what they truly need.", next = "BACK", reply = "Ye've the right of it, an' that's how I've kept my customers alive these twenty years.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell them more than they need. They'll lose half anyway.", next = "BACK", reply = "They might, but they'll no' come back here if they think I've fleeced them.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you've got.", next = "BUSINESS" },
         { text = "What do hunters forget most?", next = "forget" },
@@ -848,7 +848,7 @@ P:NPC {
     marek = { { id = "tp_marek", text = "Marek Ironheart runs the Lodge, in so far as hunters let themselves be run. He's fair, an' he pays his bill." } },
     farstrider_lodge = { { id = "tp_lodge", text = "The best hall on the loch, an' the loudest after a good hunt. There's a bed here for anybody who can tell a true story about a beast." } },
     mogrosh = { { id = "tp_mog", text = "Ogres, up in the north-east hills. They leave the Lodge alone, mostly, but they'll take a cart if they find one unguarded." } },
-    background = { { id = "tp_bg", text = "I keep the Lodge's stores. I've never shot anythin' bigger than a rabbit, an' I'm content wi' that." } },
+    background = { { id = "tp_bg", text = "The Lodge's stores are mine tae mind. I've never shot anythin' bigger than a rabbit, an' I'm content wi' that." } },
     _none = { { id = "tp_none", text = "I couldnae tell ye, friend. Ask the hunters, for they wander further than I do." } },
   },
 }
@@ -909,7 +909,7 @@ P:NPC {
         { id = "h_again3", text = "Aye? Speak up over the porch, somebody's testin' a fowler." },
       },
       choices = {
-        { text = "A rifle should be sold with an honest account of its faults.", next = "BACK", reply = "Aye, an' every one I sell is, for I'd no' let a bad rifle leave this Lodge.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A rifle should be sold with an honest account of its faults.", next = "BACK", reply = "Every one I sell is, for I'd no' let a bad rifle leave this Lodge.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell a bent barrel to a fool. They'll never notice.", next = "BACK", reply = "They'll notice when it bursts in their face, an' so will everyone else at the Lodge.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see your rifles.", next = "BUSINESS" },
         { text = "What makes a rifle shoot true?", next = "true_shot" },
@@ -1151,7 +1151,7 @@ P:NPC {
       choices = { { text = "Lighter and steady. Show me those.", next = "BUSINESS" }, { text = "I'll think on it. Something else.", next = "BACK" } },
     },
     arrows = {
-      lines = { { id = "ar_default", text = "That they're the half of the work nobody praises. A bow lasts for years, but an arrow is made to be lost, and it still has to fly true the once. I fletch with goose from the loch, and I can tell my own shafts in another man's quiver." } },
+      lines = { { id = "ar_default", text = "I think they're the half of the work nobody praises. A bow lasts for years, but an arrow is made to be lost, and it still has to fly true the once. I fletch with goose from the loch, and I can tell my own shafts in another man's quiver." } },
       choices = { { text = "Made to be lost, and still made well.", next = "BACK", fx = { affinity = 1 } }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
@@ -1673,7 +1673,7 @@ P:NPC {
         { id = "h_smith", when = { profession = "Blacksmithing" }, text = "Nillen Andemar, macecrafter, an' ye're a smith yerself, by the burns. Then tell me, why does every apprentice want tae make swords, when a mace is twice the work an' half the breakage?" },
       },
       again = {
-        { id = "h_again", text = "Mind the edge o' the walkway while ye think o' the next one." },
+        { id = "h_again", text = "Keep away from the edge o' the walkway while ye think o' the next one." },
         { id = "h_again2", text = "I've the whole afternoon, a fine view, an' a hammer in my hand, so what's yer question?" },
         { id = "h_again3", text = "Aye? Speak up over the water." },
       },

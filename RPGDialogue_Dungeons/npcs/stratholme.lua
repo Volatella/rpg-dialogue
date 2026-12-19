@@ -22,7 +22,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, friend, and the Light stirs gladly around you. Stratholme will fall to brave hearts like yours." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Keep your voice low and your business brief, for the Scourge are listening." },
     { id = "dp_rep_ad_r", when = { rep = { faction = "Argent Dawn", min = "Revered" } }, text = "You carry the Dawn's favour, I see. Good, for Stratholme needs the brave, and the Light needs them more." },
-    { id = "g_default", text = "Keep your voice low. The Scourge do not sleep, but they do listen." },
+    { id = "g_default", text = "Speak quietly. The Scourge do not sleep, but they do listen." },
     { id = "g_med", when = { questActive = TODO_QUEST("The Medallion of Faith") }, text = "You have the medallion, or you are close to it. I can feel the Light stir around you." },
   },
 
@@ -215,7 +215,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back for me! I'll never be able to thank you enough, and I'll never stop trying." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you came for me! I'll never be able to thank you enough, and I'll never stop trying." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. I'm sorry, but I've been afraid so long that I hardly know whom to trust any more." },
     { id = "g_default", text = "You're alive. Please tell me you're real, and not another of his tricks." },
     { id = "g_plea", when = { questActive = TODO_QUEST("Dead Man's Plea") }, text = "Anthion sent you? Then some part of him is still out there looking for me. Light bless him, I thought I'd never hear his name again." },

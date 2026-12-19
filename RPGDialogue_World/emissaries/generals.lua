@@ -24,7 +24,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you whole, soldier! Good; you're one of the few I'd pick for any front." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still in one piece, soldier! Good; you're one of the few I'd pick for any front." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back to report, soldier? Which front have you been loafing on this week?" },
     { id = "g_default", text = "Stand easy, soldier. If you've come from the front, I want to hear it, and if you haven't, I want to know why not." },
     { id = "g_back", when = { metBefore = true }, text = "Whole and upright, I see. Which front have you been bleeding on this week?" },
@@ -382,13 +382,13 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, warrior, and you fight better each time. Lok'tar! The Horde is proud to call you its own." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Tell me where you've fought, and I'll tell you if it was worth my time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, are you? Tell me where you've fought, and I'll tell you if it was worth my time." },
     { id = "g_default", text = "Lok'tar, warrior. Tell me where you've fought, and I'll tell you if it was enough." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and you still have both arms. The Alliance must be growing soft." },
     { id = "g_marks", when = ANY_MARK, text = "I can smell the battlefield on you, and I see a mark of honor in your pack. Good, because the Horde remembers those who fight." },
     { id = "g_allmarks", tags = { "news" }, when = ALL_MARKS, text = "Warsong, Arathi and Alterac, all three! You've done what I ask of every warrior, and few ever do it." },
     { id = "g_rank", when = { pvpRank = 10 }, text = "{rank} {name}. The grunts speak your name at the fires, and I'm glad to hear it." },
-    { id = "g_dishonor", when = { dishonorKills = { min = 1 } }, text = "I know what you've done to the Alliance's farmers and merchants. Speak quickly, and speak carefully." },
+    { id = "g_dishonor", when = { dishonorKills = { min = 1 } }, text = "Word of what you did to the Alliance's farmers and merchants has reached me. Speak quickly, and speak carefully." },
   },
 
   notice = {

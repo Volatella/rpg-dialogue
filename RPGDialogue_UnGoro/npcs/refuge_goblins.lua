@@ -641,7 +641,7 @@ P:NPC {
       lines = { { id = "dn_default", text = "Once, and that was my devilsaur story, and that was enough for a lifetime. I'm a merchant, pal, I sell the sword and then I wave from up here while you go use it. The view's great from the Refuge, you can see the Fire Plume smokin' and the whole jungle movin'." } },
       choices = {
         { text = "The whole jungle moving?", next = "down2" },
-        { text = "A merchant should know his customer's work.", next = "BACK", reply = "I know it fine from up here, pal. The view tells ya plenty." },
+        { text = "A merchant should know his customer's work.", next = "BACK", reply = "Oh, I see it fine from up here, pal. The view tells ya plenty." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

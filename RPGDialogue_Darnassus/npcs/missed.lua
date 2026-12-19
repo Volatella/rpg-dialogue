@@ -319,7 +319,7 @@ P:NPC {
     },
     x_lw = {
       lines = {
-        { id = "xl1", text = "You have worked leather yourself and know the trouble. Oil the seams with a little moonberry wax, and never let a cobbler stitch through the welt twice, because a double stitch is a creak waiting to happen." },
+        { id = "xl1", text = "So you've worked leather yourself and know the trouble. Oil the seams with a little moonberry wax, and never let a cobbler stitch through the welt twice, because a double stitch is a creak waiting to happen." },
       },
       choices = {
         { text = "I'll remember that. Something else.", next = "BACK" },

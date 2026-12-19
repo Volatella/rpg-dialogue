@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and my heart is glad of it. You have been a true friend of the Horde, {class}, and a friend to my blood." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Speak plainly, {class}, and tell me if there is word of my brother, or leave me to my waiting." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, you are back. Speak plainly, {class}, and tell me if there is word of my brother, or leave me to my waiting." },
     { id = "g_default", text = "You're Horde, and your blood still runs warm. Good, because I need both, and the dead here fight for their Dark Lady, not for orcs." },
     { id = "g_scourge", when = { race = "Scourge" }, text = "You're Horde, and that's enough for me, dead or not. I need help, and the rest of the dead here fight for their Dark Lady, not for orcs." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Gol'dir") }, metBefore = true }, text = "Back again. Speak plainly, {class}: is there any word of my brothers?" },
@@ -132,7 +132,7 @@ P:NPC {
         { id = "h_after", when = { questDone = TODO_QUEST("Gol'dir") },
           text = "I am Krusk. Gol'dir and my brothers are free, and we owe you that, but the Syndicate still owe us blood for Durnholde." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "If a rogue had been with my band at Durnholde, perhaps the humans wouldn't have caught us by surprise, and I'd have more friends left to drink with." },
-        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "I know the smell of what you serve. The old Horde's warlocks sold us to the demons once, and no orc who remembers the camps has forgotten it, so I'll be watching you." },
+        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "I can smell what you serve. The old Horde's warlocks sold us to the demons once, and no orc who remembers the camps has forgotten it, so I'll be watching you." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "At last, a warrior in this town who fights with a blade and still breathes air. Sit, and tell me you've come to help me pay back the Syndicate." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "A hunter of the Horde. The Syndicate hid in the Durnholde ruins like rats, and I'd have given much for someone who could track rats." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "So the dead call on the Light now, like the human knights who guarded the camps. I do not know what to make of that, but I have seen stranger things since I came to these hills." },
@@ -168,7 +168,7 @@ P:NPC {
         { id = "a_freed", when = { questDone = TODO_QUEST("The Rescue") }, text = "We went in to look around and they were waiting, more than we'd ever seen outside a war. Drull and Tog'thar are free now, thanks to you, but I still see that courtyard when I sleep." } },
       choices = {
         { text = "Running kept you alive to free them.", next = "BACK", reply = "In the long hours, I try to believe it. It doesn't make the shame lighter, but it makes it useful.", fx = { align = { honor = -1 }, affinity = 1 } },
-        { text = "An orc stands with his brothers, even to the end.", next = "BACK", reply = "I know it, and I will carry that until I bring them home. Do not think I have forgotten it for a single night.", fx = { align = { honor = 1 }, affinity = -1 } },
+        { text = "An orc stands with his brothers, even to the end.", next = "BACK", reply = "Yes, and I will carry that until I bring them home. Do not think I have forgotten it for a single night.", fx = { align = { honor = 1 }, affinity = -1 } },
         { text = "These Syndicate fight like more than common bandits.", next = "syndicate" },
       },
     },
@@ -213,7 +213,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the Syndicate's camps, and I know Durnholde better than I'd like. Ask." } },
+    knows = { { id = "tp_knows", text = "The Syndicate's camps I know, and Durnholde better than I'd like. Ask." } },
     background = { { id = "tp_bg", text = "I'm one of the Warchief's warriors, sent from Durotar, and the rest of the story is unfinished.", next = "ambush" } },
     advice = { { id = "tp_ad", text = "Never go into Durnholde with fewer than you'd need. Count, then double it." } },
     syndicate = { { id = "tp_syn", text = "The Syndicate are thieves with noble names.", next = "syndicate" } },
@@ -573,7 +573,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the town and the road to Dun Garok. Ask." } },
+    knows = { { id = "tp_knows", text = "The town and the road to Dun Garok are mine to walk. Ask." } },
     background = { { id = "tp_bg", text = "I'm a Deathguard of Tarren Mill, presently unarmed.", next = "lost" } },
     advice = { { id = "tp_ad", text = "Keep your gear on, and trust me on that." } },
     forsaken = { { id = "tp_forsaken", text = "The Forsaken guard their own, and I'm a Deathguard of Tarren Mill, which sounds grander when I've a sword to go with it. Ask me again once I've got my gear back from those dwarves." } },
@@ -1169,7 +1169,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Rope, bandages and patience, same as everyone, though some say paladins need a little more of the last. I'd keep a few bandages anyway, because I hear the Light doesn't always come as quickly to a dead hand as to a living one." } },
       choices = {
-        { text = "A supplier should keep the living's food apart and honest.", next = "BACK", reply = "Of course. Our allies breathe, and they sicken if you don't keep their bread clear of our poisons.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A supplier should keep the living's food apart and honest.", next = "BACK", reply = "Certainly. Our allies breathe, and they sicken if you don't keep their bread clear of our poisons.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the living stale bread. They're only allies by treaty.", next = "BACK", reply = "They're allies by treaty, and the Dark Lady holds treaties dear. I'll not be the one to break hers.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "It comes when I'm worthy of it. I'll stay worthy.", next = "BACK", reply = "Then stay worthy, and buy some bandages anyway. Worthiness and bandages go well together.", fx = { align = { light = 1 } } },
         { text = "I don't wait on the Light. Bandages will do.", next = "BACK", reply = "Sensible. I'd keep the Light for emergencies and the bandages for everything else.", fx = { align = { light = -1 } } },
@@ -1294,7 +1294,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know stock and prices, and who buys what. Ask." } },
+    knows = { { id = "tp_knows", text = "Stock, prices, and who buys what: that's my trade. Ask." } },
     background = { { id = "tp_bg", text = "I kept a shop before the plague and I keep one after, and it's nearly the same shop." } },
     advice = { { id = "tp_ad", text = "Buy rope. Everyone always needs rope, and nobody ever has it." } },
     forsaken = { { id = "tp_forsaken", text = "The Forsaken have very different appetites to yours, so the living allies' food sits on its own shelf. Please don't reach past it, because nothing on the other shelves is for eating, not by you." } },

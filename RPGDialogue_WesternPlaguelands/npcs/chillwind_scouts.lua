@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back alive, and welcome. Your face is one of the few I'm glad to see twice in Chillwind, and I mean that." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep your voice down, and keep your distance. I remember faces, and yours is one I'd rather not see again." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Lower your voice, and keep your distance. I remember faces, and yours is one I'd rather not see again." },
     { id = "g_default", text = "Keep your voice down and your back to the camp, if you would. I'd rather the whole of Chillwind didn't know my business." },
     { id = "g_back", when = { metBefore = true }, text = "There you are. Good; I remember faces, and yours is one of the few I don't mind seeing twice." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Eastern Plagues") }, text = "Marris Stead, in the Eastern Plaguelands, west of the road. Bring me what's left of my people, and watch the treeline." },
@@ -215,7 +215,7 @@ P:NPC {
     ai_rumour2 = {
       lines = { { id = "air2_1", text = "Normally I'd agree wi' ye, but he drew me the workshop on a napkin, door an' window an' all, an' a liar doesnae draw that steady. Besides, Weldon Barov in the camp here says his family heard the same tale years back." } },
       choices = {
-        { text = "Weldon Barov trades in rumours, I hear.", next = "BACK", reply = "Aye, an' in deeds an' land an' anythin' else wi' a Barov name on it. Mind him, an' mind his brother at the Bulwark more." },
+        { text = "Weldon Barov trades in rumours, I hear.", next = "BACK", reply = "In rumours an' deeds an' land an' anythin' else wi' a Barov name on it. Mind him, an' mind his brother at the Bulwark more." },
         { text = "Then the workshop's worth a look.", next = "BACK", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

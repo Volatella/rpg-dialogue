@@ -18,7 +18,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again. Theramore needs people it can trust, and you've proven you're one of them." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back. Theramore needs people it can trust, and you've proven you're one of them." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my gate? I've a garrison to run, so I'll thank you to state your business and be on your way." },
     { id = "g_hello", text = "State your business. I've a garrison to run and a marsh full of trouble to keep out of it." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Missing Diplomat") }, text = "You're still looking into Hendel, I take it. I'd like to know what you find, all of it." },

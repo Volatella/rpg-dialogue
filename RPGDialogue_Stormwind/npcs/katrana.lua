@@ -20,7 +20,7 @@ P:NPC {
     { id = "hum_g1", when = { race = "Human" }, priority = 5,
       text = "Ah, one of the Regent's own subjects, come to see how the kingdom is run. Do keep your voice down, little one; the Keep has excellent acoustics and very little patience." },
     { id = "g_op_prestor", when = { opinion = { topic = "prestor", stance = "distrust" } }, text = "Ah, the one who thinks the Regent listens to me too much. Do come closer, darling; I've been longing to know what else you think." },
-    { id = "g_op_jaina", when = { gossip = { topic = "jaina", stance = "trust" } }, text = "I hear you've taken Lady Proudmoore's side, little hero. How sweet. Her father never trusted an orc in his life, and she let them kill him; such a devoted daughter." },
+    { id = "g_op_jaina", when = { gossip = { topic = "jaina", stance = "trust" } }, text = "So you've taken Lady Proudmoore's side, little hero. How sweet. Her father never trusted an orc in his life, and she let them kill him; such a devoted daughter." },
     { id = "g_cool", text = "Yes?" },
     { id = "g_low", when = { maxLevel = 20 }, text = "Someone let you in, I see. How very generous of them." },
     { id = "g_hero", when = { minLevel = 50 }, text = "Ah, one of our celebrated heroes. Do come closer; I so rarely get to see one up close." },
@@ -317,7 +317,7 @@ P:NPC {
         { id = "a_default", text = "I advise strength and order, and not wasting either on causes that cannot repay them. The Regent finds that cold, but the Regent also sleeps very well." },
       },
       choices = {
-        { text = "Wise counsel.", next = "BACK", reply = "Of course it is. Do repeat it to the Regent, darling; he does so love to hear my name praised.", fx = { affinity = 1, align = { order = 1, light = -1 } } },
+        { text = "Wise counsel.", next = "BACK", reply = "It always is. Do repeat it to the Regent, darling; he does so love to hear my name praised.", fx = { affinity = 1, align = { order = 1, light = -1 } } },
         { text = "It sounds cold.", next = "BACK", reply = "Cold keeps things from spoiling, little one. You'd be surprised what I've kept fresh that way.", fx = { align = { light = 1 }, affinity = -1 } },
         { text = "You must find this court tiresome, my lady.", tag = "Persuade", next = "advise_true",
           check = { pass = { any = { { disposition = { min = 65 } }, { alignment = { axis = "honor", max = -30 } }, { minLevel = 55 } } } },
@@ -474,7 +474,7 @@ P:NPC {
     watchout = {
       { id = "wo_1", text = "Watch the provinces, darling; Westfall and Redridge are full of people who'd like to be heroes, and heroes so often get in the way. Do try not to become one of their causes." },
       { id = "wo_2", text = "Be careful whom you're seen with in the Keep. A word in the right ear can close every door in Stormwind, and I'd hate to see it happen to you by accident." },
-      { id = "wo_3", text = "Mind the mountains east of Redridge, little one. The orcs in Blackrock Mountain answer to cleverer masters than anyone in this Keep imagines, or so I'm told." },
+      { id = "wo_3", text = "Do keep an eye on the mountains east of Redridge, little one. The orcs in Blackrock Mountain answer to cleverer masters than anyone in this Keep imagines, or so I'm told." },
     },
     worries = {
       { id = "wy_1", text = "Worries? Only that the boy grows up too quickly and learns to ask questions I'd prefer to answer later. Children are so inconvenient once they start noticing things." },

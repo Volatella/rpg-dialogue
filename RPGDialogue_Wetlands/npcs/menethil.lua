@@ -19,7 +19,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_prejlock1", when = { prejudiced = true }, text = "I know what ye are, an' I'll no' have it on my walls. Speak quick an' keep that creature leashed." },
+    { id = "g_prejlock1", when = { prejudiced = true }, text = "I ken what ye are, an' I'll no' have it on my walls. Speak quick an' keep that creature leashed." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "The Dragonmaw had warlocks wi' them when they took Grim Batol, an' I've the scars tae prove it. What d'ye want?" },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "Ye've held the wall wi' us an' kept yer beast in check. I'll no' call ye a friend o' Menethil, but ye're welcome on the wall." },
     { id = "o_magni_failed", tags = { "news" }, when = { gossip = { topic = "magni", stance = "failed" } },
@@ -30,7 +30,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, an' the Dragonmaw havenae let up fer a day of it. Good, ye're back, so I've a pair o' hands again." },
     { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "Back after {away}, an' ye've the look o' someone who's held a wall o' their own since. I'll put ye where the fightin's thickest, an' ye'll thank me." },
     { id = "g_word_intim", when = { word = "intimidated" }, text = "One o' the lads says ye've been puttin' the fear into folk in the harbor. Save it fer the orcs on the hill, fer I'll no' have it inside my wall." },
-    { id = "g_word_helped", when = { word = "helped" }, text = "I hear ye've been doin' right by Menethil these past days. That's how a wall stays standin', one honest job at a time." },
+    { id = "g_word_helped", when = { word = "helped" }, text = "Word on the wall is ye've been doin' right by Menethil these past days. That's how a wall stays standin', one honest job at a time." },
   },
 
   notice = {
@@ -143,7 +143,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "They've chopped an' burned an' dragged the beasts out o' their dens for their wars. The orcs leave the land poorer wherever they march." } },
       choices = {
-        { text = "Then we drive them out of the marsh.", next = "BACK", reply = "Aye, an' I'll lend ye every soldier I can spare for it. I want tae see Dun Modr's bridge without a Dragonmaw banner on it before I die.", fx = { align = { honor = 1 } } },
+        { text = "Then we drive them out of the marsh.", next = "BACK", reply = "That's the spirit, an' I'll lend ye every soldier I can spare for it. I want tae see Dun Modr's bridge without a Dragonmaw banner on it before I die.", fx = { align = { honor = 1 } } },
         { text = "Even orcs must live somewhere. Talk first.", next = "BACK", reply = "Talk? Tae the Dragonmaw? They'd have yer tongue for a necklace. Ye're kind, I'll grant ye, but I've buried too many lads who tried it.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -268,7 +268,7 @@ P:NPC {
       },
       choices = {
         { text = "Grim Batol was a dwarven hold, wasn't it?", next = "grim_batol_old" },
-        { text = "Good riddance to the Dragonmaw.", next = "BACK", reply = "Aye, an' I'd no' weep if the reds finished the job. Still, they're sittin' on our hills, so it's no' over yet.", fx = { align = { order = 1 } } },
+        { text = "Good riddance to the Dragonmaw.", next = "BACK", reply = "Good riddance indeed, an' I'd no' weep if the reds finished the job. Still, they're sittin' on our hills, so it's no' over yet.", fx = { align = { order = 1 } } },
         { text = "Pity the dragons. They never chose their riders.", next = "BACK", reply = "Pity them, aye, for they never asked tae be chained. But pity doesnae stop a red from burnin' a village, so keep yer distance.", fx = { align = { order = -1 } } },
       },
     },
@@ -529,7 +529,7 @@ P:NPC {
     },
     worries = {
       { id = "wy_1", text = "That Ironforge forgets this harbour until the day it falls. I write tae the king every month, an' the answers get shorter every season." },
-      { id = "wy_2", text = "That the Dragonmaw will push in force before the Dark Irons are dealt wi', an' I'll have tae choose which gate tae hold. I cannae hold both, an' I know it." },
+      { id = "wy_2", text = "I worry the Dragonmaw will push in force before the Dark Irons are dealt wi', an' I'll have tae choose which gate tae hold. I cannae hold both, an' I know it." },
     },
     hopes = {
       { id = "hp_1", text = "Give me bare banner poles on every Dragonmaw camp in the highlands, an' Nek'rosh's head on my wall. After that, a quiet ale an' a long sleep." },
@@ -564,7 +564,7 @@ P:NPC {
     },
     _gated = {
       { id = "gt1", text = "That's keep business, an' I'll no' share it wi' someone I've no' seen fight. Earn yer place on the wall an' ask me again." },
-      { id = "gt2", text = "I know well enough, but I'm no' tellin' a stranger. A captain keeps his mouth shut till he knows who's listenin'." },
+      { id = "gt2", text = "Aye, well enough, but I'm no' tellin' a stranger. A captain keeps his mouth shut till he knows who's listenin'." },
     },
     knows = {
       { id = "tp_knows", text = "Every scout an' sentry on this coast reports tae me, an' most o' what they report is bad. Ask me about any o' this." },
@@ -613,7 +613,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "My friend, you came back! Nobody ever comes back. Sit down, sit downwind, as they all say, though I can't think why." },
     { id = "g_away", when = { away = 14 }, text = "You came back, after {away}! Nobody ever comes back, and you've done it twice now, so sit down and I'll find a tale worthy of it." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "My, you've grown fearsome since you first bought me a drink! The old crew would have made you bosun, and I'd have saluted you myself." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear somebody in the harbor caught you in a fib. Now, a tale's one thing and a fib's another, and I should know, because I tell a great many tales." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Somebody in the harbor caught you in a fib, I'm told. Now, a tale's one thing and a fib's another, and I should know, because I tell a great many tales." },
   },
 
   notice = {
@@ -957,7 +957,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back, are ye? Well, ye're useful, I'll give ye that, an' useful's rare round here." },
     { id = "g_away", when = { away = 14 }, text = "Hmph, gone {away} an' ye wander back in wi' half the bog on yer boots. Aye, the Light bless ye, now wipe yer feet." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've grown a fair bit since last I blessed ye in passin'. The Light's kept an eye on ye, it seems, even if ye didnae ask it to." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I hear ye've put somebody in the harbor in a proper temper. I've enough grumblin' souls tae tend without ye makin' more, so go an' set it right." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "The lads say ye've put somebody in the harbor in a proper temper. I've enough grumblin' souls tae tend without ye makin' more, so go an' set it right." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Somebody's been speakin' well o' ye round the harbor, which makes a pleasant change from the usual complainin'. Hmph, well done, I suppose." },
   },
 
@@ -1380,7 +1380,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll face them openly, for your sake.", next = "BACK", reply = "Openly? Ye're braver than me, an' maybe more foolish. They'll see ye comin' a mile off, so be ready.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'll give them back the knife they gave you.", next = "BACK", reply = "Aye, an' twist it for me while ye're at it. I'd give my good leg tae see their faces.", fx = { align = { honor = -1 } } },
+        { text = "I'll give them back the knife they gave you.", next = "BACK", reply = "Do that, an' twist it for me while ye're at it. I'd give my good leg tae see their faces.", fx = { align = { honor = -1 } } },
         { text = "What happened before Dun Modr fell?", next = "span" },
       },
     },
@@ -1528,7 +1528,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell them.", next = "BACK", reply = "Thank ye. Tell them Harlo sent ye, an' that Dun Modr's still waitin'.", fx = { affinity = 2, align = { order = 1 }, standing = { menethil = 1 } } },
-        { text = "Ironforge has enough to hear about. Hold the line yourselves.", next = "BACK", reply = "Aye, an' we will, but it'd be nice tae know someone remembers. Hard words, those, an' I cannae say they're wrong.", fx = { align = { order = -1 } } },
+        { text = "Ironforge has enough to hear about. Hold the line yourselves.", next = "BACK", reply = "We will, but it'd be nice tae know someone remembers. Hard words, those, an' I cannae say they're wrong.", fx = { align = { order = -1 } } },
       },
     },
     priest = {
@@ -1946,7 +1946,7 @@ P:NPC {
     },
     xrogue = {
       lines = {
-        { id = "xro_default", text = "Aye, an' the other half would break yer fingers for tryin'. Sailors drink here, an' sailors know every trick in every port, so if ye're after purses, try somewhere they can't swim after ye." },
+        { id = "xro_default", text = "Maybe half, an' the other half would break yer fingers for tryin'. Sailors drink here, an' sailors know every trick in every port, so if ye're after purses, try somewhere they can't swim after ye." },
       },
       choices = {
         { text = "I wasn't planning to. Just observing.", next = "BACK", reply = "Observin', is it? Then observe somewhere else, friend. Half the sailors in here lost a ship tae someone who was only observin'.", fx = { align = { honor = 1 } } },
@@ -2190,7 +2190,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Ah, ye're back! Have ye found anythin' old, anythin' at all? I'm no' fussy, ye know." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}! Tell me ye've found somethin' old while ye were away, anythin' at all, fer I've been starin' at these maps the whole time." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "My, ye've grown hardy since we last spoke! Hardy enough tae get past those raptors tae my dig, I'd say, an' I'd be ever so grateful." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear ye talked someone round in the harbor. Ye'd make a fine fundraiser fer the Explorers' League, if ever ye tire o' fightin'." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "A wee bird tells me ye talked someone round in the harbor. Ye'd make a fine fundraiser fer the Explorers' League, if ever ye tire o' fightin'." },
   },
 
   notice = {

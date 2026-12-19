@@ -16,7 +16,7 @@ P:NPC {
     third = "{name} found Drull, an orc warrior held captive by the Syndicate in Durnholde Keep.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back again, {class}. My people will hear your name before I am done telling this story, and they will honour it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Again you return, {class}. My people will hear your name before I am done telling this story, and they will honour it." },
     { id = "dp_svc", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") }, metBefore = true, disposition = { max = 34 } }, text = "You again. Speak if you must, but I have not forgotten how you behaved, and these walls have taught me patience with no one." },
     { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") } }, text = "You are no Syndicate dog. Speak quickly, {class}, before Jailor Eston comes back with his keys and his whip." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") }, metBefore = true }, text = "You came back. Good, for a warrior who returns is worth ten who promise." },
@@ -193,7 +193,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "The Warchief sent me to Hillsbrad, and I came. I was taken at Durnholde." } },
     syndicate = { { id = "tp_sy", text = "Human thieves in masks. They fight in numbers and from behind, and they hold this keep." } },
-    _none = { { id = "tp_none", text = "I know nothing of that. A prisoner hears only keys and boots." } },
+    _none = { { id = "tp_none", text = "Nothing of that reaches me here. A prisoner hears only keys and boots." } },
   },
 }
 
@@ -357,7 +357,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     learned = {
-      lines = { { id = "l_default", text = "That the guard changes at dusk, that Marlgen drinks, and that the men here take their orders from a manor to the north. A prisoner has nothing to do but listen, so I have listened well." } },
+      lines = { { id = "l_default", text = "I've learned that the guard changes at dusk, that Marlgen drinks, and that the men here take their orders from a manor to the north. A prisoner has nothing to do but listen, so I have listened well." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     krusk = {
@@ -1033,7 +1033,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! My circumstances have improved by roughly eleven percent just from seeing a friendly face, which is a lot for a cage." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Swell. You again. I'm still in the cage, and you're still not a key, so I suppose we'll just have to be civil about this." },
     { id = "g_default", text = "Oh, thank goodness, somebody who isn't an ogre! You wouldn't happen to have a key, or a crowbar, or failing that, some coin for a few blasting caps?" },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! I'm still in the cage, as you can see, so my circumstances have improved by exactly zero percent." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello again! I'm still in the cage, as you can see, so my circumstances have improved by exactly zero percent." },
   },
   notice = {
     { id = "n_eng", cat = "craft", when = { profession = "Engineering" },

@@ -79,7 +79,7 @@ P:NPC {
           text = "Stormwind by the accent, aren't you? I was too, once, till the city got too honest for a man of my talents." },
       },
       again = {
-        { id = "h_again", text = "Keep your voice down; the walls in this place have ears, and some of them have knives." },
+        { id = "h_again", text = "Lower, please; the walls in this place have ears, and some of them have knives." },
         { id = "h_again2", text = "Sit with your back to the wall while you ask, it's only polite." },
       },
       choices = {
@@ -109,7 +109,7 @@ P:NPC {
       },
     },
     defias_lie = {
-      lines = { { id = "dl_default", text = "Of course I am, I'm a rogue in a dockside tavern, it's practically my job. But a lie's only a crime if it hurts somebody, and mine are mostly small and friendly." } },
+      lines = { { id = "dl_default", text = "Naturally I am; I'm a rogue in a dockside tavern, it's practically my job. But a lie's only a crime if it hurts somebody, and mine are mostly small and friendly." } },
       choices = {
         { text = "This one might have hurt a lot of people.", next = "confess" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -423,7 +423,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. The marsh has been kind to your hands; I can see you have learned to gather with care." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. Touch nothing on the drying racks, and we will have no quarrel." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Returned, have you? Touch nothing on the drying racks, and we will have no quarrel." },
     { id = "g_default", text = "Ishnu-alah, traveller. Mind the bundles by the door, they're still drying." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned, and your hands smell of swamp. Good, that means you've been working." },
   },
@@ -726,7 +726,7 @@ P:NPC {
       },
       choices = {
         { text = "Which takes the Wetlands worst?", next = "bf_worst" },
-        { text = "A bear eating hay? That must have been a sight.", next = "BACK", reply = "Aye, an' it cost me a week's fodder an' my good temper." },
+        { text = "A bear eating hay? That must have been a sight.", next = "BACK", reply = "Some sight, an' it cost me a week's fodder an' my good temper." },
       },
     },
     bf_worst = {
@@ -1028,7 +1028,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back, are ye? Let me see it. Aye, ye've been oilin' it properly, an' I'll admit I'm pleased." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Lay yer weapon on the bench an' keep yer opinions tae yerself." },
-    { id = "g_default", text = "Mind the rack, it's freshly oiled. What's rustin' on ye, then?" },
+    { id = "g_default", text = "Watch the rack, it's freshly oiled. What's rustin' on ye, then?" },
     { id = "g_back", when = { metBefore = true }, text = "Back, are ye? Let's see what the swamp has done tae my work this time." },
   },
 
@@ -1070,7 +1070,7 @@ P:NPC {
     },
     x6_steel2 = {
       lines = {
-        { id = "x6_steel2_l0", text = "Aye, an' they're diggin' it for their own forges, which is a bitter thing tae think about when I'm payin' Ironforge prices for ore that should be comin' from up the road. Every shield I sell here is costin' somebody too much, an' I cannae help it." },
+        { id = "x6_steel2_l0", text = "So they are, an' they're diggin' it for their own forges, which is a bitter thing tae think about when I'm payin' Ironforge prices for ore that should be comin' from up the road. Every shield I sell here is costin' somebody too much, an' I cannae help it." },
       },
       choices = {
         { text = "Then win the mine back, and the prices fall.", next = "BACK", reply = "From yer lips tae Longbraid's ears, friend." },
@@ -1116,7 +1116,7 @@ P:NPC {
         { id = "h_again", text = "I'm oilin' this mail either way, so talk while I work." },
       },
       choices = {
-        { text = "A smith should tell you plainly when a blade's past saving.", next = "BACK", reply = "Aye, an' I'll tell ye even if it costs me a sale, for rust doesnae lie.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A smith should tell you plainly when a blade's past saving.", next = "BACK", reply = "Right ye are, an' I'll tell ye even if it costs me a sale, for rust doesnae lie.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell them a new blade anyway. The old one's their problem.", next = "BACK", reply = "That's how a smith loses his name, an' I've had mine too long tae lose it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see your armor.", next = "BUSINESS" },
         { text = "How do you fight the rust?", next = "rust" },

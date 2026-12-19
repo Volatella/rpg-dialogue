@@ -711,7 +711,7 @@ P:NPC {
       },
       again = {
         { id = "h_again1", text = "No one has talked to me but the bars, friend, so talk all you like." },
-        { id = "h_again2", text = "I am listening. I am not going anywhere, not yet." },
+        { id = "h_again2", text = "Say your piece. I am not going anywhere, not yet." },
       },
       choices = {
         { text = "What do the spirits tell you about this place?", next = "xhsham", when = { class = "SHAMAN" } },

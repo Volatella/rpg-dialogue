@@ -546,7 +546,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, come in, and tell me you've come about the termites, because you're the only one at the Bulwark who listens." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in my rotten little corner. Mind the jars, because my little friends are hungry, and I'm not inclined to stop them today." },
-    { id = "g_default", text = "Mind the jars. They're full of very hungry little friends, and they don't care what they eat." },
+    { id = "g_default", text = "Hands away from the jars. They're full of very hungry little friends, and they don't care what they eat." },
     { id = "g_back", when = { metBefore = true }, text = "Please tell me you've come about the termites, because nobody else at the Bulwark wants to hear about them." },
   },
 

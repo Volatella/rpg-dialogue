@@ -19,7 +19,7 @@ P:NPC {
     { id = "g_default", text = "This place... it's cursed. Please, don't go further without listening to me first." },
     { id = "g_active", when = { questActive = TODO_QUEST("Legends of Maraudon") }, text = "The rod lies beyond the orange crystals, and the diamond beyond the purple. Please hurry; he's still in there." },
     { id = "g_done", when = { questDone = TODO_QUEST("Legends of Maraudon") }, text = "I have woken from a nightmare that I thought would never end. Thank you, thank you, a hundred times." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back out. I'm always so afraid nobody will." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, thank goodness, you're out again. I'm always so afraid nobody will." },
   },
 
   notice = {

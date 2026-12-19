@@ -663,7 +663,7 @@ P:NPC {
     },
 
     hello = {
-      lines = { { id = "h_default", key = true, text = "I keep the scrubbers, the lights and the turrets running so the Clean Zone stays clean. Every hour something breaks, and every hour I fix it, and the troggs chew through another cable just to spite me." } },
+      lines = { { id = "h_default", key = true, text = "Scrubbers, lights, turrets: I keep them running so the Clean Zone stays clean. Every hour something breaks, and every hour I fix it, and the troggs chew through another cable just to spite me." } },
       again = {
         { id = "h_again", text = "Make it quick, the third relay is sparking again and I've only got two hands and one good spanner." },
         { id = "xh_again2", text = "Still here? Hand me that spanner while you're asking, then." },

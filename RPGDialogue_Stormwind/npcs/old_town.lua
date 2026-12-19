@@ -317,7 +317,7 @@ P:NPC {
     knows = { { id = "tp_knows", text = "Old soldiers drink here, and they talk when they drink. Ask me, and I'll tell you what I've heard over the rim of a mug." } },
     background = { { id = "tp_bg", text = "A soldier long enough to know better, and a teacher now. That's the whole of it, and I'll not dress it up.", next = "soldiering" } },
     advice = { { id = "tp_ad", text = "Keep your guard up even when you're winning, especially then. That's when they get you." } },
-    _none = { { id = "tp_none", text = "Never heard of it, and I've heard most things in this tavern." } },
+    _none = { { id = "tp_none", text = "Can't say I know it, and I've heard most things in this tavern." } },
   },
 }
 
@@ -698,7 +698,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Mind the soldiers, love, because they'll ask you to bless their pints and then spill them on you." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Watch out for the soldiers, love, because they'll ask you to bless their pints and then spill them on you." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! The soldiers behave better with your lot in the room, love, so stay as long as you like." },
         { id = "h_default", text = "Elly Langston, and I run the drinks round the Pig and Whistle while Reese keeps the taps. Sit where you like, except Bartleby's stool, because he bites." },
         { id = "h_night", when = { timeOfDay = "night" }, text = "Busy tonight, love, the soldiers are in. Shout if you need me and duck if you hear a stool." },
@@ -929,7 +929,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Sit down and eat. I'm just a cook, and you're just hungry, I'd guess." },
       },
       again = {
-        { id = "h_again", text = "Mind the smoke on your way, because those ribs want me back at the grill." },
+        { id = "h_again", text = "Off you go through the smoke, then, because those ribs want me back at the grill." },
         { id = "h_again2", text = "The stew needs a stir anyway, so keep talking while it simmers." },
       },
       choices = {
@@ -1448,7 +1448,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I'm the Night Man. Anything before that was somebody else's life, and I've forgotten it on purpose." } },
     advice = { { id = "tp_ad", text = "Learn to listen before you learn to pick a lock. Most doors open once you know who has the key." } },
     si7 = { { id = "tp_si7", text = "The door behind me, and I'm all of it you'll see, unless you're one of us.", next = "door" } },
-    _none = { { id = "tp_none", text = "Never heard of it, and very little gets past me in Old Town. Ask Renzik; he'll pretend he knows." } },
+    _none = { { id = "tp_none", text = "Doesn't ring a bell, and very little gets past me in Old Town. Ask Renzik; he'll pretend he knows." } },
   },
 }
 
@@ -1587,7 +1587,7 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Not my usual customer, are you, friend? Still, your coin's as good as anyone's." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "I've a little poison for the arrows, if you've a mind to make them bite deeper, though I'd never call it that out loud." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid at my stall. Your people know every plant in the forest that kills, I imagine, though you'd likely never admit it." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "I know your business already, more or less. Do you need anything for your blades, or are your spirits enough?" },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Your business is no mystery to me, more or less. Do you need anything for your blades, or are your spirits enough?" },
       },
       again = {
         { id = "h_again", text = "Still here? Keep your voice down, then; the walls in this alley have ears." },

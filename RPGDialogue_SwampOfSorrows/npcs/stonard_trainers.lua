@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back again, and whatever you bound still fears you. Sit, warlock, and we shall go further." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and whatever you bound still fears you. Sit, warlock, and we shall go further." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Speak softly and briefly. The things in this room are listening, and I'd rather they didn't hear me talk to you." },
     { id = "g_default", text = "Speak softly in this room, {class}. The things I teach about are listening, even when the students aren't." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Sit down, warlock, and tell me what you've bound lately, and whether it's still afraid of you." },
@@ -51,7 +51,7 @@ P:NPC {
           text = "You've been dead, so you've seen things on the far side that my students only read about. Don't describe them in here, because the young ones would want to go and look." },
       },
       again = {
-        { id = "h_again", text = "Keep your voice down, whatever you want to know." },
+        { id = "h_again", text = "Whatever you want to know, ask it quietly." },
         { id = "h_again3", when = { class = "WARLOCK" }, text = "Ask what you need, warlock. Better you ask me than the thing that follows you about." },
         { id = "h_again2", text = "The demons aren't the only ones in Stonard with patience." },
       },
@@ -84,7 +84,7 @@ P:NPC {
     },
     place_tell = {
       lines = {
-        { id = "pt_default", text = "That the land out there is dead because of what our people did, and that the demons still wandering it were once called friends by orcs who thought they'd be rewarded. Then I let them go and look, and most of them come back much quieter than they left." },
+        { id = "pt_default", text = "I teach them the land out there is dead because of what our people did, and that the demons still wandering it were once called friends by orcs who thought they'd be rewarded. Then I let them go and look, and most of them come back much quieter than they left." },
       },
       choices = {
         { text = "The old warlocks were traitors. Their craft should die with them.", next = "BACK", reply = "Many would agree, and I'll not call them wrong. But a craft left unstudied is a craft the next fool stumbles into blind, and I'd rather he learned it from me.", fx = { align = { light = 1 } } },
@@ -680,7 +680,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good timing! I've three new failures and one thing that might be a success, and I want you to smell it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Mind the bench, take your lesson and go, because the green flask is in a mood and so am I." },
-    { id = "g_default", text = "Mind the bench, friend, and mind the green flask especially. It's been bubbling since morning and I'm not entirely sure why." },
+    { id = "g_default", text = "Careful round the bench, friend, and the green flask especially. It's been bubbling since morning and I'm not entirely sure why." },
     { id = "g_alch", when = { profession = "Alchemy" }, text = "An alchemist! Come and smell this, and tell me straight whether it smells like progress or like something died in it." },
     { id = "g_back", when = { metBefore = true }, text = "Come here, I've three new failures to show you and one thing that might be a success." },
   },
@@ -888,7 +888,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the spirits stir to greet you. Sit by the water with me, and we will listen together." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "The spirits are uneasy when you come near, and so am I. Say what you need, and then go." },
     { id = "g_default", text = "Peace, traveler. Speak softly here; the water is listening, and it has been sad a long time." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The spirits of this place remember you, and so do I." },
+    { id = "g_back", when = { metBefore = true }, text = "The spirits of this place bring you back, and they remember you, and so do I." },
     { id = "g_shaman", when = { class = "SHAMAN" }, text = "A shaman, come so far east. Sit, and let us hear what the swamp has to say to you." },
   },
 

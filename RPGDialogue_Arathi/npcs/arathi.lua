@@ -27,14 +27,14 @@ P:NPC {
     { id = "g_nelf_soft", when = { race = "NightElf", npcFlagBefore = "nials_nelf_soft" }, priority = 10,
       text = "Ah, the elf who told me Stromgarde has no stones left to throw. You were right, and I've not thrown any since." },
     { id = "g_prej1", when = { prejudiced = true }, text = "A rogue in my camp. Keep your hands out of my supplies and in plain sight, because the last one who walked in looking like you was a Syndicate scout." },
-    { id = "g_prej2", when = { prejudiced = true }, text = "I know that walk; it's a cutthroat checking for the exits. Stand where my sentries can see you, and then we'll talk." },
+    { id = "g_prej2", when = { prejudiced = true }, text = "That walk is a cutthroat checking for the exits. Stand where my sentries can see you, and then we'll talk." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "You've been in and out of Refuge Pointe and nothing's gone missing from the stores, and I can't say that of the last three sellswords Stromgarde sent me. Come in, then." },
     { id = "g_tent", text = "Captain Nials. Make it quick; the highlands don't wait, and neither do I." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the hills, are you? What did you find?" },
     { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "Not a word from you in {away}, and the highlands haven't got any quieter. Tell me you're back to stay a while." },
     { id = "g_away_long", when = { away = 60 }, text = "I'd stopped expecting you after {away} away, and I'm glad I was wrong. The Pointe needs everyone it can get, so get your kit squared away." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've hardened up since we last spoke, I can see it. Good, because the Syndicate and the ogres haven't softened any." },
-    { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear you leaned on someone here at the Pointe. Do that to the Syndicate all you like, but my people are on your side." },
+    { id = "g_word_scared", when = { word = "intimidated" }, text = "Someone here at the Pointe says you leaned on them. Do that to the Syndicate all you like, but my people are on your side." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Word around the Pointe is you've been pulling your weight for us. Keep that up and I'll stop asking what took you so long." },
   },
 
@@ -572,7 +572,7 @@ P:NPC {
     },
     worries = {
       { id = "wy_1", text = "That I'll lose Refuge Pointe before I ever see the inside of Stromgarde Keep again. I tell the soldiers we'll hold as long as it takes, and I don't know how long that is." },
-      { id = "wy_2", text = "That the families back home will stop waiting for their soldiers to come back. Without them, there's nothing left to fight for but stones." },
+      { id = "wy_2", text = "I'm afraid the families back home will stop waiting for their soldiers to come back. Without them, there's nothing left to fight for but stones." },
     },
     hopes = {
       { id = "hp_1", text = "To raise Stromgarde's banner over the keep again and hand it back to a kingdom that still has people in it. That's all I've wanted since the day it fell." },
@@ -610,7 +610,7 @@ P:NPC {
     kaldorei = { { id = "tp_kaldorei", text = "Not the elves Stromgarde remembers. The quel'dorei kept faith with Arathor for two thousand years, and the kaldorei have had a year to show us what they're worth." } },
     _gated = {
       { id = "gt1", text = "That's the camp's business, and I don't share it with people I haven't seen under arms. Prove yourself to Refuge Pointe first." },
-      { id = "gt2", text = "I know well enough, and I'm keeping it to myself for now. A captain doesn't talk freely to a stranger she's only just met." },
+      { id = "gt2", text = "Oh, I've an idea, but I'm keeping it to myself for now. A captain doesn't talk freely to a stranger she's only just met." },
     },
     knows = {
       { id = "tp_knows", text = "My scouts report everything they see in the highlands, and I listen to all of it. Ask, and keep it short." },
@@ -1040,7 +1040,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "You fight hard, {class}, and you fight for the Horde without asking what it pays. Hammerfall needs more like you." },
-      { id = "rg_earned", when = { fondness = "earned" }, text = "You have bled against the Witherbark and the Boulderfist for Hammerfall, and my grunts speak your name with respect. That is worth more than any medal." },
+      { id = "rg_earned", when = { fondness = "earned" }, text = "Against the Witherbark and the Boulderfist you have bled for Hammerfall, and my grunts speak your name with respect. That is worth more than any medal." },
       { id = "rg_orc", when = { race = "Orc" }, text = "You are of my blood, and you carry yourself like an orc who remembers the camps. Hammerfall is your home whenever you need it." },
       { id = "rg_al_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "You fight with honor and you keep your word, as the Warchief taught us. Doomhammer would have been proud to have you in his ranks." },
       { id = "rg_al_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "You fight like a rogue, and I don't care for that. Still, you've done much for Hammerfall, and I will not spit on that." },
@@ -1059,7 +1059,7 @@ P:NPC {
       { id = "wo_3", text = "Watch the humans at Refuge Pointe, who keep their swords sharp and their tempers sharper. There is no war between us now, but there could be by morning." },
     },
     worries = {
-      { id = "wy_1", text = "That the Witherbark and the Boulderfist will put their quarrels aside and come for Hammerfall together. If they do, these walls will not hold, and I know it." },
+      { id = "wy_1", text = "I dread the day the Witherbark and the Boulderfist put their quarrels aside and come for Hammerfall together. If they do, these walls will not hold, and I know it." },
       { id = "wy_2", text = "That Korin hides things from me to keep me from rushing into a fight. She is usually right to, and I hate that she is usually right." },
     },
     hopes = {
@@ -1095,7 +1095,7 @@ P:NPC {
     },
     _gated = {
       { id = "gt1", text = "That isn't for your ears yet. Fight for Hammerfall first, and then I'll decide what you've earned." },
-      { id = "gt2", text = "I know it, and I'll keep it until you've proven yourself to me. I don't share such things with those I haven't seen bleed for the Horde." },
+      { id = "gt2", text = "I have it, and I'll keep it until you've proven yourself to me. I don't share such things with those I haven't seen bleed for the Horde." },
     },
     knows = {
       { id = "tp_knows", text = "Hammerfall's scouts range far, and they tell me what they find. Ask, and I'll tell you what serves the Horde." },
@@ -1397,7 +1397,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come home to the fire, friend. The kodo hide is warm and waiting, as the plains wait for the spring rain." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "The fire welcomes you home, friend. The kodo hide is warm and waiting, as the plains wait for the spring rain." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You may rest here, for the Earth Mother turns no one away, but I will not sit with you tonight." },
     { id = "o_warchief_lesser", tags = { "news" }, when = { gossip = { topic = "warchief", stance = "lesser" } },
       text = "Gor'mul told the fire you said Thrall is no Doomhammer, and then he sat with the others for a whole evening. I've never seen him do that, so whatever you said, thank you." },
@@ -1441,7 +1441,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They come in angry and they leave tired, which I count as rest. The orcs here fight with a fury the Earth Mother would not recognise, and I think some of them no longer know how to stop." } },
       choices = {
-        { text = "A warrior has to master his fury, or it masters him.", next = "BACK", reply = "You have the old wisdom on your tongue, and you speak it well. I will tell it to the next young grunt who breaks a table in my common room.", fx = { align = { order = 1 } } },
+        { text = "A warrior has to master his fury, or it masters him.", next = "BACK", reply = "The old wisdom is on your tongue, and you speak it well. I will tell it to the next young grunt who breaks a table in my common room.", fx = { align = { order = 1 } } },
         { text = "Fury is strength, and the Highlands need strength more than calm.", next = "BACK", reply = "Perhaps, for a while, but fury is a fire that eats the grass it stands on. I hope it serves you better than it served the orcs.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Adegwa?", next = "BACK" },
       },
@@ -1494,7 +1494,7 @@ P:NPC {
           text = "Welcome at my fire, healer, and doubly so. The grunts bring me their bruises and their bad dreams, and I'd be glad of someone who can mend more than I can with tea." },
         { id = "h_default", key = true,
           text = "I am Innkeeper Adegwa, a tauren among orcs, far from Mulgore's grass. Every fort needs a fire, and this one is mine." },
-        { id = "h_grass", when = { metBefore = true }, text = "I keep a little pot of Mulgore grass by the door, and it doesn't like the Highlands, but neither did I, at first. We're both getting used to it." },
+        { id = "h_grass", when = { metBefore = true }, text = "There's a little pot of Mulgore grass by the door, and it doesn't like the Highlands, but neither did I, at first. We're both getting used to it." },
         { id = "h_night", when = { timeOfDay = "night" }, text = "The grunts sing old war songs after dark, and I don't know the words, so I hum, and they let me." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" },
           text = "There is a cold in you that the hearth cannot reach, {class}. Sit closer anyway, and I will not ask what follows you." },

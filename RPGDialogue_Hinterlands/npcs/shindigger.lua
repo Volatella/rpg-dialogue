@@ -233,7 +233,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and how delightful! I trust you've come for business of a liquid nature, as I've saved the finest ripple for you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I trust your business is brief, as I have little patience for those who don't buy." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I trust your business is brief, as I have little patience for those who don't buy." },
     { id = "g_default", text = "Good day to you. I trust your arrival portends business of a liquid nature?" },
     { id = "g_back", when = { metBefore = true }, text = "You return, and on foot, which suggests you have not yet sampled Rhapsody's wares." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and the ripple has only improved in your absence, as the best things do." },

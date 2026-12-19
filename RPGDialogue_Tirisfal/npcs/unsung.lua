@@ -22,7 +22,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Your sword's still in your hand, which I always look for first. Come here and show me what you've learned." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here for your drills? Stand where I can see you, and keep your blade sheathed until I tell you otherwise." },
-    { id = "g_war", when = { class = "WARRIOR" }, text = "You came back with your sword still in your hand, and most fresh ones drop theirs in the first ditch. Come here and let me see how you hold it." },
+    { id = "g_war", when = { class = "WARRIOR" }, text = "Back with your sword still in your hand, and most fresh ones drop theirs in the first ditch. Come here and let me see how you hold it." },
     { id = "g_other", when = { ["not"] = { class = "WARRIOR" } }, text = "Not a warrior, then, but stand where I can see you all the same. The mindless ones wander in sometimes." },
   },
   notice = {
@@ -720,7 +720,7 @@ P:NPC {
     },
 
     danger = {
-      lines = { { id = "d_default", text = "Of course it is, and that's exactly why so few do it well. A demon is a contract with teeth, and if you read every word of the contract, the teeth stay on the other side." } },
+      lines = { { id = "d_default", text = "It is, and that's exactly why so few do it well. A demon is a contract with teeth, and if you read every word of the contract, the teeth stay on the other side." } },
       choices = {
         { text = "And if you don't read every word?", next = "danger_fail" },
         { text = "Let's talk about something else.", next = "BACK" },
@@ -813,7 +813,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome, welcome. Come and tell me what you've been up to, and mind the biting vials." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Need a potion? Mind the vials, touch nothing, and tell me what you want without making a fuss of it." },
-    { id = "g_shop", text = "Mind the vials; some of them bite, and the rest only eat through skin, which you'll hardly miss. What can I do for you?" },
+    { id = "g_shop", text = "Hands away from the vials; some of them bite, and the rest only eat through skin, which you'll hardly miss. What can I do for you?" },
     { id = "g_alch", when = { profession = "Alchemy" }, text = "Another alchemist, good. Come and tell me what you've been brewing." },
   },
   notice = {

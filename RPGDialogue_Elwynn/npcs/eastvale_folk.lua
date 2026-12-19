@@ -115,7 +115,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Not openly, but there's red linen drying on the line behind the mill some mornings, and nobody claims it. I'd tell Marshal Dughan, only I'm fond of the loggers, and I'd hate to find out which of them it belongs to." } },
       choices = {
         { text = "The truth must come out, whoever it touches.", next = "BACK", reply = "It must, I suppose, but I'd hate to be the one who tells it. Maybe you'll find out before I have to.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Leave it be, Sara. A man's past is his own.", next = "BACK", reply = "I keep telling myself the same, and it's good to hear someone say it. I'll keep my eyes on my needle.", fx = { align = { order = -1 } } },
+        { text = "Leave it be, Sara. A man's past is his own.", next = "BACK", reply = "That's what I tell myself, and it's good to hear someone say it. I'll keep my eyes on my needle.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Sara.", next = "BACK" },
       },
     },
@@ -147,7 +147,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "I'm listening, and so is the needle." },
-        { id = "h_again2", text = "Mind the thread while you think, and ask when you're ready." },
+        { id = "h_again2", text = "Don't tangle the thread while you think, and ask when you're ready." },
       },
       choices = {
         { text = "Thomas told you about Rolf's men, then.", next = "dd_rolf_sara", when = { questDone = TODO_QUEST("Discover Rolf's Fate") } },
@@ -455,7 +455,7 @@ P:NPC {
     },
     billy_know = {
       lines = {
-        { id = "bk_default", text = "I know the boy goes up toward the mine when he thinks nobody's watching. I'm a vine-hand, so I'm always watching; I'm just not telling." },
+        { id = "bk_default", text = "The boy goes up toward the mine when he thinks nobody's watching. I'm a vine-hand, so I'm always watching; I'm just not telling." },
       },
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "kobolds" } } } },
     },

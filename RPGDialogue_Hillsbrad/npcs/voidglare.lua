@@ -191,7 +191,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know a library's worth about magic and somewhat less about people, which suits me, so ask." } },
+    knows = { { id = "tp_knows", text = "My head holds a library's worth about magic and somewhat less about people, which suits me, so ask." } },
     background = { { id = "tp_bg", text = "The Undercity sent me to Tarren Mill to study, and I study, among other things." } },
     advice = { { id = "tp_ad", text = "Never trust a wizard's door that's left unlocked. It's either a trap or a joke, and both are at your expense." } },
     alterac = { { id = "tp_alterac", text = "There are ogres in the ruins, Syndicate in the hills and wizards in the crater, and Alterac has always been a crowded place to die." } },
@@ -292,7 +292,7 @@ P:NPC {
     },
     d2_mill2 = {
       lines = {
-        { id = "d2_mill2_1", text = "That the Magus studies the defences of Dalaran on behalf of the Dark Lady, which is true, and that the work is progressing, which is also true if you are generous about the word. I leave out the part where he talks about the Kirin Tor admitting him at last." },
+        { id = "d2_mill2_1", text = "My reports say the Magus studies the defences of Dalaran on behalf of the Dark Lady, which is true, and that the work is progressing, which is also true if you are generous about the word. I leave out the part where he talks about the Kirin Tor admitting him at last." },
       },
       choices = {
         { text = "Wise of you to leave that out.", next = "BACK" },
@@ -387,7 +387,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know elementals, Dalaran's habits and the Magus's moods, roughly in that order. Ask." } },
+    knows = { { id = "tp_knows", text = "My subjects are elementals, Dalaran's habits and the Magus's moods, roughly in that order. Ask." } },
     background = { { id = "tp_bg", text = "I keep things for the Magus: his specimens, his notes and, occasionally, his temper." } },
     advice = { { id = "tp_ad", text = "Hunt at the internment camp, not in Dalaran itself. It's safer, and the wizards there are careless." } },
     dalaran = { { id = "tp_dalaran", text = "Dalaran's bracers and tokens are for the Magus, and I gather them as best I can. Have you heard the one about the mage who walked into a ward? It came as quite a shock to him, and to the ward." } },

@@ -390,7 +390,7 @@ P:NPC {
     gd_br_spirit = {
       lines = { { id = "gd_br_spirit_l", text = "Spirit! Every Private who ever fell over a spear thinks the Earth Mother will catch them. She had courage, aye, but courage without drill is only a brave dying bravely. I gave her a way to live through it." } },
       choices = {
-        { text = "That's a fair point, Ghede.", next = "BACK", reply = "Of course it's a fair point. I've had thirty years to sharpen it." },
+        { text = "That's a fair point, Ghede.", next = "BACK", reply = "It's a fair point, all right. I've had thirty years to sharpen it." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

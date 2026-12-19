@@ -224,7 +224,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Come and show me your rods; I want to see whether the runes have settled." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Speak your business. I'll teach you, but I've no wish to share my workbench with you today." },
     { id = "g_default", text = "Oh, a visitor! What brings you all the way up the tower?" },
-    { id = "g_back", when = { metBefore = true }, text = "You came back, and I can tell you've been practising, haven't you?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back so soon, and I can tell you've been practising, haven't you?" },
   },
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },

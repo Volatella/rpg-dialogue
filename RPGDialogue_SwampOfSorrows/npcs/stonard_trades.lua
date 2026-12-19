@@ -191,7 +191,7 @@ P:NPC {
 
   topics = {
     background = { { id = "tp_ba", text = "I kept wolves for a raiding band in the Barrens, and when the band settled down, the wolves and I came east together. Only one of those wolves is left, and she's too old to leave the straw." } },
-    _none = { { id = "tp_none", text = "I know beasts, not that. Ask in the hall, where they talk about everything." } },
+    _none = { { id = "tp_none", text = "Beasts are my trade, not that. Ask in the hall, where they talk about everything." } },
   },
 }
 
@@ -821,6 +821,6 @@ P:NPC {
 
   topics = {
     background = { { id = "tp_ba", text = "I worked a forge for a war band, and when the war band settled, so did I. The forge is all I've ever really wanted." } },
-    _none = { { id = "tp_none", text = "I know iron. Ask Thultash the cook about the rest, because he'll talk for hours." } },
+    _none = { { id = "tp_none", text = "Iron's my trade. Ask Thultash the cook about the rest, because he'll talk for hours." } },
   },
 }

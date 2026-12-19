@@ -17,7 +17,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, come in, and welcome! There's a pie cooling just for you, and you've earned a slice, which is more than I say to most." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the sill, and keep your hands off the pies. I've not decided yet whether you're any better than that Maclure boy." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stay back from the sill, and keep your hands off the pies. I've not decided yet whether you're any better than that Maclure boy." },
     { id = "g_pie", text = "Mind the sill, there's pies cooling, so keep your hands off." },
     { id = "g_necklace", when = { questActive = TODO_QUEST("Lost Necklace") }, text = "Well? Has that Maclure boy confessed yet?" },
     { id = "g_after", when = { questDone = TODO_QUEST("Goldtooth") }, text = "My necklace, safe round my neck where it belongs. You're welcome in this kitchen any time." },
@@ -37,7 +37,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "That Maclure boy took it, and everyone knows it, so your spirits won't change my mind." } },
       choices = {
         { text = "Be sure before you blame, Bernice. Honesty matters.", next = "BACK", reply = "Honesty, is it? I'm being perfectly honest about who I think did it, thank you very much.", fx = { align = { honor = 1 } } },
-        { text = "Trust your instinct. You're probably right.", next = "BACK", reply = "I know I am, and it's nice to hear somebody say it for once. Gramma says I'm too quick, but Gramma's soft.", fx = { align = { honor = -1 } } },
+        { text = "Trust your instinct. You're probably right.", next = "BACK", reply = "Well, I am, and it's nice to hear somebody say it for once. Gramma says I'm too quick, but Gramma's soft.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -803,7 +803,7 @@ P:NPC {
       },
       choices = {
         { text = "Smart lad.", next = "BACK", reply = "Ma says so too, sometimes. Not often, though.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Your loss.", next = "BACK", reply = "I know, I know, but I like my skin where it is.", fx = { align = { honor = -1 } } },
+        { text = "Your loss.", next = "BACK", reply = "Sure, but I like my skin where it is.", fx = { align = { honor = -1 } } },
       },
     },
   },

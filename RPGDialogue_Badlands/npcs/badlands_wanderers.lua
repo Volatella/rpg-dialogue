@@ -195,7 +195,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know what's in every jar in this camp and roughly how far each one would throw you. Ask." } },
+    knows = { { id = "tp_knows", text = "There's not a jar in this camp I can't name, and I know roughly how far each one would throw you. Ask." } },
     background = { { id = "tp_bg", text = "I lived in Gnomeregan, once, mixing tonics for the engineers. Now I mix them for one man and a robot." } },
     advice = { { id = "tp_ad", text = "Always know where the nearest exit is, especially when someone says 'watch this.'" } },
     gnomeregan = { { id = "tp_gnomeregan", text = "I'd rather not, if it's all the same to you. I left a good laboratory there and a few better friends." } },

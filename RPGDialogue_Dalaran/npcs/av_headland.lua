@@ -222,7 +222,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and gladly met! You have fought with honor beside my warriors, and the Frostwolves count you among their own." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Thrall calls you allies, so I will call you one, though I will not pretend I am glad of it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You live. Thrall calls you allies, so I will call you one, though I will not pretend I am glad of it." },
     { id = "g_prej", when = { prejudiced = true }, text = "One of the Banshee Queen's dead, walking into a Frostwolf camp. Thrall calls you allies, so I'll call you one too, but my wolves can smell what you are, and so can I." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "Ha, the dead one! You've fought beside my warriors without once looking at them like supper, and I've stopped asking the shaman to bless the ground after you leave." },
     { id = "g_default", text = "You come to fight for Frostwolf? Then stand straight, for you will be tested." },
@@ -427,7 +427,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the valley, the clan and the enemy. Ask." } },
+    knows = { { id = "tp_knows", text = "Valley, clan, enemy: those I can speak of. Ask." } },
     background = { { id = "tp_bg", text = "A warrior of the Frostwolf, born in the snow and raised on the hunt." } },
     advice = { { id = "tp_ad", text = "Respect the cold, and it will kill the Stormpike before it kills you." } },
     alterac = { { id = "tp_alterac", text = "Our home, and we will not give it up to dwarves with shovels." } },

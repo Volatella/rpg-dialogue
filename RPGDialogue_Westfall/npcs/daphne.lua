@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, love, there you are! Mind the basket, and take an apple, a good one." },
-    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the basket, and mind yourself." },
+    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Leave the basket be, and yourself with it." },
     { id = "g_apples", text = "Mind the basket, love; those are the good apples." },
     { id = "g_valor", when = { questActive = TODO_QUEST("The Tome of Valor") }, text = "Duthorian Rall sent you? Then pick up a weapon, not an apple." },
     { id = "g_after", when = { questDone = TODO_QUEST("The Tome of Valor") }, text = "There's my defender! Take an apple, or take two; you've earned the good ones." },

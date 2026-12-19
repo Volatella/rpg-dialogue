@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Elune smiles on Thalanaar today, friend, for you have returned, and I am truly glad. Rest here; you have earned it many times over." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Thalanaar keeps its gates open, but I keep my own counsel, so tell me what you need." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You are back. Thalanaar keeps its gates open, but I keep my own counsel, so tell me what you need." },
     { id = "g_hello", text = "Welcome to Thalanaar, traveler. Rest, if you can; the road east is long and dry." },
     { id = "g_crone", when = { questActive = TODO_QUEST("The Crone of the Kraul") }, text = "The crone still lives, then. Gather your companions, and be careful in the Kraul." },
     { id = "g_crone_done", when = { questDone = TODO_QUEST("The Crone of the Kraul") }, text = "Razorflank is dead, and Heralath and Lonebrow are answered. Thank you, {name}." },
@@ -80,7 +80,7 @@ P:NPC {
       },
     },
     lonebrow_journal = {
-      lines = { { id = "lj_default", text = "That the quilboar of Razorfen are led by a crone who speaks with dark powers, and that Lonebrow stood his ground so Heralath could run, though Heralath didn't run far enough." } },
+      lines = { { id = "lj_default", text = "It says the quilboar of Razorfen are led by a crone who speaks with dark powers, and that Lonebrow stood his ground so Heralath could run, though Heralath didn't run far enough." } },
       choices = {
         { text = "Their courage shouldn't be wasted.", next = "lonebrow_stance" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -230,7 +230,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the road, the couriers, and the names of the scouts who didn't come back." } },
+    knows = { { id = "tp_knows", text = "Ask me of the road, the couriers, or the names of the scouts who didn't come back." } },
     background = { { id = "tp_bg", text = "A sentry of the Kaldorei, keeper of a small post on a long road.", next = "post" } },
     alliance = { { id = "tp_alliance", text = "A dwarf died in the Barrens for one of our scouts, and I keep his journal on my shelf. That is most of what I think of the Alliance.", next = "ally" } },
     grimtotem = { { id = "tp_b_grimtotem", text = "They watch us from the cliffs to the west and send riders to test the gate at dusk. I do not know what they want with a way-station, and I would rather not learn." } },
@@ -428,7 +428,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the Grimtotem camps, their patrols, and every cage they keep." } },
+    knows = { { id = "tp_knows", text = "I have counted the Grimtotem camps, their patrols, and every cage they keep." } },
     background = { { id = "tp_bg", text = "A Sentinel who came with the expedition and stayed in the hills.", next = "kindal" } },
     grimtotem = { { id = "tp_grim", text = "The Grimtotem are cruel to the forest and proud of it. I've no pity left for them." } },
     sentinels = { { id = "tp_b_sentinels", text = "We are Sentinels still, whatever our orders said. Guarding this forest is the oath, and nobody told us it stopped at the stronghold's walls." } },

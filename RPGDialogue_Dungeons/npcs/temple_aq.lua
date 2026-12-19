@@ -245,10 +245,10 @@ P:NPC {
     },
     worries = {
       { id = "wy_1", text = "That my father will never come back to himself, and that the blue flight will drift without him until there is nothing left to drift." },
-      { id = "wy_2", text = "That the young races will forget this place once its doors are closed again. Memory is short among you, and the things that sleep here are patient." },
+      { id = "wy_2", text = "My worry is that the young races will forget this place once its doors are closed again. Memory is short among you, and the things that sleep here are patient." },
     },
     hopes = {
-      { id = "hp_1", text = "That the Old God below never stirs again, and that no mortal after you ever has to see the inside of these chambers." },
+      { id = "hp_1", text = "I pray the Old God below never stirs again, and that no mortal after you ever has to see the inside of these chambers." },
       { id = "hp_2", text = "I would see the blue flight whole again over the northern seas, as it was before Deathwing's betrayal. It is a small hope, as dragons count them, but it is mine." },
     },
     favor = {
@@ -282,7 +282,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and I find I am glad of it. You waste less of my time than most, mortal." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Do not stand gawking, mortal, for the qiraji do not wait for idle talk." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Do not stand gawking, mortal, for the qiraji do not wait for idle talk." },
     { id = "g_default", text = "Do not stand gawking, mortal. Every moment you waste is one the qiraji use." },
     { id = "g_back", when = { metBefore = true }, text = "Still alive, I see. Good. I prefer allies who keep returning to ones who must be mourned." },
   },

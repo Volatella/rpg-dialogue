@@ -187,7 +187,7 @@ P:NPC {
     },
     origin_druids = {
       lines = {
-        { id = "od_default", text = "That the centaur are the children of a son of Cenarius and a princess of the earth, and that the father was murdered by his own children. If it's true, it explains much about the way they treat everyone else." },
+        { id = "od_default", text = "The druids say the centaur are the children of a son of Cenarius and a princess of the earth, and that the father was murdered by his own children. If it's true, it explains much about the way they treat everyone else." },
       },
       choices = {
         { text = "That's a dark tale.", next = "BACK", fx = { trait = { curious = 1 }, learn = { "cenarion_circle" } } },
@@ -250,7 +250,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bread and water, the usual price. Pay up, please." },
     { id = "g_default", text = "Have you eaten? You haven't; I can see it. Sit, and let me sell you something that isn't trail bread." },
     { id = "g_back", when = { metBefore = true }, text = "Still thin, I see. Desolace does that to everyone, so let's fix it." },
-    { id = "g_back2", when = { metBefore = true }, text = "You came back, and in time for the pot. Sit, sit." },
+    { id = "g_back2", when = { metBefore = true }, text = "You're just in time for the pot. Sit, sit." },
     { id = "g_away", when = { away = 14 }, text = "{away} out there, and I can see without asking that you did not eat properly." },
   },
 
@@ -540,7 +540,7 @@ P:NPC {
       },
     },
     kodo = {
-      lines = { { id = "kodo_d", text = "That the old kodo still walk there to die, and that a goblin called Smeed Scrabblescrew has set up north of it to round up the ones that aren't quite done. He pays in coin and kodo bone, and I pay him for the bone, so we get along well enough." } },
+      lines = { { id = "kodo_d", text = "I hear the old kodo still walk there to die, and that a goblin called Smeed Scrabblescrew has set up north of it to round up the ones that aren't quite done. He pays in coin and kodo bone, and I pay him for the bone, so we get along well enough." } },
       choices = {
         { text = "What good is kodo bone to you?", next = "kodo_bone" },
         { text = "A goblin profiting from dying kodo. Of course.", next = "BACK", reply = "He'd call it a service, and so would I, when the bone comes in cheap." },

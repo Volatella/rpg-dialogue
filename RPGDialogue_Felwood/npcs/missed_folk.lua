@@ -186,7 +186,7 @@ P:NPC {
     },
   },
   topics = {
-    knows = { { id = "tp_knows", text = "I know this wood, what ails it, and the little that we have learned of mending it. Ask, and I shall share whatever may help." } },
+    knows = { { id = "tp_knows", text = "This wood is my study: what ails it, and the little that we have learned of mending it. Ask, and I shall share whatever may help." } },
     background = { { id = "tp_background", text = "I gather for the Emerald Circle. My brother Tenell and I came here together, and neither of us will leave before the other." } },
     cenarion_circle = { { id = "tp_cenarion_circle", text = "We are their hands in Felwood. They send us seeds and counsel, and we send them back what we have learned." } },
     timbermaw = { { id = "tp_timbermaw", text = "They are the last furbolgs here who are still themselves. Earn their trust if you can, for the road north runs through their halls." } },
@@ -411,7 +411,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ishnu-alah, old friend. Bring your companion close; I will look at it first, and then we may talk as long as you like." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "If you have a beast to stable, I will see to it. I will see to it for the beast's sake, not yours." },
     { id = "g_default", text = "Ishnu-alah. If you have a beast with you, let me see its eyes and its paws before anything else." },
-    { id = "g_2", when = { metBefore = true }, text = "You return. And how is your companion's appetite? That is the first thing to go, in this wood." },
+    { id = "g_2", when = { metBefore = true }, text = "Back from the road, I see. And how is your companion's appetite? That is the first thing to go, in this wood." },
   },
   notice = {
     { id = "n_1", cat = "pet", when = { pet = { type = "Beast" } },

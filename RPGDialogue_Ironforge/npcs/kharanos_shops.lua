@@ -44,7 +44,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "That they're big an' hungry an' they come down when the snow's deep, an' a bear form won't make ye bigger than one. Go in pairs, keep a fire, an' don't follow one intae its cave." } },
+      lines = { { id = "xdruid_default", text = "Know that they're big an' hungry an' they come down when the snow's deep, an' a bear form won't make ye bigger than one. Go in pairs, keep a fire, an' don't follow one intae its cave." } },
       choices = {
         { text = "Good advice. I'll heed it and travel carefully.", next = "BACK", reply = "Then ye'll live tae spend more coin in my shop, which is the best outcome for both of us, an' for the yeti too.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I'll follow where the trail leads. That's a druid's way.", next = "BACK", reply = "I've sold candles tae a good few druids on that trail, an' some o' them didnae come back for more, so mind yerself.", fx = { align = { order = -1 } } },
@@ -104,7 +104,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "That the high snows aren't a game, an' the wendigos don't care how brave ye are. I've buried more than one bold lad who thought he could take on the whole mountain alone, an' I'd like tae bury fewer." } },
+      lines = { { id = "xapala_default", text = "They need tae hear that the high snows aren't a game, an' the wendigos don't care how brave ye are. I've buried more than one bold lad who thought he could take on the whole mountain alone, an' I'd like tae bury fewer." } },
       choices = {
         { text = "Courage means knowing when to stand together. I'll tell them so.", next = "BACK", reply = "That's it exactly, an' if ye can make the young ones believe it, ye'll have done more for Dun Morogh than half the guards.", fx = { align = { order = 1 } } },
         { text = "Some lessons can't be taught. They have to be lived.", next = "BACK", reply = "Aye, maybe, but I'd rather they lived through the lesson, an' some o' them dinnae, so tell them anyway an' hope it sticks.", fx = { align = { order = -1 } } },
@@ -494,7 +494,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Aye, an' I'll argue it wi' anyone, though I'll admit a priest an' a good coat o' mail together are better than either alone. The recruits who come back are the ones who wore my mail an' had a healer behind them." } },
+      lines = { { id = "xapriest_default", text = "I'll argue it wi' anyone, though I'll admit a priest an' a good coat o' mail together are better than either alone. The recruits who come back are the ones who wore my mail an' had a healer behind them." } },
       choices = {
         { text = "Faith saves more than mail ever could, Boran.", next = "BACK", reply = "Maybe it does. But I've seen faith an' mail together bring back more recruits than either alone.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You're right. Good mail is a prayer answered.", next = "BACK", reply = "Ha, I like that, an' I'll be tellin' the next priest who comes in, for a dwarf likes tae have his trade blessed now an' then.", fx = { align = { light = -1 } } },
@@ -582,7 +582,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe there's room for both peoples here.", next = "BACK", reply = "Maybe there is, an' I'd like tae think so, but the trolls havenae shown much sign o' wantin' tae share, so I'll keep sellin' armour.", fx = { align = { order = -1 }, affinity = -1 } },
-        { text = "Dun Morogh belongs to Ironforge now.", next = "BACK", reply = "Aye, an' it'll stay that way as long as there's dwarves willin' tae wear my armour an' stand in the snow tae keep it.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Dun Morogh belongs to Ironforge now.", next = "BACK", reply = "So it does, an' it'll stay that way as long as there's dwarves willin' tae wear my armour an' stand in the snow tae keep it.", fx = { align = { order = 1 }, affinity = 1 } },
       },
     },
 

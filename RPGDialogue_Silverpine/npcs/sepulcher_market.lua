@@ -197,7 +197,7 @@ P:NPC {
   },
   topics = {
     worgen = { { id = "tp_worgen", text = "Ask me what you like about the worgen, but don't ask me to sew their hides." } },
-    _none = { { id = "tp_none", text = "I know leather and saddles, and very little else worth repeating. Try Bates at the inn." } },
+    _none = { { id = "tp_none", text = "Leather and saddles, and very little else worth repeating. Try Bates at the inn." } },
   },
 }
 
@@ -277,7 +277,7 @@ P:NPC {
       },
     },
     troll = {
-      lines = { { id = "tl_default", text = "I know it, and I've had one apart to see how. You cut them short and thick and draw to the chest, which is why your hunters can shoot from a crouch in the brush. I can't get the wood to take that much bend, and it galls me." } },
+      lines = { { id = "tl_default", text = "Oh, it is, and I've had one apart to see how. You cut them short and thick and draw to the chest, which is why your hunters can shoot from a crouch in the brush. I can't get the wood to take that much bend, and it galls me." } },
       choices = {
         { text = "It's the horn backing that does it, not the wood.", next = "BACK", reply = "Horn! Of course it is. There, you've told me more in a breath than the Undercity has in a year.", fx = { affinity = 2 } },
         { text = "A bowyer keeps some secrets, Nadia.", next = "BACK", reply = "Wise. I'd not tell you mine either, if I had any left worth keeping." },

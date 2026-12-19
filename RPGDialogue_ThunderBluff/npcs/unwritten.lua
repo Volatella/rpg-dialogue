@@ -244,7 +244,7 @@ P:NPC {
     },
     x_seersa3 = {
       lines = {
-        { id = "xs3", text = "Keep your voice down, friend. Venture's tearing up Mulgore, and I'm selling to tauren. Think they'd buy my gift-wrap if they knew my cousin was cutting their trees?" },
+        { id = "xs3", text = "Not so loud, friend. Venture's tearing up Mulgore, and I'm selling to tauren. Think they'd buy my gift-wrap if they knew my cousin was cutting their trees?" },
       },
       choices = {
         { text = "I'll keep it quiet. Something else.", next = "BACK" },
@@ -366,7 +366,7 @@ P:NPC {
       },
     },
     w5_bridges2 = {
-      lines = { { id = "w5_bridges2_l", text = "That the tauren survived for a thousand years before the Horde. We did not need orcs to teach us war, or the dead to teach us magic. Magatha remembers. When the city is full of strangers and the tauren are guests in their own lodges, the others will remember too." } },
+      lines = { { id = "w5_bridges2_l", text = "We forget the tauren survived for a thousand years before the Horde. We did not need orcs to teach us war, or the dead to teach us magic. Magatha remembers. When the city is full of strangers and the tauren are guests in their own lodges, the others will remember too." } },
       choices = {
         { text = "The tauren should look to themselves first.", next = "BACK", reply = "So you listen. That is more than most. Speak with Magatha, if you have the courage.", fx = { align = { order = -1 } } },
         { text = "Cairne is right. The Horde is the tauren's strength.", next = "BACK", reply = "Walk on his bridges, then, and see how long the orcs remember they owe us.", fx = { align = { order = 1 } } },

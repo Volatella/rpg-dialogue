@@ -814,7 +814,7 @@ P:NPC {
       { id = "nt_2", text = "I wasn't the best of my lady's rangers in life, whatever the songs say. She named me Ranger Lord because I wouldn't stop trying, and I've never stopped since." },
     },
     knows = {
-      { id = "tp_knows", text = "I know these fields and the vermin crawling over them better than any living soul. Ask about these, and be brief about it." },
+      { id = "tp_knows", text = "No living soul knows these fields and the vermin crawling over them better than I do. Ask about these, and be brief about it." },
       { id = "tp_knows_cold", when = { disposition = { max = 34 } }, text = "I owe you nothing, so you'll get the short list. Ask about these, or leave my land." },
     },
     scarlet_crusade = { { id = "tp_scarlet", text = "Living fanatics who think fire cures death. They'll learn, and some of them I'll teach personally." } },

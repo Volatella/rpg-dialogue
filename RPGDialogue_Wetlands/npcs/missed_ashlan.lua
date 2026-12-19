@@ -97,7 +97,7 @@ P:NPC {
         { id = "h_again2", text = "Aye, go on, I can file an' listen." },
       },
       choices = {
-        { text = "We should win back Dun Modr fairly, by fighting for it.", next = "BACK", reply = "Aye, an' we will, someday, though the Dark Irons dinnae fight fair at all.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "We should win back Dun Modr fairly, by fighting for it.", next = "BACK", reply = "We will, someday, though the Dark Irons dinnae fight fair at all.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Poison the Dark Irons' wells. They'd do it to us.", next = "BACK", reply = "They would, an' that's what makes them Dark Irons. I'll no' sink tae it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "How did Dun Modr fall?", next = "fall" },
         { text = "How do you keep rifles working out here?", next = "rifles" },

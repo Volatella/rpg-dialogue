@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_default", text = "Keep your voice down near the nests, and keep walking if you've nothing to say." },
+    { id = "g_default", text = "Mind your voice near the nests, and keep walking if you've nothing to say." },
     { id = "g_back", when = { metBefore = true }, text = "Still in one piece, I see. The mountain hasn't eaten you yet, then." },
     { id = "g_warm", when = { metBefore = true, disposition = { min = 70 } }, text = "There you are! I was hoping you'd come back up this way; I've got opinions to share and nobody worth sharing them with." },
     { id = "g_cold", when = { disposition = { max = 34 } }, text = "Back already? Say your piece, and then let me get back to work." },
@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_hyjal", when = { origin = "nightelf_hyjal_survivor" }, text = "You were up here for the battle, weren't you? I was too young to stand on the line, and I've been trying to make up for it ever since, so tell me what you saw when you've a moment, because the elders never will." },
     { id = "g_away", when = { away = 14 }, text = "I'd started to think the mountain had eaten you after all, {away} without a word. Don't just stand there; tell me what you saw." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Look at you, you've grown a lot stronger since you were last up here, and about time, because this mountain needs people who can keep up." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone round on the mountain, which takes more patience than I've got, because I'd have told them they were wrong and walked off." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Talked someone round on the mountain, did you? That takes more patience than I've got, because I'd have told them they were wrong and walked off." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Somebody up here's furious with you, I hear, and I don't much care why, but the Talon's got enough trouble without people squabbling, so sort it out, would you?" },
   },
 
@@ -415,7 +415,7 @@ P:NPC {
         { id = "xn_default", text = "Every time I fly over the summit, I think we left our home to strangers and called it patience. The tree was burned and the Shan'do said it needed rest, and Teldrassil was planted far away in the sea. I understand it, all the same." },
       },
       choices = {
-        { text = "Teldrassil is our home now.", next = "BACK", reply = "I know it is, and I try to love it, but the summit was where our grandmothers sang, and Teldrassil still smells of sea to me.", fx = { align = { order = 1 } } },
+        { text = "Teldrassil is our home now.", next = "BACK", reply = "Yes, it is, and I try to love it, but the summit was where our grandmothers sang, and Teldrassil still smells of sea to me.", fx = { align = { order = 1 } } },
         { text = "Hyjal will always be home. We should return.", next = "BACK", reply = "You feel it too? Good, then I'm not the only fool on the mountain. One day we'll stand on that summit, you and I, and wave everyone home.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

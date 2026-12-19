@@ -134,7 +134,7 @@ P:NPC {
     },
     peace = {
       big = true,
-      lines = { { id = "pe_default", text = "Keep your voice down and I'll tell you. Thrall has had his fill of fighting, I think, and one day the war will end, or it won't. The difference may be whether some human lord believes we still bargain with demons. Keldran means to make peace a little easier to reach when the time comes." },
+      lines = { { id = "pe_default", text = "Come closer and I'll tell you. Thrall has had his fill of fighting, I think, and one day the war will end, or it won't. The difference may be whether some human lord believes we still bargain with demons. Keldran means to make peace a little easier to reach when the time comes." },
       },
       choices = {
         { text = "Then I'll help. Peace is worth the quiet work.", next = "BACK", reply = "Keldran will be glad of the help. He's been carrying letters to the coast alone for longer than he'd admit.", fx = { affinity = 1, align = { light = 1 } } },

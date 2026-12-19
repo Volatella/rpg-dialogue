@@ -322,7 +322,7 @@ P:NPC {
           text = "I'll teach you daggers if you like, though I suspect something else does most of your fighting for you." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Big shoulders, a warrior! You'll want to learn the crossbow, I expect, for there's nothing like a bolt to bring an ogre to you." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You carry a bow, I see! I teach crossbows, and I'll tell you now, they're better than rifles by every measure I've tested, whatever the dwarves say." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "I hear you have claws, druid! You probably fight with claws, which are basically daggers you never lose, and I'm a little bit jealous." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Claws! Somebody said you have claws, druid! You probably fight with claws, which are basically daggers you never lose, and I'm a little bit jealous." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Are those totems on your belt? You'll want maces and staves, I expect, and I teach neither, but you're welcome to try a dagger and tell me what the wind thinks of it." },
       },
       again = {
@@ -594,7 +594,7 @@ P:NPC {
     ravenholdt = { { id = "tp_ravenholdt", text = "If ye have tae ask about Ravenholdt, ye've no business there. That's all ye'll get from me, an' it's more than I tell the guards." } },
     syndicate = { { id = "tp_syndicate", text = "The Syndicate are thieves who think they're nobles, or nobles who think they're thieves. Either way, they make the rest o' us look bad." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's a fine place fer a rogue tae lose himself, if ye can keep yer purse away from the goblins. They're better at it than we are." } },
-    _none = { { id = "tp_none", text = "Never heard of it, an' if I had, I'd no' tell ye." } },
+    _none = { { id = "tp_none", text = "Doesnae ring a bell, an' if it did, I'd no' tell ye." } },
   },
 }
 

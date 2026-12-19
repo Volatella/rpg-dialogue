@@ -201,7 +201,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You have the bearing of the old Horde, before the blood and the shame, and I do not say that to many." },
+      { id = "dp_rg", text = "There is the bearing of the old Horde in you, before the blood and the shame, and I do not say that to many." },
     },
     grievance = {
       { id = "dp_gv", text = "You've no honor in how you deal with me, and an old orc remembers. Earn it back, or keep your distance." },

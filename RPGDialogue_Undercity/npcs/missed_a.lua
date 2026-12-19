@@ -17,7 +17,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you again. Stand by me at the edge, quietly, and I'll tell you which imp she's about to call before it arrives." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hush, and stand somewhere else, if you would. Mistress Pruitt notices who I keep company with." },
-    { id = "g_default", text = "Keep your voice down, if you please. Mistress Pruitt is lecturing, and she has a long memory for interruptions." },
+    { id = "g_default", text = "Quietly, if you please. Mistress Pruitt is lecturing, and she has a long memory for interruptions." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and between demonstrations too, which is the only safe time to talk to me." },
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "A practising warlock, standing in a lesson for beginners. I'll try not to be envious, though I make no promises." },
   },
@@ -226,7 +226,7 @@ P:NPC {
     },
     w3_list = {
       lines = {
-        { id = "w3_list_1", text = "I know he does, and I've told him that if my name goes on it, he's to spell it right and write \"fought well\" next to it. He went very quiet when I said that, and then he wrote it down in the margin, to be ready." },
+        { id = "w3_list_1", text = "Oh, he does, and I've told him that if my name goes on it, he's to spell it right and write \"fought well\" next to it. He went very quiet when I said that, and then he wrote it down in the margin, to be ready." },
       },
       choices = {
         { text = "That's grim, Alyssa.", next = "w3_grim" },

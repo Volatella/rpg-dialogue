@@ -16,7 +16,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_default", text = "Mind the shelves, please, and mind the ink; it's still wet on the top row." },
+    { id = "g_default", text = "Careful of the shelves, please, and mind the ink; it's still wet on the top row." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again. Come in. You've the look of someone who's run through their last scroll and felt the lack." },
     { id = "g_mage", when = { class = "MAGE" }, text = "You're no apprentice, by the look of you. Good; you'll know not to read a scroll of Intellect aloud in a crowded room." },
     { id = "g_warrior", when = { class = "WARRIOR" }, text = "A warrior. You'll want Strength or Protection, I expect, and you'll want me to skip the reading lesson. I won't." },
@@ -104,7 +104,7 @@ P:NPC {
     },
     gi_fav_guard = {
       lines = {
-        { id = "gifg_default", text = "I am glad someone understands. The Royal Library lends to anyone with a seal, and I have seen what comes back. Coffee rings. Pressed flowers. Once, a slice of ham used as a bookmark." },
+        { id = "gifg_default", text = "Finally, someone understands. The Royal Library lends to anyone with a seal, and I have seen what comes back. Coffee rings. Pressed flowers. Once, a slice of ham used as a bookmark." },
       },
       choices = {
         { text = "That's a crime against scholarship.", next = "BACK", fx = { affinity = 1 } },
@@ -419,7 +419,7 @@ P:NPC {
       { id = "rg_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "I like you, though I'll admit you smell faintly of the Lamb's cellar some days. I'll say no more about it, because you've never once asked me to copy anything I shouldn't." },
     },
     confide = {
-      { id = "cf_1", text = "I keep an unsealed master copy of every scroll I've ever sold, locked behind the counter. If the shop ever burned, that box is the only thing I'd carry out, and possibly the cat." },
+      { id = "cf_1", text = "Behind the counter, under lock, sits an unsealed master copy of every scroll I've ever sold. If the shop ever burned, that box is the only thing I'd carry out, and possibly the cat." },
       { id = "cf_2", text = "My apprentice Wenna writes the most crooked letters I've ever seen, but her seals are perfect, and a scroll lives or dies by its seal. I've never told her she's better at it than I am." },
       { id = "cf_3", text = "I came south from Dalaran just after the Second War meaning to stay two years, and here I am. I still keep my travelling case packed under the bed, though I couldn't tell you what for." },
     },
@@ -448,8 +448,8 @@ P:NPC {
       { id = "fv_2", text = "Look in on Milton Sheaf at the Library if you pass, and tell him Adair sends his regards and still maintains he's wrong about the Second War dates. It'll make his week." },
     },
     friendship = {
-      { id = "fr_1", text = "Of course, {name}, and I don't have many. I have Milton, who argues, and Wenna, who's paid, and the cat, who's indifferent, and now you." },
-      { id = "fr_2", text = "Of course I do. Friends are like good parchment, slow to come by and worth looking after properly, and I mean to look after this one." },
+      { id = "fr_1", text = "Gladly, {name}, and I don't have many. I have Milton, who argues, and Wenna, who's paid, and the cat, who's indifferent, and now you." },
+      { id = "fr_2", text = "I certainly do. Friends are like good parchment, slow to come by and worth looking after properly, and I mean to look after this one." },
       { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A friend, and a good one, the sort the Light would approve of, if it bothered with scribes. I've written your name in the margin of my prayer book, which I don't do lightly." },
     },
     never_told = {

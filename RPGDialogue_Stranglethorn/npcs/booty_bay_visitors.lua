@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and de loa have not taken you. Come closer, friend; de Zandalar are glad to see a blade dat stays sharp." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Come closer if you must, stranger, but de Zandalar do not forget dose who disappoint dem." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, you come back. Come closer if you must, stranger, but de Zandalar do not forget dose who disappoint dem." },
     { id = "g_default", text = "Come closer, stranger. De Zandalar do not shout across a crowded dock." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and de loa have not taken you yet. Dat is a good sign, though I would not lean on it." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and Zul'Gurub has not slept one night of it. Tell me you have been sharpening your blade, at least, for de loa have not been idle." },
@@ -416,7 +416,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know paper, scholar, and everything that's ever been written on it in this port, including some things that shouldn't have been." } },
+    knows = { { id = "tp_knows", text = "Paper's my business, scholar, and so is everything that's ever been written on it in this port, including some things that shouldn't have been." } },
     background = { { id = "tp_bg", text = "Ex-clerk of the Steamwheedle Cartel, now an independent man of letters, with a stall and a very good pen.", next = "past" } },
     advice = { { id = "tp_ad", text = "Read the scroll before the fight, scholar, not during it, because a raptor won't wait for you to find the right page." } },
     steamwheedle = { { id = "tp_steam", text = "The Cartel's paper is the best in the world, and they'll charge you for every sheet you ruin, which I know from experience." } },
@@ -726,7 +726,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the coast from the Cape to the Wild Shore, shipmate, and every Bloodsail sail I've seen on it." } },
+    knows = { { id = "tp_knows", text = "The coast from the Cape to the Wild Shore is my water, shipmate, and I've marked every Bloodsail sail I've seen on it." } },
     background = { { id = "tp_bg", text = "Westfall farm boy turned sailor, now master of the Saltpenny under the Baron's letter of marque.", next = "marque" } },
     advice = { { id = "tp_ad", text = "Never wade where you can't see your feet, shipmate, not on this coast." } },
     bloodsail = { { id = "tp_blood", text = "Red sashes, black hearts and leaky brigs, shipmate, and all of it's lawful prize to me." } },
@@ -881,7 +881,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know every rut in the jungle road, partner, and who's waitin' in the trees beside it." } },
+    knows = { { id = "tp_knows", text = "Every rut in the jungle road's an old friend, partner, and I know who's waitin' in the trees beside it." } },
     background = { { id = "tp_bg", text = "Mule boy at nine, caravan boss at thirty, and still on the Steamwheedle's road twenty-two years on.", next = "past" } },
     advice = { { id = "tp_ad", text = "Stay on the road, partner, and if you hear a raptor call, don't call back." } },
     kurzen = { { id = "tp_kurzen", text = "Soldiers gone bad, with rifles and empty stomachs, partner, and they eat my flour." } },

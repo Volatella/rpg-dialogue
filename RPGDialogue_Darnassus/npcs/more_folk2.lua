@@ -371,7 +371,7 @@ P:NPC {
 
   topics = {
     background = { { id = "tp_background", text = "I keep the tallies of the Darnassus auction house. My columns agree, and I intend that they shall go on agreeing." } },
-    warsong = { { id = "tp_warsong", text = "I know how Ashenvale fares by the price of a healing draught. It has been high for some months." } },
+    warsong = { { id = "tp_warsong", text = "The price of a healing draught tells me how Ashenvale fares. It has been high for some months." } },
     sentinels = { { id = "tp_sentinels", text = "The Sentinels buy arms here for their recruits, who are younger each season. The figures say so, and figures do not exaggerate." } },
     advice = { { id = "tp_advice", text = "Price your goods by what they cost you, and never by what you hope for. Hope is not a figure." } },
     _none = { { id = "tp_none", text = "I have no column for that. Ask Tolon, who answers questions for the house." } },
@@ -435,7 +435,7 @@ P:NPC {
     },
     cz_dwarves = {
       lines = {
-        { id = "cz_dwarves_1", text = "That they love stone and ale and argument, and that they will argue about the price of a gem for an hour and then buy it gladly. I like them very much, though Golothas finds them exhausting." },
+        { id = "cz_dwarves_1", text = "They love stone and ale and argument, and they will argue about the price of a gem for an hour and then buy it gladly. I like them very much, though Golothas finds them exhausting." },
       },
       choices = {
         { text = "And the humans?", next = "cz_humans" },
@@ -768,7 +768,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Let me see what you carry. Hm. Poorly kept." },
     { id = "g_hello", text = "Good day. Swords for one hand and daggers for the other. Let me see what you carry now, so that I know how low to set my hopes." },
     { id = "g_back", when = { metBefore = true }, text = "Back, and still using that? I thought I had talked you out of it. Very well, show me the edge." },
-    { id = "g_rogue", when = { class = "ROGUE" }, text = "You have a pair of daggers and you came in by the side stair. I shall not ask why. I shall only say that mine are sharper." },
+    { id = "g_rogue", when = { class = "ROGUE" }, text = "Two daggers, and you came in by the side stair. I shall not ask why. I shall only say that mine are sharper." },
   },
 
   notice = {
@@ -809,7 +809,7 @@ P:NPC {
     },
     x5_daggers2 = {
       lines = {
-        { id = "x5_daggers2_default", text = "That the blade snapped on an orc's armor, which tells me nothing, because everything snaps on an orc's armor. I write back that they should stab where the armor is not, and they write back words I shall not repeat." },
+        { id = "x5_daggers2_default", text = "Their letter says the blade snapped on an orc's armor, which tells me nothing, because everything snaps on an orc's armor. I write back that they should stab where the armor is not, and they write back words I shall not repeat." },
       },
       choices = {
         { text = "Good advice, if hard to follow.", next = "BACK", reply = "It's the only advice I have ever needed." },
@@ -1442,7 +1442,7 @@ P:NPC {
     },
     buys2 = {
       lines = {
-        { id = "buys2_default", text = "That they are never to carry it into the Enclave, nor raise it near an ancient, nor so much as lean it against a living trunk. An ancient of war remembers axes, friend, and it will not stop to ask whose side you are on. One lad forgot. He was thrown a fair distance, and he lived." },
+        { id = "buys2_default", text = "I tell them never to carry it into the Enclave, nor raise it near an ancient, nor so much as lean it against a living trunk. An ancient of war remembers axes, friend, and it will not stop to ask whose side you are on. One lad forgot. He was thrown a fair distance, and he lived." },
       },
       choices = {
         { text = "I'll keep mine well away from the ancients.", next = "BACK", fx = { trait = { cautious = 1 } } },
@@ -2552,7 +2552,7 @@ P:NPC {
         { id = "trianna2_default", text = "That we live in a city now. We no longer walk the forest by night, most of us. We walk on terraces and we stand in the bank. If that is how we are to live from now on, her sleeve is the right one. I keep to mine because I hope that it is not." },
       },
       choices = {
-        { text = "Then your robes are a kind of faith.", next = "BACK", reply = "You have seen further into my stall than most. Thank you.", fx = { trait = { pious = 1 } } },
+        { text = "Then your robes are a kind of faith.", next = "BACK", reply = "Few look as far into my stall as you have. Thank you.", fx = { trait = { pious = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -2913,7 +2913,7 @@ P:NPC {
     },
     where3 = {
       lines = {
-        { id = "where3_default", text = "That the tree is well, that the Temple worries too much, and that nobody has asked their opinion. He says it to everyone, so he must mean it. I am only a seller of torches, and I do not know who has the right of it. But I notice that the Temple has stopped sending him honey cakes at the festival." },
+        { id = "where3_default", text = "He tells me the tree is well, that the Temple worries too much, and that nobody has asked their opinion. He says it to everyone, so he must mean it. I am only a seller of torches, and I do not know who has the right of it. But I notice that the Temple has stopped sending him honey cakes at the festival." },
       },
       choices = {
         { text = "That tells its own tale. Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } },
@@ -3534,7 +3534,7 @@ P:NPC {
     },
     xdruid = {
       lines = {
-        { id = "xdruid_default", text = "You have been where it is bad. Sit down. There is no shame in a pouch that empties quickly, for it means that you were needed. But the working takes something from the one who does it, and no seed pays that part. Rest, before you go back." },
+        { id = "xdruid_default", text = "You've been somewhere bad; I can see it. Sit down. There is no shame in a pouch that empties quickly, for it means that you were needed. But the working takes something from the one who does it, and no seed pays that part. Rest, before you go back." },
       },
       choices = {
         { text = "I will rest. Thank you, Cyroen.", next = "BACK", fx = { affinity = 1 } },
@@ -3597,7 +3597,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Good day, friend. Tell me your company's name, and I'll design something splendid." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Good day. Tell me what your company stands for. Quickly." },
     { id = "g_hello", text = "Good day. I design the tabards that companies wear. Before we speak of colours, tell me what your company has sworn to do." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Does the emblem still fit what your company has become? They change, and the cloth ought to follow." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. Does the emblem still fit what your company has become? They change, and the cloth ought to follow." },
     { id = "g_out", when = { race = { "Human", "Dwarf", "Gnome" } }, text = "A guest of the Alliance. Your peoples love their heraldry, I know. I shall do my best not to put a lion on it." },
   },
 

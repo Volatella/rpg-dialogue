@@ -274,7 +274,7 @@ P:NPC {
     },
     report = {
       lines = {
-        { id = "r_default", key = true, text = "That the Scourge we see this far inland aren't slipping past our defenses. I've watched our forces at the Bulwark and the eastern waystation for some time, and it would take an army to break through them, so I think these new Scourge are being made here, inside our borders, by some enemy we haven't yet seen." },
+        { id = "r_default", key = true, text = "It said the Scourge we see this far inland aren't slipping past our defenses. I've watched our forces at the Bulwark and the eastern waystation for some time, and it would take an army to break through them, so I think these new Scourge are being made here, inside our borders, by some enemy we haven't yet seen." },
       },
       choices = {
         { text = "Dillinger says the walls are failing.", next = "dillinger" },
@@ -309,7 +309,7 @@ P:NPC {
       },
       choices = {
         { text = "Dillinger. Trust the walls' reports, not hunches.", next = "BACK", reply = "Reports have names and dates on them, and hunches don't. I'll keep mine to myself until I can put a name to one of them.", fx = { align = { order = 1 } } },
-        { text = "You. Something here is working against us.", next = "BACK", reply = "Keep your voice down when you say it. Whoever it is, I'd rather they didn't know we're both watching.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "You. Something here is working against us.", next = "BACK", reply = "Say that softly. Whoever it is, I'd rather they didn't know we're both watching.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -598,7 +598,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, friend. Billmuth says I talk about you more than I ought, and I suppose he's right." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Heads down, you. The Scarlets are over the rise, and I've no time to keep watch for you as well." },
     { id = "g_default", text = "Keep your head down. The Scarlets' camp is just over the rise." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back. I'm still here, and I'm still breathing, in a manner of speaking." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are. I'm still here, and I'm still breathing, in a manner of speaking." },
   },
 
   notice = {
@@ -1755,6 +1755,6 @@ P:NPC {
   },
   topics = {
     lordaeron = { { id = "tp_lord", text = "I served its banner, I am sure of that much. If it has fallen, I would rather you did not tell me how." } },
-    _none = { { id = "tp_none", text = "I know only this ring and my oath, traveller, and little of the world beyond it now." } },
+    _none = { { id = "tp_none", text = "Only this ring and my oath are left to me, traveller, and I know little of the world beyond it now." } },
   },
 }

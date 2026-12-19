@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "You have climbed far. Rest; the cliff is quiet, and the ruins below are not." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The divine path keeps bringing you to my fire." },
+    { id = "g_back", when = { metBefore = true }, text = "Again you come. The divine path keeps bringing you to my fire." },
     { id = "g_salve", when = { questDone = TODO_QUEST("The Ichor of Undeath") }, text = "The salve is nearly whole, thanks to you. Felwood may yet remember what clean water tastes like." },
     { id = "g_cold", when = { reputation = { faction = "Timbermaw Hold", max = "unfriendly" } }, text = "You smell of my people's blood. Speak, but do not come closer." },
   },
@@ -499,7 +499,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "I keep a list of customers who went looking for dragonscale and didn't come back, and it's longer than I'd like. The blue dragons over the ruins don't care what your spirits say about it. Ask your elements for luck before you ask them for anything else." } },
+      lines = { { id = "xhsham_default", text = "There's a list in my ledger of customers who went looking for dragonscale and didn't come back, and it's longer than I'd like. The blue dragons over the ruins don't care what your spirits say about it. Ask your elements for luck before you ask them for anything else." } },
       choices = {
         { text = "The spirits will guide me. I'll be careful with the dragons.", next = "BACK", reply = "May they guide you well, because the dragons won't. I'll keep your name off the list if I can.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll take what scales I need and come back for more.", next = "BACK", reply = "More? You'll be lucky to get the first lot. I'll have the ink ready.", fx = { align = { order = -1 } } },
@@ -923,7 +923,7 @@ P:NPC {
     steamwheedle = { { id = "tp_steamwheedle", text = "The Cartel's got a lovely clause in my contract about not being stabbed by the client, and the elves didn't read it. I'm filing a complaint, in triplicate." } },
     venture_company = { { id = "tp_venture_company", text = "The Venture Company would strip this coast in a month if the naga let them, and they'd sell the ruins to the Kirin Tor by the brick. I'd do it in a year and charge more." } },
     dalaran = { { id = "tp_dalaran", text = "Dalaran mages pay through the nose for anything with Highborne writing on it. If you ever find yourself in that city, mention my name, and charge more." } },
-    _none = { { id = "tp_none", text = "Never heard of it, and if it's not for sale, I don't care." } },
+    _none = { { id = "tp_none", text = "Name means nothing to me, and if it's not for sale, I don't care." } },
   },
 }
 
@@ -939,10 +939,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, {name}, and I'm glad. Most people who see this cove don't return, but you've a stout heart, I think." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on my shore, {name}, and I'm glad. Most people who see this cove don't return, but you've a stout heart, I think." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back. I've too many drowned sailors on my mind to talk for long, so please, say what you need." },
     { id = "g_default", text = "Ahoy, {name}. Not a pretty sight, is it?" },
-    { id = "g_back", when = { metBefore = true }, text = "You came back. Most people who see this cove don't." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again? Most people who see this cove never return." },
     { id = "g_held", when = { questDone = TODO_QUEST("A Crew Under Fire") }, text = "There's the one who held the barricade with us! The crew still talks about you." },
   },
 
@@ -1108,7 +1108,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know ships, the sea and this cursed bit of shore. Ask what you like." } },
+    knows = { { id = "tp_knows", text = "I can tell you of ships, the sea and this cursed bit of shore. Ask what you like." } },
     background = { { id = "tp_bg", text = "Captain of the Horizon Scout, out of Theramore. I'll be a captain again when I have a ship.", next = "wreck" } },
     advice = { { id = "tp_ad", text = "Never anchor off Azshara after dark. If I'd known that a week ago, I'd still have a ship, and my cabin boy would still have both his boots." } },
     horizon_scout = { { id = "tp_scout", text = "My ship, and the best on the coast, until the reef and the naga had her.", next = "wreck" } },
@@ -1208,7 +1208,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Tymor's a mage in Ironforge, and he reckons these Highborne runes have somethin' tae teach the Mystic Ward. I fly 'em home, he reads 'em, and I'm none the wiser, which suits me fine as long as he pays the fuel." } },
       choices = {
-        { text = "Knowledge like that should be studied carefully.", next = "BACK", reply = "Aye, an' Tymor's the man for it. Carefully's the only way he does anythin'.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Knowledge like that should be studied carefully.", next = "BACK", reply = "Then Tymor's the man for it. Carefully's the only way he does anythin'.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Old runes are best left in the ruins.", next = "BACK", reply = "Mebbe so, but Tymor's payin' me tae fly 'em, so I'll fly 'em. Ye can argue wi' him in Ironforge.", fx = { align = { order = -1 } } },
         { text = "Fly safe, Xiggs.", next = "BACK" },
       },

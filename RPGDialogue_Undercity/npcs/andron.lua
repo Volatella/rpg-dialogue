@@ -153,7 +153,7 @@ P:NPC {
     },
 
     ledger = {
-      lines = { { id = "le_default", text = "Of course they do. The ledger's on the bookshelf behind me; take it with my regards, and tell them I'd like it to be you who comes next time, because you've a trustworthy face." } },
+      lines = { { id = "le_default", text = "They do indeed. The ledger's on the bookshelf behind me; take it with my regards, and tell them I'd like it to be you who comes next time, because you've a trustworthy face." } },
       choices = {
         { text = "I'll be sure to tell them.", next = "BACK", fx = { trait = { discreet = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },

@@ -128,7 +128,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_rfd_default", text = "Then the dead have one less nest in Kalimdor, and I am grateful. The quilboar were foolish to welcome the lich Amnennar into their Downs, but I do not wish their fate on any people, even those who have raided our herds." } },
       choices = {
-        { text = "Even the quilboar deserved to be spared that fate.", next = "BACK", reply = "You have a generous heart, and I am glad of it. No people should be made into the dead's own weapon, however foolish their choices.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Even the quilboar deserved to be spared that fate.", next = "BACK", reply = "Yours is a generous heart, and I am glad of it. No people should be made into the dead's own weapon, however foolish their choices.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The quilboar chose their allies, Chieftain. They earned their end.", next = "BACK", reply = "Perhaps they did, and the Earth Mother will weigh it as she weighs all things. Still, I take no joy in it, and I hope you take none either.", fx = { align = { light = -1 } } },
         { text = "Surely the Scourge won't come so far south?", next = "xcl_rfd2" },
       },
@@ -616,7 +616,7 @@ P:NPC {
       big = true,
       narr = "He looks south past the totem poles of the rise, toward the Needles, for a long moment before he speaks.",
       lines = {
-        { id = "dd_grimtotem_1", text = "I know, and I know why. They raid our caravans and kill our hunters and say the land belongs to the tauren alone, and they would burn the Horde to prove it. Yet I gave Magatha a place on Elder Rise in the hope that her people would come home, and every Grimtotem you bury is one who never will." },
+        { id = "dd_grimtotem_1", text = "Yes, and I know why. They raid our caravans and kill our hunters and say the land belongs to the tauren alone, and they would burn the Horde to prove it. Yet I gave Magatha a place on Elder Rise in the hope that her people would come home, and every Grimtotem you bury is one who never will." },
         { id = "dd_grimtotem_gt", when = { origin = "tauren_grimtotem_born" }, text = "You of all people know what it costs. You were born among them and chose the Bloodhoof, and now you have spilled the blood of the tribe that raised you. I hope you have someone to sit with when the nights are long." },
       },
       choices = {
@@ -774,7 +774,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "The land is a friend to you and not a road, {name}, and that is how a tauren judges anyone. The Earth Mother knows her own." },
-      { id = "rg_2", when = { fondness = "earned" }, text = "You have done much for my people and asked little in return. An old bull remembers the ones who carried water when the herd was thirsty." },
+      { id = "rg_2", when = { fondness = "earned" }, text = "My people owe you much, and you have asked little in return. An old bull remembers the ones who carried water when the herd was thirsty." },
       { id = "rg_3", when = { fondness = "town" }, text = "Thunder Bluff speaks well of you, from the braves on the lifts to the elders on their rises. My people are slow to praise, so their words weigh much." },
       { id = "rg_al", when = { alignment = { axis = "honor", min = 30 } }, text = "Your word is as firm as the mesas, {class}. I have known chieftains who could not say the same, and I have outlived most of them." },
     },
@@ -831,7 +831,7 @@ P:NPC {
     },
     knows = {
       { id = "tp_knows", text = "Many voices come up the lifts to the High Rise, and an old bull listens to all of them. Ask me about these, and I'll tell you what I've heard." },
-      { id = "tp_knows_warm", when = { disposition = { min = 65 } }, text = "You have walked with honor among my people, so ask freely, and I'll answer as I would my own son." },
+      { id = "tp_knows_warm", when = { disposition = { min = 65 } }, text = "You walk with honor among my people, so ask freely, and I'll answer as I would my own son." },
       { id = "tp_knows_cold", when = { disposition = { max = 34 } }, text = "I will answer you, because the tauren do not turn away a question, but I will not pretend to trust you yet." },
     },
     cenarion_circle = { { id = "tp_circle", text = "That is Hamuul's road, and the night elves let him walk it, some more gladly than others. I'm proud of him." } },
@@ -1225,7 +1225,7 @@ P:NPC {
       lines = { { id = "dr_st2_default", text = "Someone should, and I've asked Remulos who, and he gives me the patient look the keepers give everyone. A druid who goes into the Dream to fetch Malfurion may not come back as themselves; you've only to ask Nara about the Druids of the Fang to know that." } },
       choices = {
         { text = "Then I'd go, if the Circle asked. Someone must.", next = "d_road",
-          reply = "I know you would, and that's precisely why I'll argue against it for as long as I can. Be brave in the waking world first, young one.",
+          reply = "I don't doubt you would, and that's precisely why I'll argue against it for as long as I can. Be brave in the waking world first, young one.",
           fx = { affinity = 1, align = { light = 1 }, trait = { brave = 1 } } },
         { text = "Malfurion chose his sleep. Let him find his own way back.", next = "d_road",
           reply = "That's colder than I'd like, and truer than I'd like, both at once. He did choose it, and I've no right to resent him for it, though some nights I do.",
@@ -1306,7 +1306,7 @@ P:NPC {
     taught = {
       big = true,
       lines = {
-        { id = "t_default", text = "That the wild isn't something you command; it's something you join. I was the first of my people in twenty generations to hear that, and I mean not to be the last." },
+        { id = "t_default", text = "He taught me the wild isn't something you command; it's something you join. I was the first of my people in twenty generations to hear that, and I mean not to be the last." },
       },
       choices = {
         { text = "I've my own view of the night elves, Arch Druid.", next = "op_night_elves" },
@@ -1363,7 +1363,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "There's a balance in you, {name}, the kind that comes slowly and does not leave easily. The wild would find you a good companion." },
-      { id = "rg_2", when = { fondness = "earned" }, text = "You have done the Circle's work without being asked, and the land remembers such things longer than people do. So do I." },
+      { id = "rg_2", when = { fondness = "earned" }, text = "You did the Circle's work without being asked, and the land remembers such things longer than people do. So do I." },
       { id = "rg_3", when = { class = "DRUID" }, text = "You walk the druid's path with patience, and that is the hardest lesson Malfurion ever taught me. I am glad to see it in you." },
       { id = "rg_al", when = { alignment = { axis = "light", min = 30 } }, text = "There is a gentleness in you that the land answers, {name}. The Emerald Dream would know your face if you ever walked there." },
     },
@@ -1425,7 +1425,7 @@ P:NPC {
     cenarion_circle = { { id = "tp_circle", text = "No tauren stands higher in it than I do, which mostly means I'm the one who gets glared at in Darnassus. Remulos is kinder." } },
     emerald_dream = {
       { id = "tp_emerald_dream", text = "The Emerald Dream is the world as it was meant to be, and the druids walk it in sleep. Something has begun to trouble it, and I fear what that means for the waking world." },
-      { id = "tp_emerald_dream2", when = { class = "DRUID" }, text = "You have walked in the Dream yourself, so you know what I mean when I say the green has turned grey at the edges. Watch for it, and tell me if you see it spread." },
+      { id = "tp_emerald_dream2", when = { class = "DRUID" }, text = "You've walked in the Dream yourself, then, so you know what I mean when I say the green has turned grey at the edges. Watch for it, and tell me if you see it spread." },
     },
     green_dragons = { { id = "tp_green_dragons", text = "The green dragons serve Ysera, the Dreamer, and they guard the gates to the Dream. Some of them have grown strange of late, and I do not know why." } },
     malfurion = { { id = "tp_malfurion", text = "Malfurion Stormrage taught me the druid's path when no tauren had walked it before. I owe him more than I can repay, and I mean to spend my life trying." } },
@@ -1503,7 +1503,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "That they're strong and brave and far too quick to fight, though I'll admit some of my cubs are the same. A bear and a warrior both stand in front of the danger, so I'd say we have more in common than either of us likes to admit." } },
+      lines = { { id = "xwarcl_default", text = "I'd say they're strong and brave and far too quick to fight, though I'll admit some of my cubs are the same. A bear and a warrior both stand in front of the danger, so I'd say we have more in common than either of us likes to admit." } },
       choices = {
         { text = "Then we stand together, druid, bear and warrior.", next = "BACK", reply = "Then the bear and the warrior will hold the line, and I'll be glad of the company. Come and spar with my cubs sometime, they need humbling.", fx = { align = { honor = 1 } } },
         { text = "A warrior doesn't need a druid's approval, Turak.", next = "BACK", reply = "No, but you might want a druid's healing someday, and it's given freely. Keep your pride, warrior, and I'll keep my paws ready.", fx = { align = { honor = -1 } } },
@@ -1822,7 +1822,7 @@ P:NPC {
       choices = { { text = "I'll come back each night.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } } },
     },
     hunter = {
-      lines = { { id = "hu_default", text = "I know the moment you mean, when the hunt turns around and the beast looks back at you, because I hunted too, before the call. Don't lose the hunter's eye, young one; a druid who can track is twice as useful to the Arch Druid." } },
+      lines = { { id = "hu_default", text = "I remember the moment you mean, when the hunt turns around and the beast looks back at you, because I hunted too, before the call. Don't lose the hunter's eye, young one; a druid who can track is twice as useful to the Arch Druid." } },
       choices = { { text = "I'll keep both eyes open.", next = "BACK", fx = { affinity = 2 } } },
     },
     skyborne = {
@@ -1891,7 +1891,7 @@ P:NPC {
     { id = "g_crone", text = "Hm. Another one come to stare at the old crone. Well, stare, and then be useful or be gone." },
     { id = "g_tauren", when = { race = "Tauren" }, text = "A child of the plains, good. You at least have the sense to be born tauren." },
     { id = "g_away", when = { away = 14 }, text = "So you've been gone {away}, and now you've crawled back up to Elder Rise. Well, I hope you've brought something more useful than your face." },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear someone in this city swallowed a story of yours whole. How clever of you, child, and how very foolish of them." },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "Someone in this city swallowed a story of yours whole, they tell me. How clever of you, child, and how very foolish of them." },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "They say you made someone back down without lifting a hand. Fear is a fine tool, child, and the Grimtotem know it better than most." },
   },
 
@@ -1987,7 +1987,7 @@ P:NPC {
     },
     op_cairne_r5 = {
       lines = {
-        { id = "op_cairne_r5", text = "Of course the Alliance likes him, outsider, because he gives away so much and asks so little. That rather proves my point." },
+        { id = "op_cairne_r5", text = "The Alliance would like him, outsider, because he gives away so much and asks so little. That rather proves my point." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -2314,7 +2314,7 @@ P:NPC {
     intimidate = {
       success = {
         { id = "s1", text = "Well, well. There's real strength in you, and I've never been too proud to see where strength lies. Speak, then, and I'll listen closely." },
-        { id = "s2", text = "I know power when it stands before me, child, as I know the earth under my hooves. You needn't press the point, because you've made it." },
+        { id = "s2", text = "Power I know when it stands before me, child, as I know the earth under my hooves. You needn't press the point, because you've made it." },
       },
       fail = {
         { id = "f1", text = "You're a calf stamping at a thunderhead. The earth and the storm answer when I call, and neither one is impressed by you." },
@@ -2372,9 +2372,9 @@ P:NPC {
       { id = "nt_2", text = "Some of my own elders think I am far too patient with Cairne, and they would move against him without me. I keep them leashed, child, and nobody on this bluff knows what that costs me." },
     },
     grievance = {
-      { id = "gv1", text = "You have been of no use to me, and you have made yourself a nuisance besides. On Elder Rise, that is a short road to being forgotten." },
+      { id = "gv1", text = "Useless to me, and a nuisance besides. On Elder Rise, that is a short road to being forgotten." },
       { id = "gv_prej", when = { grudge = "prejudice" }, text = "Another of Thrall's strays. Cairne opened our bluff to your kind without asking a single Grimtotem elder. I will be courteous, child, but I will not pretend you belong here." },
-      { id = "gv_rival", when = { grudge = "rival" }, text = "You have been fetching and carrying for Cairne and his little druid. I can smell Hamuul's incense on you from here." },
+      { id = "gv_rival", when = { grudge = "rival" }, text = "So, you've been fetching and carrying for Cairne and his little druid. I can smell Hamuul's incense on you from here." },
       { id = "gv_pers", when = { grudge = "persuade" }, text = "You tried to bend me with clever words, as though an Elder Crone had never heard clever words before. I have heard them all, child, and used most of them." },
     },
     amends = {
@@ -2391,7 +2391,7 @@ P:NPC {
       { id = "gt2", text = "I'll keep that behind my teeth for now. Show me you're worth the telling, and perhaps I'll think again." },
     },
     knows = {
-      { id = "tp_knows", text = "I hear what the elders say on their rise, and what they say when they think the old crone isn't listening. Ask, if you've the stomach for an honest answer." },
+      { id = "tp_knows", text = "Nothing the elders say on their rise escapes me, not even what they say when they think the old crone isn't listening. Ask, if you've the stomach for an honest answer." },
       { id = "tp_knows_cold", when = { disposition = { max = 34 } }, text = "You'll get answers from me, child, but you won't enjoy a single one of them." },
     },
     cenarion_circle = { { id = "tp_circle", text = "Night elves teaching tauren to be tauren! Hamuul is proud of it, and I find it embarrassing." } },

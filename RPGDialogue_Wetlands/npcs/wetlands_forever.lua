@@ -342,7 +342,7 @@ P:NPC {
     },
     caitlin_sent = {
       lines = {
-        { id = "cs_default", text = "Of course she did, and she'll have been pacing the floor since the day I left. When you see her, tell her I'm sorry, and tell her I found the grasses, and then tell her I'm sorry again." },
+        { id = "cs_default", text = "She did, I'm sure, and she'll have been pacing the floor since the day I left. When you see her, tell her I'm sorry, and tell her I found the grasses, and then tell her I'm sorry again." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },

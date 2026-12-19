@@ -374,7 +374,7 @@ P:NPC {
     intimidate = {
       success = {
         { id = "s1", text = "All right, I can see you're not one to cross, and I'm too old to prove otherwise over nothing. You've made your point." },
-        { id = "s2", text = "I know that look, because I've seen it across a battlefield, and the ones who wore it usually walked away. I'll not push you, {class}." },
+        { id = "s2", text = "That look is familiar, because I've seen it across a battlefield, and the ones who wore it usually walked away. I'll not push you, {class}." },
       },
       fail = {
         { id = "f1", text = "You're threatening an orc who stands in a room full of axes, and I sharpened every one of them myself. Think about that for a moment." },
@@ -453,6 +453,6 @@ P:NPC {
     background = { { id = "tp_bg", text = "A grunt under Doomhammer, then years in the human camps, then Thrall. Now I sell axes, which is the closest thing to peace I've found." } },
     advice = { { id = "tp_ad", text = "Buy the heaviest blade you can swing for a whole day, not the heaviest you can lift once. The second kind gets you killed by noon." } },
     burning_blade = { { id = "tp_blade", text = "Orcs bargaining with demons again, in the caves of Durotar and under our own city in the Cleft of Shadow. We bled for the Legion once, and some fools want a second taste." } },
-    _none = { { id = "tp_none", text = "Never heard of it, and I don't care to. Ask a shaman; they like talking." } },
+    _none = { { id = "tp_none", text = "Don't know it, and I don't care to. Ask a shaman; they like talking." } },
   },
 }

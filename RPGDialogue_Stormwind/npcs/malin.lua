@@ -22,7 +22,7 @@ P:NPC {
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Mind the circle, but come in; I'll make an exception for you." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the circle, and mind your manners." },
-    { id = "g_default", text = "Mind the circle on the floor, if you please; it took me a fortnight to chalk, and I'm not starting again because someone came in with muddy boots." },
+    { id = "g_default", text = "Do watch the circle on the floor, if you please; it took me a fortnight to chalk, and I'm not starting again because someone came in with muddy boots." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you've come back. Sit, if you can find a chair under the books, and tell me what brings you up the stairs this time." },
     { id = "g_quest", when = { questActive = Q }, text = "You've not gone north yet? Skuerto is a patient dwarf, which is to say he is not patient at all, and he'll be waiting at Refuge Pointe." },
     { id = "g_tower", when = { questDone = TOWER }, text = "There you are. Kryten wrote to me about the tower, and about you, and I'll admit I read that part of the letter twice." },
@@ -96,7 +96,7 @@ P:NPC {
           text = "A kaldorei, in a mage's rooms. I've read that your people have little love for the arcane, so you're either very curious or very lost." },
       },
       again = {
-        { id = "h_again", text = "Mind the circle as you think." },
+        { id = "h_again", text = "Think, by all means, but not on the circle." },
         { id = "h_again2", text = "Sit, if you like. I've a whole pot of tea and nowhere to be." },
         { id = "h_again3", text = "Answering questions is most of what an archmage is for, so by all means." },
       },
@@ -176,7 +176,7 @@ P:NPC {
     arathi = {
       lines = {
         { id = "a_default", text = "My master's tower, or what's left of it, and the things the Boulderfist carried out of it. I sent a dwarf and an apprentice to Refuge Pointe to get them back, and they write to me weekly about how they need more help." },
-        { id = "a_active", when = { questActive = Q }, text = "You have the letter already, so you know as much as I can put in ink. Skuerto will tell you the rest, at length, and with opinions." },
+        { id = "a_active", when = { questActive = Q }, text = "The letter's already in your hands, so you know as much as I can put in ink. Skuerto will tell you the rest, at length, and with opinions." },
         { id = "a_done", when = { questDone = TOWER }, text = "The work is done, thanks to you. The pieces will come south in a sealed chest, and I mean to sit up a whole night with them, the way I used to with him." },
       },
       choices = {
@@ -398,7 +398,7 @@ P:NPC {
     },
     xtower = {
       lines = {
-        { id = "xt_default", text = "I know, and I've been rehearsing what to say to you, which is a ridiculous thing for an old man to do. Thank you, plainly, from me and from a man who isn't here to say it himself." },
+        { id = "xt_default", text = "Yes, and I've been rehearsing what to say to you, which is a ridiculous thing for an old man to do. Thank you, plainly, from me and from a man who isn't here to say it himself." },
       },
       choices = {
         { text = "He'd be proud of you, Malin.", next = "BACK", fx = { affinity = 2 } },

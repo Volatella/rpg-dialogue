@@ -139,7 +139,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_dd_honor", when = { honorKills = { min = 50 } }, text = "You have fought the Horde and lived, many times over by your bearing. The Sentinels at Warsong could use a blade like yours, and so could I, if the orcs push their lumber camps any further into our forest." },
+        { id = "h_dd_honor", when = { honorKills = { min = 50 } }, text = "By your bearing, you've fought the Horde and lived many times over. The Sentinels at Warsong could use a blade like yours, and so could I, if the orcs push their lumber camps any further into our forest." },
         { id = "o_orcs_hate", tags = { "news" }, when = { opinion = { topic = "orcs", stance = "hate" } },
           text = "I hear you call the orcs beasts. I call them targets, which is shorter, and easier to aim at." },
         { id = "o_warsong_hate", tags = { "news" }, when = { gossip = { topic = "warsong", stance = "hate" } },
@@ -158,10 +158,10 @@ P:NPC {
           text = "There's arcane on you, and I'm sure you know what the kaldorei think of that. You're an ally of my people, so I'll welcome you, though I'll keep an eye on what you do with it." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You carry your blade like a soldier. Astranaar has need of steady blades, and I keep a list of those who prove steady." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. The Sentinels value hunters above most, because the forest speaks to you as it speaks to us." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "You have a healer's bearing. Whether you call on the Light or the Mother Moon, the High Priestess values those who mend the wounded." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "There's a healer's bearing about you. Whether you call on the Light or the Mother Moon, the High Priestess values those who mend the wounded." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "So you serve the Silver Hand. I have heard your order has its own discipline, and I would know if it matches ours." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid of the Circle. The Sisterhood and the Circle answer to different voices in Darnassus, but here in Ashenvale we stand on the same ground." },
-        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I know what you are, and so does every archer in Astranaar. Keep your hands where we can see them and your servant silent." },
+        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "Your nature is plain to me, and to every archer in Astranaar. Keep your hands where we can see them and your servant silent." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Your record here is clean, so I'll speak plainly rather than coldly. What do you need?" },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Keep that creature leashed in Astranaar, stranger. My Sentinels have orders about such things, and those orders do not ask whom they belong to." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "I see totems on you. I weigh newcomers to decide where to post them, and I think your spirits might be useful on the roads." },
@@ -467,6 +467,6 @@ P:NPC {
     theramore = { { id = "tp_theramore", text = "Theramore's too far for my birds, all the way across the Barrens. I send folk to the ships at Auberdine instead." } },
     nordrassil = { { id = "tp_nordrassil", text = "My birds still turn north toward Hyjal on clear days. They know where the first tree is, even if they've never seen it." } },
     everlook = { { id = "tp_everlook", text = "I've flown a druid to Everlook once, and my bird came back with ice in its feathers. Never again, I told her." } },
-    _none = { { id = "tp_none", text = "I keep birds, not answers. Kimlya at the inn hears more than I do, and remembers it longer." } },
+    _none = { { id = "tp_none", text = "Birds are my charge, not answers. Kimlya at the inn hears more than I do, and remembers it longer." } },
   },
 }

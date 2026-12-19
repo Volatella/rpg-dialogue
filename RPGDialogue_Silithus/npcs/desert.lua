@@ -400,7 +400,7 @@ P:NPC {
       { id = "sp_wronged", when = { grudge = { worst = "wronged" } }, text = "I think that when you fall in these wastes, no one will tend your grave, and I am ashamed to find I would not volunteer." },
     },
     knows = {
-      { id = "tp_knows", text = "I know the graves, the ruins and the roads between them. Ask about any of these." },
+      { id = "tp_knows", text = "Graves, ruins and the roads between them are what I know. Ask about any of these." },
       { id = "tp_knows_warm", when = { disposition = { min = 70 } }, text = "For you, I'll even speak of the things I usually keep to myself. Which would you hear?" },
     },
     background = { { id = "tp_bg", text = "A druid of the Circle, younger than I look by kaldorei reckoning, sent here because someone had to keep watch and I was foolish enough to volunteer." } },
@@ -419,7 +419,7 @@ P:NPC {
     _none = { { id = "tp_none", text = "I'm afraid I don't know. Cenarion Hold might; it's down the road, in the heart of the desert, and the moon will light your way there." } },
     regard = {
       { id = "rg_1", text = "You walk carefully among the dead, {name}, and you do not need me to remind you. That is rarer than you might believe, even among my own people." },
-      { id = "rg_2", text = "You have a gentle way about you, for all the blades you carry. The spirits here are quieter when you come up the road, and I have noticed." },
+      { id = "rg_2", text = "There's a gentle way about you, for all the blades you carry. The spirits here are quieter when you come up the road, and I have noticed." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "There is a brightness in you that the graves seem to lean toward, the way grass leans toward the moon. I would not presume to name it, but I am glad of it." },
       { id = "rg_horde", when = { faction = "Horde" }, text = "You are of the Horde, and still you have honoured the kaldorei dead here as though they were your own. Elune sees that, and so do I." },
     },
@@ -758,7 +758,7 @@ P:NPC {
       lines = { { id = "pr_default", text = "Hates it? They laugh at it, which is worse. They say the Light's a candle in a storm, and they're waiting for the storm, and they used to make the new ones say so aloud." } },
       choices = {
         { text = "The Light forgives those who turn back, Ortell.", next = "BACK", reply = "Does it? I'd like to believe you, I really would, and maybe one day I'll stand in a chapel long enough to find out.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Forgiveness is earned, and you've earned none yet.", next = "BACK", reply = "I know I haven't, and I'm not asking for it yet, only for time to start earning it before they find me.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "Forgiveness is earned, and you've earned none yet.", next = "BACK", reply = "No, I haven't, and I'm not asking for it yet, only for time to start earning it before they find me.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -879,7 +879,7 @@ P:NPC {
     },
     watchout = {
       { id = "wo_1", text = "Watch out for anyone who seems a bit too interested in the end of the world over a mug of ale. That's how they start, friendly and full of questions." },
-      { id = "wo_2", text = "Mind the wind stones, and never lay a bare hand on one. Whatever waits on the other side notices, and I'm told it remembers your smell." },
+      { id = "wo_2", text = "Stay clear of the wind stones, and never lay a bare hand on one. Whatever waits on the other side notices, and I'm told it remembers your smell." },
     },
     worries = {
       { id = "wy_1", text = "That one of them didn't believe the Westfall story, and that he's a patient man. A patient cultist is the worst kind, and I've only ever got away from the impatient ones." },
@@ -1254,7 +1254,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Aye, an' ye can laugh, like Rutgar does, but I've seen 'em wheelin' high over the Scarab Wall, bronze as a new kettle. Somethin's watchin' this place, paladin, an' I'd sooner know what before it decides to come down an' have a look at us." } },
+      lines = { { id = "xapala_default", text = "Laugh if ye like, as Rutgar does, but I've seen 'em wheelin' high over the Scarab Wall, bronze as a new kettle. Somethin's watchin' this place, paladin, an' I'd sooner know what before it decides to come down an' have a look at us." } },
       choices = {
         { text = "I believe you. Keep watching, and report what you see.", next = "BACK", reply = "Bless ye for believin' me, because Rutgar won't, an' I'll keep a log o' every pass they make, mark my words.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If it comes down, I'll be the first to meet it.", next = "BACK", reply = "Brave words, friend, but I'd rather it didnae come down at all, because a dragon landin' on this camp would end it.", fx = { align = { order = -1 } } },
@@ -1277,7 +1277,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "He doesn't like anyone at first, and he was right about Natalia before the rest of us were. Your {pet} has him worried too, because he's gone up the tent pole, and he only does that for scorpids and dragons." },
       },
       choices = {
-        { text = "Beasts sense trouble before we do. Trust them.", next = "BACK", reply = "Aye, an' that's what I keep tellin' Rutgar, though he still won't let the wee fellow sleep in his tent.", fx = { align = { light = 1 } } },
+        { text = "Beasts sense trouble before we do. Trust them.", next = "BACK", reply = "Ye've the right of it, an' that's what I keep tellin' Rutgar, though he still won't let the wee fellow sleep in his tent.", fx = { align = { light = 1 } } },
         { text = "A monkey's judgment means nothing. Trust your own eyes.", next = "BACK", reply = "Your eyes, eh? Mine saw Natalia smiling the day she went mad, an' the monkey knew better than all of us.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

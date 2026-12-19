@@ -392,7 +392,7 @@ P:NPC {
         { text = "Light keep Frandis, wherever he walks.", next = "brother_after", fx = { affinity = 3, align = { light = 2 }, trait = { pious = 1 }, standing = { goldshire = 2 } },
           journal = { first = "Said a prayer for Farley's brother Frandis, lost on a caravan to Lordaeron in the plague year.",
                       third = "{name} prayed for Innkeeper Farley's brother, lost in Lordaeron." } },
-        { text = "Prayers never brought anyone home, Farley, and I'm sorry for it.", next = "BACK", reply = "I know, and I'll not press you. Verina will light her candle anyway, same as always.", fx = { align = { light = -1 } } },
+        { text = "Prayers never brought anyone home, Farley, and I'm sorry for it.", next = "BACK", reply = "Fair enough, and I'll not press you. Verina will light her candle anyway, same as always.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -596,7 +596,7 @@ P:NPC {
     },
     never_told = {
       { id = "nt_1", text = "I was the one who told the Stormwind folk my cellar was free to rent. I needed the coin that winter, friend, and I've never told Verina who those tenants really are." },
-      { id = "nt_2", text = "I keep a letter for Frandis behind the bar, written the week we heard about the plague, and I've added a line to it every year since. I don't know what I'll do with it, but I can't stop." },
+      { id = "nt_2", text = "There's a letter for Frandis behind the bar, written the week we heard about the plague, and I've added a line to it every year since. I don't know what I'll do with it, but I can't stop." },
     },
     _gated = {
       { id = "gt1", text = "That's not a story I tell to folk I've only just poured for. Come back a few evenings and we'll see." },

@@ -223,7 +223,7 @@ P:NPC {
       choices = {
         { text = "Then I'll pour one out myself next time.", next = "BACK", reply = "Ha! Bwonsamdi gonna like you, mon. Not too much, I hope.", fx = { affinity = 1 } },
         { text = "I'll trust my blade over a loa.", next = "BACK", reply = "Dat be fine too, mon. Bwonsamdi takes de doubters same as de believers." },
-        { text = "I'm Darkspear. I never fight without an offering.", when = { race = "Troll" }, next = "BACK", reply = "Of course you don't, cousin. We were raised right." },
+        { text = "I'm Darkspear. I never fight without an offering.", when = { race = "Troll" }, next = "BACK", reply = "Ya, mon, I could tell, cousin. We were raised right." },
       },
     },
     x4_after = {

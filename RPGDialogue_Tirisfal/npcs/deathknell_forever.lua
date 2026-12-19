@@ -375,7 +375,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Take the leaf and leave the root, unless it's the root you're after. A patch you strip bare is a patch you'll never pick again." } },
     new_plague = { { id = "tp_plague", text = "I don't ask what the Society does with what I sell, and I'd take it kindly if you didn't tell me. I teach the picking." } },
     forsaken = { { id = "tp_forsaken", text = "The newly risen grab at everything as though it might run off. A season of herb picking steadies them better than any sermon I've heard in that chapel." } },
-    _none = { { id = "tp_none", text = "I know plants, and that isn't one." } },
+    _none = { { id = "tp_none", text = "Plants I know, and that isn't one." } },
   },
 }
 
@@ -983,7 +983,7 @@ P:NPC {
       },
     },
     yscared = {
-      lines = { { id = "yscared_x", text = "That they'll decide I'm not worth mending. A Deathguard who can't stand is a body, and there are always more bodies in Deathknell. Should they waste the bandages on me, or let me go?" } },
+      lines = { { id = "yscared_x", text = "I'm scared they'll decide I'm not worth mending. A Deathguard who can't stand is a body, and there are always more bodies in Deathknell. Should they waste the bandages on me, or let me go?" } },
       choices = {
         { text = "Mend you. Every Forsaken is worth saving.", next = "BACK", reply = "Thanks. I'll try to be worth it, then.", fx = { align = { light = 1 } } },
         { text = "Let you go. The strong must come first.", next = "BACK", reply = "Hard words. True, maybe. I'll hold on a while longer, regardless.", fx = { align = { light = -1 } } },

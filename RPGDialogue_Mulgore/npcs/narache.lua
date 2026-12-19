@@ -253,7 +253,7 @@ P:NPC {
       choices = { { text = "I'll make the camp proud.", next = "BACK", fx = { affinity = 2, standing = { narache = 1 } } } },
     },
     grimtotem = {
-      lines = { { id = "gt_default", text = "I know. The braves told me before you'd reached the fire. Your birth isn't your fault, and your choice is to your credit, but the Grimtotem don't forgive those who leave them, so watch your back on the bluffs." } },
+      lines = { { id = "gt_default", text = "No need to say it. The braves told me before you'd reached the fire. Your birth isn't your fault, and your choice is to your credit, but the Grimtotem don't forgive those who leave them, so watch your back on the bluffs." } },
       choices = {
         { text = "My tribe is the Bloodhoof now.", next = "BACK", reply = "You have chosen well, and the Bloodhoof will stand by you. Still, keep watching your back, because the Grimtotem remember.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "The Grimtotem aren't all wrong, Chief.", next = "BACK", reply = "Some of what they say rings true, I'll grant, and that is what makes them dangerous. Listen to their words if you must, but watch their spears more closely.", fx = { affinity = -2, align = { order = -1 } } },
@@ -346,7 +346,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "There is strength in you that the young ones of Narache should learn from, {name}. You protect what is yours, and you do not boast of it." },
-      { id = "rg_2", when = { fondness = "earned" }, text = "You have helped the young of Narache when you could have walked on, and that is what my mother would have done. I honor you for it." },
+      { id = "rg_2", when = { fondness = "earned" }, text = "The young of Narache had your help when you could have walked on, and that is what my mother would have done. I honor you for it." },
       { id = "rg_3", when = { race = "Tauren" }, text = "You carry yourself like a true child of the plains, and my mother would have been proud to call you one of hers. I am proud to know you." },
       { id = "rg_al", when = { alignment = { axis = "light", min = 30 } }, text = "There is a light in you that the young ones look to, {name}. Guard it, because Narache needs examples like you." },
     },
@@ -428,7 +428,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Ready for more? The hunt doesn't rest, and neither should we." },
     { id = "g_away", when = { away = 14 }, text = "The hunt carried on without you these {away}, so you've a lot of catching up to do. Are you ready?" },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown strong since our first hunt together, and I can see it in how you hold yourself. Soon you'll be the one setting the pace." },
-    { id = "g_word_intimidated", when = { word = "intimidated" }, text = "I hear you made someone in camp back down with nothing but a look. That's a hunter's stare, and I'd like to learn it." },
+    { id = "g_word_intimidated", when = { word = "intimidated" }, text = "The braves say you made someone in camp back down with nothing but a look. That's a hunter's stare, and I'd like to learn it." },
   },
 
   notice = {

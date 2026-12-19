@@ -32,7 +32,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "Darkshire has buried two more of its own in the {away} you've been gone, {class}. Do sit, and tell me Stormwind has finally stirred." },
     { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "Back after {away}, and looking far more like an army than anything Stormwind has sent me! The council will be delighted, or they would be, if they were ever delighted." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The council tells me you've been of real service to Darkshire these past days. I shall mention it in my next letter to the Crown, for all the good it will do." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I hear you've offended someone in my town, {class}. Darkshire has precious few friends left, so I'd thank you not to cost it any more." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "I'm told you've offended someone in my town, {class}. Darkshire has precious few friends left, so I'd thank you not to cost it any more." },
   },
 
   notice = {
@@ -337,7 +337,7 @@ P:NPC {
     },
     letters_reply = {
       lines = {
-        { id = "lr_default", text = "That the Crown is aware of Darkshire's situation. Aware! I am aware of the fog, too, and being aware of it has never once made it lift." },
+        { id = "lr_default", text = "They said the Crown is aware of Darkshire's situation. Aware! I am aware of the fog, too, and being aware of it has never once made it lift." },
       },
       choices = {
         { text = "The court is slow for everyone.", next = "BACK", fx = { opinion = { stormwind = "patience" } } },

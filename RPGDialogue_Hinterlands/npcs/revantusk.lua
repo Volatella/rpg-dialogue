@@ -448,9 +448,9 @@ P:NPC {
     },
     _gated = {
       { id = "gt1", text = "That be Revantusk business, and ya haven't earned a share of it. Do right by the village first, and then ask me." },
-      { id = "gt2", text = "I know it, and I'm not tellin' a stranger. Come back when my people speak well of ya." },
+      { id = "gt2", text = "Dat answer stay with me; I'm not tellin' a stranger. Come back when my people speak well of ya." },
     },
-    knows = { { id = "tp_knows", text = "I know de Hinterlands and every tribe in them. Ask, and I tell you what serve Revantusk." } },
+    knows = { { id = "tp_knows", text = "Every tribe in de Hinterlands, I know dem. Ask, and I tell you what serve Revantusk." } },
     background = { { id = "tp_bg", text = "Revantusk born, Revantusk chief, and Horde since de runners came home with Thrall's word, mon.", next = "horde" } },
     advice = { { id = "tp_ad", text = "Never sleep in the open near Jintha'Alor, mon. The Vilebranch like their meat fresh, and they don't wait for you to wake up." } },
     vilebranch = { { id = "tp_vile", text = "Cannibals and traitors who drink what they should bury. Ask Mystic Yayo'jin, if you want the long tellin'.", next = "tribes" } },
@@ -500,7 +500,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and Markhor be glad. De wilds be thinner for your work, mon, and so be my grief." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. De beasts be skittish, and so be Markhor, so step easy and say your piece." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ya come back, mon. De beasts be skittish, and so be Markhor, so step easy and say your piece." },
     { id = "g_default", text = "Step easy near the stables, stranger. The beasts be skittish since the raid, and so be I." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Good, because the wilds don't thin themselves, and Markhor only got two hands." },
   },
@@ -719,7 +719,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know de beasts and de trails. Ask me those, and leave the talk of mojo to Yayo'jin." } },
+    knows = { { id = "tp_knows", text = "De beasts and de trails be my business. Ask me those, and leave the talk of mojo to Yayo'jin." } },
     background = { { id = "tp_bg", text = "Master huntsman of Revantusk, and once a twin. Now Markhor only be de first of dose two things.", next = "brother" } },
     advice = { { id = "tp_ad", text = "Watch de brush, not the path, mon. Nothin' in the Hinterlands walk on the path." } },
     wildhammer = { { id = "tp_wildhammer", text = "De Wildhammer shot more Revantusk dan I can count, and my brother hated them as I do. It was the Vilebranch who killed him, though, so my arrows go to Jintha'Alor first." } },
@@ -1018,7 +1018,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the spirits, the tribes and the price of every powder on this coast. Ask, and I tell you one of the three." } },
+    knows = { { id = "tp_knows", text = "Yayo'jin can speak of the spirits, the tribes and the price of every powder on this coast. Ask, and I tell you one of the three." } },
     background = { { id = "tp_bg", text = "A mystic sells mystery, mon. You don't get mine for free." } },
     advice = { { id = "tp_ad", text = "Never buy a reagent from a Vilebranch, mon. You never know what dey mixed in." } },
     vilebranch = { { id = "tp_vile", text = "Cannibals, mon, and proud of it.", next = "vilebranch" } },
@@ -1673,7 +1673,7 @@ P:NPC {
     { id = "g_default", text = "You hungry, mon, or you lookin' for trouble? I sell for the first and I got plans for the second." },
     { id = "g_back", when = { metBefore = true }, text = "There you be, mon. You ready to make some dwarves very unhappy?" },
     { id = "g_away", when = { away = 14 }, text = "There you be, mon, after {away} away. I kept the good fish on the side, and my plans for the dwarves be ready too." },
-    { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear you scared somebody in the village half out of their tusks. Save some of that for the Wildhammer, mon." },
+    { id = "g_word_scared", when = { word = "intimidated" }, text = "De village say you scared somebody half out of their tusks. Save some of that for the Wildhammer, mon." },
   },
 
   notice = {
@@ -1896,7 +1896,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know cookin' and I know grudges, mon. Ask about either." } },
+    knows = { { id = "tp_knows", text = "Cookin' and grudges be my two talents, mon. Ask about either." } },
     background = { { id = "tp_bg", text = "Revantusk all my life, mon, and angry at the dwarves for most of it.", next = "dwarves" } },
     advice = { { id = "tp_ad", text = "Salt your meat and watch the sky, mon. De gryphons love a troll who don't look up." } },
     wildhammer = { { id = "tp_wildhammer", text = "De Wildhammer be pests, and Otho terrify Aerie Peak one day, mark my words. Dey scream when they see what Otho got planned." } },
@@ -2052,7 +2052,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Every rider brings a bag and a mouth, and the mouth is worth more. I hear what Hammerfall worries about before Drum Fel does, and what the Undercity whispers before the Dark Lady hears it, and I keep it all behind my tusks, mostly." } },
       choices = {
-        { text = "Keep it behind your teeth. Loose talk gets riders killed.", next = "BACK", reply = "I keep it there. The riders tell me where they're flying because they know it won't reach Aerie Peak.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Keep it behind your teeth. Loose talk gets riders killed.", next = "BACK", reply = "Dere it stays. The riders tell me where they're flying because they know it won't reach Aerie Peak.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "News like that should be sold, Gorkas.", next = "BACK", reply = "Sold to whom? The Alliance? You'd have every rider in Revantusk after you. It stays with me.", fx = { align = { honor = -1 } } },
         { text = "Fine, then. Something else.", next = "BACK" },
       },

@@ -228,7 +228,7 @@ P:NPC {
     admire = {
       success = {
         { id = "s1", text = "Flattery, from a mortal who has not first reached for a sword. I had forgotten how pleasant it is, and I'll allow that you do it better than the Highborne ghosts, who have had ten thousand years to practise." },
-        { id = "s2", text = "You have a courtier's tongue, little one, and I am old enough to enjoy one without believing it. Go on standing there, for you are the best company I've had on this coast in a century." },
+        { id = "s2", text = "A courtier's tongue, little one, and I am old enough to enjoy one without believing it. Go on standing there, for you are the best company I've had on this coast in a century." },
         { id = "s3", when = { class = "MAGE" }, text = "A mage who admires the flight that guards magic, instead of resenting it. You are a rare specimen, little one, and I shall try not to lose you." },
       },
       fail = {
@@ -286,7 +286,7 @@ P:NPC {
       { id = "gt1", text = "No, little one. I guard what the Highborne left behind from mortals I have no reason to trust, and you haven't yet given me one." },
       { id = "gt2", text = "That I'll keep to myself for now. A dragon doesn't hand his knowledge to every traveller who wanders up to ask, and so far you are only a traveller." },
     },
-    knows = { { id = "tp_knows", text = "I know more than you by some ten thousand years, which isn't hard. Choose your question carefully; I'm not in the mood to answer many." } },
+    knows = { { id = "tp_knows", text = "My knowledge outweighs yours by some ten thousand years, which isn't hard. Choose your question carefully; I'm not in the mood to answer many." } },
     background = { { id = "tp_bg", text = "A dragon of the blue flight, charged with watching over what the Highborne left behind. The charge is tedious, the company worse." } },
     advice = { { id = "tp_ad", text = "If you find a glowing thing in a ruin, leave it there. I'll be along shortly to make sure you did." } },
     highborne = { { id = "tp_hb", text = "Brilliant, vain and catastrophically curious. I admire them a little more than I should." } },

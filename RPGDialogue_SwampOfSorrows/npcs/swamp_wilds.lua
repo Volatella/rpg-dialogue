@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I knew you would; you've got a kind face, and I'll never forget what you did for me." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You again. I don't suppose you've come to help with the strongbox, so what is it you want?" },
     { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Galen's Escape") } }, text = "Oh, thank the Light, a face that isn't scaly! Please, friend, get me out of this cage before they come back!" },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! I knew you would, I said to myself, that one's got a kind face." },
+    { id = "g_back", when = { metBefore = true }, text = "You're back! I knew you would, I said to myself, that one's got a kind face." },
   },
 
   notice = {
@@ -267,7 +267,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You carry Gul'dan's stink still. Speak, if you must, and I will listen with my axe in my hand." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The warlocks of the old Horde sold my people's blood for power, and I watched them do it. Even dead, I will not pretend you are welcome." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "You carry the stink of Gul'dan's council. Speak, if you must, and I will listen with my axe in my hand." },
-    { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You have served the Horde and kept that fire leashed. My grudge is older than you are, but I will set it down while we talk." },
+    { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You serve the Horde and keep that fire leashed. My grudge is older than you are, but I will set it down while we talk." },
     { id = "g_default", text = "You see me, then. Few stop for a dead orc's grief, so stay a moment and listen." },
     { id = "g_back", when = { metBefore = true }, text = "You come back to this road, and to me. Speak, then, for I have nowhere else to be." },
   },
@@ -378,7 +378,7 @@ P:NPC {
           text = "I led a regiment of the Horde called Thrall's Grasp, and it was destroyed in the lands beyond this swamp. Nineteen of my soldiers could have been spared, had the orders reached us, and I cannot rest until I know why they did not." },
         { id = "h_quest", when = { questActive = TODO_QUEST("The Disgraced One") },
           text = "Go to Stonard and speak to Dispatch Commander Ruag. He will know what became of the orders, or he will know who does." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "You have a warrior's eyes. I led warriors once, in Thrall's Grasp, and I see their faces in yours, so let an old orc look at you a while." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "Those are a warrior's eyes. I led warriors once, in Thrall's Grasp, and I see their faces in yours, so let an old orc look at you a while." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "Your eyes are a hunter's. You see what others pass over, and that is what I need, for the truth of what befell my regiment is buried somewhere out there." },
         { id = "h_druidcl", when = { race = "Tauren", class = "DRUID", faction = "Horde" }, text = "A druid of the tauren. Your people give their dead back to the earth and let them go, and I envy them, for this swamp will not let me go at all." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "You are dead, as I am, and yet the Light burns in you. I did not think such a thing was possible, and I do not know whether to envy you." },
@@ -455,6 +455,6 @@ P:NPC {
     second_war = { { id = "tp_second_war", text = "I fought in the Second War when I was young, and I came through it whole. This swamp did what the Alliance couldn't." } },
     dark_portal = { { id = "tp_dark_portal", text = "The demons came from the Portal's shadow, from the Tainted Scar, and they took my soldiers one by one until none were left." } },
     burning_legion = { { id = "tp_burning_legion", text = "The Legion's servants still walk the Blasted Lands, and they remember the old Horde's pacts. They used that to break my regiment." } },
-    _none = { { id = "tp_none", text = "I know nothing of that. The dead hear little news." } },
+    _none = { { id = "tp_none", text = "Of that I know nothing. The dead hear little news." } },
   },
 }

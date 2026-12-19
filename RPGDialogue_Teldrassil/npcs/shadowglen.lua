@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My dear friend, back in Shadowglen! The cubs have grown since you left, and I've been longing to show you how big they are." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Mind the saplings and mind the cubs, please, and try not to disturb the balance of the glade this time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back to us. Mind the saplings and mind the cubs, please, and try not to disturb the balance of the glade this time." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human, in Shadowglen! How marvellous, and how strange; do mind the saplings, they've never seen anyone so quick." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "ilthalaine_human_soft" }, priority = 10,
@@ -24,7 +24,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "In the glade again. Does it still take your breath? It still takes mine." },
     { id = "g_away", when = { away = 14 }, text = "Away from the glade {away}, and the cubs have grown in that time, just as you have. Come and look at the light with me." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You were so new when you first stood in this glade, and look at you now! It does my heart good to see one of Shadowglen's young grown so strong." },
-    { id = "g_word_helped", when = { word = "helped" }, text = "I hear you've been helping folk in the glade these past days. That pleases me more than I can say, and the cubs would agree if they could." },
+    { id = "g_word_helped", when = { word = "helped" }, text = "Word in the glade is you've been helping folk these past days. That pleases me more than I can say, and the cubs would agree if they could." },
   },
 
   notice = {
@@ -150,7 +150,7 @@ P:NPC {
     xrogue = {
       lines = {
         { id = "xro_default", text = "Remember that they are not your enemies, only the glade's overflow. Thin the young nightsabers and the grell only as much as the balance needs, and no more." },
-        { id = "xro_nightelf", when = { race = "NightElf" }, text = "You have the stillness of a hunter, child, and Shadowglen's creatures are not your enemies, only the glade's overflow. Thin them as much as the balance needs, and no more." },
+        { id = "xro_nightelf", when = { race = "NightElf" }, text = "There is a hunter's stillness about you, child, and Shadowglen's creatures are not your enemies, only the glade's overflow. Thin them as much as the balance needs, and no more." },
       },
       choices = {
         { text = "Only as many as you ask, Conservator.", next = "BACK", reply = "I ask no more of anyone who hunts here, and more than most young ones manage. Bring me a count when you are done.", fx = { affinity = 1, align = { honor = 1 } } },
@@ -214,7 +214,7 @@ P:NPC {
         { id = "h_grown", when = { minLevel = 20 },
           text = "You've grown since the glade last saw you. Out there in the world, is the balance kept any better than in here?" },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior in Shadowglen! The glade is lovely, but even lovely places need someone to stand between them and harm." },
-        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Mind the cubs, stranger. They're curious little things, and they've gone very still since you came up the path." },
+        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Gently with the cubs, stranger. They're curious little things, and they've gone very still since you came up the path." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Grell", min = 20 } },
           text = "The grells have thinned since you began your work in the glade, and the balance is easier to keep for it. Take care not to tip it the other way, though, because Shadowglen needs a few of everything, even grells." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "The morning light delights me every day, and one who speaks with spirits delights me too. Ishnu-alah, shaman, and welcome to Shadowglen." },
@@ -349,7 +349,7 @@ P:NPC {
     { id = "g_tree", text = "Peace, young one. Aldrassil is listening, as it always is. Speak kindly near it." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, young one, and Aldrassil has been listening for your step. Speak kindly near it, as before." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown since you first walked under these roots, and Aldrassil knows it. I think it's pleased, in its quiet way." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I hear harsh words passed between you and someone in the glade. Aldrassil hears everything, young one, so let the next words be kinder." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "Harsh words passed between you and someone in the glade, I'm told. Aldrassil hears everything, young one, so let the next words be kinder." },
   },
 
   notice = {
@@ -385,7 +385,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "That they were knights who healed as well as fought, and that a great many of them fell defending Lordaeron when the plague came. If even half of it is true, I'd count you good company for the young ones here." } },
+      lines = { { id = "xapala_default", text = "I have heard that they were knights who healed as well as fought, and that a great many of them fell defending Lordaeron when the plague came. If even half of it is true, I'd count you good company for the young ones here." } },
       choices = {
         { text = "It's true, and I mean to be worthy of them.", next = "BACK", reply = "Then I hope you are, and I think you will be. Lordaeron needed more of you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Books flatter us, and most paladins I know are only soldiers.", next = "BACK", reply = "Perhaps they do, and perhaps you are right. But the books are all I have to go on.", fx = { align = { honor = -1 } } },
@@ -404,8 +404,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "That the nightsabers and thistle boars of the glade are neighbors rather than targets, until the balance tips and the Conservator asks for them to be thinned. Take what he asks and no more, and the glade will keep feeding you all your life." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the beasts of the glade are neighbours rather than targets, until the Conservator asks for them to be thinned. Your {pet} has the look of something that grew up beneath good roots, so bring it past Aldrassil now and then." },
+        { id = "xhuntcl_default", text = "Learn that the nightsabers and thistle boars of the glade are neighbors rather than targets, until the balance tips and the Conservator asks for them to be thinned. Take what he asks and no more, and the glade will keep feeding you all your life." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Learn that the beasts of the glade are neighbours rather than targets, until the Conservator asks for them to be thinned. Your {pet} has the look of something that grew up beneath good roots, so bring it past Aldrassil now and then." },
       },
       choices = {
         { text = "Only what the Conservator asks, and no more.", next = "BACK", reply = "The Conservator will be glad of you, and so will I. The balance is a delicate thing.", fx = { align = { order = 1 } } },
@@ -415,7 +415,7 @@ P:NPC {
     },
     rogue_m = {
       lines = {
-        { id = "rm_default", text = "Of course you can; you're quiet enough to hear it, unlike the young warriors who crash about the roots. The tree doesn't care what you do in the dark, only whether you listen to it in the daylight." },
+        { id = "rm_default", text = "You can indeed; you're quiet enough to hear it, unlike the young warriors who crash about the roots. The tree doesn't care what you do in the dark, only whether you listen to it in the daylight." },
       },
       choices = {
         { text = "I listen. That's half my trade.", next = "BACK", fx = { affinity = 1 } },
@@ -624,7 +624,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I hope for every one of them, though not all return. Perhaps a shaman's spirits could watch over the ones who don't." } },
       choices = {
         { text = "I hope they all return, Tenaron. That is a good hope.", next = "BACK", reply = "I hold to it every night. Thank you for sharing it.", fx = { align = { light = 1 } } },
-        { text = "Not all can return. Accept it.", next = "BACK", reply = "I know, and I have accepted it more times than I can count. But I still hope.", fx = { align = { light = -1 } } },
+        { text = "Not all can return. Accept it.", next = "BACK", reply = "Yes, and I have accepted it more times than I can count. But I still hope.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -705,7 +705,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll use the shadows to protect the glade.", next = "BACK", reply = "Quiet feet are a gift, rogue, and the glade will be safer for yours. You will be welcome in Shadowglen.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "A heart is a weakness in my line of work.", next = "BACK", reply = "I am sorry for that, for you will never have anything worth protecting. A heart is what makes the shadows worth walking in.", fx = { align = { honor = -1 } } },
+        { text = "A heart is a weakness in my line of work.", next = "BACK", reply = "Then I pity you, for you will never have anything worth protecting. A heart is what makes the shadows worth walking in.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -948,7 +948,7 @@ P:NPC {
     intimidate = {
       success = {
         { id = "s1", text = "Peace, peace. I am a keeper of saplings and not a warrior, and I'll not stand against you over this, now that you've shown me how much it matters to you." },
-        { id = "s2", text = "You have a fierceness I did not see at first, and it gives me pause. Very well, I will not argue it, though I ask you to carry that temper carefully." },
+        { id = "s2", text = "There is a fierceness in you I did not see at first, and it gives me pause. Very well, I will not argue it, though I ask you to carry that temper carefully." },
       },
       fail = {
         { id = "f1", text = "I watched the Legion burn its way up Hyjal, so there is little left that can make me tremble. Sit down and breathe, and tell me what truly troubles you." },
@@ -1012,7 +1012,7 @@ P:NPC {
     },
     watchout = {
       { id = "wo_1", text = "Watch for the fel moss around Fel Rock, because the Gnarlpine eat it and it turns them savage. If you see a furbolg stagger, give it a wide berth." },
-      { id = "wo_2", text = "Mind the spiders in the western woods, which have grown bold of late and nest close to the path. I have seen more than one novice carried home with a swollen leg." },
+      { id = "wo_2", text = "Beware the spiders in the western woods, which have grown bold of late and nest close to the path. I have seen more than one novice carried home with a swollen leg." },
     },
     worries = {
       { id = "wy_1", text = "The Gnarlpine were my neighbours, and I used to trade songs with their elders at the edge of the glade. Now I watch them go mad from up here, and there is little an old elf in a tree can do about it." },
@@ -1329,7 +1329,7 @@ P:NPC {
       },
       choices = {
         { text = "Frost it is. The tree comes first.", next = "BACK", reply = "The tree will thank you for it, mage, and frost will slow them just as well as fire. You have spared Teldrassil a scar.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "If the spiders spread, the tree suffers anyway.", next = "BACK", reply = "I know it, but a fire would hurt it more than the spiders ever could. Frost, please.", fx = { align = { order = -1 } } },
+        { text = "If the spiders spread, the tree suffers anyway.", next = "BACK", reply = "True, but a fire would hurt it more than the spiders ever could. Frost, please.", fx = { align = { order = -1 } } },
         { text = "What got you studying spiders?", next = "why" },
       },
     },

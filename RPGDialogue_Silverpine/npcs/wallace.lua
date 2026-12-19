@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, I know that step, and I'm glad to hear it. Come in and tell me what you're after; my hands know where every blade hangs." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I know that step, and I'd hoped not to hear it again. Say what you want, and mind the doorframe on your way out." },
     { id = "g_hello", text = "Footsteps! Come in, come in, and mind the doorframe; it's lower than people expect." },
-    { id = "g_back", when = { metBefore = true }, text = "I know that step. You've been here before, and you favor your left foot, so don't think you can sneak up on me." },
+    { id = "g_back", when = { metBefore = true }, text = "That step again. You've been here before, and you favor your left foot, so don't think you can sneak up on me." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, by my reckoning, which is to say by the number of times I've wound the clock. Welcome back." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You walk heavier than you used to, friend, and I mean that as a compliment. More steel on you, I'd wager." },
   },
@@ -103,7 +103,7 @@ P:NPC {
     },
 
     customers = {
-      lines = { { id = "cu_default", text = "I know their voices and their footsteps, and some of them smell rather strongly of the grave. Folk tell me all sorts about who's dead and who's living around here, but they all count their coins out the same." } },
+      lines = { { id = "cu_default", text = "Their voices and their footsteps are how I know them, and some of them smell rather strongly of the grave. Folk tell me all sorts about who's dead and who's living around here, but they all count their coins out the same." } },
       choices = {
         { text = "Some of them are dead, you know.", next = "customers_dead" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -166,7 +166,7 @@ P:NPC {
     },
     coast_news = {
       lines = {
-        { id = "cn_default", text = "That the worgen are thick around Pyrewood and thin everywhere else, and that High Executor Hadrec hasn't smiled since he died. I'd say that last part was a joke, friend, except they all said it the same way." },
+        { id = "cn_default", text = "Word is that the worgen are thick around Pyrewood and thin everywhere else, and that High Executor Hadrec hasn't smiled since he died. I'd say that last part was a joke, friend, except they all said it the same way." },
         { id = "cn_cleared", when = { cleared = "Shadowfang Keep" }, text = "That somebody went up to the keep on the hill and came back down again, which they say nobody does. They all said it in the same voice, the one folk use when they're glad and don't want to jinx it." },
       },
       choices = {
@@ -181,7 +181,7 @@ P:NPC {
     forsaken = { { id = "tp_forsaken", text = "I can't see the Forsaken who come to my door, but I can smell them, and they smell like old earth. Doesn't bother me, as long as their coin's good." } },
     scourge = { { id = "tp_scourge", text = "The Scourge walks past my door on the coast road sometimes, and I can hear them shuffling. They don't buy anything, so I don't mind them much." } },
     gilneas = { { id = "tp_gilneas", text = "The Gilneans sealed their wall long before I lost my sight, and I've never heard a single word from the other side. Strange folk, by every account." } },
-    shadowfang = { { id = "tp_shadowfang", text = "I hear the worgen howling from Shadowfang Keep every night, and it's the one sound that still raises the hair on my neck. Blind or not, I know what that means." } },
+    shadowfang = { { id = "tp_shadowfang", text = "Every night the worgen howl from Shadowfang Keep, and it's the one sound that still raises the hair on my neck. Blind or not, I know what that means." } },
     _none = { { id = "tp_none", text = "Couldn't tell you, friend. Folk tell me about plenty, but not about that." } },
   },
 }

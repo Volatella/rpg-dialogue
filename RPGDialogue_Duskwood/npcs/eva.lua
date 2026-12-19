@@ -17,7 +17,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there you are. The cards told me you would come, and they seemed pleased about it." },
-    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The cards are cool toward you today, and so am I." },
+    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, child. The cards are cool toward you today, and so am I." },
     { id = "g_hu", when = { race = "Human" }, priority = 5,
       text = "Ah, one of my own kind, with a short life and a long shadow. Sit down, dear; the cards have been restless all evening, and now I see why." },
     { id = "g_op_light_doubt", when = { opinion = { topic = "the_light", stance = "doubt" } }, text = "The sceptic returns. Sit, sit; the Blade has been turning up all week, and I suspected it was waiting for you." },
@@ -33,7 +33,7 @@ P:NPC {
     { id = "g_comb", when = { questActive = TODO_QUEST("Return the Comb") }, text = "You have seen Blind Mary; it is written on your face. Give me the comb, child." },
     { id = "g_away", when = { away = 14 }, text = "You were gone {away}, child, and the cards would not stop turning up the Wanderer. Now sit, and let us see what the road has written on you." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "The stars spoke of a small thing grown great, and I see now they meant you. Your fate has thickened since we last met, child." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you bent someone's will in Darkshire with nothing but words. The cards admire a silver tongue, though they charge for the admiring." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Whispers say you bent someone's will in Darkshire with nothing but words. The cards admire a silver tongue, though they charge for the admiring." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Someone saw through one of your lies, I am told. The cards see through all of them, child, so speak truly at my table." },
   },
 
@@ -384,7 +384,7 @@ P:NPC {
     },
     granddaughter_know = {
       lines = {
-        { id = "gk_default", text = "Of course not. Would you tell someone you love that you'd seen her die in a card? I tell her to stay indoors, and she thinks I'm simply old." },
+        { id = "gk_default", text = "Never. Would you tell someone you love that you'd seen her die in a card? I tell her to stay indoors, and she thinks I'm simply old." },
       },
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } } },
     },
@@ -443,7 +443,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You have a bright thread in a dark weave, child, and I find myself hoping it holds." },
+      { id = "dp_rg", text = "Yours is a bright thread in a dark weave, child, and I find myself hoping it holds." },
     },
     grievance = {
       { id = "dp_gv", text = "You have been careless with an old woman's patience. The cards forgive, but they do not forget." },

@@ -331,7 +331,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Peace, friend. Bring your beast; I've kept a quiet stall for your companion, away from the noise." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "I will care for your beast, if you have one. The beast has done nothing wrong." },
     { id = "g_hi", text = "Peace. If you have a beast to leave, I will care for it as my own." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The beasts have been well; I sang to them last night." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. The beasts have been well; I sang to them last night." },
     { id = "g_back2", when = { metBefore = true }, text = "The beasts remember you. They heard your step before I did." },
     { id = "g_away", when = { away = 14 }, text = "{away} away. The beasts counted the days better than I did." },
   },
@@ -353,7 +353,7 @@ P:NPC {
       again = {
         { id = "h_again3", text = "Yes? Speak softly, the old one is sleeping." },
         { id = "h_again", text = "The beasts can wait a moment." },
-        { id = "h_again2", text = "Keep your voice low. The young kodo spooks at loud voices, and I have only just got her settled." },
+        { id = "h_again2", text = "Softly, please. The young kodo spooks at loud voices, and I have only just got her settled." },
       },
       choices = {
         { text = "Every creature deserves kindness, even in Desolace.", next = "BACK", reply = "Especially in Desolace. Here, kindness is rare.", fx = { align = { light = 1 } } },
@@ -872,7 +872,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, friend! Feel this one; I've been saving it. You deserve a mace that's worthy of you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Maces. Buy one or don't. I don't waste my best on those who don't deserve them." },
     { id = "g_hi", text = "Maces, friend, the finest in Desolace. Take one in your hand and feel what a weapon is meant to be." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Is the mace I sold you still in one piece? It should be." },
+    { id = "g_back", when = { metBefore = true }, text = "Back so soon? Is the mace I sold you still in one piece? It should be." },
     { id = "g_back2", when = { metBefore = true }, text = "Another visit. Either you broke something, or you have the sense to want a second one." },
     { id = "g_away", when = { away = 14 }, text = "{away} since you stood here. I have made eleven maces in that time, and each was better than the last." },
   },
@@ -894,7 +894,7 @@ P:NPC {
       again = {
         { id = "h_again3", text = "Yes? Speak, the glue needs a moment to take." },
         { id = "h_again", text = "I have a haft to wrap, but my ears are free." },
-        { id = "h_again2", text = "Mind the hafts on the rack, friend; the glue is still deciding whether to hold." },
+        { id = "h_again2", text = "Hands off the hafts on the rack, friend; the glue is still deciding whether to hold." },
       },
       choices = {
         { text = "A well-made mace honors the one who made it.", next = "BACK", reply = "Yes! You understand craft. Few do.", fx = { align = { honor = 1 } } },
@@ -1240,7 +1240,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "I will keep your companion safe, if you have one. That is my duty." },
     { id = "g_hi", text = "Ishnu-alah. If you have a companion that needs rest, I will keep it safe." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. The stalls are clean, and every beast in them well cared for." },
-    { id = "g_back2", when = { metBefore = true }, text = "You have returned, and the beasts knew your step. They always do." },
+    { id = "g_back2", when = { metBefore = true }, text = "The beasts knew your step before I did. They always do." },
     { id = "g_away", when = { away = 14 }, text = "{away}, by your reckoning. The beasts found it long, even if I did not." },
   },
   notice = {
@@ -1424,7 +1424,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you have returned. Close the door behind you and sit, for I have had no sensible conversation since you left." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "It is you. Close the door, if only for the naga's sake, and tell me plainly what you want." },
     { id = "g_hi", text = "A visitor, and one who came by the stair and not the window. That alone sets you above my usual callers." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned. Come in, and close the door; the naga have learned to listen at it." },
+    { id = "g_back", when = { metBefore = true }, text = "In, quickly, and close the door; the naga have learned to listen at it." },
     { id = "g_sceptre", when = { questActive = TODO_QUEST("Sceptre of Light") }, text = "The Sceptre of Light is held by the Burning Blade's seer in Thunder Axe Fortress. Do not attempt to use it yourself; simply bring it to me." },
     { id = "g_away", when = { away = 14 }, text = "{away} since your last visit. I have read the same four pages in that time, and they have not grown kinder." },
   },

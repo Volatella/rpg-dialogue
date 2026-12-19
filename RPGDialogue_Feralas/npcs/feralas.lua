@@ -30,7 +30,7 @@ P:NPC {
     { id = "g_away_long", when = { away = 60 }, text = "Elune be thanked. After {away} without word, I had begun to count you among those the forest kept, as Feralas keeps so many. I'm glad to be wrong, and the High Priestess will be glad to hear it." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown considerably since you last stood on this isle, and I can see it in how you carry your weapon. I have harder errands than the ones I gave you before, if you want them." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word on the isle is that one of my people caught you in a lie, and Sentinels share such things quickly. Speak truly to me, or don't speak at all." },
-    { id = "g_word_threat", when = { word = "intimidated" }, text = "I hear you frightened one of the Feathermoon folk, and I won't have our own people cowed on our own island. Turn that temper on the Gordunni instead." },
+    { id = "g_word_threat", when = { word = "intimidated" }, text = "One of the Feathermoon folk came to me frightened of you, and I won't have our own people cowed on our own island. Turn that temper on the Gordunni instead." },
   },
 
   notice = {
@@ -1113,7 +1113,7 @@ P:NPC {
     { id = "g_camp", text = "You want to help the Horde in Feralas? Good, then kill ogres; that's how. Bring back their ears and not their smell, if you can manage it." },
     { id = "g_away", when = { away = 14 }, text = "Took your time out there, {away} of it, and the ogres didn't stop breeding while you were away, so get your blade ready. Lok'tar, and back to work." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You hit harder than you did when I last saw you, and I can tell that just by looking. Good, then the Gordunni will learn to fear you, and I can send you deeper north." },
-    { id = "g_word_threat", when = { word = "intimidated" }, text = "I hear you made one of the camp folk back down, and I'll allow it, once. Save that for the ogres, because they deserve it and our own people don't." },
+    { id = "g_word_threat", when = { word = "intimidated" }, text = "The camp says you made one of our folk back down, and I'll allow it, once. Save that for the ogres, because they deserve it and our own people don't." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The camp says you've done good work for Mojache, and I listen when the camp agrees on something. Keep killing ogres, and they'll keep saying it." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "You smell like the Gordunni casters I've been killing all season. Stay on the far side of the fire." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Thrall lets your kind serve, so serve, and leave the talking to those I trust." },
@@ -1535,7 +1535,7 @@ P:NPC {
       { id = "gt2", text = "No. That's for warriors I trust, and I don't trust you yet." },
     },
     knows = {
-      { id = "tp_knows", text = "I know these ogres and this land better than I'd like. Ask, and be brief." },
+      { id = "tp_knows", text = "These ogres and this land I know better than I'd like. Ask, and be brief." },
     },
     grimtotem = { { id = "tp_grimtotem", text = "The Grimtotem are tauren trouble. The tauren here watch for them, and I watch for ogres." } },
     background = { { id = "tp_ba", text = "A warrior of the Horde, sent from Orgrimmar to break ogres. There's no more to it, and I like it that way.", next = "belgrom" } },
@@ -1943,7 +1943,7 @@ P:NPC {
           text = "Come in from the rain, and bring your beast close to the fire, for the wet gets into fur worse than it gets into skin." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "Come in, come in, out of the rain. A Forsaken who carries the Light is as welcome by my fire as anyone, though the braves may need a moment." },
         { id = "h_dd_horns", tags = { "news" }, when = { questDone = TODO_QUEST("A Grim Discovery") }, text = "Krueg came through here with a sack of Grimtotem horns over his shoulder and your name in his mouth, loud enough for the whole camp to hear. Some of the braves cheered, and some of the elders went very quiet." },
-        { id = "h_dd_deaths", when = { deaths = { min = 10 } }, text = "You have the tired look of someone who has walked back from the spirit healer more than once. Sit by my fire and dry off, because the rain in Feralas doesn't care how many times you've died." },
+        { id = "h_dd_deaths", when = { deaths = { min = 10 } }, text = "There is a tired look on you, like one who has walked back from the spirit healer more than once. Sit by my fire and dry off, because the rain in Feralas doesn't care how many times you've died." },
       },
       again = { { id = "h_again", text = "Something more? Sit a while longer; the rain isn't going anywhere, and the Earth Mother means it to grow the grass." } },
       choices = {
@@ -2035,13 +2035,13 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "Everyone who passes my fire leaves a little news behind. Ask, and I'll share what I've gathered." },
     },
-    background = { { id = "tp_ba", text = "I keep the fire at Mojache. Every tauren camp needs one, and this one is mine." } },
+    background = { { id = "tp_ba", text = "The fire at Mojache is mine to tend. Every tauren camp needs one, and this one is mine." } },
     advice = { { id = "tp_ad", text = "Rub your hides with fat before you go into the rain. The braves laugh at it, and then they borrow my pot." } },
     thrall = { { id = "tp_thrall", text = "The Warchief stopped at an inn I worked once, before Mojache, and ate his stew like any grunt. That's the kind of chief worth following." } },
     cairne = { { id = "tp_cairne", text = "My people follow Cairne, and we're quiet and slow to anger, though the braves here eat more than any orc I've ever fed. I like that in a guest." } },
     dire_maul = { { id = "tp_dire_maul", text = "The hunters who go up toward Dire Maul come back with their armor dented and their stories bigger. I feed them either way." } },
     grimtotem = { { id = "tp_grimtotem", text = "The Grimtotem are tauren who've decided they hate everyone, and they sit up in the hills hating us. The Mojache tauren won't speak of them at supper." } },
     booty_bay = { { id = "tp_booty_bay", text = "Goblin traders come up the coast from Booty Bay and sell me spices at three times the price. Then they eat here and complain about my prices." } },
-    _none = { { id = "tp_none", text = "I keep the fire, and Rok Orhan keeps the ogres away, so ask her. She'll answer the way an orc does, short and to the point, and then she'll go hit something." } },
+    _none = { { id = "tp_none", text = "I tend the fire, and Rok Orhan keeps the ogres away, so ask her. She'll answer the way an orc does, short and to the point, and then she'll go hit something." } },
   },
 }

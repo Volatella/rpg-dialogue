@@ -260,7 +260,7 @@ P:NPC {
 
     { id = "g_rep1", when = { rep = { faction = "Timbermaw Hold", min = "Friendly" } }, text = "The furbolgs no longer reach for their clubs when you pass. You have done well with them, better than most of us." },
     { id = "g_default", text = "You smell of the Deadwood camps, all wet fur and rot. Good, then you have been doing useful work." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Nafien has more work, if your arms are not tired." },
+    { id = "g_back", when = { metBefore = true }, text = "You come back to us. Nafien has more work, if your arms are not tired." },
   },
 
   notice = {
@@ -629,7 +629,7 @@ P:NPC {
     },
     warlock = {
       lines = {
-        { id = "warlock_default", text = "Of course you could, and Niby is generous, in his way. Do as Niby asks, bring Niby what he needs, and one day you will have a steed the Legion itself would envy." },
+        { id = "warlock_default", text = "Yes, you could, and Niby is generous, in his way. Do as Niby asks, bring Niby what he needs, and one day you will have a steed the Legion itself would envy." },
       },
       choices = {
         { text = "We'll see.", next = "BACK" },

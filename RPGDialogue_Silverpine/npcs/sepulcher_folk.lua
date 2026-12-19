@@ -56,7 +56,7 @@ P:NPC {
         { id = "h_again", text = "Something else, dear? Mind the green jars, and the blue, and keep your hands behind your back." },
       },
       choices = {
-        { text = "Every poison jar should be labelled truthfully, whoever buys it.", next = "BACK", reply = "Of course they should, and mine are! The apothecaries sneer all they like, but they've never caught me with a wrong label.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Every poison jar should be labelled truthfully, whoever buys it.", next = "BACK", reply = "They should, and mine are! The apothecaries sneer all they like, but they've never caught me with a wrong label.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Mislabel a jar or two. It keeps the apothecaries guessing.", next = "BACK", reply = "Ha! It would, right up until a rogue poisons himself and his friends come looking for me.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your stock.", next = "BUSINESS", when = { class = "ROGUE" } },
         { text = "Do the apothecaries mind your trade?", next = "apoth" },
@@ -286,6 +286,6 @@ P:NPC {
   topics = {
     dalaran = { { id = "tp_dalaran", text = "Dalaran's people dig at Ambermill and tell nobody why. A miner always wants to know why, and a sensible one doesn't ask." } },
     lordaeron = { { id = "tp_lordaeron", text = "The hills north of the capital had the best silver in the kingdom, and I dug it for twenty years. The kingdom's gone, but the silver's still down there." } },
-    _none = { { id = "tp_none", text = "I know rock, and that isn't rock, so ask somebody at the inn." } },
+    _none = { { id = "tp_none", text = "Rock I understand, and that isn't rock, so ask somebody at the inn." } },
   },
 }

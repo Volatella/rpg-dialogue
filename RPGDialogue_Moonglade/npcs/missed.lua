@@ -251,7 +251,7 @@ P:NPC {
       },
     },
     calf = {
-      lines = { { id = "c_default", text = "That the land is to be lived upon as well as guarded. The elves tend the wild as one tends a shrine, whereas a tauren hunts in it, gives thanks, and buries his dead in it, and I believe the Earth Mother is honoured by both." } },
+      lines = { { id = "c_default", text = "The calf sees that the land is to be lived upon as well as guarded. The elves tend the wild as one tends a shrine, whereas a tauren hunts in it, gives thanks, and buries his dead in it, and I believe the Earth Mother is honoured by both." } },
       choices = { { text = "Tell me something else.", next = "BACK" } },
     },
     mulgore = {

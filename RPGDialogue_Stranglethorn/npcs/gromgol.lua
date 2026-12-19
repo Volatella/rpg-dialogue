@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "You were gone {away}, and Grom'gol bled and sweated your share while you were away. Now you're back, so earn it." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You're stronger than when you last stood here, and the blood in you runs hotter. Good, because the jungle has gotten no kinder." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The camp says you've worked hard for Grom'gol. That's the only praise an orc commander gives, and I just gave it." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear you were caught in a lie in my camp. Everyone in Grom'gol works, and nobody here works for a liar." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "The grunts say you were caught in a lie in my camp. Everyone in Grom'gol works, and nobody here works for a liar." },
   },
 
   notice = {
@@ -1166,7 +1166,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "The fire kept your place for you, and the ancestors watched it burn. Sit." },
     { id = "g_away", when = { away = 14 }, text = "The fire kept your place for {away}, and now you're back to sit in it. Sit, then." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Someone in the camp carries anger from their talk with you, and the fire knows it. Make peace while it's small, because nothing stays small in this jungle." },
-    { id = "g_word_pleased", when = { word = "pleased" }, text = "I hear you gave someone here a good word, and the camp is better for it. The spirits notice small things too." },
+    { id = "g_word_pleased", when = { word = "pleased" }, text = "They tell me you gave someone here a good word, and the camp is better for it. The spirits notice small things too." },
   },
 
   notice = {

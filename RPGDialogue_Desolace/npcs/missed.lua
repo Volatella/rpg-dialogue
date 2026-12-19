@@ -134,7 +134,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I keep books in Gadgetzan, and I came to Desolace as a favour, which is the last favour I do this year." } },
+    background = { { id = "tp_bg", text = "Bookkeeping's my line, back in Gadgetzan, and I came to Desolace as a favour, which is the last favour I do this year." } },
     centaur = { { id = "tp_ce", text = "Loud, smelly and no head for commerce. The Maraudine are the worst of the lot, and I say that with authority." } },
     gadgetzan = { { id = "tp_gz", text = "It's a walled town in the Tanaris sand with cold drinks and a law against stabbing. I miss it something awful." } },
     _none = { { id = "tp_none", text = "Ask me when I'm not in a cage, friend." } },
@@ -157,7 +157,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to the strand, and my sisters are singing of it! Come, sit among the reeds with me." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return to the strand. I do not forget unkindness easily, traveller, so speak your business and go gently." },
     { id = "g_default", text = "Oh! A traveller, and one with kind eyes, I hope. Come closer, for I will not harm you, and I have need of someone brave." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back to the strand! My sisters said you would, and I am glad they were right." },
+    { id = "g_back", when = { metBefore = true }, text = "The strand welcomes you again! My sisters said you would, and I am glad they were right." },
     { id = "g_cleared", when = { cleared = "Maraudon" }, text = "I felt it when she fell, like a stone lifted from the earth. Come, tell me everything, for I have waited a very long while to hear it." },
   },
   notice = {

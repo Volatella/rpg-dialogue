@@ -15,7 +15,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back. Your rods have kept their charge, I see, and that pleases me more than I'll say." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I'll teach you, since I said I would, but I find I've little patience for you today." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back, are you? I'll teach you, since I said I would, but I find I've little patience for you today." },
     { id = "g_default", text = "Welcome. If you have what it takes, I'll gladly show you the way." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned. I hope your rods have been keeping their charge." },
   },
@@ -351,7 +351,7 @@ P:NPC {
       lines = { { id = "o2_default", text = "It's too much for one man, so he teaches, so there'll be more of us. I'd sooner he turned a few away, but he says the city needs it." } },
       choices = {
         { text = "He's right. The city does need it.", next = "BACK", reply = "That's what frightens me. One tired man can't hold up a whole city.", fx = { align = { light = 1 } } },
-        { text = "He should look after himself first.", next = "BACK", reply = "I keep telling him so, and he never listens. Maybe he'll listen to you.", fx = { align = { light = -1 }, affinity = 1 } },
+        { text = "He should look after himself first.", next = "BACK", reply = "So I tell him, and he never listens. Maybe he'll listen to you.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -418,7 +418,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Of course not, it's a fair trade, a worm for a fish, and the fish agreed to it when it bit. Arnold says that's a merchant's view of the world, and he isn't wrong, but he buys his worms from me all the same." } },
+      lines = { { id = "xdruid_default", text = "Not at all, it's a fair trade, a worm for a fish, and the fish agreed to it when it bit. Arnold says that's a merchant's view of the world, and he isn't wrong, but he buys his worms from me all the same." } },
       choices = {
         { text = "Fishing needs limits and seasons, or the canal empties.", next = "BACK", reply = "Arnold says exactly the same thing, which annoys me no end. I'll keep it in mind.", fx = { align = { order = 1 } } },
         { text = "Let everyone fish as they please. The canal will manage.", next = "BACK", reply = "It manages, for now, but Arnold keeps a count, and he's worried. I'd listen to him.", fx = { affinity = 1, align = { order = -1 } } },
@@ -499,7 +499,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman by the canal! My prices are the best in the city. Do your spirits fish?" },
       },
       again = {
-        { id = "h_again", text = "Mind the bait bucket, friend, and tell me what you need." },
+        { id = "h_again", text = "Watch the bait bucket, friend, and tell me what you need." },
         { id = "h_again2", text = "Bait keeps better than my temper, friend, and that's saying something." },
       },
       choices = {
@@ -706,7 +706,7 @@ P:NPC {
       },
     },
     armour2 = {
-      lines = { { id = "a2_default", text = "That the king isn't coming home soon, and nobody wants to say it aloud. I could be wrong; I sell clothes, not secrets." } },
+      lines = { { id = "a2_default", text = "I'd guess they know the king isn't coming home soon, and nobody wants to say it aloud. I could be wrong; I sell clothes, not secrets." } },
       choices = {
         { text = "Trust the regent, because he'll keep us safe.", next = "BACK", reply = "Let's pray he does, dear. He's the best we've got.", fx = { align = { order = 1 } } },
         { text = "If the nobles hide things, people should demand answers.", next = "BACK", reply = "Maybe they should, dear, but I sell clothes. I'll leave the demanding to braver folk.", fx = { align = { order = -1 } } },

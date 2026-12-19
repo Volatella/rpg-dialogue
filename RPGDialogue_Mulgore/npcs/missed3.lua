@@ -118,7 +118,7 @@ P:NPC {
     sky_ahead = {
       lines = { { id = "sa_default", text = "It says that Mulgore will need its young to be strong sooner than the elders hoped. I do not read doom in that, only work, and I have never yet known the tauren to be afraid of work." } },
       choices = {
-        { text = "The wind tells me the same.", next = "BACK", when = { class = { "SHAMAN", "DRUID" } }, reply = "I am glad to have it confirmed by one who hears what I can only see.", fx = { affinity = 1 } },
+        { text = "The wind tells me the same.", next = "BACK", when = { class = { "SHAMAN", "DRUID" } }, reply = "It is good to have it confirmed by one who hears what I can only see.", fx = { affinity = 1 } },
         { text = "Then I'll get to work. Something else.", next = "BACK", fx = { affinity = 1 } },
       },
     },

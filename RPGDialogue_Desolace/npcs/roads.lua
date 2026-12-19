@@ -174,7 +174,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, now, there's a face I'm glad to see! The ledger always balances better when you're riding with us." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph, a familiar name. I've it in the ledger, friend, and not all of the notes beside it are kind ones." },
-    { id = "g_main", text = "Mind the wheel, friend. That one's been squeaking since Thunder Axe and I'm not fixing it on the road." },
+    { id = "g_main", text = "Watch out for the wheel, friend. That one's been squeaking since Thunder Axe and I'm not fixing it on the road." },
     { id = "g_back", when = { metBefore = true }, text = "Back with the caravan, are you? Good, I'll take any company that helps me watch our tail." },
   },
   notice = {
@@ -549,7 +549,7 @@ P:NPC {
     third = "{name} met Dalinda Malem, a captive of the Burning Blade at Thunder Axe Fortress in Desolace.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back for me again! I don't think I'll ever be able to thank you properly, but I mean to keep trying." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Again you came for me! I don't think I'll ever be able to thank you properly, but I mean to keep trying." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "It's you. Please, speak quietly and quickly; I've learned not to trust anyone in this place for long." },
     { id = "g_main", text = "Thank the Light, a friendly face! Please, keep your voice down; they walk past this door every hour." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! I wasn't sure anyone would, not in this place." },
@@ -709,7 +709,7 @@ P:NPC {
     { id = "g_pj_lock", when = { prejudiced = true }, text = "A warlock, at Nijel's Point. I have spent years following the Burning Blade across this waste, and each of them began as somebody who promised the demon was only a tool." },
     { id = "g_pj_over", when = { prejudiced = "overcome" }, text = "I've watched how you use your demon, and I've watched how the Burning Blade use theirs, and they aren't the same. I didn't want to see it, but I'm not so stubborn that I can't." },
     { id = "g_main", text = "Ishnu-alah. You walked in from the hills, so you've seen what Desolace has become." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Good; I've more work than allies, and Elune has given me a long time to notice the difference." },
+    { id = "g_back", when = { metBefore = true }, text = "Elune brings you back. Good; I've more work than allies, and Elune has given me a long time to notice the difference." },
   },
   start = "hello",
   nodes = {
@@ -860,7 +860,7 @@ P:NPC {
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     x_1 = {
-      lines = { { id = "x_1_l", text = "I know what you are, and I know the line you walk. Step over it once, and you'll find me waiting on the other side." } },
+      lines = { { id = "x_1_l", text = "Your kind walks a line, and I see it. Step over it once, and you'll find me waiting on the other side." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     s_1 = {
@@ -1076,7 +1076,7 @@ P:NPC {
       },
     },
     r_feign = {
-      lines = { { id = "rf_default", text = "You have never watched a possum outlive a wolf. Misha has played dead beside me in the Stonemaul hills with ogres stamping past, and she is the proudest creature I know. Pride that kills you is not pride, it is only a hurry to be buried." } },
+      lines = { { id = "rf_default", text = "Then you have never watched a possum outlive a wolf. Misha has played dead beside me in the Stonemaul hills with ogres stamping past, and she is the proudest creature I know. Pride that kills you is not pride, it is only a hurry to be buried." } },
       choices = { { text = "Back to the beasts.", next = "r_beast" } },
     },
     lonely = {
@@ -1338,7 +1338,7 @@ P:NPC {
       { id = "gt2", text = "I'll not speak of that. Earn Misha's trust first, and mine may follow." },
     },
     knows = {
-      { id = "tp_knows", text = "I hear things on the road, mostly from people who don't know I'm listening. Ask, and I'll tell you what I know." },
+      { id = "tp_knows", text = "The road brings me things, mostly from people who don't know I'm listening. Ask, and I'll tell you what I know." },
       { id = "tp_knows_cold", when = { disposition = { max = 34 } }, text = "Misha doesn't trust you yet, so neither do I, but I'll answer a question or two if you keep it short." },
     },
     thrall = {

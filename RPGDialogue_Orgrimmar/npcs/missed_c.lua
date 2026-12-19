@@ -65,7 +65,7 @@ P:NPC {
       choices = {
         { text = "I have, and I fought for every mile of it.", next = "BACK", reply = "Then the land knows your step, and so do the centaur. Walk it carefully next time.", fx = { trait = { brave = 1 } } },
         { text = "Not yet, though I mean to go.", next = "BACK", reply = "Go with water and with friends, and you will see the Earth Mother's wide country.", fx = { trait = { cautious = 1 } } },
-        { text = "I came up it from Mulgore myself, Chieftain.", when = { race = "Tauren" }, next = "BACK", reply = "You have seen the grass give way to dust, as I did. We are a long way from home, you and I.", fx = { affinity = 1 } },
+        { text = "I came up it from Mulgore myself, Chieftain.", when = { race = "Tauren" }, next = "BACK", reply = "Then you watched the grass give way to dust, as I did. We are a long way from home, you and I.", fx = { affinity = 1 } },
       },
     },
     w2mourn = {
@@ -333,6 +333,6 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I was born in the snow of Alterac, and I have fought there since I could lift an axe. Drek'Thar sent me south because I can talk as well as I fight, or so he says." } },
     alterac = { { id = "tp_alt", text = "It is our home, and the Stormpike dwarves mean to take it. Warmaster Laggrond stands at its mouth, in the mountains above Hillsbrad." } },
-    _none = { { id = "tp_none", text = "I know snow, wolves and war, {class}. Ask a city orc about the rest, for they seem to have time for it." } },
+    _none = { { id = "tp_none", text = "Snow, wolves and war are all I was raised on, {class}. Ask a city orc about the rest, for they seem to have time for it." } },
   },
 }

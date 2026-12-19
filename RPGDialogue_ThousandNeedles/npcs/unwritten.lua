@@ -465,7 +465,7 @@ P:NPC {
     camps = { { id = "yt_camps", text = "The camps taught me silence. Thrall taught me what to do with it." } },
     cougars = { { id = "yt_cougar", text = "The cougars of the Needles hunt from above. Look up before you climb, or you will look up from the ground." } },
     nagzehn = { { id = "yt_nag", text = "Nag'zehn laughs at my scar every night. I let him. Laughter is rare out here." } },
-    _none = { { id = "yt_none", text = "I know paths and shadows, not that. Ask someone louder." } },
+    _none = { { id = "yt_none", text = "Paths and shadows are mine to know, not that. Ask someone louder." } },
     darkcloud_pinnacle = { { id = "tp_xdarkcloud_pinnacle", text = "Darkcloud Pinnacle is Grimtotem ground. Go there and you will not come back quietly." } },
     moktar_krin = { { id = "tp_xmoktar_krin", text = "Moktar trusts me to see what he cannot. I have not failed him yet." } },
   },
@@ -487,7 +487,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and I am glad to see you safe. The road below has been cruel this season, traveller." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Riding up again? The lift is open to all, but I keep my own counsel about who rides it. What do you want?" },
     { id = "g_default", text = "Greetings, traveller. The lift is safe, but the road below it is not." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Has there been word from below?" },
+    { id = "g_back", when = { metBefore = true }, text = "You live. Good. Has there been word from below?" },
   },
   start = "hello",
   nodes = {
@@ -1873,7 +1873,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ishnu-alah, friend. I'm not here for the races, but I'm glad to see you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. I'm not here for the races, nor for idle talk with you." },
     { id = "g_default", text = "Ishnu-alah. Forgive me, I am not here for the races." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The salt hasn't changed since we spoke." },
+    { id = "g_back", when = { metBefore = true }, text = "You're back. The salt hasn't changed since we spoke." },
   },
   start = "hello",
   nodes = {
@@ -2050,7 +2050,7 @@ P:NPC {
     { id = "g_default", text = "Elune-adore, traveller. You find me in an odd place this year, among the dust and the engines." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The moon has turned the year again, and Elune's light reaches even this old seabed tonight. I am glad you came so far through the dust to find me." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and the salt flats are no quieter. Still, I am glad of the company." },
-    { id = "g_done", when = { questDone = TODO_QUEST("Morningdew the Elder") }, text = "You have paid your respects, and my coin travels with you now. Ishnu-alah." },
+    { id = "g_done", when = { questDone = TODO_QUEST("Morningdew the Elder") }, text = "Your respects are paid, and my coin travels with you now. Ishnu-alah." },
   },
   notice = {
     { id = "n_race", cat = "race", when = { race = "NightElf" }, text = "One of my own people, so far from the forests. The festival draws us all far afield, it seems." },
@@ -2059,7 +2059,7 @@ P:NPC {
   nodes = {
     x8_quen = {
       lines = {
-        { id = "x8_quen_1", text = "I know him. A patient child, digging where I told him the shore once ran, and he found something growing there, which I did not expect. I watch him from the old cliffs on the nights I am here, and I find it comforts me more than any offering." },
+        { id = "x8_quen_1", text = "Ah, that one. A patient child, digging where I told him the shore once ran, and he found something growing there, which I did not expect. I watch him from the old cliffs on the nights I am here, and I find it comforts me more than any offering." },
       },
       choices = {
         { text = "It comforts you to watch him?", next = "x8_quen2" },
@@ -2222,7 +2222,7 @@ P:NPC {
   nodes = {
     x8_high = {
       lines = {
-        { id = "x8_high_1", text = "That they nest on the western spires, higher than any tauren climbs, and that they come down to hunt the canyon floor at dusk. A brave who wants to prove himself climbs to Highperch for a feather, and some of them come back with one." },
+        { id = "x8_high_1", text = "I know they nest on the western spires, higher than any tauren climbs, and that they come down to hunt the canyon floor at dusk. A brave who wants to prove himself climbs to Highperch for a feather, and some of them come back with one." },
       },
       choices = {
         { text = "And the ones who don't come back?", next = "x8_high2" },
@@ -2368,7 +2368,7 @@ P:NPC {
   topics = {
     freewind_post = { { id = "tp_xfreewind_post", text = "Freewind Post sits on the highest mesas, where only the wind and the tauren live." } },
     galak = { { id = "tp_xgalak", text = "The Galak are cunning and quick. Never chase one into a narrow canyon." } },
-    _none = { { id = "tp_none", text = "I keep the lifts, {class}, not the gossip. Ask at the inn above." } },
+    _none = { { id = "tp_none", text = "The lifts are my charge, {class}, not the gossip. Ask at the inn above." } },
   },
 }
 

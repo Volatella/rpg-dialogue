@@ -16,7 +16,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! The rams have been lookin' for ye, an' so have I, if I'm honest. Come in, an' mind nothin' but the dung." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Och, it's you. Keep tae the path an' away from my herd, for I've counted them twice today an' I'll no' count them a third time." },
-    { id = "g_ranch", text = "Mind the gate, and mind the dung while ye're at it. This is a workin' ranch, no' a sightseein' one." },
+    { id = "g_ranch", text = "Latch the gate, an' watch fer the dung while ye're at it. This is a workin' ranch, no' a sightseein' one." },
     { id = "g_back", when = { metBefore = true }, text = "Here again? The rams remember ye, an' they dinnae bother remembering most travellers." },
   },
 
@@ -445,7 +445,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I was just telling the engine about you, and it rattled in a way I'm choosing to take as fond." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back! I was just telling the engine about you, and it rattled in a way I'm choosing to take as fond." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you again. Please keep your hands in your pockets this time, because I've only just finished tightening everything you leaned on." },
     { id = "g_depot", text = "Oh, hello! Don't touch anything shiny, it's either hot or about to be." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, there you are! Wonderful, I've thought of three more things I need." },
@@ -804,7 +804,7 @@ P:NPC {
         { id = "gh_gnome", when = { race = "Gnome" }, text = "Blackpowder came first, an' that's ours, for we were blastin' tunnels long before yer folk built their first gear. But I'll grant ye the gnomes made the scopes an' the tighter barrels, an' a Gnomeregan sight on a Dun Morogh rifle is the finest thing a hunter can carry." },
       },
       choices = {
-        { text = "A gun's only as good as the eye behind it.", next = "BACK", reply = "Aye, an' every one o' my customers believes their eye's the best in Khaz Modan, so I sell them a better gun anyway, just in case.", fx = { affinity = 1 } },
+        { text = "A gun's only as good as the eye behind it.", next = "BACK", reply = "Spoken like all my customers, for every one o' them believes their eye's the best in Khaz Modan, so I sell them a better gun anyway, just in case.", fx = { affinity = 1 } },
         { text = "Let's speak of something else, Hegnar.", next = "BACK" },
       },
     },

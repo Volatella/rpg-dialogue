@@ -398,7 +398,7 @@ P:Pool {
     { text = "A room, please.", next = "BUSINESS" },
     { text = "Just passing through.", next = "END" },
   },
-  topics = { _none = { { id = "t_none", text = "Never heard of it, and I hear most things." } } },
+  topics = { _none = { { id = "t_none", text = "That name means nothing to me, and I hear most things." } } },
 }
 
 -- Vendors anywhere.

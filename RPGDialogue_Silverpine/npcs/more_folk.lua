@@ -233,8 +233,8 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my most attentive pupil. Come to the anvil; your last rivets were very nearly acceptable, which from me is high praise." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my anvil. Stand to the left of it, keep your hands still, and do not touch my tongs without asking." },
     { id = "g_default", text = "Stand to the left of the anvil, if you please. The right is where the scale flies, and I have blinded one pupil already." },
-    { id = "g_smith", when = { profession = "Blacksmithing" }, text = "You have a smith's hands, and you hold them away from your sides as a smith does. Show me your hammer, and I shall know the rest." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Good, because the craft is not learned in one visit, whatever the Deathguard seem to believe." },
+    { id = "g_smith", when = { profession = "Blacksmithing" }, text = "Smith's hands, those, and you hold them away from your sides as a smith does. Show me your hammer, and I shall know the rest." },
+    { id = "g_back", when = { metBefore = true }, text = "Back for more lessons. Good, because the craft is not learned in one visit, whatever the Deathguard seem to believe." },
   },
 
   notice = {
@@ -406,7 +406,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You found the path again, and I find I am glad of it. Sit a while, since the wall makes poor company." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for more dust? The dust is for sale and the silence is mine, so take the one and leave me the other." },
-    { id = "g_default", text = "You have walked a long way to buy a rod. Sit, if you like, since I see few enough people to forget my manners." },
+    { id = "g_default", text = "That's a long road for a fishing rod. Sit, if you like, since I see few enough people to forget my manners." },
     { id = "g_ench", when = { profession = "Enchanting" }, text = "An enchanter, this far south. Then you have come on purpose, and I shall not waste your time pretending to be surprised." },
     { id = "g_back", when = { metBefore = true }, text = "You found the path a second time, which most do not. The dust has kept, and so have I." },
   },

@@ -222,7 +222,7 @@ P:NPC {
         { id = "h_living", when = { race = { "Orc", "Troll", "Tauren" } }, text = "Ageron Kargal, and I teach demons their manners. Your orcs know something about demons, I'm told, though they learned it the expensive way, and my books are a good deal cheaper." },
       },
       again = {
-        { id = "h_again", text = "Mind the candles while you think." },
+        { id = "h_again", text = "Don't knock the candles while you think." },
         { id = "h_again2", text = "Books will keep, so I'll answer." },
         { id = "h_again3", text = "Was there something more? The imps on this shelf have no patience, and I have only a little." },
       },
@@ -847,7 +847,7 @@ P:NPC {
       },
     },
     living = {
-      lines = { { id = "lv_default", text = "I am told that it looks like a funeral that nobody has thought to end. You will find the people civil enough, {race}, provided you do not stare, do not wrinkle your nose, and do not ask anyone how they died." } },
+      lines = { { id = "lv_default", text = "They tell me it looks like a funeral that nobody has thought to end. You will find the people civil enough, {race}, provided you do not stare, do not wrinkle your nose, and do not ask anyone how they died." } },
       choices = {
         { text = "I'll keep my nose still, then.", next = "BACK", reply = "Appreciated. Innkeeper Renee keeps a room for your kind, and the food there is fit for a stomach that still works." },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -975,7 +975,7 @@ P:NPC {
     },
     x3_stop2 = {
       lines = {
-        { id = "x3_stop2_1", text = "That the Executor turns his back to the Deathknell road at the same hour every morning, that Renee sweeps the step twice when she's angry, and that the bats come down from the hills a minute after dusk. Nobody notices any of that by walking about, {class}, and every bit of it has kept Brill standing at one time or another." },
+        { id = "x3_stop2_1", text = "You'd see that the Executor turns his back to the Deathknell road at the same hour every morning, that Renee sweeps the step twice when she's angry, and that the bats come down from the hills a minute after dusk. Nobody notices any of that by walking about, {class}, and every bit of it has kept Brill standing at one time or another." },
       },
       choices = {
         { text = "Point taken. I'll stand still sometime. Something else.", next = "BACK" },
@@ -1034,7 +1034,7 @@ P:NPC {
       lines = { { id = "so_default", text = "Ah, a fellow professional. You find the spot where the wind doesn't reach and the sergeant can't quite see, {class}, and you make it look like the most important spot on the wall." } },
       choices = {
         { text = "I always took the spot by the gate fire.", next = "BACK", reply = "The gate fire! There's a soldier who knows the craft. I'd shake your hand if I trusted mine to stay on.", fx = { affinity = 1 } },
-        { text = "I stood where I was posted, Lawrence.", next = "BACK", reply = "Of course you did, and I expect you were promoted for it. Somebody has to be." },
+        { text = "I stood where I was posted, Lawrence.", next = "BACK", reply = "I'm sure you did, and I expect you were promoted for it. Somebody has to be." },
       },
     },
     hello = {
@@ -1084,7 +1084,7 @@ P:NPC {
       },
     },
     motivate = {
-      lines = { { id = "mo_default", text = "Of course he did. Go on, then, get it over with, and tell him I was standing perfectly straight when you arrived." } },
+      lines = { { id = "mo_default", text = "He would. Go on, then, get it over with, and tell him I was standing perfectly straight when you arrived." } },
       choices = {
         { text = "You were leaning, Lawrence.", next = "BACK" },
       },
@@ -1217,7 +1217,7 @@ P:NPC {
       },
     },
     beenthere = {
-      lines = { { id = "bt_default", text = "You have seen the gnolls, and the cellar, and I need not describe either. Apothecary Johaan sends people out there for what the Rot Hides carry on them, and I watch them go up the road and I count them coming back." } },
+      lines = { { id = "bt_default", text = "So you've seen the gnolls, and the cellar, and I need not describe either. Apothecary Johaan sends people out there for what the Rot Hides carry on them, and I watch them go up the road and I count them coming back." } },
       choices = {
         { text = "Do they all come back?", next = "BACK", reply = "Most of them, and the rest come back later, on their own feet, rather worse dressed. Nothing in the Glades stays lost for long." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -1529,7 +1529,7 @@ P:NPC {
     },
     x3_living2 = {
       lines = {
-        { id = "x3_living2_1", text = "That the boots don't feel right, which they can't, since half the feeling went into the grave with them. I tell them a boot that pinches is a boot that fits, and the ones who believe me walk away happy, and the ones who don't buy a second pair anyway." },
+        { id = "x3_living2_1", text = "Mostly they say the boots don't feel right, which they can't, since half the feeling went into the grave with them. I tell them a boot that pinches is a boot that fits, and the ones who believe me walk away happy, and the ones who don't buy a second pair anyway." },
       },
       choices = {
         { text = "A clever answer. Let me ask you something else.", next = "BACK" },
@@ -2916,7 +2916,7 @@ P:NPC {
     { id = "dp_svw", when = { profession = "Enchanting", metBefore = true, disposition = { min = 60 } }, text = "Ah, colleague, you're back, and with clean grey dust under your nails. Sit, and let me see what you've been working on." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "One moment, I'm in the middle of a rune. You again, I see. Show me what you've brought and then let me work." },
     { id = "g_default", text = "One moment, I am in the middle of a rune. There. Now, what have you brought me to look at?" },
-    { id = "g_ench", when = { profession = "Enchanting" }, text = "You have dust under your nails, the grey kind that never quite washes out. Sit down, colleague, and show me your rod." },
+    { id = "g_ench", when = { profession = "Enchanting" }, text = "There's dust under your nails, the grey kind that never quite washes out. Sit down, colleague, and show me your rod." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it is you. I have been thinking about that piece you were wearing last time, and I've decided I was right about it." },
   },
 
@@ -2987,7 +2987,7 @@ P:NPC {
     pupils = {
       lines = { { id = "pu_default", text = "A handful, and they are an odd handful. Mages who want their staves improved, a tailor who wishes his cloaks to do more than keep the rain off, and one Deathguard who will not say why she is learning and has turned out to be the best of them." } },
       choices = {
-        { text = "An enchanter should tell his client when a rune is poorly set.", next = "BACK", reply = "Of course, and then I set it again properly. A badly set rune is a disgrace to the craft.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "An enchanter should tell his client when a rune is poorly set.", next = "BACK", reply = "Always, and then I set it again properly. A badly set rune is a disgrace to the craft.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Hide a flawed rune. The client will blame bad luck, not you.", next = "BACK", reply = "And come back to me with a cursed blade, demanding I fix it for nothing? No, I'll be honest.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What makes a guard a good enchanter?", next = "pupils2" },
         { text = "Let me take this in another direction.", next = "BACK" },

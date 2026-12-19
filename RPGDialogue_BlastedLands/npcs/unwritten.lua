@@ -647,7 +647,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back to see me! Sit, friend, that gives me a good excuse to set this pick down a while." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Not now. Go bother the foreman, friend, because I've a quota to meet and no time for your sort." },
     { id = "g_default", text = "Oh, a visitor! Talk slow, friend, it gives me a reason to rest my arms." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! Nobody comes back to the mines unless they owe somebody money." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again! Nobody comes back to the mines unless they owe somebody money." },
   },
   notice = {
     { id = "n_miner", cat = "craft", when = { profession = "Mining" },

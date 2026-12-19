@@ -402,7 +402,7 @@ P:NPC {
     w9_front = {
       lines = {
         { id = "w9_front_d", text = "Oftener than the captain would like. A lieutenant with a ledger is useful, but a lieutenant who knows what a silithid actually does to a shield is better, so I take a patrol out once a week and come back with notes, and bruises." },
-        { id = "w9_front_v1", when = { class = "PALADIN" }, text = "Of course, as you would, I expect. A paladin who never leaves the tent forgets what the Light is for, so once a week I take a patrol out to the hives, and I come back with notes, bruises and a little more faith." },
+        { id = "w9_front_v1", when = { class = "PALADIN" }, text = "I do, as you would, I expect. A paladin who never leaves the tent forgets what the Light is for, so once a week I take a patrol out to the hives, and I come back with notes, bruises and a little more faith." },
       },
       choices = {
         { text = "What have you learned out there?", next = "w9_front2" },
@@ -412,7 +412,7 @@ P:NPC {
     },
 
     w9_front2 = {
-      lines = { { id = "w9_front2_d", text = "That the drones go for the shield arm first, which no manual ever told us, and that our shields were too narrow for it. I've written to Ironforge for wider ones, and they've written back asking for the form I used, which I'm told doesn't exist yet." } },
+      lines = { { id = "w9_front2_d", text = "We learned the drones go for the shield arm first, which no manual ever told us, and that our shields were too narrow for it. I've written to Ironforge for wider ones, and they've written back asking for the form I used, which I'm told doesn't exist yet." } },
       choices = {
         { text = "Then make one.", next = "BACK", reply = "I did. It's been lost on a ship, probably. Still, I'll make another." },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -625,7 +625,7 @@ P:NPC {
     },
 
     w9_org2 = {
-      lines = { { id = "w9_org2_d", text = "I keep a ledger for the day the gates open. Someone will ask what the Legion was given and what it did with it, and I mean to have the answer written down. We have done more with less than any camp in this desert, and the dwarves know it." } },
+      lines = { { id = "w9_org2_d", text = "There is a ledger in my tent for the day the gates open. Someone will ask what the Legion was given and what it did with it, and I mean to have the answer written down. We have done more with less than any camp in this desert, and the dwarves know it." } },
       choices = {
         { text = "The Legion has done the Horde proud.", next = "BACK", reply = "It has. Now go and do your part of it." },
         { text = "Let me take this in another direction.", next = "BACK" },

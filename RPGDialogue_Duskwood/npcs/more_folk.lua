@@ -43,7 +43,7 @@ P:NPC {
     },
     x6_nobles2 = {
       lines = {
-        { id = "x6_nobles2_l0", text = "That the realm is stretched, that the Defias are a nearer threat, and that Darkshire is a sturdy town with a fine Watch. All of which is true, and none of which buries our dead, and I say so as politely as a man can through his teeth." },
+        { id = "x6_nobles2_l0", text = "They tell me the realm is stretched, that the Defias are a nearer threat, and that Darkshire is a sturdy town with a fine Watch. All of which is true, and none of which buries our dead, and I say so as politely as a man can through his teeth." },
       },
       choices = {
         { text = "Keep saying it. Someone will listen.", next = "BACK" },
@@ -999,7 +999,7 @@ P:NPC {
       lines = { { id = "k_default", text = "Would you? That's kind of you, {class}, truly. Most folk just hurry past me to get inside." } },
       choices = {
         { text = "Nobody should stand watch alone.", next = "BACK", reply = "Thank you. I'll sleep better tonight, I think.", fx = { align = { light = 1 }, affinity = 2 } },
-        { text = "Only a while. I've my own business.", next = "BACK", reply = "Of course. A while is more than I usually get.", fx = { align = { light = -1 } } },
+        { text = "Only a while. I've my own business.", next = "BACK", reply = "Fair enough. A while is more than I usually get.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1285,7 +1285,7 @@ P:NPC {
     },
     har_sirra1 = {
       lines = {
-        { id = "har_sirra1_1", text = "I know his books are heavy and his theories are heavier, and he's written that the dark over Duskwood came from a tower to the east. I can't say he's wrong, but I'd sooner fight what I can see than worry about what I can't." },
+        { id = "har_sirra1_1", text = "His books are heavy and his theories are heavier, and he's written that the dark over Duskwood came from a tower to the east. I can't say he's wrong, but I'd sooner fight what I can see than worry about what I can't." },
       },
       choices = {
         { text = "The tower he means is Karazhan.", next = "har_sirra2" },
@@ -1450,7 +1450,7 @@ P:NPC {
       again = {
         { id = "hello_again1", text = "Which road, then? Or was there something else?" },
         { id = "hello_again2", text = "My tally can wait a minute." },
-        { id = "hello_again3", text = "Keep your voice down; sound carries strangely out here." },
+        { id = "hello_again3", text = "Quietly, now; sound carries strangely out here." },
       },
       choices = {
         { text = "Keep the tally true, even when the count of the lost is shameful.", next = "BACK", reply = "It's the only thing I've got that tells the truth about this crossroads. I'd sooner write a hard number than a kind one.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1580,7 +1580,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and every lamp on this street is lit tonight. Well, they're lit for everyone, but I thought of you while I filled them." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the lamp post, {class}, and mind it well, because I'll not trim a wick on your account if it goes out." },
-    { id = "g_y1", when = { timeOfDay = "night" }, text = "Mind the ladder, {class}. I'm halfway through the square, and I'll not have a lamp go dark because somebody walked into me." },
+    { id = "g_y1", when = { timeOfDay = "night" }, text = "Don't knock the ladder, {class}. I'm halfway through the square, and I'll not have a lamp go dark because somebody walked into me." },
     { id = "g_default", text = "Evening, {class}. Mind the lamp post, would you? I've only just filled it, and oil doesn't come cheap in Darkshire." },
     { id = "g_2", when = { metBefore = true }, text = "Ah, it's you. Every lamp on this street's still burning, in case you were wondering, which nobody ever is." },
   },
@@ -1883,7 +1883,7 @@ P:NPC {
     },
     thinned = {
       lines = {
-        { id = "thinned_1", text = "I know, because the tracks along my line dropped by half that week. They've crept back since, as they do, but you bought the town some quiet nights, and I marked them." },
+        { id = "thinned_1", text = "I noticed, because the tracks along my line dropped by half that week. They've crept back since, as they do, but you bought the town some quiet nights, and I marked them." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },
@@ -2432,10 +2432,10 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back along my road again, {class}. I'm glad of it; I've carried too many who didn't." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back along my road. I'll note it, {class}, and say nothing more." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Another safe return along my road. I'll note it, {class}, and say nothing more." },
     { id = "g_y1", when = { timeOfDay = "night" }, text = "Not east, not at this hour. Whatever you want from the cemetery will still be there in the grey of the morning." },
     { id = "g_default", text = "You're heading east? Then stop and hear me first, {class}, because that road ends at the cemetery and the cemetery isn't what it was." },
-    { id = "g_2", when = { metBefore = true }, text = "You came back along my road. Not everyone has." },
+    { id = "g_2", when = { metBefore = true }, text = "My road brought you home again. It hasn't done that for everyone." },
   },
   notice = {
     { id = "n_y1", cat = "watch", when = { minLevel = 30 },

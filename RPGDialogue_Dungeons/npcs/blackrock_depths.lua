@@ -269,7 +269,7 @@ P:NPC {
     },
     x6_guards = {
       lines = {
-        { id = "x6_guards_l0", text = "That the Emperor's temper is worse every week, an' that the ambassador from the fire below makes demands o' him in the throne room as if Thaurissan were the servant. They're frightened, the lot o' them, an' frightened guards drink an' talk." },
+        { id = "x6_guards_l0", text = "They mutter that the Emperor's temper is worse every week, an' that the ambassador from the fire below makes demands o' him in the throne room as if Thaurissan were the servant. They're frightened, the lot o' them, an' frightened guards drink an' talk." },
       },
       choices = {
         { text = "The Dark Irons fear their own master?", next = "x6_guards2" },
@@ -344,7 +344,7 @@ P:NPC {
       },
     },
     bewitched = {
-      lines = { { id = "bw_default", text = "I keep telling myself so, and the king will tell himself the same. Thaurissan has sorcery enough, and the fire lord's priests have more, so it may well be true." } },
+      lines = { { id = "bw_default", text = "Every night I tell myself so, and the king will tell himself the same. Thaurissan has sorcery enough, and the fire lord's priests have more, so it may well be true." } },
       choices = {
         { text = "Then she must be rescued, whatever she says.", next = "BACK", reply = "There speaks the king's heart, and mine too. I only pray the rescue doesn't break what's left of her.", fx = { align = { order = 1 } } },
         { text = "If she's free in her mind, let her choose.", next = "BACK", reply = "Ye'd say that in a tavern, but say it to a father and see where it gets ye. Still, I've wondered it myself in the dark.", fx = { align = { order = -1 } } },
@@ -518,7 +518,7 @@ P:NPC {
       },
     },
     learned = {
-      lines = { { id = "l_default", text = "That the black dragonflight has its claws in both of them. Rend Blackhand sits in the Spire above, and a dragon in a nobleman's guise has been whispering in Stormwind's own court, though nobody believed me when I said so." } },
+      lines = { { id = "l_default", text = "I learned that the black dragonflight has its claws in both of them. Rend Blackhand sits in the Spire above, and a dragon in a nobleman's guise has been whispering in Stormwind's own court, though nobody believed me when I said so." } },
       choices = {
         { text = "A dragon in the court? That's madness.", next = "court" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -593,7 +593,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and that is honour indeed! Thrall chose well when he sent word to you, stranger." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You returned, and that is honour indeed! Thrall chose well when he sent word to you, stranger." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Open the cell or leave me be, because I have no patience for idle talk." },
     { id = "g_default", text = "You are no Dark Iron, or I would already be at your throat. Speak, stranger." },
     { id = "g_going", when = { questActive = TODO_QUEST("What Is Going On?") }, text = "The warchief's word reached you, then. Good. Open this cell and stand with me when the Dark Irons come." },
@@ -996,7 +996,7 @@ P:NPC {
     },
     x6_ways2 = {
       lines = {
-        { id = "x6_ways2_l0", text = "I keep it, mostly, the way a dwarf keeps old coins. Now and then a quiet smith from the Brotherhood buys me a drink and asks what's new, and I tell him, and I'll not say more than that in a room with this many ears." },
+        { id = "x6_ways2_l0", text = "Mostly I hold on to it, the way a dwarf keeps old coins. Now and then a quiet smith from the Brotherhood buys me a drink and asks what's new, and I tell him, and I'll not say more than that in a room with this many ears." },
       },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK" },
@@ -1165,7 +1165,7 @@ P:NPC {
       },
       choices = {
         { text = "Can any dwarf learn to throw them?", next = "x6_fight2" },
-        { text = "Half aim, half gryphon. That's a partnership.", next = "BACK", reply = "Aye, an' the gryphon's the better half, though dinnae tell him I said so. Twenty years it takes, an' a beast who'll put up wi' ye." },
+        { text = "Half aim, half gryphon. That's a partnership.", next = "BACK", reply = "Och, the gryphon's the better half, though dinnae tell him I said so. Twenty years it takes, an' a beast who'll put up wi' ye." },
       },
     },
     x6_fight2 = {
@@ -1318,7 +1318,7 @@ P:NPC {
   key = "dg_tobias", id = 9679, name = "Tobias Seecher", role = "prisoner", tier = "service",
   temper = { "wry", "weary" }, values = { "loyal" },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back for me, which is more than Windsor's lot ever expected anyone to do. I'm very glad to see you, friend." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "So you returned for me, which is more than Windsor's lot ever expected anyone to do. I'm very glad to see you, friend." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'd hoped for a jailer with a heart, and I've got the next worst thing." },
     { id = "g_default", text = "Easy, I'm not one of the dangerous ones, whatever the guards have told you. Is that a key, or are you just glad to see me?" },
   },

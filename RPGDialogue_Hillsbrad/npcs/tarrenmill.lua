@@ -197,7 +197,7 @@ P:NPC {
       },
       choices = {
         { text = "The dreadlord serves us now. Use him.", next = "BACK", reply = "Use him, by all means, but never turn your back on him. The Dark Lady keeps her dreadlord close for a reason, and it is not affection.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Never trust a dreadlord. Watch him as he watches us.", next = "BACK", reply = "You have the instincts of a survivor. Keep them, because the Undercity has a great many shadows and he lives in most of them.", fx = { align = { order = -1 } } },
+        { text = "Never trust a dreadlord. Watch him as he watches us.", next = "BACK", reply = "Those are a survivor's instincts. Keep them, because the Undercity has a great many shadows and he lives in most of them.", fx = { align = { order = -1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -525,7 +525,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "The front is the only measure I keep, and you measure well. I have noted it." },
-      { id = "rg_earned", when = { fondness = "earned" }, text = "You have taken fields from Southshore for the Dark Lady and come back to report it. That is more than most of my Deathguards manage in a season." },
+      { id = "rg_earned", when = { fondness = "earned" }, text = "Fields taken from Southshore for the Dark Lady, and you came back to report it. That is more than most of my Deathguards manage in a season." },
       { id = "rg_scourge", when = { race = "Scourge" }, text = "You were taken by the Lich King as I was, and you came back as I did, and now you serve the Dark Lady's front. I do not need to know more of you than that." },
       { id = "rg_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "You follow orders and you do not argue them in front of the Deathguards. That is discipline, and I value it above courage." },
       { id = "rg_al_light", when = { alignment = { axis = "light", max = -30 } }, text = "You do not shy from the Society's work or the dark that comes with it. The squeamish do not last in Tarren Mill, and you are not squeamish." },
@@ -544,8 +544,8 @@ P:NPC {
       { id = "wo_3", text = "Watch Lydon's cellar, and do not go down there without him. Some of what he keeps is still working." },
     },
     worries = {
-      { id = "wy_1", text = "That the Society's work will not be ready before Southshore's reinforcements arrive. I hold these fields on borrowed time, and I can count the days." },
-      { id = "wy_2", text = "That the living Horde will leave this ridge again the moment Southshore's militia rides out. I have seen them do it once, and once was enough to plan around." },
+      { id = "wy_1", text = "I fear the Society's work will not be ready before Southshore's reinforcements arrive. I hold these fields on borrowed time, and I can count the days." },
+      { id = "wy_2", text = "My worry is that the living Horde will leave this ridge again the moment Southshore's militia rides out. I have seen them do it once, and once was enough to plan around." },
     },
     hopes = {
       { id = "hp_1", text = "I mean to stand in Southshore's square and hand its keys to the Dark Lady. After that, the Alterac hills, and after that, whatever she asks." },
@@ -566,7 +566,7 @@ P:NPC {
     },
     _gated = {
       { id = "gt1", text = "I do not discuss that with those who have yet to prove their worth to the front, so go and prove it." },
-      { id = "gt2", text = "I know the answer, and you have not earned it. The Dark Lady's officers do not confide in every passerby." },
+      { id = "gt2", text = "The answer exists, and you have not earned it. The Dark Lady's officers do not confide in every passerby." },
     },
     knows = {
       { id = "tp_knows", text = "I will answer what it serves the Dark Lady for you to know. Choose your questions carefully." },
@@ -626,7 +626,7 @@ P:NPC {
     { id = "g_xcult", when = { origin = "forsaken_cult_remnant" }, text = "The Cult of the Damned, before you died? How refreshing, since most of the Dark Lady's servants pretend they've never touched a plague. I have no such pretensions, and I find I'm almost glad of the company." },
     { id = "g_away", when = { away = 14 }, text = "Oh, you've been gone {away}, have you? I hadn't noticed, though I suppose I'm meant to say I had." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've become considerably more dangerous since we last spoke. I find that almost interesting, and I have not found anything interesting since I died." },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear someone at the Mill was talked into something by a clever tongue, and it sounded rather like yours. I'll be reading my own labels twice while you're here." },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "Someone at the Mill was talked into something by a clever tongue, I'm told, and it sounded rather like yours. I'll be reading my own labels twice while you're here." },
   },
 
   notice = {
@@ -917,7 +917,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "I know a few things, mostly about what hurts and how much. Ask, if you've the stomach for it." },
+      { id = "tp_knows", text = "My learning runs mostly to what hurts, and how much. Ask, if you've the stomach for it." },
     },
     new_plague = { { id = "tp_plague", text = "We're close, so very close, and I'd be excited if I still did that.", next = "plague" } },
     syndicate = { { id = "tp_syndicate", text = "Their shadow mages collect innocent blood, and I collect it from them; it's a sort of partnership." } },

@@ -348,7 +348,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xnaga = {
-      lines = { { id = "xnaga_default", text = "That they were Highborne once, the Queen's own court, and the sea changed them. Their sorceresses still wield magic I'd give my right hand to study. Patrick thinks that's madness. Is it?" } },
+      lines = { { id = "xnaga_default", text = "They were Highborne once, the Queen's own court, and the sea changed them. Their sorceresses still wield magic I'd give my right hand to study. Patrick thinks that's madness. Is it?" } },
       choices = {
         { text = "Some knowledge isn't worth the hand.", next = "BACK", reply = "A paladin's answer. How dull.", fx = { align = { order = 1 } } },
         { text = "No. Understanding them may be our best defense.", next = "BACK", reply = "Finally, a mind that isn't asleep.", fx = { align = { order = -1 } } },
@@ -386,12 +386,12 @@ P:NPC {
       lines = { { id = "bu_default", text = "Azshara is littered with the ruins of the Highborne, the greatest arcanists this world has known. Any mage worth the name would want to see them, wouldn't you agree?" } },
       choices = {
         { text = "Knowledge is worth the risk.", next = "BACK", reply = "Finally, someone sensible.", fx = { align = { light = -1 } } },
-        { text = "The Highborne's magic destroyed the world. Leave it buried.", next = "BACK", reply = "You have never read a page of it, I take it.", fx = { align = { light = 1 } } },
+        { text = "The Highborne's magic destroyed the world. Leave it buried.", next = "BACK", reply = "Spoken like someone who has never read a page of it.", fx = { align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     trust = {
-      lines = { { id = "tr_default", text = "I know, and I do not care. I paid my fare like everyone else. If they need someone to blame for the wreck, they should look at the naga, not at me." } },
+      lines = { { id = "tr_default", text = "Let them stare; I do not care. I paid my fare like everyone else. If they need someone to blame for the wreck, they should look at the naga, not at me." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     w_dalaran = {
@@ -466,7 +466,7 @@ P:NPC {
     x8_forget = {
       big = true,
       lines = {
-        { id = "x8_forget_1", text = "That the stones were warm once, child, and that the people who lived among them were not so different from you. The young see ruins and think of treasure or of ghosts, but these were kitchens and gardens and nurseries before they were ruins. Tell me, what will you remember of this place?" },
+        { id = "x8_forget_1", text = "They forget that the stones were warm once, child, and that the people who lived among them were not so different from you. The young see ruins and think of treasure or of ghosts, but these were kitchens and gardens and nurseries before they were ruins. Tell me, what will you remember of this place?" },
       },
       choices = {
         { text = "That even the proudest empire fell. Pride must be watched.", next = "BACK", reply = "A sober lesson, and a true one. Carry it gently, and it will serve you.", fx = { align = { order = 1 } } },
@@ -593,8 +593,8 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are, friend! She's purrin' like a cat today, an' I'd let ye stand closer to the rotor than most, if ye like." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the rotor, an' mind yerself. I'll talk if ye need me to, but keep yer hands well off my gyrocopter." },
-    { id = "g_default", text = "Mind the rotor, friend! She stops slow, and she's not fussy about what she chops." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Clear o' the rotor, an' watch yerself. I'll talk if ye need me to, but keep yer hands well off my gyrocopter." },
+    { id = "g_default", text = "Duck under the rotor, friend! She stops slow, and she's not fussy about what she chops." },
     { id = "g_back", when = { metBefore = true }, text = "Come tae check on her? She's still in one piece, and so am I. Mostly." },
   },
   start = "hello",

@@ -601,7 +601,7 @@ P:NPC {
       narr = "He runs a hand along the grass at the edge of the path, as if reading something written there.",
       lines = {
         { id = "yr_default", text = "The hunter's road begins on these plains and runs out across the whole of Kalimdor, and every step of it is a debt to the Earth Mother. I will tell you what I can of it, so that you walk it knowing what you owe." },
-        { id = "yr_low", when = { maxLevel = 9 }, text = "You have not yet come to the place where a hunter takes a companion, so your road is still short. Learn the plainstriders and the wolves near the village, and come to me at ten seasons, and we will go further together." },
+        { id = "yr_low", when = { maxLevel = 9 }, text = "A hunter takes a companion at a certain point on the road, and you have not reached it yet. Learn the plainstriders and the wolves near the village, and come to me at ten seasons, and we will go further together." },
         { id = "yr_mid", when = { minLevel = 20 }, text = "You have walked far from Bloodhoof since I first saw you, and the beasts of the Barrens have left their marks on you. Ask what you will, and I will tell you what I know of the road ahead." },
       },
       again = {

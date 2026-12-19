@@ -161,7 +161,7 @@ P:NPC {
       lines = { { id = "bs_default", text = "Maybe, but I'm a grunt, not a counsellor. Belgrom says hunt, so I hunt, and if he's wrong, the Warchief can tell him so." } },
       choices = {
         { text = "A soldier follows orders. That's how the Horde holds together.", next = "BACK", reply = "That's right. The Horde still stands, while the Alliance argues about every order they're given.", fx = { align = { order = 1 } } },
-        { text = "A soldier should know why he kills.", next = "BACK", reply = "I know why. The Grimtotem killed our people, and that's reason enough for any grunt who's buried a friend.", fx = { align = { order = -1 } } },
+        { text = "A soldier should know why he kills.", next = "BACK", reply = "The reason is plain. The Grimtotem killed our people, and that's reason enough for any grunt who's buried a friend.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -378,7 +378,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know elves, ruins, the old roads of the world, and one particular elf who refuses to be found." } },
+    knows = { { id = "tp_knows", text = "Ask me of elves, ruins, the old roads of the world, or one particular elf who refuses to be found." } },
     background = { { id = "tp_bg", text = "A sage of the tauren, too old to stop walking.", next = "why" } },
     highborne = { { id = "tp_high", text = "The Highborne were brilliant, proud and ruinous. I study them the way a sailor studies storms." } },
     dire_maul = { { id = "tp_b_dire_maul", text = "The ogres call it Dire Maul, and they have no notion what they are sitting on. I would give my best scrolls for one quiet afternoon in its library." } },
@@ -530,7 +530,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the winds of Feralas and every perch between here and Thunder Bluff." } },
+    knows = { { id = "tp_knows", text = "Every wind of Feralas and every perch between here and Thunder Bluff is known to me." } },
     sentinels = { { id = "tp_se", text = "Their hippogryphs keep to the coast and we keep inland, and that way everyone stays dry and alive." } },
     dire_maul = { { id = "tp_dm", text = "The riders won't fly low over those old elven ruins. They know something we don't, and I trust them." } },
     advice = { { id = "tp_ad", text = "Lean into the turns, not away from them. Your rider knows what she's doing, and she'll sulk if you fight her." } },

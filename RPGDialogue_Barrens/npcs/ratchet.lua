@@ -810,7 +810,7 @@ P:NPC {
     },
   },
   topics = {
-    _none = { { id = "tp_none", text = "Never heard of that, pal, but if it's got moving parts, bring it by and I'll take a look, and I'll only charge you for the look." } },
+    _none = { { id = "tp_none", text = "Doesn't ring a bell, pal, but if it's got moving parts, bring it by and I'll take a look, and I'll only charge you for the look." } },
     ratchet = { { id = "tp_ratchet", text = "Ratchet's the best town on the coast, and I'd know, because I've lost things in all of them, and here people at least help you look. Not always for free, but they help." } },
     venture_company = { { id = "tp_venture_company", text = "The Venture Company? Oh, I'd never, no, though they did offer me a job once, and it had a pension, which was tempting. But they blow things up for the wrong reasons, and that matters, I think." } },
     gadgetzan = { { id = "tp_gadgetzan", text = "Gadgetzan's got the best engineers in Kalimdor, except for me, and some of them would argue about that, loudly. I sent a crate of parts there once and it came back as a different crate." } },
@@ -840,7 +840,7 @@ P:NPC {
   nodes = {
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "Of course! I always have something. The question is whether you want to know what's in it, and most of my customers don't. A paladin might, of course, being so very honest, but honesty is terrible for business." } },
+      lines = { { id = "xfpala_default", text = "Do I ever! I always have something. The question is whether you want to know what's in it, and most of my customers don't. A paladin might, of course, being so very honest, but honesty is terrible for business." } },
       choices = {
         { text = "I'll want to know what's in it, Mebok.", next = "BACK", reply = "Ooh, an honest customer, the rarest breed in Ratchet, and I'll admit it shakes me. Let's say it's mostly herbs and leave it there, shall we?", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Don't tell me. I'll just drink it.", next = "BACK", reply = "Now that's a customer who'll go far, pal. Bottoms up, and don't mind the tingling.", fx = { align = { honor = -1 } } },
@@ -980,7 +980,7 @@ P:NPC {
       },
     },
     work = {
-      lines = { { id = "w_default", text = "Of course they work, friend, because the customers keep coming back, and nobody comes back for a drink that doesn't do something." } },
+      lines = { { id = "w_default", text = "They work, friend, because the customers keep coming back, and nobody comes back for a drink that doesn't do something." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     biz = {
@@ -1013,7 +1013,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, my favourite friend of the docks! Your crates are always first off the boat, pal, and I make sure of that personally." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hovering again, pal? Your crate'll come off the boat when it comes off the boat, and standing over me won't make it any faster." },
-    { id = "g_rep1", when = { rep = { faction = "Ratchet", min = "Friendly" } }, text = "Good to see a friend of the docks. I'll make sure your crate doesn't end up in the harbour." },
+    { id = "g_rep1", when = { rep = { faction = "Ratchet", min = "Friendly" } }, text = "There's a friend of the docks. I'll make sure your crate doesn't end up in the harbour." },
     { id = "g_hu_human", when = { race = "Human" }, priority = 5,
       text = "A human on my wharf! Lemme guess, pal: your ship's got a hole, your captain's got a grudge, and nobody's got the mooring fee." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "dizzywig_human_soft" }, priority = 10,

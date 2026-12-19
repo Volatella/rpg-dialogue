@@ -823,7 +823,7 @@ P:NPC {
     },
     friendship = {
       { id = "fr_1", text = "I do, {name}. A warchief has many followers and very few friends, so I am careful with the word, and I give it to you freely." },
-      { id = "fr_2", when = { fondness = { best = "earned" } }, text = "You have stood with my people when it cost you something. That is how Grom became my friend, and it is how you became one." },
+      { id = "fr_2", when = { fondness = { best = "earned" } }, text = "When it cost you something, you stood with my people. That is how Grom became my friend, and it is how you became one." },
     },
     never_told = {
       { id = "nt_1", text = "There was a human girl at Durnholde named Taretha, who treated me as a person when no one else would, and she died for helping me escape. I carry her memory as I carry this hammer, and I have never spoken her name in this hall." },
@@ -1413,7 +1413,7 @@ P:NPC {
     { id = "g_cleft", text = "The Cleft of Shadow welcomes you. Don't be alarmed by the dark; it keeps the curious out, and the useful in." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, my capable friend. I was hoping you'd return. I have more work for capable friends." },
     { id = "g_away", when = { away = 14 }, text = "My capable friend, you've been away {away}, and I confess I missed having someone useful to talk to. Come in out of the light." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone round to your way of thinking not long ago, and quite neatly too. A persuasive tongue is a rare gift, and the Cleft always has room for rare gifts." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "A little bird tells me you talked someone round to your way of thinking not long ago, and quite neatly too. A persuasive tongue is a rare gift, and the Cleft always has room for rare gifts." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "I'm told one of your little untruths was seen through recently, which is a pity, because a lie that gets caught does nobody any good. Do be more careful, my friend." },
   },
 
@@ -1751,7 +1751,7 @@ P:NPC {
     taunt = {
       success = {
         { id = "s1", text = "Oh, very good! So few in Orgrimmar have any wit at all, and you have chosen to spend yours on me, so I am almost flattered." },
-        { id = "s2", text = "You have a wicked tongue, and I find I cannot bring myself to mind. Boldness of that kind opens doors in the Cleft of Shadow." },
+        { id = "s2", text = "What a wicked tongue you have, and I find I cannot bring myself to mind. Boldness of that kind opens doors in the Cleft of Shadow." },
       },
       fail = {
         { id = "f1", text = "How tiresome. I had hoped you were one of the clever ones, but I see you are merely one of the loud ones." },
@@ -1817,7 +1817,7 @@ P:NPC {
     },
     never_told = {
       { id = "nt_1", text = "I heard the Legion's whisper once, deep in my studies, and for one moment I wanted to answer it. I've never told the Warchief how close I came, because he would never let me teach again." },
-      { id = "nt_2", text = "I keep a list of every warlock who's gone from the Cleft to the Searing Blade, and their names are all names I taught. I read it every night, and I've never shown it to anyone." },
+      { id = "nt_2", text = "There's a list in my desk of every warlock who's gone from the Cleft to the Searing Blade, and their names are all names I taught. I read it every night, and I've never shown it to anyone." },
     },
     grievance = {
       { id = "gv1", text = "Oh, I have no problem with you, my friend. I simply find you less useful than I hoped, and I am a man who values useful things." },
@@ -2391,7 +2391,7 @@ P:NPC {
       lines = { { id = "w2ow_default", text = "I go to the Valley of Honor and fight the sparring posts until my arms shake. The rage has to be burned out before I sleep. Leave any of it, and I wake in the night with my hands already reaching for an axe." } },
       choices = {
         { text = "Does it ever burn out completely?", next = "w2offwatch2" },
-        { text = "That sounds like no way to live.", next = "BACK", reply = "I know no other way, and it keeps the doors shut." },
+        { text = "That sounds like no way to live.", next = "BACK", reply = "There is no other way for me, and it keeps the doors shut." },
         { text = "Let's speak of something else, grunt.", next = "BACK" },
       },
     },

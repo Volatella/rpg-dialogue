@@ -164,7 +164,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Quiet, {class}, and come stand by me. The water is calm today, and I'd sooner share it with you than anyone else on this coast." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Keep still and keep quiet; the beasts in this water can tell a careless hunter from a mile off." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The waves bring you back. Keep still and keep quiet; the beasts in this water can tell a careless hunter from a mile off." },
     { id = "g_hi", text = "Quiet, {class}. Look at the water, there, past the rocks, and tell me what you see." },
     { id = "g_jorn", when = { questActive = TODO_QUEST("Mahren Skyseer") }, text = "My brother sent you, did he? Then you've earned Jorn's respect, and you have mine as well." },
   },
@@ -189,7 +189,7 @@ P:NPC {
       },
     },
     ms_sh_elders = {
-      lines = { { id = "msshelders_default", text = "That the Earth Mother gave our people the grass and the open sky, and that the sea belongs to other spirits who do not know us. An elder of my clan told my mother I would come home smelling of fish and talking to murlocs, and only half of that has come true." } },
+      lines = { { id = "msshelders_default", text = "They say the Earth Mother gave our people the grass and the open sky, and that the sea belongs to other spirits who do not know us. An elder of my clan told my mother I would come home smelling of fish and talking to murlocs, and only half of that has come true." } },
       choices = {
         { text = "Which half came true?", next = "BACK", reply = "The fish, {class}. I have never once spoken to a murloc, though they shriek at me often enough.", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -225,7 +225,7 @@ P:NPC {
           text = "Isha Awak's heart beat for you, and now something of him stays with you. I can see him behind your eyes, and one day, if you're patient, your eyes will learn to see as his did." },
       },
       again = {
-        { id = "h_again", text = "Keep your voice low, for the sea carries sound." },
+        { id = "h_again", text = "Softly, for the sea carries sound." },
         { id = "h_again2", text = "The tide is patient, {class}, and so am I." },
       },
       choices = {
@@ -267,7 +267,7 @@ P:NPC {
       big = true,
       lines = { { id = "pr_default", text = "He's a worthy challenge and honourable prey, and a hunter is lucky to live in the same waters as such a creature. His spirit dwells in his heart, and to hear its beat is to know your fate, so whoever hunts him must hunt him with respect." } },
       choices = {
-        { text = "I'll hunt him for the honour of it, as you say.", next = "BACK", reply = "You have listened, and the sea will know it. Go with respect in your heart, and if the Earth Mother wills it, you'll hear that great heart beating before you strike.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll hunt him for the honour of it, as you say.", next = "BACK", reply = "You listened, and the sea will know it. Go with respect in your heart, and if the Earth Mother wills it, you'll hear that great heart beating before you strike.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A beast is a beast. I'll hunt him for his heart.", next = "BACK", reply = "A beast is never only a beast, hunter, and the ones who think so rarely come back from deep water. Hunt him if you must, but do not be surprised if he hunts you in turn.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

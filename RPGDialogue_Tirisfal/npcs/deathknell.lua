@@ -212,7 +212,7 @@ P:NPC {
     { id = "g_xchapel", when = { origin = "forsaken_chapel_priest" }, text = "A chapel priest, risen and still praying to the Light, I'd wager. Splendid, because the Forgotten Shadow will teach you to pray to something that doesn't flinch when it looks at you." },
     { id = "g_away", when = { away = 14 }, text = "Back after {away}, and still walking. Death didn't keep you before, so I suppose it was foolish of me to expect the road would." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8, race = "Scourge" }, text = "You climbed out of the ground a fumbling thing, and now you look properly dangerous. Death really does suit you." },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear someone here believed a tale you told them, which I find rather charming. The living had the Light to keep them honest, and look where that got them." },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "One of the townsfolk believed a tale you told them, which I find rather charming. The living had the Light to keep them honest, and look where that got them." },
   },
 
   notice = {
@@ -826,7 +826,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back. I'm glad; it reminds me the Light still has friends in this church, even if they're few." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back. I'm glad; it reminds me the Light still has friends in this church, even if they're few." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "At the chapel again? The church is open to all, but I'll not pretend I've any warmth to spare for you today." },
     { id = "g_church", text = "Come in. The church still remembers what it was for, even if the town has forgotten." },
     { id = "g_paladin", when = { class = "PALADIN" }, text = "You came. I wondered whether you would, because many don't." },

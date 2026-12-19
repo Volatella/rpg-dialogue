@@ -190,7 +190,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I keep the ledgers in the Temple Gardens with Idriana and Lairn. Nobody ever shouts at a ledger, which suits me." } },
+    background = { { id = "tp_bg", text = "Idriana, Lairn and I keep the ledgers in the Temple Gardens. Nobody ever shouts at a ledger, which suits me." } },
     trade = { { id = "tp_trade", text = "More coin comes up from the boats every season. Most of it leaves again for Auberdine, but some of it stays with me for a while." } },
     booty_bay = { { id = "tp_booty_bay", text = "The goblin bank in Booty Bay charges for keeping your gold and charges again for giving it back. Ours does neither, though we do insist on legible handwriting." } },
     steamwheedle = { { id = "tp_steamwheedle", text = "The Steamwheedle goblins keep accounts in four colours of ink and a code nobody else can read. I admire the discipline, though not the interest." } },
@@ -762,7 +762,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "My nightsabers are my children, shaman, and Elune's before they were mine, so tell me, would your spirits treat one as a companion?" },
       },
       again = {
-        { id = "h_again", text = "Mind the tail on that one." },
+        { id = "h_again", text = "Watch the tail on that one." },
         { id = "h_again2", text = "They're calm this time of day, so take your time." },
       },
       choices = {
@@ -1141,7 +1141,7 @@ P:NPC {
         { id = "xmage_default", text = "The kaldorei have long memories, and the last time mages gathered in numbers on this side of the sea, they called the Burning Legion down on us all. I'm not saying yours would do the same, only that I'll want a purpose I can write down and believe." },
       },
       choices = {
-        { text = "A fair question. Our purpose would be honest.", next = "BACK", reply = "I am glad you take it so, and I will register it gladly.", fx = { align = { honor = 1 } } },
+        { text = "A fair question. Our purpose would be honest.", next = "BACK", reply = "Then I will register it gladly.", fx = { align = { honor = 1 } } },
         { text = "Our studies are our own business, guild master.", next = "BACK", reply = "Until they call something down on us. That is when they become mine.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1220,7 +1220,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I keep the guild rolls of Darnassus. Every name in them made me a promise of some kind." } },
+    background = { { id = "tp_bg", text = "The guild rolls of Darnassus pass through my hands. Every name in them made me a promise of some kind." } },
     advice = { { id = "tp_ad", text = "Choose your companions slowly and keep them long. Gold is easier to find." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "Many of the guilds in Darnassus were founded over a drink at the Darkmoon Faire, according to their charters. The rest, I suspect, were founded in arguments afterward." } },
     blackfathom = { { id = "tp_blackfathom", text = "Many a new guild has gone into Blackfathom together and come back as old friends. Some came back as fewer friends, but they all came back closer." } },
@@ -1529,7 +1529,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll catch your thief, if I see one.", next = "BACK", reply = "Catch him and I will be in your debt. A haunch a month adds up.", fx = { align = { honor = 1 } } },
-        { text = "Keep a sharper eye, Jaeana. That's your problem.", next = "BACK", reply = "I keep it as sharp as I can. But the thief is quicker than I am.", fx = { align = { honor = -1 } } },
+        { text = "Keep a sharper eye, Jaeana. That's your problem.", next = "BACK", reply = "It's as sharp as I can make it. But the thief is quicker than I am.", fx = { align = { honor = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -1583,7 +1583,7 @@ P:NPC {
         { id = "dr2_default", text = "The nightsabers hunt, and the owls hunt, and nobody calls them cruel for it. We're part of the forest too, so we hunt the way it does, a little at a time and never more than it can bear." },
       },
       choices = {
-        { text = "Hunting is part of nature. You're right.", next = "BACK", reply = "I am glad you see it, friend. The druids do not always agree.", fx = { align = { light = -1 }, affinity = 1 } },
+        { text = "Hunting is part of nature. You're right.", next = "BACK", reply = "You see it clearly, friend. The druids do not always agree.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "We should take as little life as we can.", next = "BACK", reply = "We should, and I take only what the hunters bring me. But the forest feeds on itself, too.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1716,8 +1716,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Of course, because a wound bleeds the same whatever made it, and someone who can bandage is one fewer soul calling on darker means to heal. Sit down, and we'll start with linen." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Of course, because a wound bleeds the same whatever made it, and a warlock who can bandage is one fewer warlock calling on darker means to heal. Your servant can wait by the wall, since I've never yet met one that wanted to learn, so sit down and we'll start with linen." },
+        { id = "xlock_default", text = "Certainly, because a wound bleeds the same whatever made it, and someone who can bandage is one fewer soul calling on darker means to heal. Sit down, and we'll start with linen." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Yes, even you, because a wound bleeds the same whatever made it, and a warlock who can bandage is one fewer warlock calling on darker means to heal. Your servant can wait by the wall, since I've never yet met one that wanted to learn, so sit down and we'll start with linen." },
       },
       choices = {
         { text = "Linen it is. I'll heal the slow, plain way.", next = "BACK", reply = "Welcome at my table, then. Linen is the honest way.", fx = { align = { light = 1 } } },

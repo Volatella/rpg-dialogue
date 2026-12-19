@@ -140,7 +140,7 @@ P:NPC {
     been = {
       lines = {
         { id = "be_default", text = "Have you! Then you've stood in the very halls where Garretts stood. Tell me, are the common halls still standing, or have the troggs had the run of them? I ask as a man with property there." },
-        { id = "be_done", when = { questDone = TODO_QUEST("Reclaimed Treasures") }, text = "You have, and you came back with the chest, and I'll never forget it. Tell me again what the South Common Hall looked like, because I intend to describe it to Lord Ashby, and he's particular about detail." },
+        { id = "be_done", when = { questDone = TODO_QUEST("Reclaimed Treasures") }, text = "That you have, and you came back with the chest, and I'll never forget it. Tell me again what the South Common Hall looked like, because I intend to describe it to Lord Ashby, and he's particular about detail." },
       },
       choices = {
         { text = "Troggs and Dark Irons, wall to wall.", next = "BACK", reply = "Dark Irons, in our hall! The family would be appalled. I'm appalled on its behalf, since it can't be here." },

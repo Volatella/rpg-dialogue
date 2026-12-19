@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.55.0 (2026-12-19): Hearthside Manners
+- More stock openers speak in each NPC's own voice.
+
 ## 1.54.0 (2026-12-18): Who Goes There
 - NPC introductions and sizing-ups open in each speaker's own voice.
 

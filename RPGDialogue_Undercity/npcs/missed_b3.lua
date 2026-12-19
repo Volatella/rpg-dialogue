@@ -408,7 +408,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Walk with me if there's more. I don't stop for long." },
-        { id = "h_again2", text = "Keep your voice down; the canal carries it further than you think." },
+        { id = "h_again2", text = "Softly, now; the canal carries it further than you think." },
       },
       choices = {
         { text = "How did you survive out there?", next = "survive" },
@@ -811,7 +811,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You! Good, stand by the rail, you're lucky. I fought my best bout last time you watched." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the rail? Stand off it, friend, I've a big one coming and don't need the bad luck." },
     { id = "g_default", text = "Talk fast, friend, because Malach doesn't wait, and the next one's usually bigger than the last." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back to watch! Stay for the abomination; I've been working on something for it." },
+    { id = "g_back", when = { metBefore = true }, text = "Back to watch me? Stay for the abomination; I've been working on something for it." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },

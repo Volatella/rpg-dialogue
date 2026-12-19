@@ -159,7 +159,7 @@ P:Pool {
     -- The chain ------------------------------------------------------------
     strain = {
       lines = {
-        { id = "s_default", text = "Of course I'm pulling at it. You'd pull too, if someone had reached into your mind and tied a knot in it. Every breath I take leans against your spell a little, and one day it won't lean back." },
+        { id = "s_default", text = "Naturally I'm pulling at it. You'd pull too, if someone had reached into your mind and tied a knot in it. Every breath I take leans against your spell a little, and one day it won't lean back." },
         { id = "s_doom", when = { npcNamed = DOOM }, text = "A doomguard is not meant to be held, mortal. Your spell is a fistful of thread wrapped around a mountain, and I am only waiting for the mountain to shrug." },
         { id = "s_felg", when = { npcNamed = FELG }, text = "I test it the way a soldier tests a wall, by leaning on it every hour and noting where it gives. It gives on the left side of your mind. Did you know that?" },
         { id = "s_satyr", when = { npcNamed = SATYR }, text = "Pulling? Me? I'm only stretching, master; it's terribly cramped inside your little spell. Though if something were to snap, well, these things happen, don't they?" },
@@ -430,7 +430,7 @@ P:Pool {
         { text = "A deal's a deal. Serve well, and I'll set you free.", next = "BACK", fx = { align = { honor = 1 }, affinity = 1 },
           reply = "Remember you said that, because I will. A broken promise to a demon is a debt that never stops growing." },
         { text = "I'll take the secret and keep the chain, thanks.", next = "BACK", fx = { align = { honor = -1 }, trait = { witty = 1 } },
-          reply = "Of course you will; your kind always does. I'd be disappointed if you'd done otherwise, but I'll still remember it." },
+          reply = "I expected nothing less; your kind always does. I'd be disappointed if you'd done otherwise, but I'll still remember it." },
         { text = "No bargains. Not with the Legion.", next = "BACK", fx = { trait = { stern = 1 } }, reply = "Then we go on as we are, you holding and me pulling, until one of us tires. I don't tire." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -481,15 +481,15 @@ P:Pool {
     -- The master's power -----------------------------------------------------
     power = {
       lines = {
-        { id = "p_default", text = "I know who holds me: a mortal with a few dozen years in {g:him|her} and a book {g:he|she} half understands. You've got power, I won't deny it, but it's borrowed from my kind, and borrowed things get called back." },
-        { id = "p_doom", when = { npcNamed = DOOM }, text = "I know, mortal, and I count it the gravest insult of an existence older than your stars. A creature that will not see eighty winters holds a doomguard of the Legion, and that debt will be paid in full." },
+        { id = "p_default", text = "Oh, I'm well aware who holds me: a mortal with a few dozen years in {g:him|her} and a book {g:he|she} half understands. You've got power, I won't deny it, but it's borrowed from my kind, and borrowed things get called back." },
+        { id = "p_doom", when = { npcNamed = DOOM }, text = "Do you think I could forget, mortal? I count it the gravest insult of an existence older than your stars. A creature that will not see eighty winters holds a doomguard of the Legion, and that debt will be paid in full." },
         { id = "p_felg", when = { npcNamed = FELG }, text = "You hold me as a gaoler holds a key. It is real power, and I respect it. But a gaoler is still only {g:a man|a woman} with a key." },
         { id = "p_satyr", when = { npcNamed = SATYR }, text = "I know exactly who holds me, master: a clever little mortal with very tired eyes. It's all terribly impressive, and it'll make a lovely story at your funeral." },
         { id = "p_mann", when = { npcNamed = MANN }, text = "You hold me, warlock, and I hate you for it, and I respect you for it, and one day both will be finished." },
         { id = "p_inf", when = { npcNamed = INF }, text = "*You meet the infernal's eyes, and it is like looking into a forge. After a long moment it lowers its head, a fraction, and the ground under it hisses and cracks.*" },
         { id = "p_hound", when = { npcNamed = HOUND }, text = "*The hound holds your gaze for a long breath, then drops its head and whines, and its tendrils curl back over its skull, though its claws stay dug in the dirt.*" },
-        { id = "p_high", when = talk { minLevel = 58 }, text = "I know, and I'll admit it gives me pause. Your grip is iron, and I can feel the Nether bending to your voice; few have held one like me so well, or so long." },
-        { id = "p_low", when = talk { maxLevel = 44 }, text = "I know who holds me, and frankly I'm embarrassed for us both. You barely knew the words to the spell, and I can feel you still checking the book." },
+        { id = "p_high", when = talk { minLevel = 58 }, text = "Yes, and I'll admit it gives me pause. Your grip is iron, and I can feel the Nether bending to your voice; few have held one like me so well, or so long." },
+        { id = "p_low", when = talk { maxLevel = 44 }, text = "Who holds me? Frankly, I'm embarrassed for us both. You barely knew the words to the spell, and I can feel you still checking the book." },
       },
       choices = {
         { text = "Then let me show you exactly how strong I am.", next = "power_test" },

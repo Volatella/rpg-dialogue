@@ -486,7 +486,7 @@ P:NPC {
       },
     },
     elements = {
-      lines = { { id = "e_default", text = "That they are restless, and that the scars of the war against the Legion run deep in the stone. The demons' corruption lingers in Darkwhisper Gorge, and the earth itself seems to remember it." } },
+      lines = { { id = "e_default", text = "They are restless, and the scars of the war against the Legion run deep in the stone. The demons' corruption lingers in Darkwhisper Gorge, and the earth itself seems to remember it." } },
       choices = {
         { text = "Should the corruption be purged?", next = "purge" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },

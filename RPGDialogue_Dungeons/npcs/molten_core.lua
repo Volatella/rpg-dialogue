@@ -137,7 +137,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     serve = {
-      lines = { { id = "s_default", text = "You have not stood before him, mortal. Call it cowardice if you like. Fire is the end of all things, and it is better to serve the end than to be consumed by it." } },
+      lines = { { id = "s_default", text = "Mortal, you have not stood before him. Call it cowardice if you like. Fire is the end of all things, and it is better to serve the end than to be consumed by it." } },
       choices = {
         { text = "Serving the strongest is only sense.", next = "BACK", reply = "At last, a mortal with some wisdom. You will not live long enough to profit from it, but it is wisdom all the same.", fx = { align = { light = -1 } } },
         { text = "A slave's excuse. We will end him.", next = "BACK", reply = "Brave words. Say them again when the Firelord's hammer is falling, and I will listen for your screams.", fx = { align = { light = 1 } } },

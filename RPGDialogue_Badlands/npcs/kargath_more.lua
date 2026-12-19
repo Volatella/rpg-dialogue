@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Still breathing, I see, so the Badlands haven't eaten you yet. Give them time, {class}; this rock is patient, and it is hungry." },
     { id = "g_coyotes", when = { questActive = TODO_QUEST("Coyote Thieves") }, text = "The coyotes were at the sacks again last night, so I hope you've brought me jaws." },
     { id = "g_away", when = { away = 14 }, text = "Gone for {away}, and you still walked in without looking behind you. Some things don't change, I suppose." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear somebody caught you in a lie here in Kargath. Out in the Badlands people remember the liars longer than the dead, so watch yourself." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Somebody here in Kargath caught you in a lie, I'm hearing. Out in the Badlands people remember the liars longer than the dead, so watch yourself." },
   },
 
   notice = {
@@ -228,7 +228,7 @@ P:NPC {
     },
     helgrum_lost = {
       lines = {
-        { id = "hl_default", text = "I know it, and I know the runner's name, and that's all I'll say about it. The road between here and Stonard eats outrunners, so now my reports go with strangers like you." },
+        { id = "hl_default", text = "Oh, it's true, and I know the runner's name, and that's all I'll say about it. The road between here and Stonard eats outrunners, so now my reports go with strangers like you." },
       },
       choices = {
         { text = "Then I'll get the next one through.", next = "BACK", fx = { affinity = 2, standing = { kargath = 1 } } },
@@ -306,7 +306,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "You be back! Jarkal always got more work for somebody with strong arms and a strong stomach." },
     { id = "g_reagents", when = { questActive = TODO_QUEST("Badlands Reagent Run") }, text = "Buzzard gizzards, coyote fangs and rock elemental shards, mon. The beasts be keeping them inside, so you got to go and take them." },
     { id = "g_away", when = { away = 14 }, text = "You be back after {away} away, mon! Jarkal got jars piled to the roof, waitin' for somebody with strong arms." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talk somebody into somethin' they didn't want, mon. Jarkal be impressed, but don't try it on me, because I got the green jar." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Somebody got talked into somethin' they didn't want, mon, and dey say it was you. Jarkal be impressed, but don't try it on me, because I got the green jar." },
   },
 
   notice = {
@@ -673,7 +673,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "I know your sort, rogue. Don't try stowing away on a rider; they know every weight on their backs, and they've thrown off better sneaks than you." },
+        { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "I can smell your sort, rogue. Don't try stowing away on a rider; they know every weight on their backs, and they've thrown off better sneaks than you." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "Being a mage, you could teleport home and save my riders the trouble, but they need the work, so I'll not complain." },
         { id = "h_shamancl", when = { class = "SHAMAN" },
           text = "Shaman, listen. If you can talk the air into blowing cooler, my riders would love you forever, and I might too." },

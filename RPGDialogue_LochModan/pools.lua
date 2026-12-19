@@ -13,7 +13,7 @@ P:Pool {
     { id = "g_loch", text = "Welcome tae Thelsamar, where there's good beer, good folk, an' troggs in every hole in the hills, so mind yer step." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "It's a bit late fer wanderin'. Get indoors; the Stoutlager's still pourin'." },
     { id = "xg_back", when = { metBefore = true }, text = "Back in the loch country, are ye? Good, for the troggs havenae thinned themselves." },
-    { id = "xg_rain", text = "Mind the mud on the north road, friend, for it's ankle deep an' it'll take a boot off ye." },
+    { id = "xg_rain", text = "Watch yer step in the mud on the north road, friend, for it's ankle deep an' it'll take a boot off ye." },
   },
   notice = {
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.25 } },

@@ -19,13 +19,13 @@ P:NPC {
 
   greetings = {
     { id = "g_elder", text = "Auberdine is glad of you, traveller. Rest and eat first, and when you are ready I may ask something of you, for the village has troubles enough to share." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned! Sit with an old elf a moment, and tell me what the forest told you." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, there you are! Sit with an old elf a moment, and tell me what the forest told you." },
     { id = "g_boat", when = { race = { "Human", "Dwarf", "Gnome" } },
       text = "Fresh off the Bravery from Menethil, by the look of you. Find your land legs, then come and see me; Auberdine always has work for willing hands." },
     { id = "g_away", when = { away = 14 }, text = "Welcome home, traveller. It has been {away}, and Auberdine has missed your willing hands. Sit with an old elf, and tell me what the coast has been saying." },
     { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "It has been {away} since you last stood in Auberdine, and you return far stronger than you left. The village has troubles still, and I think you are equal to them now." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The village speaks of the help you have given these past days, and I listen to everything the village says. Auberdine is grateful, and so am I." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I am told someone in Auberdine saw through a falsehood of yours. I listen more than I speak, traveller, so I would rather hear the truth from you." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word has it someone in Auberdine saw through a falsehood of yours. I listen more than I speak, traveller, so I would rather hear the truth from you." },
     { id = "g_kal", when = { race = "NightElf" }, text = "Ishnu-alah, child of the moon. Auberdine is glad of every kaldorei who still comes north, now that so many of our people look only to Teldrassil." },
   },
 
@@ -456,7 +456,7 @@ P:NPC {
     intimidate = {
       success = {
         { id = "s1", text = "There is no call for that, traveller. I am an elder and not a Sentinel, and I will not quarrel with you over it, so let it be as you say." },
-        { id = "s2", text = "You have unsettled me, and I admit it freely. I see you are not one to be put off, so speak your need and I will do what I fairly can." },
+        { id = "s2", text = "I admit freely that you have unsettled me. I see you are not one to be put off, so speak your need and I will do what I fairly can." },
       },
       fail = {
         { id = "f1", text = "I have stood on this shore through storms that tore the docks from their pilings. A raised voice will not move me, and it will not win you a single friend in Auberdine." },
@@ -489,7 +489,7 @@ P:NPC {
     },
     _gated = {
       { id = "gt1", text = "That is a matter I keep for those who have earned Auberdine's trust, and you are still new to us. Help the village a while, and ask me again." },
-      { id = "gt2", text = "I know something of it, but I am not ready to share it with you. An elder must be careful about whom he confides in." },
+      { id = "gt2", text = "Something of it is known to me, but I am not ready to share it with you. An elder must be careful about whom he confides in." },
     },
     knows = {
       { id = "tp_knows", text = "An elder hears a little of everything, and Auberdine has plenty to say these days. Ask me of any of these, and I will tell you what I can." },
@@ -573,7 +573,7 @@ P:NPC {
     { id = "g_moss", text = "Careful where you step, friend; that moss on your boots is exactly what I came here to stop." },
     { id = "g_away", when = { away = 14 }, text = "The moss has grown back twice over since you left {away} ago. I'm still burning it, mind, so watch your boots." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown much stronger since you first helped me with the furbolgs. Strong enough to remember they're sick, I hope, and not simply wicked." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I hear you've upset someone in the village. We've enough sickness on this coast without bad blood between neighbours, so do try to mend it." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "Someone in the village has come to me upset over you. We've enough sickness on this coast without bad blood between neighbours, so do try to mend it." },
   },
 
   notice = {
@@ -854,7 +854,7 @@ P:NPC {
     { id = "g_temple", text = "The Temple of the Moon sent me to help Auberdine, though the sea, it turns out, has its own ideas about what help means." },
     { id = "g_away", when = { away = 14 }, text = "The tide has brought in all sorts since you left {away} ago. Elune keep you, it's good to see a familiar face." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone in the village has spoken warmly of you, and in a place this troubled, a kind word goes further than a poultice. Elune bless you for it." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I hear harsh words passed between you and someone in Auberdine. The sea makes everyone uneasy, but do try to mend things gently." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "There's talk of harsh words between you and someone in Auberdine. The sea makes everyone uneasy, but do try to mend things gently." },
   },
 
   notice = {
@@ -1064,7 +1064,7 @@ P:NPC {
     { id = "g_watch", text = "If you're staying in Auberdine, then you're under the Sentinels' eye; don't take it personally, for we watch everyone." },
     { id = "g_away", when = { away = 14 }, text = "The murlocs have not stopped coming ashore since you left us {away} ago. Report anything you've seen along the coast." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown much stronger since you first walked these sands. The Sentinels could use a blade like yours on the beach." },
-    { id = "g_word_intim", when = { word = "intimidated" }, text = "I hear you've been frightening folk in Auberdine. The Sentinels watch everyone, so be careful what we see." },
+    { id = "g_word_intim", when = { word = "intimidated" }, text = "Folk in Auberdine say you've been frightening them. The Sentinels watch everyone, so be careful what we see." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word is someone in the village caught you lying. The Sentinels' eye is on you, as it always was, only more closely now." },
   },
 
@@ -1168,7 +1168,7 @@ P:NPC {
           text = "You've stood this watch before; I remember you, I think, or someone with your stance. The murlocs have grown bolder since you left, and I don't have anyone left to tell it to who'd understand." },
       },
       choices = {
-        { text = "Facing two ways is a warrior's whole job.", next = "BACK", reply = "You have learned it faster than most. Take the shore, and I will take the road.", fx = { align = { honor = 1 }, affinity = 2, standing = { auberdine = 1 } } },
+        { text = "Facing two ways is a warrior's whole job.", next = "BACK", reply = "You learned that faster than most. Take the shore, and I will take the road.", fx = { align = { honor = 1 }, affinity = 2, standing = { auberdine = 1 } } },
         { text = "I'll take the murlocs. Leave the trees to someone else.", next = "BACK", reply = "Then take the murlocs, and I will be grateful. I've no one else to send to the beach tonight.", fx = { align = { honor = -1 }, affinity = 1 } },
       },
     },
@@ -1679,7 +1679,7 @@ P:NPC {
       lines = {
         { id = "h_dd_murk", tags = { "news" }, when = { questDone = TODO_QUEST("WANTED: Murkdeep!") }, text = "The fishermen have been drinking to Murkdeep's death all week, and every one of them tells me it was you who took his head. Sit down, and let them buy you a cup before they run out of stories." },
         { id = "h_dd_remtravel", when = { questDone = TODO_QUEST("The Absent Minded Prospector") }, text = "That dwarf prospector you walked back from the southern dig still sits in my corner telling anyone who'll listen how you saved him. He forgets the middle of the story each time, but never the part with you in it." },
-        { id = "h_dd_deaths", when = { deaths = { min = 10 } }, text = "You have the pale look of someone who has come back from the spirit healer more than once, friend. Darkshore is cruel to travellers who walk it alone, so rest here a while before you go out again." },
+        { id = "h_dd_deaths", when = { deaths = { min = 10 } }, text = "You're pale as a wisp, friend, like someone who has come back from the spirit healer more than once. Darkshore is cruel to travellers who walk it alone, so rest here a while before you go out again." },
         { id = "o_peace_war", tags = { "news" }, when = { gossip = { topic = "peace", stance = "war" } },
           text = "Glynda says you've no patience for talk of peace with the orcs. I've no patience for brawls in my inn, so let's both keep our tempers." },
         { id = "h_default", text = "I am Shaussiy, and I keep the inn by the docks of Auberdine. My guests come off the boats from Teldrassil and Menethil, mostly, and nearly all arrive green with seasickness, though my people have sailed these waters since before the Sundering." },
@@ -1799,7 +1799,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "Sailors talk once their stomachs settle, and I've heard a fair bit across this bar. Ask, and I'll tell you what I know." },
     },
-    background = { { id = "tp_bg", text = "I keep the inn by the docks, and I've heard every traveller's story twice. Mine is mostly about leaky barrels." } },
+    background = { { id = "tp_bg", text = "The inn by the docks is mine, and I've heard every traveller's story twice. Mine is mostly about leaky barrels." } },
     advice = { { id = "tp_ad", text = "Sleep on the landward side of the inn if you want quiet, and on the water side if you want to dream." } },
     booty_bay = { { id = "tp_booty_bay", text = "Every sailor who's been to Booty Bay drinks to it and curses it in the same breath. I'm told the beer's better there, so I never mention the place within earshot of my barrels." } },
     theramore = { { id = "tp_theramore", text = "Theramore folk come through on the boats, and they tip in silver and talk about Lady Proudmoore like she's their mother. Nice people, though they'd rather eat stew than moonberries." } },

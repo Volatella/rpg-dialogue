@@ -107,7 +107,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "That the orcs feed them better than they fed me, and that they're kept on the east side of Stonewatch where the wind carries the scent away from the walls. A hunter who knew that could come at the keep from downwind." },
+        { id = "xhuntcl_default", text = "I learned the orcs feed them better than they fed me, and that they're kept on the east side of Stonewatch where the wind carries the scent away from the walls. A hunter who knew that could come at the keep from downwind." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the orcs feed them better than they fed me, and they're kept on the east side of Stonewatch, so a hunter could come at the keep from downwind. Your {pet} would give those wolves a fight, and I'd pay a month's wages to watch it." },
       },
       choices = {
@@ -136,7 +136,7 @@ P:NPC {
       lines = { { id = "dt_default", text = "Ate what the animals ate, slept where they slept, and kept my head down. The land up there doesn't care whose side you're on, and it was the only thing in Redridge that wasn't trying to kill me." } },
       choices = {
         { text = "The wild shelters those who respect it. You did.", next = "BACK", reply = "Respect it, I don't know, but I learned to keep quiet and take only what I needed. Maybe that's the same thing, in the end.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "You survived by luck, and luck runs dry.", next = "BACK", reply = "I know it, and I spent every day out there waiting for it to run out. It didn't, and I'll take that whatever it was.", fx = { align = { light = -1 } } },
+        { text = "You survived by luck, and luck runs dry.", next = "BACK", reply = "Luck, aye, and I spent every day out there waiting for it to run out. It didn't, and I'll take that whatever it was.", fx = { align = { light = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },

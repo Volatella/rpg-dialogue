@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Oh good, a customer who's paid before! You're my favourite kind, buddy, right after customers who pay twice." },
     { id = "g_away", when = { away = 14 }, text = "Look who's back after {away} away! Prices went up while you were gone, friend, on account of the ogres, but for a returning customer they went up a little less." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Word is you talked somebody in town into a deal they didn't want, and I respect that, buddy, I really do. Just remember who sets the prices at this counter, because it's me." },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear somebody got swindled, and the description sounds a whole lot like you. Don't try it at my counter, friend, because I invented half those tricks and I've got the receipts to prove it." },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "Somebody got swindled, and the description sounds a whole lot like you. Don't try it at my counter, friend, because I invented half those tricks and I've got the receipts to prove it." },
   },
 
   notice = {
@@ -110,7 +110,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Out of the hills to the west, friend, where the Dark Irons left half their old workings behind without so much as a claim notice. I'm just finishing what they started, and if you ask me, the hills are glad of the company after all those dwarves." } },
       choices = {
         { text = "Dig what's already dug. Leave the rest alone.", next = "BACK", reply = "Leave it alone? Pal, the Dark Irons left it lyin' around for anybody. That's practically an invitation.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Dig wherever the coal is. The Badlands won't notice.", next = "BACK", reply = "I keep sayin' so, friend! The Badlands are mostly rock anyway, and rock don't complain.", fx = { align = { order = -1 } } },
+        { text = "Dig wherever the coal is. The Badlands won't notice.", next = "BACK", reply = "That's what I been sayin', friend! The Badlands are mostly rock anyway, and rock don't complain.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

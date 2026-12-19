@@ -261,7 +261,7 @@ P:NPC {
     xgobetween = {
       big = true,
       lines = {
-        { id = "xg_default", text = "I know the type, and I've used the type, and I've never been sure whose secrets you were really keeping. Tell me now, while it's just the two of us: when the orders quarrelled, whose side were you on?" },
+        { id = "xg_default", text = "Oh, the type is familiar, and I've used the type, and I've never been sure whose secrets you were really keeping. Tell me now, while it's just the two of us: when the orders quarrelled, whose side were you on?" },
       },
       choices = {
         { text = "The High Order's, always.", next = "BACK", reply = "Good, that's what I'd hoped. Keep it that way.", fx = { affinity = 2, align = { honor = 1 } } },
@@ -273,7 +273,7 @@ P:NPC {
   persuade = {
     admire = {
       success = {
-        { id = "s1", text = "You have a clear eye, and I'll not be falsely modest about it. The High Order has waited a very long time for anyone to notice what it kept alive, so I thank you for noticing." },
+        { id = "s1", text = "A clear eye, and I'll not be falsely modest about it. The High Order has waited a very long time for anyone to notice what it kept alive, so I thank you for noticing." },
         { id = "s2", text = "Well said, and better said than I hear it in my own hall. If more people on this isle thought as you do, I'd have saved Zephras by now." },
         { id = "s3", when = { class = "MAGE" }, text = "From one who knows the arcane, that is praise worth having. You understand what it costs to hold a spell together when the whole world would rather it failed." },
       },
@@ -358,7 +358,7 @@ P:NPC {
       { id = "wo_2", text = "Don't carry High Order papers through Windshaper country, and don't wear our colours in Mulgore. The ceasefire is a truce and not a peace, whatever the Council tells you." },
     },
     worries = {
-      { id = "wy_1", text = "That the Windshapers are right, and we've been reaching for power that was never meant for us. I don't believe it, but I think about it far more often than I'd like." },
+      { id = "wy_1", text = "I worry, sometimes, that the Windshapers are right, and we've been reaching for power that was never meant for us. I don't believe it, but I think about it far more often than I'd like." },
       { id = "wy_2", text = "That Rohash will come back for Zephras before the Order is ready, and that I'll have to choose between the isle and the Order's pride. I know which I'd choose, and I'm not sure the Order does." },
     },
     hopes = {
@@ -1116,7 +1116,7 @@ P:NPC {
     below = {
       big = true,
       lines = {
-        { id = "be_default", text = "I keep meaning to, and then I look over the edge of the dock and think better of it. The town needs me, I tell myself, but I can't decide whether that's wisdom or only fear." },
+        { id = "be_default", text = "Every day I mean to, and then I look over the edge of the dock and think better of it. The town needs me, I tell myself, but I can't decide whether that's wisdom or only fear." },
       },
       choices = {
         { text = "Go. You'd love the world below the clouds.", next = "BACK", reply = "Maybe I will, one day, and I'll blame you if I fall. Winds guide you.", fx = { affinity = 1, align = { order = -1 }, trait = { brave = 1 } } },
@@ -1147,8 +1147,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you back on my pier. The skycutter's running to time, and I'm glad you'll be aboard." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the gangplank. The skycutter leaves when it leaves, and I'd thank you not to trouble my crew." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on my pier, I see. The skycutter's running to time, and I'm glad you'll be aboard." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Watch the gangplank. The skycutter leaves when it leaves, and I'd thank you not to trouble my crew." },
     { id = "g_default", text = "Eastern dock, for Dalaran. The next skycutter isn't far off." },
     { id = "g_horde", when = { faction = "Horde" }, text = "This is the Dalaran pier, friend. Yours is the western dock." },
   },
@@ -1305,6 +1305,6 @@ P:NPC {
 
   topics = {
     two_orders = { { id = "tp_orders", text = "Two docks, two ships, two orders, and both of us pretend the other dock isn't there." } },
-    _none = { { id = "tp_none", text = "I know ships and routes, friend. Ask up in the town for the rest." } },
+    _none = { { id = "tp_none", text = "Ships and routes are my trade, friend. Ask up in the town for the rest." } },
   },
 }

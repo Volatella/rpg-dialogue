@@ -98,7 +98,7 @@ P:NPC {
       },
     },
     ytell = {
-      lines = { { id = "yte_default", text = "That the world's fair, and it isn't, so I can't. Kim says teach him to work hard and keep his head down. I say teach him to stand up when he's wronged. Which would you teach a boy?" } },
+      lines = { { id = "yte_default", text = "I'd like to tell him the world's fair, but it isn't, so I can't. Kim says teach him to work hard and keep his head down. I say teach him to stand up when he's wronged. Which would you teach a boy?" } },
       choices = {
         { text = "To stand up when he's wronged.", next = "BACK", reply = "Aye. I'll teach him that, then, and pray he's careful with it.", fx = { align = { honor = 1 } } },
         { text = "To keep his head down and survive.", next = "BACK", reply = "Kim will be glad to hear a stranger agrees with her.", fx = { align = { honor = -1 } } },
@@ -305,7 +305,7 @@ P:NPC {
     third = "{name} met Ashley Bridenbecker, a girl playing outside her family's house near Goldshire.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Halt, who goes there? A real hero, that's who, and I've found something secret to show you." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Halt, who goes there? A real hero, that's who, and I've found something secret to show you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Halt! You're not allowed in, and I'm not playing with you today." },
     { id = "g_default", text = "Halt! Who goes there? Oh, you're a real adventurer, aren't you, and not Bradford in a bucket." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! Did you fight anything? You have to tell me exactly how big it was." },
@@ -351,7 +351,7 @@ P:NPC {
     grown = {
       lines = { { id = "g2_default", text = "A knight of Stormwind with a big horse and a shiny helmet. Mother says I could be a baker instead, but I think knights can bake on their days off." } },
       choices = {
-        { text = "Knights protect people. That's the important part.", next = "BACK", reply = "I know, and I'll protect everyone, even Bradford, though he'll have to say please.", fx = { align = { honor = 1 } } },
+        { text = "Knights protect people. That's the important part.", next = "BACK", reply = "Yes, and I'll protect everyone, even Bradford, though he'll have to say please.", fx = { align = { honor = 1 } } },
         { text = "The best fighters win however they can.", next = "BACK", reply = "Even if it's sneaky? Bradford hides behind the woodpile and jumps out, and I always say that isn't fair.", fx = { align = { honor = -1 } } },
       },
     },
@@ -893,7 +893,7 @@ P:NPC {
     },
     q7_home2 = {
       lines = {
-        { id = "q7_home2_l0", text = "I keep a little book of such things, written in a hand my mother would scold, so that I might cook a stranger something that tastes of home. The Earth Mother made many lands, and a cook ought to know a little of each." },
+        { id = "q7_home2_l0", text = "There is a little book of such things in my pack, written in a hand my mother would scold, so that I might cook a stranger something that tastes of home. The Earth Mother made many lands, and a cook ought to know a little of each." },
       },
       choices = {
         { text = "A fine book to keep.", next = "BACK" },
@@ -1245,7 +1245,7 @@ P:NPC {
     third = "{name} spoke with a Stormwind Guard on the roads of Elwynn.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you, citizen. Goldshire's a mite safer with you about, and I'll tell the others so." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well met, citizen. Goldshire's a mite safer with you about, and I'll tell the others so." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I've heard enough about you to keep a hand on my sword. Stay on the road, and mind yourself." },
     { id = "g_default", text = "Stay on the road, citizen, and keep your blade where I can see it. Elwynn's quieter than most places, but it isn't as quiet as it looks." },
   },

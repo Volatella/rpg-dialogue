@@ -319,7 +319,7 @@ P:NPC {
         { id = "qg_default", text = "It's good for the Cordells' purse. But it means the whole city leans on a handful of tired people up a lot of stairs, and if Lucan catches a cold the guard's bracers go bare for a fortnight." },
       },
       choices = {
-        { text = "The crown should pay for more enchanters.", next = "BACK", reply = "I keep saying so, but the crown would rather buy another wall than a second enchanter, and walls don't catch colds, I suppose.", fx = { align = { order = 1 } } },
+        { text = "The crown should pay for more enchanters.", next = "BACK", reply = "Tell that to the crown. It would rather buy another wall than a second enchanter, and walls don't catch colds, I suppose.", fx = { align = { order = 1 } } },
         { text = "Leave the crown out. The shops manage themselves.", next = "BACK", reply = "They manage, if you count Lucan asleep on his workbench at midnight as managing. I'd count it as a warning, but nobody asked me.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -345,7 +345,7 @@ P:NPC {
     },
     xpala = {
       lines = {
-        { id = "xp_default", text = "Of course I could! Though I always wonder if the Light minds sharing a sword with arcane dust. Lucan says the Light's never complained, which isn't quite an answer." },
+        { id = "xp_default", text = "I certainly could! Though I always wonder if the Light minds sharing a sword with arcane dust. Lucan says the Light's never complained, which isn't quite an answer." },
       },
       choices = {
         { text = "The Light welcomes any honest help.", next = "BACK", reply = "Oh, what a lovely way to put it, and I'm going to steal it for the next paladin who frowns at my rods. Lucan will say he thought of it first.", fx = { align = { light = 1 } } },

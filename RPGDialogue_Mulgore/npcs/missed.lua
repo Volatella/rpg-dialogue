@@ -204,7 +204,7 @@ P:NPC {
     third = "{name} met Brave Lightninghorn, who patrols the road north of Camp Narache.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Good to see you, friend. I walked the road this morning and it's clear, so walk it easy." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Well met again, friend. I walked the road this morning and it's clear, so walk it easy." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "The road is clear to the pass, {class}. Walk it, and keep your hand off your weapon." },
     { id = "g_default", text = "The road is clear as far as the pass, {class}, for I walked it myself not long ago." },
     { id = "g_back", when = { metBefore = true }, text = "You are on my road again, and that is good, because a road wants feet on it." },
@@ -564,7 +564,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "You can fight, I know that much. Walk where you like, friend, and call if the wolves come." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stay inside the camp, {class}. I've no wish to haul you back from the wolves." },
     { id = "g_default", text = "Stay inside the camp's edge unless you can fight, {class}, because the quilboar are closer than the elders like to say." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned in one piece, so the Bristleback did not get the better of you." },
+    { id = "g_back", when = { metBefore = true }, text = "You walk back whole, so the Bristleback did not get the better of you." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
@@ -591,7 +591,7 @@ P:NPC {
       lines = { { id = "x7_others_l", text = "Proudsnout does, and he says it kindly, which is worse. Greathoof says nothing at all, and only looks at me the way he looks at the calves who want to climb the bones." } },
       choices = {
         { text = "Are they wrong?", next = "x7_others2" },
-        { text = "They worry for you, that's all.", next = "BACK", reply = "I know, and that is why I listen, even when I would rather not." },
+        { text = "They worry for you, that's all.", next = "BACK", reply = "True, and it is why I listen, even when I would rather not." },
         { text = "Never mind the others.", next = "BACK" },
       },
     },
@@ -606,7 +606,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", text = "Brave Running Wolf, and this corner of the camp is mine to hold. Brambleblade Ravine lies to the east of here, full of Bristleback quilboar, and I am the first horn they will meet if they ever come out of it.", fx = { learn = { "quilboar" } } },
-        { id = "h_kills", tags = { "news" }, when = { killed = { name = "Bristleback", min = 10 } }, text = "I hear the ravine is quieter since you went into it, and I will not pretend I am not envious. Brave Running Wolf holds this corner, and he would rather have been beside you." },
+        { id = "h_kills", tags = { "news" }, when = { killed = { name = "Bristleback", min = 10 } }, text = "The ravine is quieter since you went into it, they say, and I will not pretend I am not envious. Brave Running Wolf holds this corner, and he would rather have been beside you." },
       },
       again = {
         { id = "h_again", text = "Forgive me if I keep my eyes on the east while you talk." },
@@ -722,7 +722,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I was the fastest runner of my season, and now I am asked to stand still, which the Earth Mother surely finds amusing." } },
     quilboar = { { id = "tp_qb", text = "They hold Brambleblade Ravine to the east, and they will hold more than that if no one pushes them back." } },
     advice = { { id = "tp_adv", text = "Do not go into the ravine alone until your arm is stronger, for there are more of them than there are thorns." } },
-    _none = { { id = "tp_none", text = "I know the east edge and the enemy beyond it, and for anything else you must ask in the camp." } },
+    _none = { { id = "tp_none", text = "The east edge and the enemy beyond it are my charge, and for anything else you must ask in the camp." } },
   },
 }
 
@@ -927,7 +927,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, you. You need not state your business, friend. Bloodhoof knows it by now." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "State your business in Bloodhoof, {class}, and state it plainly. I am still deciding about you." },
     { id = "g_default", text = "State your business in Bloodhoof, {class}, and then be welcome to it." },
-    { id = "g_back", when = { metBefore = true }, text = "I know your face now, so pass, and mind the east road after dark." },
+    { id = "g_back", when = { metBefore = true }, text = "Your face is familiar now, so pass, and mind the east road after dark." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "You walk late. So do I, by choice, because the things I watch for prefer the dark." },
   },
   notice = {
@@ -1162,7 +1162,7 @@ P:NPC {
     orcs_help = {
       lines = { { id = "orcs_help_d", text = "We remember, orc, and we will not forget. When the centaur had driven us nearly to the edge, Thrall and his people fought beside the High Chieftain and drove them back, and it was after that the tauren could rest here at last." } },
       choices = {
-        { text = "The orcs were glad to help.", next = "BACK", reply = "I know it. And your people have been welcome here ever since." },
+        { text = "The orcs were glad to help.", next = "BACK", reply = "It is so. And your people have been welcome here ever since." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1340,7 +1340,7 @@ P:NPC {
     },
     yworry = {
       lines = {
-        { id = "yironho_yworry_d", text = "That they learn to fight before they learn when not to. A young brave came back from the Venture camp last month, proud of the goblin he had killed. The goblin had been running away." },
+        { id = "yironho_yworry_d", text = "I worry that they learn to fight before they learn when not to. A young brave came back from the Venture camp last month, proud of the goblin he had killed. The goblin had been running away." },
       },
       choices = {
         { text = "What did you tell him?", next = "ytold" },
@@ -1352,7 +1352,7 @@ P:NPC {
         { id = "yironho_ytold_d", text = "That a fleeing enemy is not a victory, and that the Earth Mother saw what he did. His friends said I was too hard on him, that the goblins are destroying our land and deserve no mercy." },
       },
       choices = {
-        { text = "You were right. Honour doesn't stop for goblins.", next = "BACK", reply = "I am glad you think so. He will hear it again from me, until he understands.", fx = { align = { honor = 1 } } },
+        { text = "You were right. Honour doesn't stop for goblins.", next = "BACK", reply = "Good. He will hear it again from me, until he understands.", fx = { align = { honor = 1 } } },
         { text = "His friends have a point. The goblins started this.", next = "BACK", reply = "They did. But a brave does not stop being a brave because his enemy is not one.", fx = { align = { honor = -1 } } },
       },
     },
@@ -1645,7 +1645,7 @@ P:NPC {
     },
     w7_gnoll = {
       lines = {
-        { id = "w7_gnoll_l1", text = "That they are afraid, nearly always. A gnoll walks on its toes, ready to run, and the prints are deep at the front and shallow at the heel. The only time I see a full print is when there are many of them together." },
+        { id = "w7_gnoll_l1", text = "They are afraid, nearly always. A gnoll walks on its toes, ready to run, and the prints are deep at the front and shallow at the heel. The only time I see a full print is when there are many of them together." },
       },
       choices = {
         { text = "So you can tell when they gather?", next = "w7_gnoll2" },
@@ -1756,7 +1756,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "You've reached Bloodhoof again, friend, and the village is the better for it." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You have reached Bloodhoof, {class}. The road behind you is open, should you wish to take it back." },
-    { id = "g_default", text = "You have reached Bloodhoof Village, {class}, and the road behind you is the one I keep." },
+    { id = "g_default", text = "Welcome to Bloodhoof Village, {class}, and the road behind you is the one I keep." },
     { id = "g_back", when = { metBefore = true }, text = "You are on the south road again, and it is as you left it." },
     { id = "g_tauren", when = { race = "Tauren", maxLevel = 8 }, text = "You are fresh down from Red Cloud Mesa, I think, for you still have its dust on your hooves. Welcome to the wide plains, young one." },
   },

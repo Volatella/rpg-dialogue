@@ -257,7 +257,7 @@ P:NPC {
     w5_deal2 = {
       lines = { { id = "w5_deal2_l", text = "Mind? Pal, I'm a Booty Bay goblin. The day I start picking sides is the day I stop eating. Tuu'li says I got no conscience. I say I got a very flexible one, and it does yoga." } },
       choices = {
-        { text = "Somebody has to sell in the middle. It's honest trade.", next = "BACK", reply = "I keep tellin' Tuu'li! Finally, a customer with sense.", fx = { align = { honor = 1 } } },
+        { text = "Somebody has to sell in the middle. It's honest trade.", next = "BACK", reply = "That's what I keep tellin' Tuu'li! Finally, a customer with sense.", fx = { align = { honor = 1 } } },
         { text = "Arming both sides makes you part of the killing.", next = "BACK", reply = "Hey, I sell picks and bandages, pal. The killing they bring themselves.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

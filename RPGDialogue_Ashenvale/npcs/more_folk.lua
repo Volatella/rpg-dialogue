@@ -476,7 +476,7 @@ P:NPC {
     },
     w_sells2 = {
       lines = {
-        { id = "w_sells2_default", text = "That the arrows come steeper than they did last season, which means the Sentinels have taken to higher branches. I tell Kuray'bin, and he grumbles, and he moves the watch posts. It is a small thing, the angle of a dent, but small things keep warriors alive." },
+        { id = "w_sells2_default", text = "They say the arrows come steeper than they did last season, which means the Sentinels have taken to higher branches. I tell Kuray'bin, and he grumbles, and he moves the watch posts. It is a small thing, the angle of a dent, but small things keep warriors alive." },
         { id = "w_sells2_w1", when = { class = "WARRIOR" }, text = "You fight in heavy armor yourself, so I will say it plainly: buy a helm before you buy anything else in this forest." },
       },
       choices = {
@@ -638,7 +638,7 @@ P:NPC {
   topics = {
     sentinels = { { id = "tp_sentinels", text = "The Sentinels fight by the old rules and I supply them by newer ones. It works, as long as nobody looks closely at the crates." } },
     advice = { { id = "tp_advice", text = "Take more bandages into the Gulch than you think you need, and then take two more. I've never had anyone come back and complain of too many." } },
-    background = { { id = "tp_bg", text = "I keep the Silverwing stores full. How I do that is my own affair." } },
+    background = { { id = "tp_bg", text = "The Silverwing stores stay full on my watch. How I do that is my own affair." } },
     warsong = { { id = "tp_warsong", text = "The Warsong orcs cut our trees in the Gulch. We cut them back." } },
     _none = { { id = "tp_none", text = "Haven't the faintest, and I don't care, as long as it's not in my crates." } },
   },
@@ -662,7 +662,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and you've brought talismans before, not tales. I'm glad to see you, warrior; the field needs you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. If you've talismans, give them, and if you've only tales, take them somewhere else." },
     { id = "g_hello", text = "Beyond this tunnel is a field of strife. Are you here to fight in it?" },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Bring me talismans, not tales." },
+    { id = "g_back", when = { metBefore = true }, text = "Again? Bring me talismans, not tales." },
     { id = "g_done", when = { questDone = TODO_QUEST("Vanquish the Invaders!") }, text = "Your exploits in Warsong Gulch ring through Ashenvale. Well done." },
   },
 
@@ -865,7 +865,7 @@ P:NPC {
     },
     x5_xaiander2 = {
       lines = {
-        { id = "x5_xaiander2_default", text = "That the Sentinels are expecting the orcs to push again, from the east, before the season turns. Xai'ander has ordered twice what he did last year, and Aeolynn has asked for linen for bandages." },
+        { id = "x5_xaiander2_default", text = "The orders tell me the Sentinels are expecting the orcs to push again, from the east, before the season turns. Xai'ander has ordered twice what he did last year, and Aeolynn has asked for linen for bandages." },
       },
       choices = {
         { text = "Then I'll stand with Astranaar.", next = "BACK" },
@@ -1203,7 +1203,7 @@ P:NPC {
         { id = "x5_ask2_default", text = "Either answer is honest, and I have asked myself the same question every night. I hope you never have to choose, and I hope, if you do, you choose better than I would." },
       },
       choices = {
-        { text = "Some people can't be saved.", next = "BACK", reply = "I know, and I pray she isn't one of them.", fx = { align = { light = -1 } } },
+        { text = "Some people can't be saved.", next = "BACK", reply = "Perhaps, but I pray she isn't one of them.", fx = { align = { light = -1 } } },
         { text = "Everyone deserves a chance to come back.", next = "BACK", reply = "Velinde believed the same, and I hope it saves her.", fx = { align = { light = 1 } } },
         { text = "I pray you never have to choose. Another question.", next = "BACK" },
       },
@@ -1855,8 +1855,8 @@ P:NPC {
     },
     xlock = {
       lines = {
-        { id = "xlock_default", text = "I know they used to be elves and they made a bad deal, which, between you and me, is a cautionary tale I think about. Whatever's still in the horns, it's the buyer's liability once it leaves my wagon. That's in the small print." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I know they used to be elves and they made a bad deal, which is a cautionary tale I think about, especially with your demon sniffing my horn crate like that. Whatever it's smelling in there, it's the buyer's liability once it leaves my wagon, and so is anything it scorches." },
+        { id = "xlock_default", text = "Rumour says they used to be elves who made a bad deal, which, between you and me, is a cautionary tale I think about. Whatever's still in the horns, it's the buyer's liability once it leaves my wagon. That's in the small print." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Satyrs? Elves once, the story goes, who made a bad deal, which is a cautionary tale I think about, especially with your demon sniffing my horn crate like that. Whatever it's smelling in there, it's the buyer's liability once it leaves my wagon, and so is anything it scorches." },
       },
       choices = {
         { text = "Read your own small print, Pixel. Something else.", next = "BACK", fx = { learn = { "satyrs" } } },
@@ -1908,7 +1908,7 @@ P:NPC {
 
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ishnu-alah, friend. You may touch the frames; I trust your hands. Come and see." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the frames. Do not touch the hides. Learn, or leave." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stay clear of the frames. Do not touch the hides. Learn, or leave." },
     { id = "g_hello", text = "Ishnu-alah. Mind the frames, if you would, for those hides are a day from ready and they mark easily." },
     { id = "g_back", when = { metBefore = true }, text = "So, the bench sees you again. Let me see your hands, and I will tell you whether you have been practising." },
     { id = "g_lw", when = { profession = "Leatherworking" }, text = "A leatherworker! Sit down, and show me the last seam you were proud of." },
@@ -2212,7 +2212,7 @@ P:NPC {
       },
     },
     warsong2 = {
-      lines = { { id = "ws2_default", text = "I keep their measurements. I don't know why; it seemed wrong to throw them away. Shindrell Swiftfire sends hunters against the camps, and Raene sends what she can spare, and every season there are fewer trees and more measurements." } },
+      lines = { { id = "ws2_default", text = "Their measurements are still in my drawer. I don't know why; it seemed wrong to throw them away. Shindrell Swiftfire sends hunters against the camps, and Raene sends what she can spare, and every season there are fewer trees and more measurements." } },
       choices = { { text = "I'm sorry. Something else.", next = "BACK" } },
     },
     town = {
@@ -2567,7 +2567,7 @@ P:NPC {
       },
       choices = {
         { text = "A clean fight is the only honorable one.", next = "BACK", reply = "May you always be strong enough to afford honor. Astranaar is not, this year.", fx = { align = { honor = 1 } } },
-        { text = "Whatever keeps the children safe is fair.", next = "BACK", reply = "You have just recited the whole of my creed, and you have saved me the trouble of saying it.", fx = { align = { honor = -1 } } },
+        { text = "Whatever keeps the children safe is fair.", next = "BACK", reply = "That is the whole of my creed in one breath, and you have saved me the trouble of saying it.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2599,7 +2599,7 @@ P:NPC {
     },
     need2 = {
       lines = {
-        { id = "need2_default", text = "That the orcs have a new camp boss at the Lumber Camp who cuts by night, and that the satyrs at Xavian have grown bold enough to come down to the road. Neither is good, and Raene has both. If you learn a third thing out there, I am always at this stall." },
+        { id = "need2_default", text = "Word is that the orcs have a new camp boss at the Lumber Camp who cuts by night, and that the satyrs at Xavian have grown bold enough to come down to the road. Neither is good, and Raene has both. If you learn a third thing out there, I am always at this stall." },
       },
       choices = {
         { text = "If I learn it, you'll hear it. Something else.", next = "BACK", fx = { learn = { "warsong" } } },
@@ -2669,7 +2669,7 @@ P:NPC {
 
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hello again! Mind the cauldron, but come in. I've a new brew to show you!" },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the cauldron. It spits. Buy, or go." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Back from the cauldron. It spits. Buy, or go." },
     { id = "g_hello", text = "Mind the cauldron, it's at the stage where it spits. Hello! Are you here to learn, or only passing?" },
     { id = "g_back", when = { metBefore = true }, text = "Perfect timing! Good, you can stir while I measure." },
     { id = "g_alch", when = { profession = "Alchemy" }, text = "An alchemist! Wonderful. Smell this and tell me whether it's turned." },
@@ -2867,7 +2867,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Andruk, and I fly the wind riders out of Zoram'gar. It's a long haul over elf country to anywhere friendly, so my beasts fly high and they don't stop. If you've a message for the Crossroads or Orgrimmar, it goes through me." },
-        { id = "h_orc", when = { race = "Orc" }, text = "Good to see another orc on this sand. Karang's got few enough of us, and the trolls outnumber him three to one. Where do you need to be?" },
+        { id = "h_orc", when = { race = "Orc" }, text = "Another orc on this sand, and a welcome one. Karang's got few enough of us, and the trolls outnumber him three to one. Where do you need to be?" },
       },
       again = {
         { id = "h_again", text = "Riders are fed and ready. Speak." },
@@ -3168,7 +3168,7 @@ P:NPC {
     },
     xtroll = {
       lines = {
-        { id = "xtroll_default", text = "I know it. I left my fat'er's boat on dat beach. But Vol'jin say de Darkspear be wherever de Darkspear stand, and so dis sand be home for now. One day we take dem back. Until den I catch elf fish and call dem ours." },
+        { id = "xtroll_default", text = "Don't need to tell me, mon. I left my fat'er's boat on dat beach. But Vol'jin say de Darkspear be wherever de Darkspear stand, and so dis sand be home for now. One day we take dem back. Until den I catch elf fish and call dem ours." },
       },
       choices = {
         { text = "We'll take the Isles back, cousin.", next = "BACK", fx = { affinity = 1, learn = { "darkspear" } } },
@@ -3456,7 +3456,7 @@ P:NPC {
         { id = "x5_feero2_default", text = "For anyone who pays, and the Sentinels pay well. He's rude and loud and he never washes, but he's never once lost a crate, and that's worth more than manners." },
       },
       choices = {
-        { text = "A good worker is worth any manners.", next = "BACK", reply = "I keep telling Aayndia so.", fx = { align = { order = -1 } } },
+        { text = "A good worker is worth any manners.", next = "BACK", reply = "Tell that to Aayndia.", fx = { align = { order = -1 } } },
         { text = "Manners matter, even for a carter.", next = "BACK", reply = "Aayndia would agree, and Feero would laugh at you both.", fx = { align = { order = 1 } } },
         { text = "Quite a dwarf. Tell me something else.", next = "BACK" },
       },
@@ -3609,7 +3609,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Kneel, if you want to learn. Otherwise, move along." },
     { id = "g_hello", text = "Well met. If you have come to learn herbs, kneel down here beside me. You will not learn them standing up." },
     { id = "g_back", when = { metBefore = true }, text = "Muddy knees, I see, so you have been practising. Good." },
-    { id = "g_herb", when = { profession = "Herbalism" }, text = "You have picked before, for I can smell briarthorn on your gloves. Show me what is in your pouch, and I shall tell you what you walked past." },
+    { id = "g_herb", when = { profession = "Herbalism" }, text = "So, you have picked before, for I can smell briarthorn on your gloves. Show me what is in your pouch, and I shall tell you what you walked past." },
   },
 
   notice = {
@@ -4146,7 +4146,7 @@ P:NPC {
 
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Good day, friend! Mind the crate, though you always do. I've the good vials for you." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the crate. Please. And buy quickly." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Do not lean on the crate. Please. And buy quickly." },
     { id = "g_hello", text = "Good day, and mind the crate by your foot, please. It holds vials, and I have only just got them here whole. What may I find for you?" },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you have returned. Did the vials travel well? You wrapped them, I hope, as I showed you." },
     { id = "g_alch", when = { profession = "Alchemy" }, text = "An alchemist. Then you will understand why I flinch whenever someone sets a pack down hard." },
@@ -4654,7 +4654,7 @@ P:NPC {
     w_stag2 = {
       lines = {
         { id = "w_stag2_default", text = "He did, and she would not come within fifty paces of me, and she was gone again by the next moon. He stayed. I think he wanted me to meet her, the way a son brings someone home. I am not ashamed to say I wept a little." },
-        { id = "w_stag2_w1", when = { class = "HUNTER" }, text = "You have a companion. Has it ever brought you something, a gift, a stone, a friend? They do, sometimes, and it means more than we deserve." },
+        { id = "w_stag2_w1", when = { class = "HUNTER" }, text = "A companion walks with you, I see. Has it ever brought you something, a gift, a stone, a friend? They do, sometimes, and it means more than we deserve." },
       },
       choices = {
         { text = "A free creature chose to stay.", next = "BACK", fx = { trait = { kind = 1 } } },

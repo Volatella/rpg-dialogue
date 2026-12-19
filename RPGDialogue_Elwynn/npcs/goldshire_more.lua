@@ -16,7 +16,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good, you're back! Come and taste this; I'd value a fellow cook's opinion." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll teach you, since every cook deserves the lesson. Liking you isn't on the menu." },
-    { id = "g_pot", text = "Mind the pot, it spits. Come in, if you can stand the heat." },
+    { id = "g_pot", text = "Stand back from the pot, it spits. Come in, if you can stand the heat." },
     { id = "g_cook", when = { profession = "Cooking" }, text = "A fellow cook! I can tell by the burns on your fingers; they never quite go away." },
   },
   notice = {

@@ -34,7 +34,7 @@ P:NPC {
     { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "You've been away {away}, and you've come back a harder soldier than you left. I've seen that change in men before, so mind it doesn't take more than it gives." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You were green as Elwynn grass when you first climbed this hill, and you're not now. Westfall needs exactly what you've become." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The militia tell me you've been doing good work for the hill these past days. That's how we take Westfall back, one farm and one favour at a time." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear one of my people caught you in a lie. Thieves run this land on lies, so I'll thank you to tell me the truth on this hill." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "One of my people caught you in a lie, I'm told. Thieves run this land on lies, so I'll thank you to tell me the truth on this hill." },
   },
 
   notice = {
@@ -106,7 +106,7 @@ P:NPC {
       },
     },
     druid_talk = {
-      lines = { { id = "dt_default", text = "I know it is. Nobody has turned a furrow in Moonbrook for years, and the harvest golems the Defias stole have torn up what was left. If you can coax anything green out of it, the farmers will remember you longer than they remember me." } },
+      lines = { { id = "dt_default", text = "Don't I know it. Nobody has turned a furrow in Moonbrook for years, and the harvest golems the Defias stole have torn up what was left. If you can coax anything green out of it, the farmers will remember you longer than they remember me." } },
       choices = {
         { text = "I'll mend what I can, and leave the rest stronger.", next = "BACK", reply = "That's all any of us can do, and more than most try. The farmers will thank you with a harvest, if one ever comes.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The land will heal itself once the people leave it be.", next = "BACK", reply = "The land's been left be for years, and the Defias moved onto it. It needs people, druid, the right ones.", fx = { align = { light = -1 } } },
@@ -1045,7 +1045,7 @@ P:NPC {
     },
     never_told = {
       { id = "nt_1", text = "I almost went with VanCleef when he left the city, {name}. He asked me first, before any of the others, and I said I'd think on it, and I thought on it for three days before I said no." },
-      { id = "nt_2", text = "I keep my old Silver Hand tabard folded in a chest under my cot, and I've never once worn it in Westfall. I'm not sure I've the right to any more." },
+      { id = "nt_2", text = "My old Silver Hand tabard sits folded in a chest under my cot, and I've never once worn it in Westfall. I'm not sure I've the right to any more." },
     },
     grievance = {
       { id = "gv1", text = "I've no quarrel with most folk who come to Sentinel Hill, but I've one with you. You've done this land more harm than good, and Westfall's had harm enough." },

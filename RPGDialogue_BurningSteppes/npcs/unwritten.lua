@@ -36,10 +36,10 @@ P:NPC {
     },
     x8_draco2 = {
       lines = {
-        { id = "x8_draco2_1", text = "That there's more of 'em every season, an' that they're no' just wild beasts. Somebody organises them, the way a captain drills soldiers, an' the scholars back in Ironforge didnae like it one bit when I wrote that in my last letter." },
+        { id = "x8_draco2_1", text = "There's more of 'em every season, an' they're no' just wild beasts. Somebody organises them, the way a captain drills soldiers, an' the scholars back in Ironforge didnae like it one bit when I wrote that in my last letter." },
       },
       choices = {
-        { text = "Someone in the mountain gives them orders, then.", next = "BACK", reply = "Aye, an' I'll leave it tae braver dwarves than me tae find out who." },
+        { text = "Someone in the mountain gives them orders, then.", next = "BACK", reply = "Seems so, an' I'll leave it tae braver dwarves than me tae find out who." },
       },
     },
     x8_burn = {
@@ -93,7 +93,7 @@ P:NPC {
     },
 
     w9_eve2 = {
-      lines = { { id = "w9_eve2_d", text = "That the Light's watched over worse places than this, an' that they've a priest who stays up all night anyway, so they may as well sleep. Most of 'em do, eventually, an' I sit by the fire an' listen to the mountain rumble till dawn." } },
+      lines = { { id = "w9_eve2_d", text = "I tell 'em the Light's watched over worse places than this, an' that they've a priest who stays up all night anyway, so they may as well sleep. Most of 'em do, eventually, an' I sit by the fire an' listen to the mountain rumble till dawn." } },
       choices = {
         { text = "They're lucky to have you.", next = "BACK", reply = "I'm lucky to have them, an' I tell the Light so every night." },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -196,7 +196,7 @@ P:NPC {
     { id = "g_default", text = "Even here, in all this smoke, the new year comes. Welcome, {class}, to an old walker's strange resting place." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The year turns, and the festival lanterns burn even in this ash. You walked through the Steppes to honor an old wanderer, {class}, and I will carry that with me on every road." },
     { id = "g_back", when = { metBefore = true }, text = "You return to the ash and the old walker. The Earth Mother is patient, and so am I." },
-    { id = "g_done", when = { questDone = TODO_QUEST("Dawnstrider the Elder") }, text = "You have my coin already. Carry it out of this burnt land and somewhere green." },
+    { id = "g_done", when = { questDone = TODO_QUEST("Dawnstrider the Elder") }, text = "My coin is yours already. Carry it out of this burnt land and somewhere green." },
   },
   notice = {
     { id = "n_race", cat = "race", when = { race = "Tauren" }, text = "A child of the plains, here among the dragons and the fire? You are braver than you are sensible." },

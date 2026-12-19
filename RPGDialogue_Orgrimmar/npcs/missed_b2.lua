@@ -18,8 +18,8 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back to my forge, and I am not sorry to see it. Stand by the quench and talk, {class}, while the metal rests." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Not now, I am mid-heat, and I do not stop for those who have given me no reason to, so be quick about it." },
     { id = "g_default", text = "Stand clear of the quench, {class}. I am Okothos Ironrager, and I do not stop a heat to make talk." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Show me your hands, and I will know whether you have been working or only wandering." },
-    { id = "g_smith", when = { profession = "Blacksmithing" }, text = "You have a smith's burns on your forearms. Good, because then you and I have something to speak about." },
+    { id = "g_back", when = { metBefore = true }, text = "So you're back. Show me your hands, and I will know whether you have been working or only wandering." },
+    { id = "g_smith", when = { profession = "Blacksmithing" }, text = "Those are a smith's burns on your forearms. Good, because then you and I have something to speak about." },
   },
   notice = {
     { id = "n_plate", cat = "class", when = { class = "WARRIOR" },
@@ -156,7 +156,7 @@ P:NPC {
   },
   topics = {
     background = { { id = "tp_bg", text = "I have made armor for the Horde since before it had a city to make it in. The work has not changed, only the anvil." } },
-    _none = { { id = "tp_none", text = "I know iron, steel and mithril, {class}. Ask me about those, or ask someone else." } },
+    _none = { { id = "tp_none", text = "Iron, steel and mithril are my business, {class}. Ask me about those, or ask someone else." } },
   },
 }
 
@@ -185,7 +185,7 @@ P:NPC {
   nodes = {
     w2forge = {
       lines = {
-        { id = "w2fg_tauren", when = { race = "Tauren" }, text = "You have heard the elders say that the forge wounds the land, I think. I believe the Earth Mother gave us the stone and the ore as she gave us the grass, and asks only that we take what we need and waste none of it." },
+        { id = "w2fg_tauren", when = { race = "Tauren" }, text = "The elders will have told you that the forge wounds the land, I think. I believe the Earth Mother gave us the stone and the ore as she gave us the grass, and asks only that we take what we need and waste none of it." },
         { id = "w2fg_default", text = "There are elders in Thunder Bluff who say the forge wounds the land. I believe the Earth Mother gave us the ore as she gave us the grass, and asks only that we take what we need and waste none of it." },
       },
       choices = {
@@ -821,7 +821,7 @@ P:NPC {
       },
     },
     w2envy2 = {
-      lines = { { id = "w2en2_default", text = "That the dwarves curve the plate at the hip so the weight rides on the belt and not the shoulders. He swore at it for an hour, and then he started doing it himself, and now the grunts say our plate is lighter than it used to be." } },
+      lines = { { id = "w2en2_default", text = "He learned the dwarves curve the plate at the hip so the weight rides on the belt and not the shoulders. He swore at it for an hour, and then he started doing it himself, and now the grunts say our plate is lighter than it used to be." } },
       choices = { { text = "Good smiths steal good ideas.", next = "BACK" }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     hello = {

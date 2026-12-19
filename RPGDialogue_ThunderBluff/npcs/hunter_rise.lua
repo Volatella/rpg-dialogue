@@ -143,7 +143,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "A smith, and a busy one. I learned from an orc in the Crossroads and I've been better than him for years." } },
     advice = { { id = "tp_ad", text = "Have your armor looked at before it fails, not after. After costs more." } },
     grimtotem = { { id = "tp_gt", text = "Good customers, prompt payers, poor conversation." } },
-    _none = { { id = "tp_none", text = "Never heard of it. Is it made of iron? Then I'm not interested, and the ancestors can keep it." } },
+    _none = { { id = "tp_none", text = "I don't know it. Is it made of iron? Then I'm not interested, and the ancestors can keep it." } },
   },
 }
 
@@ -1269,7 +1269,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Oh, hello, friend! I just got back from the plains, and I'm so glad to see you!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh, hello. I'm just back from the plains, so please keep it short." },
     { id = "g_default", text = "Oh, hello! I'm only just back from the plains, so forgive the burrs, {class}." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! I found peacebloom by the Winding Chasm this morning, if you're curious, and I know you are." },
+    { id = "g_back", when = { metBefore = true }, text = "The wind carried you back! I found peacebloom by the Winding Chasm this morning, if you're curious, and I know you are." },
   },
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
@@ -1366,7 +1366,7 @@ P:NPC {
       },
     },
     take = {
-      lines = { { id = "t_default", text = "I know it, and I can, when I have to. I only think the hunt should be the last thing a tauren learns, not the first, and some of the older hunters laugh at me for it." } },
+      lines = { { id = "t_default", text = "Yes, I know, and I can, when I have to. I only think the hunt should be the last thing a tauren learns, not the first, and some of the older hunters laugh at me for it." } },
       choices = {
         { text = "You're right. Tend the land before you take from it.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "Hunger doesn't wait for gentleness. Learn the bow.", next = "BACK", fx = { align = { light = -1 } } },

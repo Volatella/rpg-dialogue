@@ -51,7 +51,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more? Ask it, by all means, and I will answer if I can." },
-        { id = "h_again2", text = "I am listening, friend, though the potion is not." },
+        { id = "h_again2", text = "I'm all ears, friend, though the potion is not." },
       },
       choices = {
         { text = "That potion smells strong.", next = "potion" },

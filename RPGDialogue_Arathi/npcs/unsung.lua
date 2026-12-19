@@ -43,7 +43,7 @@ P:NPC {
     },
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "That the earth was always talkin', {g:lad|lass}, an' most of us were too busy hammerin' to listen, which is a fair description o' my whole life. My forge fire's never once said a word to me, but I'll not tell ye it isn't listenin', for it's been in a mood all week." } },
+      lines = { { id = "xdsham_default", text = "I reckon the earth was always talkin', {g:lad|lass}, an' most of us were too busy hammerin' to listen, which is a fair description o' my whole life. My forge fire's never once said a word to me, but I'll not tell ye it isn't listenin', for it's been in a mood all week." } },
       choices = {
         { text = "Hammer and stone served Ironforge well. I honour them.", next = "BACK", reply = "Hammer an' stone, aye, an' they built a great city. But they were deaf tae the earth, an' that's no' nothing.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Ironforge has hammered long enough. It's time we listened.", next = "BACK", reply = "Ach, it does me good tae hear ye say it. Maybe one day Ironforge will learn what the earth's been tellin' us.", fx = { align = { order = -1 } } },

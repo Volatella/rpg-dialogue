@@ -82,7 +82,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Every winter, when the wolves came down hungry, and I lost more men to frostbite than to fangs. We never thought to ask the forest why, and maybe we should have, but soldiers don't ask questions of trees." } },
       choices = {
         { text = "A guard keeps the people safe first. You did right.", next = "BACK", reply = "I like to think so, though the frostbite took more than I'd like. Thank you for saying it.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "You should have asked. Fighting the forest only feeds the wolves.", next = "BACK", reply = "I know it, and I've thought on it more than once since. Too late now, for my lads.", fx = { align = { order = -1 } } },
+        { text = "You should have asked. Fighting the forest only feeds the wolves.", next = "BACK", reply = "Aye, and I've thought on it more than once since. Too late now, for my lads.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

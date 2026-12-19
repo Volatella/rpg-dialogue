@@ -169,7 +169,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hands where I can see them, and stay near the door you came in by. You know why." },
     { id = "g_default", text = "Good evening. State your business, and kindly keep your hands visible while you do." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned. I trust you've been practising, since I'll know if you haven't." },
-    { id = "g_stealth", when = { stealthed = true }, text = "You came in by the left-hand arch, three steps behind the guard. Do sit down; I saw you before you'd decided to come." },
+    { id = "g_stealth", when = { stealthed = true }, text = "In by the left-hand arch, three steps behind the guard. Do sit down; I saw you before you'd decided to come." },
   },
 
   notice = {

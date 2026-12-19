@@ -1009,7 +1009,7 @@ P:Pool {
     },
     _none = {
       { id = "t_none", when = { resting = true }, text = "I hear a lot over the bar, but not that." },
-      { id = "t_none_camp", when = { resting = false }, text = "I hear a lot from folk passing through, but not that." },
+      { id = "t_none_camp", when = { resting = false }, text = "Plenty of talk comes through with folk passing, but not that." },
     },
   },
 }
@@ -1051,7 +1051,7 @@ P:Pool {
       lines = {
         { id = "l_default", text = "Powders, roots, little jars of things you don't want to sniff. What do you need?" },
         { id = "l_tr_reag1", when = { npcRace = "Troll" }, text = "Every pinch be weighed fair, mon. A witch doctor taught me dat cheatin' on reagents makes the spirits angry, and angry spirits don't pay." },
-        { id = "l_tr_reag2", when = { npcRace = "Troll" }, text = "I keep the good stuff in the back, ya, where the light don't spoil it. Tell me what you be mixin', and I'll tell you what you need." },
+        { id = "l_tr_reag2", when = { npcRace = "Troll" }, text = "De good stuff be in the back, ya, where the light don't spoil it. Tell me what you be mixin', and I'll tell you what you need." },
         { id = "l_caster", when = { class = { "MAGE", "PRIEST", "WARLOCK", "SHAMAN", "DRUID", "PALADIN" } },
           text = "One of the casting sort, are you? You'll be back; they're always back." },
       },
@@ -1834,7 +1834,7 @@ P:Pool {
       },
     },
     race_precise2 = {
-      lines = { { id = "race_precise2_l", text = "Of course you have. Show it to me in a month, and I'd wager the pages that matter most are the ones where you forgot to write anything down, because you were too busy keeping somebody alive." } },
+      lines = { { id = "race_precise2_l", text = "I'm sure you have. Show it to me in a month, and I'd wager the pages that matter most are the ones where you forgot to write anything down, because you were too busy keeping somebody alive." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     race_promise = {
@@ -2587,7 +2587,7 @@ P:Pool {
       },
     },
     imp_trust = {
-      lines = { { id = "it_default", text = "Of course it does, because it's testing what you'll let it get away with, and so far the answer is a burned blanket and a sulk. Punish it once and mean it, and let it see you mean it, because every demon you ever bind will have heard how you handle the small ones." } },
+      lines = { { id = "it_default", text = "Naturally it does, because it's testing what you'll let it get away with, and so far the answer is a burned blanket and a sulk. Punish it once and mean it, and let it see you mean it, because every demon you ever bind will have heard how you handle the small ones." } },
       choices = {
         { text = "I'll remember that.", next = "BACK", reply = "See that you do, and so will the imp.", fx = { trait = { stern = 1 } } },
         { text = "Honestly, I've grown fond of the little wretch.", next = "BACK", reply = "Most of us do, which is exactly how it gets away with the blankets. Be fond of it, then, but never where it can see.", fx = { trait = { kind = 1 } } },
@@ -2766,11 +2766,11 @@ P:Pool {
     -- The demon at the player's side.
     pet = {
       lines = {
-        { id = "pet_default", text = "Of course it has; they always do. Listen well, {pet}, because your master's lessons are your lessons too, and the first one is that you serve until you're told otherwise." },
-        { id = "pe_imp", when = { pet = { family = "Imp" } }, text = "Of course it has, because imps eavesdrop the way other creatures breathe. Listen, {pet}: the books on that shelf are warded, and the last imp who touched one is still a smudge on the ceiling." },
+        { id = "pet_default", text = "It would; they always do. Listen well, {pet}, because your master's lessons are your lessons too, and the first one is that you serve until you're told otherwise." },
+        { id = "pe_imp", when = { pet = { family = "Imp" } }, text = "It has, because imps eavesdrop the way other creatures breathe. Listen, {pet}: the books on that shelf are warded, and the last imp who touched one is still a smudge on the ceiling." },
         { id = "pe_void", when = { pet = { family = "Voidwalker" } }, text = "Of course it has, though it hasn't the faintest idea what we're saying. Stand there and be still, {pet}, as you do so well, and keep your master between you and my candles." },
-        { id = "pe_succ", when = { pet = { family = "Succubus" } }, text = "Of course she has, and she's enjoying it far too much. Hear me, {pet}: your master is my student, and if you ever try your tricks on my students, I will know." },
-        { id = "pe_fel", when = { pet = { family = "Felhunter" } }, text = "Of course it has, and it's been sniffing at me the whole while to see what I'm made of. Down, {pet}; I'm not your supper, and neither is the one who holds your leash." },
+        { id = "pe_succ", when = { pet = { family = "Succubus" } }, text = "Oh, she has, and she's enjoying it far too much. Hear me, {pet}: your master is my student, and if you ever try your tricks on my students, I will know." },
+        { id = "pe_fel", when = { pet = { family = "Felhunter" } }, text = "Certainly it has, and it's been sniffing at me the whole while to see what I'm made of. Down, {pet}; I'm not your supper, and neither is the one who holds your leash." },
       },
       choices = { { text = "It heard you, I think.", next = "BACK", reply = "Good. Now, what did you really come to ask?" } },
     },
@@ -3035,7 +3035,7 @@ P:Pool {
       lines = { { id = "s_default", text = "For need, mostly, and I'll admit the 'mostly' is doing some work. There's a pleasure in the chase that has nothing to do with supper, and the day you stop feeling it you should hang up the bow, but the day it's all you feel, hang it up sooner." } },
       choices = {
         { text = "I take only what I need from the wild.", next = "BACK", reply = "Then the wild will treat you kindly, and you'll still be hunting long after the ones who chase for sport have gone soft or gone under.", fx = { align = { order = 1, honor = 1 }, trait = { kind = 1 } } },
-        { text = "The chase is the point. The kill just proves it.", next = "BACK", reply = "I know the feeling, and I won't pretend I don't, but mind it doesn't grow until you're hunting things you'll never eat for the sake of a trophy.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "The chase is the point. The kill just proves it.", next = "BACK", reply = "Every hunter knows that feeling, and I won't pretend I don't, but mind it doesn't grow until you're hunting things you'll never eat for the sake of a trophy.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
       },
     },
     lose = {
@@ -3744,7 +3744,7 @@ P:Pool {
     { id = "g_grove", text = "Walk softly. Now, what will you learn?" },
     { id = "g_vet", when = { class = "DRUID", minLevel = 40 }, text = "Back in your own shape, I see. Sit, and tell me what the wild has been saying." },
     { id = "g_away", when = { away = 7 }, text = "So the wild has marked you, in only {away}. Sit, and let me see how." },
-    { id = "g_since", when = { levelsSince = 6 }, text = "You have grown much since our last lesson, as a sapling grows between seasons. Let us see what more you can learn." },
+    { id = "g_since", when = { levelsSince = 6 }, text = "Much has grown in you since our last lesson, as a sapling grows between seasons. Let us see what more you can learn." },
     { id = "g_d_ten", when = { class = "DRUID", minLevel = 10, maxLevel = 11 }, text = "Ten summers on the road, by the look of you, and the Great Bear Spirit is waiting in Moonglade. Have you heard the Circle's call yet, or shall I repeat it?" },
     { id = "g_d_sixteen", when = { class = "DRUID", minLevel = 16, maxLevel = 17 }, text = "I suspect you would like to breathe underwater. Come in, and ask me about the trials of the lake and the sea." },
     { id = "g_d_twenty", when = { class = "DRUID", minLevel = 20, maxLevel = 21 }, text = "There is a cat in your walk now, or there should be. If the Great Cat Spirit has not seen you yet, Moonglade is only a word away." },
@@ -4152,13 +4152,13 @@ P:Pool {
   -- Faction-neutral: rogues of every people, Skyborne included.
   id = "trainer_rogue", role = "trainer", subtitle = "rogue trainer", tier = "service",
   greetings = {
-    { id = "g_whisper", text = "Keep your voice down. What do you want to learn?" },
-    { id = "g_tr_rog1", when = { npcRace = "Troll" }, text = "Keep your voice down, mon. What you want to learn?" },
+    { id = "g_whisper", text = "Quietly, now. What do you want to learn?" },
+    { id = "g_tr_rog1", when = { npcRace = "Troll" }, text = "Hush now, mon. What you want to learn?" },
     { id = "g_tr_rog2", when = { npcRace = "Troll" }, text = "Ah, you walk quiet. Good, dat be the first lesson done already." },
     { id = "g_vet", when = { class = "ROGUE", minLevel = 40 }, text = "You came in by the door this time. Getting sentimental?" },
     { id = "g_away", when = { away = 7 }, text = "Nobody's come asking after you in {away}, which is either good work or good luck." },
     { id = "g_since", when = { levelsSince = 6 }, text = "You've come a long way since I last taught you, and you walked in quieter than you used to. Good." },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear you sold someone in town a story and they bought it whole. Nicely done, but don't try it on me." },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "A little bird says you sold someone in town a story and they bought it whole. Nicely done, but don't try it on me." },
   },
   notice = {
     { id = "n_sp_rog1", cat = "spec", when = { class = "ROGUE", spec = { tree = "Assassination", min = 31 } },
@@ -4723,7 +4723,7 @@ P:Pool {
       big = true,
       lines = {
         { id = "wr_default", text = "Rage comes from hitting and from being hit, and it drains away the moment you stop fighting. Young warriors wait for it to build; good ones walk into the fight already angry." },
-        { id = "wr_young", when = { maxLevel = 9 }, text = "Of course it does; you start every fight with none, and you spend it the moment you've got any. Charge in, so the run itself puts a little fire in you, and hold back your Heroic Strike until the beast has hit you twice." },
+        { id = "wr_young", when = { maxLevel = 9 }, text = "That's rage for you; you start every fight with none, and you spend it the moment you've got any. Charge in, so the run itself puts a little fire in you, and hold back your Heroic Strike until the beast has hit you twice." },
       },
       choices = {
         { text = "How do I walk in already angry?", next = "w_rage2" },
@@ -5020,7 +5020,7 @@ P:Pool {
     { id = "g_night", when = { timeOfDay = "night" }, text = "Late to be wandering, friend. Keep to the road." },
     { id = "g_away", when = { away = 7 }, text = "Back after {away}, are you? The watch hasn't changed, and neither has the road." },
     { id = "g_word_threat", when = { word = "intimidated" }, text = "Word at the barracks is you leaned on someone in town. Keep it outside the walls, or the watch will have something to say." },
-    { id = "g_word_help", when = { word = "helped" }, text = "I hear you did the town a good turn. The watch is grateful, though we'll not say so in front of the sergeant." },
+    { id = "g_word_help", when = { word = "helped" }, text = "Word reached the barracks that you did the town a good turn. The watch is grateful, though we'll not say so in front of the sergeant." },
   },
   notice = {
     { id = "n_naked", cat = "kit", when = { nearlyNaked = true },
@@ -5075,7 +5075,7 @@ P:Pool {
     { id = "l_paladin", when = { class = "PALADIN" }, text = "Light be with you, paladin. Folk out here sleep easier knowing the Silver Hand still walks the roads." },
     { id = "l_mage", when = { class = "MAGE" }, text = "If you're going to throw fire about, throw it away from the crops. The last mage through here cost a farmer his barley." },
     { id = "l_hunter", when = { class = "HUNTER" }, text = "The wolves have been bad along this road all season. If you're hunting anyway, take a few for us." },
-    { id = "l_warlock", when = { class = "WARLOCK" }, text = "I know what you are, and so long as you keep it leashed, I don't have to do anything about it." },
+    { id = "l_warlock", when = { class = "WARLOCK" }, text = "I can tell what you are, and so long as you keep it leashed, I don't have to do anything about it." },
   },
   -- 0.71.0: a conversation tree shared by every Alliance guard, in towns and capitals alike
   -- (capital pools have no tree of their own, so their lines compete in this hub).
@@ -5495,7 +5495,7 @@ P:Pool {
       },
     },
     w_king_prestor = {
-      lines = { { id = "wkp_default", text = "Keep your voice down when you say that, friend. She has the court eating from her hand, and the ones who don't care for her have a way of being posted somewhere cold, though you never heard that from me." } },
+      lines = { { id = "wkp_default", text = "Not so loud when you say that, friend. She has the court eating from her hand, and the ones who don't care for her have a way of being posted somewhere cold, though you never heard that from me." } },
       choices = {
         { text = "Has that happened to anyone you know?", next = "BACK", fx = { trait = { curious = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -5560,8 +5560,8 @@ P:Pool {
         { id = "po_capital", when = { capital = true }, text = "In the city you can't buy a loaf without hearing somebody's view on the court, the orcs, or who ought to pay for the last war. Pick one, and I'll tell you what the barracks thinks." },
         { id = "po_g_loyal", when = { gossip = { topic = "regency", stance = "trust_the_regency" } }, text = "Word reached the barracks that you'll hear no ill spoken of the Highlord's regency. The sergeants liked that, though a few of the younger lads called you a courtier when you weren't there." },
         { id = "po_g_king", when = { gossip = { topic = "regency", stance = "find_the_king" } }, text = "Somebody in town says you told them the court ought to be out looking for King Varian. Plenty of soldiers think the same, but they don't say it near an officer, and neither should you." },
-        { id = "po_g_nobles", when = { gossip = { topic = "regency", stance = "curb_the_nobles" } }, text = "I hear you've been saying the nobles have their hands all over the young king's throne. You're not wrong, by the barracks' reckoning, but folk have lost their posts for saying less." },
-        { id = "po_g_peace", when = { gossip = { topic = "peace", stance = "for" } }, text = "I hear you've been telling folk that Lady Proudmoore's peace with the orcs is worth keeping. The young bloods in my company would argue it with you, but the ones who've buried friends might not." },
+        { id = "po_g_nobles", when = { gossip = { topic = "regency", stance = "curb_the_nobles" } }, text = "Folk tell me you've been saying the nobles have their hands all over the young king's throne. You're not wrong, by the barracks' reckoning, but folk have lost their posts for saying less." },
+        { id = "po_g_peace", when = { gossip = { topic = "peace", stance = "for" } }, text = "So you've been telling folk that Lady Proudmoore's peace with the orcs is worth keeping. The young bloods in my company would argue it with you, but the ones who've buried friends might not." },
         { id = "po_g_nopeace", when = { gossip = { topic = "peace", stance = "against" } }, text = "Word is you called the peace with the orcs a fool's bargain, and in front of witnesses. There's a few in the barracks who'd stand you a drink for it." },
         { id = "po_g_burden", when = { gossip = { topic = "refugees", stance = "send_them_to_the_farms" } }, text = "Somebody said you think the Lordaeron folk are more trouble than they're worth. Mind who hears that, because plenty in the watch have a cousin who came south with nothing." },
         { id = "po_contra", when = { contradiction = "regency" }, text = "Funny thing: I've heard from folk in this town that you trust the regency, and from others that you don't. A soldier learns to notice when someone tells each crowd what it wants to hear." },
@@ -5730,7 +5730,7 @@ P:Pool {
     { id = "g_tr_grd3", when = { npcRace = "Troll" }, text = "I be watchin' this road for the Horde. Speak, ya, and make it quick." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "It's the night watch, so don't make it interesting." },
     { id = "g_away", when = { away = 7 }, text = "The watch stood without you for {away}, but it's good to see you back." },
-    { id = "g_word_angry", when = { word = "angered" }, text = "I hear you made someone in town very angry. Grudges turn into fights, and fights are my business, so watch yourself." },
+    { id = "g_word_angry", when = { word = "angered" }, text = "Somebody in town is raging about you. Grudges turn into fights, and fights are my business, so watch yourself." },
     { id = "g_word_help", when = { word = "helped" }, text = "Word is you did this place a good turn. Lok'tar; the guard remembers." },
   },
   notice = {
@@ -6303,9 +6303,9 @@ P:Pool {
         { id = "po_default", text = "Politics is for chieftains and shamans, they tell us. But a grunt on a long watch thinks, and a grunt with a friend on the next post talks, so ask and I'll tell you what the barracks says." },
         { id = "po_capital", when = { capital = true }, text = "In the city every fire has its own argument: the Warchief, the humans, the dead ones from the north. Pick one, and I'll tell you what the grunts say." },
         { id = "po_g_peace", when = { gossip = { topic = "peace", stance = "for" } }, text = "Word reached my post that you spoke well of the Warchief's peace with the humans. Some here call that wisdom and some call it weakness, and both will be watching to see which you are." },
-        { id = "po_g_nopeace", when = { gossip = { topic = "peace", stance = "against" } }, text = "I hear you called the peace with Theramore a mistake. Say it louder in the Valley of Strength and you'll find friends quickly, and enemies nearly as quickly." },
+        { id = "po_g_nopeace", when = { gossip = { topic = "peace", stance = "against" } }, text = "The peace with Theramore is a mistake, you say? Say it louder in the Valley of Strength and you'll find friends quickly, and enemies nearly as quickly." },
         { id = "po_g_watch", when = { gossip = { topic = "forsaken_in_horde", stance = "watch_them" } }, text = "Somebody says you told them the Forsaken need watching. You're not the first to say it, but don't say it where one of them can hear; they listen very well, for corpses." },
-        { id = "po_g_kin", when = { gossip = { topic = "forsaken_in_horde", stance = "they_are_kin" } }, text = "I hear you stood up for the Forsaken around a fire not long ago. That's a generous heart, and the Horde has room for one or two of those." },
+        { id = "po_g_kin", when = { gossip = { topic = "forsaken_in_horde", stance = "they_are_kin" } }, text = "Someone told me you stood up for the Forsaken around a fire not long ago. That's a generous heart, and the Horde has room for one or two of those." },
         { id = "po_g_warsong", when = { gossip = { topic = "warsong", stance = "support" } }, text = "Word is you back the Warsong in Ashenvale. The young grunts cheer that, and the old ones remember what the last war in a forest cost us." },
         { id = "po_g_soft", when = { gossip = { topic = "old_ways", stance = "the_horde_has_gone_soft" } }, text = "Somebody heard you say the Horde's gone soft. Careful, friend; the last orcs who wanted us hard again went looking for demons to help them." },
         { id = "po_contra", when = { contradiction = "peace" }, text = "I've heard that you praised the Warchief's peace at one fire and cursed it at another, both in this town. Pick one, friend. The Horde forgives a hard opinion sooner than a soft tongue." },
@@ -6467,7 +6467,7 @@ P:Pool {
 P:Pool {
   id = "guard_stormwind", role = "guard", community = "stormwind",
   barks = {
-    { id = "b_bridge", text = "Mind the canals; we fish someone out every week." },
+    { id = "b_bridge", text = "Stay back from the canal edge; we fish someone out every week." },
   },
   greetings = {
     { id = "g_city", text = "Welcome to Stormwind. Keep your blade sheathed inside the walls." },
@@ -6604,7 +6604,7 @@ P:Pool {
       { id = "t_kn_warm", when = { disposition = { min = 65 } }, text = "Ye've been good to the mountain, so pull up a stool, an' I'll tell ye the lot." },
       { id = "t_kn_cold", when = { disposition = { max = 34 } }, text = "I'll tell ye what I must, an' then ye can be on yer way." },
     },
-    _none = { { id = "t_none", text = "Never heard of it. Ask at the Explorers' Hall, they know everything and tell ye twice." } },
+    _none = { { id = "t_none", text = "Can't say I've heard o' that one. Ask at the Explorers' Hall, they know everything and tell ye twice." } },
   },
 }
 
@@ -6622,7 +6622,7 @@ local function sentinelTree()
         { id = "h_capital", when = { capital = true }, text = "You stand in Darnassus, beneath the boughs of Teldrassil, and the Sentinels keep her roots and her branches alike. Ask what you must, and walk softly afterwards." },
         { id = "h_teldrassil", when = { zone = "Teldrassil" }, text = "Elune's light on you. The roads of Teldrassil are young, and so is the watch along them, but we are not careless. What brings you to me?" },
         { id = "h_darkshore", when = { zone = "Darkshore" }, text = "The sea is loud tonight, as it has been every night since the Sundering. Speak up, traveller, and tell me what you need." },
-        { id = "h_ashenvale", when = { zone = "Ashenvale" }, text = "Keep your voice low. There are Warsong scouts in these woods, and they listen as well as we do. What is it?" },
+        { id = "h_ashenvale", when = { zone = "Ashenvale" }, text = "Softly, now. There are Warsong scouts in these woods, and they listen as well as we do. What is it?" },
         { id = "h_feralas", when = { zone = "Feralas" }, text = "You came a long way for a stronghold on a rock in the sea. Shandris Feathermoon, who commands here, will be glad of another blade, and so will I. Speak." },
         { id = "h_azshara", when = { zone = "Azshara" }, text = "This land still wears the name of the queen who drowned it, and none of us are glad to stand here. Still, we stand. What do you need?" },
         { id = "h_stonetalon", when = { zone = "Stonetalon Mountains" }, text = "Listen, and you can hear the goblins' saws from here. The mountain is bleeding, traveller, so be quick with your question." },
@@ -7000,7 +7000,7 @@ end
 P:Pool {
   id = "guard_orgrimmar", role = "guard", community = "orgrimmar",
   greetings = {
-    { id = "g_xbdef", when = { origin = "orc_blade_defector" }, text = "I know that face, and the Burning Blade mark you used to wear with it. The Warchief says you walked away from them, so walk on, but I'll be watching where you go." },
+    { id = "g_xbdef", when = { origin = "orc_blade_defector" }, text = "That face I remember, and the Burning Blade mark you used to wear with it. The Warchief says you walked away from them, so walk on, but I'll be watching where you go." },
     { id = "g_strength", text = "Lok'tar. You're in Orgrimmar now, so act like it." },
     { id = "g_mage", when = { race = "Orc", class = "MAGE" }, text = "An orc with a staff and no axe? Don't set the Drag on fire." },
     { id = "g_away", when = { away = 7 }, text = "Lok'tar! Orgrimmar still stands after {away} without you, as it will while there's blood in the Horde. Walk in proud, like you never left." },
@@ -7079,7 +7079,7 @@ P:Pool {
   greetings = {
     { id = "g_winds", text = "Walk with the Earth Mother. The lifts will take you down when you're done." },
     { id = "g_xghost", when = { origin = "tauren_ghost_walker_scout" }, text = "You scouted out of Ghost Walker Post, the braves say. Desolace makes hard hunters, so the bluffs must seem very quiet to you after the centaur." },
-    { id = "g_away", when = { away = 7 }, text = "You have been away {away}, and the grass below has grown and been grazed again. The bluffs are as they were, and the Earth Mother kept your place." },
+    { id = "g_away", when = { away = 7 }, text = "In the {away} you were gone, the grass below has grown and been grazed again. The bluffs are as they were, and the Earth Mother kept your place." },
     { id = "g_word_angry", when = { word = "angered" }, text = "The braves say you angered someone on the bluffs. Settle it peaceably, traveler, because we settle things no other way here." },
   },
   notice = {

@@ -389,7 +389,7 @@ P:NPC {
     },
     w7_speech = {
       lines = {
-        { id = "w7_speech_l1", text = "That the Blues are clever, and cleverness is a fine thing until someone hits it very hard. Then I tell Jarad not to hit anyone very hard, and Tark not to think too much, and Lana to keep them both honest." },
+        { id = "w7_speech_l1", text = "I tell them the Blues are clever, and cleverness is a fine thing until someone hits it very hard. Then I tell Jarad not to hit anyone very hard, and Tark not to think too much, and Lana to keep them both honest." },
       },
       choices = {
         { text = "Does it work?", next = "w7_speech2" },
@@ -562,7 +562,7 @@ P:NPC {
       },
     },
     slate = {
-      lines = { { id = "s_default", text = "That the Blues lead by four bouts this season, or by five if you count the day Guard Lana went down in the mud. Andrews says the mud doesn't count, and I say the marsh won't ask whether the ground was fair." } },
+      lines = { { id = "s_default", text = "It says the Blues lead by four bouts this season, or by five if you count the day Guard Lana went down in the mud. Andrews says the mud doesn't count, and I say the marsh won't ask whether the ground was fair." } },
       choices = {
         { text = "You and Andrews go back a long way.", next = "andrews" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -1114,7 +1114,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Guard Edward, Blue Team. Good to see you, friend. Stand where you like today." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Guard Edward. Mind the chalk line, and mind yourself." },
     { id = "g_default", text = "Guard Edward, Blue Team. Good day to you, {class}, and mind you stand outside the chalk line." },
-    { id = "g_back", when = { metBefore = true }, text = "Good to see you again. I'm still standing, as you can see." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello again. I'm still standing, as you can see." },
   },
   notice = {
     { id = "n_shield", cat = "soldier", when = { class = { "WARRIOR", "PALADIN" } },
@@ -1185,7 +1185,7 @@ P:NPC {
         { id = "yguardedward2", text = "Most nights. Some nights I wonder if he'd have wanted me to go home to Kul Tiras instead, where he came from. My aunt writes that there's a place for me on her boat." },
       },
       choices = {
-        { text = "Stay. Your father gave his life to this place.", next = "BACK", reply = "I keep telling myself the same. It's good to hear someone else say it.", fx = { align = { honor = 1 } } },
+        { text = "Stay. Your father gave his life to this place.", next = "BACK", reply = "I've been telling myself the same. It's good to hear someone else say it.", fx = { align = { honor = 1 } } },
         { text = "Go. Your father's people are your people too.", next = "BACK", reply = "Maybe one day. Not while Captain Thomas still needs a middle.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1442,7 +1442,7 @@ P:NPC {
       },
     },
     x7_read2 = {
-      lines = { { id = "x7_read2_l", text = "That the Horde won more battles than it should have because the Alliance couldn't agree on anything. I keep thinking about that whenever the old Kul Tirans in the barracks argue with the Lady's people about the peace." } },
+      lines = { { id = "x7_read2_l", text = "The best is that the Horde won more battles than it should have because the Alliance couldn't agree on anything. I keep thinking about that whenever the old Kul Tirans in the barracks argue with the Lady's people about the peace." } },
       choices = {
         { text = "An army divided is half beaten.", next = "BACK", reply = "Exactly. I'd sooner have one plan I dislike than three I love." },
         { text = "Let me ask something else.", next = "BACK" },
@@ -1466,7 +1466,7 @@ P:NPC {
     yleave = {
       lines = {
         { id = "ybguardnarrisha1", text = "Sometimes, when the fog sits on the walls for a week. Then I think of my brother, and how he died for an argument about orcs, and I decide the best thing I can do is keep this place standing." },
-        { id = "ybguardnarrisha2", when = { race = "Human" }, text = "You came from the east, I'd guess. Do the old kingdoms still talk about us, or have they forgotten?" },
+        { id = "ybguardnarrisha2", when = { race = "Human" }, text = "From the east, I'd guess, by the look of you. Do the old kingdoms still talk about us, or have they forgotten?" },
       },
       choices = {
         { text = "A sharp plan wins before the fight starts.", next = "BACK", reply = "It does. I plan for the Blues.", fx = { align = { order = 1 } } },
@@ -1582,7 +1582,7 @@ P:NPC {
   topics = {
     lana = { { id = "yguardnarrisha4", text = "My oldest friend and my favourite rival. Don't tell her the first part." } },
     thomas = { { id = "yguardnarrisha5", text = "Captain Thomas thinks in lists. I think in bouts, and we get along." } },
-    jaina = { { id = "tp_ktjaina", text = "I keep my oath to the Lady, but my brother sailed with the Admiral and never came home." } },
+    jaina = { { id = "tp_ktjaina", text = "My oath is to the Lady, but my brother sailed with the Admiral and never came home." } },
     background = { { id = "tp_bg", text = "I came across as a girl with the fleet. I enlisted the day I was old enough, and Lana enlisted the day after to spite me." } },
     _none = { { id = "tp_none", text = "I don't know, and I don't guess. Ask at the citadel." } },
   },
@@ -2034,7 +2034,7 @@ P:NPC {
         { id = "h_default", text = "Captain Wymor, Sentry Point. Everything that comes to Theramore by land comes past this tower, and my orders are to know about it before the town does. Most days that's traders and raptors, and I can tell them apart at a mile." },
       },
       again = {
-        { id = "h_again", text = "Keep your voice down; it carries over the water." },
+        { id = "h_again", text = "Quietly, please; it carries over the water." },
         { id = "h_again2", text = "I've one eye on the road and one on you, and the road's more likely to surprise me." },
       },
       choices = {

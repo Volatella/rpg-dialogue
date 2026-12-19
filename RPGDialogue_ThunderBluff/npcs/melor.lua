@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You walk the rise quietly now, {class}, as a hunter should. I'm glad to see you back, and gladder that you've learned." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Walk quietly, and remember why you hunt; I've not yet seen that you understand it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you come. Walk quietly, and remember why you hunt; I've not yet seen that you understand it." },
     { id = "g_rise", text = "Walk quietly on this rise, {class}. Hunters can hear a careless hoof from the far end of it." },
     { id = "g_steelsnap", when = { questActive = TODO_QUEST("Steelsnap") }, text = "Steelsnap roams Thousand Needles, south of the Barrens. Find him, and remember why you're hunting him." },
     { id = "g_done", when = { questDone = TODO_QUEST("Steelsnap") }, text = "The Needles are cleaner without Steelsnap. That was your lesson, and you learned it well." },
@@ -106,7 +106,7 @@ P:NPC {
       lines = {
         { id = "mh_default", text = "The great hunts of our people do not stay on the plains, young one. I send hunters wherever a beast has stepped outside the Earth Mother's blessing, and every one of those hunts teaches something the Barrens could not." },
         { id = "mh_low", when = { maxLevel = 24 }, text = "You are young for the great hunts, and I would rather send you to Sergra and to Jorn a while longer. Still, ask, and know what waits for you when you are ready." },
-        { id = "mh_high", when = { minLevel = 45 }, text = "You have walked many of my hunts already, I think, for I see the cold of Alterac and the mud of Dustwallow on you. Ask, and tell me how the land fared after." },
+        { id = "mh_high", when = { minLevel = 45 }, text = "The cold of Alterac and the mud of Dustwallow are on you, so you have walked many of my hunts already. Ask, and tell me how the land fared after." },
       },
       again = {
         { id = "mh_again", text = "Which hunt would you hear of next? The hide is long." },

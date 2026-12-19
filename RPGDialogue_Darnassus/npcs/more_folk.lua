@@ -317,7 +317,7 @@ P:NPC {
 
     rumours = {
       lines = {
-        { id = "ru_default", text = "That the naga and the Twilight's Hammer share the old temple now, which troubles me more than either alone. That the Horde cut deeper into Ashenvale every season. And that the furbolgs of the forest are sickening, tribe by tribe, though no one will tell me why." },
+        { id = "ru_default", text = "The naga and the Twilight's Hammer share the old temple now, which troubles me more than either alone. The Horde cuts deeper into Ashenvale every season. And the furbolgs of the forest are sickening, tribe by tribe, though no one will tell me why." },
       },
       choices = {
         { text = "The furbolgs are being corrupted. I've seen it.", next = "furbolgs" },
@@ -348,7 +348,7 @@ P:NPC {
     },
 
     found = {
-      lines = { { id = "fo_default", text = "That the Hammer and the naga are working together in earnest, and that their leaders are deeper in the temple than he could reach. The Dawn will hear of it, and I hope you'll be one of those who go back for them." } },
+      lines = { { id = "fo_default", text = "He learned that the Hammer and the naga are working together in earnest, and that their leaders are deeper in the temple than he could reach. The Dawn will hear of it, and I hope you'll be one of those who go back for them." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     w_letters = {
@@ -398,7 +398,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! I've three orders waiting and a fresh bolt of moonglow, so come in and lend me those clever hands." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in my light, are you? If you've come to buy, buy, and if you've come to stand in it, I'd ask you to move." },
-    { id = "g_hello", text = "Mind the hides, they're drying. Are you here to buy, to help or to stand in my light?" },
+    { id = "g_hello", text = "Don't brush the hides, they're drying. Are you here to buy, to help or to stand in my light?" },
     { id = "g_back", when = { metBefore = true }, text = "Good, more hands! I've three more orders since you left, so I hope you've brought them." },
     { id = "g_lw", when = { profession = "Leatherworking" }, text = "A leatherworker, by the calluses. Come here and let me see your stitching." },
     { id = "g_done", when = { questDone = TODO_QUEST("Moonglow Vest") }, text = "There's my vest-maker. Have you sewn one yet, or is the pattern still folded in your pack?" },
@@ -450,7 +450,7 @@ P:NPC {
       again = {
         { id = "h_again3", text = "Hand me that awl while you think. No, the other one." },
         { id = "h_again", text = "Talk while I cut, if you don't mind; the roots won't wait for the pot." },
-        { id = "h_again2", text = "I am listening, mostly, and the rest of me is minding the pots." },
+        { id = "h_again2", text = "My ears are yours, mostly, and the rest of me is minding the pots." },
       },
       choices = {
         { text = "What's the Moonglow Vest?", next = "vest" },
@@ -737,7 +737,7 @@ P:NPC {
       choices = { { text = "That's a generous way to see them. Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
     },
     xmoonglade = {
-      lines = { { id = "xm_default", text = "You have stood at Nighthaven, then, and felt how the land itself breathes there. Dendrite Starblaze and Loganaar will have told you what I would: that the Glade belongs to no one people, and a druid of the Circle greets a tauren there as kin. Remember it when you return to a city that forgets." } },
+      lines = { { id = "xm_default", text = "So you stood in Nighthaven, then, and felt how the land itself breathes there. Dendrite Starblaze and Loganaar will have told you what I would: that the Glade belongs to no one people, and a druid of the Circle greets a tauren there as kin. Remember it when you return to a city that forgets." } },
       choices = { { text = "I will remember, shan'do. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     xtauren = {
@@ -1514,7 +1514,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ishnu-alah, friend. Sit at the bench; I'll teach you something rare." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. You have come to the bench. Learn, or leave." },
     { id = "g_hello", text = "Ishnu-alah. You have come to the enchanter's bench. Some in this city would say you had come to the wrong place." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. I hope you have thought on what we spoke of, as well as practised it." },
+    { id = "g_back", when = { metBefore = true }, text = "Elune brings you back. I hope you have thought on what we spoke of, as well as practised it." },
     { id = "g_ench", when = { profession = "Enchanting" }, text = "You carry a runed rod. Then you have begun, and I may speak to you as a student and not as a stranger." },
   },
 
@@ -1733,7 +1733,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Me'lynn, and I teach the tailor's craft to Darnassus. Cloth is the first thing a child is wrapped in and the last thing any of us wears, and I think that entitles it to be done well. I will teach anyone who agrees." },
-        { id = "h_tailor", when = { profession = "Tailoring" }, text = "You have made a start. I can take you further, when you have the cloth. Elynna sells thread and dye just there, and she will tell you honestly which bolt is the better." },
+        { id = "h_tailor", when = { profession = "Tailoring" }, text = "A start, then. I can take you further, when you have the cloth. Elynna sells thread and dye just there, and she will tell you honestly which bolt is the better." },
       },
       again = {
         { id = "h_again", text = "Thread that needle for me while you think, would you?" },
@@ -1946,7 +1946,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Eladriel, and I teach skinning. When a beast is taken, for food or in defence, its hide is a gift, and to leave it on the ground is an insult to the beast and to the forest. I teach the cut, and I teach the thanks, in that order of difficulty." },
-        { id = "h_skin", when = { profession = "Skinning" }, text = "You have the beginnings. I can show you the harder hides when you are ready for them. Telonis will take what you bring, if your cuts are straight." },
+        { id = "h_skin", when = { profession = "Skinning" }, text = "The beginnings are there. I can show you the harder hides when you are ready for them. Telonis will take what you bring, if your cuts are straight." },
       },
       again = {
         { id = "h_again", text = "I'll be plain with you, as always." },
@@ -2326,7 +2326,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Anishar. I teach those of our people whose service to Darnassus is done without banners. The Sentinels guard the walls, and the druids the wild. We see to what comes between the walls and the wild, quietly, and then we do not speak of it." },
-        { id = "h_rogue", when = { class = "ROGUE" }, text = "You have chosen the quiet path, and you have come to learn more of it. Good. Tell me what you can do, and then I shall tell you what you cannot yet." },
+        { id = "h_rogue", when = { class = "ROGUE" }, text = "The quiet path chose you, it seems, and you have come to learn more of it. Good. Tell me what you can do, and then I shall tell you what you cannot yet." },
       },
       again = {
         { id = "h_again", text = "Quietly, if you please." },
@@ -2438,7 +2438,7 @@ P:NPC {
     w_pick2 = {
       lines = {
         { id = "w_pick2_default", text = "Then they have learned obedience, which is useful, and I can teach them when to forget it, which is rarer. The best of mine have stood a season on the wall at Astranaar before they ever held a lockpick." },
-        { id = "w_pick2_w1", when = { class = "ROGUE" }, text = "You came to this trade already, so tell me honestly: who taught you to be bored? I find it is the one lesson nobody remembers learning." },
+        { id = "w_pick2_w1", when = { class = "ROGUE" }, text = "This trade is not new to you, so tell me honestly: who taught you to be bored? I find it is the one lesson nobody remembers learning." },
       },
       choices = {
         { text = "Patience is the sharpest blade.", next = "BACK" },
@@ -2472,7 +2472,7 @@ P:NPC {
 
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Good day, friend! You may touch the lower shelf. I trust you." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the lower shelf. It is arranged." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Leave the lower shelf be. It is arranged." },
     { id = "g_hello", text = "Good day! Vials, herbs and the odd pestle. Mind the lower shelf; it is arranged." },
     { id = "g_back", when = { metBefore = true }, text = "Empty vials, I expect. They never seem to come home, do they?" },
     { id = "g_alch", when = { profession = "Alchemy" }, text = "An alchemist! Tell me what you are brewing, and I shall tell you which vial will not crack." },
@@ -2493,7 +2493,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Take your time. I am only counting corks." },
-        { id = "h_again2", text = "I know where every answer is shelved, so try me." },
+        { id = "h_again2", text = "Every answer is shelved somewhere, and I know where, so try me." },
         { id = "h_again3", text = "Something more? Let me put this down." },
       },
       choices = {
@@ -2648,7 +2648,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Good day, friend. Tell me what you'll make; I'll find the best for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Tell me what you mean to make. Briefly." },
     { id = "g_hello", text = "Good day. Rods, vials and thread of silver. Tell me what you mean to make, and I shall tell you what you need." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned. I recall what you bought. Did it serve?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back again. I recall what you bought. Did it serve?" },
     { id = "g_ench", when = { profession = "Enchanting" }, text = "An enchanter. Then you will know to hold the rod by the grip, which my last customer did not." },
   },
 
@@ -3477,7 +3477,7 @@ P:NPC {
     },
     w_borrow2 = {
       lines = {
-        { id = "w_borrow2_default", text = "Of course I do, and in a very tidy hand. It is the only way to sleep, when your awls are scattered across a terrace. I added a column last month for the condition of each thing on its return." },
+        { id = "w_borrow2_default", text = "Every loan, and in a very tidy hand. It is the only way to sleep, when your awls are scattered across a terrace. I added a column last month for the condition of each thing on its return." },
         { id = "w_borrow2_w1", when = { profession = "Leatherworking" }, text = "You work leather, so you will know that a borrowed awl never comes home with the same point. Guard yours." },
       },
       choices = {
@@ -3493,7 +3493,7 @@ P:NPC {
     warsong = { { id = "tp_warsong", text = "The Sentinels order more harness than they ever did, and so I sell more thread. I should prefer a quieter trade." } },
     cenarion_circle = { { id = "tp_cenarion_circle", text = "The druids ask that no hide be wasted, and I agree with them. Waste is only disorder by another name." } },
     advice = { { id = "tp_advice", text = "Salt a hide the same day it is taken. And put your awl back where you found it." } },
-    _none = { { id = "tp_none", text = "I am afraid that is outside my shelves. Telonis may know, for he has been here longer than I have." } },
+    _none = { { id = "tp_none", text = "That is outside my shelves, I fear. Telonis may know, for he has been here longer than I have." } },
   },
 }
 
@@ -3515,8 +3515,8 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ishnu-alah, friend. You've learned properly. Sit; I'll teach you more." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. Learn properly, or don't learn." },
     { id = "g_hello", text = "Ishnu-alah. I teach the working of leather to those who will take the time to learn it properly. Have you the time?" },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Show me what you have made since we last spoke, and do not hide the seams from me." },
-    { id = "g_lw", when = { profession = "Leatherworking" }, text = "You have begun the craft already. Let me see your hands, and then your work, in that order." },
+    { id = "g_back", when = { metBefore = true }, text = "Back at my bench, I see. Show me what you have made since we last spoke, and do not hide the seams from me." },
+    { id = "g_lw", when = { profession = "Leatherworking" }, text = "So the craft is begun already. Let me see your hands, and then your work, in that order." },
   },
 
   notice = {
@@ -3880,7 +3880,7 @@ P:NPC {
     { id = "g_hello", text = "Good day! You have come to learn tailoring? Sit here, take this needle, and tell me about yourself while you thread it." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, good, it is you. Come and look at what I have made since you left, and tell me truly what you think." },
     { id = "g_tailor", when = { profession = "Tailoring" }, text = "You sew! Then let me see what you are wearing. No, turn around, for I want the back seam." },
-    { id = "g_camp", when = { questActive = TODO_QUEST("Camping 101: Tailoring") }, text = "You have the look of someone who has been sleeping on bare roots. Did they send you to me to learn how to furnish a camp?" },
+    { id = "g_camp", when = { questActive = TODO_QUEST("Camping 101: Tailoring") }, text = "By the look of you, you've been sleeping on bare roots. Did they send you to me to learn how to furnish a camp?" },
   },
 
   notice = {
@@ -4250,7 +4250,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Elune-adore, friend. You have answered well before. Sit, and learn." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Elune-adore. I must ask you something first." },
     { id = "g_hello", text = "Elune-adore. You wish to learn enchanting? Then I must ask you something first, and I hope that you will not be offended by it." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned. I am glad. Did the last working hold, and did you feel well after it?" },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back; I am glad. Did the last working hold, and did you feel well after it?" },
     { id = "g_ench", when = { profession = "Enchanting" }, text = "You have the craft in your hands already, for I can feel the dust on you. Then you know what I am going to say about care." },
   },
 
@@ -4571,7 +4571,7 @@ P:NPC {
     background = { { id = "tp_background", text = "I sell general trade supplies on the Craftsmen's Terrace. I keep whatever falls between the other crafts." } },
     cenarion_circle = { { id = "tp_cenarion_circle", text = "A druid came to ask about my hammers. I told him a tool on a table harms no tree, and he went away thinking." } },
     explorers_league = { { id = "tp_explorers_league", text = "The dwarves of the League buy every pick I have and ask where the rock is. I point down, and they sigh." } },
-    warsong = { { id = "tp_warsong", text = "I keep a list of customers who went to Ashenvale and said they would return. Too many names are still on it." } },
+    warsong = { { id = "tp_warsong", text = "Behind my counter is a list of customers who went to Ashenvale and said they would return. Too many names are still on it." } },
     advice = { { id = "tp_advice", text = "Buy the spare before you need it. I have built a whole trade on people who did not." } },
     _none = { { id = "tp_none", text = "I stock a little of everything except that. Try the bank, where Garryeth hears most of what passes." } },
   },
@@ -4595,7 +4595,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Quietly, friend, but welcome. The mageroyal is fresh, just for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Quietly, please. Pouches, sickles, pots. Buy." },
     { id = "g_hello", text = "Quietly, please, and welcome. I have pouches, sickles and seedling pots. The mageroyal behind me is flowering, and it dislikes a loud voice." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! The peacebloom you admired has opened since, so come and see it." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you! The peacebloom you admired has opened since, so come and see it." },
     { id = "g_herb", when = { profession = "Herbalism" }, text = "An herbalist. Then you will forgive me if I ask how you cut, before I sell you anything to cut with." },
   },
 
@@ -4694,7 +4694,7 @@ P:NPC {
     },
     xdruid = {
       lines = {
-        { id = "xdruid_default", text = "That they are thirsty when the soil is wet, which ought not to be. I have told Firodren, and he looked at me for a long moment and asked me not to say it on the Enclave's side of the bridge. So I am saying it on this side, to you." },
+        { id = "xdruid_default", text = "They are thirsty when the soil is wet, which ought not to be. I have told Firodren, and he looked at me for a long moment and asked me not to say it on the Enclave's side of the bridge. So I am saying it on this side, to you." },
       },
       choices = {
         { text = "I'll carry it carefully. Thank you.", next = "BACK", fx = { trait = { discreet = 1 }, learn = { "teldrassil" } } },
@@ -4745,6 +4745,6 @@ P:NPC {
     cenarion_circle = { { id = "tp_cenarion_circle", text = "Firodren is of the Circle and listens to me. I am told the Arch Druid listens less." } },
     elune = { { id = "tp_elune", text = "I set the pots where the moonlight from the Temple reaches them. The peacebloom leans toward it, whatever Ulthir says." } },
     advice = { { id = "tp_advice", text = "Cut, never pull, and take one stem in three. A patch you spare will feed you for years." } },
-    _none = { { id = "tp_none", text = "I know only what grows in a pot. Ask Firodren in the Enclave, quietly, for he knows the rest." } },
+    _none = { { id = "tp_none", text = "My knowledge ends at the rim of a pot. Ask Firodren in the Enclave, quietly, for he knows the rest." } },
   },
 }

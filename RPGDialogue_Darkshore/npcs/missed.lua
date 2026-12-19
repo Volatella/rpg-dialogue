@@ -96,7 +96,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep the dock open. We need allies.", next = "BACK", reply = "Yes. Even the noisy ones. Especially the noisy ones, perhaps.", fx = { align = { order = 1 } } },
-        { text = "Close it. Kaldorei should guard their own.", next = "BACK", reply = "I hear you. I think you are wrong, but I have heard worse from wiser mouths.", fx = { align = { order = -1 } } },
+        { text = "Close it. Kaldorei should guard their own.", next = "BACK", reply = "I have listened. I think you are wrong, but I have heard worse from wiser mouths.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -165,7 +165,7 @@ P:NPC {
     murlocs = { { id = "tp_ymurlocs", text = "The murlocs build their huts nearer every year. They are noisy neighbours." } },
     background = { { id = "tp_bg", text = "I was born on this shore and have never wished to leave it for long. That is the whole of my story." } },
     furbolgs = { { id = "tp_fur", text = "The Blackwood were good neighbours when I was young. I do not know what changed them, and it grieves me." } },
-    _none = { { id = "tp_none", text = "I am afraid I know only the tides and the boats. Thundris Windweaver would be the one to ask." } },
+    _none = { { id = "tp_none", text = "I know only the tides and the boats, I'm afraid. Thundris Windweaver would be the one to ask." } },
   },
 }
 

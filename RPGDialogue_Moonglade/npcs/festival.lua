@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh. It's you. Well, the crates are for sale like they are to anyone, so pick what you like and mind your elbows." },
     { id = "g_default", text = "Welcome, welcome! Mind the crates, because some are rockets and some are cakes, and I can never remember which." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "Happy new year, and Elune's light on you! The sky's been quiet for a whole twelvemonth, so let's make up for it tonight." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! Either you liked the rockets, or you've come to complain about them, and I'm happy either way." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back! Either you liked the rockets, or you've come to complain about them, and I'm happy either way." },
     { id = "g_omen", when = { questActive = TODO_QUEST("Elune's Blessing") }, text = "Off to wake Omen, are you? Take more rockets than you think you'll need, because he never wakes as quickly as anyone hopes." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "A clear sky and the moon on the lake! You couldn't ask for a better night to set something on fire." },
   },

@@ -19,7 +19,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Throm-ka, {class}. If you're bound for the canyon, go. I won't hold you back." },
     { id = "g_default", text = "Throm-ka, {class}. If you are bound for the canyon north of here, tell me now, because I would know who else is hunting there." },
     { id = "g_done", when = { questDone = TODO_QUEST("Arachnophobia") }, text = "They say you killed Besseleth. I would have had it be my axe, but she is dead, and I will not be small about how." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Have you been to the canyon, or do you only talk of it as the others do?" },
+    { id = "g_back", when = { metBefore = true }, text = "You came back, then. Have you been to the canyon, or do you only talk of it as the others do?" },
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
@@ -158,7 +158,7 @@ P:NPC {
     kerga = { { id = "ytp_kerga", text = "Kerga was my mate. Her laugh was louder than a war drum." } },
     malaka_jin = { { id = "ytp_malaka_jin", text = "Malaka'jin is a troll camp, but they have made me welcome. I owe them for it." } },
     background = { { id = "tp_bg", text = "A scout of the Horde, sent to Stonetalon. I had a mate, and the canyon has her bones." } },
-    _none = { { id = "tp_none", text = "I know nothing of that. I know one canyon and what lives in it." } },
+    _none = { { id = "tp_none", text = "Nothing of that, no. I know one canyon and what lives in it." } },
   },
 }
 
@@ -245,7 +245,7 @@ P:NPC {
       },
     },
     w5_druids = {
-      lines = { { id = "w5_druids_l", text = "That the mountain is dying a tree at a time, and that the Venture Company does not hear the words \"slow down\". Some argue for war. Some argue for patience. Keeper Albagorm listens to all of them and says little, which frustrates the young ones." } },
+      lines = { { id = "w5_druids_l", text = "They say the mountain is dying a tree at a time, and that the Venture Company does not hear the words \"slow down\". Some argue for war. Some argue for patience. Keeper Albagorm listens to all of them and says little, which frustrates the young ones." } },
       choices = {
         { text = "Which do you argue for?", next = "w5_druids2" },
         { text = "I am of the Circle. I'll stand with whatever the Keeper decides.", next = "BACK", when = { class = "DRUID" }, reply = "The Keeper values those who wait for counsel. You are welcome behind the gate, druid." },

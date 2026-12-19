@@ -91,7 +91,7 @@ P:NPC {
       },
       choices = {
         { text = "They're mad, not wicked. They deserve pity.", next = "BACK", reply = "Pity, aye, I suppose they do, and I'd give it if I could stop seeing my lads' faces. Maybe you're a better {g:man|woman} than me.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "They killed your men. Pity can wait.", next = "BACK", reply = "I keep telling myself so, but it doesn't sit as easy as it should. They talk, you see, and that's the hard part.", fx = { align = { light = -1 } } },
+        { text = "They killed your men. Pity can wait.", next = "BACK", reply = "I tell myself so often enough, but it doesn't sit as easy as it should. They talk, you see, and that's the hard part.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -451,7 +451,7 @@ P:NPC {
 
     noboru = {
       lines = {
-        { id = "nb_default", text = "You have gained the weapon of the dreaded Noboru? Then he is dead, and this is a day of joy for the Harborage. He and his gang wandered the swamp and killed any of us who crossed his path, and we had not the strength to face him." },
+        { id = "nb_default", text = "You hold the weapon of the dreaded Noboru? Then he is dead, and this is a day of joy for the Harborage. He and his gang wandered the swamp and killed any of us who crossed his path, and we had not the strength to face him." },
       },
       choices = {
         { text = "He was a monster. He had it coming.", next = "noboru_after", fx = { align = { light = -1 } } },
@@ -575,7 +575,7 @@ P:NPC {
       },
       choices = {
         { text = "Can they be brought back?", next = "mas_lost2" },
-        { text = "I've had to fight them in the marsh.", next = "BACK", reply = "You have struck at what were once our own, then. Magtoor still leaves food for them at the edge of the camp, and some mornings it is gone.", when = { minLevel = 35 } },
+        { text = "I've had to fight them in the marsh.", next = "BACK", reply = "So, you struck at what were once our own. Magtoor still leaves food for them at the edge of the camp, and some mornings it is gone.", when = { minLevel = 35 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

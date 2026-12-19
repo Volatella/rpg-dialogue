@@ -182,7 +182,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the valley, the statues an' every trogg hole between here an' the gate." } },
+    knows = { { id = "tp_knows", text = "I've walked the valley, the statues an' every trogg hole between here an' the gate." } },
     troggs = { { id = "tp_troggs", text = "Troggs are ugly, stubborn an' thick in the head, an' still too many of them.", next = "troggs" } },
     rugelfuss = { { id = "tp_rugelfuss", text = "A fine captain who worries like an old hen. Dinnae tell him I said so." } },
     dark_iron = { { id = "tp_darkiron", text = "Rats at the dam. If one walks up this valley, the kings an' I'll be waitin'." } },
@@ -348,7 +348,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know what moves in this valley. Ask." } },
+    knows = { { id = "tp_knows", text = "Nothin' moves in this valley that I don't see. Ask." } },
     troggs = { { id = "tp_troggs", text = "Forty-one sighted this week. Twenty-six put down. I'm countin' still." } },
     dark_iron = { { id = "tp_darkiron", text = "Seen at the base o' the dam wi' powder kegs. I watch the south for them." } },
     _none = { { id = "tp_none", text = "Couldnae say. I watch the hills, no' the gossip." } },

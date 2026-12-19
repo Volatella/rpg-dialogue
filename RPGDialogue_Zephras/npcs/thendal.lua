@@ -23,7 +23,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back to the greatfather tree, and I'm glad of it. The young speak well of you, and so do I." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Speak plainly, stranger, because I've the young to see to, and I keep my eyes on everyone." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Returned, have you? Speak plainly, stranger, because I've the young to see to, and I keep my eyes on everyone." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "We came through ten thousand years without your sort of power, and we'll come through ten thousand more. Say your piece and keep away from the young." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I will not have a demon-caller near the children on the day they take their relics. State your business, stranger." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've walked this grove a good while, and not one of the young has come to harm by you. I'm still watching, mind, but I'll stop calling the rangers." },
@@ -48,7 +48,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I know what you call on, stranger. Our forebears ran from Eldre'Thalas to be free of it, and I'll not see it brought into Thendal Village where the young can watch." },
+        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I can see what you call on, stranger. Our forebears ran from Eldre'Thalas to be free of it, and I'll not see it brought into Thendal Village where the young can watch." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "The rangers didn't send for me first this time. Speak, then, and keep it short." },
         { id = "h_default", key = true, text = "I am Rorian, and Thendal Village is in my keeping, which mostly means the young are. Our people have come through ten thousand years of hardship, and I mean to see this generation come through it as well." },
         { id = "h_coming", tags = { "news" }, when = { questActive = TODO_QUEST("Coming of Age") },
@@ -301,7 +301,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the grove, the young and the trouble at its edges. Ask about any of those, child." } },
+    knows = { { id = "tp_knows", text = "The grove, the young and the trouble at its edges: those I know. Ask about any of them, child." } },
     background = { { id = "tp_bg", text = "I keep Thendal Village, I give the young their relics, and I scold anyone who jumps off my watchtower.", next = "relic" } },
     advice = { { id = "tp_ad", text = "Use your gifts when you need them and not before, and never stand alone at the standing stones." } },
     al_aketh = { { id = "tp_aketh", text = "Grey robes, shaved heads and a High Priestess at the Shrine of Akir. We watched them too long.", next = "cult" } },
@@ -337,7 +337,7 @@ P:NPC {
     { id = "g_guest", when = { ["not"] = { race = "Skyborne" } }, text = "Gale's greetings, traveller. You've come a long way up to stand in our wind." },
     { id = "g_away", when = { away = 14 }, text = "The winds told me you'd been gone {away}, and they were right for once, so I'm curious to see what the time away has made of you." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown stronger since I last weighed you, and I see it plainly, though strength is the easy part of any test, so show me what you do with it." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone round in the grove, which tells me more about you than your blade does, and the Council could use a voice like that, though I'd never say so in session." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Word is you talked someone round in the grove, which tells me more about you than your blade does, and the Council could use a voice like that, though I'd never say so in session." },
   },
 
   notice = {
@@ -626,7 +626,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Oh, good, I've thought up a whole new way to fall with style, and you're just the one to try it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, good, I've thought up a whole new way to fall with style, and you're just the one to try it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again? I'm busy keeping watch, so if you've come to complain again, do it quickly." },
     { id = "g_hi", text = "Well hello there! You look like someone who needs a bit of fun." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! Either you liked the game or you've come to complain, and I'm happy either way." },
@@ -783,7 +783,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the grove, the gossip, and exactly where Rorian stands every afternoon." } },
+    knows = { { id = "tp_knows", text = "I'm your elf for the grove, the gossip, and exactly where Rorian stands every afternoon." } },
     advice = { { id = "tp_ad", text = "Take your fun where you can get it, because the island certainly won't hand you any." } },
     al_aketh = { { id = "tp_aketh", text = "Shaved heads and long faces. They'd be terrible at my game." } },
     highborne = { { id = "tp_highborne", text = "Our ancestors were Highborne, and from what I hear they wore enormous hats and never once laughed. I'm doing my part to correct the family record." } },

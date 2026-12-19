@@ -16,7 +16,7 @@ P:NPC {
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you! Mind the vats, and come in; I'll show you the finest leather in Menethil." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the vats, and mind yourself." },
-    { id = "g_default", text = "Mind the vats, they bite worse than the crocs. What can I do for you?" },
+    { id = "g_default", text = "Watch the vats, they bite worse than the crocs. What can I do for you?" },
     { id = "g_back", when = { metBefore = true }, text = "Hello, hunter! Brought me any hides, or just your good company?" },
     { id = "g_away", when = { away = 14 }, text = "There you are, after {away}! Three ships have sailed with my leather since you left, and not one came back with a complaint." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown tougher than the hides I sell, by the look of you. That's a compliment, coming from a tanner." },

@@ -16,11 +16,11 @@ P:NPC {
     third = "{name} met Angrun, the herbalism trainer at Grom'gol Base Camp.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and your fingers are still whole. Come, I will show you the night-blooming ones, because you have earned the patience." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Returned, and your fingers are still whole. Come, I will show you the night-blooming ones, because you have earned the patience." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back. I will teach you, because that is my task, but I will not warn you twice about the ones that kill." },
     { id = "g_x1", when = { timeOfDay = "night" }, text = "The night-blooming herbs are open now, and so are the eyes of everything that hunts. Pick near the walls until morning." },
     { id = "g_default", text = "You want to learn herbs, or you want to know which ones not to eat? Both lessons are worth your time here." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back, and with all your fingers. Good, you listened." },
+    { id = "g_back", when = { metBefore = true }, text = "All ten fingers still on, I see. Good, you listened." },
   },
   notice = {
     { id = "n_x1", cat = "craft", when = { class = "SHAMAN" },
@@ -733,7 +733,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Lok'tar, hunter! You return with the jungle's mark on you and still standing, and that is the kind of student I want." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The jungle has not killed you yet, and I will not pretend that pleases me." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You live, then. The jungle has not killed you yet, and I will not pretend that pleases me." },
     { id = "g_x1", when = { class = "HUNTER", race = "Orc" }, text = "Lok'tar, hunter. You carry yourself as the wolf-riders did. Let us see if the jungle agrees." },
     { id = "g_default", text = "Hunter! Stranglethorn is the greatest hunting ground in the world, and the most likely to kill you. Ready to learn?" },
     { id = "g_back", when = { metBefore = true }, text = "You are still alive. Good, the jungle has not taught you its last lesson yet." },
@@ -918,7 +918,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and your armour still rings true when I strike it. Come, {class}, stand still and let me listen again." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Stand still while I look at your armour, and say nothing, because I have no wish to hear it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "So. You come back. Stand still while I look at your armour, and say nothing, because I have no wish to hear it." },
     { id = "g_default", text = "Stand still, {class}. Let me see what you wear, and whether it will turn a troll's axe or only slow it." },
     { id = "g_2", when = { metBefore = true }, text = "You return, and you are still in one piece. Then the armour did its work, or you ran well." },
     { id = "g_3", when = { faction = "Alliance" }, text = "I do not sell to the Alliance. Look if you must, and then walk back to wherever your kind is tolerated." },
@@ -1206,7 +1206,7 @@ P:NPC {
       again = {
         { id = "hello_again1", text = "The hides are drying, and I have time while they do." },
         { id = "hello_again2", text = "These hands are busy, but my ears are not, so carry on." },
-        { id = "hello_again3", text = "Mind the hides while we talk, and I'll answer what I can." },
+        { id = "hello_again3", text = "Don't step on the hides while we talk, and I'll answer what I can." },
       },
       choices = {
         { text = "Make every seam well, even on gear for the lowliest grunt.", next = "BACK", reply = "Yes. A grunt's jerkin should be as good as a chieftain's, because the grunt is the one who stands in front.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -2085,7 +2085,7 @@ P:NPC {
     },
     w8_nes2 = {
       lines = {
-        { id = "w8_nes2_a", text = "That they're ninety percent muscle and ten percent bad temper, and that old Hemet loves them more than most people love their children, which is a strange way to feel about something you shoot. I put it all in a notebook labelled 'Panthers, Social Behaviour of', and it's my most-read volume." },
+        { id = "w8_nes2_a", text = "They're ninety percent muscle and ten percent bad temper, and old Hemet loves them more than most people love their children, which is a strange way to feel about something you shoot. I put it all in a notebook labelled 'Panthers, Social Behaviour of', and it's my most-read volume." },
       },
       choices = {
         { text = "I'll think about it.", next = "BACK" },
@@ -2103,7 +2103,7 @@ P:NPC {
     },
 
     d6_ogre = {
-      lines = { { id = "d6_ogre_a", text = "That they're extremely regular, which nobody expects! They wake at noon, they fight each other until supper, and their magi sit in a ring by the stones muttering spells, and I've noted a forty percent rise in muttering whenever anything near the mound catches fire." } },
+      lines = { { id = "d6_ogre_a", text = "They're extremely regular, which nobody expects! They wake at noon, they fight each other until supper, and their magi sit in a ring by the stones muttering spells, and I've noted a forty percent rise in muttering whenever anything near the mound catches fire." } },
       choices = {
         { text = "Have you ever tested anything on them?", next = "d6_ogre2" },
         { text = "Mekkatorque would want you home, not watching ogres.", next = "d6_ogre2_g", when = { race = "Gnome" } },

@@ -207,7 +207,7 @@ P:NPC {
 
   topics = {
     background = { { id = "tp_ba", text = "I tended wolves for the Frostwolves once, a long time ago, before I came south. I miss the snow, some days, but the beasts here need me more." } },
-    _none = { { id = "tp_none", text = "I know beasts and water, and not much else. Ask the Warlord." } },
+    _none = { { id = "tp_none", text = "Beasts and water, and not much else. Ask the Warlord." } },
   },
 }
 
@@ -227,7 +227,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still breathing, and still buying from me. I'll let you see the blades I keep under the counter for those who live." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back, unfortunately. Buy what you need, and don't haggle, because my patience is thinner than my leather." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you again, unfortunately. Buy what you need, and don't haggle, because my patience is thinner than my leather." },
     { id = "g_default", text = "Light armor, sharp weapons, and fair prices, so if you're here to haggle, go and haggle with the buzzards." },
     { id = "g_back", when = { metBefore = true }, text = "You came back, which means the last thing I sold you did its job. Good." },
   },
@@ -381,7 +381,7 @@ P:NPC {
     },
 
     w9_size2 = {
-      lines = { { id = "w9_size2_d", text = "You came back, so you're the first kind, for now. Cold keeps you sane in Kargath, because I've sold the same pair of boots to three grunts in a row, and only the third one lived to wear them out." } },
+      lines = { { id = "w9_size2_d", text = "Still breathing, so you're the first kind, for now. Cold keeps you sane in Kargath, because I've sold the same pair of boots to three grunts in a row, and only the third one lived to wear them out." } },
       choices = {
         { text = "Then I'll wear these out.", next = "BACK", reply = "Do that, and I'll sell you the next pair at the same price." },
         { text = "I'd like to talk about something else.", next = "BACK" },

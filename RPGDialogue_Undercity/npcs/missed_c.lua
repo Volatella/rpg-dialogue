@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back among my linens? Keep your hands off the folded ones, if you please; I count every bolt twice once you've passed." },
     { id = "g_default", text = "Good day to you, {class}. If that pack of yours holds any cloth you can spare, the Undercity would put it to better use than the moths will." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again, and I hope your pack is heavier than it was. My shelves empty a good deal faster than they fill." },
-    { id = "g_wool", when = { questActive = TODO_QUEST("A Donation of Wool") }, text = "You have the wool, I trust? Lay it on the table, if you please, and mind the candle." },
+    { id = "g_wool", when = { questActive = TODO_QUEST("A Donation of Wool") }, text = "The wool, I trust? Lay it on the table, if you please, and mind the candle." },
   },
   notice = {
     { id = "n_living", cat = "race", when = { race = { "Orc", "Troll", "Tauren" } },
@@ -158,6 +158,6 @@ P:NPC {
     lordaeron = { { id = "tp_lordaeron_x", text = "I measured cloth for a king. I measure it now for a queen. The tape hasn't changed." } },
     arthas = { { id = "tp_arthas_x", text = "I stitched his welcome banners. I'll say no more than that." } },
     background = { { id = "tp_bg", text = "I measured and counted cloth when Lordaeron had a king, and I do the same now that it has a queen. The work has changed less than I have." } },
-    _none = { { id = "tp_none", text = "I am afraid I keep nothing of the sort on my shelves. Ask me about cloth, or ask someone else." } },
+    _none = { { id = "tp_none", text = "I keep nothing of the sort on my shelves. Ask me about cloth, or ask someone else." } },
   },
 }

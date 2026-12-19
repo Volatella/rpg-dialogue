@@ -166,7 +166,7 @@ P:NPC {
       },
     },
     mk_tame = {
-      lines = { { id = "mkt_default", text = "Aye, an' some do, for a croc'll take a beatin' an' come back for more, an' it eats near anythin' ye throw at it. It's slow on land, mind, an' ugly as sin, but there's nae beast more loyal once it's decided ye're no' dinner." } },
+      lines = { { id = "mkt_default", text = "Some do, aye, for a croc'll take a beatin' an' come back for more, an' it eats near anythin' ye throw at it. It's slow on land, mind, an' ugly as sin, but there's nae beast more loyal once it's decided ye're no' dinner." } },
       choices = {
         { text = "Loyal and tough. That's all I need.", next = "BACK", reply = "Go an' find one on the islands, an' bring it here so Claude can look it over.", fx = { trait = { stern = 1 } } },
         { text = "I'd rather have something faster.", next = "BACK", reply = "Then take a cat from the hills, but dinnae come cryin' tae me when it sulks.", fx = { trait = { brave = 1 } } },
@@ -455,7 +455,7 @@ P:NPC {
 
     sooty = {
       lines = {
-        { id = "so_default", text = "I know. Vyrin put you up to it, I'd wager, and she's been smiling at breakfast ever since. Well, someone had to kill it, and I'm glad it was you, because I'd rather not have had to." },
+        { id = "so_default", text = "Oh, I heard. Vyrin put you up to it, I'd wager, and she's been smiling at breakfast ever since. Well, someone had to kill it, and I'm glad it was you, because I'd rather not have had to." },
       },
       choices = {
         { text = "It was a big bear. No shame in it.", next = "BACK", fx = { affinity = 2 } },

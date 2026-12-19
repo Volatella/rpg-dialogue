@@ -181,7 +181,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the earth of this valley, mon, and the young ones who walk on it." } },
+    knows = { { id = "tp_knows", text = "The earth of this valley talks to me, mon, and so do the young ones who walk on it." } },
     background = { { id = "tp_bg", text = "I be Darkspear, from the isles, and a shaman since before the boats come. The earth do not care where I be born." } },
     advice = { { id = "tp_ad", text = "Stand with your feet apart, mon. The earth like a body it can hold onto." } },
     burning_blade = { { id = "tp_bb", text = "The Burning Blade be orcs who miss the demons, mon, and the earth do not like how they walk." } },

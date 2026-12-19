@@ -372,7 +372,7 @@ P:NPC {
     },
     worries = {
       { id = "wy_1", text = "That Kum'isha will die here among strangers, and no one will know what he was or where he came from. That frightens him more than the drake does." },
-      { id = "wy_2", text = "That the others who escaped are gone now, and Kum'isha is the last who remembers the old songs. He tries to sing them at night, and every year there are fewer words." },
+      { id = "wy_2", text = "The others who escaped are gone now, and Kum'isha is the last who remembers the old songs. He tries to sing them at night, and every year there are fewer words." },
     },
     hopes = {
       { id = "hp_1", text = "That he will find one more like himself before the end, and they will sit together and say the old names aloud. Kum'isha does not need more than that." },

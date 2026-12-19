@@ -551,7 +551,7 @@ P:Views { topic = "sylvanas", views = {
   } },
   { id = "doubt_h", when = { faction = "Horde" }, text = "The banshee queen joined the Horde for her own reasons, not ours.", fx = { opinion = { sylvanas = "distrust" }, trait = { skeptical = 1 }, align = { honor = 1 } }, replies = {
     { id = "a", text = "Thrall knows it. That's why he keeps a sharp eye on the Undercity, and the Dark Lady keeps a sharper one on him." },
-    { id = "b", when = { race = "Scourge" }, text = "Of course for her own reasons. Do you think the Horde took the Forsaken in out of charity?", fx = { affinity = -1 } },
+    { id = "b", when = { race = "Scourge" }, text = "For her own reasons, plainly. Do you think the Horde took the Forsaken in out of charity?", fx = { affinity = -1 } },
   } },
   { id = "hero", when = { faction = "Alliance" }, text = "She defended Quel'Thalas to her last breath, and that's worth remembering.", fx = { opinion = { sylvanas = "pity" }, trait = { kind = 1 }, align = { light = 1, order = -1 } }, replies = {
     { id = "a", text = "She was the Ranger-General, and she nearly held Arthas off. What came back isn't her, though." },

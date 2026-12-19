@@ -20,8 +20,8 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you return to the Athenaeum. I find your company almost as agreeable as my books, which is rare praise." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I have shelved four centuries of verse since your last visit, and I did not miss the interruption." },
-    { id = "g_default", text = "Mind the shelves. Some of these volumes are older than your kingdom, and all of them are better company." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back so soon? I have shelved four centuries of verse since your last visit, and I did not miss the interruption." },
+    { id = "g_default", text = "Careful near the shelves. Some of these volumes are older than your kingdom, and all of them are better company." },
     { id = "g_foror", when = { questActive = TODO_QUEST("The Forging of Quel'Serrar") }, text = "You carry the task I set you. A blade like Quel'Serrar is not forged by those who dawdle in libraries." },
   },
 
@@ -107,7 +107,7 @@ P:NPC {
     },
     ly_so_agree = {
       lines = {
-        { id = "lysa_default", text = "I keep the books. I do not keep the prince's conscience. But I will tell you that I have not slept soundly since the binding, and I am not certain the dead can sleep at all." },
+        { id = "lysa_default", text = "The books are mine to keep. I do not keep the prince's conscience. But I will tell you that I have not slept soundly since the binding, and I am not certain the dead can sleep at all." },
       },
       choices = {
         { text = "That's an honest answer.", next = "BACK", fx = { affinity = 1 } },
@@ -556,7 +556,7 @@ P:NPC {
   notices = { "class" },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and you bring a book, I trust. Your visits are among the few I do not mind." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. If you have no tome for me, outsider, then you have nothing the Shen'dralar want." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You are back. If you have no tome for me, outsider, then you have nothing the Shen'dralar want." },
     { id = "g_default", text = "You bring a book, I trust, and not merely muddy boots. The Shen'dralar do not part with their gifts for nothing." },
   },
   start = "hello",
@@ -745,7 +745,7 @@ P:NPC {
       lines = { { id = "h_default", key = true, text = "I am Javon, and I keep the lore of priests, shamans and druids, though I confess some of it is shelved with a raised eyebrow. Bring me the lost tomes and the Shen'dralar will thank you properly." } },
       again = {
         { id = "h_again", text = "Something further? Ask it softly; the old bindings in this aisle are fragile." },
-        { id = "xh_again2", text = "You return. Do lower your voice, though; the books have been through enough." },
+        { id = "xh_again2", text = "Back again. Do lower your voice, though; the books have been through enough." },
       },
       choices = {
         { text = "Which tomes are you missing?", next = "books" },
@@ -958,7 +958,7 @@ P:NPC {
       },
     },
     xpaladin = {
-      lines = { { id = "xpa_default", text = "That the Light rewards those who swing it with conviction, which is a fair summary, though the author repeats it for three hundred pages. Your order would like it, I think, and so might your arms." } },
+      lines = { { id = "xpa_default", text = "It says that the Light rewards those who swing it with conviction, which is a fair summary, though the author repeats it for three hundred pages. Your order would like it, I think, and so might your arms." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xwarlock = {
@@ -1053,10 +1053,10 @@ P:NPC {
     },
 
     hello = {
-      lines = { { id = "h_default", key = true, text = "I keep the Shen'dralar's stores, and lately I sell from them to those the lorekeepers favour. We are too few now to be proud about whom we trade with." } },
+      lines = { { id = "h_default", key = true, text = "The Shen'dralar's stores are mine to watch, and lately I sell from them to those the lorekeepers favour. We are too few now to be proud about whom we trade with." } },
       again = {
         { id = "h_again", text = "Speak plainly; the stores do not count themselves." },
-        { id = "xh_again2", text = "You return. Something else, or are you merely browsing?" },
+        { id = "xh_again2", text = "Back for something else, or are you merely browsing?" },
       },
       choices = {
         { text = "Too few?", next = "few" },
@@ -1146,7 +1146,7 @@ P:NPC {
   temper = { "cold", "vigilant" }, values = { "loyal", "tradition" },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, outsider, and the lorekeepers speak well of you. That is enough for me to welcome you, a little." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The lorekeepers permit you here, outsider, but I do not, so mind yourself." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still you linger. The lorekeepers permit you here, outsider, but I do not, so mind yourself." },
     { id = "g_default", text = "You are permitted in the Athenaeum because the lorekeepers will it. Do not mistake that for welcome." } },
   start = "hello",
   nodes = {
@@ -1350,7 +1350,7 @@ P:NPC {
     },
     w8_chm2 = {
       lines = {
-        { id = "w8_chm2_a", text = "Of course it is dangerous, which is why the books are still here and not in some tidy library in Stormwind. The Shen'dralar would not let me take one page out of this hall, and the ogres would eat me on the way, so I read here, and I swear a great deal." },
+        { id = "w8_chm2_a", text = "It is dangerous, certainly, which is why the books are still here and not in some tidy library in Stormwind. The Shen'dralar would not let me take one page out of this hall, and the ogres would eat me on the way, so I read here, and I swear a great deal." },
       },
       choices = {
         { text = "I'll leave you to your swearing.", next = "BACK" },

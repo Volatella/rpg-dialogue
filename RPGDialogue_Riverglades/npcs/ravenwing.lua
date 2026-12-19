@@ -15,12 +15,12 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Returned, and your story still holds. That's rarer than you'd think, so sit, and we'll speak plainly." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I've added a few more questions about you to my list, and I'll ask them all eventually." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you've returned. I've added a few more questions about you to my list, and I'll ask them all eventually." },
     { id = "g_cold", text = "You're new. Where have you come from, and who sent you?" },
     { id = "g_back", when = { metBefore = true }, text = "You again. Your story hasn't changed since last time, which is either a good sign or a well-practised one." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}. I'll want to know where, eventually, but it can wait until you've had something to eat." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've made yourself useful since we last spoke, by the reports. I read all the reports." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear someone in the keep caught you in a lie. I'll be listening more carefully from now on, and so will they." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Interrogators hear everything, and someone in the keep caught you in a lie. I'll be listening more carefully from now on, and so will they." },
   },
 
   notice = {
@@ -60,7 +60,7 @@ P:NPC {
       lines = { { id = "rvy2_1", text = "Very well. Where did you sleep last night, and who saw you there? The Knight Commander answers that question for me every week, and so does Sergeant Riftan, though he complains about it." } },
       choices = {
         { text = "In Farholde's barracks. Ask Riftan, he snores.", next = "BACK", reply = "He does, and you're the third person to tell me so. I'll put that down in your favour.", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "That's my own business, Interrogator.", next = "BACK", reply = "Of course it is. Everything is someone's business, and in time most of it becomes mine." },
+        { text = "That's my own business, Interrogator.", next = "BACK", reply = "Certainly it is. Everything is someone's business, and in time most of it becomes mine." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

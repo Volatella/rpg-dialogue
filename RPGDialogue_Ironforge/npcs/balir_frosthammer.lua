@@ -95,7 +95,7 @@ P:NPC {
       },
     },
     d0_valley_gnomes = {
-      lines = { { id = "d0vg_default", text = "Aye, an' I'll say this for yer folk: ye complain about the cold louder than anybody, an' ye never once quit on it. Half the gnome recruits I've had came through wi' scorch marks an' nae eyebrows, an' every one o' them passed." } },
+      lines = { { id = "d0vg_default", text = "Och, I'll say this for yer folk: ye complain about the cold louder than anybody, an' ye never once quit on it. Half the gnome recruits I've had came through wi' scorch marks an' nae eyebrows, an' every one o' them passed." } },
       choices = { { text = "Eyebrows grow back. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     camp = {
@@ -150,7 +150,7 @@ P:NPC {
       },
     },
     dwarf = {
-      lines = { { id = "d_default", text = "Aye, an' I'd be out there now if somebody didnae have tae stand here an' send the recruits where they're needed. Ye're right, though, an' it stings tae hear it." },
+      lines = { { id = "d_default", text = "Believe me, I'd be out there now if somebody didnae have tae stand here an' send the recruits where they're needed. Ye're right, though, an' it stings tae hear it." },
       },
       choices = {
         { text = "Then I'll go in your place.", next = "BACK", fx = { affinity = 2 } },
@@ -166,7 +166,7 @@ P:NPC {
     grievance = {
       { id = "dp_gv", text = "Ye've been no help at all, an' I've got troggs enough tae deal with." },
     },
-    background = { { id = "tp_bg", text = "I keep the camps an' the recruits in Coldridge. Lately that means countin' what the troggs took." } },
+    background = { { id = "tp_bg", text = "The camps an' the recruits in Coldridge are my charge. Lately that means countin' what the troggs took." } },
     advice = { { id = "tp_ad", text = "Kill the burly ones first. The rest lose their nerve once the big ones fall." } },
     troggs = { { id = "tp_troggs", text = "They're everywhere this year, an' I'd give a month's pay tae know why.", next = "where" } },
     gnomeregan = { { id = "tp_gnomeregan", text = "The troggs came up out o' Gnomeregan first, an' now they're in my valley burnin' my camp. If the gnomes couldnae hold them wi' all their machines, I'd like tae know what I'm supposed tae do wi' an axe." } },

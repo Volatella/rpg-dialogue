@@ -15,7 +15,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Elune-adore, friend. You found me easily this time. I am glad." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You have found me. Tell me what you need, and go." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Well, you found me. Tell me what you need, and go." },
     { id = "g_default", text = "Elune-adore, {class}. You have found me, which is the difficult part, so tell me what you need." },
     { id = "g_back", when = { metBefore = true }, text = "We meet again, and on a different path. What have you run short of this time?" },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Ishnu-alah. The gardens are at their best under the moon, and I am glad you have come to see them so." },
@@ -493,7 +493,7 @@ P:NPC {
     },
     x_hm = {
       lines = {
-        { id = "xh1", text = "You have walked further than most of my people would, and I honour it. Sit down for a moment, because the walkways here are kind to elven legs and cruel to everyone else's." },
+        { id = "xh1", text = "Few of my people would have walked so far, and I honour it. Sit down for a moment, because the walkways here are kind to elven legs and cruel to everyone else's." },
       },
       choices = {
         { text = "Thank you, I will. Something else.", next = "BACK" },
@@ -853,7 +853,7 @@ P:NPC {
     },
     x_dw = {
       lines = {
-        { id = "xd1", text = "I keep a little dark bread for the dwarves of the Wildhammer who visit, though they always look disappointed there is no ale. I do not sell ale, and Elune knows they have asked." },
+        { id = "xd1", text = "Under the counter there is always a little dark bread for the dwarves of the Wildhammer who visit, though they always look disappointed there is no ale. I do not sell ale, and Elune knows they have asked." },
       },
       choices = {
         { text = "A pity, but I understand. Something else.", next = "BACK" },
@@ -918,7 +918,7 @@ P:NPC {
       },
       choices = {
         { text = "The patrol keeps Darnassus safe.", next = "BACK", reply = "Day and night, and gladly. We ride until the forest is quiet.", fx = { align = { order = 1 } } },
-        { text = "Darnassus doesn't need patrols.", next = "BACK", reply = "You have never seen the furbolgs, then.", fx = { align = { order = -1 } } },
+        { text = "Darnassus doesn't need patrols.", next = "BACK", reply = "Then you have never seen the furbolgs.", fx = { align = { order = -1 } } },
         { text = "What do you watch for, inside the city?", next = "watch" },
         { text = "Darnassus seems peaceful enough.", next = "peace" },
         { text = "Your saber trusts you completely. How?", next = "hunt_saber", when = { class = "HUNTER" } },
@@ -1045,7 +1045,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ishnu-alah, friend. Walk with us; the patrol is glad of you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Walk beside us if you must speak. We do not stop." },
     { id = "g_default", text = "Ishnu-alah, {class}. Walk beside us if you must speak, for the patrol does not stop." },
-    { id = "g_back", when = { metBefore = true }, text = "I know your face. Say what you need while the saber is in a patient mood." },
+    { id = "g_back", when = { metBefore = true }, text = "Your face is familiar. Say what you need while the saber is in a patient mood." },
   },
   notice = {
     { id = "n_outlander", cat = "race", when = { race = { "Human", "Dwarf", "Gnome" } },
@@ -1266,7 +1266,7 @@ P:NPC {
       },
     },
     war = {
-      lines = { { id = "w_default", text = "I know it, truly, and I know that the Warsong are no tale to frighten children with. But those are our forests they are cutting, and I do not think I can sit in the branches for ever while somebody else defends them.", fx = { learn = { "warsong" } } } },
+      lines = { { id = "w_default", text = "Truly, I understand, and I know the Warsong are no tale to frighten children with. But those are our forests they are cutting, and I do not think I can sit in the branches for ever while somebody else defends them.", fx = { learn = { "warsong" } } } },
       choices = { { text = "Then train hard first. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     tree = {
@@ -1530,7 +1530,7 @@ P:NPC {
   topics = {
     highborne = { { id = "tp_hb", text = "My family lived beside the Highborne in Suramar. We watched the sky, and they watched the Well, and only one of us was wise." } },
     background = { { id = "tp_bg", text = "I am of the Starlight family, and I watch the sky. There are worse ways to spend an age." } },
-    _none = { { id = "tp_none", text = "I am afraid that is not written anywhere I can read, traveller, above or below." } },
+    _none = { { id = "tp_none", text = "Alas, that is not written anywhere I can read, traveller, above or below." } },
   },
 }
 
@@ -1546,10 +1546,10 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, {class}. You return to the Temple steps, and I find that I am glad to see you; the city speaks well of you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Stand before the Temple and state your business plainly, because I have not forgotten how you stood here last." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, then. Stand before the Temple and state your business plainly, because I have not forgotten how you stood here last." },
     { id = "g_rep1", when = { rep = { faction = "Darnassus", min = "Honored" } }, text = "The city trusts you, so I need not watch your hands. I find that I am glad of it." },
     { id = "g_default", text = "Ishnu-alah, {class}. You stand before the Temple of the Moon, so state your business, and state it truthfully." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned. Tell me what you have seen since we last spoke." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the road, then. Tell me what you have seen since we last spoke." },
     { id = "g_active", when = { questActive = TODO_QUEST("Eyes of the Sentinels") }, text = "You carry my charge, {class}. Have you a report for me, or do you need the task set out again?" },
     { id = "g_done", when = { questDone = TODO_QUEST("Eyes of the Sentinels") }, text = "Elune-adore. The Sentinels remember those who have served as their eyes, and you are welcome at this post." },
   },
@@ -1563,7 +1563,7 @@ P:NPC {
   nodes = {
     x5_hurt = {
       lines = {
-        { id = "x5_hurt_default", text = "You have a good eye. A Warsong axe found my shoulder at Astranaar, and the priestesses mended it as well as they could, but I cannot raise a glaive above my head for long. So I guard a door instead of a bridge, and I do it as well as I did the other." },
+        { id = "x5_hurt_default", text = "Your eye is sharp. A Warsong axe found my shoulder at Astranaar, and the priestesses mended it as well as they could, but I cannot raise a glaive above my head for long. So I guard a door instead of a bridge, and I do it as well as I did the other." },
       },
       choices = {
         { text = "Does it shame you, guarding a door?", next = "x5_hurt2" },
@@ -1601,7 +1601,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_done", when = { questDone = TODO_QUEST("Eyes of the Sentinels") }, text = "You have served as our eyes once already, and served well. The watch does not end, and I will always hear what you have seen on your travels." },
+        { id = "h_done", when = { questDone = TODO_QUEST("Eyes of the Sentinels") }, text = "Once already you served as our eyes, and served well. The watch does not end, and I will always hear what you have seen on your travels." },
         { id = "h_default", text = "I am Sentinel Dalia Sunblade. I guard this Temple, and I gather word for those who command us, because the Sentinels cannot defend what they cannot see." },
       },
       again = {

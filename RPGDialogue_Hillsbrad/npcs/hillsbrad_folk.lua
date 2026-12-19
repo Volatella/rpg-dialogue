@@ -172,7 +172,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know Vorrel, the Scarlets, and how long a night can be when you don't sleep." } },
+    knows = { { id = "tp_knows", text = "Vorrel, the Scarlets, and how long a night can be when you don't sleep: those I know." } },
     background = { { id = "tp_bg", text = "I was a carter's wife in Hillsbrad, then a corpse, and now a carter's wife again, after a fashion.", next = "vorrel" } },
     scarlet_crusade = { { id = "tp_scarlet", text = "They took my husband and asked him questions he couldn't answer. That's all I know of them, and all I need to." } },
     _none = { { id = "tp_none", text = "Couldn't say, stranger, and I don't much care." } },
@@ -570,7 +570,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know blades, and I know who in this town needs one." } },
+    knows = { { id = "tp_knows", text = "Blades are my trade, and I know who in this town needs one." } },
     _none = { { id = "tp_none", text = "Not my trade. I only make weapons." } },
   },
 }
@@ -964,7 +964,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the stalls, the horses, and which of them bites, which is all of them." } },
+    knows = { { id = "tp_knows", text = "Ask me about the stalls, the horses, or which of them bites, which is all of them." } },
     _none = { { id = "tp_none", text = "Oh, I don't know about that. Maybe ask Magistrate Maleb?" } },
   },
 }
@@ -1152,7 +1152,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know who's eating, who's drinking, and who's sweet on whom, which is everything worth knowing in Southshore." } },
+    knows = { { id = "tp_knows", text = "Who's eating, who's drinking, who's sweet on whom: I see it all, and that's everything worth knowing in Southshore." } },
     _none = { { id = "tp_none", text = "No idea, love. Try Loremaster Dibbs, he knows the dull things." } },
   },
 }

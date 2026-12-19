@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "g_wall", text = "This is the Bulwark, built of junk and timber and the stubbornness of the dead, so speak quickly." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back through the gate, which not everyone manages. Report, then." },
+    { id = "g_back", when = { metBefore = true }, text = "Through the gate and back again, which not everyone manages. Report, then." },
     { id = "g_xremember", when = { origin = "forsaken_scourge_remembered" }, text = "You remember what the Lich King had you do; it's written on your face plainer than any brand. Then you know exactly what's on the other side of this wall, and you won't need a speech from me." },
     { id = "g_hero", when = { questDone = TODO_QUEST("Mission Accomplished!") }, text = "The cauldron-breaker returns, and the Dark Lady has your name now. Try to deserve it a second time." },
     { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "You were gone {away}, and the wall still stands, no thanks to your absence. Report, then." },
@@ -113,7 +113,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "That the plague doesn't stay in the cauldrons. The wolves carry it out to the farms and the bats carry it over the hills, and each sick beast is a map of where the Scourge has been, if anyone bothers to read it." },
+        { id = "xhuntcl_default", text = "They tell me the plague doesn't stay in the cauldrons. The wolves carry it out to the farms and the bats carry it over the hills, and each sick beast is a map of where the Scourge has been, if anyone bothers to read it." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Keep {pet} on a short leash past the Bulwark, {class}. A beast that eats one wrong carcass out there will turn on you before the night's out, and I've no wish to put down the pair of you." },
       },
       choices = {
@@ -387,7 +387,7 @@ P:NPC {
       { id = "wo_3", text = "Watch the Scarlet riders from Hearthglen, who'd sooner burn a Forsaken than a Scourge. They patrol the north road in pairs, and one of the pair always runs for help." },
     },
     worries = {
-      { id = "wy_1", text = "That the Undercity will forget this wall exists until the night it falls. I've asked for more soldiers three times, and the court sent me a herald." },
+      { id = "wy_1", text = "I worry that the Undercity will forget this wall exists until the night it falls. I've asked for more soldiers three times, and the court sent me a herald." },
       { id = "wy_2", text = "That Kel'Thuzad will turn west in earnest one day. We hold against what he sends us now, but he isn't sending us his best, not yet." },
     },
     hopes = {
@@ -468,7 +468,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back from the farms, are you? I hope you've brought me something foul." },
     { id = "g_xchapel", when = { origin = "forsaken_chapel_priest" }, text = "You preached the Light in some chapel out here once, didn't you? The farms past this wall heard sermons like yours every Sunday before they turned, and I'd find that funny if I still found anything funny." },
     { id = "g_away", when = { away = 14 }, text = "Off for {away}, and still you came back with all your fingers, which I've counted. Speak." },
-    { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear you frightened someone at the Bulwark. How refreshing, since most of us here are long past being frightened by anything." },
+    { id = "g_word_scared", when = { word = "intimidated" }, text = "So someone at the Bulwark was frightened by you. How refreshing, since most of us here are long past being frightened by anything." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Someone here was taken in by your tongue, I'm told. I'd admire it more if I weren't listening so carefully now." },
   },
 
@@ -1284,7 +1284,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have fought the dead beside us, warlock, and kept your demon leashed. I am glad to see you, though I still watch." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The dead have fallen to your hand beside ours, warlock, and your demon stayed leashed. I am glad to see you, though I still watch." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You stink of demon blood still, warlock. The Dawn tells me to stand beside you. It does not tell me to like it." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "Gul'dan's warlocks taught my people to drink demon blood, and I spent half my life paying for it. You stink of the same pit, so speak and then step away from me." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "The Dawn tells me to stand beside anyone who fights the dead. It does not tell me to like it, warlock." },
@@ -1389,7 +1389,7 @@ P:NPC {
         { id = "h_pureheart", when = { metBefore = true },
           text = "Officer Pureheart's at Chillwind Camp on the Alliance side, and the two of us write to each other. Ten years ago one of us would have killed the other, and now we argue about rations." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "My father wasted away in the internment camps when the demon's blood finally left him, and it was warlocks who gave it to him. I serve the Dawn, so I will hear you, but do not ask me to smile." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You return. The blood-curse was not your doing, and I have had to remind myself of that more than once. Say what you need." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You've come back. The blood-curse was not your doing, and I have had to remind myself of that more than once. Say what you need." },
         { id = "h_lockcl", when = { class = "WARLOCK" },
           text = "I saw what the old Horde's warlocks made of my people, {name}, the blood-curse and the madness. You carry the same stink, and I'll not pretend I'm glad to see you." },
         { id = "h_magecl", when = { class = "MAGE" },

@@ -19,7 +19,7 @@ P:NPC {
     { id = "g_default", text = "Aye, what? I'm busy, an' if Malin sent ye, ye can still wait yer turn." },
     { id = "g_back", when = { metBefore = true }, text = "Ach, it's ye again. I was rough wi' ye last time, an' I'll own it, so let's start again." },
     { id = "g_away", when = { away = 14 }, text = "Och, ye've been gone {away}, an' Malin's had me runnin' about the whole while. Sit, then, an' tell me ye're here tae help." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear somebody at the Pointe caught ye tellin' tales. I'll speak plain wi' ye, as I'd like ye tae speak wi' me, an' say that sort o' thing travels fast in a camp this size." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Somebody at the Pointe caught ye tellin' tales, so they say. I'll speak plain wi' ye, as I'd like ye tae speak wi' me, an' say that sort o' thing travels fast in a camp this size." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Word is ye talked someone round tae yer way o' thinkin'. Try it on me if ye like, but I'm a harder nut than most." },
   },
 
@@ -39,7 +39,7 @@ P:NPC {
         { id = "dw_why_default", text = "Earnin' coin an' payin' a debt, kin. Stromgarde's soldiers bled beside ours in the Second War, an' when Stromgarde fell, somebody had tae come an' pick through the wreckage for them. Better a dwarf than a looter." },
       },
       choices = {
-        { text = "Ironforge owes Stromgarde. Paying it back is honourable.", next = "BACK", reply = "Aye, an' I'll tell Malin ye said so, though he'll take the credit. Wizards always do.", fx = { align = { honor = 1 } } },
+        { text = "Ironforge owes Stromgarde. Paying it back is honourable.", next = "BACK", reply = "I'll tell Malin ye said so, though he'll take the credit. Wizards always do.", fx = { align = { honor = 1 } } },
         { text = "Stromgarde's gone. Take the coin and stop counting debts.", next = "BACK", reply = "A sellsword's view, an' I'd no' blame ye. But I'm a dwarf, an' dwarves keep their ledgers.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Skuerto.", next = "BACK" },
       },
@@ -266,8 +266,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "That the raptors hunt in threes, the striders kick, and the Witherbark ride none of them, which surprised me. I'd love to know whether the trolls ever tamed anything here, so if you find a fetish shaped like a beast, I'd be terribly grateful." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the raptors hunt in threes, the striders kick, and the Witherbark ride none of them, which surprised me. Oh, and may I draw {pet}? I'll get the ears right this time, because Skuerto says my last wolf looked like a cushion." },
+        { id = "xhuntcl_default", text = "It says the raptors hunt in threes, the striders kick, and the Witherbark ride none of them, which surprised me. I'd love to know whether the trolls ever tamed anything here, so if you find a fetish shaped like a beast, I'd be terribly grateful." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "My notes say the raptors hunt in threes, the striders kick, and the Witherbark ride none of them, which surprised me. Oh, and may I draw {pet}? I'll get the ears right this time, because Skuerto says my last wolf looked like a cushion." },
       },
       choices = {
         { text = "Beasts deserve study as well as slaughter. Keep writing.", next = "BACK", reply = "You really think so? Nobody here takes my notebook seriously, and the raptor drawings are some of my best.", fx = { align = { light = 1 } } },
@@ -568,7 +568,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the routes and the weather, so ask me about either one." } },
+    knows = { { id = "tp_knows", text = "Routes and weather are my whole trade, so ask me about either one." } },
     background = { { id = "tp_bg", text = "I flew for Stromgarde before the keep fell. I still do, from a tent." } },
     advice = { { id = "tp_ad", text = "Never feed a gryphon from your hand unless you've a spare hand." } },
     wildhammer = { { id = "tp_wildhammer", text = "The Wildhammer gryphons are fine beasts, but they don't like the Highlands weather any more than mine do. I'd not trade with them, but I'd not fight them either." } },
@@ -595,7 +595,7 @@ P:NPC {
     { id = "g_default", text = "Rope, bread, flasks and thread, and not much of any of it, so buy what you need before the soldiers do. The bread's three days old, but the weevils haven't found it yet, so it's practically fresh." },
     { id = "g_back", when = { metBefore = true }, text = "Browsing again? I've a bit more stock since the last wagon, but don't get excited." },
     { id = "g_away", when = { away = 14 }, text = "Nearly {away} without your custom, and I've had three wagons and one ambush since. Buy something before the soldiers clear me out again." },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear somebody at the Pointe got talked into a bad bargain lately, and your name came up. I count my change twice anyway, so go on and browse." },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "Somebody at the Pointe got talked into a bad bargain lately, and your name came up. I count my change twice anyway, so go on and browse." },
   },
 
   notice = {
@@ -662,7 +662,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Better than they were, though I count the bandages every morning and every morning there are fewer. Witherbark arrows go deep and the ogres don't leave much to mend at all, so the healers we have are worn to the bone." } },
       choices = {
         { text = "I'll spend tonight among the wounded. Count me in.", next = "BACK", reply = "Good, I'll put you to work. Bring bandages if you have them, and patience if you don't.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Healers have to ration themselves. Not everyone can be saved.", next = "BACK", reply = "I know it, and I hate it, but you're right. I'll show you who's past saving.", fx = { align = { light = -1 } } },
+        { text = "Healers have to ration themselves. Not everyone can be saved.", next = "BACK", reply = "I hate it, but you're right. I'll show you who's past saving.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

@@ -178,7 +178,7 @@ P:Views { topic = "stonewrought_dam", views = {
     { id = "b", text = "Seven generations of the Hinderweir family have kept that dam, and they ought to know. They've never once let it crack." },
   } },
   { id = "fear", text = "If the Dark Irons ever crack that dam, Thelsamar drowns.", fx = { opinion = { stonewrought_dam = "fear" }, trait = { cautious = 1 } }, replies = {
-    { id = "a", text = "Aye, an' the whole lower loch with it, so there are guards on the walls day an' night, an' they don't laugh much." },
+    { id = "a", text = "Och, an' the whole lower loch with it, so there are guards on the walls day an' night, an' they don't laugh much." },
     { id = "b", text = "It's what keeps the engineers up at night. The Dark Irons have tried before, and they don't give up easily." },
   } },
   { id = "joke", text = "All that stone just to hold a lake still. Dwarves do love a project.", fx = { align = { order = -1 }, opinion = { stonewrought_dam = "amuse" }, trait = { witty = 1 } }, replies = {

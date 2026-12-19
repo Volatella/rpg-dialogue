@@ -218,7 +218,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else, then.", next = "BACK" } },
     },
     found_true = {
-      lines = { { id = "ft_default", text = "Of course he did, the old goat. Well, I'll bring him his brushes and a stern word, and he'll listen to neither, and we'll get on with it." } },
+      lines = { { id = "ft_default", text = "He would, the old goat. Well, I'll bring him his brushes and a stern word, and he'll listen to neither, and we'll get on with it." } },
       choices = { { text = "Can we turn to something else, then?", next = "BACK" } },
     },
   },
@@ -420,7 +420,7 @@ P:NPC {
       },
     },
     hnt_change = {
-      lines = { { id = "hc_d", text = "Of course they are, because they drink the same water as the naga and the cultists. A hunter sees it first in the eyes and the coat, long before it shows in the temper, so if you take a beast near Blackfathom, watch it for a season before you trust it at your back." } },
+      lines = { { id = "hc_d", text = "Sadly, yes, because they drink the same water as the naga and the cultists. A hunter sees it first in the eyes and the coat, long before it shows in the temper, so if you take a beast near Blackfathom, watch it for a season before you trust it at your back." } },
       choices = { { text = "I'll watch my companion closely. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
@@ -518,7 +518,7 @@ P:NPC {
     },
     x5_book = {
       lines = {
-        { id = "x5_book_default", text = "I keep it under my cloak, the names of every traveller I've sent south who would tell me their name. Some come back and I put a mark by them, and some don't, and I leave their names as they are." },
+        { id = "x5_book_default", text = "Under my cloak I carry the names of every traveller I've sent south who would tell me their name. Some come back and I put a mark by them, and some don't, and I leave their names as they are." },
       },
       choices = {
         { text = "You never strike out the ones who don't return?", next = "x5_book2" },
@@ -641,7 +641,7 @@ P:NPC {
     },
     w_hear2 = {
       lines = {
-        { id = "w_hear2_default", text = "I keep their names in a little book, the ones who would tell me, and I strike nothing out until I am certain. There are many names in it with no mark beside them, and I prefer it so. A Sentinel learns to live with not knowing." },
+        { id = "w_hear2_default", text = "Their names go in a little book, the ones who would tell me, and I strike nothing out until I am certain. There are many names in it with no mark beside them, and I prefer it so. A Sentinel learns to live with not knowing." },
         { id = "w_hear2_w1", when = { race = "Human" }, text = "Your people came here from across the sea to fight for a forest that was never yours. I write your names a little more carefully, for that." },
       },
       choices = {
@@ -946,7 +946,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Dig around the trees, not through them, and keep yer pick sharp. A dull pick works ye twice as hard for half the ore." } },
     explorers_league = { { id = "tp_explorers_league", text = "Hollee and Remtravel and their lot, digging up elf ruins up and down the coast. Good folk, if ye can keep them from wandering." } },
     furbolgs = { { id = "tp_furbolgs", text = "The Blackwood up north have gone mad, and nobody can tell me why. I keep well clear of their camps." } },
-    _none = { { id = "tp_none", text = "Never heard of it. If it's not rock or rain, I've no opinion on it, and that's rare." } },
+    _none = { { id = "tp_none", text = "Means nothing to me. If it's not rock or rain, I've no opinion on it, and that's rare." } },
   },
 }
 

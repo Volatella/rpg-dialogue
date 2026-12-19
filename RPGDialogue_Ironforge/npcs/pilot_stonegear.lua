@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha! It's you! Hop on, and I'll give ye a ride on Trollplow, treads an' all!" },
-    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the treads, and mind yer business." },
+    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Clear the treads, an' mind yer business." },
     { id = "g_depot", text = "Mind the treads, {g:lad|lass}! Trollplow doesn't stop fer pedestrians." },
     { id = "g_back", when = { metBefore = true }, text = "Ha! Back fer more, are ye? Good; I like a face that comes back." },
     { id = "g_den", when = { questActive = TODO_QUEST("The Grizzled Den") }, text = "Been tae the Grizzled Den yet? Those wendigos are fierce, so bring me their manes an' keep yer own hide in one piece." },
@@ -140,7 +140,7 @@ P:NPC {
     sw_brigade = {
       lines = {
         { id = "swb_default", text = "Fight in it? We were half the reason the Horde never broke the gates o' Ironforge! The old brigade had cannon on the walls an' demolition squads in the passes, an' when the Alliance came up the road, our lads blew the orcs' bridges out from under them faster than they could build new ones." },
-        { id = "swb_gnome", when = { race = "Gnome" }, text = "Aye, an' yer folk with us, for the gnomes built the flyin' machines an' we built everythin' that rolled or blew up. The Horde never broke the gates o' Ironforge, an' I'd say a fair share o' the credit goes tae dwarven blackpowder an' gnomish cleverness, in that order." },
+        { id = "swb_gnome", when = { race = "Gnome" }, text = "Yer folk with us, too, for the gnomes built the flyin' machines an' we built everythin' that rolled or blew up. The Horde never broke the gates o' Ironforge, an' I'd say a fair share o' the credit goes tae dwarven blackpowder an' gnomish cleverness, in that order." },
       },
       choices = {
         { text = "And now the Brigade guards Dun Morogh against troggs.", next = "sw_brigade_now" },

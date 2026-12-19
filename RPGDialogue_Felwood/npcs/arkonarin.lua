@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you, thank Elune! Keep your voice down, but I've never been so glad to see anyone in my life." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep your voice down. You came back, but I'd rather it had been someone I could trust with the key." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quiet. You came back, but I'd rather it had been someone I could trust with the key." },
     { id = "g_default", text = "Keep your voice down! The cultists pass along this path near every night, and they have sharp ears." },
     { id = "g_key", when = { questActive = TODO_QUEST("A Strange Red Key") }, text = "Is that a key in your hand? Please, tell me that's a key." },
     { id = "g_ready", when = { questActive = TODO_QUEST("Rescue From Jaedenar") }, text = "Trey's sword first, then out. Stay close and don't stop for anything." },
@@ -86,7 +86,7 @@ P:NPC {
         { id = "tr_default", text = "Rakaiah, they call her, and she laughs while she works. I don't want revenge, I tell myself, but then I hear that laugh again and I know I'm lying." },
       },
       choices = {
-        { text = "Revenge won't bring him back. Get home first.", next = "BACK", reply = "I know it won't, and I know you're right, but it's hard to hear down here. Get me out, and I'll think about it after.", fx = { align = { light = 1 } } },
+        { text = "Revenge won't bring him back. Get home first.", next = "BACK", reply = "It won't, and you're right, but it's hard to hear down here. Get me out, and I'll think about it after.", fx = { align = { light = 1 } } },
         { text = "Then let her hear you laugh last.", next = "BACK", reply = "Elune, I like that, and I'll hold you to it. Let her hear me laugh when the Sentinels come.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

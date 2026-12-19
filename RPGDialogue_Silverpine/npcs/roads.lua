@@ -18,7 +18,7 @@ P:NPC {
     { id = "g_road", text = "Quietly, please. Every tree in this forest has ears, and some of them have teeth as well." },
     { id = "g_xremember", when = { origin = "forsaken_scourge_remembered" }, text = "You remember the Scourge years, don't you? Then you'll remember how quietly the dead moved through these pines, so move like that again, please, because the worgen hear everything else." },
     { id = "g_away", when = { away = 14 }, text = "For {away} I've walked these roads alone, which I didn't enjoy one bit. Quietly now, though; the trees are listening." },
-    { id = "g_word_intimidated", when = { word = "intimidated" }, text = "I hear you made someone back down at the Sepulcher. I wish you'd come along at night and do the same to the worgen." },
+    { id = "g_word_intimidated", when = { word = "intimidated" }, text = "Someone at the Sepulcher backed down to you, they say. I wish you'd come along at night and do the same to the worgen." },
   },
 
   notice = {
@@ -288,8 +288,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "That they run like wolves and stand like men, and you'll find both kinds of print in the same mud. Where the prints turn upright, they're thinking, and that's when you should leave." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That they run like wolves and stand like men, and your {pet} will smell them before you see either kind of print. Where the prints turn upright, they're thinking, and that's when you should leave." },
+        { id = "xhuntcl_default", text = "They run like wolves and stand like men, and you'll find both kinds of print in the same mud. Where the prints turn upright, they're thinking, and that's when you should leave." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Worgen run like wolves and stand like men, and your {pet} will smell them before you see either kind of print. Where the prints turn upright, they're thinking, and that's when you should leave." },
       },
       choices = {
         { text = "I'll report what I find, Yorick, and leave it there.", next = "BACK", reply = "Good. Leave the following to me; I know these woods.", fx = { align = { order = 1 } } },

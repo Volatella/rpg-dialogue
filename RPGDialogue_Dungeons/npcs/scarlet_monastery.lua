@@ -19,7 +19,7 @@ P:NPC {
     third = "{name} found Vorrel Sengutz dying on the Scarlet Crusade's interrogation table.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back. Thank the Dark Lady, a face I can bear to look upon before the end." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've returned. Thank the Dark Lady, a face I can bear to look upon before the end." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Footsteps again. Have you come to finish what Vishas began, or merely to watch me fade?" },
     { id = "g_default", text = "Not... not the interrogator. Thank the Dark Lady, someone else at last." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "Living, and Alliance besides. Have you come to finish what Vishas started, or merely to watch?" },
@@ -44,7 +44,7 @@ P:NPC {
 
 
     vs_learn = {
-      lines = { { id = "vsl_1", text = "That the Monastery is four houses under one roof. The dead mage Thalnos in the graveyard outside, the Houndmaster and Arcanist Doan among the books, Herod drilling his men in the armoury, and in the cathedral, Mograine and Whitemane, who are the heart of it all." } },
+      lines = { { id = "vsl_1", text = "I learned the Monastery is four houses under one roof. The dead mage Thalnos in the graveyard outside, the Houndmaster and Arcanist Doan among the books, Herod drilling his men in the armoury, and in the cathedral, Mograine and Whitemane, who are the heart of it all." } },
       choices = {
         { text = "Tell me about Mograine and Whitemane.", next = "vs_learn2" },
         { text = "Can we turn to something else?", next = "BACK" },

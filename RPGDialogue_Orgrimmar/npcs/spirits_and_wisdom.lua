@@ -670,7 +670,7 @@ P:NPC {
     jd_ca_cutting = {
       lines = { { id = "jd_ca_cutting_l", text = "I burned it, mon, out in the yard, and I said sorry to it first, because it never chose to be twisted. Then I said sorry to my seedlings for bringing it home in the first place." } },
       choices = {
-        { text = "You apologized to both of them?", next = "BACK", reply = "Of course, mon. One be a victim and the others be my family, and both deserve good manners.", fx = { affinity = 1 } },
+        { text = "You apologized to both of them?", next = "BACK", reply = "Ya, mon. One be a victim and the others be my family, and both deserve good manners.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

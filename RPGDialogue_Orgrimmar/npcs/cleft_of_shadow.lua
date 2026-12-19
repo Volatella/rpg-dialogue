@@ -18,12 +18,12 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back down into the Cleft, and you didn't make a sound. I'd almost call that pride I'm feeling, {class}, and I rarely do." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Down into the Cleft again, and you didn't make a sound. I'd almost call that pride I'm feeling, {class}, and I rarely do." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back so soon? I heard you coming from the top of the ramp, which tells me you've learned nothing. Speak quietly and be gone." },
     { id = "g_hi", text = "Come in out of the light, {class}. Nobody in the Cleft likes being looked at too closely, not even the orcs who built it." },
     { id = "g_back", when = { metBefore = true }, text = "You found your way back down here, and without a guide this time. I'm almost proud of you." },
     { id = "g_stealth", when = { stealthed = true }, text = "I can hear you breathing, you know. Come out and talk properly." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear someone in the city caught you in a lie, which is careless. A good lie is never caught, only forgotten." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word drifts down here that someone in the city caught you in a lie, which is careless. A good lie is never caught, only forgotten." },
   },
 
   notice = {
@@ -210,7 +210,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "My next student's late, so you may as well have his minutes. Be quick about it." },
-        { id = "h_again2", text = "I keep a tally of wasted minutes, you know, and I've just started a new column for you." },
+        { id = "h_again2", text = "My tally of wasted minutes runs long, you know, and I've just started a new column for you." },
         { id = "h_again3", text = "You've used four minutes so far, which is about average for someone who hasn't been bitten yet." },
       },
       choices = {
@@ -319,7 +319,7 @@ P:NPC {
       lines = { { id = "ls_default", text = "Once is a lesson and twice is a funeral, so tell me you drew a fresh circle afterward instead of shouting at it. The void doesn't care how loud you are, only how sure." } },
       choices = {
         { text = "I drew a fresh one, and bound it again.", next = "BACK", reply = "Fresh and bound again? You'll do. Most of them run to Kurgul crying instead, and Kurgul feeds them tea." },
-        { text = "I shouted at it, honestly.", next = "BACK", reply = "Of course you did. Draw a hundred circles tonight, and don't come back until your wrist aches." },
+        { text = "I shouted at it, honestly.", next = "BACK", reply = "I thought as much. Draw a hundred circles tonight, and don't come back until your wrist aches." },
       },
     },
     stones = {
@@ -545,7 +545,7 @@ P:NPC {
       choices = { { text = "Let's talk about something else.", next = "BACK" } },
     },
     imp_fire = {
-      lines = { { id = "if_default", text = "Of course it won't, because it's bored and it wants you to look at it. Give it something to burn on purpose, a quilboar or a centaur, and it'll leave your bedroll alone." } },
+      lines = { { id = "if_default", text = "No, it won't, because it's bored and it wants you to look at it. Give it something to burn on purpose, a quilboar or a centaur, and it'll leave your bedroll alone." } },
       choices = { { text = "Something to burn on purpose. Got it.", next = "BACK" } },
     },
     succ = {
@@ -850,7 +850,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     cp_blunt = {
-      lines = { { id = "cb_default", text = "Of course it does, because it's a reagent stall and sulfur is a reagent. You'd be more worried if it smelled of flowers, believe me, because down here a sweet smell usually means poison." } },
+      lines = { { id = "cb_default", text = "Well, it would, because it's a reagent stall and sulfur is a reagent. You'd be more worried if it smelled of flowers, believe me, because down here a sweet smell usually means poison." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     cp_flatter = {

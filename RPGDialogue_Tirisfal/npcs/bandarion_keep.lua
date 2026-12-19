@@ -343,7 +343,7 @@ P:NPC {
       { id = "wo_3", text = "Watch your temper in Brill, if you wear the Light. The Deathguard there remember the Crusade's paladins, and they don't always stop to ask which kind you are." },
     },
     worries = {
-      { id = "wy_1", text = "That the Dark Lady will one day decide we're more trouble than we're worth. I build every wall here as though this season might be our last, and I pray I'm wrong." },
+      { id = "wy_1", text = "My worry is that the Dark Lady will one day decide we're more trouble than we're worth. I build every wall here as though this season might be our last, and I pray I'm wrong." },
       { id = "wy_2", text = "The young ones who come to us, still flinching from the Light. I worry I'm asking them to bear a pain that will break them before it makes them stronger." },
       { id = "wy_3", text = "I worry about the first Tarnished I tried to save. I lost two brothers bringing him in, and he turned on us anyway, and I still don't know if I was wrong to try." },
     },
@@ -409,7 +409,7 @@ P:NPC {
     { id = "g_default", text = "Welcome home, friend. Watch the gate; it sticks." },
     { id = "g_back", when = { metBefore = true }, text = "In one piece, I see. That's more than the murlocs can say." },
     { id = "g_murloc", when = { questActive = TODO_QUEST("Murlocs at the Gates") }, text = "These murlocs just don't quit, do they? Keep at it." },
-    { id = "g_paladin", when = { class = "PALADIN", race = "Scourge" }, text = "Good to see you, {g:brother|sister}. The Light keep you, even when it stings." },
+    { id = "g_paladin", when = { class = "PALADIN", race = "Scourge" }, text = "Well met, {g:brother|sister}. The Light keep you, even when it stings." },
   },
 
   notice = {
@@ -423,7 +423,7 @@ P:NPC {
   nodes = {
     brt_first = {
       lines = {
-        { id = "brt_first_d", narr = "He smiles a little ruefully and scratches at the gate's rusted hinge.", text = "That they're welcome, first of all, because nobody's told them so since they woke. Then I show them where the bunks are and warn them that the Light will hurt the first time they call on it here. Most of them don't believe me until they try, and then they come and find me at the gate." },
+        { id = "brt_first_d", narr = "He smiles a little ruefully and scratches at the gate's rusted hinge.", text = "I tell them they're welcome, first of all, because nobody's told them so since they woke. Then I show them where the bunks are and warn them that the Light will hurt the first time they call on it here. Most of them don't believe me until they try, and then they come and find me at the gate." },
       },
       choices = {
         { text = "What do you say when they come to find you?", next = "brt_fi_after" },
@@ -627,7 +627,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and I'll admit I'm glad of it. I've counted the crates twice, and they're fuller because of you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Unless you're carrying lumber, I've nothing to give you and no time to talk." },
-    { id = "g_default", text = "Mind the crates. They're the only thing standing between us and starving, and I've counted them twice." },
+    { id = "g_default", text = "Hands off the crates. They're the only thing standing between us and starving, and I've counted them twice." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the camp? Unless you're carrying lumber, I'm afraid I've nothing to give you." },
     { id = "g_repairs", when = { questActive = TODO_QUEST("Making Repairs") }, text = "I need twelve pieces of good lumber from the root cellar in Shadowvale. I'll be here counting what we haven't got." },
   },
@@ -1587,7 +1587,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "The forge doesn't like waiting." },
         { id = "h_again2", text = "Hammering doesn't stop my ears, so carry on." },
-        { id = "h_again3", text = "Mind the sparks while you talk." },
+        { id = "h_again3", text = "Stand clear of the sparks while you talk." },
       },
       choices = {
         { text = "Are you kin to Aramis Hammerhand?", next = "aramis" },
@@ -1662,7 +1662,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome, friend. Walk with me to the tower, if you like; it's a long way, and better shared." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "On my road again? It's quiet, and I'd prefer it stayed that way, so say what you need and let me be." },
     { id = "g_default", text = "The road's quiet for now, though it rarely stays that way." },
-    { id = "g_back", when = { metBefore = true }, text = "Good to see you again. Walk with me a bit, if you like; I've a long way to the tower." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, you again. Walk with me a bit, if you like; I've a long way to the tower." },
   },
 
   notice = {
@@ -2145,7 +2145,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "That door's come off its hinges again, but I'm listening." },
-        { id = "h_again2", text = "I know every stone of this place, so try me." },
+        { id = "h_again2", text = "There's not a stone of this place I don't know, so try me." },
         { id = "h_again3", text = "Questions about the old place are my favourite kind." },
       },
       choices = {
@@ -2438,7 +2438,7 @@ P:NPC {
       },
     },
     squire_scarlet = {
-      lines = { { id = "ss_default", text = "I know, and that's the part that frightens me. If he lived, he's likely wearing red now, and one day I'll be on a wall and he'll be at the gate, and neither of us will know the other." } },
+      lines = { { id = "ss_default", text = "Yes, and that's the part that frightens me. If he lived, he's likely wearing red now, and one day I'll be on a wall and he'll be at the gate, and neither of us will know the other." } },
       choices = {
         { text = "And if you did know him?", next = "squire_stance" },
         { text = "I'd like to talk about something else.", next = "BACK" },

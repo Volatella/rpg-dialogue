@@ -203,7 +203,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You have taste, my friend, true taste! It is rare, and Bartolo treasures it." },
+      { id = "dp_rg", text = "Taste, my friend, true taste! It is rare, and Bartolo treasures it." },
     },
     grievance = {
       { id = "dp_gv", text = "You have insulted the great Bartolo, and the great Bartolo does not forgive so easily." },

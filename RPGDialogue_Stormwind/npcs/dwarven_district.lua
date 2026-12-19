@@ -45,7 +45,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "My old masters in Ironforge would say the stone and the fire are titan-made and need no spirits. But I've known shamans who could make a forge sing." } },
       choices = {
-        { text = "A smith's honest work and a shaman's listening go well together.", next = "BACK", reply = "Aye, an' I'll admit it aloud, though my old masters would choke on their beards tae hear it.", fx = { align = { honor = 1 } } },
+        { text = "A smith's honest work and a shaman's listening go well together.", next = "BACK", reply = "I'll say so aloud, too, though my old masters would choke on their beards tae hear it.", fx = { align = { honor = 1 } } },
         { text = "Titan-made or not, I'll work my own way.", next = "BACK", reply = "Ha, the dwarf in ye talkin', an' I'll no' argue. Just mind the fire doesnae mind ye.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -239,7 +239,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Some o' the old-timers grumble about orc magic, but no' me. Ye're one o' ours, an' ye buy from the right shop, which matters more." } },
       choices = {
-        { text = "A fair price is what keeps a smith's customers coming back.", next = "BACK", reply = "Aye, an' I'm cheaper than the Bazaar, an' prouder of it besides.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A fair price is what keeps a smith's customers coming back.", next = "BACK", reply = "True enough, an' I'm cheaper than the Bazaar, an' prouder of it besides.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell cheap coal as good coal; most smiths can't tell.", next = "BACK", reply = "Every smith can tell, the moment it fails tae take the heat, an' they'll come lookin' for ye.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll always buy honest dwarven goods, Kaita.", next = "BACK", reply = "Good on ye! Ye'll find nae better goods west o' Dun Morogh.", fx = { align = { honor = 1 } } },
         { text = "The Trade District has bargains too. You're too proud.", next = "BACK", reply = "Bargains, aye, an' half o' them break in a month. Proud I am, an' rightly so.", fx = { align = { honor = -1 } } },
@@ -650,7 +650,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I miss it every day. I came tae help rebuild Stormwind an' teach miners, an' when I've taught enough I'll go home, where the rock has some backbone." } },
       choices = {
-        { text = "A miner earns his ore with honest sweat and a sharp pick.", next = "BACK", reply = "Aye, an' every vein I ever worked in Dun Morogh taught me the same.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A miner earns his ore with honest sweat and a sharp pick.", next = "BACK", reply = "Every vein I ever worked in Dun Morogh taught me the same thing.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Don't dig when you can buy another miner's claim cheap.", next = "BACK", reply = "An' when his claim runs dry, ye'll have nae idea where tae dig next.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Finish the work properly, Gelman, then go home with honour.", next = "BACK", reply = "Aye, that's the plan, an' I'll leave 'em a few good miners tae show for it.", fx = { align = { order = 1 } } },
         { text = "Go home now. Stormwind can dig its own mines.", next = "BACK", reply = "They'd collapse half the hills inside a year, an' I'd never hear the end o' it. I'll finish first.", fx = { align = { order = -1 } } },
@@ -681,7 +681,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Once, an' he got as far as the canal before I caught him, an' I'm no' a fast dwarf. Ore's heavy, which is the one thing every thief forgets until he's carryin' it." } },
       choices = {
-        { text = "A thief who's caught should pay it back, and that's fair.", next = "BACK", reply = "Aye, an' he did, every ounce, an' a week o' sweepin' my tunnels besides.", fx = { align = { honor = 1 } } },
+        { text = "A thief who's caught should pay it back, and that's fair.", next = "BACK", reply = "An' so he did, every ounce, an' a week o' sweepin' my tunnels besides.", fx = { align = { honor = 1 } } },
         { text = "Ore's heavy, so a cleverer thief would've taken coin.", next = "BACK", reply = "A cleverer thief, aye, but I've never met one o' those near the canal. They're all thick.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -700,7 +700,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Aye, an' more than ye'd think, for both are about knowin' where tae strike an' how hard. A good miner reads the seam like a good warrior reads a foe, an' I've two crooked fingers from the day I swung wild at a copper seam in Dun Morogh." } },
+      lines = { { id = "xwarcl_default", text = "More than ye'd think, for both are about knowin' where tae strike an' how hard. A good miner reads the seam like a good warrior reads a foe, an' I've two crooked fingers from the day I swung wild at a copper seam in Dun Morogh." } },
       choices = {
         { text = "Patience and a well-placed blow. That's the secret of both.", next = "BACK", reply = "Aye, that's it exactly. Ye'll make a fine miner if ye ever tire o' fightin'.", fx = { align = { order = 1 } } },
         { text = "Swinging hard solves most problems, stone or foe.", next = "BACK", reply = "Most problems, aye, an' then the ceilin' comes down. Swing smart, no' just hard.", fx = { align = { order = -1 } } },

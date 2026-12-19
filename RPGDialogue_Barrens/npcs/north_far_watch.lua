@@ -192,7 +192,7 @@ P:NPC {
       },
     },
     women = {
-      lines = { { id = "w_default", text = "I know it, and I've never said otherwise. My quarrel is with one woman and one promotion, and if the whole Barrens wants to make it into more than that, they can do it without my help." } },
+      lines = { { id = "w_default", text = "I've never said otherwise, and I won't now. My quarrel is with one woman and one promotion, and if the whole Barrens wants to make it into more than that, they can do it without my help." } },
       choices = {
         { text = "Then keep the quarrel small and fair.", next = "BACK", reply = "Small and fair is how I've kept it, whatever the gossip says. If you hear different at the Crossroads, tell them Kargal said so himself.", fx = { align = { honor = 1 } } },
         { text = "Then say it to her face, not to strangers.", next = "BACK", reply = "I have, and she laughed, and then she gave me Far Watch. Maybe she had the right of it, but I'll grumble to whoever I like.", fx = { align = { honor = -1 }, affinity = -1 } },
@@ -205,7 +205,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I did my years in the internment camps, crossed the sea with the Warchief, and held every wall in Durotar that needed holding. Now I hold this hill." } },
     sergra = { { id = "tp_sergra", text = "Sergra commands the Crossroads, and she does it well, and I'll deny I ever said that.", next = "sergra" } },
     burning_blade = { { id = "tp_bb", text = "A cult of demon-lovers who should have died with the old Horde. They squat on Dreadmist Peak to the north." } },
-    _none = { { id = "tp_none", text = "Never heard of it, grunt, and up on this hill, I hear about everything eventually." } },
+    _none = { { id = "tp_none", text = "Name means nothing to me, grunt, and up on this hill, I hear about everything eventually." } },
   },
 }
 
@@ -224,7 +224,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, {class}, and with your skin still whole. Good; there are few enough I trust to know what I know." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Whole skin and all, {class}. Good; there are few enough I trust to know what I know." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your voice down and your distance as well; I'm not yet sure which side you'll end up serving." },
     { id = "g_default", text = "Come closer, {class}, and keep your voice down. The hills carry sound all the way to Thorn Hill." },
     { id = "g_seed", when = { questActive = TODO_QUEST("The Demon Seed") }, text = "Have you found the stone yet? The longer it stays whole, the more the cult on Dreadmist Peak draws from it." },
@@ -407,7 +407,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "That's a tread I'm glad to hear on my mountain. Come, sit by the forge and tell an old blind smith what your armor has been through." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Those footsteps again. Say what you want, {class}, and be quick about it; an old smith has iron cooling and little patience for idle visitors." },
     { id = "g_default", text = "Footsteps on my mountain. Come closer, {class}, because my eyes gave up long ago and my ears do all the work now." },
-    { id = "g_back", when = { metBefore = true }, text = "I know that tread, and that rattle of loose buckles. Sit, and let me hear what you've been hitting." },
+    { id = "g_back", when = { metBefore = true }, text = "That tread I'd know anywhere, and that rattle of loose buckles. Sit, and let me hear what you've been hitting." },
     { id = "g_war", when = { class = "WARRIOR", metBefore = true }, text = "That's a warrior's walk, heavy on the heel. Uzzek's lot always walk like that, as if the ground owed them something." },
   },
 

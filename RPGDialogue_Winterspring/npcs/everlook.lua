@@ -561,7 +561,7 @@ P:NPC {
     dalaran = { { id = "tp_dalaran", text = "Dalaran's mages build everything with magic and nothing with gears, which I think is very lazy of them. I'd love a look at their workshops all the same." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Darkmoon Faire has the best mechanical wonders in the world, and I'm going to have something on display there one day. It'll be furry, and someone will scream." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw are big and furry and very polite, and they'd make a wonderful test subject for my latest work. They said no, rather firmly." } },
-    _none = { { id = "tp_none", text = "Never heard of it, but does it have gears? If it has gears, I can probably make it louder by at least a third." } },
+    _none = { { id = "tp_none", text = "Can't say I have, but does it have gears? If it has gears, I can probably make it louder by at least a third." } },
   },
 }
 
@@ -583,7 +583,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "The Light has kept you these {away}, I see. Welcome back to Everlook, and come warm yourself by the fire." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown since we first met, and I can see the Light's work in it, or at least a long stretch of hard road. The Dawn always has need of hands as steady as yours have become." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Everlook has been speaking well of you, and the traders here don't praise anyone for free, so I'd say you've earned it, and I thank you." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I hear someone in town parted from you in anger, and I'd not take sides without hearing both, though I'll say the Dawn's work always goes better when the living aren't quarreling." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "Word is someone in town parted from you in anger, and I'd not take sides without hearing both, though I'll say the Dawn's work always goes better when the living aren't quarreling." },
   },
 
   notice = {
@@ -843,7 +843,7 @@ P:NPC {
       },
       choices = {
         { text = "She deserves to hear the truth, plainly.", next = "BACK", reply = "Perhaps she does, and perhaps I'm a coward for waiting. When the word comes, whatever it is, I'll give it to her honestly, and I'll sit with her after.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Some truths are kinder left unsaid.", next = "BACK", reply = "I keep telling myself so, and I'm afraid it's mostly for my own sake. Light grant I never have to choose between hope and truth for her.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Some truths are kinder left unsaid.", next = "BACK", reply = "I tell myself so each morning, and I'm afraid it's mostly for my own sake. Light grant I never have to choose between hope and truth for her.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

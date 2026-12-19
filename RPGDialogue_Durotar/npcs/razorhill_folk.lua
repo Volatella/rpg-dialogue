@@ -154,7 +154,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know food, fire, and which grunt steals from the pot, so ask." } },
+    knows = { { id = "tp_knows", text = "Ask me about food, fire, or which grunt steals from the pot." } },
     background = { { id = "tp_bg", text = "I cooked for a warband, then in the camps, and now for the garrison, and it's the same pot inside different walls." } },
     advice = { { id = "tp_ad", text = "Eat when you can. The Barrens won't feed you, and neither will I if you're late." } },
     echo_isles = { { id = "tp_echo", text = "The Echo Isles have the best eggs in Durotar and the worst trolls, so I send others to fetch them." } },
@@ -300,7 +300,7 @@ P:NPC {
       },
     },
     sc_truth = {
-      lines = { { id = "sct_default", text = "That the humans at Tiragarde Keep weren't packing up to leave, for one. Gar'Thok didn't like hearing it, but he liked it better than finding out on his own." } },
+      lines = { { id = "sct_default", text = "The truth was that the humans at Tiragarde Keep weren't packing up to leave, for one. Gar'Thok didn't like hearing it, but he liked it better than finding out on his own." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
@@ -487,7 +487,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know beasts, mon, and the hunters who forget them." } },
+    knows = { { id = "tp_knows", text = "Beasts be my business, mon, and the hunters who forget them." } },
     background = { { id = "tp_bg", text = "I be Darkspear, from the isles, and the only troll in Razor Hill who know a wolf's moods." } },
     advice = { { id = "tp_ad", text = "Never feed a wolf from your hand while it be hungry, mon. It will not mean to take the fingers." } },
     _none = { { id = "tp_none", text = "If it not eat hay or meat, mon, I not know it." } },

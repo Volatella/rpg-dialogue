@@ -203,7 +203,7 @@ P:NPC {
     centaur = { { id = "tp_centaur", text = "The centaur come up the mountain about once a month, and once a month we discover the walls are a bit lower than we thought. I sell a lot of arrows the week after." } },
     maraudon = { { id = "tp_maraudon", text = "The druids say Maraudon is a poisoned tomb full of crystals, and a fellow came up last week with his pockets full of them and his face full of thorns. I bought the crystals, I'm not proud." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay ships charge me double for everything because Desolace is so far from anywhere. They're right, which doesn't make me like it." } },
-    theramore = { { id = "tp_theramore", text = "I hear Theramore has a market with fish and vegetables and roofs, all at once. I'll go someday, when the dust lets me out." } },
+    theramore = { { id = "tp_theramore", text = "Somebody told me Theramore has a market with fish and vegetables and roofs, all at once. I'll go someday, when the dust lets me out." } },
     _none = { { id = "tp_none", text = "No idea, friend. Ask Innkeeper Lyshaerya; travelers tell her everything." } },
   },
 }

@@ -13,7 +13,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you, friend. Step where I step, and I'll show you where the best rabbits run." },
+    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Glad you came, friend. Step where I step, and I'll show you where the best rabbits run." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Step where you like, then; I'll not be warning you about the traps today." },
     { id = "g_traps", text = "Step where I step, friend. There are traps all through here." },
     { id = "g_fur", text = "Bring me something with fur on it." },

@@ -584,7 +584,7 @@ P:NPC {
       choices = { { text = "Your secret is safe. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     sara = {
-      lines = { { id = "sa_default", text = "I know, but she has the best ideas, and when I have ideas they're mostly about the same thing she already thought of. I don't mind carrying the flag." } },
+      lines = { { id = "sa_default", text = "Maybe, but she has the best ideas, and when I have ideas they're mostly about the same thing she already thought of. I don't mind carrying the flag." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
   },
@@ -610,7 +610,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome, welcome, friend! There's always a table for you. Sit, sit." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome. A table will be free in a moment. Or perhaps not." },
     { id = "g_default", text = "Welcome, welcome, friend, and sit yourself down. There'll be a table free in a moment, I'm sure of it, once Lynn has cleared the plates." },
-    { id = "g_back", when = { metBefore = true }, text = "I know you, don't I? You've stayed with us before, and you'll have your usual." },
+    { id = "g_back", when = { metBefore = true }, text = "Haven't I seen you before? You've stayed with us before, and you'll have your usual." },
   },
   notice = {
     { id = "n_priest", cat = "class", when = { class = { "PRIEST", "PALADIN" } },
@@ -781,7 +781,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, there ye are! Come in, the maps are in order, an' I've a new one to show ye!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the maps. Don't touch them. What do ye want?" },
-    { id = "g_default", text = "Mind the maps, {g:lad|lass}, they're in an order even if ye cannae see it! Now then, what can the Explorers' League do for ye?" },
+    { id = "g_default", text = "Hands off the maps, {g:lad|lass}, they're in an order even if ye cannae see it! Now then, what can the Explorers' League do for ye?" },
     { id = "g_back", when = { metBefore = true }, text = "Ach, it's yerself again. Step over the big chart there, the ink's not dry." },
   },
   notice = {
@@ -884,7 +884,7 @@ P:NPC {
         { text = "An inn seems an odd place to work.", next = "inn" },
         { text = "A swamp is a strange place for a dwarf.", next = "swamp" },
         { text = "What's the League after, really?", next = "yleague" },
-        { text = "What news would you send Ironforge?", next = "BACK", when = { race = "Dwarf" }, reply = "That the marsh hides more than mud, and I need more paper and another pair o' boots. Tell Magellas I'm still alive, if ye see him." },
+        { text = "What news would you send Ironforge?", next = "BACK", when = { race = "Dwarf" }, reply = "Tell them the marsh hides more than mud, and I need more paper and another pair o' boots. Tell Magellas I'm still alive, if ye see him." },
         { text = "Tell me about Lillian at the inn.", next = "ylillian" },
         { text = "Have you found anything valuable?", next = "yvaluable" },
         { text = "What does the League think of your findings?", next = "w7_league" },
@@ -905,8 +905,8 @@ P:NPC {
     },
     w7_league2 = {
       lines = {
-        { id = "w7_league2_l1", text = "That there's titan work under this marsh, older than the ogre mounds and older than the dragons, and that the black flight knows it. Why else would a broodmother settle in a bog, when she could have a mountain?" },
-        { id = "w7_league2_l2", when = { race = "Dwarf" }, text = "That there's titan work under this marsh, and that the black dragons know it. Ye'll understand, bein' one of us; we were made from the stone, and I can feel it humming under the peat at night. Somethin's down there." },
+        { id = "w7_league2_l1", text = "I think there's titan work under this marsh, older than the ogre mounds and older than the dragons, and that the black flight knows it. Why else would a broodmother settle in a bog, when she could have a mountain?" },
+        { id = "w7_league2_l2", when = { race = "Dwarf" }, text = "I'm certain there's titan work under this marsh, and that the black dragons know it. Ye'll understand, bein' one of us; we were made from the stone, and I can feel it humming under the peat at night. Somethin's down there." },
       },
       choices = {
         { text = "That's a bold theory.", next = "BACK", reply = "Aye, and I'll prove it, if the bog doesnae swallow me first." },

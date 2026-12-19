@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I didn't think I'd ever be glad to see someone up here, but I am, and I mean that." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you, you're back! I didn't think I'd ever be glad to see someone up here, but I am, and I mean that." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm, it's you once more. I've learned to be careful of people who keep turning up where the Grimtotem are, so say your piece." },
     { id = "o_grim_redeem", when = { opinion = { grimtotem = "redeemable" } }, text = "They say you think the Grimtotem can be redeemed. Arnak killed my brother in front of me, so I do not want to hear it today." },
     { id = "g_whisper", text = "Quietly, please. The Grimtotem guards come by when they hear voices." },
@@ -35,7 +35,7 @@ P:NPC {
   nodes = {
     dd_arnak = {
       lines = {
-        { id = "dd_ar_default", text = "I know, and I'm grateful, truly. But my brother is still gone, and Arnak's death doesn't bring him back, and some nights I still wake up thinking I'm in that camp. Do you think it gets easier?" },
+        { id = "dd_ar_default", text = "I'm grateful, truly, I am. But my brother is still gone, and Arnak's death doesn't bring him back, and some nights I still wake up thinking I'm in that camp. Do you think it gets easier?" },
       },
       choices = {
         { text = "It will. Justice was done, and that helps.", next = "BACK", reply = "I hope you're right. My brother deserved justice, and now he has it, even if he isn't here to see it.", fx = { align = { order = 1 } } },
@@ -58,7 +58,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there something else? Quickly, please." },
-        { id = "h_again2", text = "Keep your voice down; the Grimtotem have ears like wolves." },
+        { id = "h_again2", text = "Speak softly; the Grimtotem have ears like wolves." },
       },
       choices = {
         { text = "Arnak's dead, Lakota. He won't hurt you again.", next = "dd_arnak", when = { questDone = TODO_QUEST("Wanted - Arnak Grimtotem") } },
@@ -105,7 +105,7 @@ P:NPC {
       },
     },
     after_carry = {
-      lines = { { id = "after_carry_d", text = "I know, and you're kind to say it. But silence is how the Grimtotem win. Nobody else will speak, and Arnak will just be another name they whisper about with pride." } },
+      lines = { { id = "after_carry_d", text = "You're kind to say it. But silence is how the Grimtotem win. Nobody else will speak, and Arnak will just be another name they whisper about with pride." } },
       choices = {
         { text = "Then speak loudly, Lakota.", next = "BACK", reply = "I will. My brother would want me to." },
         { text = "Let me ask you about something else.", next = "BACK" },

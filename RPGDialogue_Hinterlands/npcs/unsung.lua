@@ -45,7 +45,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "We do, for the Hinterlands are wild an' we mean tae keep them that way. Ironforge would have tunnels under every hill if it could, an' a Wildhammer wants sky an' trees over his head, so we packed up an' left long ago." } },
       choices = {
-        { text = "Then keep Ironforge out. The Hinterlands should stay wild.", next = "BACK", reply = "Aye, an' we will, as long as there's a Wildhammer wi' a hammer tae throw. The sky's no' for tunnellin'.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Then keep Ironforge out. The Hinterlands should stay wild.", next = "BACK", reply = "That we will, as long as there's a Wildhammer wi' a hammer tae throw. The sky's no' for tunnellin'.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Ironforge is kin. Work with them, not against them.", next = "BACK", reply = "Kin, aye, an' I'll no' say otherwise in front o' strangers. But kin can still keep their shovels off our hills.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -73,7 +73,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Aye, an' gladly, though ye'll feel every wingbeat in yer spine. My birds have carried dwarves in plate tae Jintha'Alor an' back, an' they've a fondness for riders who stand their ground when the trolls start throwin' spears." } },
+      lines = { { id = "xapala_default", text = "Gladly, though ye'll feel every wingbeat in yer spine. My birds have carried dwarves in plate tae Jintha'Alor an' back, an' they've a fondness for riders who stand their ground when the trolls start throwin' spears." } },
       choices = {
         { text = "Then I'll treat your birds as comrades, not mounts.", next = "BACK", reply = "Then ye'll fly well, plate an' all, an' my birds'll be proud tae carry ye.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A mount is a mount, however proud it is.", next = "BACK", reply = "Proud, aye, an' it'll show ye how proud on the first turn. Hold on tight.", fx = { align = { honor = -1 } } },
@@ -455,7 +455,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! My repeat rate's up another percentage point, and I've re-sorted the dyes by colour since you left." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, welcome back! My repeat rate's up another percentage point, and I've re-sorted the dyes by colour since you left." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, the unsorter. Please look without touching, because everything's sorted and you unsorted it last time." },
     { id = "g_default", text = "Oh, a customer! Splendid. Thread, vials, flux, dye and fishing poles, all sorted by weight and then by colour." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! That makes you a repeat customer, and my repeat rate just went up by a whole percentage point." },

@@ -19,14 +19,14 @@ P:NPC {
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Cheerful's my job, but I'll not be cheerful at you. What do you need, and how quickly can you leave?" },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've brought back more supplies than trouble, and the ledger doesn't lie. I'll smile at you, then, but I'll count the crates after." },
     { id = "g_op_arcane", when = { gossip = { topic = "arcane_magic", stance = "dangerous" } }, text = "Mahar Ba's been muttering that you think the mages should lock their books away. He's taken it as a challenge, and I've had three requisitions for new shelves since." },
-    { id = "g_default", text = "Mind the crates, friend, and don't mind the shouting; the sergeant lost at dice again, and the recruits are paying for it." },
+    { id = "g_default", text = "Don't trip on the crates, friend, and don't mind the shouting; the sergeant lost at dice again, and the recruits are paying for it." },
     { id = "g_back", when = { metBefore = true }, text = "You made it, then? Come in, come in, and tell me you've brought something I can write down." },
     { id = "g_supplies", when = { questDone = TODO_QUEST("Supplies for Nethergarde") }, text = "My powerstone runner! The mages still talk about the day that crate came in glowing." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Cold enough to freeze the ink tonight. Shut the door behind you, would you?" },
     { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "That's {away} of crates through that gate, and I've written down every one of them. Come in and give me something new to write." },
     { id = "g_away_long", when = { away = 60 }, text = "I'd half filed you under the missing after {away} away, and I'm glad to cross it out. Welcome back to Nethergarde." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown a good deal tougher since we last spoke. I'll put that in the ledger, under assets." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear someone in the Keep caught you in a lie. Ledgers only work when people tell the truth, so keep yours honest while you're here." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word is someone in the Keep caught you in a lie. Ledgers only work when people tell the truth, so keep yours honest while you're here." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Word around the garrison is you've done Nethergarde a good turn. I've marked it down, and that's the highest honour I can give." },
   },
 
@@ -60,7 +60,7 @@ P:NPC {
     },
     op_defias_nobles = {
       lines = {
-        { id = "opdn_default", text = "Keep your voice down; most of the soldiers here are paid by those same nobles, when they're paid at all. I have been waiting on a wagon of their silver for three weeks, though, so I'm not saying you're wrong." },
+        { id = "opdn_default", text = "Careful who hears that; most of the soldiers here are paid by those same nobles, when they're paid at all. I have been waiting on a wagon of their silver for three weeks, though, so I'm not saying you're wrong." },
       },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
@@ -127,7 +127,7 @@ P:NPC {
           text = "Fewer ogres on the Darkshire road, the drivers tell me, and every one of them used your name. I've written it in the ledger under the column marked 'reasons the wagons arrived'." },
         { id = "h_pt_company", tags = { "news" }, when = { party = { size = 4 }, faction = "Alliance" },
           text = "A whole company, and here I am with half a storeroom and the Stormwind wagons three weeks late. Visitors eat what the garrison eats at Nethergarde, which is salt pork and good intentions." },
-        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "I know a rogue when one walks up to my counter. My crates go missing between Darkshire and here often enough without help, so please tell me you're the kind who brings things back." },
+        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "That's a rogue walking up to my counter, unless I miss my guess. My crates go missing between Darkshire and here often enough without help, so please tell me you're the kind who brings things back." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "The tower lot will be glad of a mage, and so will I, because every mage up there wants powerstones, and every powerstone comes through my ledger." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I've a ledger full of names the demons past the Portal took, and you smell like the things that took them. Tell me what you need." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "The ledger says you've helped this keep more than you've cost it. Go on, then, what is it?" },
@@ -969,11 +969,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_default", text = "Mind the circle on the floor, would ye? It took me all mornin' tae chalk." },
+    { id = "g_default", text = "Careful o' the circle on the floor, would ye? It took me all mornin' tae chalk." },
     { id = "g_back", when = { metBefore = true }, text = "Och, it's you. Ye've the look o' someone wi' a question, an' I've the look o' someone who'll charge for the answer." },
     { id = "g_sharpbeak", when = { questDone = TODO_QUEST("Return to the Hinterlands") }, text = "The one who went lookin' for Sharpbeak. Did Talonaxe get his wee beast back, then?" },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, an' I've chalked the circle three times since. Mind it now, would ye?" },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear somebody in the Keep was talked intae somethin' by a clever tongue. I charge for my answers, friend, an' I check the payment twice." },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "Somebody in the Keep was talked intae somethin' by a clever tongue, so they say. I charge for my answers, friend, an' I check the payment twice." },
   },
 
   notice = {
@@ -1211,7 +1211,7 @@ P:NPC {
       },
     },
     priest = {
-      lines = { { id = "pr_default", text = "Aye, an' I pay it, an' I've the scars tae show for every payment. Yer Light has its price too, priest; ye just call it faith an' pay it in advance." } },
+      lines = { { id = "pr_default", text = "I pay it, an' I've the scars tae show for every payment. Yer Light has its price too, priest; ye just call it faith an' pay it in advance." } },
       choices = {
         { text = "Faith isn't a price. It's a gift.", next = "BACK", reply = "A gift, aye, an' a gift has its own price, even if ye don't see it. But I'll no' argue faith wi' ye.", fx = { align = { light = 2 } } },
         { text = "You're not wrong. Every power costs something.", next = "BACK", reply = "Every power, aye, an' ye're one o' the few priests who'll say so out loud. I'd drink tae that, if this keep had a drop worth drinkin'.", fx = { align = { light = -1 }, affinity = 1 } },
@@ -1402,7 +1402,7 @@ P:NPC {
     { id = "g_hero", when = { questDone = TODO_QUEST("Petty Squabbles") }, text = "You went and spoke with the orc. I knew there was more sense in you than in this whole garrison." },
     { id = "g_away", when = { away = 14 }, text = "A face that doesn't scowl at me, after {away}! The garrison has glowered the whole time you were away, so it's good to see you." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Someone in the Keep is furious with you, I'm told. Take it from a man everyone here is furious with, and go and speak to them while it's still only words." },
-    { id = "g_word_pleased", when = { word = "pleased" }, text = "I hear you left someone in the Keep in a fine mood. That's diplomacy, you see, and it works better than the garrison believes." },
+    { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone in the Keep left your company in a fine mood. That's diplomacy, you see, and it works better than the garrison believes." },
   },
 
   notice = {
@@ -1454,7 +1454,7 @@ P:NPC {
     },
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "That the line between Horde and Alliance is thinner than either side pretends. The elements answer an orc and a dwarf alike, and if they see no difference between you, I wonder why we insist on killing each other." } },
+      lines = { { id = "xdsham_default", text = "It proves that the line between Horde and Alliance is thinner than either side pretends. The elements answer an orc and a dwarf alike, and if they see no difference between you, I wonder why we insist on killing each other." } },
       choices = {
         { text = "The elements may not choose sides, but I do.", next = "BACK", reply = "That's your right, and I'll not ask you to give it up. But choose carefully, because the Legion chooses everyone.", fx = { align = { order = 1 } } },
         { text = "Perhaps you're right. The spirits care nothing for banners.", next = "BACK", reply = "They don't, and neither should we, at least where the Legion's concerned. Thank you for hearing me out.", fx = { align = { order = -1 } } },
@@ -1533,7 +1533,7 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue. You'll be wondering who I really work for, I expect, and I'll tell you what I tell the captain: someone who would rather you lived." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "Any mage worth the robes knows, as I do, that Dalaran was not the Legion's first target, and it will not be the last." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I have argued for years that the Legion is coming, and here stands proof that some would rather open the door than bar it. I will speak with you, because I must." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You have done more against the Legion here than most who swear they hate it. Very well, I am listening." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Few who swear they hate the Legion have done as much against it here as you. Very well, I am listening." },
         { id = "h_default", key = true,
           text = "Ambassador Ardalan, at your service, though most here would say I serve nobody they'd care to name. I'm here to tell anyone who'll listen that we fight the wrong enemy in these lands." },
         { id = "h_squabbles", tags = { "news" }, when = { questActive = TODO_QUEST("Petty Squabbles") },
@@ -1760,7 +1760,7 @@ P:NPC {
     },
     watchout = {
       { id = "wo_1", text = "Watch for anyone who speaks warmly of the Legion's power, even in jest. That is how it begins, with a jest, and I have seen where it ends." },
-      { id = "wo_2", text = "Mind the court in Stormwind, if your road takes you there. Someone near the throne has been very careful to keep Nethergarde poor, and I doubt it is an accident." },
+      { id = "wo_2", text = "Be wary of the court in Stormwind, if your road takes you there. Someone near the throne has been very careful to keep Nethergarde poor, and I doubt it is an accident." },
     },
     worries = {
       { id = "wy_1", text = "That I shall spend the rest of my long life delivering a warning nobody hears, and that the day they finally hear it will be the day it is too late. I have seen that day once already." },
@@ -1845,7 +1845,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Pull up a stool! Good, I was runnin' out o' people tae drink with." },
     { id = "g_ragnar", when = { questDone = TODO_QUEST("Ragnar Thunderbrew") }, text = "Ye went tae see Ragnar! Was he still red in the face, or had he simmered down a bit?" },
     { id = "g_away", when = { away = 14 }, text = "Ho, ye're back after {away} away! I've been drinkin' alone the whole time, an' it's no' the same." },
-    { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear ye gave somebody in the Keep a proper scare. Good for ye, but no' me, for I'm only a wee bit brave, an' only when I've had a few." },
+    { id = "g_word_scared", when = { word = "intimidated" }, text = "They tell me ye gave somebody in the Keep a proper scare. Good for ye, but no' me, for I'm only a wee bit brave, an' only when I've had a few." },
   },
 
   notice = {
@@ -2332,7 +2332,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "That they're big and stupid and very hard to kill, mostly, and that there's always more of them coming down from Dreadmaul Hold. One of the lads swears an ogre ate his shield, which I don't believe, though I'll admit I never saw the shield again." } },
+      lines = { { id = "xwarcl_default", text = "The ogres here are big and stupid and very hard to kill, mostly, and there's always more of them coming down from Dreadmaul Hold. One of the lads swears an ogre ate his shield, which I don't believe, though I'll admit I never saw the shield again." } },
       choices = {
         { text = "Ogres or not, I'd stand that watch beside them.", next = "BACK", reply = "The keep needs more like you, and the lads will thank you. Big and stupid is still big.", fx = { align = { honor = 1 } } },
         { text = "Let the ogres have the watch. I'll take the cheese.", next = "BACK", reply = "Ha! The cheese is yours, then, though the ogres might want some too. Take a wedge and keep watch from the kitchen.", fx = { align = { honor = -1 } } },
@@ -2391,7 +2391,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Every new recruit tries, and gives up the moment the seeds come up black and twisted. One lad ate one of the blackened turnips on a dare, and the healers said he'd live, though he never talked about it again." } },
       choices = {
-        { text = "Then plant again, carefully. The land has to be coaxed back.", next = "BACK", reply = "I keep telling them so, and some listen. Carefully, aye, and slowly.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then plant again, carefully. The land has to be coaxed back.", next = "BACK", reply = "So I tell them, and some listen. Carefully, aye, and slowly.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Burn whatever comes up black. Nothing from this ground is safe.", next = "BACK", reply = "I burn them, mostly, and I'll not argue. But I keep hoping one'll come up green.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -2430,7 +2430,7 @@ P:NPC {
           text = "You'll want the big loaf, warrior, because the soldiers who stand the morning watch by the Portal come back hungrier than the ogres." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" },
           text = "A hunter! I don't suppose you've brought anything fresh in from the wastes, because I've served bread and cheese so long the men have started dreaming about meat." },
-        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "I know every soldier's business in this keep, rogue, so if you're after gossip you've come to the right counter, and if you're after the cheese, you haven't." },
+        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "Every soldier's business in this keep crosses my counter, rogue, so if you're after gossip you've come to the right counter, and if you're after the cheese, you haven't." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "You won't be buying bread, I suppose, being a mage who can make your own, though I'll tell you now, conjured bread is no match for a proper loaf." },
         { id = "h_default", key = true,
           text = "Bernie Heisten, food and drink for the finest and grimmest garrison in the Alliance. Bread, cheese and water, mostly, because that's what survives the road from Darkshire." },

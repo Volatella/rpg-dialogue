@@ -55,7 +55,7 @@ P:NPC {
         { id = "tf_default", text = "Oh, he minds, he just minds quietly. He frets about the noise an' the spilled ale an' the riders singin', an' then he counts what the beds bring in when they're too merry tae fly home. We suit each other fine." },
       },
       choices = {
-        { text = "An honest barman fills the mug right to the brim.", next = "BACK", reply = "Aye, an' I do, even if the riders spill half of it tellin' their tales.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "An honest barman fills the mug right to the brim.", next = "BACK", reply = "To the brim, every time, even if the riders spill half of it tellin' their tales.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Water the ale; the riders are too drunk to tell.", next = "BACK", reply = "Water a Wildhammer's ale? Ye'd be thrown off the keep before ye finished sayin' it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Who else keeps you company in here?", next = "thulfram_regulars" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -266,7 +266,7 @@ P:NPC {
         { id = "cf_default", text = "Harggan has the forge an' sells the smiths their coal, an' Nioma keeps me in thread an' salt an' reminds me what I owe her. Between the three of us we keep the riders shod, strapped an' saddled, an' they thank the gryphons for it." },
       },
       choices = {
-        { text = "A good hide is earned with your own skinning knife.", next = "BACK", reply = "Aye, an' a tall tale tae go wi' it, but the knife comes first.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A good hide is earned with your own skinning knife.", next = "BACK", reply = "Too right, an' a tall tale tae go wi' it, but the knife comes first.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Buy hides off a trapper and claim you skinned them.", next = "BACK", reply = "Ha! An' when I ask ye how big the beast was, ye'll no' know. I always ask.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Nioma says you're slow to pay.", next = "crafters_nioma", when = { heardLine = "nioma.dk_default" } },
         { text = "Craftsmen rarely get the songs.", next = "crafters_songs" },

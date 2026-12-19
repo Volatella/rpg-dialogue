@@ -311,7 +311,7 @@ P:NPC {
           text = "That is true, and it is what the priestesses tell me whenever I say this aloud. But the Highborne are ten thousand years drowned, and the humans are in Auberdine buying passage on our ships, so forgive an old druid for aiming at the target he can still see." },
       },
       choices = {
-        { text = "That's not fair, and you know it.", next = "BACK", reply = "I know it, and I'll go on saying it all the same, because the forest needs someone to be angry for it. Fairness I leave to the Sanctuary.", fx = { affinity = 1 } },
+        { text = "That's not fair, and you know it.", next = "BACK", reply = "Perhaps, and I'll go on saying it all the same, because the forest needs someone to be angry for it. Fairness I leave to the Sanctuary.", fx = { affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

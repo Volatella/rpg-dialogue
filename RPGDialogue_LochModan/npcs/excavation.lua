@@ -18,7 +18,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye're back, an' I'm glad! I've written ye down under assets, which is the shortest column in my whole ledger, friend." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye're back. Mind the rope line an' the cart track, an' mind ye dinnae trip over my tallies again." },
-    { id = "g_default", text = "Mind the rope line, friend, an' mind the cart track besides. I'm Magmar Fellhew, an' if ye're no' carryin' a pick, I'll guess ye've come about the troggs." },
+    { id = "g_default", text = "Don't trip on the rope line, friend, nor the cart track neither. I'm Magmar Fellhew, an' if ye're no' carryin' a pick, I'll guess ye've come about the troggs." },
     { id = "g_back", when = { metBefore = true }, text = "Ye're back! I've added four troggs tae the tally since ye left, an' I'd rather be addin' crates." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, by my count, an' I do count. The dig's no further along, if ye were wonderin', but the troggs are." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've grown into a proper fighter since last I saw ye, an' I'll write that down too, under assets." },

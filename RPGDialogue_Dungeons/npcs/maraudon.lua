@@ -102,7 +102,7 @@ P:NPC {
       lines = { { id = "t_default", text = "She is the princess of the earth, and her grief became rage. She buried my father deep and keeps his spirit with her. Her corruption seeps into the land, and that is why Desolace withers above you." } },
       choices = {
         { text = "Then she must be destroyed.", next = "BACK", reply = "Perhaps it is the only way. But remember that she loved him once, and that even ending her is a sorrow.", fx = { align = { light = -1 } } },
-        { text = "Surely her grief could be eased instead.", next = "BACK", reply = "You have a kind heart. I tried, in my own way, and it made me into something cursed. Be careful where kindness leads you here.", fx = { align = { light = 1 } } },
+        { text = "Surely her grief could be eased instead.", next = "BACK", reply = "Yours is a kind heart. I tried, in my own way, and it made me into something cursed. Be careful where kindness leads you here.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -230,12 +230,12 @@ P:NPC {
       { id = "wo_2", text = "Beware the earth itself near Theradras' throne. She is the stone, and she knows where you stand before you take each step." },
     },
     worries = {
-      { id = "wy_1", text = "That the curse is not wholly gone, only sleeping. Some nights I feel the old bitterness stir, and I wonder how long I will remain myself." },
+      { id = "wy_1", text = "I fear the curse is not wholly gone, only sleeping. Some nights I feel the old bitterness stir, and I wonder how long I will remain myself." },
       { id = "wy_2", text = "That my father's tomb will never be at peace, however many times it is cleansed. Too many have died in these halls for them to sleep easily." },
     },
     hopes = {
       { id = "hp_1", text = "To lay my father to rest beneath open sky, where the grass can grow over him as he would have wished. I do not know if it will ever be possible." },
-      { id = "hp_2", text = "That the Khans will one day remember they are Zaetar's children as well as Theradras', and lay down their spears." },
+      { id = "hp_2", text = "I hope the Khans will one day remember they are Zaetar's children as well as Theradras', and lay down their spears." },
     },
     favor = {
       { id = "fv_1", text = "Bring peace to Maraudon's halls when you pass through them, and do it gently where you can. My father would want his tomb cleansed, not plundered." },

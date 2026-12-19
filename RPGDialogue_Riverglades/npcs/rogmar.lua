@@ -26,7 +26,7 @@ P:NPC {
     { id = "g_distrust", when = { townStanding = { town = "rogmar", max = -20 } }, text = "You again. Say what you want, and say it from over there." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and Krol'dok did not rest while you were away, so neither did we." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You are stronger than when you first came to Rog'mar, and I can use that strength at Krol'dok, where the ogres will feel the difference before you do." },
-    { id = "g_word_threat", when = { word = "intimidated" }, text = "I hear you made someone in Rog'mar back down, and I would rather you saved that for the Twilight's Hammer, because they are the ones who have earned fear." },
+    { id = "g_word_threat", when = { word = "intimidated" }, text = "You made someone in Rog'mar back down, and I would rather you saved that for the Twilight's Hammer, because they are the ones who have earned fear." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Rog'mar speaks well of you at more than one fire, and Rog'mar does not speak well of many." },
   },
 
@@ -65,7 +65,7 @@ P:NPC {
           text = "The Forsaken, here. The Hammer worships death and darkness too, so you'll forgive the grunts if they watch you closely until you have killed a few cultists in front of them." },
         { id = "h_warcl", when = { class = "WARRIOR" }, text = "You carry a warrior's weapon. Good, because Krol'dok is full of ogres who think they are hard to kill, and I want someone who will prove them wrong." },
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "You keep a beast, hunter. Neza Bloodsnout, our huntress, will want to size you up, so stand still for it, because I trust Neza's measure more than my own." },
-        { id = "h_roguecl", when = { class = "ROGUE" }, text = "You came up quiet. One human assassin broke the old Horde's siege of Farholde that way, twenty years ago, so I don't laugh at knives in the dark." },
+        { id = "h_roguecl", when = { class = "ROGUE" }, text = "Your feet make no sound. One human assassin broke the old Horde's siege of Farholde that way, twenty years ago, so I don't laugh at knives in the dark." },
         { id = "h_hpriest", when = { class = "PRIEST" }, text = "You pray, priest. The cultists pray too, and their prayers bleed, so show me what yours can do." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "You command fire, mage. The cultists hold a human tower in Sunnyglade and do things with it at night, and I would like it burned by someone who understands what burns." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I know your kind. Gul'dan's warlocks poured demon blood down our throats and called it strength, and the Twilight's Hammer grew from that same poison. Say what you want, and say it quickly." },
@@ -405,7 +405,7 @@ P:NPC {
       { id = "sp1", text = "The caves would eat you before you reached the first ogre, and I would not waste a grunt to fetch your body." },
       { id = "sp_prej", when = { grudge = { worst = "prejudice" } }, text = "I think you would have knelt to Gul'dan gladly, and that you are only one bad bargain away from the Hammer. Now get out of my sight." },
     },
-    knows = { { id = "tp_knows", text = "I know the caves, the cult and the glades between us and them. Ask about those, and don't waste my time on the rest." } },
+    knows = { { id = "tp_knows", text = "The caves, the cult and the glades between us and them I know well. Ask about those, and don't waste my time on the rest." } },
     background = { { id = "tp_bg", text = "I fought in the Warchief's wars and buried enough friends for two lifetimes. Now I bury cultists instead, which I prefer." } },
     advice = { { id = "tp_ad", text = "Never fight an ogre in a narrow place, and never trust anyone in a dark robe; the old Horde learned that one from Gul'dan's warlocks, and paid for it in blood." } },
     krol_dok = { { id = "tp_kd", text = "A nest of ogres and cultists in the northwest caves, and the reason Rog'mar exists. When it falls, I will sleep." } },
@@ -447,8 +447,8 @@ P:NPC {
       { id = "wo_2", text = "The riders of Farholde do not trust us, and some of them would put a lance through an orc and call it an accident. Keep to our side of the river when you can." },
     },
     worries = {
-      { id = "wy_1", text = "That the Hammer finds what it digs for under Sunnyglade before we reach their master. A cult with a purpose is worse than a cult with an altar." },
-      { id = "wy_2", text = "That the young grunts who never saw the camps think peace is the natural way of things. It is not; it was bought with blood, and it can be lost the same way." },
+      { id = "wy_1", text = "I fear the Hammer will find what it digs for under Sunnyglade before we reach their master. A cult with a purpose is worse than a cult with an altar." },
+      { id = "wy_2", text = "It troubles me that the young grunts who never saw the camps think peace is the natural way of things. It is not; it was bought with blood, and it can be lost the same way." },
     },
     hopes = {
       { id = "hp_1", text = "To see Krol'dok burn and its master's head on a spear above our gate. After that I would like a quiet hill in Durotar and a son to teach." },

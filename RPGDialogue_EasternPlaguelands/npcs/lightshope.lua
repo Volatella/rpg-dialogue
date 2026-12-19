@@ -465,7 +465,7 @@ P:NPC {
       { id = "wo_3", text = "Watch Naxxramas in the sky, and never stand beneath its shadow longer than you must. We don't know what it sees, and I'd rather not find out." },
     },
     worries = {
-      { id = "wy_1", text = "That the Dawn will be torn apart by politics before the Scourge ever reaches us. Stormwind and the Horde both want to claim us, and I want neither of them to." },
+      { id = "wy_1", text = "My fear is that the Dawn will be torn apart by politics before the Scourge ever reaches us. Stormwind and the Horde both want to claim us, and I want neither of them to." },
       { id = "wy_2", text = "That I'll make the wrong choice about Stratholme and spend my people's lives on a gate that won't fall. I think about it every morning on my walk." },
     },
     hopes = {
@@ -552,7 +552,7 @@ P:NPC {
     { id = "g_xchapel", when = { origin = "forsaken_chapel_priest" }, text = "You preached in Lordaeron's chapels too, and the Light still answers you, though it hurts. It hurts me as well, friend, and I've come to think the hurting is how it tells us it's still there." },
     { id = "g_away", when = { away = 14 }, text = "You've returned after {away} away, and the Light kept you, as I prayed it would. Sit, and don't mind my face." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Someone here carries anger from a talk with you. Anger is a poor thing to bring into a chapel, so perhaps you'll seek them out." },
-    { id = "g_word_pleased", when = { word = "pleased" }, text = "I hear you brought someone at the chapel a little gladness. In this land that counts as a miracle, and I don't use the word lightly." },
+    { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone at the chapel has a little more gladness today, thanks to you. In this land that counts as a miracle, and I don't use the word lightly." },
   },
 
   notice = {

@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and I've counted every duck on this lake while you were away. There are eleven, if you were wondering." },
     { id = "g_grown", when = { ["not"] = { questDone = TODO_QUEST("Garments of the Light") }, metBefore = true, levelsSince = 8 }, text = "You've grown since you last found me lying here. I've not moved much, as you can see." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Folk walking past say you've been doing good turns around Goldshire. That's the sort of news a man lying in the grass likes to hear." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I hear somebody in Goldshire's sore at you. I'd get up and keep the peace, but you can see how that'd go." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "Gossip says somebody in Goldshire's sore at you. I'd get up and keep the peace, but you can see how that'd go." },
   },
 
   notice = {

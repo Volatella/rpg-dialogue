@@ -98,7 +98,7 @@ P:NPC {
         { id = "h_again2", text = "I'm only countin' nails, an' I've lost my place already, so ye may as well ask." },
       },
       choices = {
-        { text = "I'd always tell you if you'd given me too much change.", next = "BACK", reply = "I know ye would, an' that's why ye're always welcome at this counter.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "I'd always tell you if you'd given me too much change.", next = "BACK", reply = "Aye, ye would, an' that's why ye're always welcome at this counter.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A shopkeeper who can't count deserves to be shortchanged.", next = "BACK", reply = "Then it's lucky I can count, an' quick, so keep yer coins where I can see them.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see your goods.", next = "BUSINESS" },
         { text = "What do travellers always forget?", next = "forget" },
@@ -368,7 +368,7 @@ P:NPC {
       },
     },
     inn = {
-      lines = { { id = "in_default", text = "Aye, an' I pay Innkeeper Hearthstove for the corner, which is cheaper than a roof o' my own. Every traveller on the loch comes through that door sooner or later, an' most o' them have torn or broken somethin' on the way." } },
+      lines = { { id = "in_default", text = "Right enough, an' I pay Innkeeper Hearthstove for the corner, which is cheaper than a roof o' my own. Every traveller on the loch comes through that door sooner or later, an' most o' them have torn or broken somethin' on the way." } },
       choices = {
         { text = "And the noise doesn't bother you?", next = "inn_noise" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -551,7 +551,7 @@ P:NPC {
     },
     vb_serious = {
       lines = {
-        { id = "vb_serious_1", text = "Aye, an' I'm the one who fires blunderbusses indoors. The mountaineers say the spiders are comin' down from the hills west o' town, an' they'll no' stop till somethin' stops them, so mind yerself." },
+        { id = "vb_serious_1", text = "Guilty, an' I'm the one who fires blunderbusses indoors. The mountaineers say the spiders are comin' down from the hills west o' town, an' they'll no' stop till somethin' stops them, so mind yerself." },
       },
       choices = {
         { text = "I'll mind myself.", next = "BACK" },
@@ -743,7 +743,7 @@ P:NPC {
         { id = "nr_default", text = "I do when I can get the right root, which grows on the far side o' the Wetlands an' costs me dear. Some years I make it, an' some years I sell my last bolt an' tell folk tae wait." },
       },
       choices = {
-        { text = "A family craft is worth keeping alive.", next = "BACK", reply = "I keep payin' for the root, dear as it's got. My mother would turn in her grave if the red died wi' me.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "A family craft is worth keeping alive.", next = "BACK", reply = "Every season I pay for the root, dear as it's got. My mother would turn in her grave if the red died wi' me.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Find a new colour. Times change.", next = "BACK", reply = "A new colour? Ye might as well tell me tae change my name. My mother dyed that red in Ironforge, an' it'll stay red.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

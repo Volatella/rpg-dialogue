@@ -172,7 +172,7 @@ P:NPC {
 
     bugs = {
       lines = {
-        { id = "bu_default", text = "Of course, pal! Spiders, beetles, the odd scorpid when I'm feeling fancy, and they're full of good things for the brain and cost nothin'. The Steppes are crawling with them, so it's practically a free buffet out here, and I hate to waste a free buffet." },
+        { id = "bu_default", text = "You bet, pal! Spiders, beetles, the odd scorpid when I'm feeling fancy, and they're full of good things for the brain and cost nothin'. The Steppes are crawling with them, so it's practically a free buffet out here, and I hate to waste a free buffet." },
       },
       choices = {
         { text = "Some bugs must taste better than others.", next = "bugs_best" },

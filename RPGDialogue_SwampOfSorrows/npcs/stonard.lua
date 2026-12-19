@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "Gone {away}, and the swamp kept sending back my maps without you. Report, and then get out there again." },
     { id = "g_away_long", when = { away = 60 }, text = "I'd struck your name off the roster after {away} away. Since you're standing in my hall I'll write it back in, so don't make me regret it." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown harder since we last spoke, and the swamp will find you harder to swallow. Good, because I've worse places to send you." },
-    { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear you put the fear into someone in Stonard. We've enemies enough in this swamp without you making more inside the walls." },
+    { id = "g_word_scared", when = { word = "intimidated" }, text = "My grunts say you put the fear into someone in Stonard. We've enemies enough in this swamp without you making more inside the walls." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Stonard's been talking about what you did for us. I'll write that down, and I don't write down much that's good." },
   },
 
@@ -377,7 +377,7 @@ P:NPC {
     k_troll = {
       big = true,
       lines = {
-        { id = "xtr_default", text = "I know that, and so does every orc in Stonard, though some of the grunts need reminding when the Atal'ai come out of the water. Tell me straight, Darkspear: do you feel anything when you look at that temple?" },
+        { id = "xtr_default", text = "Every orc in Stonard knows that, me included, though some of the grunts need reminding when the Atal'ai come out of the water. Tell me straight, Darkspear: do you feel anything when you look at that temple?" },
         { id = "xtr_echo", when = { origin = "troll_echo_isles" },
           text = "I know that, and I know your people were driven off the Echo Isles by worse than the Atal'ai. Tell me straight: do you feel anything when you look at that temple?" },
       },
@@ -469,7 +469,7 @@ P:NPC {
     },
     worries = {
       { id = "wy_1", text = "That I'll lose another regiment the same way, because of a road I chose and orders that never arrived. Every dispatch I send now, I wonder if it's the next Thrall's Grasp." },
-      { id = "wy_2", text = "That the Atal'ai are closer to what they want than any of us think. Fel'zerul doesn't sleep any more, and when a troll that old stops sleeping, I start to worry." },
+      { id = "wy_2", text = "I think the Atal'ai are closer to what they want than any of us think. Fel'zerul doesn't sleep any more, and when a troll that old stops sleeping, I start to worry." },
     },
     hopes = {
       { id = "hp_1", text = "To get those orders back from the Swamp Talker and read them. I want to know if they would have saved anyone, and then I want to burn them." },
@@ -521,7 +521,7 @@ P:NPC {
     _none = { { id = "tp_none", text = "That's not charted yet. Do you want the job, or are you all talk?" } },
     _gated = {
       { id = "gt1", text = "That's not in any report I'd show you, and I won't speak of it either. Earn your place in Stonard first." },
-      { id = "gt2", text = "I keep that to myself and to those I trust with my orders. You're not one of them yet." },
+      { id = "gt2", text = "That stays with me and with those I trust with my orders. You're not one of them yet." },
     },
   },
 }
@@ -999,7 +999,7 @@ P:NPC {
 
     shared = {
       lines = {
-        { id = "sh_default", text = "That the Alliance isn't having an easy time in the north either. It makes you think that an enemy of theirs and an enemy of ours might be the same enemy." },
+        { id = "sh_default", text = "Word is the Alliance isn't having an easy time in the north either. It makes you think that an enemy of theirs and an enemy of ours might be the same enemy." },
       },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
@@ -1049,7 +1049,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ugh, company. Don't look at me like that; I'm still coughing, and I'm in no mood for your sympathy." },
     { id = "g_cough", text = "Don't look at me like that, it's only the swamp air in my chest, and everyone here coughs." },
     { id = "g_away", when = { away = 14 }, text = "Before you ask: {away} later, I'm still coughing. Everyone here coughs, so don't look at me like that." },
-    { id = "g_word_helped", when = { word = "helped" }, text = "I hear you've been doing good for Stonard. That's more than the swamp air ever did for anyone, so thanks." },
+    { id = "g_word_helped", when = { word = "helped" }, text = "They say you've been doing good for Stonard. That's more than the swamp air ever did for anyone, so thanks." },
   },
 
   notice = {
@@ -1289,7 +1289,7 @@ P:NPC {
     },
     xhrogue = {
       big = true,
-      lines = { { id = "xhrogue_default", text = "That the maps are worse than the Commander thinks, and that some of them skip the stretch past the Pool of Tears and draw it from memory. I don't tell Commander Ruag, because a cook who carries tales doesn't get told anything." } },
+      lines = { { id = "xhrogue_default", text = "The maps are worse than the Commander thinks, and some of them skip the stretch past the Pool of Tears and draw it from memory. I don't tell Commander Ruag, because a cook who carries tales doesn't get told anything." } },
       choices = {
         { text = "Ruag should know. Bad maps get scouts killed.", next = "BACK", reply = "He should, aye, and I've thought of telling him. But the scouts trust me, and that's worth something.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Keep their secret. A scout needs somewhere to talk.", next = "BACK", reply = "Somewhere to talk, aye, that's what my fire's for. I'll keep it.", fx = { align = { order = -1 } } },
@@ -1373,7 +1373,7 @@ P:NPC {
     },
     scouts = {
       lines = {
-        { id = "sc_default", text = "That the swamp is bigger on the inside than it looks from the wall, and that every map they draw is wrong by morning. The cartographers argue about it over my tables half the night." },
+        { id = "sc_default", text = "The scouts say the swamp is bigger on the inside than it looks from the wall, and that every map they draw is wrong by morning. The cartographers argue about it over my tables half the night." },
       },
       choices = {
         { text = "Not all of them come back, I'd guess.", next = "scouts_back" },

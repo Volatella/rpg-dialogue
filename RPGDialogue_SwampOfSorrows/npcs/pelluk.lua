@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You stopped again. Thank you, my friend; it means more than you know." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'll speak with you, but please be gentle." },
     { id = "g_default", text = "You stopped. Most travellers walk faster when they see us, so I thank you for stopping." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back to the Harborage. That is a kind thing, and not a common one." },
+    { id = "g_back", when = { metBefore = true }, text = "Back to the Harborage, then. That is a kind thing, and not a common one." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Taking the Bait Back") }, text = "Did you find it? The nets are empty without it, and the little ones are hungry." },
     { id = "g_after", when = { questDone = TODO_QUEST("Taking the Bait Back") }, text = "Friend of the Harborage! The nets came up full this morning, and I thought of you." },
   },

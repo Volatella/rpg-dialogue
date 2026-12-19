@@ -20,7 +20,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still alive, I see, and back for more. Good; you're the only one who came looking for a prisoner instead of loot, and I remember that." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hsst, you. Keep your voice down, and keep your business short, because I've a grudge to nurse and no time for yours." },
-    { id = "g_cell", text = "Keep your voice down. The dogs upstairs have better ears than manners, and I've only just stopped listening to them." },
+    { id = "g_cell", text = "Quietly. The dogs upstairs have better ears than manners, and I've only just stopped listening to them." },
     { id = "g_back", when = { metBefore = true }, text = "Back in Shadowfang? Either you like this keep, or you've a grudge against it as long as mine." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Deathstalkers in Shadowfang") }, text = "Hadrec sent you, didn't he? I can tell, because you came looking for a prisoner instead of for loot." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and the keep hasn't changed one stone. The worgen don't redecorate." },
@@ -75,7 +75,7 @@ P:NPC {
     hadrec_report = {
       big = true,
       lines = {
-        { id = "hr_default", text = "That the keep is held, that Arugal is mad, and that Vincent is dead because I told him the courtyard was clear. That last part I'll say first, because Hadrec will find it out anyway, and he should hear it from my mouth." },
+        { id = "hr_default", text = "Tell him the keep is held, that Arugal is mad, and that Vincent is dead because I told him the courtyard was clear. That last part I'll say first, because Hadrec will find it out anyway, and he should hear it from my mouth." },
       },
       choices = {
         { text = "Tell him all of it. He deserves the truth.", next = "BACK", reply = "All of it, then, and I'll stand there while he hears it. Vincent deserves that much.", fx = { affinity = 1, align = { honor = 1 } } },

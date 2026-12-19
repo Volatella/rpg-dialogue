@@ -20,7 +20,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and I'm glad of it, though I'm not sure I'd have said so once. Stand with me a while, if you like." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and I'm glad of it, though I'm not sure I'd have said so once. Stand with me a while, if you like." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm, it's you. You've a habit of turning up in this square, and I've not yet decided whether I like it." },
     { id = "g_default", text = "If you're collecting for the orphanage, I've already given this week. If you're not, I can't think what you want with me." },
     { id = "g_back", when = { metBefore = true }, text = "You've a habit of turning up in this square, haven't you?" },
@@ -319,7 +319,7 @@ P:NPC {
 
     xsquire = {
       lines = {
-        { id = "xs_default", text = "Of course you would; you've the same light in your eye he had at twenty, the one that thinks a cause is a kind of family. If someone you love ever asks you to come home, promise me you'll at least think before you say no." },
+        { id = "xs_default", text = "I know you would; you've the same light in your eye he had at twenty, the one that thinks a cause is a kind of family. If someone you love ever asks you to come home, promise me you'll at least think before you say no." },
       },
       choices = {
         { text = "Duty comes first. He knew that, and so do I.", next = "BACK", reply = "He did, and I've stopped asking him to choose otherwise. I'd only ask you to write to someone, now and then.", fx = { align = { honor = 1 } } },
@@ -725,7 +725,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. The boat to Auberdine is always glad of you, and so am I." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The boat goes where it goes, and I would rather you were on it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "There you are again. The boat goes where it goes, and I would rather you were on it." },
     { id = "g_default", text = "If you seek travel to Auberdine in Darkshore, you have come to the right place." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. The boat is due soon, if you mean to travel." },
     { id = "g_nelf", when = { race = "NightElf" }, text = "Ishnu-alah. It is good to see a kaldorei face among so many strangers." },
@@ -861,7 +861,7 @@ P:NPC {
 
     city_humans = {
       lines = {
-        { id = "chu_default", text = "That they do so much in so short a life, and that they laugh at funerals. I attended one here, by invitation, and the widow told a story about her husband that made the whole room laugh, and I have thought about it ever since." },
+        { id = "chu_default", text = "It is how much they do in so short a life, and that they laugh at funerals. I attended one here, by invitation, and the widow told a story about her husband that made the whole room laugh, and I have thought about it ever since." },
       },
       choices = {
         { text = "Laughing is how we bear it.", next = "BACK", fx = { trait = { kind = 1 } } },
@@ -1066,7 +1066,7 @@ P:NPC {
     },
     reading_hist = {
       lines = {
-        { id = "rh_default", text = "I keep saying so to my wife. Everybody remembers the war differently, and if you only read one book about it, you'll only know one man's war." },
+        { id = "rh_default", text = "My wife hears that from me every week. Everybody remembers the war differently, and if you only read one book about it, you'll only know one man's war." },
       },
       choices = {
         { text = "What else do you read?", next = "reading_else" },
@@ -1321,7 +1321,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Elune's light on you again, friend. The statues have kept their watch, and I have kept a place for you beside them." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The Valley is wide, and I'd ask you to find another corner of it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. The Valley is wide, and I'd ask you to find another corner of it." },
     { id = "g_default", text = "Elune's light on you, stranger. Stand a moment, if you like; the statues are better company than they look." },
     { id = "g_back", when = { metBefore = true }, text = "You return. The statues have not moved, if you were wondering." },
     { id = "g_druid", when = { class = "DRUID" }, text = "A child of the Circle, here among the stones. We are a long way from the moonwells, you and I." },
@@ -1607,7 +1607,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, {class}. Your gear has a fine shape to it, and I'd be glad to weave you something new over it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I'll weave your glamour, since it's my trade, but I'll not be lavish with my compliments." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back once more. I'll weave your glamour, since it's my trade, but I'll not be lavish with my compliments." },
     { id = "g_default", text = "Greetings, {class}. I can show you how to weave magic about yourself to change the appearance of your equipment, if you so desire." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Has your armour grown dull in your eyes already?" },
   },
@@ -1772,7 +1772,7 @@ P:NPC {
 
     xrogue = {
       lines = {
-        { id = "xr_default", text = "Of course. I do not ask what you are hiding from, and I do not remember the faces I dress, which is a lie but a comforting one. Only do not come back next week looking like the drawing on a wanted poster." },
+        { id = "xr_default", text = "Certainly. I do not ask what you are hiding from, and I do not remember the faces I dress, which is a lie but a comforting one. Only do not come back next week looking like the drawing on a wanted poster." },
       },
       choices = {
         { text = "I won't use it to fool anyone.", next = "BACK", reply = "A rarer customer than most. I will dress you honestly, in that case.", fx = { align = { honor = 1 } } },

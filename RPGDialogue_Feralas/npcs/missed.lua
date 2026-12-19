@@ -18,7 +18,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ishnu-alah, friend. The house is quiet, and you are welcome in it. Sit by the water a while." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. This is a quiet house. I ask you to keep it so, and not stay long." },
     { id = "g_default", text = "Ishnu-alah, {class}. You have come a long way over the water to stand in so quiet a room." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned, and the tide has turned twice since you were last here. Sit a while, if you wish." },
+    { id = "g_back", when = { metBefore = true }, text = "Back with the tide, and it has turned twice since you were last here. Sit a while, if you wish." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Elune is bright on the water tonight. It is the best hour to be on this island, and the hour the naga like best as well." },
   },
   notice = {
@@ -573,7 +573,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Once you are on the boat, I can't hand you what you forgot, so think now." },
-        { id = "h_again2", text = "I am listening while I count." },
+        { id = "h_again2", text = "Go on; I can listen while I count." },
       },
       choices = {
         { text = "Good order keeps travelers alive.", next = "BACK", reply = "Feralas forgives no carelessness.", fx = { align = { order = 1 } } },
@@ -1222,7 +1222,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Well met again, friend. Stand by me; the view is clear today, and the company is good." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stay back from the edge. Then say what you need, and go back down." },
     { id = "g_default", text = "A visitor, at this height? Well met, {class}, and stay back from the edge, because the wind does not give warnings." },
-    { id = "g_back", when = { metBefore = true }, text = "You have climbed the sky twice now. Either you like the view, or Marli has mislaid you again." },
+    { id = "g_back", when = { metBefore = true }, text = "Twice now you have climbed the sky. Either you like the view, or Marli has mislaid you again." },
   },
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
@@ -1360,7 +1360,7 @@ P:NPC {
         { id = "yykal_told_d", text = "I have tried, but she laughs and says she will outlive the stones themselves. She may be right, for she is older than me by a long way, but I have seen her forget her own name some mornings, and I do not think she knows." },
       },
       choices = {
-        { text = "Tell her plainly. She deserves to know.", next = "BACK", reply = "I know it. When she next brings me down, I will tell her.", fx = { align = { honor = 1 } } },
+        { text = "Tell her plainly. She deserves to know.", next = "BACK", reply = "So it is. When she next brings me down, I will tell her.", fx = { align = { honor = 1 } } },
         { text = "Let her be. Her peace is worth more.", next = "BACK", reply = "Perhaps that is the kinder way. I will keep watching, and keep quiet.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

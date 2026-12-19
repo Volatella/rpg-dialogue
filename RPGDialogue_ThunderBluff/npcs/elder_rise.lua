@@ -19,7 +19,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the Elder Crone has spoken well of you, which is a rare honour. Come, there is always more work for those she favours." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return, outsider. The Elder Crone remembers what you have said at her fire, and I remember it too." },
-    { id = "o_mag_distrust", when = { gossip = { topic = "magatha", stance = "distrust" } }, text = "I hear you told the sage on the lower rise that the Elder Crone is a viper. She hears these things too, outsider, and she has a long memory." },
+    { id = "o_mag_distrust", when = { gossip = { topic = "magatha", stance = "distrust" } }, text = "Word on the lower rise is that you called the Elder Crone a viper to her sage. She hears these things too, outsider, and she has a long memory." },
     { id = "o_cairne_admire", when = { gossip = { topic = "cairne", stance = "admire" } }, text = "The Elder Crone tells me you sang Cairne Bloodhoof's praises at her own fire. That was bold of you, and not very wise." },
     { id = "g_hi", text = "The Elder Crone is occupied, but I speak for her in small matters. Is yours a small matter?" },
     { id = "g_back", when = { metBefore = true }, text = "You've returned. Magatha remembers those who are useful, and so do I." },
@@ -163,7 +163,7 @@ P:NPC {
     maur_hide = {
       lines = {
         { id = "mh_default", text = "Everything on Elder Rise is worth hiding from someone. The druids keep their secrets in the Hall of Elders and the Bloodhoof keep theirs in the chieftain's tent, and nobody calls those suspicious." },
-        { id = "mh_cold", when = { disposition = { max = 34 } }, text = "You have a Bloodhoof tongue, I see. Take it somewhere it will be appreciated." },
+        { id = "mh_cold", when = { disposition = { max = 34 } }, text = "A Bloodhoof tongue in your mouth, I see. Take it somewhere it will be appreciated." },
       },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },

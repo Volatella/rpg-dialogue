@@ -162,7 +162,7 @@ P:NPC {
     third = "{name} met Guard Hiett of the Lakeshire watch.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you, {class}. I'd trust you on the wall with a bow beside me, and I don't say that often." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Glad you're here, {class}. I'd trust you on the wall with a bow beside me, and I don't say that often." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Move along, {class}. I've a good eye, and it'll be on you until you leave." },
     { id = "g_default", text = "Move along or state your business, {class}. I don't mind which, so long as it's one of them." },
     { id = "g_back", when = { metBefore = true }, text = "You're still about, then. Good; the ones who stay are worth more than the ones who pass through." },
@@ -461,7 +461,7 @@ P:NPC {
   topics = {
     redridge = { { id = "tp_redridge", text = "Gnolls, fish, and folks who need a market. My kind of trouble, pal." } },
     steamwheedle = { { id = "tp_sw", text = "The Cartel? Sells to everybody, owes nobody, and charges a fee for the privilege, pal. Best family a goblin ever had." } },
-    _none = { { id = "tp_none", text = "Never heard of it, pal, and if it ain't up for auction, I ain't gonna start now." } },
+    _none = { { id = "tp_none", text = "Beats me, pal, and if it ain't up for auction, I ain't gonna start now." } },
   },
 }
 

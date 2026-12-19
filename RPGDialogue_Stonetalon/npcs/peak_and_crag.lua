@@ -586,7 +586,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ishnu-alah, friend. Step where you like; you've always minded the seedlings well." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. Step lightly, please, and watch the seedlings. I've seen how you tread." },
     { id = "g_default", text = "Ishnu-alah, traveller. Step lightly here, for the seedlings on the peak are younger than they look." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned to the peak. The saplings have grown a finger's width since you left, which is quick, for them." },
+    { id = "g_back", when = { metBefore = true }, text = "So, the peak calls you back. The saplings have grown a finger's width since you left, which is quick, for them." },
     { id = "g_horde", when = { faction = "Horde" }, text = "You walk far from your own people, stranger. Keep your axe sheathed among the trees, and we will have no quarrel." },
   },
   notice = {
@@ -869,7 +869,7 @@ P:NPC {
     venture_company = { { id = "tp_xventure_company", text = "The Venture Company burns and cuts and never looks back. I see what they leave behind." } },
     stonetalon_peak = { { id = "tp_xstonetalon_peak", text = "Stonetalon Peak is a sanctuary for the wounded. I hope it stays so." } },
     background = { { id = "tp_bg", text = "A druid of the Circle and a keeper of hurt things. There is no grander title for it." } },
-    _none = { { id = "tp_none", text = "I am sorry, traveller, but my mind is on my charges. Ask the botanists." } },
+    _none = { { id = "tp_none", text = "Forgive me, traveller, but my mind is on my charges. Ask the botanists." } },
   },
 }
 

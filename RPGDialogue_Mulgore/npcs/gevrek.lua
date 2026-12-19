@@ -311,7 +311,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "The winds carry you well, {name}, and they do not carry everyone so kindly. The spirits around Gev'rek have grown easy in your presence." },
-      { id = "rg_2", when = { fondness = "earned" }, text = "You have helped my people find their footing on the ground below the sky, and we owe you more than words. I will not forget it." },
+      { id = "rg_2", when = { fondness = "earned" }, text = "My people found their footing on the ground below the sky with your help, and we owe you more than words. I will not forget it." },
       { id = "rg_3", when = { fondness = "tone" }, text = "You speak to me with courtesy, and that means much to a people who are still strangers here. Thank you for it." },
       { id = "rg_al", when = { alignment = { axis = "order", min = 30 } }, text = "You keep faith with your oaths, and the elements respect such constancy. So do I, for my people live by our debt to the wind." },
     },

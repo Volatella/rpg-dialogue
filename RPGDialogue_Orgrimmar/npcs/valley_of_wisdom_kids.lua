@@ -243,7 +243,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "You're standing in Ashenvale, friend. But I'll let you stay there." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You're standing in Ashenvale. Move one step left. Now." },
     { id = "g_default", text = "You're standing in Ashenvale. Move one step left, please, and then you can talk to me." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back. Good, because I need someone to tell Migi he can't make up rules in the middle of a turn." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. Good, because I need someone to tell Migi he can't make up rules in the middle of a turn." },
     { id = "g_rocks", when = { questDone = TODO_QUEST("Rocks to Rests") }, text = "You're the one who carried the rocks! I told Thra you would, and Thra said you'd never, so I win that too." },
   },
 
@@ -573,10 +573,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! You can be on my side this time, because I'm the night elves again and they need all the help they can get." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! You can be on my side this time, because I'm the night elves again and they need all the help they can get." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph, you. Don't step on the forest, and don't tell me who's winning, because I already know it isn't me." },
     { id = "br_g_default", text = "Careful, that pebble's a night elf, and she's hiding, so you're not supposed to see her." },
-    { id = "br_g_back", when = { metBefore = true }, text = "You came back! Good, because I still say the war chief's rock is too tall, and nobody else will agree with me." },
+    { id = "br_g_back", when = { metBefore = true }, text = "Hey! Good, you're here, because I still say the war chief's rock is too tall, and nobody else will agree with me." },
     { id = "br_g_rocks", when = { questActive = TODO_QUEST("Rocks to Rests") }, text = "Are you getting rocks for Thra? Get some low ones, please, because the tall ones fall over when Migi leans on them." },
     { id = "br_g_done", when = { questDone = TODO_QUEST("Rocks to Rests") }, text = "You're the one who carried all the rocks! I got the one with the crack in it, but I don't mind, because it's where my tree stands." },
   },

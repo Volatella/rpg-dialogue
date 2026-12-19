@@ -17,8 +17,8 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back to the old hut. Sit by me, young one, and I'll even make the goat behave for you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my fire, young one? Say what brings you and say it plainly, because I've no patience left for anything else." },
     { id = "g_hut", text = "Few walk this far north, and fewer stop at my door. Say what brings you, young one, and say it plainly." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back to this old hut, then. Sit, if you can stand the smell of goat." },
-    { id = "g_prejlock1", when = { prejudiced = true }, text = "I know what you are, and I know the smell of it. The Shadow Council's warlocks made monsters of our clans once, so don't expect me to smile." },
+    { id = "g_back", when = { metBefore = true }, text = "Back to this old hut, then. Sit, if you can stand the smell of goat." },
+    { id = "g_prejlock1", when = { prejudiced = true }, text = "What you are is plain to me, and so is the smell of it. The Shadow Council's warlocks made monsters of our clans once, so don't expect me to smile." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "The Shadow Council's lot nearly burned the soul out of our people. You'll stand outside my door, and you'll keep your voice down." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've come by often enough and never once brought that stink into my hut. I'll not call it trust, but you can sit a while." },
   },
@@ -83,8 +83,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "That they promised us strength and gave us the blood curse, and that it took Thrall and Hellscream to free us from it. I won't turn you from my door, because my clan is gone and I can't be choosy, but I'll ask you not to call that thing near my hut." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "That they promised us strength and gave us the blood curse, and it took Thrall and Hellscream to free us from it. And now one of them stands on my doorstep, staring into my hut, so please, call it away, because my clan is gone and I can't bear to look at it." },
+        { id = "xlock_default", text = "I remember that they promised us strength and gave us the blood curse, and that it took Thrall and Hellscream to free us from it. I won't turn you from my door, because my clan is gone and I can't be choosy, but I'll ask you not to call that thing near my hut." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They promised us strength and gave us the blood curse, and it took Thrall and Hellscream to free us from it. And now one of them stands on my doorstep, staring into my hut, so please, call it away, because my clan is gone and I can't bear to look at it." },
       },
       choices = {
         { text = "Of course. I won't bring it near your home.", next = "BACK", reply = "That's more courtesy than I expected. Leave it at the edge of the hill, and you're welcome inside.", fx = { align = { order = 1 } } },
@@ -246,7 +246,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back at last, and I'm glad of it. Lean in, keep your voice down, and tell me how many cultists you've sent to their ancestors." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your voice down, and say what you want, because I've nothing to spare you today." },
-    { id = "g_watch", text = "Keep your voice down, because the rock has ears. What do you want?" },
+    { id = "g_watch", text = "Hush, because the rock has ears. What do you want?" },
     { id = "g_back", when = { metBefore = true }, text = "Here for news? The cultists haven't gone anywhere, if that's what you're wondering." },
   },
   notice = {

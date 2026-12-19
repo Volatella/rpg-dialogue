@@ -244,7 +244,7 @@ P:NPC {
 
     shake = {
       lines = {
-        { id = "sk_default", text = "Of course you can't, because you're trying to stop them, and that only tells the imp where to look. Put your hands flat on the table, here, and breathe until you're bored of breathing." },
+        { id = "sk_default", text = "No, you can't, because you're trying to stop them, and that only tells the imp where to look. Put your hands flat on the table, here, and breathe until you're bored of breathing." },
       },
       choices = {
         { text = "That's it? Just breathe?", next = "shake_more" },
@@ -380,7 +380,7 @@ P:NPC {
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Ah, a student. Come closer to the light, such as it is, and let me see how far you've come." },
     { id = "g_other", when = { ["not"] = { class = "WARLOCK" } }, text = "Not one of ours, are you? That means you're either lost or very curious, and curiosity is the more dangerous of the two." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, a familiar step. Sit, if you like; I'll be counting shards while you talk, so don't take offence." },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear you told someone upstairs a lie and they believed it. Well done, though you might try not to be caught in the telling of it." },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "Word upstairs is you told someone a lie and they believed it. Well done, though you might try not to be caught in the telling of it." },
   },
 
   notice = {
@@ -685,7 +685,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You found your way without a lantern. You've a gift for the dark, and I'm glad of you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Watch where you step, and take your lesson quickly, because the bolts don't like you either." },
-    { id = "g_default", text = "Mind the bolt by your foot; it doesn't like to be trodden on, and neither do I." },
+    { id = "g_default", text = "Don't step on the bolt by your foot; it doesn't like to be trodden on, and neither do I." },
     { id = "g_tailor", when = { profession = { name = "Tailoring", min = 200 } }, text = "A tailor with steady hands, come down at last. Sit, and I'll show you what the shadow does to a thread." },
     { id = "g_back", when = { metBefore = true }, text = "No lantern again, and you still found your way in the dark. You're learning." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Night upstairs, is it? It's always night down here, which is very good for the work." },
@@ -957,7 +957,7 @@ P:NPC {
     },
     dd_jarel_m2 = {
       lines = {
-        { id = "dd_jarel_m2a", text = "Keep your voice down, friend, because the floor's thinner than you'd think. Stay away from the shadows, that's my advice, and I've given it to better people than you." },
+        { id = "dd_jarel_m2a", text = "Not so loud, friend, because the floor's thinner than you'd think. Stay away from the shadows, that's my advice, and I've given it to better people than you." },
       },
       choices = { { text = "Noted. Something else, Jarel.", next = "BACK" } },
     },
@@ -1313,7 +1313,7 @@ P:NPC {
 
     xcellar = {
       lines = {
-        { id = "xc_default", text = "I know you have, friend, and I've never said a word about it, and I'll not start now. Just tell me one thing: is it worth it, whatever it is they do down there?" },
+        { id = "xc_default", text = "Oh, I'm sure you have, friend, and I've never said a word about it, and I'll not start now. Just tell me one thing: is it worth it, whatever it is they do down there?" },
       },
       choices = {
         { text = "It's worth it. Power has a price.", next = "BACK", reply = "Let's hope it's worth it to you. It never seemed worth it to the ones who didn't come back.", fx = { align = { light = -1 } } },
@@ -3503,7 +3503,7 @@ P:NPC {
     },
     xgnome = {
       lines = {
-        { id = "xg_default", text = "You have? Inside it, while it was running? Tell me everything, starting with the boiler pressure and ending with whether you still have both eyebrows." },
+        { id = "xg_default", text = "Inside it? While it was running? Tell me everything, starting with the boiler pressure and ending with whether you still have both eyebrows." },
       },
       choices = {
         { text = "One eyebrow. The left one.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },

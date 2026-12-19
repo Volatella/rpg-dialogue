@@ -140,7 +140,7 @@ P:NPC {
       choices = {
         { text = "What do you make of the Warchief?", next = "op_warchief" },
         { text = "Choosing that is a strength, Petra.", next = "BACK", reply = "You sound like Dadanga, if Dadanga could talk, and I think she'd agree with you. It took me a long time to see it that way.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "An orc should keep her axe close, all the same.", next = "BACK", reply = "I keep it close, don't worry, and it's sharp. But I'd rather use it on firewood than on anything that breathes.", fx = { align = { light = -1 } } },
+        { text = "An orc should keep her axe close, all the same.", next = "BACK", reply = "It stays close as my shadow, don't worry, and it's sharp. But I'd rather use it on firewood than on anything that breathes.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

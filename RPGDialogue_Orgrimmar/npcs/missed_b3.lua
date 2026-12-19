@@ -42,7 +42,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm a cook. I'll bring her something worth smoking.", when = { profession = "Cooking" }, next = "BACK", reply = "Then catch it here and cook it there, and you will have done the Horde two good turns.", fx = { affinity = 1 } },
-        { text = "A full belly wins more battles than glory.", next = "BACK", reply = "I keep telling Lumak so, and he keeps agreeing with his mouth full." },
+        { text = "A full belly wins more battles than glory.", next = "BACK", reply = "Tell that to Lumak, I do, every day, and he keeps agreeing with his mouth full." },
         { text = "I'd still rather carry the axe.", next = "BACK", reply = "Most do. Somebody still has to feed you." },
       },
     },
@@ -478,7 +478,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I keep small beasts by the pond with Tharl Stonebleeder. It is the best work I have had, and the quietest." } },
+    background = { { id = "tp_bg", text = "Small beasts are my charge, down by the pond with Tharl Stonebleeder. It is the best work I have had, and the quietest." } },
     advice = { { id = "tp_x_advice", text = "Move slowly near small creatures, {class}. Most fear is only surprise wearing teeth." } },
     _none = { { id = "tp_none", text = "I have no idea, friend. Unless it has scales, fur or too many legs, I am the wrong orc to ask." } },
   },
@@ -1004,7 +1004,7 @@ P:NPC {
     },
     ashenvale = {
       lines = {
-        { id = "as_done", when = { questDone = TODO_QUEST("The Ashenvale Hunt") }, text = "You have answered that call already, and Splintertree spoke well of you. The forest still has teeth, {class}, and the Warsong will always find work for a proven hunter." },
+        { id = "as_done", when = { questDone = TODO_QUEST("The Ashenvale Hunt") }, text = "That call is answered already, and Splintertree spoke well of you. The forest still has teeth, {class}, and the Warsong will always find work for a proven hunter." },
         { id = "as_default", text = "The Warsong clan holds the eastern forest for our lumber, and the night elves and the wild things contest every tree. Senani Thunderheart at Splintertree Post has named three great beasts of that wood, and she wants hunters with the heart to bring them down.", fx = { learn = { "warsong" } } },
       },
       choices = {

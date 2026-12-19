@@ -255,7 +255,7 @@ P:NPC {
       big = true,
       lines = { { id = "s_default", text = "I know where people live and when they were born, which is not the same as their secrets, though some think it is. A man who sold what I know would be rich within a week and hanged within a month." } },
       choices = {
-        { text = "Then keep your silence. The city depends on it.", next = "BACK", reply = "I keep it, too. Thank you for understanding.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Then keep your silence. The city depends on it.", next = "BACK", reply = "As do I. Thank you for understanding.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "A clever man could sell a little and never hang.", next = "BACK", reply = "Then he'd be a clever man with a short career. Good day to you.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -395,7 +395,7 @@ P:NPC {
       },
     },
     squirrel = {
-      lines = { { id = "sq_default", text = "Of course I was, because he's an excellent listener and he never repeats anything, which in this building is a rare virtue. The statue in the corner is a poor conversationalist, but I talk to her as well, out of politeness." } },
+      lines = { { id = "sq_default", text = "I certainly was, because he's an excellent listener and he never repeats anything, which in this building is a rare virtue. The statue in the corner is a poor conversationalist, but I talk to her as well, out of politeness." } },
       choices = {
         { text = "Does the squirrel ever answer?", next = "squirrel_answer" },
         { text = "You've been down here too long, Doc.", next = "squirrel_long" },
@@ -423,7 +423,7 @@ P:NPC {
     },
     gnomeregan = {
       lines = { { id = "gn_default", text = "Every day, and the laboratories most of all, which had proper ventilation and no spiders. But a physician goes where the patients are, and these days they're in Stormwind, so here I am, under a barracks.", fx = { learn = { "gnomeregan" } } } },
-      choices = { { text = "We'll take it back one day.", next = "BACK", reply = "Of course we will! I've already drawn up the plans for my new laboratory, with a window for the squirrel." } },
+      choices = { { text = "We'll take it back one day.", next = "BACK", reply = "Absolutely we will! I've already drawn up the plans for my new laboratory, with a window for the squirrel." } },
     },
     e3_patients = {
       lines = {
@@ -661,7 +661,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back to the Sanctum, friend. You have climbed my stair often enough now that the wards hum a little more kindly when you come." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have climbed the stair again. Speak quietly and briefly, for the wards dislike disturbance, and so, I find, do I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Up the stair again, I see. Speak quietly and briefly, for the wards dislike disturbance, and so, I find, do I." },
     { id = "g_default", text = "You have climbed a long stair, and I hope it was for a reason. Speak, and keep your voice low; the wards in this room are older than you are." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back to the Sanctum, and I trust the world has not undone you yet." },
     { id = "g_treatise", when = { questActive = TODO_QUEST("Ur's Treatise on Shadow Magic") }, text = "Morganth's tower stands in Redridge still, and so does the book he stole. Do not open it, whatever it whispers to you." },
@@ -706,7 +706,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Choose your next question carefully, because the wards are listening too." },
-        { id = "h_again2", text = "Keep your voice low; the wards are listening, but so am I." },
+        { id = "h_again2", text = "Speak softly; the wards are listening, but so am I." },
       },
       choices = {
         { text = "Who was Morganth?", next = "morganth" },

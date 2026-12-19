@@ -143,7 +143,7 @@ P:NPC {
       },
       choices = {
         { text = "Blood for blood. I'll bring you that claw.", next = "BACK", reply = "Good. Bring it, and you'll stand at my side when I look at it. He'd have liked you.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Revenge won't fill the empty place, Dreka'Sur.", next = "BACK", reply = "I know it won't, and I don't care. Bring me the claw, and let me find out for myself.", fx = { align = { honor = -1 } } },
+        { text = "Revenge won't fill the empty place, Dreka'Sur.", next = "BACK", reply = "Maybe it won't, and I don't care. Bring me the claw, and let me find out for myself.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

@@ -407,7 +407,7 @@ P:NPC {
       { id = "wo_3", text = "Watch the lake shore north of Brill, where the murlocs come up after dark. They don't care what side you're on, only whether you can run." },
     },
     worries = {
-      { id = "wy_1", text = "That the court will send me another letter full of orders and no soldiers, and that I'll lose Brill while I'm reading it. That's the only worry I allow myself." },
+      { id = "wy_1", text = "I worry the court will send me another letter full of orders and no soldiers, and that I'll lose Brill while I'm reading it. That's the only worry I allow myself." },
       { id = "wy_2", text = "The faces of the Crusaders I've cut down, some of whom I'd have known in life. I keep count so I don't have to look at them, and some nights the count isn't enough." },
     },
     hopes = {
@@ -491,7 +491,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back in the town hall? Excellent, because I've more for you." },
     { id = "g_away", when = { away = 14 }, text = "Work has been piling up on my desk for {away}. I'm glad you're back, since I'd rather you did it than discussed it." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The town has been telling me about the work you've done for Brill. It was a plague town once, and people like you are why it isn't now." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear one of your stories was found out in Brill. I keep a tidy town, so keep your lies tidy too, or better yet, keep them elsewhere." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "One of your stories was found out in Brill, I'm told. I keep a tidy town, so keep your lies tidy too, or better yet, keep them elsewhere." },
   },
 
   notice = {
@@ -1583,8 +1583,8 @@ P:NPC {
     scourge = { { id = "tp_scourge", text = "The Scourge came through here before my time behind this bar. My guests talk about it some nights, quiet-like, and I don't make them stop." } },
     sylvanas = { { id = "tp_sylvanas", text = "The Dark Lady's people run Brill, and they run it fairly enough. I keep my head down and my glasses clean, and nobody bothers me." } },
     thrall = { { id = "tp_thrall", text = "Orcs come through on their way off the zeppelins, all big shoulders and good manners, and they tip in good silver without being asked. I like them, if you want to know." } },
-    booty_bay = { { id = "tp_booty_bay", text = "I hear the drinking in Booty Bay is rough and the bouncers are rougher. I'd sooner a quiet tavern full of dead men than a loud one full of pirates." } },
-    _none = { { id = "tp_none", text = "I hear everything in this tavern, love, and the dead gossip worse than the living ever did, but not that." } },
+    booty_bay = { { id = "tp_booty_bay", text = "They say the drinking in Booty Bay is rough and the bouncers are rougher. I'd sooner a quiet tavern full of dead men than a loud one full of pirates." } },
+    _none = { { id = "tp_none", text = "Everything in this tavern reaches me, love, and the dead gossip worse than the living ever did, but not that." } },
   },
 }
 

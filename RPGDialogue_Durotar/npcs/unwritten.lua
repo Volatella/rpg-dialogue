@@ -926,7 +926,7 @@ P:NPC {
   },
   topics = {
     background = { { id = "tp_bg", text = "A warrior of the old Horde, a prisoner of the camps, and now a soldier of the new. I prefer the last of those." } },
-    _none = { { id = "tp_none", text = "I keep the road, not the archives. Ask in the city if it matters so much." } },
+    _none = { { id = "tp_none", text = "The road is mine, not the archives. Ask in the city if it matters so much." } },
   },
 }
 

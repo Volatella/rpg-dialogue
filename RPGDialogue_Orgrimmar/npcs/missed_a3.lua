@@ -186,7 +186,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend. Reagents for every art, and for you, the purest I have on the shelf." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Reagents for every art practised here, {class}. Please don't practise any of yours in my shop." },
     { id = "g_default", text = "Reagents for every art practised in Orgrimmar, {class}. Tell me what you mean to cast, and I will tell you what it burns." },
-    { id = "g_back", when = { metBefore = true }, text = "You have used them all up already? Then they worked, and I am glad of it." },
+    { id = "g_back", when = { metBefore = true }, text = "Are they all used up already? Then they worked, and I am glad of it." },
   },
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
@@ -722,10 +722,10 @@ P:NPC {
     third = "{name} met Jhag, the young enchanter at Godan's Runeworks in the Drag.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I have learned three new runes since you left, and I cannot wait to tell you about every one of them." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I have learned three new runes since you left, and I cannot wait to tell you about every one of them." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you're back. Please don't touch the dust on the bench, I've only just sorted it, and Godan says I'm too trusting." },
     { id = "g_default", text = "Welcome to Godan's Runeworks, {class}! If you have come about enchanting, then you may start with me, and I will not waste your time." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! Have you broken anything down into dust yet, and did it feel as strange as I said?" },
+    { id = "g_back", when = { metBefore = true }, text = "There you are! Have you broken anything down into dust yet, and did it feel as strange as I said?" },
   },
   notice = {
     { id = "n_ench", cat = "profession", when = { profession = "Enchanting" },
@@ -777,7 +777,7 @@ P:NPC {
       lines = { { id = "w2d_default", text = "Fiery weapon! Godan put it on a warrior's axe last month, and the edge glowed like a forge coal when she swung it. I have read the formula nine times, but he says I am not to try it until my hands stop shaking when I hold an essence." } },
       choices = {
         { text = "Do your hands still shake?", next = "w2dream2" },
-        { text = "Godan's right to make you wait.", next = "BACK", reply = "I know he is, though it does not make the waiting any shorter." },
+        { text = "Godan's right to make you wait.", next = "BACK", reply = "He is, he is, though it does not make the waiting any shorter." },
         { text = "I had something else on my mind, Jhag.", next = "BACK" },
       },
     },
@@ -990,7 +990,7 @@ P:NPC {
     },
     dust = {
       lines = {
-        { id = "d_ench", when = { profession = "Enchanting" }, text = "You have broken a good blade down and seen how little comes out of it, so you know. I sell the patience of every enchanter who did that before you, by the pinch." },
+        { id = "d_ench", when = { profession = "Enchanting" }, text = "So you've broken a good blade down and seen how little comes out of it; then you know. I sell the patience of every enchanter who did that before you, by the pinch." },
         { id = "d_default", text = "Look closely at a pinch of it. That was once a sword or a ring or a cloak that somebody enchanted and somebody else took apart. You are buying what is left of a great deal of work, and there is never much left." },
       },
       choices = {

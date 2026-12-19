@@ -17,11 +17,11 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Come in and sit, friend, and keep your voice low, for you're one of the few I trust in this whole Chamber." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep your voice low, please. I'll hear what you've to say, but I'll be choosing my words carefully, as you should too." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quietly, please. I'll hear what you've to say, but I'll be choosing my words carefully, as you should too." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I'll not pretend to welcome you in my own chamber. The Church calls what you do a sin, and so do I." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Every soul the Church has lost to the shadow began by thinking they could master it. Speak, and then go." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've proved more honest than I feared, I'll admit. I still won't bless your work, but you may sit." },
-    { id = "g_court", text = "Keep your voice low, please. The Chamber has more ears than chairs." },
+    { id = "g_court", text = "Softly, if you would. The Chamber has more ears than chairs." },
     { id = "g_diplomat", when = { questActive = TODO_QUEST("The Missing Diplomat") }, text = "Any word? Quietly, now." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "One of the Cathedral's own, in this den of petitions. Welcome." },
   },
@@ -41,7 +41,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "That the Light measures hearts, not methods. But I would still be careful at court, where some will see an orc in every totem." } },
+      lines = { { id = "xdsham_default", text = "I think the Light measures hearts, not methods. But I would still be careful at court, where some will see an orc in every totem." } },
       choices = {
         { text = "Let them see my heart, Bishop. I'll show it plainly.", next = "BACK", reply = "Then show it, and I'll stand beside you when they look. A plain heart is the best answer to a suspicious court.", fx = { align = { light = 1 } } },
         { text = "Let them think what they like. I don't need the court.", next = "BACK", reply = "You may not, but those who share your road might one day. Think kindly of them, if not of the court.", fx = { align = { light = -1 } } },
@@ -124,7 +124,7 @@ P:NPC {
           text = "A mage at court is usually here to petition about the Slaughtered Lamb, and I confess I'm usually on their side. Speak plainly, and quietly." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "I can tell what you are, and I'll not pretend otherwise in my own chamber. You're welcome to speak, though, because the Light has never closed its ears to anyone." },
-        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I know what you practise, and I'll name it plainly in my own chamber: demonology, and a sin. You may speak, but you'll get no blessing from me." },
+        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "Your practice is no secret to me, and I'll name it plainly in my own chamber: demonology, and a sin. You may speak, but you'll get no blessing from me." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You return to the Cathedral. You've been honest with me, which is more than I expected, so sit, though the Church's judgement hasn't changed." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "I'm sure you've opinions on how the kingdom's soldiers are spent, and I'm sure no one here has asked for them." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "I'll ask you to keep your animal close; some of the nobles here startle easily, and complain longer." },
@@ -802,6 +802,6 @@ P:NPC {
     },
     background = { { id = "tp_bg", text = "A lord of the House of Nobles with a good voice and a long memory. That's all the background a man needs in the Keep." } },
     advice = { { id = "tp_ad", text = "Never go down a tavern staircase you didn't come up. That's free, and it's the best advice you'll get in this chamber." } },
-    _none = { { id = "tp_none", text = "Never heard of it, and if it were important, I would have done. Next!" } },
+    _none = { { id = "tp_none", text = "I don't know it, and if it were important, I would. Next!" } },
   },
 }

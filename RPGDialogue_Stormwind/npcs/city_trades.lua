@@ -13,7 +13,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. Your hands have grown surer since we last spoke, and the leaves seem to know you now." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I will teach you, as Elune asks of me, but the plants listen to you better than I do." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you come. I will teach you, as Elune asks of me, but the plants listen to you better than I do." },
     { id = "g_default", text = "Ishnu-alah. Have you come to learn which leaves heal and which ones kill?" },
     { id = "g_back", when = { metBefore = true }, text = "Elune's light on you again. Have your hands learned the difference between peacebloom and silverleaf yet, or must the moon turn a few more times?" },
   },

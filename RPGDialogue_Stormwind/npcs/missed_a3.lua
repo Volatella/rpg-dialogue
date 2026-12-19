@@ -116,7 +116,7 @@ P:NPC {
     },
     e3_ale = {
       lines = {
-        { id = "e3_ale_l0", text = "I know them better than I know some of my cousins, friend. The dark ale comes up from Ironforge on the carts, the pale from a brewer out past Goldshire, and the cheap stuff we don't talk about comes from wherever Reese can get it this week." },
+        { id = "e3_ale_l0", text = "Better than I know some of my cousins, friend. The dark ale comes up from Ironforge on the carts, the pale from a brewer out past Goldshire, and the cheap stuff we don't talk about comes from wherever Reese can get it this week." },
         { id = "e3_ale_l1", when = { race = "Dwarf" }, text = "You'll want the Ironforge stout, and don't let anyone pour you the Goldshire pale and call it ale. Reese keeps a cask of the proper dark stuff behind the bar for your people, and he'll know if I've told you." },
       },
       choices = {

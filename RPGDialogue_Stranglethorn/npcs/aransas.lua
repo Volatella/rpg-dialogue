@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Good day to ye again, {class}. Ye've a habit of turning up, and I've decided I don't mind it." },
     { id = "g_away", when = { away = 14 }, text = "Back after {away}, are ye? The cove's not changed much, save the Bloodsail have grown bolder and the rum's grown dearer." },
     { id = "g_saved", when = { questDone = Q_REWARD }, text = "There's the one who brought Mathers home! Good day to ye, {class}, and ye'll always find a welcome on my deck." },
-    { id = "g_word_helped", when = { word = "helped" }, text = "I hear ye've been doing the Bay some good turns. That's the sort o' talk that gets a sailor a berth, should ye ever want one." },
+    { id = "g_word_helped", when = { word = "helped" }, text = "Word on the pier is ye've been doing the Bay some good turns. That's the sort o' talk that gets a sailor a berth, should ye ever want one." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word on the pier is ye were caught telling tales. I'll hear what ye've got to say, but I'll be counting my fingers after." },
   },
 
@@ -349,7 +349,7 @@ P:NPC {
       },
     },
     q_after2 = {
-      lines = { { id = "qa2_default", text = "That they had him cooking for Kurzen's officers, and he put so much pepper in their stew that two of them wept at the table. That's the only fighting Wendel's ever done, and I'm prouder of it than I'd let him know." } },
+      lines = { { id = "qa2_default", text = "He told me they had him cooking for Kurzen's officers, and he put so much pepper in their stew that two of them wept at the table. That's the only fighting Wendel's ever done, and I'm prouder of it than I'd let him know." } },
       choices = {
         { text = "Will he cook for me sometime?", next = "q_after_cook", fx = { learn = { "kurzen" } } },
         { text = "Ha! Something else, Captain.", next = "BACK", fx = { affinity = 1, learn = { "kurzen" } } },

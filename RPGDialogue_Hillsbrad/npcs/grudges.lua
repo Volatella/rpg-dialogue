@@ -22,7 +22,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend! The fish still aren't biting, but you're always good company while they don't." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the rotten planks, and mind that I've not got a word to spare for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Step around the rotten planks, and mind that I've not got a word to spare for you." },
     { id = "g_default", text = "Hooks, line, a bit of bait if the gulls haven't had it. Mind the planks by the post; they're rotten through." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, are you? The fish aren't biting, but you're welcome to stand and watch them not bite." },
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "I can smell the brimstone on you from here. Buy what you need and keep whatever's in that pouch of yours in the pouch." },
@@ -372,7 +372,7 @@ P:NPC {
     },
     camps_thrall = {
       lines = {
-        { id = "cth_default", text = "I know it, and so does every Forsaken in this town, and none of us mentions it in front of Krusk. Blackmoore had him in the keep while I stood on a fence down the hill, and I'll grant that's an odd thing to remember when I'm selling his people their bandages." },
+        { id = "cth_default", text = "Aye, and so does every Forsaken in this town, and none of us mentions it in front of Krusk. Blackmoore had him in the keep while I stood on a fence down the hill, and I'll grant that's an odd thing to remember when I'm selling his people their bandages." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },

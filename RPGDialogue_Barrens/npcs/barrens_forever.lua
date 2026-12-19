@@ -721,7 +721,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Well met again, friend. The wind is quiet, and your company suits me." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Well met. I am busy with my work. Speak briefly." },
     { id = "g_default", text = "Well met, traveller. The wind is quiet today, which suits my work, if not my mood." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. I hope the road was kind, or at least not unkind." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. I hope the road was kind, or at least not unkind." },
   },
   notice = {
     { id = "n_ench", cat = "craft", when = { profession = "Enchanting" },
@@ -840,7 +840,7 @@ P:NPC {
   topics = {
     skyborne = { { id = "tp_sky", text = "My people. We came down because the wind stopped speaking to us, and we are still learning how to live with the silence." } },
     gormak = { { id = "tp_gormak", text = "A fine smith and a gruff man. I suspect the two are related." } },
-    _none = { { id = "tp_none", text = "I am afraid I know little of that. I am still learning this world's names." } },
+    _none = { { id = "tp_none", text = "I know little of that, I fear. I am still learning this world's names." } },
   },
 }
 
@@ -857,7 +857,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, you. You may come closer to the bench. I trust you to know which is which." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the bench. Some bottles are not medicine." },
-    { id = "g_default", text = "Mind the bench. Some of these bottles are medicine, and some are very much not." },
+    { id = "g_default", text = "Keep clear of the bench. Some of these bottles are medicine, and some are very much not." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the dust, and still breathing, I see. The Barrens hasn't finished with you yet." },
   },
   notice = {
@@ -1486,7 +1486,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "May the eternal sun shine upon you, friend. Come, the racks are steady today." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the drying racks. They lean." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Walk wide of the drying racks. They lean." },
     { id = "g_default", text = "May the eternal sun shine upon you. Mind the drying racks; they lean." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back, and your boots still hold. Good, I hoped they would." },
   },
@@ -1568,7 +1568,7 @@ P:NPC {
       },
     },
     w5_boots2 = {
-      lines = { { id = "w5_boots2_l", text = "Of course they do, because they are thirsty and the water is there. Then the leather swells and splits and they come to me looking sorry. I scold them, I mend them, and next week they wade the oasis again." } },
+      lines = { { id = "w5_boots2_l", text = "Naturally they do, because they are thirsty and the water is there. Then the leather swells and splits and they come to me looking sorry. I scold them, I mend them, and next week they wade the oasis again." } },
       choices = {
         { text = "You scold them like a mother.", next = "BACK", reply = "Someone must. Their mothers are in Mulgore and Durotar, and the oases are right here." },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1931,7 +1931,7 @@ P:NPC {
   topics = {
     steamwheedle = { { id = "tp_sw", text = "The Cartel? Neutral ground, bonded clerks, and enough bruisers to keep both true. That's where my cut comes from." } },
     auction = { { id = "tp_auction", text = "Put it up, set a price, and let the market do the cryin'." } },
-    _none = { { id = "tp_none", text = "Never heard of it. Put a price tag on it and I'll learn fast, though." } },
+    _none = { { id = "tp_none", text = "Doesn't ring a bell. Put a price tag on it and I'll learn fast, though." } },
   },
 }
 

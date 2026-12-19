@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_phial", when = { questActive = TODO_QUEST("The Sacred Flame") }, text = "Fill the dryad's phial at the moonwell by the Falfarren River, and be gentle with it. The water remembers how it was carried." },
     { id = "g_away", when = { away = 14 }, text = "{away} since you sat by this fire. It burned every night without you, but it's glad of the company." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown since you last sat by this fire. It throws a longer shadow behind you now." },
-    { id = "g_word_pleased", when = { word = "pleased" }, text = "I hear kind words about you on the rises. They warm an old tauren nearly as well as the fire." },
+    { id = "g_word_pleased", when = { word = "pleased" }, text = "Kind words about you drift across the rises. They warm an old tauren nearly as well as the fire." },
   },
 
   notice = {
@@ -93,7 +93,7 @@ P:NPC {
       lines = { { id = "heart_d", text = "In a way. The braves come here before they go out, and the elders come here when they have something to think through, and the young come here simply to watch the flames." } },
       choices = {
         { text = "And you tend it for them all.", next = "heart_tend" },
-        { text = "I've seen braves leaving offerings.", next = "BACK", reply = "You have sharp eyes. They leave a little of what they carry, so the fire will carry it with them." },
+        { text = "I've seen braves leaving offerings.", next = "BACK", reply = "Your eyes are sharp. They leave a little of what they carry, so the fire will carry it with them." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

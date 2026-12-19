@@ -21,7 +21,7 @@ P:NPC {
   greetings = {
     { id = "g_default", text = "Is this real? The stone is cold and wet under my hands, so I think it must be. Thank you, whoever you are." },
     { id = "g_leaders", when = { questActive = TODO_QUEST("Leaders of the Fang") }, text = "You carry the smell of the Fang on you. Cobrahn, Anacondra, Pythas, Serpentis... they followed me down here, and I led them into this." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back. I still wake some nights unsure which world I'm in, so your face helps." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello again. I still wake some nights unsure which world I'm in, so your face helps." },
   },
 
   notice = {
@@ -240,7 +240,7 @@ P:NPC {
       { id = "wo_2", text = "Beware the deviate creatures in these caverns, for they were ordinary once and the sickness is still in them. Don't eat anything that crawled out of this place." },
     },
     worries = {
-      { id = "wy_1", text = "That the sickness I found in the Dream isn't confined to these caverns, and I've seen only the smallest corner of it. If it could reach me here, it can reach anyone sleeping anywhere." },
+      { id = "wy_1", text = "I fear the sickness I found in the Dream isn't confined to these caverns, and I've seen only the smallest corner of it. If it could reach me here, it can reach anyone sleeping anywhere." },
       { id = "wy_2", text = "That my disciples can't be brought back, and that I'll have to go on living knowing I led them down here." },
     },
     hopes = {

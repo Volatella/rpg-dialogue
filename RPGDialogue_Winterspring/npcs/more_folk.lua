@@ -148,7 +148,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I fix reputations, pal. Somebody's gotta, and it pays better than fixin' wagons." } },
     advice = { { id = "tp_ad", text = "Don't cross the Cartel, but if you do, come and see me." } },
-    _none = { { id = "tp_none", text = "Never heard of it, and if I can't sell it, I don't wanna." } },
+    _none = { { id = "tp_none", text = "Name means nothing to me, and if I can't sell it, I don't wanna." } },
   },
 }
 
@@ -446,7 +446,7 @@ P:NPC {
     w9_timber2 = {
       lines = { { id = "w9_timber2_d", text = "They look very distinguished, too, I won't hear a word against it! I asked Nixxrak to forge me a bigger mannequin so I could cut furbolg patterns, and he laughed so hard he burned his own apron, so now it's a family matter." } },
       choices = {
-        { text = "Keep at it. They'll come around.", next = "BACK", reply = "I keep tellin' myself the same, pal, and my ledger agrees." },
+        { text = "Keep at it. They'll come around.", next = "BACK", reply = "Been tellin' myself the same, pal, and my ledger agrees." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -692,7 +692,7 @@ P:NPC {
     },
     special = {
       lines = {
-        { id = "special_default", text = "Keep your voice down, pal. I got the schematic for a delicate arcanite converter, and one for a masterwork target dummy, and neither of 'em's cheap. The fella I got 'em from would like to stay unmentioned, so we won't discuss that." },
+        { id = "special_default", text = "Not so loud, pal. I got the schematic for a delicate arcanite converter, and one for a masterwork target dummy, and neither of 'em's cheap. The fella I got 'em from would like to stay unmentioned, so we won't discuss that." },
       },
       choices = {
         { text = "I didn't hear a thing.", next = "BACK" },
@@ -734,7 +734,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Good day, friend. Flux, coal, bar stock, all weighed honestly, and a little extra for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Good day. Flux, coal and bar stock. Weighed honestly. Paid for honestly, I hope." },
     { id = "g_default", text = "Good day. Flux, coal and bar stock, all of it weighed honestly, which I am told is a novelty in this town." },
-    { id = "g_2", when = { metBefore = true }, text = "You have returned. I trust that the last order was satisfactory, for I heard no complaint." },
+    { id = "g_2", when = { metBefore = true }, text = "Ah, you return. I trust that the last order was satisfactory, for I heard no complaint." },
   },
   notice = {
     { id = "n_1", cat = "craft", when = { profession = "Blacksmithing" },

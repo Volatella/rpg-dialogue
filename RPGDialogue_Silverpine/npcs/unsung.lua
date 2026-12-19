@@ -71,7 +71,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "Of course, because they eat like the rest of us, and some of them are still living, which makes it a little tricky. I warn the living ones off the grey caps and sell them the brown, and I've not lost a customer yet, as far as I know." },
+        { id = "xmage_default", text = "They do, because they eat like the rest of us, and some of them are still living, which makes it a little tricky. I warn the living ones off the grey caps and sell them the brown, and I've not lost a customer yet, as far as I know." },
       },
       choices = {
         { text = "I'll trust your word, Gwyn.", next = "BACK", reply = "Good of you, dear. My word's all I have left, but I keep it well.", fx = { align = { honor = 1 } } },
@@ -257,7 +257,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "Andrea Boynton, clothier, and I sell robes and cloth armor to the Sepulcher's mages and priests. Most of them come to me looking like they dressed in the dark, which I suppose they did." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman, in mail and furs with totems knocking about your belt? Come here and let me at least fix how all that's tied on." },
-        { id = "h_druidcl", when = { class = "DRUID" }, text = "I hear druids change shape! You change shape, I'm told, so tell me, what happens to the robe?" },
+        { id = "h_druidcl", when = { class = "DRUID" }, text = "Is it true druids change shape? Somebody said you do, so tell me, what happens to the robe?" },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "You've a soldier's look. I don't sell anything you'd wear, {class}, but I'll say this much: that tabard needs mending, and badly." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "Another hunter, tracking mud across my floor. Your lot are always the worst, because you've been crawling through the undergrowth for days." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "You're a priest, and in robes that have seen far too many roads. Come here and let me look at that hem before it drags you into a bog." },

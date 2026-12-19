@@ -821,7 +821,7 @@ P:NPC {
 
     sa_shadowforge = {
       lines = {
-        { id = "sa_shadowforge_1", text = "Aye, an' I'll use them till they break. I left Shadowforge an' its masters behind, but a good chisel's a good chisel, an' it never swore an oath tae anybody." },
+        { id = "sa_shadowforge_1", text = "Right ye are, an' I'll use them till they break. I left Shadowforge an' its masters behind, but a good chisel's a good chisel, an' it never swore an oath tae anybody." },
       },
       choices = {
         { text = "Fair enough.", next = "BACK" },
@@ -996,7 +996,7 @@ P:NPC {
     },
     xforge = {
       narr = "He pumps the bellows once, and the coals flare white for a moment.",
-      lines = { { id = "xxforge_d", text = "I keep it fed with coals from the Hold's fires and blessings from the druids. The qiraji metal does not soften for ordinary heat, so it must burn as hot as anger." } },
+      lines = { { id = "xxforge_d", text = "It's fed with coals from the Hold's fires and blessings from the druids. The qiraji metal does not soften for ordinary heat, so it must burn as hot as anger." } },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1638,7 +1638,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     y_gates = {
-      lines = { { id = "y_gates_d", text = "That the generals want me to weave fire into the gate itself and seal it again. It might work. It might also kill every soldier near the wall. They want my answer by morning." } },
+      lines = { { id = "y_gates_d", text = "The generals want me to weave fire into the gate itself and seal it again. It might work. It might also kill every soldier near the wall. They want my answer by morning." } },
       choices = {
         { text = "Seal it. Save the world.", next = "y_seal" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -2326,7 +2326,7 @@ P:NPC {
 
     sa_war = {
       lines = {
-        { id = "sa_war_1", text = "That the Horde was hungry, and that the warlocks fed it a fire it could not hold. I followed Doomhammer and I am not ashamed of it, but I do not mourn that war the way some old grunts do." },
+        { id = "sa_war_1", text = "I learned that the Horde was hungry, and that the warlocks fed it a fire it could not hold. I followed Doomhammer and I am not ashamed of it, but I do not mourn that war the way some old grunts do." },
       },
       choices = {
         { text = "Then I'll not ask you to mourn it.", next = "BACK" },

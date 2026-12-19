@@ -183,7 +183,7 @@ P:Pool {
     { id = "b_song", text = "The Raiders were singing on the pier till dawn again, and not one of them knows the second verse." },
   },
   greetings = {
-    { id = "g_dock", text = "Mind the ropes, friend, the Raiders coil them wherever they drop them. Welcome to the Bay." },
+    { id = "g_dock", text = "Watch your feet on the ropes, friend, the Raiders coil them wherever they drop them. Welcome to the Bay." },
     { id = "g_night", when = { timeOfDay = { "dusk", "night" } }, text = "Evening! The Blackwater lads are ashore tonight, so the tavern's loud and the pier's slippery, and I'd keep clear of both." },
     { id = "g_helped", when = { questDone = TODO_QUEST("The Bloodsail Buccaneers") }, text = "So it was you who sent Firallon to the bottom! The Raiders have been toasting you all week, and some of them even remembered your name." },
   },

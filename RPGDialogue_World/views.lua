@@ -33,7 +33,7 @@ P:Views { topic = "_any", views = {
   } },
   { id = "go", text = "Sounds like something I ought to see for myself.", fx = { trait = { brave = 1 } }, replies = {
     { id = "a", text = "I thought you might say that. Go carefully, {class}, and come back and tell me if I had it right." },
-    { id = "b", text = "Of course you should, since your sort always does. The truth of it lies out there, and you've the boots for it." },
+    { id = "b", text = "Naturally you should, since your sort always does. The truth of it lies out there, and you've the boots for it." },
     { id = "c", when = { maxLevel = 15 }, text = "Give it a few more seasons first. There's no shame in growing into a thing before you walk into it." },
   } },
 } }

@@ -93,7 +93,7 @@ P:NPC {
     w5_promise2 = {
       lines = { { id = "w5_promise2_l", text = "Losing well is the rarest gift in a warrior. Sark praises the ones who win, and they grow proud and stop learning. I watch the ones who lose and stay standing. In a season or two, she will start winning, and none of them will understand why." } },
       choices = {
-        { text = "You watch the ones the teachers miss.", next = "BACK", reply = "You have named the whole of my work. Do not tell Sark. He thinks I am only resting." },
+        { text = "You watch the ones the teachers miss.", next = "BACK", reply = "There, you have named the whole of my work. Do not tell Sark. He thinks I am only resting." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -548,7 +548,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Be welcome, friend. Step where you like. The bluff is glad of you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Be welcome, {class}. Mind where you step, because the bluff does not forget." },
     { id = "g_hi", text = "Be welcome, {class}. Mind where you step, because that small one by your foot took me a whole winter." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back to the drums, friend. They are the same as before, only a little better seasoned." },
+    { id = "g_back", when = { metBefore = true }, text = "Back to the drums, friend. They are the same as before, only a little better seasoned." },
   },
   notice = {
     { id = "n_lw", cat = "profession", when = { profession = { "Leatherworking", "Skinning" } },
@@ -786,7 +786,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", text = "The Ragetotem send me hunting, and this turn of the season my hunting ground is the bank and the bridges. It is duller game than centaur, but Cairne asks it, so I walk." },
-        { id = "h_thrag", when = { heardLine = "thrag_stonehoof.b_default" }, text = "You have been at Karn's fire, I can smell the coal on you. If young Thrag sent you to ask about his spearhead, say so, and I will tell you what I can." },
+        { id = "h_thrag", when = { heardLine = "thrag_stonehoof.b_default" }, text = "Karn's fire is on you; I can smell the coal. If young Thrag sent you to ask about his spearhead, say so, and I will tell you what I can." },
       },
       again = { { id = "h_again_x", text = "Still walking. Still listening." },
         { id = "h_again", text = "Be brief, {class}." },
@@ -1028,7 +1028,7 @@ P:NPC {
     },
     x_how2 = {
       lines = {
-        { id = "xh2", text = "That the rain is coming, that the herds are moving, and sometimes that something is burning far away. Last spring the wind smelled of Venture Company smoke for a week before the braves found the camp." },
+        { id = "xh2", text = "She tells me the rain is coming, that the herds are moving, and sometimes that something is burning far away. Last spring the wind smelled of Venture Company smoke for a week before the braves found the camp." },
       },
       choices = {
         { text = "What did the braves do?", next = "x_how3" },
@@ -1106,7 +1106,7 @@ P:NPC {
         { id = "h_default", text = "I am of the Thunderhorn, and half my kin teach at the Hunter's Hall while I walk in circles above them. Every hunter takes a turn at it, and mine ends with the moon." },
       },
       again = { { id = "h_again_x", text = "Planks will wait. What is it?" },
-        { id = "h_again", text = "Mind the loose plank, {class}. What more?" },
+        { id = "h_again", text = "Watch the loose plank, {class}. What more?" },
         { id = "h_again2", text = "Plenty of breath in me yet, so keep them coming." },
       },
       choices = {

@@ -51,7 +51,7 @@ P:Pool {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", text = "You have left your body behind again. It is waiting where you fell, in {deathplace}." },
+        { id = "h_default", text = "Your body lies behind you again. It is waiting where you fell, in {deathplace}." },
         { id = "h_default2", text = "Sit, if a ghost can sit. Your body is in {deathplace}, and it is not going anywhere without you." },
         { id = "h_default3", text = "There you are. The gray is quiet today, quieter than I like." },
         { id = "h_first", when = { deaths = { max = 1 } }, text = "The first time is the strangest. Breathe, if you remember how, though you will not need to up here." },
@@ -147,7 +147,7 @@ P:Pool {
         { id = "k_druid", when = { class = "DRUID" }, text = "You wear so many shapes, and only one of them ever comes here. I find that curious, and a little funny." },
         { id = "k_rogue", when = { class = "ROGUE" }, text = "You died in the dark. Your kind is always surprised the dark was not on your side." },
         { id = "k_warrior", when = { class = "WARRIOR" }, text = "You died with your arm still raised. You can put it down now, because nothing on this hill needs hitting." },
-        { id = "r_forsaken", when = { race = "Scourge" }, text = "You have died before, in a larger way. You know this road better than I do." },
+        { id = "r_forsaken", when = { race = "Scourge" }, text = "Death is not new to you; you died before, in a larger way. You know this road better than I do." },
         { id = "r_nightelf", when = { race = "NightElf" }, text = "You come to me as a wisp, like all your people: a little light, insisting." },
         { id = "r_human", when = { race = "Human" }, text = "Your people came here by the thousand the year Lordaeron fell, and I remember every one of them, though I try not to." },
         { id = "r_gnome", when = { race = "Gnome" }, text = "You are already measuring this place, but do not bother, because it changes when no one is looking." },
@@ -2434,7 +2434,7 @@ P:Pool {
   topics = {
     knows = {
       { id = "t_kn1", text = "The dead bring their news up the hill with them, and I write down whatever they let fall. This much I can speak to, if you will sit a moment longer." },
-      { id = "t_kn_many", when = { deaths = { min = 25 } }, text = "You have died often enough to have heard most of this on the way up yourself, but here is what the others have brought me." },
+      { id = "t_kn_many", when = { deaths = { min = 25 } }, text = "Enough deaths lie behind you that you have heard most of this on the way up yourself, but here is what the others have brought me." },
       { id = "t_kn_warm", when = { disposition = { min = 65 } }, text = "You have been patient with me, and I have kept a few pages aside for you. Ask, and I will read them to you." },
       { id = "t_kn_cold", when = { disposition = { max = 34 } }, text = "You want answers more than you want to listen, I think, but I will tell you what the file says, and nothing beyond it." },
     },

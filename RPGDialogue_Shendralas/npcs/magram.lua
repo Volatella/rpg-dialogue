@@ -17,14 +17,14 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Outsider. Watch where your feet go; some of these bones are still in use." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The valley is quieter when you are in it, which tells me something about you." },
+    { id = "g_back", when = { metBefore = true }, text = "You come again. The valley is quieter when you are in it, which tells me something about you." },
     { id = "g_hated", when = { reputation = { faction = "Magram Clan Centaur", max = "hostile" } }, text = "You come into my valley with Magram blood still under your nails, outsider. Speak quickly, because the bones are listening and they remember faces." },
     { id = "g_magram", when = { all = { { questDone = TODO_QUEST("Khan Jehn") }, { questDone = TODO_QUEST("Return to Orgrul") } } }, text = "Welcome back to the valley, Magram." },
     { id = "g_gelkis", when = { any = { { killed = { name = "Gelkis", min = 30 } }, { reputation = { faction = "Magram Clan Centaur", min = "friendly" } } } }, text = "There is Gelkis blood on you, and plenty of it. Good; come closer." },
     { id = "g_away", when = { away = 14 }, text = "Outsider, you have been gone {away}, and the bones did not wait for you, but the valley noticed your absence, which is more than it does for most." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You are stronger than when you last came to the valley, and since the Magram respect only strength, I would rather have you walking than in the dirt." },
-    { id = "g_word_threat", when = { word = "intimidated" }, text = "I hear you made one of the valley's people give way to you, outsider, and it does not displease me, because strength is the only law in Shen'dralas." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear you were caught lying in the valley, outsider, and a lie that fails is only weakness wearing a mask, so be strong or be silent." },
+    { id = "g_word_threat", when = { word = "intimidated" }, text = "One of the valley's people gave way to you, outsider, and it does not displease me, because strength is the only law in Shen'dralas." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "The valley says you were caught lying, outsider, and a lie that fails is only weakness wearing a mask, so be strong or be silent." },
   },
 
   notice = {
@@ -269,7 +269,7 @@ P:NPC {
     xjehn = {
       big = true,
       lines = {
-        { id = "xj_default", text = "Of course I know it; you can stop pretending surprise. You struck at our khan while our eyes were on this valley, and yet here you stand at my fire, asking for work, so tell me, outsider, why should I not have you killed?" },
+        { id = "xj_default", text = "I know it well; you can stop pretending surprise. You struck at our khan while our eyes were on this valley, and yet here you stand at my fire, asking for work, so tell me, outsider, why should I not have you killed?" },
       },
       choices = {
         { text = "Because I'm strong, and you need strength.", next = "BACK", reply = "Strength I understand, outsider, so I will let you live today and watch you closely tomorrow, because the strong are also the ones who strike twice.", fx = { align = { honor = -1 } } },
@@ -470,7 +470,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Never turn your back on the bones in this valley, even the ones that seem to be resting. Especially those ones." } },
     centaur = { { id = "tp_centaur", text = "The Magram are strong, and the strong survive, and the dead serve the strong as well as the living do. The Gelkis call this a sickness, and they say it from their knees." } },
     maraudon = { { id = "tp_maraudon", text = "Maraudon is the tomb of our father, and the Gelkis and the Maraudine squabble over it like dogs. The Magram have their own dead to tend, here in this valley." } },
-    scourge = { { id = "tp_scourge", text = "I hear of a great power in the north that raises the dead by the thousand, and sends them where it wishes. It is wasteful, I think, but I would like to see how it binds them." } },
+    scourge = { { id = "tp_scourge", text = "The winds carry word of a great power in the north that raises the dead by the thousand, and sends them where it wishes. It is wasteful, I think, but I would like to see how it binds them." } },
     forsaken = {
       { id = "tp_forsaken", when = { race = "Scourge" }, text = "You were raised and then you broke free of the one who raised you, I am told. Tell me, did you feel the moment it happened, and did it hurt?" },
       { id = "tp_forsaken2", text = "The dead who walk in the north and serve no master are called the Forsaken, I am told. I would like to meet one, and ask how it feels to break a binding." },
@@ -480,7 +480,7 @@ P:NPC {
     _none = { { id = "tp_none", text = "That is no business of the Magram, and so it is no business of mine." } },
     regard = {
       { id = "rg_1", text = "You do not flinch when the dead rise, and you do not waste breath pleading for them. That is strength, outsider, and the Magram respect strength." },
-      { id = "rg_earned", when = { fondness = "earned" }, text = "You have served the Magram well, and the dead of this valley know your name now. That is no small thing, for they forget most names quickly." },
+      { id = "rg_earned", when = { fondness = "earned" }, text = "The Magram have been well served by you, and the dead of this valley know your name now. That is no small thing, for they forget most names quickly." },
       { id = "rg_values", when = { fondness = "values" }, text = "You are strong, and you are cunning enough to know when strength is not enough. The Gelkis have neither, which is why they pray." },
       { id = "rg_shadow", when = { fondness = "alignment", alignment = { axis = "light", max = -30 } }, text = "You do not fear the dark, outsider, and you do not shrink from what lies in it. The Magram have always known that the dark is only another kind of strength." },
     },
@@ -539,7 +539,7 @@ P:NPC {
     { id = "g_bristle", when = { killed = { name = "Bristleback", min = 25 } }, text = "You smell of quilboar, outsider, which means you have been busy. Good." },
     { id = "g_away", when = { away = 14 }, text = "Outsider was gone {away}, and the pigs did not stop working in all that time, so make yourself useful again." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You have more strength than you did when you last came to the front, outsider, which means the pigs will learn your name the hard way." },
-    { id = "g_word_threat", when = { word = "intimidated" }, text = "I hear you made someone in the valley back down, outsider, and that is the only kind of talk I respect, so do the same to the quilboar." },
+    { id = "g_word_threat", when = { word = "intimidated" }, text = "Someone in the valley backed down before you, outsider, and that is the only kind of talk I respect, so do the same to the quilboar." },
   },
 
   notice = {
@@ -740,15 +740,15 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, outsider, and the bones hear it gladly. Come, sit low, and we will speak." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back. Keep your voice low, outsider, and do not think that I have forgotten your last visit." },
-    { id = "g_default", text = "Keep your voice low, outsider. The Magram have ears in the bones." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The bones hear your step gladly, outsider. Come, sit low, and we will speak." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you come. Keep your voice low, outsider, and do not think that I have forgotten your last visit." },
+    { id = "g_default", text = "Lower your voice, outsider. The Magram have ears in the bones." },
     { id = "g_back", when = { metBefore = true }, text = "You came back. Good; there is still more to see in that valley than I like." },
     { id = "g_hated", when = { reputation = { faction = "Gelkis Clan Centaur", max = "hostile" } }, text = "You have killed Gelkis, outsider, and I have not forgotten one of their names. Say your piece from there, where my spear can reach you." },
     { id = "g_magram", when = { any = { { killed = { name = "Magram", min = 30 } }, { reputation = { faction = "Gelkis Clan Centaur", min = "friendly" } } } }, text = "You have been thinning the Magram, I see. The Earth Mother will remember it." },
-    { id = "g_away", when = { away = 14 }, text = "You came back after {away}, outsider, and the Magram have raised more bones in that time than I like to count, so keep your voice low and listen." },
+    { id = "g_away", when = { away = 14 }, text = "After {away} away you return, outsider, and the Magram have raised more bones in that time than I like to count, so keep your voice low and listen." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Word among the Gelkis is that you helped us, outsider, and the Earth Mother remembers such things, as do I." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked one of our people round, outsider, which is more than I can do with my own elders, so perhaps you should speak to Uthek for me." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "They say you talked one of our people round, outsider, which is more than I can do with my own elders, so perhaps you should speak to Uthek for me." },
   },
 
   notice = {
@@ -816,7 +816,7 @@ P:NPC {
       },
       choices = {
         { text = "Then strike now, before the chance is gone.", next = "BACK", reply = "You see it as I do, and I am glad of it, because by the time my elders finish arguing, Khan Jehn will have his guards back and his eyes open.", fx = { align = { order = -1 } } },
-        { text = "Wait for your khan's order. That's the right way.", next = "BACK", reply = "I know it is, and Uthek would say the same, but the right way may let the Magram rebuild while we wait on a messenger.", fx = { align = { order = 1 } } },
+        { text = "Wait for your khan's order. That's the right way.", next = "BACK", reply = "It is, and Uthek would say the same, but the right way may let the Magram rebuild while we wait on a messenger.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

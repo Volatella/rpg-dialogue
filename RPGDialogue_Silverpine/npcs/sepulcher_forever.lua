@@ -216,7 +216,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you came back! It's lonely by the stones, and I'm always glad to see a kind face, especially yours." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. I'm waiting by the stones, as I always am, and I'd rather wait quietly today, if you don't mind." },
     { id = "g_default", text = "Praise to the Banshee Queen, it isn't often I have visitors out here." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back. I'm glad; it's lonely by the stones." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are. I'm glad; it's lonely by the stones." },
     { id = "g_after", when = { questDone = TODO_QUEST("A Frightened Request") }, text = "Hello again, friend. I hoped our paths would cross without so much sorrow, and here you are." },
   },
 

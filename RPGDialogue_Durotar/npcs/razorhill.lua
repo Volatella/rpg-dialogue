@@ -479,7 +479,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "You've returned. Any word from the canyons, or any blood on your blade?" },
     { id = "g_away", when = { away = 14 }, text = "The Blade hasn't rested in the {away} you've been out there, so neither have I, and my back has the knots to prove it. Tell me what you saw." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "I'm told one of your stories didn't hold up in Razor Hill. The Blade lie for a living, and I've learned to listen hardest to the ones who smile." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked somebody round recently, which is a useful talent. Use it on the right people and you'll make a fine hunter of cultists." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "The grunts say you talked somebody round recently, which is a useful talent. Use it on the right people and you'll make a fine hunter of cultists." },
   },
 
   notice = {
@@ -631,7 +631,7 @@ P:NPC {
       },
     },
     xorig_bhunt = {
-      lines = { { id = "xbh_default", text = "I know you have, because I've found their cultists with their throats cut and nobody claiming the work. Whoever taught you to move that quietly taught you well, but tell me plainly, why does someone so young spend their nights hunting the Blade?" } },
+      lines = { { id = "xbh_default", text = "That much is plain, because I've found their cultists with their throats cut and nobody claiming the work. Whoever taught you to move that quietly taught you well, but tell me plainly, why does someone so young spend their nights hunting the Blade?" } },
       choices = {
         { text = "They'd drag us all back to the demons.", next = "BACK", fx = { affinity = 1, trait = { stern = 1 } } },
         { text = "Somebody has to, and nobody else would.", next = "BACK", fx = { trait = { brave = 1 } } },
@@ -1014,7 +1014,7 @@ P:NPC {
     },
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "That the Light used to come to Durotar's people only on the armour of their jailers, and now it walks the roads with a {g:dead man|dead woman} who fights for the Horde. I'd write that the world turns strange, and that I don't mind it as much as I thought." } },
+      lines = { { id = "xfpala_default", text = "My report would say the Light used to come to Durotar's people only on the armour of their jailers, and now it walks the roads with a {g:dead man|dead woman} who fights for the Horde. I'd write that the world turns strange, and that I don't mind it as much as I thought." } },
       choices = {
         { text = "Write that I walk with the Horde. That's true.", next = "BACK", reply = "I'll write it, and gladly. The world does turn strange, and you're proof of it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Write what you like. I'll not be your story.", next = "BACK", reply = "A footnote at most, and an interesting one at that. I'll be kind in the telling.", fx = { align = { honor = -1 } } },

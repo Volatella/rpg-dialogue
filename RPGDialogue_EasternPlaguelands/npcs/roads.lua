@@ -22,8 +22,8 @@ P:NPC {
     { id = "g_chapel", text = "Light keep you, friend. Sit a moment, if you're not in a hurry; few people stop to talk to an old man about an old battle." },
     { id = "g_back", when = { metBefore = true }, text = "You came back. I'd hoped you would, though I couldn't say why." },
     { id = "g_xrefugee", when = { origin = "human_lordaeron_refugee" }, text = "You came out of Lordaeron as a child, didn't you? Then you got further than most of Darrowshire did, and I'm glad of it, so sit and let me tell you about the town your family never got to see." },
-    { id = "g_away", when = { away = 14 }, text = "You came back after {away} away, and I'd hoped you would. Sit with me, for an old man has few visitors and fewer who return." },
-    { id = "g_word_pleased", when = { word = "pleased" }, text = "I hear you gave someone at the chapel a kind word, and they've been smiling about it since. My Pamela would have liked you, I think." },
+    { id = "g_away", when = { away = 14 }, text = "It's been {away}, and I'd hoped you would come back. Sit with me, for an old man has few visitors and fewer who return." },
+    { id = "g_word_pleased", when = { word = "pleased" }, text = "Somebody at the chapel has been smiling ever since you gave them a kind word. My Pamela would have liked you, I think." },
   },
 
   notice = {
@@ -64,7 +64,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "I'd like to think so, after what the Scourge made of Darrowshire. If the Light can find you after death, then perhaps it can find him too, and I'd sleep better believing that than believing he's lost for good." } },
       choices = {
         { text = "It found me. It can find him too.", next = "BACK", reply = "If you believe it, I'll believe it too, and sleep a little better tonight. Joseph always said I worried for the both of us.", fx = { align = { light = 1 } } },
-        { text = "The Light doesn't always come back. Don't count on it.", next = "BACK", reply = "I know, and I've tried not to. But I'd rather hope than not, {class}.", fx = { align = { light = -1 } } },
+        { text = "The Light doesn't always come back. Don't count on it.", next = "BACK", reply = "You're right, and I've tried not to. But I'd rather hope than not, {class}.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -164,8 +164,8 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER" },
           text = "Those are a hunter's leathers. We had a fellow in Darrowshire who kept hounds for the harvest-fair hunts, and the night the town fell, those hounds howled for an hour before any of us saw a ghoul." },
         { id = "h_shamancl", when = { class = "SHAMAN", faction = "Horde" }, text = "So you speak to the spirits. My brother fought orcs in the Second War, {class}, and he'd have been surprised to see one of you at Light's Hope, but not unhappy, I think." },
-        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I know what you are, and I saw your sort at Darrowshire, calling up horrors while my brother held the square. The Dawn says I must speak with you, so I will." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You came back, and you've done more for Darrowshire's ghosts than I ever managed. I still don't like what you carry, but I'm glad of you." },
+        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I saw your sort at Darrowshire, calling up horrors while my brother held the square. The Dawn says I must speak with you, so I will." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You've done more for Darrowshire's ghosts than I ever managed. I still don't like what you carry, but I'm glad of you." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "I'll not turn you away, for the Dawn doesn't. But you've a look about you I saw on the Cult of the Damned's people at Darrowshire, and you'll forgive me if it takes a moment to remember you're not one of them." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin who died and came back with the Light still in hand. Joseph would have given anything to see that, because he always said the Light never leaves those who stand their ground." },
       },
@@ -527,7 +527,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Every day, an' twice on a bad one, but I've no time tae wonder long. The Dawn's soldiers need somethin' tae keep the plague off their boots, an' if I have tae boil a ghoul's toes tae make it, then I'll boil 'em an' say sorry tae the toes after." } },
       choices = {
-        { text = "Necessity forgives much, Smokey. Keep brewing.", next = "BACK", reply = "Aye, an' the soldiers' feet forgive it too. Back tae the pot.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Necessity forgives much, Smokey. Keep brewing.", next = "BACK", reply = "That it does, an' the soldiers' feet forgive it too. Back tae the pot.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "There must be a cleaner way, Smokey. Find it.", next = "BACK", reply = "I've tried, believe me, an' I'm still lookin'. Until then, it's the toes, an' I'm sorry for it.", fx = { align = { order = 1 } } },
         { text = "I have another question for you, Smokey.", next = "BACK" },
       },

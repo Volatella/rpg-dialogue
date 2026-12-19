@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "A customer! Our favourite customer! Blimo, the good kettle, it's them! What can I get you, friend?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh. It's you. Well, a coin's a coin. What do you need, and quickly, please?" },
     { id = "g_default", text = "A customer! On our beach! Blimo, put the kettle on, we've got a customer!" },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! Blimo owes me a silver; he said nobody comes back." },
+    { id = "g_back", when = { metBefore = true }, text = "Ha! Blimo owes me a silver; he said nobody comes back." },
   },
 
   notice = {
@@ -85,7 +85,7 @@ P:NPC {
       lines = { { id = "na_default", text = "Terrified, dear, every night! But they mostly stay out by the wreck and the ruins, and I've rigged the porch with enough blasting powder to make them think twice. Blimo says we should move somewhere safer, and I say there's no such thing." } },
       choices = {
         { text = "Blimo's right. Move somewhere safe.", next = "BACK", reply = "Oh, he'd love to hear you say that, dear, and he'll never let me forget it. But I've put too much powder in that porch to leave it now.", fx = { align = { order = 1 } } },
-        { text = "Stay. It's your home, so defend it.", next = "BACK", reply = "I keep telling him so, dear, and now I've got a witness! Blasting powder and a stubborn wife, that's the best defence there is.", fx = { align = { order = -1 } } },
+        { text = "Stay. It's your home, so defend it.", next = "BACK", reply = "That's what I tell him, dear, and now I've got a witness! Blasting powder and a stubborn wife, that's the best defence there is.", fx = { align = { order = -1 } } },
         { text = "The porch is rigged with powder?", next = "porch" },
         { text = "I have another question for you.", next = "BACK" },
       },

@@ -179,7 +179,7 @@ P:NPC {
   },
   topics = {
     warsong = { { id = "tp_ws", text = "The Warsong cut our trees and call it lumber. We call it murder, and we answer it in the gulch." } },
-    _none = { { id = "tp_none", text = "I know the gulch and little else these days, {name}. Ask a priestess about anything gentler." } },
+    _none = { { id = "tp_none", text = "The gulch is about all I know these days, {name}. Ask a priestess about anything gentler." } },
   },
 }
 
@@ -743,7 +743,7 @@ P:NPC {
       },
     },
     mo_al_elders = {
-      lines = { { id = "moalelders_default", text = "That the humans burn forests and the dwarves dig up the bones of the world, and that neither will be here in a thousand years to answer for it. They are not wrong about the digging; the dwarves in Darkshore have turned up things best left buried." } },
+      lines = { { id = "moalelders_default", text = "Our elders grumble that the humans burn forests and the dwarves dig up the bones of the world, and that neither will be here in a thousand years to answer for it. They are not wrong about the digging; the dwarves in Darkshore have turned up things best left buried." } },
       choices = {
         { text = "And what do you think yourself?", next = "BACK", reply = "I think a thousand years is a long time to stand alone, and we have tried it.", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
@@ -1092,7 +1092,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, {class}, and welcome back. An old warden is glad to stand beside one who honors the Sentinels so well." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Walk with me if you must, but an old warden remembers who honoured the fallen properly and who did not." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, you are back. Walk with me if you must, but an old warden remembers who honoured the fallen properly and who did not." },
     { id = "g_default", text = "Ishnu-alah, {class}. The moon is full and the year has turned, and an old warden walks again among his people." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The Lunar Festival has called me home again. Walk with me a moment, and honour the Sentinels who kept this land." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and I am still at my post. Old habits outlast even death." },
@@ -1113,7 +1113,7 @@ P:NPC {
     },
     x5_glaive2 = {
       lines = {
-        { id = "x5_glaive2_default", text = "I know, for I watch them on the Warrior's Terrace from where I stand. They throw cleaner than we did, and that pleases an old warden more than any honour the festival can give." },
+        { id = "x5_glaive2_default", text = "So they do, for I watch them on the Warrior's Terrace from where I stand. They throw cleaner than we did, and that pleases an old warden more than any honour the festival can give." },
       },
       choices = {
         { text = "They learned from you, in a way.", next = "BACK" },
@@ -1150,7 +1150,7 @@ P:NPC {
     },
     yyoung = {
       lines = {
-        { id = "ydarnelderbladeswift3", text = "That the watch never ends. That the forest does not remember your name, but it remembers what you guarded. And that a Sentinel who fights for glory will die young, and a Sentinel who fights for others will die old." },
+        { id = "ydarnelderbladeswift3", text = "The watch never ends. The forest does not remember your name, but it remembers what you guarded. And a Sentinel who fights for glory will die young, and a Sentinel who fights for others will die old." },
       },
       choices = {
         { text = "Do you have regrets?", next = "yregrets" },
@@ -1329,7 +1329,7 @@ P:NPC {
     },
     x_tribe2 = {
       lines = {
-        { id = "xt2", text = "That the Earth Mother and the moon goddess are not so different, and that a green field and a great tree are tended in the same way. They taught us patience, and we taught them to laugh a little." },
+        { id = "xt2", text = "The tauren believe the Earth Mother and the moon goddess are not so different, and that a green field and a great tree are tended in the same way. They taught us patience, and we taught them to laugh a little." },
       },
       choices = {
         { text = "Did the elves need teaching?", next = "x_tribe3" },

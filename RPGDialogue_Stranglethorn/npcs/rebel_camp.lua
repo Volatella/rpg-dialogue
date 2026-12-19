@@ -25,7 +25,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "I'd wondered if Kurzen had you, after {away} without word. We've few enough friends out here, so I'm glad to be wrong." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown harder since we last spoke, and it shows. That's what this jungle does to the ones it doesn't kill." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "My men say you were caught in a lie in this camp. We left the Colonel because of lies, so you'll understand why I'm asking you not to." },
-    { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear you put the fear into one of my men. They had enough of that from Kurzen, so ease off." },
+    { id = "g_word_scared", when = { word = "intimidated" }, text = "My sergeants say you put the fear into one of my men. They had enough of that from Kurzen, so ease off." },
   },
 
   notice = {
@@ -383,7 +383,7 @@ P:NPC {
       },
       choices = {
         { text = "Both, maybe.", next = "done_now", fx = { align = { order = -1 }, affinity = 2, trait = { kind = 1 } } },
-        { text = "He stopped being your colonel a long time ago.", next = "done_now", fx = { align = { order = 1 }, trait = { stern = 1 } }, reply = "I know it, and the men know it, but it still sits strange to hear it said aloud." },
+        { text = "He stopped being your colonel a long time ago.", next = "done_now", fx = { align = { order = 1 }, trait = { stern = 1 } }, reply = "True, and the men know it too, but it still sits strange to hear it said aloud." },
       },
     },
     done_now = {
@@ -730,7 +730,7 @@ P:NPC {
         { id = "h_pt_nimetz", tags = { "news" }, when = { party = { class = "PRIEST" }, faction = "Alliance" },
           text = "You travel with a priest, I see. I'd like a word with {companion} before you go, because the madness that took Kurzen's men wasn't a fever, and I'm beginning to think medicine alone won't cure it." },
         { id = "h_cl_zg", tags = { "news" }, when = { cleared = "Zul'Gurub", faction = "Alliance" }, text = "You've been to the heart of Zul'Gurub and come back whole, which I hadn't thought possible, and the Light be thanked for it. I'd like to hear what you saw there, if you have the stomach to tell me." },
-        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "Mind the glassware as you pass, friend, because there's residue in those flasks that I'd rather nobody carried out of this camp in a pocket." },
+        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "Give the glassware a wide berth as you pass, friend, because there's residue in those flasks that I'd rather nobody carried out of this camp in a pocket." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "There is a darkness on you that the Light will not let me ignore. I'll help you if I can, but I'll not have you near my patients." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You've done this camp nothing but good, and I've stopped expecting otherwise. Come and sit; mind the glassware." },
         { id = "h_default", key = true,
@@ -929,7 +929,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Good; keep your voice down, but I'm glad of you, since you're one of the few I trust in this part of the jungle." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep your voice down. This jungle has ears, and I'd rather they heard nothing from you today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quiet, now. This jungle has ears, and I'd rather they heard nothing from you today." },
     { id = "g_careful", text = "Keep your voice down. This part of the jungle has ears, and some of them belong to Kurzen." },
   },
 
@@ -946,7 +946,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "That they're orc witches, and that the jungle trolls' witch doctors are worse. Most of them say a good deal crazier things now, so I wouldn't take it to heart." } },
+      lines = { { id = "xdsham_default", text = "They say they're orc witches, and that the jungle trolls' witch doctors are worse. Most of them say a good deal crazier things now, so I wouldn't take it to heart." } },
       choices = {
         { text = "I'll prove them wrong by fighting beside you.", next = "BACK", reply = "That I'd like to see. I'll be glad of you, and they'll learn to be glad of you too. Fighting side by side changes minds faster than any sermon.", fx = { align = { honor = 1 } } },
         { text = "Let them fear me. Fear makes men careless.", next = "BACK", reply = "They'll fear you plenty without trying, I think. Just don't give them a reason to shoot first.", fx = { align = { honor = -1 } } },

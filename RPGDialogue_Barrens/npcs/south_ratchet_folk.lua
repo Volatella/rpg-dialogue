@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_tome", when = { questActive = TODO_QUEST("Tome of the Cabal") }, text = "Any pages yet? Every one you bring back is a page somebody tore out on purpose, so read none of them on the way home." },
     { id = "g_binding", when = { questActive = TODO_QUEST("The Binding") }, text = "You've come for the binding, and you look rested, which is good. I was not rested the first time, and I still have the marks." },
     { id = "g_seek", when = { questActive = TODO_QUEST("Seeking Strahad") }, text = "Your trainer's letter reached me before you did, which is usual. Come in and let me see what they've sent me." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back with all your fingers, which is more than some of my students manage, so sit down and tell me how." },
+    { id = "g_back", when = { metBefore = true }, text = "All your fingers still attached, which is more than some of my students manage, so sit down and tell me how." },
     { id = "g_away", when = { away = 14 }, text = "Still breathing after {away} away, and the Nether hasn't claimed you yet. Good, because I dislike starting over with a new student." },
   },
 
@@ -82,7 +82,7 @@ P:NPC {
       lines = { { id = "un_default", text = "Both sides want what we do, and neither likes to watch it done, which is an old arrangement and suits me well enough. I would rather be useful at a distance than tolerated up close, and Ratchet is a very comfortable distance." } },
       choices = {
         { text = "Power that has to hide should be watched. They're right.", next = "BACK", reply = "They are right, and I would think less of them if they weren't watching. Keep your eyes on me as well, friend, since that's the only respect a warlock really gets.", fx = { align = { order = 1 } } },
-        { text = "The ledger's law is the honest one. Let them hide.", next = "BACK", reply = "You have a goblin's sense of it, which is a compliment in this port. The ledger doesn't care what I summon, so long as the rent is paid on time.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The ledger's law is the honest one. Let them hide.", next = "BACK", reply = "That's a goblin's sense of it, which is a compliment in this port. The ledger doesn't care what I summon, so long as the rent is paid on time.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let's leave that there.", next = "BACK" },
       },
     },

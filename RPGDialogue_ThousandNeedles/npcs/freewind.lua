@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_grim", when = { origin = "tauren_grimtotem_born" }, text = "Grimtotem by birth, the post says, and Bloodhoof by choice. Your old kin camp in these canyons and throw spears at Freewind when it suits them, so if they come for you up here, they'll come through me first." },
     { id = "g_away", when = { away = 14 }, text = "The canyon gave you back after {away}, which is more than it does for most. I watched for you from up here more than once." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You came up to Freewind a youngster, and now you look like someone the centaur ought to worry about. The canyon has made you hard, and I'm glad of it." },
-    { id = "g_word_intimidated", when = { word = "intimidated" }, text = "I hear you made someone on the mesas back down with a look. Save it for the centaur, because they're the ones who need to learn it." },
+    { id = "g_word_intimidated", when = { word = "intimidated" }, text = "One look from you made someone on the mesas back down, I'm told. Save it for the centaur, because they're the ones who need to learn it." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I watch the cliffs for centaur, and I watch you as well. Do not give me a reason to choose between the two." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Whatever answers your call has no place on this mesa. Speak plainly, and then step back from the edge." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've kept your fire to yourself every time you climbed up here. I'll still watch you, but I'll stop counting your steps." },
@@ -481,7 +481,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "You keep watch even when nobody asks you to, {name}, and that is the best thing I can say of anyone. A cliffwatcher learns to see it." },
-      { id = "rg_2", when = { fondness = "earned" }, text = "You have done much for Freewind and asked little in return. I keep a list of those who help the post, and your name is on it more than once." },
+      { id = "rg_2", when = { fondness = "earned" }, text = "Freewind has had much from you, and you have asked little in return. I keep a list of those who help the post, and your name is on it more than once." },
       { id = "rg_3", when = { fondness = "values" }, text = "You protect what needs protecting and do not boast of it. Freewind was built by tauren like that, and it still stands because of them." },
       { id = "rg_al", when = { alignment = { axis = "order", min = 30 } }, text = "You keep your post and your word, {class}, and that steadiness is rare in the Needles. The canyons breed restless folk." },
     },
@@ -731,7 +731,7 @@ P:NPC {
         { id = "p_default", text = "The phials come from the dryads near Raynewood, and they don't give them up willingly. I don't love that, but the Hoof won't wait for Ashenvale's blessing." },
       },
       choices = {
-        { text = "That's theft, plainly.", next = "BACK", reply = "I know it, and I will carry that weight, though I wish I had another road to the Hoof.", fx = { align = { honor = 1 }, trait = { stern = 1 } } },
+        { text = "That's theft, plainly.", next = "BACK", reply = "That is so, and I will carry that weight, though I wish I had another road to the Hoof.", fx = { align = { honor = 1 }, trait = { stern = 1 } } },
         { text = "Knowledge has a price, I suppose.", next = "BACK", reply = "A price I pay gladly, though Ashenvale may not see it that way. The Hoof must be understood, and learning has never come cheaply to anyone.", fx = { trait = { curious = 1 }, align = { honor = -1 } } },
       },
     },
@@ -1053,7 +1053,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back. I'm not much for company, but I'll admit it's good to see a face I don't mind." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you. I'm not much for company, but I'll admit it's good to see a face I don't mind." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph, a visitor. The stew's still kodo and grit, and I'm still not in the mood to talk, so what do you want?" },
     { id = "g_inn", text = "Sit if you like, but don't expect me to be good company; the Earth Mother hasn't given me much to be good company about." },
     { id = "g_back", when = { metBefore = true }, text = "Pull up a log. Have you come with news, or just for the stew? It's kodo and grit today, and the grit's free." },
@@ -1122,7 +1122,7 @@ P:NPC {
       },
       choices = {
         { text = "Waiting isn't weakness. Going up alone would be.", next = "BACK", reply = "You may be right, and I needed to hear it, because the shame of sitting here has been heavier than the waiting.", fx = { align = { order = 1 } } },
-        { text = "Waiting won't save her. Climbing might.", next = "BACK", reply = "I know it, and every night I tell myself the same, but my hands still remember how the rope burned.", fx = { align = { order = -1 } } },
+        { text = "Waiting won't save her. Climbing might.", next = "BACK", reply = "Every night I tell myself the same, but my hands still remember how the rope burned.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

@@ -302,7 +302,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Lok'tar, friend! The gates of Orgrimmar are always open to you, and so is my stall!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Lok'tar, {class}. You walked through the gates. Walk through my stall quickly." },
     { id = "g_default", text = "Lok'tar, {class}! You have walked through the gates of Orgrimmar, and now you should carry a blade that is worthy of them." },
-    { id = "g_back", when = { metBefore = true }, text = "I know that face, and I know that weapon, and one of them has seen hard use since you were last here." },
+    { id = "g_back", when = { metBefore = true }, text = "That face is familiar, and so is that weapon, and one of them has seen hard use since you were last here." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
@@ -559,7 +559,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I keep the shelves for the Kodohide shop. I count what comes in and what goes out, and the craft goes on around me." } },
+    background = { { id = "tp_bg", text = "The shelves of the Kodohide shop are mine to mind. I count what comes in and what goes out, and the craft goes on around me." } },
     karolek = { { id = "y_tp_karolek", text = "Karolek is the best leatherworker in Orgrimmar. Ask him and he will tell you so, at length." } },
     the_drag = { { id = "y_tp_drag", text = "The Drag is all tanners and smoke. You stop noticing after a winter." } },
     _none = { { id = "tp_none", text = "I do not know about that. Ask Karolek, if he will stop working long enough to answer." } },
@@ -579,7 +579,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I can talk and stir and listen at the same time now, so come and tell me everything, but don't breathe near the green flask." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. Mind the bench and don't touch the flasks, because Yelmak will blame me if anything happens, and something always does." },
-    { id = "g_default", text = "Mind the bench, {class}, and do not breathe too deeply over the green flask. I am Whuut, and I will be with you as soon as this stops smoking." },
+    { id = "g_default", text = "Not too close to the bench, {class}, and do not breathe too deeply over the green flask. I am Whuut, and I will be with you as soon as this stops smoking." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! Good, because I can talk and stir at the same time now, and last time I could not." },
   },
   notice = {
@@ -643,7 +643,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_camp", when = { questActive = TODO_QUEST("Camping 101: Alchemy") }, text = "You have the list, so you know what I need, and I need it soon. Bring the herbs here and I will show you what a camp alchemist does with them." },
+        { id = "h_camp", when = { questActive = TODO_QUEST("Camping 101: Alchemy") }, text = "The list is in your hands, so you know what I need, and I need it soon. Bring the herbs here and I will show you what a camp alchemist does with them." },
         { id = "h_rush", when = { questActive = TODO_QUEST("Whuut's the Rush") }, text = "There is no time to talk properly, {class}, because Master Yelmak wants this batch finished and I am still short. Go quickly, and I will thank you when my hands are free." },
         { id = "h_default", text = "I am Whuut, and I am apprenticed to Master Yelmak, which means I grind, I wash flasks and I carry the blame when something catches fire. I am learning, though, and faster than he says." },
       },
@@ -1003,7 +1003,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome, friend. Whatever Sarlek has said, I'll trust you to see the truth of it." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome, {class}. If Sarlek has spoken to you, I'll assume you agree with him. Most fools do." },
     { id = "g_default", text = "Welcome, {class}. If Sarlek has already told you I am wrong, then you have heard his half, and you may as well hear mine." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back up the stairs, so either you like us or you are lost." },
+    { id = "g_back", when = { metBefore = true }, text = "Up the stairs again, so either you like us or you are lost." },
   },
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
@@ -1084,7 +1084,7 @@ P:NPC {
       },
     },
     half = {
-      lines = { { id = "hf_default", text = "That the Drag is the best of Orgrimmar. It is cool when Durotar is burning, the craftsmen are all within a short walk, and nobody blows a war horn under your window at dawn." } },
+      lines = { { id = "hf_default", text = "My half is that the Drag is the best of Orgrimmar. It is cool when Durotar is burning, the craftsmen are all within a short walk, and nobody blows a war horn under your window at dawn." } },
       choices = {
         { text = "And the Valley of Honor?", next = "honor" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1170,8 +1170,8 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, welcome back. The little ones love it when you visit. Come in, and keep your voice soft." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Keep your voice down, {class}. The small ones are resting, and I'd rather you didn't wake them." },
-    { id = "g_default", text = "Keep your voice down a little, {class}, because the small ones have only just settled. You are welcome here, so long as your weapons stay sheathed." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hush, {class}. The small ones are resting, and I'd rather you didn't wake them." },
+    { id = "g_default", text = "Softly, {class}, because the small ones have only just settled. You are welcome here, so long as your weapons stay sheathed." },
     { id = "g_back", when = { metBefore = true }, text = "The children asked whether you would come back. I told them heroes are busy, and here you are making a liar of me." },
   },
   notice = {

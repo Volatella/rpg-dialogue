@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "Gone {away} and back in one piece! I'd heard nothing, and I hear about everything in this valley, so you must have been well out of it." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've come up in the world since you were collecting bandanas for my tally! I'll bet the Defias run when they see you coming now." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Somebody in the valley says they caught you telling a fib. I keep careful count of things like that, friend, so mind yourself." },
-    { id = "g_word_helped", when = { word = "helped" }, text = "I hear you've been helping folk around the Abbey. That's the kind of news I like adding to my tally!" },
+    { id = "g_word_helped", when = { word = "helped" }, text = "Folk around the Abbey say you've been helping them. That's the kind of news I like adding to my tally!" },
   },
 
   notice = {
@@ -378,7 +378,7 @@ P:NPC {
       { id = "dp_gv", text = "You've given me cause to watch you, and I'm a deputy, so watching's what I do." },
     },
     knows = {
-      { id = "tp_knows", text = "I keep the Abbey gate, so I see everyone who comes and goes, and I count them too. Ask me about any of this." },
+      { id = "tp_knows", text = "The Abbey gate's my post, so I see everyone who comes and goes, and I count them too. Ask me about any of this." },
     },
     background = { { id = "tp_bg", text = "A Stormwind guard, deputized and stuck at a door when I'd rather be out on patrol. Don't tell the Marshal I said so.", next = "beat" } },
     advice = { { id = "tp_ad", text = "Stay on the road after dark. The wolves don't, and neither do the Defias, so be where they aren't." } },

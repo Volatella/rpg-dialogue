@@ -171,7 +171,7 @@ P:NPC {
     },
   },
   topics = {
-    _none = { { id = "tp_none", text = "I know the skies, not that. Ask Thork; he knows the ground, and he likes reminding me of it." } },
+    _none = { { id = "tp_none", text = "The skies are mine, not that. Ask Thork; he knows the ground, and he likes reminding me of it." } },
     thrall = { { id = "tp_thrall", text = "The Warchief rides wolves, but I've flown him once, and he held on like a recruit. Don't tell him I said so." } },
     centaur = { { id = "tp_centaur", text = "The Kolkar shoot at my riders from the ground, and the riders shoot back from the sky, so it's an argument we usually win. Still, I keep the routes off their camps when I can." } },
     ratchet = { { id = "tp_ratchet", text = "Bragok keeps the wind riders down at Ratchet, and he complains about the goblins every time I see him. I've never once disagreed with him." } },
@@ -888,7 +888,7 @@ P:NPC {
       },
     },
     names = {
-      lines = { { id = "n_default", text = "Of course they do, but they're private names, between the beast and me. A wind rider who trusts you will carry you through a storm, and that trust starts with knowing its name." } },
+      lines = { { id = "n_default", text = "They do, but they're private names, between the beast and me. A wind rider who trusts you will carry you through a storm, and that trust starts with knowing its name." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },

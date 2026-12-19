@@ -19,7 +19,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend, come in, come in! You be one of de few who listen when I talk about de silithid, mon, and dat mean a great deal to me." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Bah, it's you. Mind de scrolls, and if you come to laugh at me about de silithid, Nerog already did it better." },
-    { id = "g_hi", text = "Mind the scrolls, please, because Nerog, who owns this shop, has them sorted by a system only he understands. Did you need somethin' from me?" },
+    { id = "g_hi", text = "Careful with the scrolls, please, because Nerog, who owns this shop, has them sorted by a system only he understands. Did you need somethin' from me?" },
     { id = "g_report", when = { questActive = TODO_QUEST("Zukk'ash Report") }, text = "Is that a report from Camp Mojache under your arm? Hadoken say he send one, so give it here, quick, mon." },
   },
 
@@ -44,7 +44,7 @@ P:NPC {
       },
     },
     w2bug2 = {
-      lines = { { id = "w2b2_default", text = "That the shell is harder than bronze and lighter than wood, and that the joints are built for digging, not for walking. Nothin' grow a leg like dat unless it means to spend its whole life tunnelling under someone else's feet." } },
+      lines = { { id = "w2b2_default", text = "I learned the shell is harder than bronze and lighter than wood, and that the joints are built for digging, not for walking. Nothin' grow a leg like dat unless it means to spend its whole life tunnelling under someone else's feet." } },
       choices = { { text = "That is an unpleasant thought.", next = "BACK" }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
     zz_nerog = {
@@ -73,7 +73,7 @@ P:NPC {
     zz_isles2 = {
       lines = { { id = "zz_isles2_l", text = "Some days, when the reports are bad and nobody listens. But a hunter tracks what he can see, and a scholar tracks what's comin', and I'd rather see the silithid comin' than hear about them when they're at the gates." } },
       choices = {
-        { text = "The Horde should heed you before it's too late.", next = "BACK", reply = "I keep sayin' it, friend. Tell the Warchief's officers you heard it from a troll with ink on his fingers.", fx = { align = { order = -1 } } },
+        { text = "The Horde should heed you before it's too late.", next = "BACK", reply = "Been sayin' it for years, friend. Tell the Warchief's officers you heard it from a troll with ink on his fingers.", fx = { align = { order = -1 } } },
         { text = "The Horde has enemies enough close to home.", next = "BACK", reply = "Plenty, mon, and dat be the trouble. The enemy you can see always gets the axes first.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "silithid" } } },
       },
@@ -463,7 +463,7 @@ P:NPC {
     buyers = {
       lines = { { id = "bu_default", text = "A troll from Sen'jin who said he'd teach it to dance, and an orc warrior who pretended it was for his son but kissed it on the nose when he thought I wasn't looking. And a Forsaken lady who wanted one, but the puppy wouldn't stop growling at her." } },
       choices = {
-        { text = "Poor Forsaken lady.", next = "BACK", reply = "I know! I gave her a scratch behind the puppy's ear instead, for free, and she almost smiled." },
+        { text = "Poor Forsaken lady.", next = "BACK", reply = "She is! So I gave her a scratch behind the puppy's ear instead, for free, and she almost smiled." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -472,7 +472,7 @@ P:NPC {
       choices = { { text = "Your mother sounds wise. Something else.", next = "BACK" } },
     },
     frostwolf = {
-      lines = { { id = "fw_default", text = "I know! Big as kodo, the grunt said, though I think he was teasing. Do you think one of mine could grow that big if I fed her enough?" } },
+      lines = { { id = "fw_default", text = "That's what he said! Big as kodo, the grunt said, though I think he was teasing. Do you think one of mine could grow that big if I fed her enough?" } },
       choices = {
         { text = "If you feed her very well, maybe.", next = "BACK", reply = "Then I'm feeding her twice as much starting tonight!", fx = { affinity = 1 } },
         { text = "No, but she'll be a good wolf anyway.", next = "BACK", reply = "That's all right. I like her the size she is, really." },

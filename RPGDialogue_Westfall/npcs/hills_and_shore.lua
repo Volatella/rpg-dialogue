@@ -412,7 +412,7 @@ P:NPC {
     gilneas = { { id = "tp_gilneas", text = "The fish off the Gilnean coast are cold and sweet, the old sailors say, but nobody's fished there in years. They built a wall, and the sea didn't care, and I suppose the fish didn't either." } },
     background = { { id = "tp_bg", text = "I was born in a shack above this beach, and I'll likely die in it, but I'll have eaten well." } },
     advice = { { id = "tp_ad", text = "Never turn your back on the water, friend. Something's always coming out of it." } },
-    defias = { { id = "tp_defias", text = "I hear hammering from the cliffs down the shore at night, and I see masked men on the path. I don't go and look, and they don't bother me." } },
+    defias = { { id = "tp_defias", text = "There's hammering from the cliffs down the shore at night, and I see masked men on the path. I don't go and look, and they don't bother me." } },
     _none = { { id = "tp_none", text = "Don't know it. If it doesn't swim, I don't keep track of it." } },
   },
 }

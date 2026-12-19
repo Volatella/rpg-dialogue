@@ -109,7 +109,7 @@ P:NPC {
       },
       choices = {
         { text = "Trust your friends, even when the story's tall.", next = "BACK", reply = "All right, but only the stories that don't have thirty-six orcs.", fx = { align = { order = -1 } } },
-        { text = "Your mum's right. Ask for proof.", next = "BACK", reply = "I keep saying so, and Justin keeps saying I'm no fun.", fx = { align = { order = 1 } } },
+        { text = "Your mum's right. Ask for proof.", next = "BACK", reply = "That's what I said, and Justin says I'm no fun.", fx = { align = { order = 1 } } },
       },
     },
     x_mage = {
@@ -341,7 +341,7 @@ P:NPC {
   },
   topics = {
     background = { { id = "tp_bg", text = "I live by the canals, and my cousin's in the guard, so I hear about everything first. I'm going to be in the guard too, and then I'll know even more." } },
-    _none = { { id = "tp_none", text = "I know about that, I just can't remember it right now. I'll ask my cousin and then I'll tell you." } },
+    _none = { { id = "tp_none", text = "That one's in my head somewhere, I just can't find it right now. I'll ask my cousin and then I'll tell you." } },
   },
 }
 

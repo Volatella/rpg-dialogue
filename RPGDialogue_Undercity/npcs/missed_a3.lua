@@ -15,7 +15,7 @@ P:NPC {
     third = "{name} met Eldin Partridge, a careful recruit drilling under Sergeant Houser in the War Quarter.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I've been practising the parry you watched me botch, and I'd like a fair witness to my improvement." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! I've been practising the parry you watched me botch, and I'd like a fair witness to my improvement." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, yes, you. I've written your name in my little book, I'm afraid, and not on the page you'd like." },
     { id = "g_default", text = "Good day. I can talk for as long as the sergeant is shouting at Travist, which is usually a fair while." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again. I've improved since you saw me last, though the sergeant hasn't noticed and the dummy hasn't either." },
@@ -85,7 +85,7 @@ P:NPC {
     ylife = {
       lines = { { id = "ylife_x", text = "I kept the tax rolls for the parish of Brill, which is how I know half the names on the graveyard stones. I counted their sheep and their debts, and then I counted their dead, and then I joined them." } },
       choices = {
-        { text = "A soldier should keep faith with the dead he serves beside.", next = "BACK", reply = "I keep my list for that. Every name on it marched beside me.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A soldier should keep faith with the dead he serves beside.", next = "BACK", reply = "That's what my list is for. Every name on it marched beside me.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "The dead have no claim on anyone. Look after yourself.", next = "BACK", reply = "Then who will remember them? Not the sergeant, and not the stones at Brill.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Do you still keep accounts?", next = "yaccounts" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -385,7 +385,7 @@ P:NPC {
     },
     d2_society = {
       lines = {
-        { id = "d2_society_1", text = "Of course they do, since nothing in this city happens without the Apothecarium sniffing at it. One of Faranell's chemists came to watch Theresa for an afternoon and took notes, and asked whether the method could be done to a hundred at once." },
+        { id = "d2_society_1", text = "Naturally, since nothing in this city happens without the Apothecarium sniffing at it. One of Faranell's chemists came to watch Theresa for an afternoon and took notes, and asked whether the method could be done to a hundred at once." },
       },
       choices = {
         { text = "And could it?", next = "d2_society2" },
@@ -398,7 +398,7 @@ P:NPC {
         { id = "d2_society2_1", text = "Not by me, and I told him so, because I'm an artist and not a factory. They have their own plans for the living, and theirs involve barrels, and I find it all rather crude by comparison." },
       },
       choices = {
-        { text = "Crude, coming from you.", next = "BACK", reply = "I know. I enjoy being the refined one for once." },
+        { text = "Crude, coming from you.", next = "BACK", reply = "Don't I know it. I enjoy being the refined one for once." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -456,7 +456,7 @@ P:NPC {
         { id = "h_default", text = "Gerard Abernathy. The woman with the empty eyes is Theresa, and she is mine in a way that no spell of the ordinary sort could make her, because she will stay so whether I'm attending to her or not." },
       },
       again = {
-        { id = "h_again", text = "You have more questions? Naturally you do, as everyone has." },
+        { id = "h_again", text = "More questions? Naturally, since everyone has them." },
         { id = "h_again2", text = "Leona and Joanna have heard it all, and I enjoy a fresh ear." },
       },
       choices = {

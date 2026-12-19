@@ -41,7 +41,7 @@ P:NPC {
         { id = "opn_crusade_q", text = "Some o' the Silver Hand's own went over tae the Scarlet Crusade after Uther fell, an' I trained alongside one or two. They burn the dead an' a fair few o' the livin' with 'em, by the stories comin' south, so tell me what ye make o' them." },
       },
       choices = {
-        { text = "A paladin who breaks his oath should lose the right to the Light.", next = "BACK", reply = "Aye, an' many have, for the Light doesnae answer a liar for long.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A paladin who breaks his oath should lose the right to the Light.", next = "BACK", reply = "Many have, for the Light doesnae answer a liar for long.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Oaths bend in war. The Light understands what has to be done.", next = "BACK", reply = "The Light understands, aye, but it doesnae forget, an' neither should ye.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Someone has to hold Lordaeron. At least they're fighting.", next = "opn_crusade_r_admire", fx = { align = { order = 1 }, opinion = { scarlet_crusade = "admire" } } },
         { text = "They're zealots, and they shame the Light.", next = "opn_crusade_r_hate", fx = { affinity = 1, align = { order = -1 }, opinion = { scarlet_crusade = "hate" } } },

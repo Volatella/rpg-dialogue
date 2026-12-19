@@ -24,7 +24,7 @@ P:NPC {
     { id = "g_well", text = "The moonwells of Teldrassil each have a voice. Listen, and you'll hear that they don't all sing the same note." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and the third well has not grown any sweeter in all that time. Listen to it with me, and tell me I'm wrong." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown much stronger since you last carried water for me. Strong enough, I hope, to face whatever is fouling the wells." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I hear you have given offence to someone in Dolanaar. We have trouble enough in the wells without trouble between us, so mend it." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "Word reaches me that you have given offence to someone in Dolanaar. We have trouble enough in the wells without trouble between us, so mend it." },
   },
 
   notice = {
@@ -160,7 +160,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "One who speaks with spirits. Then perhaps you will taste what I taste in the third moonwell, for the Sentinels think I fuss over nothing." },
       },
       again = {
-        { id = "h_again", text = "Keep your voice soft near the well, for the water has heard enough loud voices since the sundering of the world." },
+        { id = "h_again", text = "Lower your voice near the well, for the water has heard enough loud voices since the sundering of the world." },
         { id = "h_again2", text = "The water is patient, and so am I, though my knees are less so after a night kneeling on wet stone." },
       },
       choices = {
@@ -305,7 +305,7 @@ P:NPC {
     { id = "g_druid", text = "Speak plainly, friend. The forest has troubles enough, and I've no patience for riddles today." },
     { id = "g_away", when = { away = 14 }, text = "The Gnarlpine have not grown any gentler since you left {away} ago. Speak plainly, then, because I've no time for anything else." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown since I first sent you among the Gnarlpine, and it shows. I hope the forest taught you that strength isn't the same as cruelty." },
-    { id = "g_word_intim", when = { word = "intimidated" }, text = "I hear you've been frightening folk in Dolanaar. The corrupted furbolgs frighten folk enough, and I'll not have our own guests doing it too." },
+    { id = "g_word_intim", when = { word = "intimidated" }, text = "Folk in Dolanaar say you've been frightening them. The corrupted furbolgs frighten folk enough, and I'll not have our own guests doing it too." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Someone in the village caught you in a lie, I'm told. I've no patience for riddles, and I have even less for lies." },
   },
 
@@ -543,12 +543,12 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you back on the path, friend. The groves need willing hands, and yours have proved the most willing of all." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back to the path, friend. The groves need willing hands, and yours have proved the most willing of all." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. There's work for willing hands here, though I'll want to see that yours are willing before I share it." },
-    { id = "g_groves", text = "Good to see the young taking a hand in guarding the groves. Come, I've work for willing hands." },
+    { id = "g_groves", text = "I'm glad to see the young taking a hand in guarding the groves. Come, I've work for willing hands." },
     { id = "g_away", when = { away = 14 }, text = "The groves have missed your willing hands for {away}. Good to see you back on the path." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown since you first took work from me, young one, and the Gnarlpine have noticed it before I did. I'm proud, if you'll allow an old elf to say so." },
-    { id = "g_word_helped", when = { word = "helped" }, text = "I hear you've been helping folk around Dolanaar, and quietly too. That's exactly the kind of work I like to see done." },
+    { id = "g_word_helped", when = { word = "helped" }, text = "Folk around Dolanaar say you've been helping them, and quietly too. That's exactly the kind of work I like to see done." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Word is someone in the village took a story of yours for truth. Some things are best handled quietly, but never with a second lie laid over the first." },
   },
 
@@ -1245,13 +1245,13 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "Everyone passing between Shadowglen and Darnassus stops here, and they leave a little news behind with the crumbs. Ask me what you like." },
     },
-    background = { { id = "tp_bg", text = "I keep a fire lit between Shadowglen and Darnassus. It's a good place for a fire." } },
+    background = { { id = "tp_bg", text = "My fire burns between Shadowglen and Darnassus. It's a good place for a fire." } },
     advice = { { id = "tp_ad", text = "Rest when you can, and take your boots off to do it. I've seen Sentinels lose toenails to Teldrassil's damp." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "Folks who've been to the Darkmoon Faire come back with stories that grow every time they tell them at my fire. I let them, because a good story keeps people buying cider." } },
     theramore = { { id = "tp_theramore", text = "We get a few humans through from Theramore, mostly on their way to Darnassus, mostly lost. I give them a bed and the right road in the morning." } },
     elune = { { id = "tp_elune", text = "I keep a lamp lit for Elune at the window, as my mother did. Travellers see it from the road, and that's half of what prayer is for." } },
     booty_bay = { { id = "tp_booty_bay", text = "Sailors say Booty Bay's inn is built over a harbour full of sharks. I'll keep my little fire and my quiet road, thank you." } },
-    _none = { { id = "tp_none", text = "I hear only the gentle gossip, the kind that drifts in with the moonlight. Ask a Sentinel for the other kind." } },
+    _none = { { id = "tp_none", text = "Only the gentle gossip reaches me, the kind that drifts in with the moonlight. Ask a Sentinel for the other kind." } },
   },
 }
 
@@ -1417,7 +1417,7 @@ P:NPC {
         { text = "The elders lost everything. Show them some patience.", next = "BACK",
           reply = "Whenever I pass his wells, and I bring him the first berries I find. Patience is easy; agreeing with him is the hard part.", fx = { align = { order = 1 } } },
         { text = "Then go. The world's too big to waste on one tree.", next = "BACK",
-          reply = "I keep telling the Sentinels at the gate the very same, and they look at me as though I'd suggested swimming to Stormwind.", fx = { align = { order = -1 } } },
+          reply = "I've told the Sentinels at the gate the very same, more than once, and they look at me as though I'd suggested swimming to Stormwind.", fx = { align = { order = -1 } } },
         { text = "Where would you go first?", next = "young2" },
       },
     },

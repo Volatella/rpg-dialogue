@@ -271,7 +271,7 @@ P:NPC {
     },
     ne_baine = {
       lines = {
-        { id = "ne_default", text = "I know them mostly through Hamuul's stories and the Warsong runners' complaints at the Crossroads, and the two could be talking about different peoples. Hamuul went to Malfurion's people a hunter and came home a druid, and the Warsong went into Ashenvale for timber and came home with arrows in them." },
+        { id = "ne_default", text = "Mostly I know them through Hamuul's stories and the Warsong runners' complaints at the Crossroads, and the two could be talking about different peoples. Hamuul went to Malfurion's people a hunter and came home a druid, and the Warsong went into Ashenvale for timber and came home with arrows in them." },
         { id = "ne_druid", when = { race = "Tauren", class = "DRUID" },
           text = "You'd know them better than I do, since you carry their teaching in your bones. Hamuul came home from Malfurion a druid, and the Warsong come home from Ashenvale with arrows in them, and I keep trying to make those two stories fit together." },
       },
@@ -503,7 +503,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "You listen before you strike, {name}, and that is rarer than courage. My father taught me to value it above all else." },
-      { id = "rg_2", when = { fondness = "earned" }, text = "You have helped Bloodhoof Village when no one asked you to, and the village remembers. So do I, and I will not forget." },
+      { id = "rg_2", when = { fondness = "earned" }, text = "Bloodhoof Village had your help when no one asked for it, and the village remembers. So do I, and I will not forget." },
       { id = "rg_3", when = { fondness = "values" }, text = "You are gentle where you can be and fierce where you must be, and that balance is what my father hopes for in me. I see it in you." },
       { id = "rg_al", when = { alignment = { axis = "light", min = 30 } }, text = "There is a kindness in you that the Earth Mother would smile upon, {name}. My father would say you walk under An'she's light." },
     },
@@ -566,7 +566,7 @@ P:NPC {
     quilboar = { { id = "tp_quilboar", text = "The Bristleback have pushed north from the Barrens into the south of Mulgore, and they have killed our elders at Narache. I would talk with them if they would let me, but so far they have only answered with spears." } },
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother gave us these plains when we had walked so long we had almost forgotten what home meant. Every morning I thank her for the grass, and every evening for the people who walk on it." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "When the Darkmoon Faire comes to Mulgore, its tents go up below the bluff, and every calf in the village stops sleeping. Silas Darkmoon is a strange host, but he has always paid his respects to my father." } },
-    onyxia = { { id = "tp_onyxia", text = "I know only what the Horde's runners tell me, that a black dragon nests in Dustwallow Marsh and the Brackenwall grunts fear her. Mulgore is far from her, and I would like it to stay that way." } },
+    onyxia = { { id = "tp_onyxia", text = "Only the Horde's runners bring me word of her: a black dragon nests in Dustwallow Marsh and the Brackenwall grunts fear her. Mulgore is far from her, and I would like it to stay that way." } },
     _none = { { id = "tp_none", text = "That I cannot answer yet, but I'll ask, and I'll remember you asked first. May the Earth Mother guide you to someone who does." } },
     venture_company = { { id = "tp_venture", text = "We refused them the right to mine, and they poisoned our wells anyway. I'd still rather they sat down and talked, though I'm starting to doubt they know how." } },
     grievance = {
@@ -731,7 +731,7 @@ P:NPC {
     },
     dd_deaths = {
       lines = {
-        { id = "dd_deaths_1", text = "I know, because it shows in the eyes, the way a long drought shows in the grass. Each time you come back, a little of that grey road comes with you, and a wise traveler learns from it instead of growing used to it." },
+        { id = "dd_deaths_1", text = "It shows in the eyes, the way a long drought shows in the grass. Each time you come back, a little of that grey road comes with you, and a wise traveler learns from it instead of growing used to it." },
       },
       choices = {
         { text = "Death doesn't frighten me anymore. I'll keep charging in.", next = "BACK", reply = "Braver than I am, or more foolish, and the spirits can't always tell the difference either. Walk carefully all the same.", fx = { align = { order = -1 } } },
@@ -794,7 +794,7 @@ P:NPC {
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "It's good to see you, friend, and I mean it more than I did the first time. Whatever you are, you've the manners of the living, and that's more than I can say for some of the living." },
     { id = "g_plains", text = "Watch the sky over Mulgore for a while, the way the hawks do, and you'll see how many swoops there are this year." },
     { id = "g_away", when = { away = 14 }, text = "In the {away} you've been gone, the sky over Mulgore has changed its mind a dozen times. My knees could have told you it would." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone in the village round to your way of thinking. That's a rarer thing among tauren than you'd guess, because we're stubborn as old kodo." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "The village says you talked someone round to your way of thinking. That's a rarer thing among tauren than you'd guess, because we're stubborn as old kodo." },
   },
 
   notice = {
@@ -1198,7 +1198,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, friend, and I'm glad of it. The wells are still sick, but with your help they may yet be clean again." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. If you've no news of the wells, then let me tend them; they need me more than you do." },
-    { id = "o_peace_peace", when = { gossip = { topic = "peace", stance = "peace" } }, text = "I hear you told young Baine the peace is worth keeping. Peace is a fine thing until the wells run dry, traveller, so keep your spear sharp anyway." },
+    { id = "o_peace_peace", when = { gossip = { topic = "peace", stance = "peace" } }, text = "So you told young Baine the peace is worth keeping. Peace is a fine thing until the wells run dry, traveller, so keep your spear sharp anyway." },
     { id = "g_wells", text = "Forgive me, my mind is on the wells. It's always on the wells lately, for the Earth Mother's water is sick." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned. Tell me the water runs clean somewhere, please." },
   },
@@ -1268,7 +1268,7 @@ P:NPC {
         { id = "xmage_default", text = "I've asked myself that, because I'd take help from almost anywhere now. But the wells are alive in a way your magic doesn't understand, and I would see them healed slowly by the Earth Mother before I'd see them healed quickly by something that doesn't know what it's healing." },
       },
       choices = {
-        { text = "Then I'll leave the healing to the Earth Mother.", next = "BACK", reply = "I know how hard that is to hear. Slow is better than wrong, with something this old.", fx = { align = { order = 1 } } },
+        { text = "Then I'll leave the healing to the Earth Mother.", next = "BACK", reply = "That is a hard thing to hear. Slow is better than wrong, with something this old.", fx = { align = { order = 1 } } },
         { text = "Slow healing means more poisoned water. Let me try.", next = "BACK", reply = "Some days I wonder if I'm wrong to wait. Try, then, but gently, and stop if the water changes.", fx = { align = { order = -1 } } },
         { text = "Who's poisoning the wells?", next = "who" },
       },

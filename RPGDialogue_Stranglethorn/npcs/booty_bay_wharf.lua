@@ -212,7 +212,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know what burns, what bangs and who paid for it, buddy, and I know the wharf from one end to the other." } },
+    knows = { { id = "tp_knows", text = "What burns, what bangs and who paid for it, buddy: that's my trade, and I know the wharf from one end to the other." } },
     background = { { id = "tp_bg", text = "I had a shop in Ratchet till it went up, and I've had a stall here ever since. Business is better, and the sea's closer, which helps.", next = "brows" } },
     advice = { { id = "tp_ad", text = "Light the fuse, step back, then step back again, buddy. Everybody forgets the second step." } },
     steamwheedle = { { id = "tp_steam", text = "The Cartel takes its cut off every rocket I sell, and in return they don't let anybody burn my stall down except me." } },
@@ -1479,6 +1479,6 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Give your lot a good story, champ, and keep the price just high enough to be believed." } },
     graves = { { id = "tp_graves", text = "Best auctioneer in town and the worst company, champ, and I mean that with love." } },
     steamwheedle = { { id = "tp_steamwheedle", text = "My family's been payin' them for granddad's ship for three generations, champ." } },
-    _none = { { id = "tp_none", text = "Never heard of it, champ, but give me a minute and I'll have a story about it." } },
+    _none = { { id = "tp_none", text = "Beats me, champ, but give me a minute and I'll have a story about it." } },
   },
 }

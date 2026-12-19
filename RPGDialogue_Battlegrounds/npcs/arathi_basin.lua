@@ -635,7 +635,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, {class}! The forge has stayed hot all day, so bring me whatever's dented." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'll mend your steel, since the League needs it, but don't stand near my anvil longer than you must." },
-    { id = "g_default", text = "Mind the sparks, {class}. This forge has gone cold three times today, and I'll not let it go cold again." },
+    { id = "g_default", text = "Keep clear of the sparks, {class}. This forge has gone cold three times today, and I'll not let it go cold again." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Get away from my anvil, Horde, before I find out how your skull rings." },
   },
   start = "hello",
@@ -1070,7 +1070,7 @@ P:NPC {
       },
       choices = {
         { text = "Trade with them. A horse is a horse.", next = "BACK", reply = "Perhaps. I doubt they'd agree, but I could ask.", fx = { align = { order = 1 } } },
-        { text = "Never deal with the enemy.", next = "BACK", reply = "Of course. The Dark Lady wouldn't approve. I'll keep my dead horses.", fx = { align = { order = -1 } } },
+        { text = "Never deal with the enemy.", next = "BACK", reply = "Naturally. The Dark Lady wouldn't approve. I'll keep my dead horses.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1126,7 +1126,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xride = {
-      lines = { { id = "xri_default", text = "Of course, if you don't mind the odd rib working loose. Skeletal horses go faster than you'd think, and they never tire, so hold on to the reins and don't look down." } },
+      lines = { { id = "xri_default", text = "Gladly, if you don't mind the odd rib working loose. Skeletal horses go faster than you'd think, and they never tire, so hold on to the reins and don't look down." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },

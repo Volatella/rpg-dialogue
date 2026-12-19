@@ -120,7 +120,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "That they hold when the Scourge comes, and hold again when it comes back, because Arthas never tires and neither may we. Loyalty I expect, {class}, but endurance is what I will remember." } },
+      lines = { { id = "xwarcl_default", text = "I ask that they hold when the Scourge comes, and hold again when it comes back, because Arthas never tires and neither may we. Loyalty I expect, {class}, but endurance is what I will remember." } },
       choices = {
         { text = "I will hold, my lady, for as long as it takes.", next = "BACK", reply = "Hold, and you will be remembered, {class}, which is more than most of my soldiers can say.", fx = { align = { order = 1 } } },
         { text = "I'll hold for the Forsaken, my lady, not for orders.", next = "BACK", reply = "For the Forsaken, then, and I am one of them. We want the same thing, whatever you call it.", fx = { align = { order = -1 } } },
@@ -477,7 +477,7 @@ P:NPC {
       },
     },
     scarlet_knew = {
-      lines = { { id = "sk_default", text = "Of course you did, because half that Crusade once marched beside the other half of my city under Terenas's banner, before the plague sorted them into the quick and the dead. If you meet an old comrade at the monastery gates, remember which of you he would burn, and do not hesitate." } },
+      lines = { { id = "sk_default", text = "Naturally you did, because half that Crusade once marched beside the other half of my city under Terenas's banner, before the plague sorted them into the quick and the dead. If you meet an old comrade at the monastery gates, remember which of you he would burn, and do not hesitate." } },
       choices = {
         { text = "I won't hesitate, my lady.", next = "BACK", fx = { affinity = 1, trait = { stern = 1 } } },
         { text = "I'll hesitate, and then I'll do it anyway.", next = "BACK", fx = { trait = { honest = 1 } } },
@@ -682,12 +682,12 @@ P:NPC {
       },
       fail = {
         { id = "f1", text = "Kings were flattered to death in the palace above us, and I do not intend to share their fate. Say what you came for, and leave the honey for the living." },
-        { id = "f2", text = "I know the sound of a courtier who wants something, because I listened to it for years in Silvermoon. It bored me then, and death has not improved my patience." },
+        { id = "f2", text = "The sound of a courtier who wants something is familiar to me, since I listened to it for years in Silvermoon. It bored me then, and death has not improved my patience." },
       },
     },
     taunt = {
       success = {
-        { id = "s1", text = "You have a sharp tongue, and you use it in front of my guards, which is either courage or a wish to be buried twice. I am amused, and that happens seldom enough that I shall let you keep the tongue." },
+        { id = "s1", text = "A sharp tongue, and you use it in front of my guards, which is either courage or a wish to be buried twice. I am amused, and that happens seldom enough that I shall let you keep the tongue." },
         { id = "s2", text = "Few dare to needle the Banshee Queen in her own throne room, and fewer still do it well. You have some spine in you, and I have uses for those who do." },
       },
       fail = {
@@ -761,7 +761,7 @@ P:NPC {
       { id = "nt_2", text = "I cannot feel the sun when I stand in it now. Of everything Arthas took from me, that is the smallest, and it is the one I mind on the quiet nights." },
     },
     grievance = {
-      { id = "gv1", text = "You have disappointed me, and I am not accustomed to repeated disappointments. That you still stand in my court is a courtesy, not a promise." },
+      { id = "gv1", text = "Again you disappoint me, and I am not accustomed to repeated disappointments. That you still stand in my court is a courtesy, not a promise." },
       { id = "gv_enemy", when = { grudge = "enemy" }, text = "You are of the Alliance, which once called my people abominations and still does. You stand here because I allow it, and for no other reason." },
       { id = "gv_wronged", when = { grudge = "wronged" }, text = "You spoke to me as though I were some petty warlord to be lectured. I was Ranger-General of Silvermoon before you were born, and I am queen of the Forsaken now." },
       { id = "gv_pers", when = { grudge = "persuade" }, text = "You tried to bend my will with words, as Arthas once bent it with steel. He failed in the end, and so have you." },
@@ -777,7 +777,7 @@ P:NPC {
     humans = { { id = "tp_humans", text = "Most of my people were human once, and their living kin have answered them with torches and the Crusade's pyres. I expect nothing from humanity, and so far it has never disappointed me." } },
     knows = {
       { id = "tp_knows", text = "Little happens in my kingdom that does not reach me, one way or another. Ask, and I will decide how much of it you need." },
-      { id = "tp_knows_warm", when = { disposition = { min = 65 } }, text = "You have been useful, and I reward usefulness, so ask what you will, and I'll answer more plainly than is my habit." },
+      { id = "tp_knows_warm", when = { disposition = { min = 65 } }, text = "You've proven useful, and I reward usefulness, so ask what you will, and I'll answer more plainly than is my habit." },
       { id = "tp_knows_cold", when = { disposition = { max = 34 } }, text = "I will answer you, briefly, and then you will go." },
     },
     scarlet_crusade = { { id = "tp_scarlet", text = "Zealots who burn whatever the Light tells them to, and the Light, as ever, says nothing to stop them." } },
@@ -828,7 +828,7 @@ P:NPC {
     { id = "g_dread", text = "You may approach, slowly. I serve the Dark Lady, and in her name I suffer visitors." },
     { id = "g_back", when = { metBefore = true }, text = "Returned, have you? The Dark Lady finds you useful, and I find you, shall we say, adequate." },
     { id = "g_away", when = { away = 14 }, text = "Ah, you've been away {away}, and I confess the court was no duller for it. Still, the Dark Lady finds you useful, so welcome back." },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear someone in the city swallowed one of your little stories whole. How delightful; perhaps you're more than adequate after all." },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "Someone in the city swallowed one of your little stories whole, I'm told. How delightful; perhaps you're more than adequate after all." },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "They say you made one of the Dark Lady's subjects tremble. Fear is a currency I understand well, so spend it wisely." },
   },
 
@@ -843,7 +843,7 @@ P:NPC {
   nodes = {
     xalt_varimathras = {
       lines = {
-        { id = "xalt_varimathras_default", text = "I keep notes on everyone, and the Dark Lady is grateful for it, or so I choose to believe. Your friend was polite and asked few questions, which is the kind of guest I like best." },
+        { id = "xalt_varimathras_default", text = "I make notes on everyone, and the Dark Lady is grateful for it, or so I choose to believe. Your friend was polite and asked few questions, which is the kind of guest I like best." },
         { id = "xalt_varimathras_kin", when = { alt = { kin = true } }, text = "{alt} asked a great many questions about the Royal Apothecary Society, and I answered each with a smile and very little else. If you are family, you might tell them that curiosity is not always rewarded in the Undercity." },
       },
       choices = {
@@ -889,7 +889,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_cath_default", text = "And how splendidly you managed it. The Crusade believed its faith made it untouchable, and there is nothing quite so instructive as watching a zealot discover she was wrong. The Dark Lady's enemies in Tirisfal have lost their heart, and I shall make certain she remembers whose hand held the knife." } },
       choices = {
-        { text = "I did it for the Dark Lady, and for no one else.", next = "BACK", reply = "Of course you did, and I shall be sure to tell her so. She does enjoy hearing about her loyal servants.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I did it for the Dark Lady, and for no one else.", next = "BACK", reply = "How devoted, and I shall be sure to tell her so. She does enjoy hearing about her loyal servants.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I did it for myself. The court can take what credit it likes.", next = "BACK", reply = "How candid. The court will take all of it, I promise you, and you'll be grateful for the leftovers.", fx = { align = { order = -1 } } },
         { text = "What will become of the cathedral now?", next = "xcl_cath2" },
       },
@@ -1090,7 +1090,7 @@ P:NPC {
       },
       choices = {
         { text = "Her enemies' names will reach her through you.", next = "BACK", reply = "Splendid. I'll see they reach her, in time.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll bring my findings to the Dark Lady myself.", next = "BACK", reply = "Of course you will, little knife. I'll be in the room when you do.", fx = { align = { order = -1 } } },
+        { text = "I'll bring my findings to the Dark Lady myself.", next = "BACK", reply = "By all means, little knife. I'll be in the room when you do.", fx = { align = { order = -1 } } },
         { text = "A dreadlord serving the Dark Lady seems unlikely.", next = "serve" },
       },
     },
@@ -1100,7 +1100,7 @@ P:NPC {
     admire = {
       success = {
         { id = "s1", text = "How perceptive of you, and how rare it is to find good judgment in a mortal. Do go on; I have had centuries of practice at listening to praise, and I never tire of it." },
-        { id = "s2", text = "You have a courtier's tongue, little one, and I confess I had missed the sound of one in this city of sour corpses. I shall remember you kindly, for whatever that is worth." },
+        { id = "s2", text = "A courtier's tongue, little one! And I confess I had missed the sound of one in this city of sour corpses. I shall remember you kindly, for whatever that is worth." },
       },
       fail = {
         { id = "f1", text = "I was flattering princes long before your kind had learned to walk upright, so you will forgive me if I find your efforts clumsy. Try them on the apothecaries, who are starved for it." },
@@ -1141,7 +1141,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "You have proven remarkably durable for a mortal, which in this city is very nearly a compliment. The Dark Lady values you, and so, naturally, do I." },
+      { id = "rg_1", text = "For a mortal, you've proven remarkably durable, which in this city is very nearly a compliment. The Dark Lady values you, and so, naturally, do I." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You have made yourself useful to my queen time and again, and I always notice who is useful. I always choose wisely, after all, and I find I have chosen to like you." },
       { id = "rg_tone", when = { fondness = "tone" }, text = "You address me properly, which is so rare among the living that I had almost forgotten the pleasure of it." },
       { id = "rg_al_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "You understand that a truth told at the wrong moment is merely a blunder. We could have such interesting conversations, you and I." },
@@ -1174,7 +1174,7 @@ P:NPC {
     },
     friendship = {
       { id = "fr_1", text = "Friendship is a mortal word, and I find it rather sweet. Let us say instead that I would be sorry to see you dead, and leave it there." },
-      { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "You have done more for this court than most of its courtiers. If I were to choose a friend among the living, and I always choose wisely, it might very well be you." },
+      { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "You've done more for this court than most of its courtiers. If I were to choose a friend among the living, and I always choose wisely, it might very well be you." },
       { id = "fr_al_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "You and I understand one another, mortal, and that is worth more than any friendship I have seen among your kind." },
     },
     never_told = {
@@ -1182,10 +1182,10 @@ P:NPC {
       { id = "nt_2", text = "I do sometimes miss the skies of the Nether, which burned in colours your eyes could not hold. You will forgive me for not describing them further, I trust." },
     },
     grievance = {
-      { id = "gv1", text = "You have bored me, mortal, which is the one crime I find truly unforgivable. The Dark Lady's tolerance is hers, and mine is rather shorter." },
+      { id = "gv1", text = "You bore me, mortal, which is the one crime I find truly unforgivable. The Dark Lady's tolerance is hers, and mine is rather shorter." },
       { id = "gv_tone_b", when = { grudge = "tone", tone = "blunt" }, text = "You address me as you would a goblin peddler in the Trade Quarter. I have served greater masters than you can imagine, and none of them spoke to me so." },
       { id = "gv_pers", when = { grudge = "persuade" }, text = "You attempted to manipulate me, mortal, as though I had not been doing it since before your kingdoms were founded. It was almost charming, and then it was merely tiresome." },
-      { id = "gv_values", when = { grudge = "values" }, text = "You have the morals of a crusader and the manners of a ghoul. I cannot decide which offends me more." },
+      { id = "gv_values", when = { grudge = "values" }, text = "The morals of a crusader and the manners of a ghoul. I cannot decide which offends me more." },
     },
     amends = {
       { id = "am1", text = "Make yourself useful to the Dark Lady, and do it with a little grace. I may then remember you less unkindly." },
@@ -1231,7 +1231,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Splendid, my errand-runner! Do you have my reagents? Oh, you do, splendid; science thanks you!" },
     { id = "g_away", when = { away = 14 }, text = "My errand-runner, back after {away}! The experiments carried on without you, of course, but they were so much less fun." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown so much sturdier since your first errand for me! Sturdier errand-runners survive the more interesting reagents, so science is very pleased with you." },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear someone believed one of your fibs, and how marvellous that is! Deception is just another reagent, you know, and you seem to measure it very well." },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "Someone believed one of your fibs, and how marvellous that is! Deception is just another reagent, you know, and you seem to measure it very well." },
   },
 
   notice = {
@@ -1514,7 +1514,7 @@ P:NPC {
     },
     ne_faranell_fear = {
       lines = {
-        { id = "nf_default", text = "Of course they fear it, and quite rightly, because I would do marvellous things with it! But they also think a Forsaken in their forest is a ghoul who forgot to lie down, and it's very hard to persuade anyone of your good intentions while she's reaching for her bow." },
+        { id = "nf_default", text = "They fear it, and quite rightly, because I would do marvellous things with it! But they also think a Forsaken in their forest is a ghoul who forgot to lie down, and it's very hard to persuade anyone of your good intentions while she's reaching for her bow." },
       },
       choices = {
         { text = "To them, the Forsaken and the Scourge look alike.", next = "BACK",
@@ -1629,7 +1629,7 @@ P:NPC {
       { id = "wo_3", text = "Watch the Kirin Tor's lot at Ambermill, who'd steal a recipe right out of your pocket and call it research. I'd know, since I've done the very same to them." },
     },
     worries = {
-      { id = "wy_1", text = "That the Dark Lady will lose patience before we've got it right. She's very supportive, but her support has a cold edge, and I've seen what becomes of those who disappoint her." },
+      { id = "wy_1", text = "I fear the Dark Lady will lose patience before we've got it right. She's very supportive, but her support has a cold edge, and I've seen what becomes of those who disappoint her." },
       { id = "wy_2", text = "Sometimes I wonder whether I'd recognise the old me, with his little shop and his gout tonics. I don't think he'd like me much, and the trouble is that I don't mind at all." },
     },
     hopes = {
@@ -1699,7 +1699,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in the Magic Quarter? It has no secrets to share with you today, so ask what you must and be gone." },
     { id = "g_magic", text = "The Magic Quarter. Knowledge is the only weapon the Forsaken never had to dig out of a grave. What do you need?" },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and the Magic Quarter has kept its secrets in your absence. Now that you're back, what do you need?" },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear one of your lies was found out in the city. I swore an oath once beside a friend who lied to us all, so my trust comes slowly now." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Rumour says one of your lies was found out in the city. I swore an oath once beside a friend who lied to us all, so my trust comes slowly now." },
   },
 
   notice = {

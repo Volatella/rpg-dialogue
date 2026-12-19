@@ -838,7 +838,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I'm more afraid of the Warsong burning my ovens, dear, and a hungry customer is a hungry customer whatever they summon. That said, your {pet} has its eyes on the cheese, so keep it close, because the Sentinels count every wheel." },
       },
       choices = {
-        { text = "Be careful, Maliynn. Not everyone like me is as kind.", next = "BACK", reply = "I know, dear, and I'm careful. But a hungry customer is still a hungry customer.", fx = { align = { light = 1 } } },
+        { text = "Be careful, Maliynn. Not everyone like me is as kind.", next = "BACK", reply = "Oh, dear, I'm careful. But a hungry customer is still a hungry customer.", fx = { align = { light = 1 } } },
         { text = "There's nothing to fear. What I keep is only a tool.", next = "BACK", reply = "They all say so, dear, and the cheese still goes missing. Keep it out of the pantry.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

@@ -132,7 +132,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "So long as I hold this seat, though the House of Nobles asks what the Alliance owes a people it barely knows. Darnassus answered when we called, and I mean to answer when they do." } },
       choices = {
         { text = "Then I'll hold you to it, Highlord, and so will my people.", next = "BACK", reply = "Do, and I'll be glad of it. A promise that nobody holds you to is only a pleasant sound in a council chamber.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "My people stood alone for ages. We need nobody's oath.", next = "BACK", reply = "I know, and I respect it, and I'll keep my oath all the same. Darnassus may never need us, but it will never find us absent.", fx = { align = { honor = -1 } } },
+        { text = "My people stood alone for ages. We need nobody's oath.", next = "BACK", reply = "Your people's pride is earned, and I respect it, and I'll keep my oath all the same. Darnassus may never need us, but it will never find us absent.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

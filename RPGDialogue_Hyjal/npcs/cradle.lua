@@ -18,9 +18,9 @@ P:NPC {
     { id = "g_default", text = "You walk into the Cradle as if it were safe. Nothing on this mountain is safe, least of all me." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Either you are brave, or you have not yet understood what I am." },
     { id = "g_warm", when = { disposition = { min = 70 } }, text = "Sit, if you like. Your company is less tiresome than most." },
-    { id = "g_away", when = { away = 14 }, text = "You have been gone {away}, and the mountain did not miss you, though I find that I noticed. Nothing that walks away from Hyjal comes back unchanged." },
+    { id = "g_away", when = { away = 14 }, text = "For {away} you were gone, and the mountain did not miss you, though I find that I noticed. Nothing that walks away from Hyjal comes back unchanged." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You carry more power than when we last spoke, and I can smell what some of it cost you, so be careful with it, because I know better than anyone where that road ends." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I am told someone on this mountain caught you in a lie, and I am the last who should judge a deceiver, though the others will remember it longer than I will." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word has it someone on this mountain caught you in a lie, and I am the last who should judge a deceiver, though the others will remember it longer than I will." },
     { id = "g_word_threat", when = { word = "intimidated" }, text = "Word on the mountain is that you frightened someone into giving way, and I recognize the method, because fear works well enough, though it builds no trust, as I have learned." },
   },
 
@@ -323,7 +323,7 @@ P:NPC {
       { id = "gt2", text = "That stays with me until I know what you are. Show me, and I may answer." },
     },
     knows = {
-      { id = "tp_knows", text = "I know the Legion, and I know what it left on this mountain. Ask, and I will tell you the truth, which is not always welcome." },
+      { id = "tp_knows", text = "The Legion I know, and what it left on this mountain. Ask, and I will tell you the truth, which is not always welcome." },
       { id = "tp_knows_cold", when = { disposition = { max = 34 } }, text = "Ask quickly. I am not here to keep company." },
     },
     background = { { id = "tp_bg", text = "I was a soldier, then an outcast, then a hunter of demons. The order of those matters more than the details." } },
@@ -358,7 +358,7 @@ P:NPC {
     },
     regard = {
       { id = "rg_1", text = "You have not once asked me what the fel feels like, and you have not looked at my eyes as though they might bite. That is enough for me to think well of you, which I rarely do of anyone." },
-      { id = "rg_earned", when = { fondness = "earned" }, text = "You have killed demons beside me and did not boast of it afterward. I respect that more than any words you could offer me." },
+      { id = "rg_earned", when = { fondness = "earned" }, text = "Demons have died at your hand beside mine, and you did not boast of it afterward. I respect that more than any words you could offer me." },
       { id = "rg_tone", when = { fondness = "tone" }, text = "You speak plainly and waste none of my time. Most who climb to the Cradle bring either pity or questions, and you brought neither." },
       { id = "rg_honor", when = { fondness = "alignment", alignment = { axis = "honor", min = 30 } }, text = "You keep your oaths, {class}, even when bending them would be easier. I swore an oath once and kept it badly, so I notice those who keep theirs well." },
     },

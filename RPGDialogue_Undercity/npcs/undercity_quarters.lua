@@ -243,7 +243,7 @@ P:NPC {
     },
     w3_tell = {
       lines = {
-        { id = "w3_tell_1", text = "That the world does not stand still for a spell, and nor should the mind casting it. Then I set them the same exercise again, with Deathguard throwing turnips at their heads, which is less dignified than a ghoul but rather more reliable." },
+        { id = "w3_tell_1", text = "I teach them that the world does not stand still for a spell, and nor should the mind casting it. Then I set them the same exercise again, with Deathguard throwing turnips at their heads, which is less dignified than a ghoul but rather more reliable." },
       },
       choices = {
         { text = "Turnips? That's almost funny.", next = "BACK", reply = "It isn't meant to be. The turnips are meant to hurt, and the apprentices learn quickly." },
@@ -419,7 +419,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Ah, my favourite test subject. Still alive, I see, which means you've been careful." },
     { id = "g_xcult", when = { origin = "forsaken_cult_remnant" }, text = "Cult of the Damned, before you died? Then you know more about plague than half my apprentices, and I'll expect you to stop pretending otherwise while you're in my Apothecarium." },
     { id = "g_away", when = { away = 14 }, text = "Nothing on these tables got any safer in the {away} you were away. Don't touch anything." },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear someone took one of your stories for truth. Clever of you, and careless of them, which is how most of my experiments end." },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "So someone took one of your stories for truth. Clever of you, and careless of them, which is how most of my experiments end." },
   },
 
   notice = {

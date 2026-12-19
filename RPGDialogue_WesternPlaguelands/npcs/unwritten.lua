@@ -270,7 +270,7 @@ P:NPC {
     },
     xtown = {
       lines = {
-        { id = "xt1", text = "I hear bells sometimes, and screaming, but always behind me, and when I turn round there's nothing. I've stopped turning round, because orders say to watch the lake." },
+        { id = "xt1", text = "Bells, sometimes, and screaming, but always behind me, and when I turn round there's nothing. I've stopped turning round, because orders say to watch the lake." },
       },
       choices = {
         { text = "You should turn around and face it.", next = "BACK", reply = "Face what? There's nothing there. There's never anything there.", fx = { align = { order = -1 } } },
@@ -777,7 +777,7 @@ P:NPC {
     third = "{name} met Deathguard Morris, who guards Brill in Tirisfal Glades.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and you're still able-bodied. Good. Brill could use more like you, and I'm glad to see you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back, and still able-bodied. Good. Brill could use more like you, and I'm glad to see you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you're here to work, Brill could use you. If not, you're in the way of those who are." },
     { id = "g_default", text = "Another traveller in Brill. If you're able-bodied, and that's no small thing around here, the town could use you." },
     { id = "g_back", when = { metBefore = true }, text = "You came back. That's two more times than most people manage." },
@@ -1146,7 +1146,7 @@ P:NPC {
     },
 
     w9_tell = {
-      lines = { { id = "w9_tell_d", text = "That the people who lived here loved their fields, child, for I can feel it still in the grey earth, beneath the plague. The ancestors of my people do not know the humans of Lordaeron, and someone should speak for them, even an elf who never met them." } },
+      lines = { { id = "w9_tell_d", text = "I will tell them that the people who lived here loved their fields, child, for I can feel it still in the grey earth, beneath the plague. The ancestors of my people do not know the humans of Lordaeron, and someone should speak for them, even an elf who never met them." } },
       choices = {
         { text = "Why you, of all people?", next = "w9_tell2" },
         { text = "They'd want to be remembered well.", next = "BACK", reply = "They would, and so I remember them. I stood at Hyjal and learned that the only cruelty worse than death is being forgotten after it." },
@@ -1298,7 +1298,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Moonstrike, and I am one of the elders the festival remembers. My spirit keeps watch at Scholomance, where the Cult of the Damned teaches its students to raise the dead." },
-        { id = "h_q", when = { questActive = TODO_QUEST("Moonstrike the Elder") }, text = "You have come to honour the elders, and you have come a long and dangerous way to do it. Take this coin of ancestry, and remember me kindly." },
+        { id = "h_q", when = { questActive = TODO_QUEST("Moonstrike the Elder") }, text = "A long and dangerous way to honour the elders, and you walked it. Take this coin of ancestry, and remember me kindly." },
       },
       again = { { id = "h_again", text = "Gently, young one; the dead behind these doors do not sleep." } },
       choices = {

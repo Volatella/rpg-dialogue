@@ -160,7 +160,7 @@ P:NPC {
     },
     s_1 = {
       lines = { { id = "s_1_l", text = "Some say a dwarf who risks his neck for ale is a fool, and maybe they're right, but they drink it all the same." } },
-      choices = { { text = "A man should chase what he loves, danger or not.", next = "BACK", reply = "Aye, an' I love ale, so I'll keep chasin' it, ogres or no ogres, an' raise a mug tae ye while I do.", fx = { affinity = 1, align = { order = 1 } } }, { text = "No barrel of ale is worth getting eaten over.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
+      choices = { { text = "A man should chase what he loves, danger or not.", next = "BACK", reply = "Well, I love ale, so I'll keep chasin' it, ogres or no ogres, an' raise a mug tae ye while I do.", fx = { affinity = 1, align = { order = 1 } } }, { text = "No barrel of ale is worth getting eaten over.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xhcast = {
       big = true,
@@ -237,7 +237,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "I know it works, pal, and that's the important part. The giants shrink when you zap 'em, and I'd like to know if it's magic or engineering, because it changes which licensing board I have to pay off." } },
+      lines = { { id = "xmage_default", text = "It works, pal, and that's the important part. The giants shrink when you zap 'em, and I'd like to know if it's magic or engineering, because it changes which licensing board I have to pay off." } },
       choices = {
         { text = "You shouldn't use what you don't understand.", next = "BACK", reply = "I understand it fine, pal, it shrinks things, and the rest is paperwork I'll get to eventually.", fx = { align = { order = 1 } } },
         { text = "If it works, it works. Use it.", next = "BACK", reply = "Exactly, boss, and the giants don't care how it works either, they're too busy being small.", fx = { affinity = 1, align = { order = -1 } } },
@@ -376,7 +376,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Elune guide you, friend! You've come back to us, and the forest is gladder for it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The forest listens, and so do I, so mind your words around these trees." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you walk these woods. The forest listens, and so do I, so mind your words around these trees." },
     { id = "g_main", text = "Hush, friend. The forest listens, as it has since the days of the Ancients, and so do the Grimtotem." },
     { id = "g_back", when = { metBefore = true }, text = "Elune guide you. You've returned, and I'm glad of it." },
   },
@@ -517,7 +517,7 @@ P:NPC {
     },
     xorig_track = {
       lines = {
-        { id = "xtr_default", text = "You have walked more of these woods than I have, and you will know the hills where the yetis keep their caves. I have seen Grimtotem hunters up there with empty cages, and I would like a tracker's eyes to tell me where they take them. Will you keep watch for me?" },
+        { id = "xtr_default", text = "More of these woods have passed under your feet than mine, and you will know the hills where the yetis keep their caves. I have seen Grimtotem hunters up there with empty cages, and I would like a tracker's eyes to tell me where they take them. Will you keep watch for me?" },
       },
       choices = {
         { text = "I'll tell you anything I find.", next = "BACK", fx = { affinity = 2 } },
@@ -555,7 +555,7 @@ P:NPC {
   },
   topics = {
     grimtotem = { { id = "tp_grimtotem", text = "The Grimtotem trap the beasts of Feralas and pen them for their own ends. I free what I can, and I mark the hills where they camp." } },
-    cenarion_circle = { { id = "tp_cenarion_circle", text = "I keep the Circle's watch over the beasts of this forest, and the forest is wide and we are very few. Every hand helps." } },
+    cenarion_circle = { { id = "tp_cenarion_circle", text = "The Circle's watch over the beasts of this forest falls to me, and the forest is wide and we are very few. Every hand helps." } },
     green_dragons = { { id = "tp_green_dragons", text = "The green dragons guard the Dream's gate here in Feralas, and they have grown angry of late. I would not walk near them until they calm.", fx = { learn = { "emerald_dream" } } } },
     elune = { { id = "tp_elune", text = "Elune watches over the hunted as well as the hunter. I try to remember that whenever the Grimtotem hunters cross my path." } },
     malfurion = { { id = "tp_malfurion", text = "Malfurion taught the first druids to listen to the land, and he still sleeps in the Dream while we keep his lessons. I hope he finds us worthy when he wakes." } },
@@ -701,7 +701,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "The satyrs of Eldre'Thalas were once kaldorei, before they bargained with powers very like the ones I smell on you. I see them every time I look at you." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "You carry the same fel that turned our Highborne into satyrs. I will speak with you because Feathermoon needs hands, not because I wish to." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You have kept yourself from the path the satyrs walked, so far. Speak, and I will listen." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "So far you have kept from the path the satyrs walked. Speak, and I will listen." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" },
           text = "A priest of the Light. You'll find little of it in the old Highborne ruins across this land, because the magic that broke the world still festers there." },
         { id = "h_apaladin", when = { class = "PALADIN" },
@@ -714,7 +714,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman among the Sentinels. The Highborne ruins here are full of spirits that never found rest, and I wonder whether they'd speak to you." },
         { id = "h_dd_cages", tags = { "news" }, when = { questDone = TODO_QUEST("Freedom for All Creatures") }, text = "Kindal says the Grimtotem cages are standing empty and the creatures have gone back to the forest, and that you were the one who opened the doors. Elune smiles on that kind of work, and so do I." },
       },
-      again = { { id = "h_again", text = "The ruins have waited ten thousand years to tell their story; they can wait while you ask." }, { id = "h_again2", text = "I am listening, friend." } },
+      again = { { id = "h_again", text = "The ruins have waited ten thousand years to tell their story; they can wait while you ask." }, { id = "h_again2", text = "Speak, friend." } },
       choices = {
         { text = "Can the land around the ruins be healed?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Which ruins do you watch over, Angelas?", next = "b1_1" },
@@ -769,7 +769,7 @@ P:NPC {
     queen_azshara = { { id = "tp_queen_azshara", text = "Azshara's name still lies carved in the ruins along this coast, and the naga still sing it from the water. I hate the sound of both." } },
     elune = { { id = "tp_elune", text = "Elune keeps the Sentinels' watch with us, every night, and her light is the only friendly thing in some of these ruins." } },
     tyrande = { { id = "tp_tyrande", text = "Tyrande keeps the Sentinels strong while the druids sleep in their Dream. Without her, Kalimdor would have fallen to the orcs long ago." } },
-    _none = { { id = "tp_none", text = "I know little of that, I'm afraid." } },
+    _none = { { id = "tp_none", text = "That is outside my knowledge, I'm afraid." } },
   },
 }
 

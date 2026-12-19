@@ -25,7 +25,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "Back on the loch after {away}, an' a fine sight ye are! The poster by the League's door has a few new faces on it since ye left." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "By the Bronzebeard, ye've grown handy since I first pointed ye at that poster! The tunnel rats'll be wantin' a new hidin' place." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The whole town's been talkin' about the help ye've been givin', friend! Thelsamar doesnae forget a good turn." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I hear ye've got somebody in town fair cross wi' ye. Best patch it up, fer Thelsamar's too small a place tae be carryin' grudges." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "Somebody in town's fair cross wi' ye, I'm told. Best patch it up, fer Thelsamar's too small a place tae be carryin' grudges." },
   },
 
   notice = {
@@ -151,7 +151,7 @@ P:NPC {
     },
     opn_orcs_r_wary = {
       lines = {
-        { id = "opn_orcs_r_wary", text = "Aye, an' Kalimdor's a long way off, an' I'd like it tae stay that way. That's the sort o' answer my captain gives when he doesnae want tae argue." },
+        { id = "opn_orcs_r_wary", text = "True enough, an' Kalimdor's a long way off, an' I'd like it tae stay that way. That's the sort o' answer my captain gives when he doesnae want tae argue." },
       },
       choices = {
         { text = "Let me ask you about something else, Kadrell.", next = "BACK" },
@@ -207,7 +207,7 @@ P:NPC {
     xmage = {
       lines = {
         { id = "xma_default", text = "Need? We've a dam, a dig an' a valley full o' troggs, an' not a single mage tae our name, so aye, ye're welcome. Just keep yer fire away from the Stoutlager's casks, for Hearthstove would never forgive ye." },
-        { id = "xma_gnome", when = { race = "Gnome" }, text = "Aye, an' a gnome mage is twice welcome, for ye'll know what crawled out from under yer city. There's troggs in every hill here, an' they burn just as well as the ones at home." },
+        { id = "xma_gnome", when = { race = "Gnome" }, text = "A gnome mage is twice welcome, for ye'll know what crawled out from under yer city. There's troggs in every hill here, an' they burn just as well as the ones at home." },
       },
       choices = {
         { text = "I'll put my fire where you point it, Mountaineer.", next = "BACK", reply = "Point it, I will, an' gladly. Start at the Stonesplinter camps, an' leave the inn standin'.", fx = { affinity = 1, align = { order = 1 } } },
@@ -218,7 +218,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Aye, since the troggs came boilin' out o' the ground at Uldaman way. The beasts are pushed out o' their dens an' half o' them take it out on my patrols." } },
       choices = {
-        { text = "Then drive the troggs back and the beasts will settle.", next = "BACK", reply = "Aye, an' the patrols will thank ye. Drive them back far enough, an' the bears might stop bitin' my lads.", fx = { align = { honor = 1 } } },
+        { text = "Then drive the troggs back and the beasts will settle.", next = "BACK", reply = "Do that, an' the patrols will thank ye. Drive them back far enough, an' the bears might stop bitin' my lads.", fx = { align = { honor = 1 } } },
         { text = "Maybe the beasts are right to defend their land.", next = "BACK", reply = "Defend it from my patrols? They're welcome tae try, but we're no' the ones diggin' up the valley.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -243,7 +243,7 @@ P:NPC {
     },
     xcl_ulda = {
       big = true,
-      lines = { { id = "xcl_ulda_default", text = "Aye, an' ye came back, which is the part folk forget tae do. The Mountaineers have been fightin' troggs on this road since before the dam was finished, so anythin' that thins them at the source is good news for Thelsamar." } },
+      lines = { { id = "xcl_ulda_default", text = "Better yet, ye came back, which is the part folk forget tae do. The Mountaineers have been fightin' troggs on this road since before the dam was finished, so anythin' that thins them at the source is good news for Thelsamar." } },
       choices = {
         { text = "The Mountaineers should march on the trogg dens while they're weak.", next = "BACK", reply = "While they're weak, aye, an' if I had the dwarves I'd march tomorrow. Tell that tae Ironforge for me.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Leave the troggs their holes, Kadrell. Just guard the road.", next = "BACK", reply = "Guard the road, aye, that's what we do, an' it's what we'll keep doin'. But the troggs keep diggin' up through the road, so it's no' as simple as that.", fx = { align = { honor = -1 } } },
@@ -338,7 +338,7 @@ P:NPC {
         { id = "xos_default", text = "Mostly, says the smuggler, an' the tax men in Thelsamar would laugh tae hear it. I chased ye three nights runnin' past the dam once an' never caught ye, so I'll grant ye were good at it, whatever else ye were." },
       },
       choices = {
-        { text = "The tax men were slow. Somebody had to keep the ale moving.", next = "xorig_smug2", reply = "Aye, an' I'd half a mind tae let ye keep it movin', once. Then things changed.", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
+        { text = "The tax men were slow. Somebody had to keep the ale moving.", next = "xorig_smug2", reply = "Ha! I'd half a mind tae let ye keep it movin', once. Then things changed.", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
         { text = "I'm not proud of it. I'd rather work the right side now.", next = "xorig_smug2", reply = "That's good tae hear, for things have changed since those nights.", fx = { align = { honor = 1 } } },
         { text = "What made you give up the chase?", next = "xorig_smug2" },
       },
@@ -419,7 +419,7 @@ P:NPC {
       },
       choices = {
         { text = "Something's driving them. I'll find out what.", next = "BACK", fx = { affinity = 2, standing = { thelsamar = 1 } } },
-        { text = "A mean bear's a bear that needs putting down.", next = "BACK", reply = "Aye, an' I'll thank ye for it. One o' my lads came back from the north hills wi' his shield bitten through, an' the bear's still out there.", fx = { align = { order = 1 } } },
+        { text = "A mean bear's a bear that needs putting down.", next = "BACK", reply = "Put it down, then, an' I'll thank ye for it. One o' my lads came back from the north hills wi' his shield bitten through, an' the bear's still out there.", fx = { align = { order = 1 } } },
         { text = "Leave them to the hills, Kadrell. They were here first.", next = "BACK", reply = "They were, I'll grant ye, an' I'd leave them be if they'd leave my patrols be. They willnae.", fx = { align = { order = -1 } } },
       },
     },
@@ -474,7 +474,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Good, ye came back. We could always use another pair o' hands that know which end's the shovel." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, an' the dig's moved on a good few feet since. Slowly, mind, but it's movin'." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've grown a good deal more capable since ye last stood by my trench. I'd hand ye the heavy shovel now, an' that's no small honour." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear ye talked someone round in town. Ye'd no' fancy talkin' the Explorers' League into sendin' me more lads, would ye?" },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Word is ye talked someone round in town. Ye'd no' fancy talkin' the Explorers' League into sendin' me more lads, would ye?" },
   },
 
   notice = {
@@ -542,7 +542,7 @@ P:NPC {
     },
     opn_dig_r = {
       lines = {
-        { id = "opn_dig_r_default", text = "Aye, an' the League decides from a warm hall in Ironforge. Never mind me; I'm only tired." },
+        { id = "opn_dig_r_default", text = "Indeed, an' the League decides from a warm hall in Ironforge. Never mind me; I'm only tired." },
       },
       choices = {
         { text = "I have another question for you, Prospector.", next = "BACK" },
@@ -634,7 +634,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "That the earth remembers every wound, an' that I'd answer for mine. Well, the earth's had a fair few wounds from troggs before me, an' I'm only after what's honest ore." } },
+      lines = { { id = "dq_default", text = "The druid told me the earth remembers every wound, an' that I'd answer for mine. Well, the earth's had a fair few wounds from troggs before me, an' I'm only after what's honest ore." } },
       choices = {
         { text = "Honest work is no crime, Prospector.", next = "BACK", reply = "Thank ye, an' I'll tell that tae the next druid who scolds me for scarrin' the hill.", fx = { align = { light = 1 } } },
         { text = "The druid was right. Dig with more care.", next = "BACK", reply = "Maybe she was, an' maybe I should. I'll think on it, which is more than I promised her.", fx = { align = { light = -1 } } },
@@ -703,7 +703,7 @@ P:NPC {
           text = "Word came up the road that ye stopped the Dark Irons blowin' the dam. If that dam went, my dig would be the bottom o' a lake, so I owe ye more than a pint." },
       },
       again = {
-        { id = "h_again", text = "Mind the ropes while ye ask." },
+        { id = "h_again", text = "Ask away, but don't tangle the ropes." },
         { id = "h_again2", text = "Diggin's slow, an' the lads are all nursin' blisters, so talkin's the only quick thing round here." },
       },
       choices = {
@@ -1144,7 +1144,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Out o' my kitchen, unless ye've brought me somethin' tae cook, an' I'd wager ye haven't." },
     { id = "g_kitchen", text = "Out o' my kitchen, unless ye've brought me somethin' tae cook." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, an' ye come back tae my kitchen empty-handed, I'll wager. Well, sit, since ye're here." },
-    { id = "g_word_pleased", when = { word = "pleased" }, text = "I hear ye've been bein' pleasant tae folk in town. Pleasant's all very well, but have ye brought me anythin' tae cook?" },
+    { id = "g_word_pleased", when = { word = "pleased" }, text = "Pleasant tae folk in town, are ye? Pleasant's all very well, but have ye brought me anythin' tae cook?" },
     { id = "g_word_helped", when = { word = "helped" }, text = "Folk say ye've been helpin' about Thelsamar. Good, then ye'll no' mind helpin' me in the kitchen next." },
   },
 
@@ -1878,7 +1878,7 @@ P:NPC {
         { id = "dd_hw_di1", text = "Too many for my likin' an' too few for theirs, thanks tae you. They come up out o' the Searing Gorge an' the Badlands, Thaurissan's rotten get, an' they hate this dam because it's Bronzebeard work that'll outlast anything they build." },
       },
       choices = {
-        { text = "Ironforge should march on Blackrock and end it.", next = "BACK", reply = "Aye, an' many a dwarf has said so over a pint. The King says the mountain's too strong yet, an' I'll no' argue wi' Magni.", fx = { align = { honor = 1 } } },
+        { text = "Ironforge should march on Blackrock and end it.", next = "BACK", reply = "Many a dwarf has said so over a pint. The King says the mountain's too strong yet, an' I'll no' argue wi' Magni.", fx = { align = { honor = 1 } } },
         { text = "Better to catch their spies quietly than fight in the open.", next = "BACK", reply = "Quiet suits me fine, so long as the quiet ends wi' them in irons an' my dam still standin'.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Chief Engineer?", next = "BACK" },
       },
@@ -2032,7 +2032,7 @@ P:NPC {
       choices = {
         { text = "What did you say to her?", next = "ne_said" },
         { text = "She meant no insult. They just see time differently.", next = "BACK",
-          reply = "I know she didnae, an' that's the worst of it! An insult I could answer; kindness from somebody who'll outlive yer whole family tree just sits there in yer chest.",
+          reply = "She didnae, I ken, an' that's the worst of it! An insult I could answer; kindness from somebody who'll outlive yer whole family tree just sits there in yer chest.",
           fx = { align = { light = 1 }, opinion = { night_elves = "respect" } } },
         { text = "That's elven arrogance. Your dam's a marvel.", next = "BACK",
           reply = "A marvel, aye, an' thank ye for sayin' so! Seven Hinderweirs an' no' a drop leaked, an' I'd like tae see a tree do that.",

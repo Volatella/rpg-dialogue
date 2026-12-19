@@ -325,7 +325,7 @@ P:NPC {
     third = "{name} met Protector Deni of the People's Militia, who guards the mill on Sentinel Hill.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again! The mill's turning, the children are fed, and you're back, so it's a good day." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! The mill's turning, the children are fed, and you're back, so it's a good day." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Say what you came to say. I've people behind me to guard, and I'd rather keep my eyes on the road." },
     { id = "g_default", text = "Welcome to Sentinel Hill, {class}. The mill's behind me, and so are the people who depend on it, so mind your manners." },
     { id = "g_back", when = { metBefore = true }, text = "Good to see you again. The mill's still turning, which is something to be thankful for out here." },
@@ -638,7 +638,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to the tower, little one, and the wind carries you gently up. The Earth Mother smiles on such faithful steps." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The wind is kind up here, little one, though I sense less kindness in you than I would wish." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You climb to us again. The wind is kind up here, little one, though I sense less kindness in you than I would wish." },
     { id = "g_default", text = "Ah, a visitor. You climbed a long way, little one, and I am glad of it." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "Mu'sha's new moon rises, little one, and the elders walk again for the Lunar Festival. You climbed far to greet an old star-watcher, and the winds will carry the memory home." },
     { id = "g_back", when = { metBefore = true }, text = "You return to the tower. The wind is kinder up here than down among the fields." },
@@ -835,7 +835,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you. Mind the logs, and stay a moment; a friendly face is rarer than shade out here." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the logs, and mind your distance. I've heard enough about you to keep clear." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Watch the logs, and keep your distance. I've heard enough about you to keep clear." },
     { id = "g_default", text = "Mind the logs, friend, they roll if you look at them crossways. Not much else out here does any rolling, save the dust." },
   },
   start = "hello",

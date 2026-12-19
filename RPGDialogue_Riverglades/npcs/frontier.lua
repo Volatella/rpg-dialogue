@@ -236,7 +236,7 @@ P:NPC {
           text = "You brought Curly back. He's a good worker when he isn't being an idiot, so... thanks, and that's all you're getting." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Holy plate, is it? If you're here to bless the trees, they're getting cut down anyway, so save your breath." },
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "You've the look of a tracker, good. My meat store keeps getting raided, and my lads couldn't track a cart down a road." },
-        { id = "h_roguecl", when = { class = "ROGUE" }, text = "I know your sort. Keep your hands where I can see them when you're near the payroll." },
+        { id = "h_roguecl", when = { class = "ROGUE" }, text = "Your sort I've met before. Keep your hands where I can see them when you're near the payroll." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Robes, out here? Has Sister Rowland sent you to nag me about the lads' cuts again?" },
         { id = "h_magecl", when = { class = "MAGE" }, text = "Those are mage's robes. Don't you start any fires in my camp, or you'll be paying for the timber." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "I don't care what you are, so long as that pet of yours can carry logs. Can it?" },

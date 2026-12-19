@@ -125,7 +125,7 @@ P:NPC {
           text = "You've a quiet step, friend, and the Abbey's cellars are full of quiet things, so I'll be watching where you put it." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "You've come from the graveyard, friend, I can smell it, and the brothers don't like Drusilla La Salle's students in the cellars." },
-        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I know where you've come from, and I know what you're learning there. The Light keeps this tower, and you'll not bring your shadows up these stairs." },
+        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "Don't think I can't tell where you've come from, or what you're learning there. The Light keeps this tower, and you'll not bring your shadows up these stairs." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Back at the abbey, I see. You've never once tried the cellar door, so I suppose you may stay, though I'll keep the key in my pocket." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior in my cellar! Do mind the barrels, friend; each one is accounted for, and you are not." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Hunter, please, your animal stays on the stairs; it has been known for creatures to discover the cheese." },

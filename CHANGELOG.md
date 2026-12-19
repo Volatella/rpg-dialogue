@@ -2,6 +2,11 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.134.0 (2026-12-19): Hearthside Manners
+
+- About 1,680 more NPC lines vary their stock openers: "I know...", "You have...", "You came back..." (the welcome after a quest), "I hear you've been..." rumours ("Word on the dock is...", "The wind says..."), "I keep..." and the "Mind the..." warnings ("Step wide of de drying racks, mon."). Only text inside existing files changed; /reload is enough.
+- About 1,270 more: dwarves no longer all open with "Aye, an'..." ("Och,", "True enough,", "Ye've the right of it,"); the bare "That the..." answers to "What do you hope for?" are now whole sentences ("I dread the day the Witherbark and the Boulderfist..."); and "Of course", "You return." ("Elune brings you back.", "You live. Good."), "Keep your voice down", "Never heard of" and "Good to see you" vary by speaker.
+
 ## 0.133.0 (2026-12-18): Who Goes There
 
 - About 840 NPC lines that opened with the same identity statement ("I'm a smith, and...", "You're a mage, so...", "I'm only sweeping, so talk") now say it each speaker's own way: "Twenty years at this anvil...", "Hunter, are you? Then...", "The edge can take its time, and so can you." A few lines that wrongly assumed the player's class or gender are fixed (Deathguard Baldren, Sentinel Melyria, Bena Winterhoof). Only text inside existing files changed; /reload is enough.

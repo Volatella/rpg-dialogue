@@ -486,7 +486,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here you are once more. The festival moon brings everyone, it seems, and I'll ask you to honor the old ways properly this time." },
     { id = "g_default", text = "Ishnu-alah, traveller. The festival moon has brought you to me." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The lanterns of Moonglade are lit once more, and I have walked back from the long sleep to stand among the living. Linger a while, and remember the old ways with me." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Elune smiles on those who remember." },
+    { id = "g_back", when = { metBefore = true }, text = "Elune brings you back to us. She smiles on those who remember." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Starweave the Elder") }, text = "You seek the blessing of the elders. Come, and receive mine." },
   },
   notice = {
@@ -685,7 +685,7 @@ P:NPC {
       },
       choices = {
         { text = "Keeping the docks safe keeps the town alive.", next = "BACK", reply = "It does. That is why I stand here, year after year.", fx = { align = { order = 1 } } },
-        { text = "The docks don't need guarding. Nobody attacks a pier.", next = "BACK", reply = "You have not seen what comes out of the sea at night.", fx = { align = { order = -1 } } },
+        { text = "The docks don't need guarding. Nobody attacks a pier.", next = "BACK", reply = "Clearly you have not seen what comes out of the sea at night.", fx = { align = { order = -1 } } },
         { text = "Do you miss Feathermoon?", next = "y_miss" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

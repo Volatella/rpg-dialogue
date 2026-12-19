@@ -567,7 +567,7 @@ P:NPC {
       choices = {
         { text = "Is that honest?", next = "w2_know_honest" },
         { text = "Knowledge is knowledge, whatever its source.", next = "BACK", reply = "Now ye sound like a digger. I'll drink tae that, quietly.", fx = { align = { light = -1 } } },
-        { text = "Some knowledge is best left buried.", next = "BACK", reply = "Aye, an' I've buried some myself, deeper than ye'd think.", fx = { align = { light = 1 } } },
+        { text = "Some knowledge is best left buried.", next = "BACK", reply = "I've buried some myself, deeper than ye'd think.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -618,7 +618,7 @@ P:NPC {
       lines = { { id = "d0rd_default", text = "I'm the only Stoutarm who does, an' my family thinks it's a sickness. But a dig wi'out readin' is just a dwarf makin' a hole, an' I'd like tae ken what I'm standin' on before I put a pick through it." } },
       choices = {
         { text = "What are you reading now?", next = "d0_read_now" },
-        { text = "The Kirin Tor's old books are dangerous reading.", next = "BACK", when = { class = "MAGE" }, reply = "Aye, an' that's why I read them wi' the door in sight. Ye'd ken better than me which ones bite." },
+        { text = "The Kirin Tor's old books are dangerous reading.", next = "BACK", when = { class = "MAGE" }, reply = "That's why I read them wi' the door in sight. Ye'd ken better than me which ones bite." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -663,7 +663,7 @@ P:NPC {
       },
     },
     tome2 = {
-      lines = { { id = "t2_default", text = "Aye, an' they've nae notion what it is, which is the one mercy in the whole business. Bring out what's in that box an' ye'll have my share o' the Tome, though I'll warn ye that mine was never the whole o' it." } },
+      lines = { { id = "t2_default", text = "They've nae notion what it is, which is the one mercy in the whole business. Bring out what's in that box an' ye'll have my share o' the Tome, though I'll warn ye that mine was never the whole o' it." } },
       choices = { { text = "I'll find your strongbox. Something else.", next = "BACK" } },
     },
   },
@@ -1246,7 +1246,7 @@ P:NPC {
         { text = "Your brothers were miners, you said?", next = "brothers" },
         { text = "Do you sell to warlocks?", next = "warlocks" },
         { text = "Could you add pockets to my robe?", next = "pockets", when = { class = { "MAGE", "PRIEST", "WARLOCK" } } },
-        { text = "Do you cut robes for gnomes?", next = "BACK", when = { race = "Gnome" }, reply = "Of course, dear, an' I've a whole rail for the wee folk now. The mages from Tinker Town keep me busy wi' their hems." },
+        { text = "Do you cut robes for gnomes?", next = "BACK", when = { race = "Gnome" }, reply = "Certainly, dear, an' I've a whole rail for the wee folk now. The mages from Tinker Town keep me busy wi' their hems." },
         { text = "What's the most common thing casters bring back to mend?", next = "w2_mend" },
         { text = "Ingrys says you love silk a bit too much.", next = "q4_silk" },
         { text = "Do casters really choose robes by colour?", next = "q4_colour" },
@@ -1333,7 +1333,7 @@ P:NPC {
   nodes = {
     q4_bromiir = {
       lines = {
-        { id = "q4_bromiir_l", text = "Aye, an' he'll tell ye he does it louder, which is a lie. Bromiir learned it from Thorgrum Flintbeard an' I learned it from my grandfather, an' we've argued for twenty years about whose knock came first an' who stole it from whom." },
+        { id = "q4_bromiir_l", text = "He does, an' he'll tell ye he does it louder, which is a lie. Bromiir learned it from Thorgrum Flintbeard an' I learned it from my grandfather, an' we've argued for twenty years about whose knock came first an' who stole it from whom." },
       },
       choices = {
         { text = "Who did steal it?", next = "q4_bromiir2" },
@@ -1395,7 +1395,7 @@ P:NPC {
         { id = "h_again_x0", when = { class = { "WARRIOR", "PALADIN" } }, text = "Step up, {class}, an' let me hear the plate ring." },
       },
       choices = {
-        { text = "A smith should stand behind every piece he sells.", next = "BACK", reply = "Aye, an' I'll stand behind mine till my beard's white, an' it's gettin' there.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A smith should stand behind every piece he sells.", next = "BACK", reply = "Ye've the right of it, an' I'll stand behind mine till my beard's white, an' it's gettin' there.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Once it's sold, the dents are the buyer's problem.", next = "BACK", reply = "Raena would clout ye for that, an' I'd hold her shawl while she did it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your armor.", next = "BUSINESS" },
         { text = "I'd have expected you in the Military Ward, not the Commons.", next = "commons" },
@@ -1422,11 +1422,11 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     raena = {
-      lines = { { id = "r_default", text = "Aye, an' it's kept the peace for a good many years. I thought leather was for boots when I married her, an' she's sold more o' it tae hunters an' scouts than I've sold plate, so I've learned tae hold my tongue." } },
+      lines = { { id = "r_default", text = "Och, it's kept the peace for a good many years. I thought leather was for boots when I married her, an' she's sold more o' it tae hunters an' scouts than I've sold plate, so I've learned tae hold my tongue." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     gens = {
-      lines = { { id = "xgens_default", text = "Aye, an' every one o' them fitted armour for this city. My grandfather made mail for the dwarves who held the passes in the Second War, an' his father taught him on the same anvil." } },
+      lines = { { id = "xgens_default", text = "Every last one o' them fitted armour for this city. My grandfather made mail for the dwarves who held the passes in the Second War, an' his father taught him on the same anvil." } },
       choices = {
         { text = "Did the Horde ever reach the gates?", next = "horde" },
         { text = "I'd like to talk about something else.", next = "BACK" },

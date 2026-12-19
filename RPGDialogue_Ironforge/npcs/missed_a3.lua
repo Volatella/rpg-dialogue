@@ -319,7 +319,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again, {class}! I've been practisin' my hammer work all week, and I was hopin' ye'd come by and see it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's ye. My da says I'm to be civil to everyone, so I'm bein' civil, but I'd sooner ye talked to him." },
-    { id = "g_default", text = "Mind the sparks, {class}! I'm Groum, and I'm only the apprentice, so if it's proper work ye need, ye'll want Master Bengus. My da works the wee anvil beside me, and he's an apprentice too, though he started after I did." },
+    { id = "g_default", text = "Stand back from the anvil, {class}! I'm Groum, and I'm only the apprentice, so if it's proper work ye need, ye'll want Master Bengus. My da works the wee anvil beside me, and he's an apprentice too, though he started after I did." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! I've nae burned myself since ye were last here, and that's a personal best." },
   },
   notice = {
@@ -684,7 +684,7 @@ P:NPC {
         { id = "q4_makers2_l", text = "A sound wand sits heavier at the tip than it ought, for that's where the power gathers. A bad one's even all along, like a stick, because that's all it is. Thirty years o' holdin' them an' never once castin' wi' one teaches ye things a mage never notices." },
       },
       choices = {
-        { text = "A good shopkeeper knows his stock.", next = "BACK", reply = "Aye, an' a good wand seller knows nae tae point it at himself." },
+        { text = "A good shopkeeper knows his stock.", next = "BACK", reply = "Right ye are, an' a good wand seller knows nae tae point it at himself." },
         { text = "I'll never hold a wand the same way.", next = "BACK" },
       },
     },
@@ -693,7 +693,7 @@ P:NPC {
         { id = "q4_makers2_en", when = { profession = "Enchanting" }, text = "Then ye'll have felt it yerself, when the binding takes: the tip goes heavy, for that's where the power gathers. A bad one's even all along, like a stick, an' if ye bring me a sound one, I'll weigh it like any other." },
       },
       choices = {
-        { text = "A good shopkeeper knows his stock.", next = "BACK", reply = "Aye, an' a good wand seller knows nae tae point it at himself." },
+        { text = "A good shopkeeper knows his stock.", next = "BACK", reply = "Och, an' a good wand seller knows nae tae point it at himself." },
         { text = "I'll never hold a wand the same way.", next = "BACK" },
       },
     },

@@ -190,7 +190,7 @@ P:NPC {
         { id = "to_default", text = "A great thing of black stone and fire, raised out of the Slag Pit to stand guard for him. Kill Lathoric first if ye can, because I think the beast only wakes properly when its master calls." },
       },
       choices = {
-        { text = "Lathoric dies for this. No mercy.", next = "BACK", reply = "Aye, an' I'll no' weep for him. Just mind the beast when its master falls.", fx = { align = { honor = -1 } } },
+        { text = "Lathoric dies for this. No mercy.", next = "BACK", reply = "I'll no' weep for him. Just mind the beast when its master falls.", fx = { align = { honor = -1 } } },
         { text = "He'll face Ironforge's justice if he yields.", next = "BACK", reply = "Aye, an' that's more than he gave us, an' more than I'd give him. But ye're a better soul than me, an' I'll no' argue.", fx = { align = { honor = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

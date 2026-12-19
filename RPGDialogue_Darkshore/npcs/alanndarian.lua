@@ -135,7 +135,7 @@ P:NPC {
     },
     stew_secret = {
       lines = {
-        { id = "ss_default", text = "Of course, because a cook with no secrets is just someone with a pot. Bring me strider meat and I'll teach you the recipe, roots and all, but not the insults; those you'll have to invent yourself." },
+        { id = "ss_default", text = "Every cook does, because a cook with no secrets is just someone with a pot. Bring me strider meat and I'll teach you the recipe, roots and all, but not the insults; those you'll have to invent yourself." },
       },
       choices = {
         { text = "That's fair.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },

@@ -26,7 +26,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "Finally, someone to tell! I've had eleven ideas since you left {away} ago, and at least two of them worked, so I've been meaning to tell somebody." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "My, you've grown capable since we last spoke, and I mean that with great admiration. If Gnomeregan had a hundred like you, we'd have it back by spring." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone in the city has been saying lovely things about you, and I couldn't be happier to hear it. We guests in Ironforge need all the goodwill we can get!" },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear somebody in the city believed a story of yours that wasn't strictly true. Do be careful, because we gnomes are living on Ironforge's good graces." },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "Gossip travels, and it says somebody in the city believed a story of yours that wasn't strictly true. Do be careful, because we gnomes are living on Ironforge's good graces." },
   },
 
   notice = {
@@ -209,7 +209,7 @@ P:NPC {
       lines = { { id = "xcl_gnome_default", text = "And you came back up, which is more than the radiation lets most of us do! With Thermaplugg gone, the poor sick gnomes down there have nobody left giving them orders, and some of them were my neighbours once, so I'd like to think a few still remember their names." } },
       choices = {
         { text = "Then we go back for them. Nobody should be left behind.", next = "BACK", reply = "Exactly, that's exactly it! I'll start planning at once, though I'll need more engineers, and a great deal more lead shielding than we have.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The ones still down there are lost, High Tinker. Seal it and start over.", next = "BACK", reply = "I know some say so, and some nights I think it too, but I can't seal our own people away and still call myself their High Tinker.", fx = { align = { light = -1 } } },
+        { text = "The ones still down there are lost, High Tinker. Seal it and start over.", next = "BACK", reply = "Many say so, and some nights I think it too, but I can't seal our own people away and still call myself their High Tinker.", fx = { align = { light = -1 } } },
         { text = "Could Gnomeregan ever be taken back now?", next = "xcl_gnome2" },
       },
     },
@@ -635,7 +635,7 @@ P:NPC {
       },
       choices = {
         { text = "It was the right order, High Tinker.", next = "BACK", reply = "You're kind to say it, and perhaps it was. It still doesn't help me sleep.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "It cost too much. You know that.", next = "BACK", reply = "I know it, every single day. I'd rather be reminded than forget, even once, what it cost.", fx = { align = { order = -1 }, affinity = -1 } },
+        { text = "It cost too much. You know that.", next = "BACK", reply = "Believe me, I'm reminded every single day. I'd rather be reminded than forget, even once, what it cost.", fx = { align = { order = -1 }, affinity = -1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -687,7 +687,7 @@ P:NPC {
       { id = "rg_honor", when = { alignment = { axis = "honor", max = -30 } }, text = "You've a crafty way of bending the rules, I've noticed, and I'm not one to judge, considering whom I once trusted. Just keep bending them in the right direction, would you?" },
     },
     confide = {
-      { id = "cf_1", text = "I keep spare parts in my trophy case, behind all the awards, because I'm forever running out of sprockets. Nobody's noticed in years, or if they have, they're too polite to say." },
+      { id = "cf_1", text = "My trophy case hides spare parts, behind all the awards, because I'm forever running out of sprockets. Nobody's noticed in years, or if they have, they're too polite to say." },
       { id = "cf_2", text = "Thermaplugg gave me these lenses, you know, mithril-rimmed, as a gift when we were friends. I've thought about replacing them a hundred times, and I can't, because I'd have to admit he's really gone." },
       { id = "cf_3", text = "The Ironforge Senate turned down my request for the Reserve when the troggs first rose, and that's partly why I approved the flush. I don't blame them, not really, but I do wonder what would have happened." },
     },
@@ -840,7 +840,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "That they came late an' stayed long, for it took Lordaeron's priests a good while to convince a dwarf the Light could do anything a good hammer couldnae. Once convinced, they were stubborn about it, which is the dwarven way, an' they stood with Uther's companies through the worst of the Second War." } },
+      lines = { { id = "xapala_default", text = "Our histories say they came late an' stayed long, for it took Lordaeron's priests a good while to convince a dwarf the Light could do anything a good hammer couldnae. Once convinced, they were stubborn about it, which is the dwarven way, an' they stood with Uther's companies through the worst of the Second War." } },
       choices = {
         { text = "Then I'll be as stubborn in my oaths as they were.", next = "BACK", reply = "Stubborn as they were, eh? In a good cause it's the best thing a dwarf has tae offer the world, an' ye've plenty.", fx = { align = { order = 1 } } },
         { text = "Stubbornness lost Lordaeron. A paladin should know when to bend.", next = "BACK", reply = "Did it, now? In my reading, bendin' has lost more kingdoms than stubbornness ever has.", fx = { align = { order = -1 } } },
@@ -1037,7 +1037,7 @@ P:NPC {
     },
     wildhammer = {
       lines = {
-        { id = "wh_default", text = "That they kept the old ways when we went down into the stone, and spoke with the storm while we spoke with the forge. Now here's a Bronzebeard voice asking about it, which I'll be writing down, by yer leave." },
+        { id = "wh_default", text = "Mostly they say the Wildhammer kept the old ways when we went down into the stone, and spoke with the storm while we spoke with the forge. Now here's a Bronzebeard voice asking about it, which I'll be writing down, by yer leave." },
         { id = "wh_kin", when = { origin = "dwarf_wildhammer_kin" },
           text = "Ah, and some Wildhammer blood in ye besides, I'd wager, from the burr. Then ye've heard the War of the Three Hammers told from the other side, and I'd dearly like to hear it." },
       },
@@ -1779,7 +1779,7 @@ P:NPC {
       },
       choices = {
         { text = "Those circles belong to the Horde's old casters, not to me.", next = "BACK", reply = "I'll take ye at yer word. I'll still be checkin' the bones for any new arrangements after ye leave, mind.", fx = { align = { light = 1 } } },
-        { text = "Old circles still have power. Someone ought to use it.", next = "BACK", reply = "Aye, an' that's exactly why I'm worried, for old circles in the wrong hands make new trouble in the right places.", fx = { align = { light = -1 } } },
+        { text = "Old circles still have power. Someone ought to use it.", next = "BACK", reply = "That's exactly why I'm worried, for old circles in the wrong hands make new trouble in the right places.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1943,7 +1943,7 @@ P:NPC {
     },
     mage = {
       lines = {
-        { id = "mg_default", text = "Aye, an' they read them wrong, wi' all the confidence in the world. I've had a Dalaran man tell me a rune meant 'beware' when it meant 'storeroom', so I do my own readin' now." },
+        { id = "mg_default", text = "Oh, they read them, an' they read them wrong, wi' all the confidence in the world. I've had a Dalaran man tell me a rune meant 'beware' when it meant 'storeroom', so I do my own readin' now." },
       },
       choices = {
         { text = "Then let's compare readings sometime.", next = "BACK", fx = { affinity = 1, trait = { curious = 1 } } },
@@ -2191,7 +2191,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Three this season, an' I've written their names into my next speech, for the Senate should hear them read out at least once. I could use a healer more than I could use another letter, an' I've said so in writin', for all the good it's done." } },
       choices = {
         { text = "Then I'll stay a while and tend to the wounded.", next = "BACK", reply = "Bless ye, an' the diggers will be glad o' it, for they've been patchin' each other wi' linen an' prayers for months.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Speeches won't save diggers. Send soldiers, not names.", next = "BACK", reply = "Aye, an' I've asked for both, but the Senate sends names back faster than soldiers, so I'll read the names an' hope.", fx = { align = { light = -1 } } },
+        { text = "Speeches won't save diggers. Send soldiers, not names.", next = "BACK", reply = "I've asked for both, believe me, but the Senate sends names back faster than soldiers, so I'll read the names an' hope.", fx = { align = { light = -1 } } },
         { text = "Back to the troggs, Senator.", next = "BACK" },
       },
     },
@@ -2350,7 +2350,7 @@ P:NPC {
     },
     gnome = {
       lines = {
-        { id = "gn_default", text = "Aye, an' I'm sorry for it; I'd no' wish those brutes on anyone. They came up through yer city first an' through my quarry second, so ye an' I have the same enemy, an' that's a start." },
+        { id = "gn_default", text = "I'm sorry for it, truly; I'd no' wish those brutes on anyone. They came up through yer city first an' through my quarry second, so ye an' I have the same enemy, an' that's a start." },
       },
       choices = {
         { text = "The Senate should have helped us sooner.", next = "BACK", reply = "It should have. We were slow, an' I'll carry that shame intae every debate until we make it right.", fx = { align = { order = -1 }, affinity = -1 } },

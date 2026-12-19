@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_default", text = "Antiques, old an' odd, {g:lad|lass}. Look all ye like, but mind yer beard near the humming shelf." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "Well, a dwarf in Dalaran! Come in, come in, and mind the shelves." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, an' I've three new old things in since, if ye follow me. Have a look, an' I'll give ye an honest price." },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear somebody in the city got taken in by a smooth tongue. I sell honest antiques at honest prices, friend, an' I'd like it tae stay that way in here." },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "Gossip at the counter says somebody in the city got taken in by a smooth tongue. I sell honest antiques at honest prices, friend, an' I'd like it tae stay that way in here." },
   },
 
   notice = {
@@ -336,7 +336,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again. Zara's been watching the door all week, and I suspect she was waiting for you." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there you are. Zara's been watching the door all week, and I suspect she was waiting for you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Keep off the fresh paving, say what you need, and then be on your way." },
     { id = "g_default", text = "Good day. Mind the fresh paving." },
     { id = "g_away", when = { away = 14 }, text = "It's been {away} since you walked this way, and the street's had two new stretches of paving in that time. Mind them, please, for they're still fresh." },

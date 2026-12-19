@@ -80,7 +80,7 @@ P:NPC {
         { id = "to_default", text = "From the cliffs, an' from the Cauldron when Scrange can spare the lads. Down there our kin dig it for the Firelord under the whip, an' I'll no' lie, it galls me that the best seams are on their side." },
       },
       choices = {
-        { text = "Then take the seams from them.", next = "BACK", reply = "Aye, an' I'd swing the first pick if I thought we'd keep them. But the Firelord's people would be up the cliff by nightfall, so we bide.", fx = { align = { order = -1 } } },
+        { text = "Then take the seams from them.", next = "BACK", reply = "Och, I'd swing the first pick if I thought we'd keep them. But the Firelord's people would be up the cliff by nightfall, so we bide.", fx = { align = { order = -1 } } },
         { text = "Better to dig honest ore than start a war for it.", next = "BACK", reply = "The Brotherhood's way, an' it's kept us breathin'. I'll no' pretend I don't dream o' those seams, though.", fx = { align = { order = 1 } } },
         { text = "Who's Scrange?", next = "thorium_scrange" },
       },
@@ -221,7 +221,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye're back, an' I've counted ye in gladly this time. Ye're one o' the few at the Point I dinnae mind countin'." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the carts. I've counted ye in, an' I'll count ye out again, an' I'll be glad when I've done the second." },
-    { id = "g_default", text = "Mind the carts. If ye're no' pushin' one, ye're in the way of one, an' that's the whole of the law at this end o' the Point." },
+    { id = "g_default", text = "Out o' the way o' the carts. If ye're no' pushin' one, ye're in the way of one, an' that's the whole of the law at this end o' the Point." },
     { id = "g_back", when = { metBefore = true }, text = "In ye come, then. I've counted ye, so ye'd best be here for a reason." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' I'd noticed, for I notice everyone who comes an' goes. Habit, ye understand, an' no' a pleasant one." },
   },
@@ -347,7 +347,7 @@ P:NPC {
       },
       choices = {
         { text = "Then you wait, and save the ones you can.", next = "BACK", reply = "Slow, aye, but it's the only plan that doesnae end in more chains. Every one we save counts.", fx = { align = { order = 1 } } },
-        { text = "Waiting is how slaves stay slaves. Someone has to strike.", next = "BACK", reply = "Aye, an' I've thought it in my cups. But I'll no' throw away the Point on a bad night's courage.", fx = { align = { order = -1 } } },
+        { text = "Waiting is how slaves stay slaves. Someone has to strike.", next = "BACK", reply = "I've thought it myself, in my cups. But I'll no' throw away the Point on a bad night's courage.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

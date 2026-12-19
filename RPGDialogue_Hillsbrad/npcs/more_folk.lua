@@ -327,11 +327,11 @@ P:NPC {
     shop2 = {
       lines = {
         { id = "sp2_default", text = "To look in the window, no more. The deathguards raid those farms on the High Executor's orders, and I've asked them, quietly, to leave the tailor's shop standing. So far they have." },
-        { id = "sp2_done", when = { questDone = TODO_QUEST("Battle of Hillsbrad") }, text = "I am told you were among those sent down to the Fields. I shan't ask what you did there, but if the shop with the green shutters still has its roof, I should like to be told." },
+        { id = "sp2_done", when = { questDone = TODO_QUEST("Battle of Hillsbrad") }, text = "Word is you were among those sent down to the Fields. I shan't ask what you did there, but if the shop with the green shutters still has its roof, I should like to be told." },
       },
       choices = {
         { text = "If I pass it, I'll leave it be.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "It's theirs now. Let it go.", next = "BACK", reply = "I know whose it is. I only want the roof to stay on it." },
+        { text = "It's theirs now. Let it go.", next = "BACK", reply = "Oh, I'm aware whose it is. I only want the roof to stay on it." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -511,7 +511,7 @@ P:NPC {
     cook = {
       lines = { { id = "ck_default", text = "In a hot pan with nothing else until they've given up their water, and only then the fat and the salt. Everyone puts the butter in first and stews them grey. I can't taste it now, but I can still hear when a pan's too crowded." } },
       choices = {
-        { text = "That's exactly right.", next = "BACK", reply = "Of course it is. I was a carter, friend, and carters eat at every kitchen door in the county.", fx = { affinity = 1 } },
+        { text = "That's exactly right.", next = "BACK", reply = "I know it is. I was a carter, friend, and carters eat at every kitchen door in the county.", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -542,7 +542,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Good evening. Sit by the lamp if you've come to learn, and otherwise stand still and don't fidget." },
     { id = "g_default", text = "Good evening. If you've come to learn, sit there, where the lamp is. If you've come to be mended, stand still." },
     { id = "g_tailor", when = { profession = "Tailoring" }, text = "You sew. I can see it in how you looked at my bench before you looked at me. Sit, and show me a seam." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The stitches held, I trust, or you'd have said so before your greeting." },
+    { id = "g_back", when = { metBefore = true }, text = "Back on your feet, then. The stitches held, I trust, or you'd have said so before your greeting." },
   },
 
   notice = {
@@ -719,7 +719,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "It's stew. You've complained before, so eat it or don't, but don't tell me about it afterwards." },
     { id = "g_default", text = "It's stew. It was stew yesterday and it'll be stew tomorrow. Do you want a bowl or not?" },
     { id = "g_living", when = { race = { "Orc", "Troll", "Tauren" } }, text = "You've a stomach, so you're my business. Sit down, and tell me afterwards what's wrong with it, because something always is." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back, so it didn't kill you. I'll take that as a review." },
+    { id = "g_back", when = { metBefore = true }, text = "Still walking, so it didn't kill you. I'll take that as a review." },
   },
 
   notice = {
@@ -961,7 +961,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Yes? Ask, I'm only sorting." },
         { id = "h_again2", text = "These want turning, but they'll wait." },
-        { id = "h_again3", text = "Mind the rack while you talk." },
+        { id = "h_again3", text = "Keep off the rack while you talk." },
       },
       choices = {
         { text = "An herbalist should leave the roots so the plant comes back.", next = "BACK", reply = "Exactly. Rip out a whole patch of kingsblood and you'll never see it there again, and nor will anyone else.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1760,7 +1760,7 @@ P:NPC {
   nodes = {
     d2_raleigh = {
       lines = {
-        { id = "d2_raleigh_1", text = "That the Light forgives every sin, even mine, and that he'll keep asking it to until it agrees. He means it kindly, which is the trouble, because a man who hates you can be ignored and a man who prays for you has to be thanked." },
+        { id = "d2_raleigh_1", text = "He tells me the Light forgives every sin, even mine, and that he'll keep asking it to until it agrees. He means it kindly, which is the trouble, because a man who hates you can be ignored and a man who prays for you has to be thanked." },
       },
       choices = {
         { text = "Do you thank him?", next = "d2_raleigh2" },
@@ -2081,11 +2081,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have returned, and you crossed the hall without a sound. The house is pleased with you, and so, in my measured way, am I." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Returned, and you crossed the hall without a sound. The house is pleased with you, and so, in my measured way, am I." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You may speak, though briefly, for the house remembers your last visit and so do I." },
     { id = "g_1", text = "You may speak, though I would ask you to do it quietly, for this house hears everything twice." },
     { id = "g_2", when = { class = "ROGUE" }, text = "You crossed the hall on the third board from the wall, which is the one that does not creak. Either you were taught well or you were fortunate." },
-    { id = "g_3", when = { metBefore = true }, text = "You have returned, and you closed the door behind you without a sound this time. I noticed, and I thank you." },
+    { id = "g_3", when = { metBefore = true }, text = "Again you come back, and this time you closed the door behind you without a sound this time. I noticed, and I thank you." },
   },
 
   notice = {
@@ -2161,7 +2161,7 @@ P:NPC {
         { id = "hello_2", when = { metBefore = true }, text = "Myrokos Silentform, as before. Ask what you wish. I will answer what I can, and briefly." },
       },
       again = {
-        { id = "hello_a1", text = "You have another question. Ask it; I will not waste words on the answer." },
+        { id = "hello_a1", text = "Another question, then. Ask it; I will not waste words on the answer." },
         { id = "hello_a2", text = "Speak. I am attending." },
         { id = "hello_a3", text = "Yes?" },
       },
@@ -2336,7 +2336,7 @@ P:NPC {
         { id = "hello_a3", text = "Aye?" },
       },
       choices = {
-        { text = "A poisoner should label every jar plain, so nobody gets the wrong one.", next = "BACK", reply = "Aye, an' I label in my best hand. A mix-up in this cellar could be the last mix-up anyone makes.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A poisoner should label every jar plain, so nobody gets the wrong one.", next = "BACK", reply = "I label every one in my best hand. A mix-up in this cellar could be the last mix-up anyone makes.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Leave the labels off. Let the careless learn the hard way.", next = "BACK", reply = "Ha! They'd learn it once, {g:lad|lass}, an' then nae more. I'd rather keep my customers breathin'.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your wares.", next = "BUSINESS" },
         { text = "You're cheerful, for a poisoner.", next = "jolly" },
@@ -2590,7 +2590,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Throm-ka, {class}. You come back to this hill, and I am glad of it. Stand with me and watch the drills." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Stand out of the line, and keep silent, for the sentries do not need your distraction." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you come. Stand out of the line, and keep silent, for the sentries do not need your distraction." },
     { id = "g_1", text = "Stand there, out of the line, and watch if you wish. They learn better when a stranger's eyes are on them." },
     { id = "g_2", when = { race = "Orc" }, text = "Throm-ka, {class}. It is long since I have heard our tongue on this hill, so speak a little before you go." },
     { id = "g_3", when = { class = { "WARRIOR", "ROGUE" } }, text = "You carry yourself like one who has been drilled. Your left shoulder leads, though. Someone let that pass who should not have." },
@@ -3455,9 +3455,9 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Come and look at the turnips, then, because this lot came up nearly the right colour." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good, it's you! Come and look at the turnips, then, because this lot came up nearly the right colour." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in my field. Mind the furrow, and keep your boots off my rows, because they're hard enough to keep straight." },
-    { id = "g_1", text = "Mind the furrow, if you would, since I've only just turned it and it's the straightest thing I've managed this year." },
+    { id = "g_1", text = "Step over the furrow, if you would, since I've only just turned it and it's the straightest thing I've managed this year." },
     { id = "g_2", when = { profession = "Herbalism" }, text = "You know plants. Come and look at this, then, and tell me if you've ever seen a turnip go that colour." },
     { id = "g_3", when = { metBefore = true }, text = "Nothing's come up since you were here, in case you were hoping." },
   },
@@ -3598,7 +3598,7 @@ P:NPC {
       },
     },
     fields = {
-      lines = { { id = "fields_1", text = "I know it. I can see their barns from the ridge, and the corn standing gold. The deathguards raid them and call it war. I've been asked along, since I know the lanes. I've said no, so far. It doesn't sit right, burning a man's crop." } },
+      lines = { { id = "fields_1", text = "Don't I know it. I can see their barns from the ridge, and the corn standing gold. The deathguards raid them and call it war. I've been asked along, since I know the lanes. I've said no, so far. It doesn't sit right, burning a man's crop." } },
       choices = {
         { text = "A farmer knows what a harvest costs.", next = "BACK", reply = "He does. I'd fight their soldiers. I'll not fight their wheat." },
         { text = "Tell me about something else.", next = "BACK" },
@@ -3634,7 +3634,7 @@ P:NPC {
     { id = "g_1", text = "Come in, and shut the door, because the draught puts the candles out and I've few enough left." },
     { id = "g_2", when = { questActive = TODO_QUEST("Strahnbrad Mystery") }, text = "You've been to Strahnbrad? Tell me what you saw, and leave nothing out, however small it seemed." },
     { id = "g_3", when = { questDone = TODO_QUEST("Strahnbrad Mystery") }, text = "It's you. I've slept easier since, or I've sat easier, which is what we have in place of it." },
-    { id = "g_4", when = { metBefore = true }, text = "You came back. Most don't come into the church twice." },
+    { id = "g_4", when = { metBefore = true }, text = "A second visit. Most don't come into the church twice." },
   },
 
   notice = {

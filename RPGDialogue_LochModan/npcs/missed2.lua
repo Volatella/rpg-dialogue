@@ -536,7 +536,7 @@ P:NPC {
     },
     x6_kills2 = {
       lines = {
-        { id = "x6_kills2_l0", text = "Aye, an' that's my fear, for a trogg's a creature that breeds deep an' comes up when it's ready. Somebody needs tae go down where they're comin' from, an' that's no' a job for one dwarf on a wall." },
+        { id = "x6_kills2_l0", text = "That's my fear exactly, for a trogg's a creature that breeds deep an' comes up when it's ready. Somebody needs tae go down where they're comin' from, an' that's no' a job for one dwarf on a wall." },
       },
       choices = {
         { text = "Then maybe it's a job for me.", next = "BACK", reply = "Maybe it is. Ask Kadrell for the ridge work, an' come back an' tell me how it went.", fx = { trait = { brave = 1 } } },
@@ -576,7 +576,7 @@ P:NPC {
         { id = "h_again2", text = "Aye? Speak, but I'm keepin' my eyes on that ridge while ye do." },
       },
       choices = {
-        { text = "The troggs on that ridge should be hunted by proper orders.", next = "BACK", reply = "Aye, an' if the orders came faster, there'd be fewer o' them watchin' us right now.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "The troggs on that ridge should be hunted by proper orders.", next = "BACK", reply = "Ye've said it, an' if the orders came faster, there'd be fewer o' them watchin' us right now.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "I'll hunt troggs when I please, not when a captain says.", next = "BACK", reply = "Then ye'll hunt them alone, an' troggs like nothin' better than a hunter on their own.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Why won't anyone listen to you?", next = "yfaz_listen" },
         { text = "Could a dwarf like me help you watch?", next = "yfaz_dwarf", when = { race = "Dwarf" } },
@@ -1616,7 +1616,7 @@ P:NPC {
     },
     cellar = {
       lines = { { id = "c_default", text = "One did, last winter, an' my eldest found it sittin' on the tattie sacks eatin' a candle. She chased it out wi' a ladle before I'd my boots on, which made me proud an' aged me ten years." } },
-      choices = { { text = "She sounds like a Mountaineer already.", next = "BACK", fx = { affinity = 1 }, reply = "Aye, an' that's what frightens me, friend. Go on, what else?" } },
+      choices = { { text = "She sounds like a Mountaineer already.", next = "BACK", fx = { affinity = 1 }, reply = "That's just what frightens me, friend. Go on, what else?" } },
     },
     why = {
       lines = { { id = "w_default", text = "I was a mason, an' a contented one, till the troggs came up an' the Reserve went north the same year. Somebody had tae stand here, an' I found I couldnae lay stone while other dwarves' sons did it for me." } },
@@ -1935,7 +1935,7 @@ P:NPC {
         { id = "h_again2", text = "Aye, go on! An' if ye've seen anythin' carved, tell me first, before Torren hears." },
       },
       choices = {
-        { text = "A guard's duty comes before his dreams, however grand.", next = "BACK", reply = "Aye, an' my father would say the same, though I'd still rather be holdin' a brush at the dig.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "A guard's duty comes before his dreams, however grand.", next = "BACK", reply = "My father would say the same, though I'd still rather be holdin' a brush at the dig.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Throw down that spear and join the League. Life's short.", next = "BACK", reply = "It's no' so simple as that, friend, though I'll admit I think on it every night.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "What dig would you most like to see?", next = "yuth_dig" },
         { text = "Do the night elves remember the titans?", next = "yuth_elf", when = { race = "NightElf" } },
@@ -2424,7 +2424,7 @@ P:NPC {
         { id = "h_again2", text = "Aye, quickly, an' keep pace or I'll leave ye talkin' tae the air." },
       },
       choices = {
-        { text = "A road is only safe if someone answers for it.", next = "BACK", reply = "Aye, an' on this stretch that's me, from the white stone all the way tae Algaz.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "A road is only safe if someone answers for it.", next = "BACK", reply = "Right ye are, an' on this stretch that's me, from the white stone all the way tae Algaz.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Roads belong to whoever's strong enough to walk them.", next = "BACK", reply = "Then ye've never walked this one wi' eight legs scuttlin' after ye in the dark.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Those hobnailed prints. Where did they lead?", next = "yfli_prints" },
         { text = "Teach me to read the ground like you.", next = "yfli_teach", when = { class = { "HUNTER", "ROGUE", "DRUID" } } },
@@ -2594,7 +2594,7 @@ P:NPC {
         { id = "h_again2", text = "Aye, ask away, an' if ye're lost, I'll have ye found by the next milestone." },
       },
       choices = {
-        { text = "Travellers should keep to the marked roads, for their own safety.", next = "BACK", reply = "Aye, an' if they did, I'd have half the rescuin' tae do that I have now.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "Travellers should keep to the marked roads, for their own safety.", next = "BACK", reply = "If they did, I'd have half the rescuin' tae do that I have now.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "The best paths are the ones nobody's marked yet.", next = "BACK", reply = "Maybe, but they're also the ones where I find folk sittin' wi' a broken ankle.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Do you ever get tired of the same road?", next = "ydro_tired" },
         { text = "Where's the best place for a hunter to camp?", next = "ydro_hunt", when = { class = "HUNTER" } },

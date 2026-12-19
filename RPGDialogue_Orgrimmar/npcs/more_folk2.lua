@@ -961,7 +961,7 @@ P:NPC {
     },
     thund2 = {
       lines = {
-        { id = "thund2_default", text = "Keep your voice down, will ya? Fine, listen. The kid swept this floor two whole years for nothin' to learn the trade, and I never seen a goblin do that, 'cause a goblin woulda stolen the plans by week three. So maybe a case gets scratched now and then, and accidents happen in a workshop." },
+        { id = "thund2_default", text = "Pipe down, will ya? Fine, listen. The kid swept this floor two whole years for nothin' to learn the trade, and I never seen a goblin do that, 'cause a goblin woulda stolen the plans by week three. So maybe a case gets scratched now and then, and accidents happen in a workshop." },
       },
       choices = {
         { text = "You scratch them yourself.", next = "thund3" },
@@ -1323,7 +1323,7 @@ P:NPC {
     },
     supper = {
       lines = {
-        { id = "supper_default", text = "I know it can, mon, because I have seen it. When de Darkspear first came to dis city, de orcs and de trolls ate apart, each at deir own fire, though we had fought side by side. It was not hate, it was only dat nobody would go first." },
+        { id = "supper_default", text = "It can, mon, because I have seen it. When de Darkspear first came to dis city, de orcs and de trolls ate apart, each at deir own fire, though we had fought side by side. It was not hate, it was only dat nobody would go first." },
       },
       choices = {
         { text = "Who went first?", next = "supper2" },
@@ -1395,7 +1395,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Mail is on this wall, friend. For you, the prices are a little lower." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mail is on this wall. Prices are marked. They are not negotiable." },
     { id = "g_default", text = "Mail is on this wall. The price is marked on each piece, and it is the price." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned. If something I sold you has failed, show me the rings, and I will tell you whose fault it was." },
+    { id = "g_back", when = { metBefore = true }, text = "Back at my stall. If something I sold you has failed, show me the rings, and I will tell you whose fault it was." },
     { id = "g_mail", when = { class = { "HUNTER", "SHAMAN" } }, text = "You wear mail, or soon will. Good. Then you will want to see the shoulders first, because that is where a poor weave shows." },
   },
   notice = {
@@ -1846,7 +1846,7 @@ P:NPC {
     cannot3 = {
       big = true,
       lines = {
-        { id = "cannot3_default", text = "That they don't see what they hold. A mage picks up a wand, fires it, and puts it back, and never once looks at the grain or the join. I know every wand here as well as I know my own hands. I've wondered which of us truly has the better of it." },
+        { id = "cannot3_default", text = "Mostly, I learned they don't see what they hold. A mage picks up a wand, fires it, and puts it back, and never once looks at the grain or the join. I know every wand here as well as I know my own hands. I've wondered which of us truly has the better of it." },
       },
       choices = {
         { text = "You do. To know a thing is worth more than to use it.", next = "BACK", reply = "I've come to think so. It's kind of you to say it without my asking. I'd still give a great deal for one spark.", fx = { align = { order = 1 } } },
@@ -2763,7 +2763,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Throm-ka, friend. A tabard for you would be an honor to make." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Throm-ka. If you've come for a tabard, I hope you've thought hard about what it means." },
     { id = "g_default", text = "Throm-ka. If you've come for a tabard, I hope you've thought about your colors, because you'll be wearing them for a long time." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Have you settled on the emblem, or are you still torn between the wolf and the axe, like everyone?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back again? Have you settled on the emblem, or are you still torn between the wolf and the axe, like everyone?" },
     { id = "g_guild", when = { guild = true }, text = "You belong to a guild already, by the way you look over my racks. Then you know what a banner is for, and I hope that yours is kept clean." },
   },
   notice = {

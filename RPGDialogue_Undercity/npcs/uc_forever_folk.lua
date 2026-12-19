@@ -183,7 +183,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Come and watch me seal these, if you like; you're better company than the carters, and they're not bad company." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my bench? Stand clear of the staves and speak while I work, because I've casks to seal and no time to stop." },
     { id = "g_default", text = "Stand clear of the staves, if you please, they're green and they spring when you least want them to." },
-    { id = "g_back", when = { metBefore = true }, text = "Mind the hoops. I've three casks to seal before the carts go up to Brill, so talk while I work." },
+    { id = "g_back", when = { metBefore = true }, text = "Step over the hoops. I've three casks to seal before the carts go up to Brill, so talk while I work." },
   },
 
   notice = {
@@ -351,7 +351,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Keep up, then. What else?" },
         { id = "h_again2", text = "We're coming round to the War Quarter again. Ask your question." },
-        { id = "h_again3", text = "Mind the abomination, he's slow to turn. What else did you want to know?" },
+        { id = "h_again3", text = "Give the abomination room, he's slow to turn. What else did you want to know?" },
       },
       choices = {
         { text = "Why keep walking it?", next = "why" },
@@ -592,7 +592,7 @@ P:NPC {
       },
     },
     caster = {
-      lines = { { id = "cs_default", text = "Of course you do, and I'd wager there's a pinch of something in your boot as well. Buy a pattern, sew a bag, and let your robes be robes again, for pity's sake." } },
+      lines = { { id = "cs_default", text = "I can see you do, and I'd wager there's a pinch of something in your boot as well. Buy a pattern, sew a bag, and let your robes be robes again, for pity's sake." } },
       choices = {
         { text = "Fine. Show me the pattern.", next = "BUSINESS" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -779,7 +779,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak, then, and make it brief. My patience is no better than my memory, and both are poor." },
     { id = "g_default", text = "If Faith sent you over to ask me my old name, the answer is the same as it was yesterday." },
     { id = "g_back", when = { metBefore = true }, text = "Back to interrupt me? Speak, then, and make it worth the interruption." },
-    { id = "g_lock", when = { class = "WARLOCK" }, text = "You have the smell of the circle on you. Stand here a moment, then, since you may actually have something to say." },
+    { id = "g_lock", when = { class = "WARLOCK" }, text = "There's the smell of the circle on you. Stand here a moment, then, since you may actually have something to say." },
   },
 
   notice = {
@@ -799,7 +799,7 @@ P:NPC {
       },
       choices = {
         { text = "You could teach him patience.", next = "w3_teach" },
-        { text = "He keeps a list of those who wrong him.", next = "BACK", reply = "I know; I'm on it. I'm told I'm near the top, which I take as evidence of good judgement on his part." },
+        { text = "He keeps a list of those who wrong him.", next = "BACK", reply = "I'm on it, of course. I'm told I'm near the top, which I take as evidence of good judgement on his part." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1449,7 +1449,7 @@ P:NPC {
       lines = { { id = "a_default", text = "Our glorious commander allied with the Banshee Queen, Sylvanas Windrunner, to purge the undead filth from our homeland. I haven't heard from him since, and so I await his return, dutifully, as a soldier should." } },
       choices = {
         { text = "Trusting the Banshee Queen was a mistake.", next = "BACK", reply = "Mind your tongue! The Grand Marshal knew exactly what he was doing, and he'd have had her head the moment the war was won.", fx = { align = { order = -1 } } },
-        { text = "Then your loyalty does you credit, Captain.", next = "BACK", reply = "Of course it does, and I'll thank you to remember it when you report back to your own commander.", fx = { align = { order = 1 } } },
+        { text = "Then your loyalty does you credit, Captain.", next = "BACK", reply = "It does, and I'll thank you to remember it when you report back to your own commander.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

@@ -167,7 +167,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Who's there? Oh, it's you. Well, say what you want; I've little strength left for talking, and less patience." },
     { id = "g_hi", text = "Who's there? If you're a quilboar, you're a quiet one, and if you're not, you'd better be quick." },
     { id = "g_drink", when = { questActive = TODO_QUEST("Dogran's Captivity") }, text = "Logmar sent you? Then give it here, whatever it is, and I'll drink it, even if it's quilboar swill." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back to this stinking hut. Either you're braver than me or you've less sense, and I'm glad of it both ways." },
+    { id = "g_back", when = { metBefore = true }, text = "Back in this stinking hut again. Either you're braver than me or you've less sense, and I'm glad of it both ways." },
     { id = "g_done", when = { questDone = TODO_QUEST("Dogran's Captivity") }, text = "I can stand, thanks to you. It isn't much of a stand, but it's on my own feet." },
     { id = "g_troll", when = { race = "Troll" }, text = "A troll. Logmar sent to your people at Malaka'jin for a draught, the last I heard. If it ever reaches me, I'll owe a troll more than thanks." },
   },
@@ -209,7 +209,7 @@ P:NPC {
       },
     },
     zankaja = {
-      lines = { { id = "za_default", text = "I know she is, up on the bluff in Orgrimmar watching the wind riders come in. She's young and beautiful and she deserves better than what's left of me, and I've been lying here working out how to tell her that." } },
+      lines = { { id = "za_default", text = "She is, up on the bluff in Orgrimmar watching the wind riders come in. She's young and beautiful and she deserves better than what's left of me, and I've been lying here working out how to tell her that." } },
       choices = {
         { text = "She gave you a pendant, didn't she?", next = "pendant" },
         { text = "I have another question for you.", next = "BACK" },
@@ -394,7 +394,7 @@ P:NPC {
       lines = { { id = "bl_default", text = "I would. Their own plans call for nitroglycerin, wood pulp and sodium nitrate, and their soldiers carry all of it. The flying machine is the heart of that place and an insult to the memory of my tribe, and I want it burning." } },
       choices = {
         { text = "Answer fire with fire. They started this.", next = "BACK", reply = "They did, with dynamite on sacred ground, and the earth has not forgotten. Bring fire to their machine, and let the smoke carry my tribe's memory to the sky.", fx = { align = { honor = -1 } } },
-        { text = "Burn the machine, but spare the diggers if we can.", next = "BACK", reply = "You have a gentle spirit, and the Earth Mother loves those who spare where they can. Burn the machine, then, and let the diggers run home and tell their masters what they saw.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Burn the machine, but spare the diggers if we can.", next = "BACK", reply = "A gentle spirit speaks in you, and the Earth Mother loves those who spare where they can. Burn the machine, then, and let the diggers run home and tell their masters what they saw.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -407,7 +407,7 @@ P:NPC {
       },
     },
     khaz2 = {
-      lines = { { id = "kz2_default", text = "That they are old, older than tauren, he thinks, and that they might be the bones of the titans' servants. My grandmothers would laugh at that, if they could. He has no idea whose dead he is digging, and he would not care if he did." } },
+      lines = { { id = "kz2_default", text = "He writes that they are old, older than tauren, and that they might be the bones of the titans' servants. My grandmothers would laugh at that, if they could. He has no idea whose dead he is digging, and he would not care if he did." } },
       choices = {
         { text = "Would it change anything, if he knew?", next = "khaz3" },
         { text = "I had something else on my mind, Gann.", next = "BACK" },

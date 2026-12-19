@@ -13,7 +13,7 @@ P:NPC {
   notices = { "race", "quest" },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come down into the drowned temple once more to honour me, and my heart is glad. Elune keeps you, friend." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I will honour you as the festival asks, traveller, but I remember the last time you came." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, you come again. I will honour you as the festival asks, traveller, but I remember the last time you came." },
     { id = "g_default", text = "Ishnu-alah, traveller. You have walked through the Atal'ai's dark halls to reach me, and the ancestors see your courage." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The festival lanterns burn in Moonglade, and still I come down into this drowned temple to keep my watch. Stay a little, child, and let the old ways warm you even here." },
     { id = "g_done", when = { questDone = TODO_QUEST("Starsong the Elder") }, text = "Your coin carries my blessing now. Go gently, and may Elune light your way out of this sunken place." },

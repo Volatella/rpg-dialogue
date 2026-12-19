@@ -350,7 +350,7 @@ P:NPC {
       },
     },
     why_using = {
-      lines = { { id = "wu_default", text = "Of course I am, and I tell you so, which is more honesty than you will find in most of your own kings. Use me in return, mortal; that is what an alliance is." } },
+      lines = { { id = "wu_default", text = "Obviously I am, and I tell you so, which is more honesty than you will find in most of your own kings. Use me in return, mortal; that is what an alliance is." } },
       choices = {
         { text = "An honest bargain, then.", next = "BACK", reply = "Honest it is. Break it, mortal, and you will learn that the sea collects its debts with interest.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll use you better than you use me.", next = "BACK", reply = "Try, mortal, and I will enjoy watching you. The tide always wins in the end.", fx = { align = { honor = -1 }, trait = { proud = 1 } } },
@@ -591,7 +591,7 @@ P:NPC {
     },
     xcl_dm = {
       big = true,
-      lines = { { id = "xcl_dm_default", text = "I know Prince Tortheldrin, by name and by crime, and the pylons that keep a creature of the Nether chained in the city's heart so the Shen'dralar can drink from it. That is the sickness of the Highborne in one sentence: they would rather leash a horror than live without its power." } },
+      lines = { { id = "xcl_dm_default", text = "Prince Tortheldrin is known to me, by name and by crime, and the pylons that keep a creature of the Nether chained in the city's heart so the Shen'dralar can drink from it. That is the sickness of the Highborne in one sentence: they would rather leash a horror than live without its power." } },
       choices = {
         { text = "Leashing a demon is still serving it. Their power must end.", next = "BACK", reply = "You speak like a hunter, and I'm glad of it. Tortheldrin's leash will snap one day, and I'd rather it were cut first.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If the leash holds, I'd use the power.", next = "BACK", reply = "So did he, and look at what he's become. I would not stand near you when the leash fails.", fx = { align = { light = -1 } } },
@@ -768,7 +768,7 @@ P:NPC {
       },
     },
     price_fail = {
-      lines = { { id = "pf_default", text = "You have not earned that question. Hunt something first; then perhaps I will tell you what hunting costs." } },
+      lines = { { id = "pf_default", text = "That question is not yours yet. Hunt something first; then perhaps I will tell you what hunting costs." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     who_alone = {
@@ -886,7 +886,7 @@ P:NPC {
     taunt = {
       success = {
         { id = "s1", text = "Ha! You bait a demon hunter in front of his felhounds, and your voice does not shake. Perhaps you are worth more than a meal after all." },
-        { id = "s2", text = "You have teeth, then, and I am glad of it, because the thing I hunt would swallow a meek {class} whole. Keep that edge, and bring it with you when the time comes." },
+        { id = "s2", text = "So you have teeth, and I am glad of it, because the thing I hunt would swallow a meek {class} whole. Keep that edge, and bring it with you when the time comes." },
       },
       fail = {
         { id = "f1", text = "I have been mocked by dreadlords in voices I once loved, and you are a poor second to them. Mind your tongue, or my hounds will mind it for you." },
@@ -916,7 +916,7 @@ P:NPC {
   },
   topics = {
     grievance = {
-      { id = "gv1", text = "You came to my island and wasted my time. Demons waste enough of it without your help." },
+      { id = "gv1", text = "My island, my time, and you wasted both. Demons waste enough of it without your help." },
       { id = "gv_values", when = { grudge = "values" }, text = "You flinch from what must be done, and a hunter who flinches is a meal. I have no patience for meals." },
       { id = "gv_wronge", when = { grudge = "wronged" }, text = "I told you plainly what hunts in the dark, and you answered with mockery. I have outlived better jesters than you." },
       { id = "gv_temper", when = { grudge = { worst = "temper" } }, text = "Do not flatter yourself. I dislike everyone who has not watched a demon wear a friend's face, and that is nearly everyone." },

@@ -158,7 +158,7 @@ P:NPC {
       lines = { { id = "a2_default", text = "One, last winter, that came down near Raven Hill and never came back up. The Night Watch wouldn't go and look for it, and I can't say I blame them." } },
       choices = {
         { text = "Someone should have gone. Every life matters, even a beast's.", next = "BACK", reply = "I thought so too, and I went myself, though not far. I found feathers and nothing else.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "The Watch was right. You don't risk men for a bird.", next = "BACK", reply = "I know it, and I told myself the same. It still doesn't sit right with me.", fx = { align = { light = -1 } } },
+        { text = "The Watch was right. You don't risk men for a bird.", next = "BACK", reply = "I told myself the same thing. It still doesn't sit right with me.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

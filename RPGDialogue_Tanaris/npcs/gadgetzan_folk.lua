@@ -744,7 +744,7 @@ P:NPC {
     },
     gadgetzan = { { id = "tp_gadgetzan", text = "Gadgetzan's too hot for the beasts, and too loud for me. But the dwarf across the yard keeps her birds alive, and I respect that." } },
     centaur = { { id = "tp_centaur", text = "The centaur in the Barrens shoot at wind riders for sport. I've lost good beasts to their arrows, and I don't forget it." } },
-    _none = { { id = "tp_none", text = "I know wind riders and I know the sky. That is neither." } },
+    _none = { { id = "tp_none", text = "My work is wind riders and the sky. That is neither." } },
   },
 }
 
@@ -1095,7 +1095,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Not much, because a rifle in the right hands keeps the bandits off the road. I'll admit I don't sleep well when I hear about a raid that used my rifles on the wrong side, but I can't follow every gun out of the shop, pal, and a sale's a sale." } },
       choices = {
         { text = "You can choose who to sell to. That's on you.", next = "BACK", reply = "On me, sure, friend, and I carry it, but walk past my stall and you'll find the next fellow selling it too, and he won't lose any sleep over it.", fx = { align = { light = 1 } } },
-        { text = "A gunsmith can't answer for every buyer.", next = "BACK", reply = "I keep telling myself so at night, pal, and it helps, mostly, until the next raid comes in.", fx = { align = { light = -1 } } },
+        { text = "A gunsmith can't answer for every buyer.", next = "BACK", reply = "Every night I tell myself so, pal, and it helps, mostly, until the next raid comes in.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1172,7 +1172,7 @@ P:NPC {
     zul_farrak = { { id = "tp_zul_farrak", text = "The trolls of Zul'Farrak don't use guns, pal, which is a shame, because I'd sell them a lot of them. They throw axes, and that's a much worse business model." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay lets you fire a gun indoors, pal, so I left after the second fire. Gadgetzan's got rules, but at least the buildings are made of stone." } },
     ratchet = { { id = "tp_ratchet", text = "Ratchet's where I blew up my first workshop, pal, and Gazlowe still sends me the bill every year. I've told him I'll pay when I'm rich." } },
-    _none = { { id = "tp_none", text = "Never heard of it, pal, but if it needs shooting, I know a goblin, and he's got a sale on." } },
+    _none = { { id = "tp_none", text = "Not a clue, pal, but if it needs shooting, I know a goblin, and he's got a sale on." } },
   },
 }
 
@@ -1575,7 +1575,7 @@ P:NPC {
       lines = {
         { id = "h_pt_yehkinya", tags = { "news" }, when = { party = { race = "Troll" } },
           text = "Yeh'kinya sees you walk with a troll, mon, and {companion} has the look of someone who still knows the old stories." },
-        { id = "h_cl_st", tags = { "news" }, when = { cleared = "The Temple of Atal'Hakkar" }, text = "You have been down in the Sunken Temple, mon, all the way to the bottom where the Atal'ai sing, and you came back up. The spirits told Yeh'kinya before you did, and for once they sounded frightened." },
+        { id = "h_cl_st", tags = { "news" }, when = { cleared = "The Temple of Atal'Hakkar" }, text = "Down in the Sunken Temple you went, mon, all the way to the bottom where the Atal'ai sing, and you came back up. The spirits told Yeh'kinya before you did, and for once they sounded frightened." },
         { id = "h_default", key = true,
           text = "Yeh'kinya, they call me, and I sit here by the water and study the old gods of my people. My eyes are tired and my hands shake from the drink, but the spirits still talk to me, mon." },
         { id = "h_screech_before", when = { minLevel = 42, questBefore = TODO_QUEST("Screecher Spirits") },

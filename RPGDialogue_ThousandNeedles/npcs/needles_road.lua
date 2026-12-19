@@ -10,7 +10,7 @@ P:NPC {
     third = "{name} met Pao'ka Swiftmountain, a young tauren lost in the canyons of Thousand Needles.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I'm so glad, because every time I see you, I remember I'm not alone out here." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you're here! I'm so glad, because every time I see you, I remember I'm not alone out here." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm sorry, but I'm very tired and very frightened, so please don't be cross with me." },
     { id = "g_main", text = "Oh, you're not a centaur, thank the Earth Mother!" },
     { id = "g_back", when = { metBefore = true }, text = "You came back! I'm still here, sort of, if that's good news." },
@@ -332,7 +332,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend! Freewind keeps a place for those who walk the Earth Mother's paths with honour, as you do." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. I will speak with you, because Freewind asks it of me, but I have not forgotten our last meeting." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, you come again. I will speak with you, because Freewind asks it of me, but I have not forgotten our last meeting." },
     { id = "g_main", text = "Welcome, traveler. Come, but watch your step on the mesa edges." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned. Good; the Earth Mother keeps those who walk her paths, though she lets them get very dusty on the way." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The Grimtotem trade their honour for power they cannot hold, and so do you. I'll speak with you because Freewind needs help, not because I want to." },
@@ -661,7 +661,7 @@ P:NPC {
     steamwheedle = { { id = "tp_steamwheedle", text = "The Cartel sponsors most of the races on the Flats, and they want to see goblins win. I want to see goblins win too, mostly because I'm the goblin in the car." } },
     gnomeregan = { { id = "tp_gnomeregan", text = "The gnomes lost their city, and now they've got nothing to do but build race cars. I'd feel sorry for 'em if they weren't so fast." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's got the best mechanics in the world, pal, and I've been tryin' to hire one for three seasons. They keep sayin' no, on account of my last three mechanics." } },
-    _none = { { id = "tp_none", text = "Never heard of it, pal, but if it's fast, I want to drive it, and if it explodes, I want to drive it twice." } },
+    _none = { { id = "tp_none", text = "Can't say I know it, pal, but if it's fast, I want to drive it, and if it explodes, I want to drive it twice." } },
   },
 }
 
@@ -984,7 +984,7 @@ P:NPC {
       choices = { { text = "Do the goblins ever win?", next = "b1_2" }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
     b1_2 = {
-      lines = { { id = "b1_2_l", text = "Of course, the goblins win sometimes, but that's only because their rockets are bigger and they don't care if they explode." } },
+      lines = { { id = "b1_2_l", text = "Well, the goblins win sometimes, but that's only because their rockets are bigger and they don't care if they explode." } },
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     b2_1 = {

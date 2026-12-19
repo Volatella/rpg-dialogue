@@ -166,7 +166,7 @@ P:NPC {
     w_charge = {
       lines = {
         { id = "wc_default", text = "At four, when you can run without dropping your axe, and not a day before. Until then you shout the battle cry, and you rend whatever you hit so it bleeds while you hit it again." },
-        { id = "wc_have", when = { minLevel = 4 }, text = "You have it already, so use it to close on the quilboar before they can call their friends. Charge, rend, and stand there, and don't chase anything that runs, because running things lead you to more of them." },
+        { id = "wc_have", when = { minLevel = 4 }, text = "It's yours already, so use it to close on the quilboar before they can call their friends. Charge, rend, and stand there, and don't chase anything that runs, because running things lead you to more of them." },
       },
       choices = {
         { text = "What do I do once I'm in among them?", next = "w_charge2" },
@@ -759,7 +759,7 @@ P:NPC {
     },
   },
   topics = {
-    _none = { { id = "tp_none", text = "I know steel and who needs cutting, and nothing else. Try Gar'Thok in the barracks." } },
+    _none = { { id = "tp_none", text = "Steel and who needs cutting, that's all I know. Try Gar'Thok in the barracks." } },
     centaur = { { id = "tp_centaur", text = "Kolkar hide is thick and their bone is thicker, so you'll want a heavy edge for them. Bring the blade back after and I'll tell you how much it lost." } },
     quilboar = { { id = "tp_quilboar", text = "Quilboar bristles dull a blade faster than any armour. Ask the grunts who came back from the Barrens with chipped axes, and they'll tell you I'm right." } },
     thrall = { { id = "tp_thrall", text = "The Warchief carries the Doomhammer, Orgrim's old weapon, and it's the only weapon in Durotar I wouldn't want to sharpen. Some steel you just respect." } },
@@ -860,7 +860,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "That the boars and scorpids out there were here before us, and they fight because the land is hard, not because they hate you. Freeze them if you must, but don't burn more than you need, because every one you kill is one fewer for the hunters to feed the village with." },
+        { id = "xmage_default", text = "They should learn that the boars and scorpids out there were here before us, and they fight because the land is hard, not because they hate you. Freeze them if you must, but don't burn more than you need, because every one you kill is one fewer for the hunters to feed the village with." },
       },
       choices = {
         { text = "I'll kill only what I must.", next = "BACK", reply = "Then the land will thank you, and the scorpids will keep coming back for the next hunter.", fx = { align = { light = 1 } } },
@@ -917,9 +917,9 @@ P:NPC {
     tr_tame = {
       lines = {
         { id = "trt_default", text = "Then I will give you a taming rod and three beasts to try it on: a dire mottled boar in the scrub, a surf crawler on the coast to the east, and an armored scorpid out by the rocks. You will keep none of them, because they are lessons, and the beast you keep should be one you choose." },
-        { id = "trt_active", when = { questActive = TODO_QUEST("Taming the Beast") }, text = "You have the rod, so go and use it, and do not hurry the binding. If the beast breaks free and goes for your throat, it was not ready, and neither were you, so let it go and find another." },
+        { id = "trt_active", when = { questActive = TODO_QUEST("Taming the Beast") }, text = "The rod's in your hand, so go and use it, and do not hurry the binding. If the beast breaks free and goes for your throat, it was not ready, and neither were you, so let it go and find another." },
         { id = "trt_done", when = { questDone = TODO_QUEST("Taming the Beast") }, text = "You have tamed the boar, the crab and the scorpid and set them all free again, which is harder than it sounds. Now take what you learned to Orgrimmar, to Ormak Grimshot in the Valley of Honor, and he will teach you to train what you tame." },
-        { id = "trt_trained", when = { questDone = TODO_QUEST("Training the Beast") }, text = "You have tamed, and Ormak has taught you to train, so there is nothing more of mine to give you at the start of the road. Every beast you tame from now on teaches your companion something, so tame widely even if you keep only one." },
+        { id = "trt_trained", when = { questDone = TODO_QUEST("Training the Beast") }, text = "Ormak has taught you to train, and you have tamed already, so there is nothing more of mine to give you at the start of the road. Every beast you tame from now on teaches your companion something, so tame widely even if you keep only one." },
       },
       choices = {
         { text = "Why set them free? I worked hard for them.", next = "tr_free" },
@@ -954,7 +954,7 @@ P:NPC {
     tr_white = {
       lines = {
         { id = "trw_default", text = "Echeyakee, the white lion, whose name the tauren say means whitemist. Sergra Darkthorn at the Crossroads keeps a horn that calls him, and she gives it only to hunters who have already thinned the plainstriders and the zhevra and the prowlers for her." },
-        { id = "trw_done", when = { killed = { name = "Echeyakee" } }, text = "You have already taken him, I hear, and brought his hide to Sergra. Then you know what I would have told you, that the white coat hides in the grass better than any beast has a right to." },
+        { id = "trw_done", when = { killed = { name = "Echeyakee" } }, text = "So he's already fallen to you, I hear, and you brought his hide to Sergra. Then you know what I would have told you, that the white coat hides in the grass better than any beast has a right to." },
       },
       choices = {
         { text = "Are there other beasts like him?", next = "tr_rare" },
@@ -1029,7 +1029,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. The beasts shy from you, I see. They'll learn your scent, and the grunts will learn your glow, in time." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "My hunters patch up their own beasts, mostly badly, priest, so I'd be glad if you showed them how it's done." },
         { id = "h_default", key = true, text = "I am Thotar, and I teach the hunters of Razor Hill to read the land and to trust a beast at their side. In Durotar the land is mostly rock and the beasts are mostly angry, so there is plenty to learn." },
-        { id = "h_hunter", when = { class = "HUNTER" }, text = "You have come for training, I think, and maybe for advice about your companion. Ask, and I will help with both." },
+        { id = "h_hunter", when = { class = "HUNTER" }, text = "Training, I think, and maybe advice about your companion. Ask, and I will help with both." },
         { id = "h_path", tags = { "news" }, when = { class = "HUNTER", questActive = TODO_QUEST("The Hunter's Path") }, text = "Jen'shan sent you up from the valley, and she says you can wait in the dust without fidgeting. Good, because the next lesson is a beast, and beasts can smell a fidget." },
         { id = "h_taming", tags = { "news" }, when = { class = "HUNTER", questActive = TODO_QUEST("Taming the Beast") }, text = "You still have my taming rod, so there is still a beast out there waiting to be asked. Go gently, and if it fights the binding, let it go." },
         { id = "h_tamed", tags = { "news" }, when = { class = "HUNTER", questRecent = { TODO_QUEST("Taming the Beast"), days = 3 } }, text = "Boar, crab and scorpid, all tamed and all set free again. You have hands for it, so now go to Orgrimmar and let Ormak Grimshot teach you what to do with a beast you mean to keep." },
@@ -1079,7 +1079,7 @@ P:NPC {
     },
   },
   topics = {
-    _none = { { id = "tp_none", text = "I know tracks and beasts, and that is not either one. Ask Gar'Thok or Orgnil." } },
+    _none = { { id = "tp_none", text = "Tracks and beasts, yes, but that is neither one. Ask Gar'Thok or Orgnil." } },
     centaur = { { id = "tp_centaur", text = "Centaur hunt like wolves, in packs, and they never stop running. It is a hard thing to respect them, but I do." } },
     quilboar = { { id = "tp_quilboar", text = "The quilboar keep their own beasts, boars as big as kodo calves, and they treat them better than they treat strangers. I find that worth thinking about." } },
     earth_mother = { { id = "tp_earth_mother", text = "The tauren say the Earth Mother made every beast, and when I watch a pet come to a hunter's hand, I believe them. It is a gift, and gifts must be honoured." } },

@@ -274,7 +274,7 @@ P:NPC {
       },
     },
     roads_drivers = {
-      lines = { { id = "rv_default", text = "That they've seen no one, and that I should go south to Menethil where it's safe. They mean it kindly, but she didn't go to Menethil, so there's no sense in my going there either." } },
+      lines = { { id = "rv_default", text = "They tell me they've seen no one, and that I should go south to Menethil where it's safe. They mean it kindly, but she didn't go to Menethil, so there's no sense in my going there either." } },
       choices = {
         { text = "How can you be sure which way she went?", next = "roads_sure" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -437,7 +437,7 @@ P:NPC {
     },
     damp = {
       lines = { { id = "da_default", text = "Cruelly. Thread rots, flux cakes, an' I've had a sack o' salt turn tae a single brick overnight. Everythin' I own is in waxed cloth inside a tarred box beside a fire, an' I still lose a tenth o' it." } },
-      choices = { { text = "A hard place to keep a shop.", next = "BACK", reply = "Aye, an' that's why there's only the one o' me. A hard place keeps the competition away.", fx = { trait = { witty = 1 } } }, { text = "Can we turn to something else?", next = "BACK" } },
+      choices = { { text = "A hard place to keep a shop.", next = "BACK", reply = "Hard as stone, an' that's why there's only the one o' me. A hard place keeps the competition away.", fx = { trait = { witty = 1 } } }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     craft = {
       lines = { { id = "cr_default", text = "Thread an' needles tae the sailors, vials tae Dewin Shimmerdawn's customers when he runs short, an' flux tae Brak Durnad, who goes through it like ale. If ye make somethin' that keeps the wet out, ye'll sell it in this town before ye've finished it." } },
@@ -630,7 +630,7 @@ P:NPC {
     { id = "g_alch", when = { profession = "Alchemy" }, text = "Ishnu-alah, brewer. I have clean glass and fresh leaf, and I think you will know the difference." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The moon is up, and the marsh is singing. It is a good hour for a visit; I am glad you came." },
     { id = "g_hi", text = "Ishnu-alah. I have vials, and I have the herbs to fill them, if you know what to do with either." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Has the marsh shown you anything worth gathering since we spoke?" },
+    { id = "g_back", when = { metBefore = true }, text = "You have come back to us. Has the marsh shown you anything worth gathering since we spoke?" },
   },
   notice = {
     { id = "n_alch", cat = "craft", when = { profession = { "Alchemy", "Herbalism" } },
@@ -754,7 +754,7 @@ P:NPC {
       },
     },
     came_seen = {
-      lines = { { id = "cs_default", text = "That the young races build quickly and grieve quickly, and get up again sooner than we do. This harbor has been threatened every season I have been here, and each morning the bakers still light their ovens. I find I admire that." } },
+      lines = { { id = "cs_default", text = "I have seen that the young races build quickly and grieve quickly, and get up again sooner than we do. This harbor has been threatened every season I have been here, and each morning the bakers still light their ovens. I find I admire that." } },
       choices = { { text = "It's how we manage, I suppose.", next = "BACK", fx = { affinity = 1 } }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     folk = {
@@ -837,7 +837,7 @@ P:NPC {
         { id = "h_again3", text = "Aye? Speak up over the wheel." },
       },
       choices = {
-        { text = "A smith should sell only what will hold in this weather.", next = "BACK", reply = "Aye, an' I do. A blade that rusts in a week isnae worth the coin.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A smith should sell only what will hold in this weather.", next = "BACK", reply = "I do, for a blade that rusts in a week isnae worth the coin.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell them pretty steel. They'll be dead before it rusts.", next = "BACK", reply = "A coward's way tae trade, an' I'll no' have it in my shop.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your weapons.", next = "BUSINESS" },
         { text = "How do you keep steel from rusting here?", next = "rust" },
@@ -1311,7 +1311,7 @@ P:NPC {
       },
     },
     w8_silk2 = {
-      lines = { { id = "w8_silk2_a", text = "Aye, an' I'm far better at it, for I've an eye an' a tongue an' no patience for a hem. She'd be proud o' the patterns I carry, if no' the price I ask, but she always said a fair price is the one somebody pays." } },
+      lines = { { id = "w8_silk2_a", text = "Too true, an' I'm far better at it, for I've an eye an' a tongue an' no patience for a hem. She'd be proud o' the patterns I carry, if no' the price I ask, but she always said a fair price is the one somebody pays." } },
       choices = {
         { text = "That sounds like trade wisdom.", next = "BACK" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -2952,7 +2952,7 @@ P:NPC {
     },
     mw_matter = {
       lines = {
-        { id = "mw_matter_1", text = "I keep telling them so, though they still call me the cellar rat upstairs. If the Dragonmaw ever come over that wall, it's my barrels that'll stop them, and then we'll see who's laughing." },
+        { id = "mw_matter_1", text = "I tell them so every day, though they still call me the cellar rat upstairs. If the Dragonmaw ever come over that wall, it's my barrels that'll stop them, and then we'll see who's laughing." },
       },
       choices = {
         { text = "You're more important than they think.", next = "BACK", fx = { affinity = 1 } },

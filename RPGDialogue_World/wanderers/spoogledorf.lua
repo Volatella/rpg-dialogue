@@ -211,7 +211,7 @@ P:NPC {
     },
     dream_cost = {
       big = true,
-      lines = { { id = "dc_default", text = "I know it, and it keeps me up at night when they're late coming back. I tell them to come home alive first and famous second, and they nod and don't listen. What about you? Is it glory you're after, or getting home?" } },
+      lines = { { id = "dc_default", text = "Don't I know it! It keeps me up at night when they're late coming back. I tell them to come home alive first and famous second, and they nod and don't listen. What about you? Is it glory you're after, or getting home?" } },
       choices = {
         { text = "Glory fades. I fight so others get home alive.", next = "BACK", reply = "A fine thing to fight for, and I wish more of my guild thought the same, because I'd sleep a great deal better if they all came home ordinary.", fx = { align = { honor = 1 } } },
         { text = "I want my name remembered, same as you.", next = "BACK", reply = "Ha, I can't scold you for that without scolding myself, but promise me you'll want to be alive to hear it, because a name sounds much better in your own ears.", fx = { align = { honor = -1 }, affinity = 1 } },

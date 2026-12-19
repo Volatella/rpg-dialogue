@@ -205,7 +205,7 @@ P:NPC {
   topics = {
     scarlet_crusade = { { id = "tp_scarlet", text = "They plant pumpkins and burn people, and they're better at the pumpkins." } },
     new_plague = { { id = "tp_plague", text = "Ask Apothecary Johaan. I only carry his vegetables." } },
-    _none = { { id = "tp_none", text = "Never heard of it, and I watch a road for a living. Ask Magistrate Sevren." } },
+    _none = { { id = "tp_none", text = "Doesn't ring a bell, and I watch a road for a living. Ask Magistrate Sevren." } },
   },
 }
 
@@ -223,7 +223,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still walking, I see. I'm glad; the road's been quiet, and a friendly face makes it quieter in the good way." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quiet, you. Keep your voice down, because I'm listening to the road, and I'd rather listen to it than to you." },
-    { id = "g_default", text = "Keep your voice down; I'm listening to the road. What is it?" },
+    { id = "g_default", text = "Hush; I'm listening to the road. What is it?" },
     { id = "g_duties", when = { questActive = TODO_QUEST("Forsaken Duties") }, text = "Magistrate Sevren sent you for a report, did he? He'll have one, and it's not a cheerful one." },
     { id = "g_patrol", when = { questActive = TODO_QUEST("Rear Guard Patrol") }, text = "Balnir Farmstead is east of here, full of horrors and spirits both, and they don't stop coming because you've killed a few." },
     { id = "g_done", when = { questDone = TODO_QUEST("Rear Guard Patrol") }, text = "The road's been quieter since your patrol. I sent your name on to Executor Zygand, so don't make me regret it." },
@@ -257,7 +257,7 @@ P:NPC {
       },
     },
     walked = {
-      lines = { { id = "wk_default", text = "I know it is. If I told volunteers the whole truth, I'd get no volunteers, and then I'd be walking it alone again. I'm sorry for it, and I'd do the same tomorrow." } },
+      lines = { { id = "wk_default", text = "Yes, it is. If I told volunteers the whole truth, I'd get no volunteers, and then I'd be walking it alone again. I'm sorry for it, and I'd do the same tomorrow." } },
       choices = {
         { text = "I'd have gone anyway. Tell the next one straight.", next = "BACK", reply = "You would have, I believe that. I'll try the truth on the next one and see whether they stay.", fx = { affinity = 1 } },
         { text = "It got the road cleared. I'll not complain.", next = "BACK", reply = "A soldier's answer, and I'm glad of it. The road thanks you, in its way." },
@@ -429,7 +429,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a soldier's reasoning.", next = "w3_soldier" },
-        { text = "They need you alive for the tests.", next = "BACK", reply = "I know it, and I hate that I'm grateful for the bread anyway. The Light forgive me, I am grateful." },
+        { text = "They need you alive for the tests.", next = "BACK", reply = "I'm aware of it, and I hate that I'm grateful for the bread anyway. The Light forgive me, I am grateful." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

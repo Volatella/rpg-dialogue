@@ -19,7 +19,7 @@ P:NPC {
     { id = "g_op_bolvar", when = { gossip = { topic = "bolvar", stance = "trusted" } }, text = "Somebody told me you said you'd follow Bolvar anywhere. So would I, only he never lets me go anywhere at all." },
     { id = "g_op_orcs", when = { opinion = { topic = "orcs", stance = "wary" } }, text = "You said to judge every orc by what he does! I said it at council, and one of the dukes dropped his spoon." },
     { id = "g_formal", text = "Welcome to Stormwind Keep! Um, I mean, be welcome; I think that's how you're supposed to say it." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! I mean, the crown recognizes you, and it's very glad you're here." },
+    { id = "g_back", when = { metBefore = true }, text = "You're back! I mean, the crown recognizes you, and it's very glad you're here." },
   },
 
   notice = {
@@ -315,7 +315,7 @@ P:NPC {
       },
       choices = {
         { text = "He'd be proud of you.", next = "BACK", reply = "Do you think so? I hope so, because I'm trying very hard, and I want him to find everything in order when he comes back.", fx = { affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },
-        { text = "Keep saying it. Kings have to.", next = "BACK", reply = "I know. I'll keep saying it, even on the days when it's hard to, because that's what he'd do for me.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Keep saying it. Kings have to.", next = "BACK", reply = "Every day, even on the days when it's hard to, because that's what he'd do for me.", fx = { affinity = 1, align = { order = 1 } } },
       },
     },
     king = {
@@ -340,7 +340,7 @@ P:NPC {
           fx = { affinity = 3, align = { light = 2 }, trait = { kind = 1 } },
           journal = { first = "Taught the boy king a prayer for his father. He said it back to me twice, to be sure he had it.",
                       third = "{name} taught King Anduin a prayer for his missing father." } },
-        { text = "Prayers won't bring him home, Your Majesty, but the Regent's soldiers might.", next = "BACK", reply = "I know that, really, but Bolvar's soldiers have been looking for a long time. I'd still like a prayer, if you don't mind, just for the nights.", fx = { align = { light = -1 } } },
+        { text = "Prayers won't bring him home, Your Majesty, but the Regent's soldiers might.", next = "BACK", reply = "That's true, really, but Bolvar's soldiers have been looking for a long time. I'd still like a prayer, if you don't mind, just for the nights.", fx = { align = { light = -1 } } },
         { text = "The Light hears you without the words.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } } },
       },
     },

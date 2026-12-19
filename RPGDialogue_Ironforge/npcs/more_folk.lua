@@ -130,7 +130,7 @@ P:NPC {
     },
     offer_grim = {
       big = true,
-      lines = { { id = "og_default", text = "I know it, and I've made my peace with whatever you find. If he's dead, I'd still want his work finished, and if he's something worse than dead, I'd want that finished too." } },
+      lines = { { id = "og_default", text = "No need to soften it; I've made my peace with whatever you find. If he's dead, I'd still want his work finished, and if he's something worse than dead, I'd want that finished too." } },
       choices = {
         { text = "Then I'll find him, whatever he's become.", next = "BACK", reply = "Bring me word, good or bad, and I'll know what to do next.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "His work matters more than he does, then.", next = "BACK", reply = "That's a cold way to put it, but I won't pretend you're wrong. The work is what he'd want saved.", fx = { align = { light = -1 } } },
@@ -164,7 +164,7 @@ P:NPC {
       },
     },
     waiting_gossip = {
-      lines = { { id = "wg_default", text = "That the Dark Irons are bolder than they've been in years, and that the Explorers' League spends more on maps than the army spends on rifles. I'd keep that second one to yourself, mind." } },
+      lines = { { id = "wg_default", text = "I've heard the Dark Irons are bolder than they've been in years, and that the Explorers' League spends more on maps than the army spends on rifles. I'd keep that second one to yourself, mind." } },
       choices = { { text = "My lips are sealed.", next = "BACK" } },
     },
     anthion = {
@@ -285,7 +285,7 @@ P:NPC {
         { id = "h_forbid", when = { questActive = TODO_QUEST("Forbidden Knowledge") }, text = "Ye've the pieces, or ye're close? Good. Don't open anythin' on the way back; I mean that most sincerely." },
       },
       again = {
-        { id = "h_again", text = "Mind the candles while ye ask; they're older than ye are." },
+        { id = "h_again", text = "Ask away, but don't knock the candles; they're older than ye are." },
         { id = "h_again2", text = "I answer what I like an' charge for the rest. Fair warning." },
       },
       choices = {
@@ -661,7 +661,7 @@ P:NPC {
         { id = "vf_default", text = "He would have, for he knew he was fightin' for his life, an' a troll fightin' for his life is a different beast from one fightin' for a meal. Tell me true, now: did ye feel sorry for him at the end?" },
       },
       choices = {
-        { text = "A little. He died defending his people.", next = "BACK", reply = "Aye, an' that's what makes ye a warrior an' no' a butcher. Keep that.", fx = { align = { light = 1 } } },
+        { text = "A little. He died defending his people.", next = "BACK", reply = "Then that's what makes ye a warrior an' no' a butcher. Keep that.", fx = { align = { light = 1 } } },
         { text = "No. He killed three mountaineers.", next = "BACK", reply = "He did, an' they'd thank ye for it. That's a hard answer, an' a fair one.", fx = { align = { light = -1 } } },
         { text = "I'd rather not say, Muren.", next = "BACK" },
       },
@@ -678,7 +678,7 @@ P:NPC {
       },
     },
     gnome = {
-      lines = { { id = "gn_default", text = "Aye, an' a troll's knee is a fine thing tae hit, for he cannae fight standin' on one leg. I've sent gnomes after Vejrek before an' they came back wi' his head, so dinnae let the dwarves at the bar tell ye different." } },
+      lines = { { id = "gn_default", text = "Och, a troll's knee is a fine thing tae hit, for he cannae fight standin' on one leg. I've sent gnomes after Vejrek before an' they came back wi' his head, so dinnae let the dwarves at the bar tell ye different." } },
       choices = { { text = "Knees first, then. Something else.", next = "BACK", fx = { trait = { brave = 1 } } } },
     },
     kin = {
@@ -689,7 +689,7 @@ P:NPC {
       },
     },
     hall = {
-      lines = { { id = "ha_default", text = "Aye, an' most o' them will be dead or famous in ten years, an' I cannae tell which by lookin'. That's why I test them; it saves the Dark Irons the trouble." } },
+      lines = { { id = "ha_default", text = "Most o' them will be dead or famous in ten years, an' I cannae tell which by lookin'. That's why I test them; it saves the Dark Irons the trouble." } },
       choices = { { text = "That's a grim way to think, Muren.", next = "BACK" } },
     },
   },
@@ -715,7 +715,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, ye're back, an' I'll gladly stop the hammer for ye. Ye've earned a place by my fire, which is more than most can say." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "It's you. Stand back from the sparks an' say yer piece quick, for I've blades on the fire that matter more than this." },
-    { id = "g_hi", text = "Mind the sparks, an' state yer business. I've three blades on the fire an' no patience for idle talk." },
+    { id = "g_hi", text = "Stand off from the anvil an' state yer business. I've three blades on the fire an' no patience for idle talk." },
     { id = "g_back", when = { metBefore = true }, text = "Ach, company. If ye've come tae watch me work, stand back an' don't touch anythin'." },
     { id = "g_muren", when = { questActive = TODO_QUEST("Tormus Deepforge") }, text = "Muren sent ye, did he? Then ye've killed Vejrek, an' I'll believe it when I've seen yer hands." },
   },
@@ -761,7 +761,7 @@ P:NPC {
         { id = "q4_broken2_l", text = "Made her a new one, an' kept the broken head on my bench so I'd see it every mornin'. My grandmother would've melted it down an' never spoken of it again. What would ye have done, in my boots?" },
       },
       choices = {
-        { text = "Kept it, like you did. A smith should face his failures.", next = "BACK", reply = "Aye, an' I face it every day, an' it's made me slower an' better both.", fx = { align = { honor = 1 } } },
+        { text = "Kept it, like you did. A smith should face his failures.", next = "BACK", reply = "I face mine every day, an' it's made me slower an' better both.", fx = { align = { honor = 1 } } },
         { text = "Melted it down. Nobody needs to see that.", next = "BACK", reply = "My grandmother would've liked ye. I'm no' sure I do, but she would have.", fx = { align = { honor = -1 } } },
         { text = "I'm no smith. I couldn't say.", next = "BACK", reply = "Honest, at least. Most folk who aren't smiths have plenty tae say." },
       },
@@ -777,7 +777,7 @@ P:NPC {
     },
     w2_taught_year = {
       lines = {
-        { id = "w2_taught_year_l0", text = "Aye, an' I hated every day of it, an' I'd do it again. A smith who cannae hear the iron is only hittin' it. I've had three apprentices since, an' only one o' them could hear." },
+        { id = "w2_taught_year_l0", text = "I did, an' I hated every day of it, an' I'd do it again. A smith who cannae hear the iron is only hittin' it. I've had three apprentices since, an' only one o' them could hear." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -837,7 +837,7 @@ P:NPC {
       },
     },
     compound_dark = {
-      lines = { { id = "cd_default", text = "Aye, an' that's what keeps me up at night, for if they can dig in by the lake, they can dig anywhere. Mind the basement when ye go, for whoever leads them down there will no' be a raw recruit like the ones at the gate." } },
+      lines = { { id = "cd_default", text = "That's what keeps me up at night, for if they can dig in by the lake, they can dig anywhere. Mind the basement when ye go, for whoever leads them down there will no' be a raw recruit like the ones at the gate." } },
       choices = { { text = "I'll mind the basement. Something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
     choose = {
@@ -1433,7 +1433,7 @@ P:NPC {
       },
     },
     danger = {
-      lines = { { id = "da_default", text = "Of course it is, and so is a forge, and so is a rifle. Power is always dangerous to those who can't control it, and only somewhat less dangerous to those who can." } },
+      lines = { { id = "da_default", text = "Certainly it is, and so is a forge, and so is a rifle. Power is always dangerous to those who can't control it, and only somewhat less dangerous to those who can." } },
       choices = {
         { text = "And can you control it?", next = "danger_control" },
         { text = "I'll take your word for it.", next = "BACK" },
@@ -1640,7 +1640,7 @@ P:NPC {
     oaths = {
       lines = {
         { id = "oa_default", text = "Then ye ken they're easy tae say an' hard tae keep. I've buried better paladins than me who kept theirs tae the end, an' I think o' them every time a young one kneels here." },
-        { id = "oa_dwarf", when = { race = "Dwarf" }, text = "Aye, an' in the same hall, most likely, wi' the forge-heat on yer back. Keep them the way a dwarf keeps a debt, an' ye'll no' go far wrong." },
+        { id = "oa_dwarf", when = { race = "Dwarf" }, text = "In the same hall, most likely, wi' the forge-heat on yer back. Keep them the way a dwarf keeps a debt, an' ye'll no' go far wrong." },
       },
       choices = { { text = "I'll keep them, Valgar.", next = "BACK", fx = { affinity = 1 } }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
@@ -1806,7 +1806,7 @@ P:NPC {
     mypet = {
       lines = { { id = "mp_default", text = "Let me see. Bright eyes, a good coat, an' {pet} keeps lookin' back at ye tae see what ye'll do next, which is the best sign there is. Ye've done well by this one, an' I don't say it tae everybody." } },
       choices = {
-        { text = "We look after each other.", next = "BACK", reply = "Aye, an' that's the whole o' the craft, right there.", fx = { affinity = 1 } },
+        { text = "We look after each other.", next = "BACK", reply = "That's the whole o' the craft, right there.", fx = { affinity = 1 } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1882,7 +1882,7 @@ P:NPC {
         { id = "h_again2", text = "Quick, then, before the auctioneers start up again an' drown us both." },
       },
       choices = {
-        { text = "A soldier should keep faith with his company, whatever the cost.", next = "BACK", reply = "Aye, an' that's what the Stormpike Guard's built on, through every snowdrift in Alterac.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A soldier should keep faith with his company, whatever the cost.", next = "BACK", reply = "Ye've the right of it, an' that's what the Stormpike Guard's built on, through every snowdrift in Alterac.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A clever soldier looks after himself first.", next = "BACK", reply = "Then he'll make a poor Stormpike, for the Frostwolves come for the dwarf who stands alone.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What's happening in Alterac?", next = "alterac" },
         { text = "Why should I fight for the Stormpikes?", next = "why" },
@@ -1919,7 +1919,7 @@ P:NPC {
     d0_clan_throne = {
       lines = { { id = "d0ct_default", text = "It backs us wi' words an' a recruitin' post in the Commons, which is me. I'll no' say a word against the king, but the Senate counts every copper sent north twice an' then sends half." } },
       choices = {
-        { text = "The Senate's right to count. Wars bleed a treasury dry.", next = "BACK", reply = "Aye, an' a careful purse has kept this mountain standin' when braver ones fell. I'll grant them that much.", fx = { align = { order = 1 } } },
+        { text = "The Senate's right to count. Wars bleed a treasury dry.", next = "BACK", reply = "Fair enough. A careful purse has kept this mountain standin' when braver ones fell. I'll grant them that much.", fx = { align = { order = 1 } } },
         { text = "Kin in danger shouldn't wait on a counting-house.", next = "BACK", reply = "I'd shout the very same from the Senate floor, if they'd let a lieutenant in.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

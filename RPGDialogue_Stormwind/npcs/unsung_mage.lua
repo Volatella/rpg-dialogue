@@ -15,7 +15,7 @@ P:NPC {
     third = "{name} met Lilyssia Nightbreeze, a night elf alchemist teaching in Stormwind's Mage Quarter.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have been careful in my workshop again, and I have noticed it. Come in; you are welcome here." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Again you've been careful in my workshop, and I have noticed it. Come in; you are welcome here." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. My mother fought at Hyjal while you were doing nothing, and I will sell to you only because I must." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "My mother fought the Legion's demons at Mount Hyjal, and she did not come home. I will sell to you, but I will not pretend to welcome you." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Your shadow sours the whole workshop. Stand back from the bench and tell me what you need." },
@@ -122,7 +122,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Some do, from Darnassus and Auberdine, and the humans stare at their night sabers as if they've never seen a cat. Your {pet} would like the forests of my home, I think. Take it there one day, if you can, so it knows what a real tree looks like." },
       },
       choices = {
-        { text = "The wild is sacred and should be kept so.", next = "BACK", reply = "I am glad you see it, so far from Ashenvale. Elune keep the forests green.", fx = { align = { light = 1 } } },
+        { text = "The wild is sacred and should be kept so.", next = "BACK", reply = "It warms me that you see it, so far from Ashenvale. Elune keep the forests green.", fx = { align = { light = 1 } } },
         { text = "The wild is there to be used, and I'll use it.", next = "BACK", reply = "Then use it carefully, for the wild remembers. My people learned that long ago.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -156,7 +156,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "You bring something cold into my workshop, and the herbs wilt on the bench. I will teach you, because I must, but my sisters in Ashenvale would not." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "You carry the Legion's taint into my workshop as if it were nothing. My people bled at Hyjal fighting that taint, so be brief, and touch nothing." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You have come again, and the herbs have only wilted a little. I still watch you, but I no longer count the minutes." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Back again, and the herbs have only wilted a little. I still watch you, but I no longer count the minutes." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You will fight the battles I dream of every night while I stay here among the humans' stone, and I envy you more than a Sentinel's daughter ought to say." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "The hunters of my people walk the forests beside the night sabers, and I think of them often, here among the stone." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Elune guide you, druid. Some days I'd trade my mortar for your claws, because my place is outside these walls with the Sentinels." },
@@ -232,9 +232,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. The Great Tree's gifts are always yours to choose from, and I am glad you have returned." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The herbs are here for anyone who asks, though I would rather you asked someone else." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you come. The herbs are here for anyone who asks, though I would rather you asked someone else." },
     { id = "g_default", text = "Ishnu-alah. Everything here was carried from Teldrassil, and if there is anything you require, you have only to ask." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The Great Tree's gifts are still here for you." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. The Great Tree's gifts are still here for you." },
   },
   notice = {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" }, place = "before",
@@ -251,7 +251,7 @@ P:NPC {
         { text = "Herbs carried from Teldrassil should be sold at a fair price.", next = "BACK", reply = "As a sign of our alliance, yes, and I would not dishonour it with greed.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Charge the humans whatever they'll pay; they don't know better.", next = "BACK", reply = "That would dishonour the trust my people placed in this alliance, and I will not.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The earth's memory is worth honouring. Thank you.", next = "BACK", reply = "You honour it too. Most who buy these herbs in Stormwind only ask whether they will fetch a good price in Ironforge.", fx = { align = { light = 1 } } },
-        { text = "Herbs are herbs. Let's talk about price.", next = "BACK", reply = "Of course. The earth will forgive me for discussing coin, I hope.", fx = { align = { light = -1 } } },
+        { text = "Herbs are herbs. Let's talk about price.", next = "BACK", reply = "Very well. The earth will forgive me for discussing coin, I hope.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -326,7 +326,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "That they are brave and bound by promises, which my people value above most things. We have long memories, and a people who keep their oaths are remembered kindly." } },
+      lines = { { id = "xapala_default", text = "I know them as brave and bound by promises, which my people value above most things. We have long memories, and a people who keep their oaths are remembered kindly." } },
       choices = {
         { text = "An oath is everything. I'll keep mine.", next = "BACK", reply = "You will be remembered well. My people never forget a kept oath.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Oaths bend when the world does. That's wisdom, not weakness.", next = "BACK", reply = "Sometimes they must, and my people know it too well. Still, I would rather keep mine.", fx = { align = { honor = -1 } } },
@@ -485,8 +485,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Of course, though you'll only tear it again in the next briar patch. I'll double the stitching at the knees, because hunters spend half their lives crouching in the bushes." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Of course, though you'll only tear it again in the next briar patch. And {pet}, I see, has been helping, with its claws? Never mind, I've mended worse; I once repaired a cloak that a bear had eaten half of." },
+        { id = "xhuntcl_default", text = "Gladly, though you'll only tear it again in the next briar patch. I'll double the stitching at the knees, because hunters spend half their lives crouching in the bushes." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Gladly, though you'll only tear it again in the next briar patch. And {pet}, I see, has been helping, with its claws? Never mind, I've mended worse; I once repaired a cloak that a bear had eaten half of." },
       },
       choices = {
         { text = "I'll take better care of my clothes, I promise.", next = "BACK", reply = "You won't, darling, but it's sweet of you to say. I'll double the stitching anyway.", fx = { align = { order = 1 } } },

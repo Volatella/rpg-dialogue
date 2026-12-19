@@ -59,7 +59,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I had my head down picking herbs, and then my leg was on fire and something was skittering off into the dunes. Can {pet} smell the venom on me? Then follow the stink back to whatever did this, buddy, and I'll be grateful." },
       },
       choices = {
-        { text = "Next time take a guard. The desert punishes the careless.", next = "BACK", reply = "I know, I know, and next time I'll take three, and I'll make them carry the herbs too, while I count.", fx = { align = { order = 1 } } },
+        { text = "Next time take a guard. The desert punishes the careless.", next = "BACK", reply = "Yeah, yeah, and next time I'll take three, and I'll make them carry the herbs too, while I count.", fx = { align = { order = 1 } } },
         { text = "Bad luck, nothing more. It could have happened to anyone.", next = "BACK", reply = "I keep sayin' so, buddy, but Beetix says it only happens to people who don't watch where they put their feet.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -345,7 +345,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and you still carry your axe like a warrior. Good; the Horde needs more like you out here." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Speak quickly, because the Horde has a war to prepare and I have little patience for talk." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You live. Speak quickly, because the Horde has a war to prepare and I have little patience for talk." },
     { id = "g_main", text = "Lok'tar, warrior! Speak quickly; the Horde has a war to prepare." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Good, the Horde needs every blade, and half of mine are on their backs with the runs from bad oasis water, which is no death for an orc." },
   },
@@ -528,7 +528,7 @@ P:NPC {
     third = "{name} met Merok Longstride, an Alliance war-effort commander at Cenarion Hold.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again, friend! You're one of the few hands out here I'd trust with the front lines." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Glad you're here, friend! You're one of the few hands out here I'd trust with the front lines." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the Hold? Mind where you sit, and mind your business, because I've a front line to keep." },
     { id = "g_main", text = "Well met, friend. You've come to the front lines, then, so mind where you sit; the scorpids got into the latrine trench again." },
     { id = "g_back", when = { metBefore = true }, text = "Good to see you again. The Alliance needs every hand it can get, and my last two went home with sunstroke and a scorpid in the boot." },
@@ -620,7 +620,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "That they don't break, for one. Men break, orcs break, even the Scourge can be scattered, but kill a hundred silithids and the hundred behind them just keep coming, and I've had to rewrite every plan I brought from Stormwind." } },
+      lines = { { id = "xdruid_default", text = "They don't break, for one. Men break, orcs break, even the Scourge can be scattered, but kill a hundred silithids and the hundred behind them just keep coming, and I've had to rewrite every plan I brought from Stormwind." } },
       choices = {
         { text = "Then we hold the line and never give ground.", next = "BACK", reply = "That's the soldier's answer, and it's the one I keep coming back to, though the bugs make every inch of ground cost blood.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Then we strike their hives and stop fighting fair.", next = "BACK", reply = "You may be right, and some nights I lie awake thinking the same, but the Circle would have my head if I gave that order.", fx = { align = { honor = -1 } } },

@@ -474,7 +474,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend. Maces on the left, staves on the right, and the best of both for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Maces left, staves right. Pick one, pay for it, and move along." },
     { id = "g_default", text = "Maces on the left and staves on the right, {class}. Pick one up before you ask the price, because the hand knows before the head does." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Has the last one broken, or have you grown into something heavier?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back so soon? Has the last one broken, or have you grown into something heavier?" },
   },
   notice = {
     { id = "n_caster", cat = "class", when = { class = { "MAGE", "WARLOCK", "PRIEST" } },
@@ -562,7 +562,7 @@ P:NPC {
     },
     mace = {
       lines = {
-        { id = "m_warrior", when = { class = "WARRIOR" }, text = "You have fought armored foes, warrior, so you know an axe skips off good plate. A mace does not care about plate, because it breaks what is underneath and leaves the armor for whoever wants it." },
+        { id = "m_warrior", when = { class = "WARRIOR" }, text = "Any warrior who has fought armored foes knows an axe skips off good plate. A mace does not care about plate, because it breaks what is underneath and leaves the armor for whoever wants it." },
         { id = "m_default", text = "An axe needs an edge, and an edge needs care. A mace needs only an arm, and it works as well on the hundredth blow as on the first." },
       },
       choices = {

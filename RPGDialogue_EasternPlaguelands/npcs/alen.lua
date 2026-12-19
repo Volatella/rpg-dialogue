@@ -68,7 +68,7 @@ P:NPC {
       },
       choices = {
         { text = "They deserve a name and a stone, not a pit.", next = "BACK",
-          reply = "I keep telling the paladins so, and they keep handing me a shovel. Thanks for agreeing with me, anyway; it doesn't happen often.",
+          reply = "Every time I tell the paladins so, they hand me another shovel. Thanks for agreeing with me, anyway; it doesn't happen often.",
           fx = { align = { light = 1 }, opinion = { undeath = "mourn" } } },
         { text = "Dead is dead. Burn it all and move on.", next = "BACK",
           reply = "You've never had to do the burning, I'd wager. You're probably right, mind, and I'm still keeping the box.",

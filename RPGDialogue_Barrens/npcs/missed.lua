@@ -364,7 +364,7 @@ P:NPC {
   nodes = {
     x4_scouts = {
       lines = {
-        { id = "x4_scouts_1", text = "That the cult on Dreadmist Peak lights more fires every week, and that the Kolkar have started watching the peak too, which worries me more. When two enemies start watching the same thing, a third one usually comes out of it." },
+        { id = "x4_scouts_1", text = "They say the cult on Dreadmist Peak lights more fires every week, and that the Kolkar have started watching the peak too, which worries me more. When two enemies start watching the same thing, a third one usually comes out of it." },
       },
       choices = {
         { text = "What do the Kolkar want with the peak?", next = "x4_scouts2" },
@@ -383,7 +383,7 @@ P:NPC {
     },
     x4_lion = {
       lines = {
-        { id = "x4_lion_1", text = "Of course I will, when I can walk without leaning on a stick. That patriarch owes me a hide, and his mate owes me a leg, and I've never yet let a debt go unpaid." },
+        { id = "x4_lion_1", text = "I will, when I can walk without leaning on a stick. That patriarch owes me a hide, and his mate owes me a leg, and I've never yet let a debt go unpaid." },
       },
       choices = {
         { text = "Is it pride, or the hide?", next = "x4_lion2" },

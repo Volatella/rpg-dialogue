@@ -245,7 +245,7 @@ P:NPC {
     third = "{name} met Brog Hamfist, Goldshire's seller of rope, flint and the bags adventurers always need more of.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you, friend. I've rope and flint in, and you always forget one or the other." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a welcome sight. I've rope and flint in, and you always forget one or the other." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Look, don't touch, and pay before you go. I've had enough trouble from you in this inn." },
     { id = "g_stock", text = "Rope, flint, flasks and thread, everything you forgot to pack." },
     { id = "g_new", when = { maxLevel = 6 }, text = "Fresh out of Northshire, are you? You'll want more bags than you think; everyone does." },
@@ -910,7 +910,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Now and then, light mail for the brothers who go out with patrols, because a healer who's dead heals nobody. The Abbey says they should go in robes and trust in the Light, and I argue back, and we're both right, I suppose." } },
       choices = {
         { text = "A healer's faith is armor enough, Krighton.", next = "BACK", reply = "I'll not argue with faith, but I'll argue with an arrow. I'll keep making mail for the brothers who want it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Faith won't stop an arrow. Give them the mail.", next = "BACK", reply = "I keep telling the Abbey so, and they keep telling me about the Light. You and I will get on fine.", fx = { align = { light = -1 } } },
+        { text = "Faith won't stop an arrow. Give them the mail.", next = "BACK", reply = "I've told the Abbey as much, and they keep telling me about the Light. You and I will get on fine.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1223,7 +1223,7 @@ P:NPC {
     third = "{name} met Kurran Steele, who sells cloth and leather beside Corina's forge and quarrels with her quite contentedly.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you, friend! Still not clanking, I see, which shows the good sense of a leather man." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well met, friend! Still not clanking, I see, which shows the good sense of a leather man." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll sell to you, since that's my trade, but you'll get no jokes from me today." },
     { id = "g_leather", text = "Not everyone wants to clank. Come and see what I've got." },
   },
@@ -1569,7 +1569,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I keep stables and hay and whatever's in them, and that's my life, and the animals don't complain about it." } },
+    background = { { id = "tp_bg", text = "Stables and hay and whatever's in them: that's my life, and the animals don't complain about it." } },
     advice = { { id = "tp_ad", text = "Feed your animal before you feed yourself, and it'll remember you for it." } },
     hogger = { { id = "tp_hogger", text = "The horses won't go southwest, where Hogger roams, and I don't make them." } },
     _none = { { id = "tp_none", text = "If it doesn't eat hay, I'm the wrong person." } },
@@ -1908,7 +1908,7 @@ P:NPC {
     },
     teach = {
       lines = {
-        { id = "t_default", text = "That the arcane corrupts only the weak, so strength comes first and pacts come second. Reverse the order and you end up like Morganth, in a tower in Redridge, talking to gnolls." },
+        { id = "t_default", text = "I teach that the arcane corrupts only the weak, so strength comes first and pacts come second. Reverse the order and you end up like Morganth, in a tower in Redridge, talking to gnolls." },
         { id = "t_other", when = { ["not"] = { class = "WARLOCK" } },
           text = "Nothing you'd want, because the darkness hasn't chosen you. Be grateful for that, and go back up the stairs." },
       },
@@ -2436,7 +2436,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "This pier, this lake and these fish, mostly these fish: that's all of me there is." } },
     advice = { { id = "tp_ad", text = "Patience, because the fish have more of it than you, so you'll need to borrow some." } },
     _none = { { id = "tp_none", text = "Ask me about bait; anything else and I'm out of my depth, ha." } },
-    booty_bay = { { id = "tp_booty_bay", text = "I hear the fishing off Booty Bay is the finest in the world, if you can keep the sharks off the line and the pirates off the boat. Here I only have to worry about Matt." } },
+    booty_bay = { { id = "tp_booty_bay", text = "They say the fishing off Booty Bay is the finest in the world, if you can keep the sharks off the line and the pirates off the boat. Here I only have to worry about Matt." } },
     murlocs_east = { { id = "tp_murlocs_east", text = "Something's been chewing my nets near the eastern shore, and I've heard gurgling in the reeds after dark. Remy says murlocs, and for once I believe Remy." } },
     ratchet = { { id = "tp_ratchet", text = "The goblins at Ratchet sell fishing poles with springs in them, and I've heard one took a man's thumb clean off. I'll keep my willow stick, thank you." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "When the Faire's at Goldshire I sell them a barrel of fish every morning, and their cook still says the lake fish taste of mud. He eats them all the same." } },
@@ -2570,7 +2570,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Shaman, that knife won't do for skinning, spirits or not. Let me see it properly." },
       },
       again = {
-        { id = "h_again", text = "Mind the drying rack while you think." },
+        { id = "h_again", text = "Watch your elbows near the drying rack while you think." },
         { id = "h_again2", text = "I can scrape a hide and listen at the same time." },
       },
       choices = {

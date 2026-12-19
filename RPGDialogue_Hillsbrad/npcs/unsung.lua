@@ -77,7 +77,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Once or twice, to see the refugee boats in after the plague, and they carried children up the pier in their arms as if they weighed nothing. Donald still talks about it, though he pretends he doesn't." } },
       choices = {
-        { text = "That's what the Light's knights are for, Lindea.", next = "BACK", reply = "I know it, and I'd never seen it done before then. I'll not forget it, nor will the children, I expect.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "That's what the Light's knights are for, Lindea.", next = "BACK", reply = "That's true, and I'd never seen it done before then. I'll not forget it, nor will the children, I expect.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Carrying children was easy. They should have stopped the plague.", next = "BACK", reply = "Easy to say from here, and I'll not pretend I know what they could have done. They did what they could on my pier, at least.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -197,7 +197,7 @@ P:NPC {
       },
       choices = {
         { text = "Tarren Mill should be taken back.", next = "BACK", reply = "A lot of folk here say the same, and the Marshal hears it every night. I only hope it's somebody else's son who goes to take it.", fx = { align = { order = 1 }, trait = { brave = 1 } } },
-        { text = "Fighting over a hill won't heal those farms.", next = "BACK", reply = "I keep thinking so, and nobody wants to hear it. Swords don't plant crops, and the farmers need help more than glory.", fx = { align = { order = -1 } } },
+        { text = "Fighting over a hill won't heal those farms.", next = "BACK", reply = "I've said so for weeks, and nobody wants to hear it. Swords don't plant crops, and the farmers need help more than glory.", fx = { align = { order = -1 } } },
         { text = "It must have hurt your trade.", next = "tense_trade" },
       },
     },
@@ -441,7 +441,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again! You bought thread last time, so I've been wondering what you're making now." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back! You bought thread last time, so I've been wondering what you're making now." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for more supplies? Thread and dye are on the shelf, and I'll not ask what you're making." },
     { id = "g_shop", text = "Thread, flux, salt and dye for whatever you're making. Have a look round." },
     { id = "g_back", when = { metBefore = true }, text = "Good to see you again! What are you making this time?" },

@@ -326,7 +326,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Make it quick, pal; they get restless, and restless beasts eat profits." },
-        { id = "h_again2", text = "Mind the clock's running, pal, so keep it short." },
+        { id = "h_again2", text = "The clock's running, pal, so keep it short." },
       },
       choices = {
         { text = "Do the winds over the jungle ever turn against your riders?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
@@ -521,7 +521,7 @@ P:NPC {
         { id = "h_alt_class", when = { alt = { sameClass = true } },
           text = "{alt}, another {altclass}, keeps a box in my vault, pal, so I've some idea what your kind deposit, which is mostly loot and occasionally regret. Both are stored at the same rate, and neither one earns interest." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Your coin is welcome in my vault, paladin, and I'd guess you've less of it than a pirate and keep it far more carefully, which makes you my favorite kind of customer." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Of course your coin is welcome in my vault, sweetheart, though I've never yet understood why the faithful keep so little of it." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Your coin is always welcome in my vault, sweetheart, though I've never yet understood why the faithful keep so little of it." },
         { id = "h_shamancl", when = { class = "SHAMAN", faction = "Horde" }, text = "A shaman of the Horde. Your coin is welcome here, and so are you, provided the lightning stays outside the vault, because the vault isn't insured against weather." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "Ah, a person of faith! The Cartel holds relics for many faiths, all of them insured and none of them guaranteed, and yours would be in very good company." },
         { id = "h_hrogue", when = { class = "ROGUE", race = { "Orc", "Troll", "Scourge" } }, text = "Ah. Your account is welcome here, pal, but my vault has three locks, and I'm the only one with all three keys, and I sleep on them." },
@@ -579,7 +579,7 @@ P:NPC {
     },
     both = {
       lines = {
-        { id = "b_default", text = "Of course! War is expensive, and expensive things need banks, so war is very good for banks. I'd serve the Scourge if they paid their fees, though I hear they're poor savers." },
+        { id = "b_default", text = "Absolutely! War is expensive, and expensive things need banks, so war is very good for banks. I'd serve the Scourge if they paid their fees, though I hear they're poor savers." },
         { id = "b_horde", when = { faction = "Horde" },
           text = "Of course, and your gold sits two shelves from an Alliance captain's. Neither of you knows which shelf, and that's how we like it." },
       },
@@ -1184,7 +1184,7 @@ P:NPC {
     bloodsail = { { id = "tp_bloodsail", text = "The Bloodsail wear red bandanas, and I sell red bandanas, and the Blackwater boys get very nervous about it. I've told them it's just a costume, but they don't laugh." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Darkmoon Faire folk buy my costumes by the dozen, pal, because nobody dresses up better than carnival people. They pay well, and they haggle terribly." } },
     gurubashi_arena = { { id = "tp_gurubashi_arena", text = "I sold a pirate hat to a fighter going into the Arena once, and he won the chest wearing it. He said it was lucky, and I've doubled the price since." } },
-    _none = { { id = "tp_none", text = "Never heard of it, buddy, but I could sell you a hat about it." } },
+    _none = { { id = "tp_none", text = "Doesn't ring a bell, buddy, but I could sell you a hat about it." } },
   },
 }
 

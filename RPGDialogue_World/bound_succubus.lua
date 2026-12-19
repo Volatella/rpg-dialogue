@@ -263,7 +263,7 @@ P:Pool {
     legion = {
       lines = {
         { id = "le_default", text = "Every one of my kind served the Legion, from the day Sargeras took us into his great crusade. I walked behind its armies on worlds you'll never hear of, master, and I watched them burn, and some of them were lovely when they burned." },
-        { id = "le_orc", when = { race = "Orc" }, text = "Of course I did, and so did your people, if you think about it. Kil'jaeden's whispers reached Draenor long before the Dark Portal opened, master, and my sisters were there when the Shadow Council was young." },
+        { id = "le_orc", when = { race = "Orc" }, text = "Certainly I did, and so did your people, if you think about it. Kil'jaeden's whispers reached Draenor long before the Dark Portal opened, master, and my sisters were there when the Shadow Council was young." },
       },
       choices = {
         { text = "The Legion lost at Mount Hyjal.", next = "hyjal", fx = { learn = { "burning_legion" } } },
@@ -566,7 +566,7 @@ P:Pool {
         { id = "mw_orc", when = { race = "Orc" }, text = "You want to prove your people wrong, master. Thrall's Horde calls warlocks the shame of the orcs, and you want them to need you, and to have to say thank you through their tusks." },
       },
       choices = {
-        { text = "You're wrong.", next = "me", reply = "Of course I am, master. That's why you're blushing.", fx = { trait = { witty = 1 } } },
+        { text = "You're wrong.", next = "me", reply = "Oh, terribly wrong, master. That's why you're blushing.", fx = { trait = { witty = 1 } } },
         { text = "And you could give it to me, I suppose?", next = "me_offer" },
       },
     },

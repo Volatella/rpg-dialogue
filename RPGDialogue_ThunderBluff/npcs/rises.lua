@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_rise", when = { origin = "tauren_spirit_rise" }, text = "Ah, the water-carrier! You used to haul jugs past my door for the seers every morning, and now I'm told the elements speak to you. Do tell them the smell from my workshop is entirely deliberate." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away} and still breathing, which puts you well ahead of my samples. Do come in." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "The tauren are whispering that one of them believed a tale of yours, and I find that terribly amusing. They're such trusting creatures, aren't they?" },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear one of your fibs was seen through up on the rises. A pity, really, because a lie should be handled with the same care as any other poison." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "So one of your fibs was seen through up on the rises. A pity, really, because a lie should be handled with the same care as any other poison." },
   },
   notice = {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
@@ -622,7 +622,7 @@ P:NPC {
     { id = "g_hi", text = "Stand firm, young one. The bluffs are high, and the wind is not kind to the unsteady." },
     { id = "g_away", when = { away = 14 }, text = "It has been {away}, young one, and I hope you kept your stance while you were gone. Show me." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown strong since you first stood in my ring, and you hold yourself steadier on the bluffs now. Remember that strength is for protecting the herd." },
-    { id = "g_word_intimidated", when = { word = "intimidated" }, text = "I hear you made someone in the city back down. Strength that frightens our own people protects no one, so be careful with it." },
+    { id = "g_word_intimidated", when = { word = "intimidated" }, text = "The rises are saying you made someone in the city back down. Strength that frightens our own people protects no one, so be careful with it." },
   },
   start = "hello",
   nodes = {
@@ -796,7 +796,7 @@ P:NPC {
       lines = { { id = "ws_default", text = "Now you go where the true dangers are, into the Spire of Blackrock and the poisoned lands of the east, and you come home to guard the bluffs between. And when you're tired of that, you come back here and teach, because that's what the Ragetotem have always done." } },
       choices = {
         { text = "I'll come back and teach the young ones.", next = "w_road", reply = "The herd will be safe long after both of us are gone.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I've earned the right to wander. I'll go where I please.", next = "w_road", reply = "You have earned it, and I won't argue. Come home now and then, at least.", fx = { align = { order = -1 } } },
+        { text = "I've earned the right to wander. I'll go where I please.", next = "w_road", reply = "It's earned, and I won't argue it. Come home now and then, at least.", fx = { align = { order = -1 } } },
         { text = "Back to the road.", next = "w_road" },
       },
     },

@@ -572,7 +572,7 @@ P:NPC {
     { id = "g_prejlock1", when = { prejudiced = true }, text = "Elune's altars in these hills were defiled once by those who bargained with demons. I'll not walk them lightly beside one of you." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've walked the hills with me and the altars stayed quiet. I'm still wary of you, but I'll take your company." },
     { id = "g_default", text = "Elune's light on you, traveller. Have you come to walk with me to the altar?" },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! I hoped you would, because the road to the altar is no safer than it was." },
+    { id = "g_back", when = { metBefore = true }, text = "Thank Elune, you're back! I hoped you would be, because the road to the altar is no safer than it was." },
   },
 
   notice = {
@@ -608,7 +608,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "I don't know, and the elder priestesses would scold me for saying it. But both kindle a flame in the dark, and that's all I'm trying to do at the altars, so if you come with me and stand guard while I light the torches, I won't ask whose name you whisper." } },
       choices = {
         { text = "I'll stand guard, whatever names we pray to.", next = "BACK", reply = "Then we'll have two flames against the dark, and that's more than I had this morning. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I'll guard you, but my faith is my own, priestess.", next = "BACK", reply = "Of course it is, and I'd never ask you to change it. I'm just glad of your company on the road.", fx = { align = { light = -1 } } },
+        { text = "I'll guard you, but my faith is my own, priestess.", next = "BACK", reply = "It is, and I'd never ask you to change it. I'm just glad of your company on the road.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -671,7 +671,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "A priestess of Elune knows exactly what you've bound. Speak, but keep your distance from me and from the altars." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You return. The moonlight doesn't flinch from you as much as I'd feared. What do you need?" },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "There you are again. The moonlight doesn't flinch from you as much as I'd feared. What do you need?" },
         { id = "h_lockcl", when = { class = "WARLOCK" },
           text = "Whatever you carry doesn't sit easily with a priestess of Elune, but the hills are dangerous, and two walk to the altars more safely than one." },
         { id = "h_apaladin", when = { class = "PALADIN" },

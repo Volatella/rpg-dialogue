@@ -91,7 +91,7 @@ P:NPC {
         { id = "bl2_default", text = "In death, and in the Undercity's libraries afterwards, and that is all you will hear of it. Knowledge does not care where it was found, {class}, only how it is used." },
       },
       choices = {
-        { text = "Some knowledge is too dangerous to keep.", next = "BACK", reply = "You have not been dead long enough to know what is dangerous, and I will leave it at that.", fx = { align = { light = 1 }, opinion = { necromancy = "dangerous" } } },
+        { text = "Some knowledge is too dangerous to keep.", next = "BACK", reply = "Only the long dead know what is truly dangerous, and I will leave it at that.", fx = { align = { light = 1 }, opinion = { necromancy = "dangerous" } } },
         { text = "Any weapon is worth having against our enemies.", next = "BACK", reply = "Precisely, and if more of the living understood that, there would be fewer of us needed to remind them.", fx = { align = { light = -1 }, opinion = { necromancy = "useful" } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

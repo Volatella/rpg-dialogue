@@ -76,7 +76,7 @@ P:NPC {
         { id = "h_again2", text = "Quick, then; I'm on watch." },
       },
       choices = {
-        { text = "Every missing name in the tally deserves a proper search.", next = "BACK", reply = "I keep it so somebody knows where to start looking. Most of the searches end at a grave, but at least they end.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Every missing name in the tally deserves a proper search.", next = "BACK", reply = "That way somebody knows where to start looking. Most of the searches end at a grave, but at least they end.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Strike the missing off quickly; searching just loses more men.", next = "BACK", reply = "That's sense, of a sort, and the Commander says it too. I still keep their names a week longer than I should.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "How many don't come back?", next = "tally" },
         { text = "What's the worst thing on these roads?", next = "worst" },
@@ -739,7 +739,7 @@ P:NPC {
     join = {
       lines = { { id = "j_default", text = "My older brother served before me, until the worgen took him near the Hushed Bank. I joined the week after we buried his boots, because that's all they found, and I mean to finish what he started." } },
       choices = {
-        { text = "Vengeance won't bring him back.", next = "BACK", reply = "I know that. But it might stop them taking someone else's brother.", fx = { align = { light = 1 } } },
+        { text = "Vengeance won't bring him back.", next = "BACK", reply = "Maybe so. But it might stop them taking someone else's brother.", fx = { align = { light = 1 } } },
         { text = "Make them pay for every drop.", next = "BACK", reply = "Every drop, friend. Every last one of them.", fx = { align = { light = -1 } } },
       },
     },
@@ -805,7 +805,7 @@ P:NPC {
     third = "{name} met Watcher Gelwin of the Night Watch on the road north of the Rotting Orchard.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you on this road again, and I don't mind admitting I feel a good deal better with you on it, {class}." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's a relief to see you on this road again, and I don't mind admitting I feel a good deal better with you on it, {class}." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "On this road again, are you? Fine, {class}, but if Stitches comes, I won't be counting on you." },
     { id = "g_default", text = "Keep your blade loose, {class}. This stretch of road is where the abomination walks." },
     { id = "g_back", when = { metBefore = true }, text = "Back on this road? Then you're braver than me, and I'm paid to be here." },
@@ -1327,7 +1327,7 @@ P:NPC {
       again = { { id = "h_again", text = "Glad of the conversation, truly. What else?" } },
       choices = {
         { text = "Send the letters; your family deserves the truth.", next = "BACK", reply = "The truth would have them selling the farm and walking back to Elwynn, and maybe they should. I'll think on it, I promise.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Let them believe all is well; what they don't know won't hurt.", next = "BACK", reply = "I keep telling myself so, but every letter I fold away feels like a lie. It hasn't made me feel any better yet.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Let them believe all is well; what they don't know won't hurt.", next = "BACK", reply = "Every night I tell myself so, but every letter I fold away feels like a lie. It hasn't made me feel any better yet.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Do you regret coming here?", next = "regret" },
         { text = "What's on your mind?", next = "letters" },
         { text = "Tell me about your sister.", next = "xsister" },
@@ -1756,7 +1756,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back once more. I'd hoped you'd forgotten the way here, but it seems the dead aren't the only ones who can't stay buried." },
     { id = "g_default", text = "Quietly, now. Nobody is supposed to know we're here, and I'd like to keep it that way." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "You've wandered somewhere you shouldn't have, living one. Walk away, and we'll both pretend this never happened." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. I hope nobody followed you." },
+    { id = "g_back", when = { metBefore = true }, text = "Back, are you? I hope nobody followed you." },
   },
   start = "hello",
   nodes = {
@@ -1828,7 +1828,7 @@ P:NPC {
       choices = { { text = "I'll mind the Watch. Something else.", next = "BACK" } },
     },
     watchpost = {
-      lines = { { id = "wp_default", text = "You have an eye for it. The road below shows me everything that comes up from Raven Hill, and the trees show nothing of us, which is exactly how a deathstalker likes a camp." } },
+      lines = { { id = "wp_default", text = "Your eye is sharp. The road below shows me everything that comes up from Raven Hill, and the trees show nothing of us, which is exactly how a deathstalker likes a camp." } },
       choices = { { text = "I'll remember the spot. Something else.", next = "BACK" } },
     },
     truce = {

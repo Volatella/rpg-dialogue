@@ -29,7 +29,7 @@ P:NPC {
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "The hall talks, and it says you were caught in a lie. I served liars once, {class}, and I left the Horde over it, so think on that." },
     { id = "g_word_helped", when = { word = "helped" }, text = "They say in the Valley of Strength that you've been helping where you could. That is what the Warchief built this city for." },
     { id = "g_op_soft", when = { gossip = { topic = "warchief", stance = "soft" } }, text = "The hall tells me you think the Warchief soft. Come and say it to my face, {class}, and I'll tell you what soft looked like in the internment camps." },
-    { id = "g_op_jaina", when = { gossip = { topic = "jaina", stance = "distrust" } }, text = "I hear you still think the Lady of Theramore will betray us. Perhaps she will, but orcs said the same of me once, and they were wrong." },
+    { id = "g_op_jaina", when = { gossip = { topic = "jaina", stance = "distrust" } }, text = "They tell me you still think the Lady of Theramore will betray us. Perhaps she will, but orcs said the same of me once, and they were wrong." },
   },
 
   notice = {
@@ -365,7 +365,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "At your age I was a worse soldier than you, {class}, because you seem to know what you fight for. I had to lose everything before I learned that much." },
-      { id = "rg_2", when = { fondness = "earned" }, text = "You have done right by me and asked nothing for it. A human did the same for me once in Lordaeron, and I have measured people by that ever since." },
+      { id = "rg_2", when = { fondness = "earned" }, text = "Twice now you've done right by me and asked nothing for it. A human did the same for me once in Lordaeron, and I have measured people by that ever since." },
       { id = "rg_3", when = { fondness = "values" }, text = "You keep your honor where I can see it, and you don't make a show of it. That is the kind of orc Thrall hoped to raise from the camps, whatever blood you carry." },
       { id = "rg_al", when = { alignment = { axis = "honor", min = 30 } }, text = "Your word holds, {name}, and the hall knows it. In the old Horde we had strength to spare and no word worth anything, so I value yours above most things here." },
     },

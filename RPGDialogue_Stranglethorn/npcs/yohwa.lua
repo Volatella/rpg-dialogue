@@ -43,7 +43,7 @@ P:NPC {
     },
     w8_drill2 = {
       lines = {
-        { id = "w8_drill2_a", text = "Of course they resent it, and they're meant to. A soldier who's busy hating his sergeant isn't lying awake thinking about the friends he left in that compound, and that's worth more to me than their love." },
+        { id = "w8_drill2_a", text = "They resent it, and they're meant to. A soldier who's busy hating his sergeant isn't lying awake thinking about the friends he left in that compound, and that's worth more to me than their love." },
       },
       choices = {
         { text = "I'll be there at dawn.", next = "BACK" },

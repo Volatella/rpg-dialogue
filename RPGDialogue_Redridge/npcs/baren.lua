@@ -15,9 +15,9 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you. Mind the planks, but I'll not mind you; you're always welcome here." },
+    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a welcome face. Mind the planks, but I'll not mind you; you're always welcome here." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Mind the planks, and mind your step around me." },
-    { id = "g_dock", text = "Mind the planks; the third one's loose, and the fourth too, now I think of it." },
+    { id = "g_dock", text = "Step careful on the planks; the third one's loose, and the fourth too, now I think of it." },
     { id = "g_fins", when = { questActive = TODO_QUEST("Murloc Poachers") }, text = "Fins? Bring me fins, because every fin's a fish saved." },
     { id = "g_after", when = { questDone = TODO_QUEST("Murloc Poachers") }, text = "The nets came up full this morning, full! I'd half forgotten what that looked like." },
   },

@@ -322,7 +322,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the valley from Dun Baldar's bridge down to the Field of Strife, and every mine and tower in between. Ask me about Alterac and I'll talk yer ear off." } },
+    knows = { { id = "tp_knows", text = "There's no corner o' the valley I don't know, from Dun Baldar's bridge down to the Field of Strife, and every mine and tower in between. Ask me about Alterac and I'll talk yer ear off." } },
     advice = { { id = "tp_ad", text = "Wear wool under yer mail, carry more bandages than ye think ye need, and never chase a wolf rider into the trees." } },
     alterac = { { id = "tp_alterac", text = "The old kingdom's gone to ogres and bandits, but the valley in the south of those mountains is ours, and we mean to keep it.", next = "valley" } },
     _none = { { id = "tp_none", text = "That's not a thing they teach in the Stormpike Guard, friend. Ask me about the valley and I'll be more use to ye." } },
@@ -345,9 +345,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the wolves know your scent. Lok'tar, friend; the Frostwolf Clan is glad to see you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The dwarves have not stopped digging, so neither should you, and I have little time to talk." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back. The dwarves have not stopped digging, so neither should you, and I have little time to talk." },
     { id = "g_default", text = "Lok'tar. If you have the stomach for the cold, the Frostwolf Clan has need of you." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Good, because the dwarves have not stopped digging since we last spoke." },
+    { id = "g_back", when = { metBefore = true }, text = "You're back. Good, because the dwarves have not stopped digging since we last spoke." },
     { id = "g_marks", when = { carrying = { 20560, min = 3 } }, text = "You carry the marks of many victories in the valley. The clan will hear of it, and the wolves will know your scent." },
     { id = "g_mark_one", when = { carrying = 20560 }, text = "You have stood in Alterac's snow with us, and I can see the mark of it in your pack. Come and speak with me." },
     { id = "g_honored", when = { reputation = { faction = "Frostwolf Clan", min = "honored" } }, text = "A friend of the clan stands before me, and Drek'Thar knows your name. Speak, and be welcome." },
@@ -459,7 +459,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "fc_default", text = "Of course they do, for every thief says the dog bit first. We have lived and buried our dead in Alterac for longer than most of the Horde has had a home, and when strangers come with picks and walls, a Frostwolf does not wait to be asked politely." },
-        { id = "fc_tauren", when = { race = "Tauren" }, text = "Of course they do, for every thief says the dog bit first. You of all people know what it is to watch strangers dig into the land your ancestors sleep in, and to be called the savage for defending it." },
+        { id = "fc_tauren", when = { race = "Tauren" }, text = "They would say so, for every thief says the dog bit first. You of all people know what it is to watch strangers dig into the land your ancestors sleep in, and to be called the savage for defending it." },
       },
       choices = {
         { text = "A home is held by strength. Drive them out.", next = "BACK", reply = "Lok'tar, now you speak like a Frostwolf! We will drive them back down the mountain, and every dwarf who flees will carry the tale of our strength to Ironforge.", fx = { opinion = { alterac_valley = "frostwolf" }, align = { honor = 1 }, affinity = 1 } },
@@ -620,7 +620,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the valley from the gates of Frostwolf Keep to the bridge of Dun Baldar, and the names of the clan's dead in between. Ask me of Alterac, and I will answer." } },
+    knows = { { id = "tp_knows", text = "The valley is my home, from the gates of Frostwolf Keep to the bridge of Dun Baldar, and the names of the clan's dead in between. Ask me of Alterac, and I will answer." } },
     advice = { { id = "tp_ad", text = "Respect the cold, guard the towers, and never fight in the snow alone. The dwarves are slow, but they do not stop." } },
     alterac = { { id = "tp_alterac", text = "The human kings ruled those mountains once, but the southern valley has been Frostwolf land for longer than they bothered to remember.", next = "clan" } },
     _none = { { id = "tp_none", text = "The elders never taught me that. Ask me of the valley, and I will tell you what I know." } },

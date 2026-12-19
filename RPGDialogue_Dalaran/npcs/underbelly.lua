@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Hey, pal, you're back! Still lookin' around, or lookin' for me? 'Cause only one of those does anything for my margins." },
     { id = "g_away", when = { away = 14 }, text = "Hey, neighbour, back after {away} away! I've rescued a whole lotta stuff since you left, and some of it's even for sale, at a very reasonable markup." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Word is you pulled a fast one on somebody upstairs, sweetheart, and by my last copper, that's the most Dalaranian thing I've heard all week. A fellow citizen after my own heart, that's what you are." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you sweet-talked somebody in the city round to your way of thinkin'. Nice work, pal, but don't try it on me, 'cause I'm the one who wrote the sales pitch." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Word on the street is you sweet-talked somebody in the city round to your way of thinkin'. Nice work, pal, but don't try it on me, 'cause I'm the one who wrote the sales pitch." },
   },
 
   notice = {

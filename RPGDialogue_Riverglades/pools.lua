@@ -22,7 +22,7 @@ P:Pool {
   },
   react = { { id = "r_stealth", on = "stealth", text = "Out from behind that barrel, you. Nobody creeps around this keep but us." } },
   lines = {
-    { id = "l_default", text = "Mind the ditches outside the gate. The Commander had them dug after the cult burned the village of Sunnyglade, and nobody's dared fill them since." },
+    { id = "l_default", text = "Watch your footing by the ditches outside the gate. The Commander had them dug after the cult burned the village of Sunnyglade, and nobody's dared fill them since." },
     { id = "l_hero", when = { townStanding = { town = "farholde", min = 30 } },
       text = "The Commander says you can be trusted. Sentries don't say that out loud, but we're thinking it." },
     { id = "l_distrust", when = { townStanding = { town = "farholde", max = -20 } },
@@ -93,7 +93,7 @@ P:Pool {
   },
   greetings = {
     { id = "yg0", when = { race = "Human" }, text = "Another human face! You're a long way from Stormwind. Grab a trowel if you're staying." },
-    { id = "g_default", text = "Mind the mortar." } },
+    { id = "g_default", text = "Don't step in the mortar." } },
   lines = {
     { id = "yl0", text = "I had a farm on the other side of the river, before the Twilight burned it. Now I build walls for the Brotherhood and hope they stand longer than my barn did." },
     { id = "yl1", text = "Bertrand says we'll have the north wall finished by the next full moon. If the cultists don't come back and knock it down first, that is." },

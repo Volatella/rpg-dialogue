@@ -17,14 +17,14 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ach, it's you! Come up, friend, for I've a new story tae tell, an' ye're the only one who ever lets me finish them." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "State yer business, an' be quick about it, for the kobolds don't wait, an' neither will I for the likes o' you." },
-    { id = "g_prejlock1", when = { prejudiced = true }, text = "I know that stink, an' it's no' the mines. Ye're a warlock, an' I'd sooner ye kept movin'." },
+    { id = "g_prejlock1", when = { prejudiced = true }, text = "There's a stink on ye, an' it's no' the mines. Ye're a warlock, an' I'd sooner ye kept movin'." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I held this valley when the Horde came through wi' their warlocks, an' I've no' forgotten. What d'ye want?" },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "Ye've done honest work in this valley, I'll grant that. I'm still keepin' an eye on ye, mind." },
     { id = "g_post", text = "State yer business, and be quick about it. The kobolds don't wait for pleasantries." },
     { id = "g_back", when = { metBefore = true }, text = "There ye are. Good, I've work, an' ye've the look o' someone who finishes it." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, an' the kobolds didnae miss ye one bit. I did, a wee bit, fer the work's piled up." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've grown a fair bit o' muscle since ye last took work from me. Nearly enough tae match my own exploits, if ye keep at it." },
-    { id = "g_word_intim", when = { word = "intimidated" }, text = "I hear ye've been leanin' on folk about Thelsamar. Lean on the troggs instead, fer they've earned it an' the townsfolk havenae." },
+    { id = "g_word_intim", when = { word = "intimidated" }, text = "Folk in Thelsamar say ye've been leanin' on them. Lean on the troggs instead, fer they've earned it an' the townsfolk havenae." },
   },
 
   notice = {
@@ -239,7 +239,7 @@ P:NPC {
     mine_why = {
       lines = { { id = "mw_default", text = "Dun Algaz eats men like bread, and the troggs keep us busy at every gate. So I hire strangers, and I don't apologise for it." } },
       choices = {
-        { text = "Hiring strangers is how the Loch stays free. Good.", next = "mine_end", reply = "Aye, an' strangers come cheaper than funerals, I'll grant ye that.", fx = { align = { order = -1 } } },
+        { text = "Hiring strangers is how the Loch stays free. Good.", next = "mine_end", reply = "Fair enough, an' strangers come cheaper than funerals, I'll grant ye that.", fx = { align = { order = -1 } } },
         { text = "The King should send more soldiers, not rely on strays.", next = "mine_end", reply = "Tell that tae the King, then, for he's no' listenin' tae me, an' until he does I hire who I can get.", fx = { align = { order = 1 } } },
         { text = "What happens when the mine's clear?", next = "mine_end" },
       },
@@ -326,7 +326,7 @@ P:NPC {
         { id = "dw_uld2_default", text = "The very same, the makers o' the world, if ye believe the League's scholars. They say the titans carved dwarves out o' the stone an' left us their halls tae find. I say they could've left us fewer troggs." },
       },
       choices = {
-        { text = "Then digging up Uldaman is the dwarves' birthright.", next = "BACK", reply = "Aye, an' Ironband an' the League would cheer ye for sayin' so. Just remember it's my gate the birthright comes crawlin' through.", fx = { align = { order = 1 } } },
+        { text = "Then digging up Uldaman is the dwarves' birthright.", next = "BACK", reply = "Ironband an' the League would cheer ye for sayin' so. Just remember it's my gate the birthright comes crawlin' through.", fx = { align = { order = 1 } } },
         { text = "Some vaults are sealed for good reason.", next = "BACK", reply = "Aye, a thought I've had on a dark night or two. Don't let Prospector Ironband hear ye say it, though, or ye'll get a lecture.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Cobbleflint.", next = "BACK" },
       },
@@ -514,7 +514,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ach, it's you, an' welcome. Ye've walked this road honest every time, an' I'll stop starin' at ye for good, I think." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Halt, an' let me see yer face. Aye, it's you, an' I'd sooner it was an orc, if I'm honest." },
-    { id = "g_prejlock1", when = { prejudiced = true }, text = "I know a warlock when I see one, an' I'm lookin' at one now. Keep walkin', or keep yer hands still." },
+    { id = "g_prejlock1", when = { prejudiced = true }, text = "There's a warlock standin' in front o' me, sure as stone. Keep walkin', or keep yer hands still." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "The orcs that overran this valley in the war had yer sort wi' them, an' I watched what they did tae my friends. Speak fast." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "Ye've walked this road enough times wi'out callin' up anythin' foul. I'll stop starin', but I'll no' stop watchin'." },
     { id = "g_pass", text = "Halt, and let me see yer face. Right, ye're no' an orc, so come in." },
@@ -675,7 +675,7 @@ P:NPC {
     },
     xorig_algaz = {
       lines = {
-        { id = "xoalgaz_default", text = "Aye, an' it bothers me too, for it's never once stopped risin' in all the years I've stood here. I mind yer face from the night roster, though ye had less grey in yer beard then. Did ye ever get a full night's sleep, after?" },
+        { id = "xoalgaz_default", text = "Och, it bothers me too, for it's never once stopped risin' in all the years I've stood here. I mind yer face from the night roster, though ye had less grey in yer beard then. Did ye ever get a full night's sleep, after?" },
       },
       choices = {
         { text = "Not one, Rockgar.", next = "BACK", fx = { trait = { stern = 1 } } },
@@ -855,7 +855,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Shaman, please! Could you ask the earth where my spanner went? And my screwdriver, and my blastencapper, and, well, everything?" },
       },
       again = {
-        { id = "h_again", text = "You have my attention, mostly, about seventy percent of it, which is very good for me." },
+        { id = "h_again", text = "My attention is yours, mostly, about seventy percent of it, which is very good for me." },
         { id = "h_again2", text = "Yes, yes, what is it? I've a theory brewing, and possibly a small fire, so be quick." },
       },
       choices = {

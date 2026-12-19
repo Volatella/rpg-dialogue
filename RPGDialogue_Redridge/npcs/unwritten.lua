@@ -164,7 +164,7 @@ P:NPC {
     third = "{name} met Madison, a little girl of Lakeshire.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I found a shiny thing by the lake, and I'm only showing you, nobody else." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're here! I found a shiny thing by the lake, and I'm only showing you, nobody else." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Go away. I don't like you very much, and Mama says I don't have to talk to you." },
     { id = "g_default", text = "Hello! Are you an adventurer? You look like an adventurer, because you've got a sword and you're all dirty." },
   },
@@ -195,7 +195,7 @@ P:NPC {
     },
     d6_flower2 = {
       lines = {
-        { id = "d6_flower2_a", text = "That the bridge gets fixed, so Mama's cousin can come and visit, and that the gnolls go away, and a pony. The pony's the one I wish for most, but don't tell Mama, because she says ponies eat too much." },
+        { id = "d6_flower2_a", text = "I wish that the bridge gets fixed, so Mama's cousin can come and visit, and that the gnolls go away, and a pony. The pony's the one I wish for most, but don't tell Mama, because she says ponies eat too much." },
       },
       choices = {
         { text = "I hope your wishes come true.", next = "BACK" },

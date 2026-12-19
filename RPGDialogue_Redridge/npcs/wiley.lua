@@ -75,14 +75,14 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "They hire anyone who can swing a weapon and keep their mouth shut, and most warriors can do one of those. Stoutmantle would pay you better, but the Brotherhood pays sooner, and some folk prefer that." } },
       choices = {
         { text = "I'll fight for Stoutmantle. The Defias get nothing from me.", next = "BACK", reply = "Good, because Gryan saved my neck once and I'd hate to see you sold for less than he paid. Just keep your eyes open at Sentinel Hill.", fx = { align = { honor = 1 } } },
-        { text = "Sooner pay sounds better. I'll hear their offer.", next = "BACK", reply = "Of course you will, and they'll be glad of the sword. I'll be sure to tell Gryan which side of the ledger you landed on.", fx = { align = { honor = -1 } } },
+        { text = "Sooner pay sounds better. I'll hear their offer.", next = "BACK", reply = "I thought you might, and they'll be glad of the sword. I'll be sure to tell Gryan which side of the ledger you landed on.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Wiley.", next = "BACK" },
       },
     },
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "That the gnolls know them better than the guard does, and the Blackrock know them better than the gnolls. A hunter who can track a gnoll back to its camp could learn who's paying whom, and I'd pay to hear it." },
+        { id = "xhuntcl_default", text = "Here's what I know: the gnolls know them better than the guard does, and the Blackrock know them better than the gnolls. A hunter who can track a gnoll back to its camp could learn who's paying whom, and I'd pay to hear it." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} has its eye on my drink, {class}, and it can have the rest, because I don't like the look of it either." },
       },
       choices = {

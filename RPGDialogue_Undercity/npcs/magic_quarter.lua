@@ -19,7 +19,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, and still in one piece. I'm almost pleased, and pleasure is a rare thing in my lessons. Come in." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my circles? Mind the chalk, because some of those lines are holding something in, and I'd like them to keep holding it." },
-    { id = "g_default", text = "Mind the chalk on the floor. Some of those lines are holding something in, and I prefer that they go on holding it." },
+    { id = "g_default", text = "Careful of the chalk on the floor. Some of those lines are holding something in, and I prefer that they go on holding it." },
     { id = "g_back", when = { metBefore = true }, text = "Still in one piece, which puts you ahead of a few of my students." },
     { id = "g_summons", when = { questActive = TODO_QUEST("Halgar's Summons") }, text = "So Ageron managed to find you. Let's waste no time on pleasantries, since there is a great deal you still have to learn and I have no intention of teaching it twice." },
     { id = "g_grimoire", when = { questActive = TODO_QUEST("Creature of the Void") }, text = "No grimoire under your arm, I see. Perrine is still sitting on it in his tower, and every day he keeps it is a day I've wasted on you." },
@@ -349,7 +349,7 @@ P:NPC {
       lines = { { id = "bm_default", text = "I try not to wonder where they are, because the answer is either the Plaguelands or somewhere I'll never be welcome again. Neither is a thought worth keeping, so I keep chalk instead." } },
       choices = {
         { text = "Remembering them is worth the ache.", next = "BACK", reply = "Perhaps it is, for some. For me it's an ache I can't afford, so I keep the chalk.", fx = { align = { light = 1 } } },
-        { text = "Best to bury it, Kerwin.", next = "BACK", reply = "I keep telling myself so, and the chalk agrees. Thank you for not making it harder.", fx = { align = { light = -1 } } },
+        { text = "Best to bury it, Kerwin.", next = "BACK", reply = "Every night I tell myself so, and the chalk agrees. Thank you for not making it harder.", fx = { align = { light = -1 } } },
       },
     },
 

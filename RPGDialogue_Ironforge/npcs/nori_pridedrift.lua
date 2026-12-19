@@ -17,7 +17,7 @@ P:NPC {
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! Have a cup o' mornbrew, it's scaldin', just how ye like it!" },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Och, it's yerself. Mind the pot, an' mind yerself." },
-    { id = "g_brew", text = "Mind the pot, it's scaldin'! That's the whole point o' mornbrew, mind." },
+    { id = "g_brew", text = "Careful, the pot's scaldin'! That's the whole point o' mornbrew, mind." },
     { id = "g_back", when = { metBefore = true }, text = "There ye are! I don't suppose ye've seen a stray mug lyin' about, have ye?" },
     { id = "g_run", when = { questActive = TODO_QUEST("Scalding Mornbrew Delivery") }, text = "Why are ye still standin' here? It's goin' cold, run!" },
     { id = "g_mug", when = { questActive = TODO_QUEST("Bring Back the Mug") }, text = "Ye've got my mug? Oh, bless ye, I'm down tae three." },
@@ -168,7 +168,7 @@ P:NPC {
       },
     },
     customers_grelin = {
-      lines = { { id = "cg_default", text = "Aye, an' that's why I'm always late fer Durnan, for Grelin's on the way an' he's no' a patient dwarf before his cup. Don't tell Durnan I put Grelin first." },
+      lines = { { id = "cg_default", text = "That's why I'm always late fer Durnan, for Grelin's on the way an' he's no' a patient dwarf before his cup. Don't tell Durnan I put Grelin first." },
       },
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 1 } } },
     },

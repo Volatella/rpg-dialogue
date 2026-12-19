@@ -14,7 +14,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you! I'd know your step anywhere, friend, after you walked me out of that cell. Every night I give thanks I'm not still rotting in Northwatch." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep your voice down, whoever you are. I've had enough trouble from strangers since Northwatch, and I'm in no hurry to trust another one." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Not so loud, whoever you are. I've had enough trouble from strangers since Northwatch, and I'm in no hurry to trust another one." },
     { id = "g_hush", text = "Quietly, please, because the guards come round every few minutes." },
     { id = "g_escort", when = { questActive = TODO_QUEST("Free From the Hold") }, text = "Lead on, and quickly, before they notice the empty cell. Ratchet is north up the coast, and I'll follow as close as your shadow." },
   },
@@ -70,7 +70,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Keep your voice down, please, because the guards don't like me talking. My name's Gilthares Firebough, and I crewed for Captain Brightsun out of Ratchet until Northwatch's guns put our ship on the rocks." },
+        { id = "h_default", key = true, text = "Hush, please, because the guards don't like me talking. My name's Gilthares Firebough, and I crewed for Captain Brightsun out of Ratchet until Northwatch's guns put our ship on the rocks." },
         { id = "h_alliance", when = { faction = "Alliance" },
           text = "You wear Alliance colours, so I suppose you'll be calling the guards on me. Before you do, hear me out, because I'm no soldier, only a deckhand who washed up on the wrong beach." },
         { id = "h_before", when = { faction = "Horde", questBefore = TODO_QUEST("Free From the Hold") },

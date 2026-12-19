@@ -23,7 +23,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the spirits stir gladly at your step. Sit, friend, and let us speak of the elements as old companions do." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The spirits are wary of you today, and I am inclined to listen to them. Speak, and I will hear you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you come. The spirits are wary of you today, and I am inclined to listen to them. Speak, and I will hear you." },
     { id = "g_default", text = "Be welcome under this roof, traveler. The Hold is loud, but the spirits are patient with noise, and so am I." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and the winds came with you. Sit a moment, if your feet will let you." },
     { id = "g_dark", when = { questActive = TODO_QUEST("The Darkreaver Menace") }, text = "You carry the weight of Scholomance on your shoulders already, I can see it. Darkreaver still waits in those halls, and the Earth Mother grows tired of waiting with him." },
@@ -600,7 +600,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     tauren = {
-      lines = { { id = "ta_default", text = "I know it, and I've taken up the habit. I say a word over each carcass now, quietly, since the grunts would laugh. I don't know who hears it, but the knife goes cleaner after." } },
+      lines = { { id = "ta_default", text = "No need to tell me; I've taken up the habit. I say a word over each carcass now, quietly, since the grunts would laugh. I don't know who hears it, but the knife goes cleaner after." } },
       choices = { { text = "The Earth Mother hears it. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     lw = {
@@ -930,7 +930,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I'm Kor'jus, and I grow mushrooms here in the Cleft, where the sun never comes to dry them out. Most people walk past my door to see the warlocks, but sooner or later everyone gets hungry." },
       },
       again = {
-        { id = "h_again", text = "Mind the spores on your sleeve, friend, and talk while I turn the beds." },
+        { id = "h_again", text = "Brush those spores off your sleeve, friend, and talk while I turn the beds." },
         { id = "h_again2", text = "Mushrooms don't run off, and neither will I. What more?" },
         { id = "h_again3", text = "Take your time. Nothing down here grows quickly, and I've learned not to either." },
       },
@@ -1180,7 +1180,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Fruit, friend! Fresh, sweet, and here, a little extra for you, on me!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Fruit. Fresh. Pay for it, please, and don't squeeze it." },
     { id = "g_default", text = "Fruit, fresh from the coast and the Barrens! Something sweet before you go back to all that meat." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back, good. I kept the best apples aside, or I meant to." },
+    { id = "g_back", when = { metBefore = true }, text = "You're back for more, good. I kept the best apples aside, or I meant to." },
   },
   notice = {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
@@ -1321,7 +1321,7 @@ P:NPC {
     { id = "g_rep1", when = { rep = { faction = "Orgrimmar", min = "Friendly" } }, text = "The guard knows your name, and they know it well. Walk the city with your head up." },
     { id = "g_default", text = "This is the Hall of Legends. Speak quietly, and only if you have earned the right to be here." },
     { id = "g_back", when = { metBefore = true }, text = "Throm-ka. Have you climbed any higher since we last spoke?" },
-    { id = "g_away", when = { away = 14 }, text = "You have been absent from the Hall. I trust the time was spent where the tally is kept, and not where it is talked about." },
+    { id = "g_away", when = { away = 14 }, text = "The Hall has missed your face. I trust the time was spent where the tally is kept, and not where it is talked about." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
@@ -1457,7 +1457,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Peace, friend. Even in the Hall of Legends, a friend is welcome." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Peace, traveler. Even in the Hall of Legends, I keep my eye on troublemakers." },
     { id = "g_default", text = "Peace, traveler. Even in the Hall of Legends, a little quiet is welcome." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. May the Earth Mother have kept you safe on the field." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. May the Earth Mother have kept you safe on the field." },
   },
   notice = {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
@@ -1491,7 +1491,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "What more would you ask of me? I have a tabard to mend, but my hands can work while we talk." },
         { id = "h_again2", text = "Some folk find the Hall's quiet troubling. If you don't, talk on." },
-        { id = "h_again3", text = "I am listening. There is no hurry in me, whatever the Hall may think." },
+        { id = "h_again3", text = "Speak on. There is no hurry in me, whatever the Hall may think." },
         { id = "h_again4", text = "Sit as you would by a fire, and talk. The banners will not mind." },
       },
       choices = {
@@ -1591,7 +1591,7 @@ P:NPC {
     third = "{name} met Nazgrel, the Frostwolf warrior who advises Thrall and commands the Warchief's guard in Grommash Hold.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return. I watch you less closely than I watch most, and I find that I do not regret it. Speak freely." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, I see. I watch you less closely than I watch most, and I find that I do not regret it. Speak freely." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "State your business in the Warchief's hall, and keep your hands where I can see them. I remember why I watch you." },
     { id = "g_rep1", when = { rep = { faction = "Orgrimmar", min = "Honored" } }, text = "The city trusts you, and so I watch you a little less closely. Do not make me regret it." },
     { id = "g_default", text = "State your business in the Warchief's hall, and keep your hands where I can see them while you state it." },
@@ -1648,7 +1648,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Keep it brief. I am listening to you with one ear and to the hall with the other." },
-        { id = "h_again2", text = "You have another question. Ask it." },
+        { id = "h_again2", text = "So you have another question. Ask it." },
         { id = "h_again3", text = "Our Warchief likes his people to be heard, and so I hear them." },
       },
       choices = {
@@ -2400,7 +2400,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Eat before you drink, and pay before you forget. Those two rules would empty half the infirmaries in Durotar." } },
     ratchet = { { id = "tp_ratchet", text = "Goblins. Every barrel I buy from them is a little smaller than the last and costs a little more. I've measured." } },
     centaur = { { id = "tp_centaur", text = "The caravan drivers curse them over every mug. Kolkar on the roads, and the price of everything from the Barrens goes up." } },
-    second_war = { { id = "tp_second_war", text = "I hear that war refought at these tables every night. It goes better for us here than it did there." } },
+    second_war = { { id = "tp_second_war", text = "That war gets refought at these tables every night. It goes better for us here than it did there." } },
     _none = { { id = "tp_none", text = "Nobody's said a word about that over my bar, and that's the only place I learn anything." } },
   },
 }
@@ -3323,7 +3323,7 @@ P:NPC {
       },
       again = {
         { id = "mr_again", text = "Another bend in de road? Ask it carefully." },
-        { id = "mr_again2", text = "I keep a list of where students fall, mon, and it be a long list. Choose your next question careful." },
+        { id = "mr_again2", text = "Where students fall, I write it down, mon, and it be a long list. Choose your next question careful." },
       },
       choices = {
         { text = "Polymorph frightens me a little.", next = "m_poly", when = { minLevel = 8 } },
@@ -3876,7 +3876,7 @@ P:NPC {
     },
     undercity = {
       lines = {
-        { id = "undercity_default", text = "I know dem by deir work, which be clean and very cold. We send word through to each other when a door behaves strangely, and dey answer in three lines with no greetin'. I have come to like dem for it." },
+        { id = "undercity_default", text = "Dem I know only by deir work, which be clean and very cold. We send word through to each other when a door behaves strangely, and dey answer in three lines with no greetin'. I have come to like dem for it." },
       },
       choices = {
         { text = "Precision is its own courtesy.", next = "BACK", reply = "Ha. I will tell dem a Forsaken said so, and dey will not answer.", fx = { affinity = 1 } },
@@ -4539,7 +4539,7 @@ P:NPC {
     s_cheetah = {
       lines = {
         { id = "sch_default", text = "At twenty you learn de cheetah, and den you run like one, as long as nothin' hits you, because the first blow leaves you dazed and slow as a kodo. Later you learn the pack, and everyone near you runs too, and every one of them gets dazed together if you be careless." },
-        { id = "sch_high", when = { minLevel = 30 }, text = "You have de cheetah and de pack both, so you already know the joke: you be fast until somethin' touches you. Switch to the hawk before the fight starts, not after, and your friends will stop cursin' your name." },
+        { id = "sch_high", when = { minLevel = 30 }, text = "De cheetah and de pack both be yours already, so you already know the joke: you be fast until somethin' touches you. Switch to the hawk before the fight starts, not after, and your friends will stop cursin' your name." },
       },
       choices = {
         { text = "Back to the trail.", next = "s_trail" },
@@ -4575,7 +4575,7 @@ P:NPC {
     },
     tauren = {
       lines = {
-        { id = "tauren_default", text = "I know it, and I learned it from your people, mon. Before de Horde we took what we needed and said nothin'. Now I say a word over de kill, de way a brave showed me in Mulgore, and I find I track better de next day. I cannot tell you why." },
+        { id = "tauren_default", text = "True, mon, and I learned it from your people. Before de Horde we took what we needed and said nothin'. Now I say a word over de kill, de way a brave showed me in Mulgore, and I find I track better de next day. I cannot tell you why." },
       },
       choices = {
         { text = "The Earth Mother hears thanks in any tongue.", next = "BACK", reply = "Den she has heard some very bad Taurahe from me. I be glad she be patient.", fx = { affinity = 1 } },
@@ -4735,7 +4735,7 @@ P:NPC {
     x_traps = {
       lines = {
         { id = "xt_default", text = "Fire first, because it be simple: de beast steps on it and burns. At twenty you learn de freezing trap, and that be the best friend a hunter ever had, because it holds one beast still while you deal with the other. Frost after, to slow a pack, and last the one that explodes, which I do not set indoors." },
-        { id = "xt_twenty", when = { minLevel = 20 }, text = "You have de freezing trap now, so here be de secret they do not tell you: lay it before the fight, not during it, and lead the second beast across it while your own beast holds the first. Ice be patient, mon, more patient than you." },
+        { id = "xt_twenty", when = { minLevel = 20 }, text = "De freezing trap be yours now, so here be de secret they do not tell you: lay it before the fight, not during it, and lead the second beast across it while your own beast holds the first. Ice be patient, mon, more patient than you." },
       },
       choices = {
         { text = "And if I must lay one mid-fight?", next = "x_traps2" },
@@ -5107,7 +5107,7 @@ P:NPC {
     },
     imp_bargain2 = {
       big = true,
-      lines = { { id = "ib2_default", text = "Of course it did, and it'll burn the tent without asking if you so much as smile at the idea. What did you tell it?" } },
+      lines = { { id = "ib2_default", text = "Imps always do, and it'll burn the tent without asking if you so much as smile at the idea. What did you tell it?" } },
       choices = {
         { text = "Nothing. I gave it an order and walked on.", next = "BACK", reply = "It took me ten years to learn that, and you've done it in one season. Keep walking.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I said maybe. The rival deserved it.", next = "BACK", reply = "And now it owns a maybe of yours, and it will spend it at the worst moment. Take it back, if you still can.", fx = { align = { honor = -1 } } },
@@ -5650,7 +5650,7 @@ P:NPC {
         { id = "centaur3_default", text = "No. Karolek wouldn't have it in the shop. He said we skin beasts, and that the day we skin things that speak, we're no better than they are. I shouted at him for an hour. It's still in a chest at home, uncured and spoiled now, and I've not been able to throw it out." },
       },
       choices = {
-        { text = "Karolek was right. Bury it, and be done.", next = "BACK", reply = "I know he was. Knowing it and doing it aren't the same. Maybe this winter.", fx = { align = { light = 1 } } },
+        { text = "Karolek was right. Bury it, and be done.", next = "BACK", reply = "He was right, yes. Knowing it and doing it aren't the same. Maybe this winter.", fx = { align = { light = 1 } } },
         { text = "They killed your friend. You owed them no better.", next = "BACK", reply = "I said exactly that to Karolek. It sounded stronger when I was the one shouting it.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

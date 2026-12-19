@@ -170,7 +170,7 @@ P:NPC {
     },
 
     gnome = {
-      lines = { { id = "gn_default", text = "Aye, an' I've thought on that more than once. Yer people tried to drive them out wi' some clever contraption an' poisoned their own city doin' it, an' I'll not be tryin' that here, I promise ye. Plain steel an' honest anger, that's my method." } },
+      lines = { { id = "gn_default", text = "I've thought on that more than once, believe me. Yer people tried to drive them out wi' some clever contraption an' poisoned their own city doin' it, an' I'll not be tryin' that here, I promise ye. Plain steel an' honest anger, that's my method." } },
       choices = {
         { text = "That's probably wise.", next = "BACK", fx = { affinity = 1, learn = { "gnomeregan" } } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -218,7 +218,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and I'm so glad! I've only lost two things since you were last here, which is a record, I think." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you're here, and I'm so glad! I've only lost two things since you were last here, which is a record, I think." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you again. Sorry, sorry, I don't mean to be rude, only I'm rather busy losing things, and you've distracted me before." },
     { id = "g_default", text = "Oh! Hello, hello, sorry, I didn't see you there, I was trying to remember everything I've lost and it's taking rather a long time." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! Nobody comes back, usually. Well, the dwarves do, but they're paid to." },

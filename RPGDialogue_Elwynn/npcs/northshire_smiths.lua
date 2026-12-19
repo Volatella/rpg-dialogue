@@ -513,7 +513,7 @@ P:NPC {
     why = {
       lines = { { id = "w_default", text = "Silver, lad, good silver, that's the first of it. The forges back home have more smiths than anvils, an' nobody here argues wi' me about Bronzebeard politics over breakfast." } },
       choices = {
-        { text = "Coin's a fine reason to travel.", next = "BACK", reply = "Aye, an' I'll no' pretend otherwise, because a dwarf likes his purse heavy. But I'll no' deny the quiet breakfasts are worth somethin' too.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
+        { text = "Coin's a fine reason to travel.", next = "BACK", reply = "I'll no' pretend otherwise, because a dwarf likes his purse heavy. But I'll no' deny the quiet breakfasts are worth somethin' too.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
         { text = "Arming the young is the better reason.", next = "BACK", reply = "Aye, maybe, an' I'll admit it when I watch them walk off tae the kobold camps. I'd like tae think my steel brings a few of them back.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -551,7 +551,7 @@ P:NPC {
     third = "{name} met Brother Paxton, who walks Northshire's grounds healing the recruits.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you. Sit a while and let me look at that bruise; I know all the recruits' bruises by name now." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back. Sit a while and let me look at that bruise; I know all the recruits' bruises by name now." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll heal you if you're hurt, for that's my vow. Beyond that, I'd rather keep my distance." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I've spent too many nights healing novices your fellows burned by mistake. Keep your creature away from the wounded, or I'll call the guard." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I'll heal any soul who comes to me hurt, but I won't pretend I'm glad to see you. Say what you need." },

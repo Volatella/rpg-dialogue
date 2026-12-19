@@ -182,7 +182,7 @@ P:NPC {
     grievance = {
       { id = "dp_gv", text = "Ye've been rough with my beasts, or rough with me, an' they both remember." },
     },
-    knows = { { id = "tp_knows", text = "I know beasts, the Peak's an' a few from further off. Ask about any creature ye like." } },
+    knows = { { id = "tp_knows", text = "Beasts are my trade, the Peak's an' a few from further off. Ask about any creature ye like." } },
     background = { { id = "tp_bg", text = "Wildhammer born, an' I was raisin' gryphon chicks before I could ride one." } },
     advice = { { id = "tp_ad", text = "Feed a beast first an' ask it questions after. Works on dwarves too, an' ye can ask my wife." } },
     green_dragons = { { id = "tp_green_dragons", text = "The faerie dragons are cousins tae the great green ones, so the druids say, an' they're the sweetest beasts in the Hinterlands. The big ones are another matter entirely." } },

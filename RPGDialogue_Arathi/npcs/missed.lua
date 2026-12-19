@@ -449,7 +449,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I'm so glad, and I've swept the steps so you won't trip on the way down." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You're here again. I'll fetch Alaric, I suppose, since I'd rather not deal with you myself." },
     { id = "g_default", text = "Oh, a visitor! Forgive me, we see so few down here that I forget how to greet one properly." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back. I'm glad, though Nevlin will pretend he isn't." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are. I'm glad, though Nevlin will pretend he isn't." },
   },
   notice = {
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },

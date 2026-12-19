@@ -220,7 +220,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know rock, an' I know the folk who dig it, an' that covers most o' Loch Modan." } },
+    knows = { { id = "tp_knows", text = "I ken rock an' the folk who dig it, an' that covers most o' Loch Modan." } },
     background = { { id = "tp_bg", text = "I spent thirty years in the mines under Ironforge an' Dun Morogh, an' then my knees retired before I did, so I opened a school." } },
     advice = { { id = "tp_ad", text = "Listen tae the rock before ye hit it, friend, for it usually tells ye what it's goin' tae do." } },
     troggs = { { id = "tp_troggs", text = "Troggs come up where we dig deep, an' I've never heard a better reason tae dig carefully." } },

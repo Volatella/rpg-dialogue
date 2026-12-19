@@ -293,7 +293,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, and the barrier has stopped crackling at you. It seems to have decided you are welcome, and on reflection, so have I." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the walls, I see. Keep well back from the barrier, please, and keep your questions brief, since my concentration is spoken for." },
-    { id = "g_dome", text = "Mind the barrier, please. It hums when it is pleased and crackles when it is not, and it has not been pleased in some time." },
+    { id = "g_dome", text = "Please keep clear of the barrier. It hums when it is pleased and crackles when it is not, and it has not been pleased in some time." },
     { id = "g_xquarter", when = { origin = "human_mage_quarter" }, text = "A student of Stormwind's Mage Quarter, unless I miss my guess, and your masters will have studied here once. Look well at what's left of the city, apprentice, because they surely told you how it looked before." },
     { id = "g_xdalaran", when = { origin = "forsaken_dalaran_apprentice" }, text = "You studied here once; I can see it in the way you look at the barrier. I'm sorry for what became of you, and I mean that, but I'll still ask you not to come any closer than you are." },
   },

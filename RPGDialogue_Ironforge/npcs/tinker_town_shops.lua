@@ -37,7 +37,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "My readings say maybe, and my readings are usually right about maybes. The trouble is that lightning doesn't arrive in a steady current, it arrives in a temper. I'd need a shaman with a calm disposition and a very forgiving eyebrow." } },
       choices = {
-        { text = "Spare parts should be sold as they are, flaws and all.", next = "BACK", reply = "Of course, which is why every part here has a little tag listing its tolerances.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Spare parts should be sold as they are, flaws and all.", next = "BACK", reply = "Precisely, which is why every part here has a little tag listing its tolerances.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Mix the faulty parts in with the good ones. Nobody checks.", next = "BACK", reply = "Everybody checks, especially when the faulty part explodes, and then they check very loudly.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The storm isn't a battery. I'll not misuse it.", next = "BACK", reply = "A pity for my readings but probably a kindness to my workshop, which has survived four lightning tests already and would like to retire.", fx = { align = { honor = 1 } } },
         { text = "I'll test it for you. Forgiving eyebrows and all.", next = "BACK", reply = "Splendid, and I'll put the insulated gloves on the counter for you, though I'll warn you the last volunteer still smells faintly of burnt pudding.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -90,7 +90,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll use your parts for engineering, Gearcutter, on my word.", next = "BACK", reply = "A relief, truly, because I've only just got the last smell out of the curtains, and I'd like the next month to smell of oil and brass.", fx = { align = { light = 1 } } },
-        { text = "What I do in the dark is my own business.", next = "BACK", reply = "Of course it is, and the smell is my business, so we'll both keep to our own affairs, and you'll kindly open the window before you leave.", fx = { align = { light = -1 } } },
+        { text = "What I do in the dark is my own business.", next = "BACK", reply = "It is indeed, and the smell is my business, so we'll both keep to our own affairs, and you'll kindly open the window before you leave.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

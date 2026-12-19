@@ -169,7 +169,7 @@ P:NPC {
 
     kin = {
       lines = {
-        { id = "ki_default", text = "You have heard the forest cry out when the axes bite, as I have, and you know this is no game of banners for us. Fight here as you would fight for Darnassus, for it is the same war." },
+        { id = "ki_default", text = "The forest cries out when the axes bite, and you have heard it, as I have, so you know this is no game of banners for us. Fight here as you would fight for Darnassus, for it is the same war." },
       },
       choices = {
         { text = "I will, and Elune guide my blade.", next = "BACK", fx = { affinity = 1 } },
@@ -361,7 +361,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the mill, the gulch and every trick the elves have tried here. Ask." } },
+    knows = { { id = "tp_knows", text = "The mill, the gulch and every trick the elves have tried here; there's nothing about them I haven't learned. Ask." } },
     background = { { id = "tp_bg", text = "I am of the Warsong clan, and I was cutting wood in Ashenvale before this gulch had a name." } },
     advice = { { id = "tp_ad", text = "Kill their healers first, then their carrier, then whoever is left." } },
     ashenvale = { { id = "tp_ash", text = "Good wood and too many elves. The wood is worth the trouble." } },

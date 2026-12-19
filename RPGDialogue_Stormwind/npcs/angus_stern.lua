@@ -30,7 +30,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and I've reinvented the menu twice in that time. Neither time was it appreciated." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've become rather formidable since you first wandered into my kitchen. Formidable people eat well, you know; I should know." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Your name has been mentioned at my tables, and kindly! That's the finest seasoning there is." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I hear you've upset someone in the Quarter. I don't care to know whom, only please don't do it near the soufflés." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "Word in the Quarter is you've upset someone. I don't care to know whom, only please don't do it near the soufflés." },
   },
 
   notice = {

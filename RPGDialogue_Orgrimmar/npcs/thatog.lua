@@ -18,13 +18,13 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Up the stairs again, and no worse for wear! Sit down, sit, and don't mind the stack by the window, since you've earned a seat." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Up the stairs again, are you? Mind the stack, and say what you need, because I've counting to do and little patience left." },
-    { id = "g_default", text = "Mind the stairs, they creak. If you've come about armor, Soran's below, and if you've come about anything else, I'm listening." },
+    { id = "g_default", text = "Watch your feet on the stairs; they creak. If you've come about armor, Soran's below, and if you've come about anything else, I'm listening." },
     { id = "g_back", when = { metBefore = true }, text = "Back up the stairs again? Good. Sit if you like, but don't touch the stack by the window, it's counted." },
     { id = "g_active", when = { questActive = TODO_QUEST("Meal Appeal") }, text = "Borstan's Firepit is down on the Drag, and it smells like it, so you can't miss it. Tell him the lunch is for Migi." },
     { id = "g_food", when = { questActive = TODO_QUEST("Favorite Food") }, text = "Borstan gave you the boy's lunch instead of carrying it himself? Then carry it fast, before it goes cold and Migi finds an excuse." },
     { id = "g_done", when = { questDone = TODO_QUEST("Favorite Food") }, text = "There's the one who fed my son! Come in, come in, and tell me again how he looked when he ate it." },
     { id = "g_away", when = { away = 10 }, text = "Gone {away}, and Migi asked about you twice, which is twice more than he asks about his supper. Come up and sit." },
-    { id = "g_word_helped", when = { word = "helped" }, text = "I hear you've been helping folk around the city. Good, because that's the Horde the Warchief promised us when he opened the camps." },
+    { id = "g_word_helped", when = { word = "helped" }, text = "The grunts say you've been helping folk around the city. Good, because that's the Horde the Warchief promised us when he opened the camps." },
   },
 
   notice = {

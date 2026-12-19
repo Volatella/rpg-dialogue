@@ -650,7 +650,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "They got a hole each and my hat off, which was all I knew to give them. They're out past Roland's Doom, and I'd not ask you to go there, but I'd not stop you either." } },
       choices = {
         { text = "Then I'll go and say the words over them.", next = "BACK", reply = "That'd be a mercy, and they'd thank you. I'll tell you the way.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "They're past caring, Matt. Look after yourself.", next = "BACK", reply = "I know, but I'm not. Thank you, anyway.", fx = { align = { light = -1 } } },
+        { text = "They're past caring, Matt. Look after yourself.", next = "BACK", reply = "You're right, but I'm not. Thank you, anyway.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Matt.", next = "BACK" },
       },
     },
@@ -863,7 +863,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "That the trees whisper near Raven Hill, mostly, and that the worgen howl in words if you listen long enough. I don't believe half of it, but I've started lining the shutter curtains double all the same." } },
+      lines = { { id = "xdruid_default", text = "Folk say the trees whisper near Raven Hill, mostly, and that the worgen howl in words if you listen long enough. I don't believe half of it, but I've started lining the shutter curtains double all the same." } },
       choices = {
         { text = "Ignore idle talk. Fear spreads faster than worgen do.", next = "BACK", reply = "That's sensible, dear, and I'll try. But I'm keeping the double curtains.", fx = { align = { order = 1 } } },
         { text = "Listen to them. Rumours often carry a grain of truth.", next = "BACK", reply = "Oh, they do, dear, which is why I've lined the curtains, just in case.", fx = { affinity = 1, align = { order = -1 } } },
@@ -1045,7 +1045,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "It would, though I'd feel terribly guilty keeping a paladin on our landing when the whole town needs one. Perhaps just until the scratching starts, and then you could look and tell me it's nothing." } },
       choices = {
         { text = "I'll stand watch. Your fear isn't foolish, Sheri.", next = "BACK", reply = "Thank you, truly. It doesn't feel foolish to me either, so I'll make us some tea.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I've graver work than a scratching window, Sheri.", next = "BACK", reply = "Of course you have, I'm sorry for asking. I'll keep the curtains drawn.", fx = { align = { honor = -1 } } },
+        { text = "I've graver work than a scratching window, Sheri.", next = "BACK", reply = "I'm sure you have, and I'm sorry for asking. I'll keep the curtains drawn.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Sheri.", next = "BACK" },
       },
     },
@@ -1143,7 +1143,7 @@ P:NPC {
     third = "{name} met Hogan Ference, a frustrated townsman who waits in Darkshire's Town Hall.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Sit with me, then; waiting on the council is a little easier with someone worth talking to." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Sit with me, then; waiting on the council is a little easier with someone worth talking to." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. You were no use to me last time, and I doubt the council's silence has improved your manners." },
     { id = "g_default", text = "You're not from Stormwind, are you? Then you're no use to me, but you may as well sit." },
     { id = "g_back", when = { metBefore = true }, text = "Still here, and so am I. The council still hasn't said a word." },
@@ -1216,7 +1216,7 @@ P:NPC {
       },
     },
     xlock = {
-      lines = { { id = "xlo_default", text = "I know that, friend; I'm not a fool, and I know it's Morbent Fel and his kind. What I don't know is why the council sits in this hall while he does it." } },
+      lines = { { id = "xlo_default", text = "I'm not a fool, friend, and I know it's Morbent Fel and his kind. What I don't know is why the council sits in this hall while he does it." } },
       choices = {
         { text = "Then I'll put an end to Fel's work.", next = "BACK", reply = "My thanks, and my wife's. Go careful.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fel's power could be taken from him and used.", next = "BACK", reply = "Used? You're no better than Fel himself. Get out of my sight.", fx = { align = { light = -1 } } },
@@ -1234,10 +1234,10 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "That the dead there were our neighbours, and some of them still wear the coats we knew them in. Put them down gently if you can and quickly if you can't, and then come and tell the council it's done." } },
+      lines = { { id = "xapala_default", text = "Remember that the dead there were our neighbours, and some of them still wear the coats we knew them in. Put them down gently if you can and quickly if you can't, and then come and tell the council it's done." } },
       choices = {
         { text = "Gently, then. They were Darkshire's people once.", next = "BACK", reply = "Their families would be grateful. They were good folk.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "They're dead, Hogan. Quick is the only kindness.", next = "BACK", reply = "I know it, and I'll not argue. Quick, then.", fx = { align = { light = -1 } } },
+        { text = "They're dead, Hogan. Quick is the only kindness.", next = "BACK", reply = "No argument from me. Quick, then.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Hogan?", next = "BACK" },
       },
     },

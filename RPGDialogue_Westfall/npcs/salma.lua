@@ -27,7 +27,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "Not a proper meal in {away}, by the look of you! Sit down, because the pot's on." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "My, you've grown broad since you were fetching murloc eyes for my stew. It must have been the stew, whatever you tell me." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "One of the neighbours has been saying lovely things about you, and I told them you've always eaten your stew without complaining." },
-    { id = "g_word_helped", when = { word = "helped" }, text = "I hear you've been helping folk round the farms, and that warms me better than any stove. Come in and let me feed you for it." },
+    { id = "g_word_helped", when = { word = "helped" }, text = "The farm folk say you've been helping them, and that warms me better than any stove. Come in and let me feed you for it." },
   },
 
   notice = {
@@ -271,7 +271,7 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior at my door! You'll eat, then, because that's the rule, and you'll eat twice because you look like you need it." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin at my table! Sit down, and take off those gauntlets, because nobody eats my stew in steel." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf at my door, and thin as a willow switch! Sit down, druid, because I don't care what shape you came in, you'll leave fed." },
-        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "You came up to my door so quiet I nearly hit you with the ladle. Sit down, you'll eat like everyone else." },
+        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "You crept up to my door so quiet I nearly hit you with the ladle. Sit down, you'll eat like everyone else." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "There's stew on the stove for anyone hungry, shaman or no. Sit down and eat." },
       },
       again = {

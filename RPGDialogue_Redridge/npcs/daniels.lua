@@ -36,7 +36,7 @@ P:NPC {
   nodes = {
     dd_keeshan_d = {
       lines = {
-        { id = "dd_keeshan_d_a", text = "I know, and so does everyone in Lakeshire, because Keeshan won't stop telling it. He's not the same lad who rode out with the 12th Sabres, mind; he jumps when the door bangs and he won't sit with his back to the window." },
+        { id = "dd_keeshan_d_a", text = "Everyone in Lakeshire knows, because Keeshan won't stop telling it. He's not the same lad who rode out with the 12th Sabres, mind; he jumps when the door bangs and he won't sit with his back to the window." },
       },
       choices = {
         { text = "Give him time. The men who come back need patience.", next = "dd_keeshan_d2", fx = { align = { light = 1 } }, reply = "I'm giving him all the time I've got, and a quiet corner besides, because he's earned both." },
@@ -381,7 +381,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "That beast of yours can sleep in the room with you, so long as it doesn't mind Daniels snoring through the wall." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin under my roof! You'll have the room by the stairs, if you don't mind being first down when the bell goes." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! I'll give you the room by the lake, because you'll want to hear the water, and nobody else wants to hear the murlocs." },
-        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "I know a rogue when I see one, love. The rooms lock from the inside, so you'll want to try the window if you're planning anything, and the window sticks." },
+        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "A rogue I can spot from the door, love. The rooms lock from the inside, so you'll want to try the window if you're planning anything, and the window sticks." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "You look tired, shaman. Sit down, love. Folk here have had a hard time with orcs, so if anyone stares, you send them to me." },
       },
       again = {

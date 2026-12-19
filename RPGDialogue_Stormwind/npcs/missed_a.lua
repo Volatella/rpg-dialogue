@@ -740,7 +740,7 @@ P:NPC {
       },
     },
     lesson = {
-      lines = { { id = "l_default", text = "That the orcs burned the old city down, and people came back and built this one on top with stone from the quarries. Geoff said that was boring, but I think it's the bravest thing I ever heard." } },
+      lines = { { id = "l_default", text = "She taught us that the orcs burned the old city down, and people came back and built this one on top with stone from the quarries. Geoff said that was boring, but I think it's the bravest thing I ever heard." } },
       choices = { { text = "It was brave. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     statue = {

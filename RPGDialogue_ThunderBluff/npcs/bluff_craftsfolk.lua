@@ -19,7 +19,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, {class}, and you carry yourself like one who has earned a good helm. Come, sit by the forge and let us talk." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Stand by the water if you must, but I'll not make anything for you until I see you've earned it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here again? Stand by the water if you must, but I'll not make anything for you until I see you've earned it." },
     { id = "g_hi", text = "Greetings, {class}. Stand by the water if the forge is too warm for you." },
     { id = "g_horn", when = { questActive = TODO_QUEST("Chimaeric Horn") }, text = "The Charred Vale is a long walk, and the matriarch is not easy prey. Come back when you carry her horn." },
   },
@@ -314,7 +314,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     orc_forge = {
-      lines = { { id = "of_default", text = "I know the loud ways, which I suspect are the same thing. Your people beat iron the way they fight, all heart and no hesitation, and I've tried to keep a little of that and leave the rest by the water trough." } },
+      lines = { { id = "of_default", text = "The loud ways I know, which I suspect are the same thing. Your people beat iron the way they fight, all heart and no hesitation, and I've tried to keep a little of that and leave the rest by the water trough." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
   },
@@ -475,7 +475,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend! Mind the kodo, but she likes you. She won't bite you, I promise." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the kodo on your left. She bites when she's bored, and when she's annoyed." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Watch the kodo on your left. She bites when she's bored, and when she's annoyed." },
     { id = "g_hi", text = "Mind the kodo on your left, she bites when she's bored, and she's always bored." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "You've a companion with you, hunter. Bring your friend over and let me have a look." },
   },

@@ -18,7 +18,7 @@ P:NPC {
 
   greetings = {
     { id = "g_camp", text = "Quiet, now, you'll scare the game. Sit, if you must, and then make yourself useful." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back with all your limbs, good. The jungle doesn't give many second chances." },
+    { id = "g_back", when = { metBefore = true }, text = "Back with all your limbs, good. The jungle doesn't give many second chances." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde, eh? That doesn't matter, for a good shot's a good shot, whatever colors it's wearing." },
     { id = "g_away", when = { away = 14 }, text = "The game's been jumpy for {away} without you. Sit quiet, now, and tell me what you bagged out there." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've become a far better hunter since we last spoke, I can see it in how you hold your weapon. You'll make the list yet." },
@@ -406,7 +406,7 @@ P:NPC {
     },
     k_troll = {
       lines = {
-        { id = "xtr_default", text = "That they did, with spears and patience, and I've seen Gurubashi pits that would put my traps to shame. I'd hunt beside a troll any day, as long as he isn't hunting me." },
+        { id = "xtr_default", text = "They did, with spears and patience, and I've seen Gurubashi pits that would put my traps to shame. I'd hunt beside a troll any day, as long as he isn't hunting me." },
         { id = "xtr_head", when = { origin = "troll_headhunter" },
           text = "A headhunter, are you, and you'd find my head no trophy at all, I promise. Still, I've seen Gurubashi pits that would put my traps to shame, and I'd hunt beside you any day." },
       },
@@ -446,7 +446,7 @@ P:NPC {
       },
       fail = {
         { id = "f1", text = "I've been roared at by beasts that could swallow you whole, so your yapping doesn't trouble me. Mind your manners in my camp, or go and hunt somewhere else." },
-        { id = "f2", text = "Keep your voice down, for you're scaring the game and bothering me, and I'm not sure which I mind more. A mouth like that gets a hunter killed out here." },
+        { id = "f2", text = "Pipe down, for you're scaring the game and bothering me, and I'm not sure which I mind more. A mouth like that gets a hunter killed out here." },
       },
     },
     intimidate = {
@@ -492,7 +492,7 @@ P:NPC {
     },
     worries = {
       { id = "wy_1", text = "That I'm getting old and slow, and the jungle knows it before I do. A hunter's last mistake is always the one he didn't feel coming." },
-      { id = "wy_2", text = "That the book will outlive me and say nothing true. Barnil can fix the spelling, but nobody can fix a hunt that's been written down wrong." },
+      { id = "wy_2", text = "My worry is that the book will outlive me and say nothing true. Barnil can fix the spelling, but nobody can fix a hunt that's been written down wrong." },
     },
     hopes = {
       { id = "hp_1", text = "One more clean shot at Sin'Dall, from downwind, with the sun at my back. If I take him I'll hang up the rifle, or that's what I tell Barnil." },
@@ -615,7 +615,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "A clean kill, a straight story an' the hide in one piece, an' he cannae abide anybody who shoots a beast while it drinks. He's written it all in his book, the rules an' the hunts, so if ye find loose pages in the jungle, bring them tae me. An' keep yer {pet} off the master's tent." },
       },
       choices = {
-        { text = "His rules are right. A hunt without rules is just killing.", next = "BACK", reply = "Aye, an' that's near enough the first page o' his book. A hunt without rules is just the jungle, an' the jungle's got killers enough.", fx = { align = { order = 1 } } },
+        { text = "His rules are right. A hunt without rules is just killing.", next = "BACK", reply = "Right ye are, an' that's near enough the first page o' his book. A hunt without rules is just the jungle, an' the jungle's got killers enough.", fx = { align = { order = 1 } } },
         { text = "Rules are fine in a book. I hunt to win.", next = "BACK", reply = "Then ye'll never get a page in the master's book, an' he'll never forgive ye for it. Win if ye like, but win clean.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -784,7 +784,7 @@ P:NPC {
       },
     },
     master_reason = {
-      lines = { { id = "mr_default", text = "I know, an' that's what makes me cross, for a dwarf hates bein' protected near as much as he hates bein' called short." } },
+      lines = { { id = "mr_default", text = "Och, that's what makes me cross, for a dwarf hates bein' protected near as much as he hates bein' called short." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
 
@@ -805,7 +805,7 @@ P:NPC {
       },
       choices = {
         { text = "Come with me next time.", next = "fight_offer", fx = { affinity = 1, trait = { generous = 1 } } },
-        { text = "The camp needs you here.", next = "BACK", reply = "Aye, an' I'll stay as long as it does. A soldier knows where he's needed, even when he'd rather be elsewhere.", fx = { affinity = 2, align = { order = 1 } } },
+        { text = "The camp needs you here.", next = "BACK", reply = "Then I'll stay as long as it does. A soldier knows where he's needed, even when he'd rather be elsewhere.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "You should fight where you choose, not where you're posted.", next = "BACK", reply = "Ach, ye sound like a young {g:man|woman} wi' no sergeant tae shout at ye. I chose this post, friend, an' I'll stand at it.", fx = { align = { order = -1 } } },
       },
     },
@@ -861,7 +861,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you. Sit down, if you like; I'm restringing, but I'd rather do it with you here than without." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a friendly face. Sit down, if you like; I'm restringing, but I'd rather do it with you here than without." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my camp. I'm busy restringing, so talk if you must, but I'm not much interested in listening." },
     { id = "g_bow", text = "Careful, I'm restringing. Talk if you like; I'll listen." },
   },
@@ -1089,7 +1089,7 @@ P:NPC {
     },
     k_troll = {
       lines = {
-        { id = "xtr_default", text = "I know, and I've learned more from your people's old trails than from any book Barnil keeps. Your trackers never break a twig they don't mean to, and I'm still learning how." },
+        { id = "xtr_default", text = "That I do, and I've learned more from your people's old trails than from any book Barnil keeps. Your trackers never break a twig they don't mean to, and I'm still learning how." },
       },
       choices = {
         { text = "I'll show you, if you want.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },

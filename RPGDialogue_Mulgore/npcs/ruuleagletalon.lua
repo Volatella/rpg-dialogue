@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, {name}, as I expected you would. Sit, and tell me what the cliffs taught you this time." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "I knew you would return, {name}. Sit, and tell me what the cliffs taught you this time." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned. Sit or stand as you like, but don't expect praise from me until you've earned it." },
     { id = "g_village", text = "Well met, {name}. Sit if you need to; standing proves nothing to me." },
     { id = "g_active", when = { questActive = TODO_QUEST("Dangers of the Windfury") }, text = "The Windfury nest along the mountain's edge to the southeast, away from the road. Bring me their talons." },

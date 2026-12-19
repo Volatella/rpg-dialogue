@@ -203,10 +203,10 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, young one, and I hear that you've practised. Good; the plains will make a hunter of you yet." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Have you learned anything since we last spoke, or have you only come back to talk again?" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So you come back to me. Have you learned anything since we last spoke, or have you only come back to talk again?" },
     { id = "g_hi", text = "The plains are watching you, young one, and so am I." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Have you practised, or only talked about practising?" },
-    { id = "g_note", when = { questActive = TODO_QUEST("Etched Note") }, text = "You have read my note. Good; then you are ready to learn, and I hear good things about you already." },
+    { id = "g_note", when = { questActive = TODO_QUEST("Etched Note") }, text = "So, my note found you. Good; then you are ready to learn, and I hear good things about you already." },
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER", pet = { type = "Beast" } },
@@ -601,7 +601,7 @@ P:NPC {
       again = {
         { id = "h_again3", text = "Leather needs to soak a while longer in any case." },
         { id = "h_again", text = "I've straps to stitch, but ask your question." },
-        { id = "h_again2", text = "Mind the shield frames by your hooves; the glue's still setting and it remembers every footprint." },
+        { id = "h_again2", text = "Watch your hooves around the shield frames; the glue's still setting and it remembers every footprint." },
       },
       choices = {
         { text = "Show me your armour.", next = "BUSINESS" },
@@ -905,7 +905,7 @@ P:NPC {
         { id = "far_d", text = "Then tell me one thing, and tell me quietly. Is the sea as large as they say, with no far bank at all? I have fished one lake my whole life, and I cannot picture water without an edge." },
       },
       choices = {
-        { text = "It is. You'd need a lifetime to fish it.", next = "BACK", reply = "I am glad I chose a lake. A bull should know the whole of the water he fishes.", fx = { affinity = 1 } },
+        { text = "It is. You'd need a lifetime to fish it.", next = "BACK", reply = "That's why I chose a lake. A bull should know the whole of the water he fishes.", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -943,7 +943,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome back, friend! Gev'rek is glad of you. The earth has been good, and it's better with you here." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome to Gev'rek. Keep your boots on the path, please. The earth is good, and I'd like it to stay so." },
     { id = "g_hi", text = "Welcome to Gev'rek. The earth is good here, and the wind is better." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The spirits have been calm today; I hope you have been too." },
+    { id = "g_back", when = { metBefore = true }, text = "The Earth Mother guides you back. The spirits have been calm today; I hope you have been too." },
     { id = "g_away", when = { away = 14 }, text = "You have been away {away}. The grass has grown a little since then, and that is always good news." },
   },
   notice = {
@@ -1119,9 +1119,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to my fire, young one, and I am glad of it. The earth seems to welcome you; sit, and we will listen together." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. The earth is uneasy at your step, so speak slowly, and I will try to hear what it is telling me about you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return to me, and the earth is uneasy at your step, so speak slowly, and I will try to hear what it is telling me about you." },
     { id = "g_hi", text = "Peace, young one. Sit if you wish to talk, for the earth does not speak to those who are already walking away." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned to my fire. Tell me what the land has shown you since." },
+    { id = "g_back", when = { metBefore = true }, text = "My fire has waited for you. Tell me what the land has shown you since." },
     { id = "g_call", when = { questActive = TODO_QUEST("Call of Earth") }, text = "The Bristleback shamans carry the salve you need, in Brambleblade Ravine. Do not come back to me with words in place of it." },
     { id = "g_away", when = { away = 14 }, text = "{away} have passed since you sat here. The earth counted them, though it does not count as we do." },
   },
@@ -1534,7 +1534,7 @@ P:NPC {
     w7_eat2 = {
       lines = {
         { id = "w7_eat2_l1", text = "The grey cow, if you hold your hand flat and let her come to you. Do not reach for her; a kodo who is reached for steps back, and a kodo who steps back may step on you, though she would be very sorry about it afterward." },
-        { id = "w7_eat2_l2", when = { race = "Tauren" }, text = "Of course, cousin; you know how. Flat hand, slow breath, and let her come. She will smell the plains on you and decide you are family, and then you will never be rid of her." },
+        { id = "w7_eat2_l2", when = { race = "Tauren" }, text = "Go on, cousin; you know how. Flat hand, slow breath, and let her come. She will smell the plains on you and decide you are family, and then you will never be rid of her." },
       },
       choices = {
         { text = "She's gentle.", next = "BACK", reply = "The biggest ones always are. It is the small things that bite." },
@@ -1644,7 +1644,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "The Clawhoofs have kept kodo for as long as the Bloodhoof have led. My father's herd carried the tribe to Mulgore." } },
     advice = { { id = "tp_ad", text = "Never walk behind a kodo, and never hurry one. Those are the only two rules, and the second matters more." } },
-    _none = { { id = "tp_none", text = "I know kodo, friend, and little else worth telling. Ask Brave Wildrunner; he knows where everything is." } },
+    _none = { { id = "tp_none", text = "Kodo are my trade, friend, and little else is worth telling. Ask Brave Wildrunner; he knows where everything is." } },
   },
 }
 
@@ -2366,7 +2366,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Your hands are good hands, friend. I needn't see them. Look at the blades as long as you like." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Let me see your hands before you touch my blades. Slowly, please. I want to see them both." },
     { id = "g_hi", text = "Step in, and let me see your hands before you look at my blades. The hand chooses the weapon, whatever the eye may want." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned. Show me the edge, and I will know how you have been treating it." },
+    { id = "g_back", when = { metBefore = true }, text = "So, you're back. Show me the edge, and I will know how you have been treating it." },
     { id = "g_away", when = { away = 14 }, text = "{away} since I saw that weapon. It has been used, which is more than I can say for some I have sold." },
   },
   notice = {
@@ -2700,7 +2700,7 @@ P:NPC {
     quilboar = { { id = "tp_quil", text = "The Bristleback wear hide as well, cured so badly you can smell them before you see them. It is the one useful thing about their craft." } },
     background = { { id = "tp_bg", text = "I have dressed Narache's young for as long as I have had hands steady enough to hold an awl. There is little else to tell." } },
     advice = { { id = "tp_ad", text = "Buy it a little large. You will grow, and leather will not." } },
-    _none = { { id = "tp_none", text = "I know hides and seams, young one, and that is not either. Try Kawnie Softbreeze, who hears everything." } },
+    _none = { { id = "tp_none", text = "Hides and seams are what I know, young one, and that is neither. Try Kawnie Softbreeze, who hears everything." } },
   },
 }
 
@@ -2893,7 +2893,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Be welcome, friend, and your beast too. You treat it well, and it trusts you. So do I." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stand easy. Your beast may come forward, if it likes. I'll judge you through it, I think." },
     { id = "g_hi", text = "Be welcome, and stand easy. If a beast walks with you, let it come forward first, for I learn more from it than from you." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Tell me how your companion has fared, and I will know how you have fared." },
+    { id = "g_back", when = { metBefore = true }, text = "You come again. Tell me how your companion has fared, and I will know how you have fared." },
     { id = "g_away", when = { away = 14 }, text = "{away} on the trail. A beast changes in that time, and so does the one it follows." },
   },
   notice = {
@@ -2913,7 +2913,7 @@ P:NPC {
         { id = "h_druid", when = { class = "DRUID" }, text = "I am Reban Freerunner. You wear the beast yourself, druid, and I have often wondered whether that makes you my student or my teacher." },
       },
       again = {
-        { id = "h_again", text = "Keep your voice low, so the young wolf by my knee can learn your voice before he learns your scent." },
+        { id = "h_again", text = "Speak low, so the young wolf by my knee can learn your voice before he learns your scent." },
         { id = "h_again2", text = "Quietly, then, and carry on." },
         { id = "h_again3", text = "I am listening." },
       },
@@ -3581,7 +3581,7 @@ P:NPC {
     patients_told = {
       big = true,
       lines = {
-        { id = "patients_told_d", text = "That the inn was behind him and the log was in front of him, and that he was going to sit on the log. He did, and he wept a little while I worked, and I have never told anyone which brave it was." },
+        { id = "patients_told_d", text = "He told me the inn was behind him and the log was in front of him, and that he was going to sit on the log. He did, and he wept a little while I worked, and I have never told anyone which brave it was." },
       },
       choices = {
         { text = "Pride like that gets young braves killed.", next = "BACK", reply = "I say so to each of them. Half of them hear it, and I count that a good season.", fx = { align = { light = 1 } } },

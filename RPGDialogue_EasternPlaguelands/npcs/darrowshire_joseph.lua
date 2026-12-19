@@ -60,7 +60,7 @@ P:NPC {
     },
 
     pamela = {
-      lines = { { id = "pa_default", text = "I know, and it breaks what's left of my heart. I told her to hide in the house and not to come out for anything, and she did as she was told, which she never did before in her life." } },
+      lines = { { id = "pa_default", text = "Aye, and it breaks what's left of my heart. I told her to hide in the house and not to come out for anything, and she did as she was told, which she never did before in her life." } },
       choices = {
         { text = "What happened to her?", next = "pamela_hid" },
         { text = "Let me take this another way, Captain.", next = "BACK" },

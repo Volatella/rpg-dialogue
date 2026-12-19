@@ -16,8 +16,8 @@ P:NPC {
 
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend. From up here I see much, and I'm glad to see you. Where shall I send you?" },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "I hear things of you. From up here I see the Galak, and I see you. Where do you want to fly?" },
-    { id = "o_cent_war", when = { gossip = { topic = "centaur", stance = "war" } }, text = "I hear you've no mercy left for the Galak. From up here you can see their fires every night, so I can't say I blame you." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Your name gets carried up here. From up here I see the Galak, and I see you. Where do you want to fly?" },
+    { id = "o_cent_war", when = { gossip = { topic = "centaur", stance = "war" } }, text = "You've no mercy left for the Galak, they say. From up here you can see their fires every night, so I can't say I blame you." },
     { id = "g_default", text = "The wind is good today, and the riders are eager to be off the mesa. Where are you bound?" },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "My wind riders don't carry the Alliance, stranger. You'll have to find your way down the lift and out of the canyons on foot." },
   },
@@ -302,7 +302,7 @@ P:NPC {
     },
     w7_fav = {
       lines = {
-        { id = "w7_fav_l1", text = "I am not meant to have one, but I do: an old grey wolf a hunter left with me three seasons ago and never came back for. He sleeps by the stable door every night as though he is still waiting, and I let him." },
+        { id = "w7_fav_l1", text = "I'm not meant to have one, but I do: an old grey wolf a hunter left with me three seasons ago and never came back for. He sleeps by the stable door every night as though he is still waiting, and I let him." },
       },
       choices = {
         { text = "What happened to his hunter?", next = "w7_fav2" },
@@ -535,7 +535,7 @@ P:NPC {
       },
     },
     both = {
-      lines = { { id = "b_default", text = "Of course I do! A gnome car and a goblin car both need bolts, and both of them break down about as often. If I only sold to the gnomes, I'd be half as rich and twice as bored." } },
+      lines = { { id = "b_default", text = "Sure I do! A gnome car and a goblin car both need bolts, and both of them break down about as often. If I only sold to the gnomes, I'd be half as rich and twice as bored." } },
       choices = {
         { text = "That's smart. Trade with everyone.", next = "BACK", reply = "Exactly, and both sides tip, which is the best part, though the goblins tip in bent coins.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A gnome should stand with the gnomes.", next = "BACK", reply = "I do stand with them, in my heart, but my ledger stands with everyone, and the ledger pays for my workshop.", fx = { affinity = -1, align = { order = -1 } } },

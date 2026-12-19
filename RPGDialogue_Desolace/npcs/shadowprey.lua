@@ -198,7 +198,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know traps, fish, hammocks, and how to make other people do the swimming. That be a lot of wisdom, mon." } },
+    knows = { { id = "tp_knows", text = "My wisdom be traps, fish, hammocks, and how to make other people do the swimming. That be a lot of wisdom, mon." } },
     advice = { { id = "tp_ad", text = "Never stand when you can sit, mon, and never sit when you can lie down." } },
     _none = { { id = "tp_none", text = "That sounds like work to know about, mon, so I don't." } },
   },

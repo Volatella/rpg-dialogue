@@ -711,7 +711,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Oh, hello, hello, my friend! I've a new gadget I've been dying to show you, and it hasn't exploded yet!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh. Hello. Mind the cables, please. I'll teach you what you need, I suppose." },
     { id = "g_default", text = "Oh, hello, hello! Mind the cables, they're not live, probably, but mind them anyway." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! In one piece, too, which is always a good sign when you've used my transporter." },
+    { id = "g_back", when = { metBefore = true }, text = "Look who's back! In one piece, too, which is always a good sign when you've used my transporter." },
   },
 
   notice = {
@@ -1628,7 +1628,7 @@ P:NPC {
     },
   },
   topics = {
-    knows = { { id = "tp_knows", text = "I know my family, pal, and I know who owes what to who, down to the copper. Ask, but none of it's cheerful." } },
+    knows = { { id = "tp_knows", text = "My family I know, pal, and who owes what to who, down to the copper. Ask, but none of it's cheerful." } },
     background = { { id = "tp_background", text = "I kept the books for the family business in Ratchet. Then Ribbly kept 'em for one season, and now there ain't a family business." } },
     steamwheedle = { { id = "tp_steamwheedle", text = "The Cartel don't mind a debtor so long as she's paying something to somebody. I pay Jabbey, and that keeps me legal." } },
     blackrock_depths = { { id = "tp_blackrock_depths", text = "All I know is that there's a bar in it, and my brother's on a stool in that bar. That's already more than I ever wanted to know about the place." } },

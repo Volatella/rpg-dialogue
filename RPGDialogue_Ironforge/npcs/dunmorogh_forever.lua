@@ -19,7 +19,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a friend o' Gozwin's, an' o' mine too! Come in by the fire, for ye're always welcome in this wee hall." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Shh, it's yerself. Mind the draught an' keep yer voice low, for I've a patient here, an' I'll no' have him disturbed." },
-    { id = "g_default", text = "Mind the draught, an' shut the door behind ye if ye've come in. I've a patient here." },
+    { id = "g_default", text = "Shut the door behind ye if ye've come in, an' keep the draught out. I've a patient here." },
     { id = "g_back", when = { metBefore = true }, text = "There ye are! Gozwin's colour's better today, an' he asked after ye, near enough." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Grund and Gozwin") }, text = "Any luck fetchin' what Gozwin needs? The lad's not gettin' warmer on wishes alone." },
     { id = "g_after", when = { questDone = TODO_QUEST("Grund and Gozwin") }, text = "There's the friend o' Gozwin's! Come in by the fire an' see what yer help's done." },
@@ -198,7 +198,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I'm warm all the way through now, and I owe half of that to you, and the other half to Grund's fire." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again! I'm warm all the way through now, and I owe half of that to you, and the other half to Grund's fire." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. Hello. I'm still thawing, and I'd rather not talk about it, so please do shut the door on your way out." },
     { id = "g_default", text = "Oh! Hello. Sorry, I'm still a bit, well, thawing." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! Grund said you would, and Grund's never wrong about people." },
@@ -231,7 +231,7 @@ P:NPC {
       },
       choices = {
         { text = "Go anyway. Some of them will be waiting.", next = "BACK", reply = "Oh, I know, I know, and I'll go when my feet work. Possibly sooner, if Grund pushes.", fx = { affinity = 1 } },
-        { text = "There's no hurry. Heal first.", next = "BACK", reply = "I keep telling myself so, and it's lovely to hear someone else say it." },
+        { text = "There's no hurry. Heal first.", next = "BACK", reply = "Some days I almost believe it, and it's lovely to hear someone else say it." },
       },
     },
     q4_dwarves = {
@@ -487,7 +487,7 @@ P:NPC {
         { id = "wc_default", text = "Better than we did, which isnae sayin' much. We left for the Hinterlands after the war an' we liked the sky better than the stone, an' some in Ironforge never forgave us for it." },
       },
       choices = {
-        { text = "The clans should stand together. Old wars are over.", next = "BACK", reply = "Aye, an' I'll drink to it at the King's table, but there's grudges in that city older than me granddad.", fx = { align = { order = 1 } } },
+        { text = "The clans should stand together. Old wars are over.", next = "BACK", reply = "I'll drink to that at the King's table, but there's grudges in that city older than me granddad.", fx = { align = { order = 1 } } },
         { text = "Every clan should go its own way.", next = "BACK", reply = "Hah, that's a Wildhammer thought, an' maybe ye've a bit o' the sky in ye after all, because it's the stone-bound lot who cannae bear to let us go.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

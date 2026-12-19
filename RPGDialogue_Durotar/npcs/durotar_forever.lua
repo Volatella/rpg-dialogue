@@ -175,7 +175,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I've skinned beasts since I was old enough to hold a knife, in the camps and then here. The Warchief needs leather, so I teach." } },
     advice = { { id = "tp_ad", text = "Cut along the belly, never across it. And kill the beast all the way before you start." } },
-    _none = { { id = "tp_none", text = "I know hides, and that isn't a hide. Ask somebody with less blood on their hands." } },
+    _none = { { id = "tp_none", text = "Hides are my business, and that isn't a hide. Ask somebody with less blood on their hands." } },
   },
 }
 
@@ -380,7 +380,7 @@ P:NPC {
       },
     },
     th_everyone3 = {
-      lines = { { id = "th_everyone3_l", text = "Mind the thorns, and don't eat them raw, whatever the peons tell you. Foreman Thazz'ril's lazy peons eat them raw, and look at how much work they get done." } },
+      lines = { { id = "th_everyone3_l", text = "The thorns bite, so don't eat them raw, whatever the peons tell you. Foreman Thazz'ril's lazy peons eat them raw, and look at how much work they get done." } },
       choices = {
         { text = "I'll take that as a warning.", next = "BACK" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1162,7 +1162,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Morok'ra needs feeding, so keep it short." },
-        { id = "h_again2", text = "Keep your voice low, and I'll tell you what I can." },
+        { id = "h_again2", text = "Speak low, and I'll tell you what I can." },
       },
       choices = {
         { text = "What happened to it?", next = "found" },

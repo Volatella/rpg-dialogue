@@ -276,7 +276,7 @@ P:NPC {
       lines = { { id = "xl_default", text = "I won't insult you by pretending otherwise. The thing at your heel was born of the same Legion my people bled to drive from this world, and every bargain your kind makes with it leaves a door open behind you." } },
       choices = {
         { text = "I hold the leash, Nara, and what's on it answers to me.", next = "BACK", reply = "So said many of the Highborne, once, before the Legion answered their call. I hope you are wiser than they were, truly.", fx = { align = { light = -1 } } },
-        { text = "Then I'll keep my doors shut beneath your trees.", next = "BACK", reply = "I am sorry for it, and I will not pretend I am not relieved. Elune keep you on whatever road you take.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll keep my doors shut beneath your trees.", next = "BACK", reply = "I regret it, and I will not pretend I am not relieved. Elune keep you on whatever road you take.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -484,7 +484,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the Park and everyone who stops at this well, which is nearly everyone. Ask away." } },
+    knows = { { id = "tp_knows", text = "Everyone who stops at this well talks to me, and that's nearly everyone in the Park. Ask away." } },
     background = { { id = "tp_bg", text = "A footman's daughter from Old Town who minds other people's children. It's honest work, and it leaves me plenty of time to watch the world." } },
     advice = { { id = "tp_ad", text = "Keep your blade oiled even when you don't need it. My father said that, and he said it about more than swords." } },
     the_park = { { id = "tp_park", text = "The Park is the prettiest corner of the city, and the strangest since the elves came. Mind the pond if you've children with you; it's deeper than it looks." } },
@@ -576,7 +576,7 @@ P:NPC {
       big = true,
       lines = { { id = "tp_default", text = "I charge what they'll pay, and the tailors charge them double that again. Kristy risks her neck for every hide out there, and if a lord wants to pay for the privilege of a cloak, I don't see why my sister shouldn't eat well from it." } },
       choices = {
-        { text = "A fair price is a fair price, whoever's buying.", next = "BACK", reply = "I keep telling Kelly the same. If a lord pays a lord's price, that's his lookout, and the hides are worth it.", fx = { align = { honor = 1 } } },
+        { text = "A fair price is a fair price, whoever's buying.", next = "BACK", reply = "That's what I tell Kelly. If a lord pays a lord's price, that's his lookout, and the hides are worth it.", fx = { align = { honor = 1 } } },
         { text = "Good. Fleece them, if they're foolish enough to pay.", next = "BACK", reply = "Fleece them? I'd never say it so plain, but I'll not refuse their coin either. Kristy's boots don't pay for themselves.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -704,7 +704,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know furs, prices, and which tailors in the Trade District will try to cheat you. Ask quickly." } },
+    knows = { { id = "tp_knows", text = "Furs, prices, and which tailors in the Trade District will try to cheat you: that's my learning. Ask quickly." } },
     background = { { id = "tp_bg", text = "The eldest Grant girl, with a sister in Feralas, a sister in the clouds, and a ledger I never get to close." } },
     advice = { { id = "tp_ad", text = "Never tell a buyer what you paid. Never tell a sister what you worry about, either; they only use it against you." } },
     feralas = { { id = "tp_feralas", text = "Great dripping forests and canyons full of hyenas, by Kristy's letters. Thalanaar sits on the eastern edge of it, and that's where she is." } },
@@ -1010,7 +1010,7 @@ P:NPC {
       },
     },
     tracks_city = {
-      lines = { { id = "tc_default", text = "That the Mage Quarter's apprentices cut across the grass by the pond every morning, late, and that the guard on the north path naps behind the oak at noon. A small girl follows me on tiptoe most afternoons, and Imelda's boot prints come to fetch her back." } },
+      lines = { { id = "tc_default", text = "They tell me that the Mage Quarter's apprentices cut across the grass by the pond every morning, late, and that the guard on the north path naps behind the oak at noon. A small girl follows me on tiptoe most afternoons, and Imelda's boot prints come to fetch her back." } },
       choices = {
         { text = "Do you tell anyone what you see?", next = "tracks_tell" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1107,7 +1107,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know tracks, forests, and who walked through this Park and when. Ask, while I'm walking." } },
+    knows = { { id = "tp_knows", text = "Tracks and forests are my learning, and I mark who walks through this Park and when. Ask, while I'm walking." } },
     background = { { id = "tp_bg", text = "A tracker who came to guide the envoys and stayed when they left. Ashenvale was home; this Park is somewhere to put my feet." } },
     advice = { { id = "tp_ad", text = "Look at the edges of a footprint, not the middle. The middle tells you where they were, the edges tell you how they felt about it." } },
     ashenvale = { { id = "tp_ashenvale", text = "Ashenvale is the oldest forest my people still hold, and the orcs are cutting it down for their war. I tracked there for longer than Stormwind has stood." } },

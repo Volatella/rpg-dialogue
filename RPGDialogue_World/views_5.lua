@@ -35,7 +35,7 @@ P:Views { topic = "varian", views = {
     { id = "b", text = "I'd like to believe it, {class}. But the sea doesn't give back much, and it's been a long while now." },
   } },
   { id = "foul", when = { faction = "Alliance" }, text = "Kings don't just vanish at sea. Someone at court wanted him gone.", fx = { opinion = { varian = "suspicion" }, trait = { skeptical = 1 }, align = { order = -1 } }, replies = {
-    { id = "a", text = "Keep your voice down when you say that. If you've proof, take it to the Highlord, not to a tavern, and if you haven't, keep it to yourself." },
+    { id = "a", text = "Lower your voice when you say that. If you've proof, take it to the Highlord, not to a tavern, and if you haven't, keep it to yourself." },
     { id = "b", text = "Others have thought it, but you'll find nobody at the Keep willing to say it. Funny how that works.", fx = { affinity = 1 } },
     { id = "c", when = { disposition = { max = 34 } }, text = "That's dangerous talk from someone who's never set foot in the Keep, and I'll not be seen standing next to it.", fx = { affinity = -1 } },
   } },
@@ -226,7 +226,7 @@ P:Views { topic = "dalaran", views = {
   } },
   { id = "dome", text = "I want to see that violet dome for myself someday.", fx = { opinion = { dalaran = "curious" }, trait = { curious = 1 } }, replies = {
     { id = "a", text = "The hills give a fine view of it, but that's as close as most get. The Kirin Tor let in only those they choose, and they choose very few.", fx = { affinity = 1 } },
-    { id = "b", text = "Mind the road, then. Alterac is full of Syndicate thieves and ogres, and none of them care that you only came to look." },
+    { id = "b", text = "Then be careful on the road. Alterac is full of Syndicate thieves and ogres, and none of them care that you only came to look." },
   } },
 } }
 
@@ -651,7 +651,7 @@ P:Views { topic = "humans", views = {
   } },
   { id = "proud", when = { race = "Human" }, text = "We've rebuilt everything the world burned. Say what you like.", fx = { opinion = { humans = "proud" }, trait = { proud = 1 } }, replies = {
     { id = "a", text = "Rebuilt it, and sent the bill to someone else. But aye, the walls are standing, and that's more than some can say." },
-    { id = "b", text = "You have, and I'll not pretend otherwise. Stubbornness is the one thing nobody ever accused your people of lacking.", fx = { affinity = 1 } },
+    { id = "b", text = "That you have, and I'll not pretend otherwise. Stubbornness is the one thing nobody ever accused your people of lacking.", fx = { affinity = 1 } },
   } },
 } }
 

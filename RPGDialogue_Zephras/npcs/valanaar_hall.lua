@@ -621,7 +621,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and I'm glad of it. Sit, if you like; I'm still not getting up, but I'll talk all you want." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and I'm glad of it. Sit, if you like; I'm still not getting up, but I'll talk all you want." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ugh. You. I'm in no shape for company, so say what you need and let a wounded man rest." },
     { id = "g_default", text = "<Alvarion winces as he turns his head toward you, bandages showing under his shirt.>" },
     { id = "g_again", when = { metBefore = true }, text = "Afternoon, and no, I'm not getting up." },
@@ -1141,7 +1141,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you back with all your fingers. That tells me you listened about the pick." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back with all your fingers, I see. That tells me you listened about the pick." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here for another lesson. I'll show you where to swing, and then you can show yourself the door." },
     { id = "g_default", text = "Gale's greetings. You'll want a pick, I expect, and a lesson in where not to swing it." },
   },
@@ -1345,7 +1345,7 @@ P:NPC {
       },
     },
     cult2 = {
-      lines = { { id = "c2_default", text = "That they weren't all born to it. Some were frightened farmers who wanted somebody, anybody, to be in charge of the wind again, and Lorthuna gave them that. A few have since walked away from the grey." } },
+      lines = { { id = "c2_default", text = "I learned they weren't all born to it. Some were frightened farmers who wanted somebody, anybody, to be in charge of the wind again, and Lorthuna gave them that. A few have since walked away from the grey." } },
       choices = {
         { text = "What happens to the ones who walk away?", next = "cult3" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -1370,7 +1370,7 @@ P:NPC {
       },
     },
     xformer = {
-      lines = { { id = "xf_default", text = "I know, which is why I've been watching you since you came in. Don't flinch; if I thought you were still one of them, you'd never have seen me at all. Just know that others here will be watching too." } },
+      lines = { { id = "xf_default", text = "Yes, which is why I've been watching you since you came in. Don't flinch; if I thought you were still one of them, you'd never have seen me at all. Just know that others here will be watching too." } },
       choices = {
         { text = "I'm done with them. I'll prove it.", next = "BACK", reply = "Good. Prove it quietly, and you'll find more friends than you expect.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1497,7 +1497,7 @@ P:NPC {
     },
     gossip = {
       lines = { { id = "go_default", text = "Courting, mostly, and practising moves they've been told not to try. Last week two of Seena's students tried a trick of Eltheen's and knocked over the weapon rack, and I didn't tell anyone, so you mustn't either." } },
-      choices = { { text = "Your secret's safe.", next = "BACK", reply = "I know. You've the face of someone who keeps them.", fx = { affinity = 1 } }, { text = "I had something else on my mind.", next = "BACK" } },
+      choices = { { text = "Your secret's safe.", next = "BACK", reply = "I believe it. You've the face of someone who keeps them.", fx = { affinity = 1 } }, { text = "I had something else on my mind.", next = "BACK" } },
     },
     xwatch = {
       lines = {
@@ -1605,7 +1605,7 @@ P:NPC {
       },
     },
     nephew = {
-      lines = { { id = "nep_default", text = "That the Windshapers at Camp Gev'rek have more to learn than they expected, and that the tauren shamans are patient with them. He says the spirits there speak in deeper voices, whatever that means, and that the nights are very quiet without the wind." } },
+      lines = { { id = "nep_default", text = "He writes that the Windshapers at Camp Gev'rek have more to learn than they expected, and that the tauren shamans are patient with them. He says the spirits there speak in deeper voices, whatever that means, and that the nights are very quiet without the wind." } },
       choices = {
         { text = "Does he want to come home?", next = "nephew2" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -1672,7 +1672,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Wipe your feet and come in; I've a hide curing that I think would suit you very well." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the floor! Wipe your feet, buy what you need, and leave the hides alone." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Not on my clean floor! Wipe your feet, buy what you need, and leave the hides alone." },
     { id = "g_default", text = "Gale's greetings. Wipe your feet; the hides are drying." },
   },
 

@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you! I told everyone you'd come back and fight the wolves, and they didn't believe me!" },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Go away. I don't like you, and I'm going to get my own axe so I don't need you." },
     { id = "g_default", text = "Hello! Are you here to help with the wolves? Everybody who comes with a sword is here about the wolves." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! Did you get any wolves? How many?" },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, you! Did you get any wolves? How many?" },
   },
   notice = {
     { id = "n_axe", cat = "kit", when = { class = { "WARRIOR", "SHAMAN" } },
@@ -171,7 +171,7 @@ P:NPC {
     third = "{name} met Jay, a boy at the Eastvale Logging Camp who loves the stable horses.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I found a horseshoe by the stables, and I'll show you, but it's a secret." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! I found a horseshoe by the stables, and I'll show you, but it's a secret." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Go away. The horses don't like you, and I don't either." },
     { id = "g_default", text = "Hello. Did you come on a horse? I didn't hear one, and I always listen for them." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again. The chestnut mare had her shoes done since you were here, and she didn't like it one bit." },
@@ -233,7 +233,7 @@ P:NPC {
     },
     yworry = {
       narr = "He glances toward the stable fence, where a horse stamps restlessly.",
-      lines = { { id = "ywo_default", text = "That the wolves will get one of the horses one night. Katie says if they do, the guards will go out and kill every wolf in the woods, mothers and cubs and all. Is that right, do you think, or just angry?" } },
+      lines = { { id = "ywo_default", text = "I worry the wolves will get one of the horses one night. Katie says if they do, the guards will go out and kill every wolf in the woods, mothers and cubs and all. Is that right, do you think, or just angry?" } },
       choices = {
         { text = "Protect the horses. The wolves must go.", next = "yworry2", reply = "I suppose so. I just wish they'd stay in the hills.", fx = { align = { light = -1 } } },
         { text = "Just angry. Take only the ones that hunt.", next = "yworry2", reply = "I'd do the same, if I was a guard.", fx = { align = { light = 1 } } },
@@ -324,7 +324,7 @@ P:NPC {
     third = "{name} met Kevin, a restless boy kept indoors at the Eastvale Logging Camp.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Come here, I've got a plan for sneaking out, and you're in it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Psst, come here! I've got a plan for sneaking out, and you're in it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. Mum says I'm not to talk to you, and for once I'll do as she says." },
     { id = "g_default", text = "Did you come in from outside? What's it like out there today? We aren't allowed." },
     { id = "g_back", when = { metBefore = true }, text = "It's you! Are the wolves gone yet? Please say the wolves are gone." },
@@ -370,7 +370,7 @@ P:NPC {
       choices = { { text = "Practice makes perfect. Something else.", next = "BACK" } },
     },
     real = {
-      lines = { { id = "r_default", text = "I know they are, because I heard them last night, right up by the horses. I'm not scared, I only want to see one from a long way off, with somebody big standing next to me." } },
+      lines = { { id = "r_default", text = "They are, because I heard them last night, right up by the horses. I'm not scared, I only want to see one from a long way off, with somebody big standing next to me." } },
       choices = { { text = "That's the right way to see one. Something else.", next = "BACK" } },
     },
     yout = {

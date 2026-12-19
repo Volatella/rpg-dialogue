@@ -38,7 +38,7 @@ P:NPC {
     },
     x5_ask2 = {
       lines = {
-        { id = "x5_ask2_default", text = "You have more stories than I do, and I am jealous of every one. Someday I will have a story like that, and I'll tell it to every young grunt who'll listen." },
+        { id = "x5_ask2_default", text = "Your stories outnumber mine, and I am jealous of every one. Someday I will have a story like that, and I'll tell it to every young grunt who'll listen." },
       },
       choices = {
         { text = "You will, Fahrak.", next = "BACK" },
@@ -614,7 +614,7 @@ P:NPC {
       },
     },
     observe = {
-      lines = { { id = "o_default", text = "That the living are extraordinarily loud, and that they fight over trees. I was alive once and cannot recall caring so much about timber, though perhaps I did, and it rotted away with the rest." } },
+      lines = { { id = "o_default", text = "I observe that the living are extraordinarily loud, and that they fight over trees. I was alive once and cannot recall caring so much about timber, though perhaps I did, and it rotted away with the rest." } },
       choices = { { text = "A grim way to see it. Something else.", next = "BACK" } },
     },
     undercity = {
@@ -755,7 +755,7 @@ P:NPC {
       },
       choices = {
         { text = "Honoring the ancestors keeps us strong.", next = "BACK", reply = "They watch over us still, and they notice who remembers them.", fx = { align = { honor = 1 } } },
-        { text = "The ancestors are dead. The living matter more.", next = "BACK", reply = "You have never heard them, or you would not say so. Go quietly.", fx = { align = { honor = -1 } } },
+        { text = "The ancestors are dead. The living matter more.", next = "BACK", reply = "Then their voices have never reached you, or you would not say so. Go quietly.", fx = { align = { honor = -1 } } },
         { text = "How did you come north with the Horde?", next = "yfer_north" },
         { text = "I'm a hunter. What do the birds tell you?", next = "yfer_hunter", when = { class = "HUNTER" } },
         { text = "What do you watch for out here?", next = "watch" },
@@ -866,7 +866,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you have returned, and promptly. I find your competence refreshing, which is a thing I rarely say to anyone." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, the errand-runner returns. Do not step on the samples, and state your purpose briefly; I have little patience for the incompetent." },
     { id = "g_default", text = "Do not step on the samples. If the Horde has sent you, state your purpose, and if not, kindly stand somewhere less in my light." },
-    { id = "g_concoction", when = { questActive = TODO_QUEST("Apothecary's Concoction") }, text = "You have my ingredients, I trust? The mixture will not wait, and neither, I assure you, shall I." },
+    { id = "g_concoction", when = { questActive = TODO_QUEST("Apothecary's Concoction") }, text = "My ingredients, I trust, are in your pack? The mixture will not wait, and neither, I assure you, shall I." },
     { id = "g_done", when = { questDone = TODO_QUEST("Apothecary's Concoction") }, text = "Ah, my assistant. The concoction is maturing nicely, and it has only killed two of the test rats so far." },
     { id = "g_scourge", when = { race = "Scourge" }, text = "The Dark Lady's blessing. At last, someone who will not ask me whether the work is 'right'." },
     { id = "g_back", when = { metBefore = true }, text = "Back in my workshop? Good, for I have need of hands that are not my own." },
@@ -978,7 +978,7 @@ P:NPC {
       choices = { { text = "You have no reverence at all. Something else.", next = "BACK" } },
     },
     alch = {
-      lines = { { id = "a_default", text = "That the residue survives distillation, which nothing living should. Reduce the root over a cold flame and you obtain a grey salt that will not dissolve, and I have a theory about it that I shall not be sharing with a competitor." } },
+      lines = { { id = "a_default", text = "I have found that the residue survives distillation, which nothing living should. Reduce the root over a cold flame and you obtain a grey salt that will not dissolve, and I have a theory about it that I shall not be sharing with a competitor." } },
       choices = { { text = "A cold flame. I will remember that.", next = "BACK" } },
     },
     plague = {
@@ -1048,7 +1048,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Halt. Touch nothing. Leave, if you are wise." },
     { id = "g_default", text = "Halt. This camp belongs to the Dark Lady, and you will touch nothing in it." },
     { id = "g_scourge", when = { race = "Scourge" }, text = "Dark Lady watch over you. You, at least, I need not explain the smell to." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Keep to the path between the tents, as before." },
+    { id = "g_back", when = { metBefore = true }, text = "Still standing, I see. Keep to the path between the tents, as before." },
   },
   notice = {
     { id = "n_healer", cat = "class", when = { class = { "PRIEST", "SHAMAN" }, faction = "Horde" },

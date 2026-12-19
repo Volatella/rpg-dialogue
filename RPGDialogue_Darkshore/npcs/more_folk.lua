@@ -313,7 +313,7 @@ P:NPC {
     },
     w_wait2 = {
       lines = {
-        { id = "w_wait2_default", text = "That the crossings have been rough and the ships late, and that a letter can be lost a dozen ways. They're kind about it. I bake him a loaf every week, and I give it to whichever sailor looks hungriest, and I tell myself that someone in Menethil is doing the same for him." },
+        { id = "w_wait2_default", text = "They write that the crossings have been rough and the ships late, and that a letter can be lost a dozen ways. They're kind about it. I bake him a loaf every week, and I give it to whichever sailor looks hungriest, and I tell myself that someone in Menethil is doing the same for him." },
         { id = "w_wait2_w1", when = { race = "Dwarf" }, text = "You've come from Menethil, perhaps. Did you see a night elf there buying an oven? Tall, grey at the temples, terribly fussy about crusts?" },
       },
       choices = {
@@ -1104,7 +1104,7 @@ P:NPC {
     },
     x5_maestra2 = {
       lines = {
-        { id = "x5_maestra2_default", text = "That the Blackwood are mad, and that the madness is moving south toward the Thistlefur. If the furbolgs of Ashenvale go the same way, Maestra's Post will be fighting on two fronts, and it hasn't the Sentinels for one." },
+        { id = "x5_maestra2_default", text = "The Blackwood are mad, and the madness is moving south toward the Thistlefur. If the furbolgs of Ashenvale go the same way, Maestra's Post will be fighting on two fronts, and it hasn't the Sentinels for one." },
       },
       choices = {
         { text = "I'll carry the word myself if I must.", next = "BACK" },
@@ -1139,7 +1139,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Be quick." },
         { id = "h_again2", text = "I am listening for them, not for you." },
-        { id = "h_again3", text = "Keep your voice down; the furbolgs hear farther than you think." },
+        { id = "h_again3", text = "Not so loud; the furbolgs hear farther than you think." },
       },
       choices = {
         { text = "How did the furbolgs catch a Sentinel?", next = "caught" },
@@ -1176,7 +1176,7 @@ P:NPC {
     },
     word = {
       lines = {
-        { id = "word_default", text = "That the corruption is not Darkshore's alone. Sentinel Glynda Nal'Shea in Auberdine has reports of sickened furbolgs and fouled streams, and Ashenvale's posts must know that what they see with the Thistlefur is the same thing. Onaeya at Maestra's Post is to send it on to Astranaar." },
+        { id = "word_default", text = "Tell them the corruption is not Darkshore's alone. Sentinel Glynda Nal'Shea in Auberdine has reports of sickened furbolgs and fouled streams, and Ashenvale's posts must know that what they see with the Thistlefur is the same thing. Onaeya at Maestra's Post is to send it on to Astranaar." },
       },
       choices = {
         { text = "And if you don't arrive?", next = "word2" },
@@ -1236,7 +1236,7 @@ P:NPC {
     },
     w_after2 = {
       lines = {
-        { id = "w_after2_default", text = "Of course. They waited for me here because they knew it was a good place, and that means they will wait here for the next one. I would rather it was me waiting for them. That is the whole of a Sentinel's art: be where they expect to find a victim, and be something else." },
+        { id = "w_after2_default", text = "Yes. They waited for me here because they knew it was a good place, and that means they will wait here for the next one. I would rather it was me waiting for them. That is the whole of a Sentinel's art: be where they expect to find a victim, and be something else." },
         { id = "w_after2_w1", when = { class = "HUNTER" }, text = "You understand that, I think. A hunter who knows the trap is the most dangerous thing in the forest." },
       },
       choices = {
@@ -1270,7 +1270,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back again! I'd composed a very long prayer of thanks to Elune about you, and I've decided to say all of it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you again! I'd composed a very long prayer of thanks to Elune about you, and I've decided to say all of it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. I'm grateful for what was done, I suppose, but I'd rather you stopped breathing so loudly." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") } }, text = "Hsst! Here, behind the stones. You are not one of them, are you? No. You are breathing too loudly." },
     { id = "g_back", when = { metBefore = true }, text = "You came back for me. I had begun to compose what I would say to Elune about you if you did not." },
@@ -1398,7 +1398,7 @@ P:NPC {
     },
     xdone = {
       lines = {
-        { id = "xdone_default", text = "That they are few, but that more arrive each week by the southern path. That their leaders can call up things of water and shadow. And that Balthule's reports were not half grave enough. Thundris Windweaver heard me to the end without once interrupting, which I am told is rare." },
+        { id = "xdone_default", text = "They are few, but more arrive each week by the southern path. Their leaders can call up things of water and shadow. And Balthule's reports were not half grave enough. Thundris Windweaver heard me to the end without once interrupting, which I am told is rare." },
       },
       choices = {
         { text = "Then it was worth the telling. Something else.", next = "BACK", fx = { affinity = 1 } },
@@ -1663,7 +1663,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Good day to you, friend. You may lean on the table today; the chalk lines are set, and I've something to show you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Good day. Please, do not lean on the cutting table. Learn quickly, or leave." },
     { id = "g_hello", text = "Good day to you. Please, do not lean on the cutting table; the chalk lines are fresh." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned. I trust you have brought me a seam to look at, and not merely an excuse." },
+    { id = "g_back", when = { metBefore = true }, text = "Back at last. I trust you have brought me a seam to look at, and not merely an excuse." },
     { id = "g_tailor", when = { profession = "Tailoring" }, text = "A tailor. Excellent. Hold out your cuff, if you would. Ah. We have work to do." },
   },
 
@@ -1716,7 +1716,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Grondal Moonbreeze, and I teach the cutting and sewing of cloth to those in Auberdine who will be corrected. I have taught it since before this town had a dock, and I have seen every mistake that can be made with a needle. I am told I mention them." },
-        { id = "h_tailor", when = { profession = "Tailoring" }, text = "You have some training. There is more to learn, when you have the cloth for it. Valdaron sells thread and dye two doors along, and you may tell him I sent you; he will sigh." },
+        { id = "h_tailor", when = { profession = "Tailoring" }, text = "Some training, I see. There is more to learn, when you have the cloth for it. Valdaron sells thread and dye two doors along, and you may tell him I sent you; he will sigh." },
       },
       again = {
         { id = "h_again", text = "Yes? Please, ask. I shall continue pinning." },
@@ -1974,7 +1974,7 @@ P:NPC {
     },
     xdwarf = {
       lines = {
-        { id = "xdwarf_default", text = "Aye, an' the freight's murder. But I'll tell ye a secret: the thread's elven, I buy it in Darnassus and sell it back to them here wi' a Steelhand ribbon on. The flux and the tools are ours. Dinnae look at me like that, it's all honestly labelled. In small letters." },
+        { id = "xdwarf_default", text = "Och, the freight's murder. But I'll tell ye a secret: the thread's elven, I buy it in Darnassus and sell it back to them here wi' a Steelhand ribbon on. The flux and the tools are ours. Dinnae look at me like that, it's all honestly labelled. In small letters." },
       },
       choices = {
         { text = "Small letters. Aye, I'll bet. Something else.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -2389,8 +2389,8 @@ P:NPC {
   topics = {
     explorers_league = { { id = "tp_explorers_league", text = "The dwarves from the dig buy canvas, a great deal of canvas. I have never asked what they wrap in it." } },
     highborne = { { id = "tp_highborne", text = "Shaldyn's moonflower grows only among their ruins. It seems they left one beautiful thing behind them, after all." } },
-    elune = { { id = "tp_elune", text = "I keep the white bolt for the Temple first, always. It is the nearest thing to a prayer a cloth merchant has." } },
-    twilights_hammer = { { id = "tp_twilights_hammer", text = "I am told the cultists at the Master's Glaive wear dark wool, poorly dyed. I should not have sold it to them, had they asked." } },
+    elune = { { id = "tp_elune", text = "The white bolt goes to the Temple first, always. It is the nearest thing to a prayer a cloth merchant has." } },
+    twilights_hammer = { { id = "tp_twilights_hammer", text = "Rumour says the cultists at the Master's Glaive wear dark wool, poorly dyed. I should not have sold it to them, had they asked." } },
     background = { { id = "tp_background", text = "I sell tailoring supplies in Auberdine. What I have depends on the boat, and the boat depends on the sea." } },
     advice = { { id = "tp_advice", text = "Buy thread when you see it, not when you need it. On this coast the two are seldom the same day." } },
     furbolgs = { { id = "tp_furbolgs", text = "The Blackwood have closed the northern woods, and with them half the plants we dyed with. It is a small sorrow among larger ones." } },
@@ -2485,7 +2485,7 @@ P:NPC {
     },
     sense2 = {
       lines = {
-        { id = "sense2_default", text = "That the bears were the worst of it, and that he had begun asking travelers to put the sickest out of their pain. He did not like saying it. I gave him the name of every hunter I trust to do it cleanly, and I have not asked him how many he has sent." },
+        { id = "sense2_default", text = "He wrote that the bears were the worst of it, and that he had begun asking travelers to put the sickest out of their pain. He did not like saying it. I gave him the name of every hunter I trust to do it cleanly, and I have not asked him how many he has sent." },
       },
       choices = {
         { text = "A hard kindness. Something else.", next = "BACK", fx = { learn = { "furbolgs" } } },
@@ -2565,7 +2565,7 @@ P:NPC {
     twilights_hammer = { { id = "tp_twilights_hammer", text = "No beast will go willingly toward the Master's Glaive. I had a saber refuse the southern road altogether last month." } },
     cenarion_circle = { { id = "tp_cenarion_circle", text = "Tharnariun Treetender comes to sit with the sick ones. He cannot always heal them, but they are calmer when he has been." } },
     elune = { { id = "tp_elune", text = "The owls wake at moonrise and all look the same way for a breath. I have never found a better hour for a prayer." } },
-    background = { { id = "tp_background", text = "I keep Auberdine's stable. Every beast here was left with me in trust, and I treat it so." } },
+    background = { { id = "tp_background", text = "Auberdine's stable is in my care. Every beast here was left with me in trust, and I treat it so." } },
     furbolgs = { { id = "tp_furbolgs", text = "The owls fled the woods near the Blackwood dens and live in my rafters now. The beasts knew before any of us." } },
     advice = { { id = "tp_advice", text = "Rest your companion one day in seven, whatever the hurry. A tired beast makes a hunter's mistakes for them." } },
     sentinels = { { id = "tp_sentinels", text = "The Sentinels' sabers come to me when they are lamed. I send them back sound, and the Sentinels pretend not to have been worried." } },

@@ -18,7 +18,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye've come back tae the Forge, an' it seems glad o' ye, for it's burnin' bright. Come stand by the rim a while, friend." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye've come back. Mind the edge, an' mind yer manners, for the Forge takes no notice o' ye, an' neither will I." },
-    { id = "g_default", text = "Mind the edge, {class}. The Forge has burned since before there was a city round it, an' it's never yet given back anythin' that fell in." },
+    { id = "g_default", text = "Not so close tae the edge, {class}. The Forge has burned since before there was a city round it, an' it's never yet given back anythin' that fell in." },
     { id = "g_smith", when = { profession = "Blacksmithing" }, text = "A smith, an' I can tell by the way ye look at the fire an' no' at me. Come closer, then, an' feel what real heat is." },
     { id = "g_back", when = { metBefore = true }, text = "Ye've come back tae the fire. Most do, sooner or later." },
   },
@@ -192,7 +192,7 @@ P:NPC {
         { id = "q4_wire2_l", text = "Everythin' but the shop. On the shop we've never once disagreed, which is why our name's still over the door after all these years. Dolkin's the cleverer one, I'll grant ye, an' I'm the louder, an' a shop needs both." },
       },
       choices = {
-        { text = "A shop needs both, aye.", next = "BACK", reply = "Aye, an' a third, which is somebody tae buy the stock. That's ye, I hope." },
+        { text = "A shop needs both, aye.", next = "BACK", reply = "Both, an' a third, which is somebody tae buy the stock. That's ye, I hope." },
         { text = "I'll tell him you said he's cleverer.", next = "BACK", reply = "Dinnae! He'll never let me forget it." },
       },
     },
@@ -687,7 +687,7 @@ P:NPC {
         { id = "q4_young_l", text = "They call me Grandda, every one o' them, an' they ask me about the deep seams while we wait for the iron tae heat. I tell them about troggs an' cave-ins an' the tin vein that shone like silver, an' they forget tae laugh at my nails." },
       },
       choices = {
-        { text = "So they learn from you too.", next = "BACK", reply = "Aye, an' I learn from them. A lad who knows where his iron came from swings his hammer different, so I reckon we trade lessons fairly." },
+        { text = "So they learn from you too.", next = "BACK", reply = "I learn from them as well. A lad who knows where his iron came from swings his hammer different, so I reckon we trade lessons fairly." },
         { text = "Do you mind being called Grandda?", next = "q4_young2" },
       },
     },
@@ -772,7 +772,7 @@ P:NPC {
     retake = {
       lines = { { id = "xretake_default", text = "The miners say aye, an' they want tae do it themselves wi' picks an' shovels. The Senate says wait for the soldiers, an' the soldiers say they're busy. What do ye say?" } },
       choices = {
-        { text = "Wait for the soldiers. Miners shouldn't fight troggs.", next = "BACK", reply = "Aye, an' I've seen what troggs do tae miners. Wait, an' let them come wi' rifles.", fx = { align = { order = 1 } } },
+        { text = "Wait for the soldiers. Miners shouldn't fight troggs.", next = "BACK", reply = "I've seen what troggs do tae miners. Wait, an' let them come wi' rifles.", fx = { align = { order = 1 } } },
         { text = "Let the miners take it back themselves.", next = "BACK", reply = "Ha! Ye'd have them at the quarry tomorrow, if they had their way. I'd go wi' them, if my knees let me.", fx = { align = { order = -1 }, affinity = 1 } },
       },
     },

@@ -238,8 +238,8 @@ P:NPC {
       },
       choices = {
         { text = "That must leave the town short.", next = "iron_short" },
-        { text = "The Guard needs it more.", next = "BACK", reply = "I know, I know, and I tell myself that every morning. It'd go down easier if the Guard said thank you once in a while.", fx = { align = { order = 1 }, affinity = -1 } },
-        { text = "The town's horses matter as much as the Guard's boots.", next = "BACK", reply = "I keep saying so, and nobody ever listens to a smith. If you see the Marshal, tell him the horses want their shoes back.", fx = { align = { order = -1 } } },
+        { text = "The Guard needs it more.", next = "BACK", reply = "Aye, and I tell myself that every morning. It'd go down easier if the Guard said thank you once in a while.", fx = { align = { order = 1 }, affinity = -1 } },
+        { text = "The town's horses matter as much as the Guard's boots.", next = "BACK", reply = "Nobody ever listens to a smith, though I've said it often enough. If you see the Marshal, tell him the horses want their shoes back.", fx = { align = { order = -1 } } },
       },
     },
     iron_short = {

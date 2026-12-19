@@ -27,7 +27,7 @@ P:NPC {
     { id = "g_away_long", when = { away = 60 }, text = "You've been away {away}, and I'd counted you among those the Riverglades kept, so it's good to be wrong for once." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown a good deal harder since you last stood on this wall, and I can see it in how you carry yourself. I'll count you as two swords now, which is more than Stormwind ever sent me." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Word on the wall is that you've done right by Farholde, and my riders don't praise anyone lightly, so you've earned it." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear you were caught in a lie in the keep, and I can't hold a wall with people I can't trust, so mend it, and quickly." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "You were caught in a lie in the keep, I'm told, and I can't hold a wall with people I can't trust, so mend it, and quickly." },
   },
 
   notice = {
@@ -85,9 +85,9 @@ P:NPC {
         { id = "h_night", when = { timeOfDay = "night" },
           text = "I walk the walls at night, a habit since the siege. The river's loud after dark, and I'll take that noise over silence, because silence was what the siege sounded like before they came." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "You'll be a mage, by those robes. Ashe will want you for an hour of shop talk, and I'll want you after that for something more useful, like fire on the ridge." },
-        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I know what you are, and the Hammer's summoners would know it too, because they deal in the same filth. Give me one reason, warlock, why I shouldn't put you out the gate." },
+        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "Your trade is plain to see, and the Hammer's summoners would know it too, because they deal in the same filth. Give me one reason, warlock, why I shouldn't put you out the gate." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Back at Farholde, warlock. My riders still mutter when you come in, but I've stopped telling them they're right. Speak your piece." },
-        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "I know what you are, warlock; the smell gives it away. The Hammer deals in the same dark, so you'll have to prove you're not halfway to joining them." },
+        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "You're a warlock; the smell gives it away. The Hammer deals in the same dark, so you'll have to prove you're not halfway to joining them." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "You've come a long way, druid, this far from your own forests. The glades round Sunnyglade are sick with the Hammer's filth, and I'm told your kind takes that personally." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Twilight", min = 40 } }, text = "The patrols say the Twilight camps on the ridge are thinner this month, and the bodies they find have your work on them. Keep at it, and my riders might see the Sunnyglade road again before I'm grey." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman. Stormwind left us nothing, and now Ironforge sends me a shaman, so I'll not argue with what comes." },
@@ -606,7 +606,7 @@ P:NPC {
     { id = "g_mage", when = { class = "MAGE" }, text = "Another mage! Please tell me you've read something recently." },
     { id = "g_away", when = { away = 14 }, text = "Finally, after {away}, you turn up! I've had thoughts since you left, dozens of them, and I'm afraid you're going to hear most of them." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown so much since you last sat in that chair, and I've only grown more books, which seems an unfair trade. Sorry, that sounded bitter, and I meant it kindly." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone round in the keep, which I've never managed with anyone here, because I talk too fast and they stop listening, so will you tell me how you did it?" },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Did you really talk someone round in the keep? I've never managed that with anyone here, because I talk too fast and they stop listening, so will you tell me how you did it?" },
   },
 
   notice = {
@@ -1323,7 +1323,7 @@ P:NPC {
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I'll pray for you, because I pray for everyone. I'll not let you sit with my sick." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've fetched water and carried bandages without asking for thanks, and I've noticed. I still won't let you near the worst of them, but you may stay." },
     { id = "g_default", text = "Quietly, please; some of them are sleeping." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back. Would you sit with one of them a moment? Talking helps, though I don't know why." },
+    { id = "g_back", when = { metBefore = true }, text = "It's good to see you again. Would you sit with one of them a moment? Talking helps, though I don't know why." },
     { id = "g_away", when = { away = 14 }, text = "They're no better since you left {away} ago, though they're no worse either, which I've learned to count as a mercy. Sit a moment, if you can." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Someone in the keep came away from you angry, and I've enough troubled souls in these beds without more of them walking about, so make peace if you can, quietly." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone came by the beds today and said you'd lifted their spirits, and that kind of news helps in here more than any tea, so thank you." },
@@ -1371,7 +1371,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "You've a beast with you. Keep it near the door; some of the men find it a comfort and some don't, and I can't tell which until it's too late." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "You move very softly, and I'm grateful for it in here, whatever the reason you learned to." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "You've the smell of a mage about you. Ashe keeps asking me whether the illness has an arcane smell to it, and I keep telling her I wouldn't know one if it sat on the bed." },
-        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I know what you carry, and it's no different from what the Hammer used on these poor men. I'll speak with you at the door, but you'll not come further into this chapel." },
+        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "What you carry is no different from what the Hammer used on these poor men. I'll speak with you at the door, but you'll not come further into this chapel." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You've come back again, and the sick haven't stirred at you this time. Stay by the door, but you needn't hurry off." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "I know what you carry, and it sets my teeth on edge. Keep it outside the chapel, and you're as welcome as anyone who'll fetch water." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman. Wash your hands at the basin, and then, if your spirits can tell what ails these soldiers, I'll thank them as gladly as the Light." },
@@ -1459,7 +1459,7 @@ P:NPC {
       },
       choices = {
         { text = "Gladly. They'll be good for each other.", next = "BACK", reply = "Bless you. I've seen it work before, and I'll be glad to see it again.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "My companion's a fighter, Sister, not a nursemaid.", next = "BACK", reply = "Of course, and I'll not ask again. Still, if it ever has a spare hour.", fx = { align = { light = -1 } } },
+        { text = "My companion's a fighter, Sister, not a nursemaid.", next = "BACK", reply = "Understood, and I'll not ask again. Still, if it ever has a spare hour.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1530,7 +1530,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look, Aedamas is wagging his tail, and I'll admit I'm almost as glad as he is." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "It's you. Mind the cradle and your voice, and don't go thinking the dog speaks for me." },
-    { id = "g_default", text = "Mind the cradle, please, and mind your voice; elven ears hear everything." },
+    { id = "g_default", text = "Careful of the cradle, please, and hush your voice; elven ears hear everything." },
     { id = "g_dog", text = "My dog Aedamas likes you. Don't be flattered; he likes everyone." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. Luna the cat's sitting on the cradle again; don't take it personally." },
   },
@@ -1960,7 +1960,7 @@ P:NPC {
       lines = { { id = "rmb_default", text = "My horses come home; that's the difference. One raised in these glades knows the fog and the river, and one off a boat from Tanaris knows sand. Melbin, the goblin who runs the port, calls me sentimental, and he's right." } },
       choices = {
         { text = "Raise your own. A goblin's horse won't know the fog.", next = "BACK", reply = "That's my thinking too. A horse raised here knows the fog, and the fog kills.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Riders need horses now. Pay the goblin.", next = "BACK", reply = "I know it, and I hate it. I'll talk to Melbin, but I'll not like it.", fx = { align = { order = -1 } } },
+        { text = "Riders need horses now. Pay the goblin.", next = "BACK", reply = "Fair enough, but I hate it. I'll talk to Melbin, but I'll not like it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

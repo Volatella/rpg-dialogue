@@ -216,7 +216,7 @@ P:NPC {
     gurubashi_arena = { { id = "tp_gurubashi_arena", text = "The Arena's my favorite showroom, pal, because every fight is a demonstration of my product. The ones holding my maces usually win." } },
     dark_iron = { { id = "tp_dark_iron", text = "The Dark Irons make maces that'll break your arm before they break a skull, pal. I wouldn't sell one of theirs if it came free." } },
     venture_company = { { id = "tp_venture_company", text = "The Venture Company buys maces for their foremen, pal, and they never tip. I make them pay double, which is as close to justice as I get." } },
-    _none = { { id = "tp_none", text = "Never heard of it, pal, and I can't sell what I've never heard of, so ask somebody else." } },
+    _none = { { id = "tp_none", text = "No idea, pal, and I can't sell what I've never heard of, so ask somebody else." } },
   },
 }
 
@@ -652,7 +652,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are again. You're one of my steady customers now, friend, and I don't have so many that I can't be glad of each one." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Need the forge again? The coal's in the bins and the bars are on the rack, and I'll leave you to it." },
     { id = "g_shop", text = "Coal, flux, iron bars and hammers for whoever needs them. Take your time and look." },
-    { id = "g_back", when = { metBefore = true }, text = "Good to see you again. The forge has been busy, so the stock's moving." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. The forge has been busy, so the stock's moving." },
   },
 
   notice = {
@@ -1580,7 +1580,7 @@ P:NPC {
       lines = {
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin needs something hearty, because plate burns through a meal faster than anything, and I've a crocolisk steak that would hold a knight through the afternoon." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Will you bless my pepper pot? I'm only half joking, because I've cooked crocolisk in this heat for years and some days it needs all the help it can get." },
-        { id = "h_shamancl", when = { class = "SHAMAN", faction = "Horde" }, text = "I hear tauren cooking is all roots and plains game, so you must be dying for a decent fish stew." },
+        { id = "h_shamancl", when = { class = "SHAMAN", faction = "Horde" }, text = "Folk tell me tauren cooking is all roots and plains game, so you must be dying for a decent fish stew." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest! Do your folk bless food before you eat it? Bless this stew, then, because it needs all the help it can get." },
         { id = "h_hlock", when = { class = "WARLOCK", race = { "Orc", "Scourge" } }, text = "Your imp's welcome to the scraps, but it eats on the floor, and I'll not have it singeing my tablecloths." },
         { id = "h_default", key = true,

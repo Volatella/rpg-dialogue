@@ -422,7 +422,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Always carry a spare spool of thread. A torn cloak in the Feralas rain is a miserable thing, and the rain here does not stop for anyone's mending." } },
     teldrassil = { { id = "tp_teldrassil", text = "Everything on my shelves comes on the boats from Teldrassil or Auberdine, and I count it twice. Salt rots in this damp if you look away." } },
     booty_bay = { { id = "tp_booty_bay", text = "Goblin traders from Booty Bay sometimes sail in with dyes, and I buy them because I must, and I count my change three times because I must." } },
-    elune = { { id = "tp_elune", text = "I keep a moonstone on the counter for Elune's blessing on trade. The Sentinels tease me about it, and then they touch it on the way out." } },
+    elune = { { id = "tp_elune", text = "There is a moonstone on the counter for Elune's blessing on trade. The Sentinels tease me about it, and then they touch it on the way out." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "A Faire with fortune-tellers and games, you say? I would want to see their ledgers before I believed they made a fair copper." } },
     _none = { { id = "tp_none", text = "That I cannot say, friend. Ask Shandris's people; the Sentinels hear everything, and forget very little." } },
   },
@@ -654,7 +654,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You return, and you walk softly. Good. Watch, and I'll show you the cut I only show the careful ones." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Watch first. Cut second. Don't waste my time." },
     { id = "g_camp", text = "You want to learn the knife, then watch me first and cut second." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Let me see if your cuts have improved." },
+    { id = "g_back", when = { metBefore = true }, text = "The wind brings you back. Let me see if your cuts have improved." },
   },
 
   notice = {
@@ -970,7 +970,7 @@ P:NPC {
         { id = "cm_default", text = "To hold a place for the Horde in Feralas, so the Alliance on their island don't have the forest to themselves. And to watch the ogres in the old elven city, because whatever they're doing there is no good for anyone." },
       },
       choices = {
-        { text = "The Horde has every right to be here.", next = "BACK", reply = "I am glad you think so, because the night elves would have us think otherwise.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "The Horde has every right to be here.", next = "BACK", reply = "Good that you think so, because the night elves would have us think otherwise.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "The night elves were here first.", next = "BACK", reply = "They were, and I do not deny it, but the forest is wide, and the Horde needs a place to stand.", fx = { align = { order = 1 }, affinity = -1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

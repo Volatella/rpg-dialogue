@@ -22,7 +22,7 @@ P:NPC {
     { id = "hum_g2", when = { race = "Human", npcFlagBefore = "danuvin_hu_soft" }, priority = 10,
       text = "The city one who argued with me and wasn't wrong. Don't let it go to your head, because I've still got patrols for you." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The orcs' warlocks burned Stormwind with my father inside it, and you carry the same stink. Stand away from my recruits." },
-    { id = "g_prejlock2", when = { prejudiced = true }, text = "I know a demon-caller when one walks up my hill. Say what you want and keep that thing on a short leash." },
+    { id = "g_prejlock2", when = { prejudiced = true }, text = "A demon-caller, walking up my hill. Say what you want and keep that thing on a short leash." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've done the work, and my recruits have stopped staring at you. I haven't stopped watching you, but I'll take your help." },
     { id = "g_op_defias_mercy", when = { opinion = { topic = "defias", stance = "mercy" } }, text = "Ah, the soft heart who'd send thieves home with a warning. Well, we let one go last week, on your account, and we'll see what comes of it." },
     { id = "g_line", text = "Fall in or move along." },
@@ -31,7 +31,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "The gnolls didn't take a holiday just because you took {away}. Fall in, then." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've hardened up since you were counting paws for me. I'd put you at the front of the line now, and I don't say that to many." },
     { id = "g_word_intim", when = { word = "intimidated" }, text = "Word on the hill is you've been throwing your weight around. Save it for the Defias, because my farmers have been bullied enough." },
-    { id = "g_word_helped", when = { word = "helped" }, text = "I hear you've been earning your keep around the hill. Good, because that's the only kind of soldier I've time for." },
+    { id = "g_word_helped", when = { word = "helped" }, text = "The farmhands say you've been earning your keep around the hill. Good, because that's the only kind of soldier I've time for." },
   },
 
   notice = {

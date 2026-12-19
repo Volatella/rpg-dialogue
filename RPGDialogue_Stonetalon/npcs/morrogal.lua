@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, {class}, and the stone eases a little at your step. Sit with me, friend, and let us listen to it together." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The stone is tense around you, as it was before, so speak quickly and let me listen to it in peace." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you come. The stone is tense around you, as it was before, so speak quickly and let me listen to it in peace." },
     { id = "g_hello", text = "Can you feel the tension in the air, {class}? The stone itself is holding its breath." },
     { id = "g_ravine", when = { questActive = TODO_QUEST("Boulderslide Ravine") }, text = "Bring me Resonite, and tell me how deep that cave goes; whatever the kobolds are digging toward, I must know it." },
     { id = "g_earthen", when = { questActive = TODO_QUEST("Earthen Arise") }, text = "Goggeroc will wake weak from his long sleep. That moment is the only one you'll get, so strike then." },

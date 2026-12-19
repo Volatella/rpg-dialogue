@@ -95,7 +95,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Too many, and I count every one of them. We lost both base camps, and some of the folk who were there we never found, so I don't know whether to pray for them or keep looking." } },
       choices = {
         { text = "Keep looking, and pray as you search. Hope costs nothing.", next = "BACK", reply = "I'll keep looking, and I'll try the praying, for whatever good it does. Thank you for the hope, it's in short supply up here.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Mourn them and move on. The crater doesn't give back its dead.", next = "BACK", reply = "I know it doesn't, but I can't stop counting all the same. Moving on is harder than it sounds.", fx = { align = { light = -1 } } },
+        { text = "Mourn them and move on. The crater doesn't give back its dead.", next = "BACK", reply = "It doesn't, aye, but I can't stop counting all the same. Moving on is harder than it sounds.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -237,8 +237,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "That the greatest hunter does not need to chase, for Lar'korwi waits by the water where the prey must come, and he never wastes a step. I have learned more from following him than from all the elders of Mulgore, though I would not say so in Thunder Bluff." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the greatest hunter waits where the prey must come, and your {pet} watches the tree line the way he does. The Earth Mother made it to hunt, and you have not trained that out of it." },
+        { id = "xhuntcl_default", text = "He has taught me that the greatest hunter does not need to chase, for Lar'korwi waits by the water where the prey must come, and he never wastes a step. I have learned more from following him than from all the elders of Mulgore, though I would not say so in Thunder Bluff." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Patience. The greatest hunter waits where the prey must come, and your {pet} watches the tree line the way he does. The Earth Mother made it to hunt, and you have not trained that out of it." },
       },
       choices = {
         { text = "A worthy quarry deserves a hunter's respect, even in death.", next = "BACK", reply = "Yes, and in death most of all. Lar'korwi will be honored, whoever takes him.", fx = { align = { honor = 1 } } },
@@ -368,7 +368,7 @@ P:NPC {
     t_lar = {
       lines = {
         { id = "tl_default", text = "You do not chase him, for he is faster and he knows the ferns. You bring him to you: first the meat of the threshadons he favors, then the scent of his own kind, and then you lay the bait on open ground where he must come out of the trees. A hunter who chases in Un'Goro becomes the hunted." },
-        { id = "tl_active", when = { questActive = TODO_QUEST("The Bait for Lar'korwi") }, text = "You have the bait, so lay it on the flat rock where the ground is open, and stand where your back is to stone. He will come fast and angry, and you will have one chance to be ready." },
+        { id = "tl_active", when = { questActive = TODO_QUEST("The Bait for Lar'korwi") }, text = "Good, you have the bait. Lay it on the flat rock where the ground is open, and stand where your back is to stone. He will come fast and angry, and you will have one chance to be ready." },
       },
       choices = {
         { text = "Luring a beast to its death seems a trick.", next = "t_lar2" },
@@ -635,7 +635,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my old rescuer, buddy! I'd buy ya a drink if I had any coin left after all that canteen money." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Aw, you again. Look, buddy, I'm grateful and all, but I'm tired, and you ain't makin' this any easier." },
     { id = "g_main", text = "Oh, thank the Cartel, a person! I thought I'd never see another face, buddy, let alone one that might have a canteen." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back, buddy! I wasn't sure you would, and I'd have bet against it, which shows what I know." },
+    { id = "g_back", when = { metBefore = true }, text = "Buddy! You're back! I wasn't sure you would, and I'd have bet against it, which shows what I know." },
   },
   notice = {
     { id = "n_lock_stones", cat = "lock_stones", when = { carrying = { 5512, 19004, 19005, 5511, 19006, 19007, 5509, 19008, 19009, 5510, 19010, 19011, 9421, 19012, 19013 } },

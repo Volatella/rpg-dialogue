@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you at the Crossroads again, {class}. The walls hold a little easier when people like you are walking the roads around them." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back to the Crossroads, {class}. The walls hold a little easier when people like you are walking the roads around them." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the Crossroads, then. Mind the rules of my town while you're here; I'll be watching to see that you do." },
     { id = "g_home", text = "Make yourself at home at the Crossroads, {class}, and mind your own business while you do. The Horde shares its fire, not its secrets." },
     { id = "g_back", when = { metBefore = true }, text = "Back on the road, I see. The Crossroads is glad of you, so don't let it go to your head." },
@@ -636,7 +636,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back. Few of them do once they learn what I'm asking. Sit, if you want, and watch the horizon with me a while." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again. Few of them return once they learn what I'm asking. Sit, if you want, and watch the horizon with me a while." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. If you've no word of Olgra or the pigs who took her, then move aside; I'm watching the road and you're in my way." },
     { id = "g_horizon", text = "Hm? Who are you? Stand aside, I'm watching the horizon, and if they come I want to see them first." },
     { id = "g_back", when = { metBefore = true }, text = "Well? Did you see the pigs out there? Did you see any sign of her?" },
@@ -678,7 +678,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "If you find her, say what you like over her, and say it loud enough for the quilboar to hear. She'd have laughed at a priest fussing over her, but I wouldn't laugh, and I'd owe you for it." } },
       choices = {
-        { text = "When she's found, she'll have her rites. You have my word.", next = "BACK", reply = "You have my thanks, and I don't give that often. Speak loud over her, so the quilboar know who she was.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "When she's found, she'll have her rites. You have my word.", next = "BACK", reply = "My thanks, then, and I don't give that often. Speak loud over her, so the quilboar know who she was.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers won't bring her back. Vengeance at least feels like something.", next = "BACK", reply = "I've been feeling it for weeks. Find her first, though, because vengeance can wait a little longer than she can.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Mankrik.", next = "BACK" },
       },
@@ -787,7 +787,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "You've the eyes of someone who knows the grass, so if you've seen tracks out there that might be Olgra's, I need to hear it." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "You hunt, so you'd know Olgra could track a quilboar across bare rock, and she taught me a little of it before... well, before." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "If you've come, priest, to tell me Olgra's spirit is at peace, save your breath, because I'll believe that when I've seen what the quilboar did to her." },
-        { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "I know your spells can't bring back the dead, so don't offer, and don't look at me like that." },
+        { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "Your spells can't bring back the dead, so don't offer, and don't look at me like that." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Razormane", min = 40 } }, text = "The Razormane are fewer than they were, and I know whose work that is. It doesn't bring her back, but I sleep a little better knowing they bleed too." },
       },
       choices = {
@@ -864,7 +864,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "I know little beyond the quilboar and this wall. Ask about these, if you must." },
+      { id = "tp_knows", text = "Little beyond the quilboar and this wall is mine to tell. Ask about these, if you must." },
     },
     centaur = { { id = "tp_centaur", text = "Kolkar or quilboar, it was one of them that caught Olgra on the road south, and I'll know which before I'm done. I've killed enough of both to stop caring which is which." } },
     quilboar = { { id = "tp_quilboar", text = "The Razormane run their raiders down the roads at dusk, and that's when the caravans burn. If you see their banners, kill the one carrying it first." } },
@@ -1162,7 +1162,7 @@ P:NPC {
     quilboar = { { id = "tp_quilboar", fx = { learn = { "razorfen" } }, text = "The quilboar are children of Agamaggan, the great boar who bled to save the forest, and they still carry that wound in their temper. Their warrens at Razorfen grow thornier every year, and something dark has taken root among them." } },
     emerald_dream = {
       { id = "tp_emerald_dream", text = "The Dream is the world as it might have been, untouched, and the druids walk it in their sleep. Naralex went into the Wailing Caverns to dream the Barrens green again, and I fear he went too deep." },
-      { id = "tp_emerald_dream2", when = { class = "DRUID" }, text = "You have felt it too, then, when you sleep and the world is greener than it should be. Be careful near Naralex's dream, because something in it has turned sour." },
+      { id = "tp_emerald_dream2", when = { class = "DRUID" }, text = "So you've felt it too, when you sleep and the world is greener than it should be. Be careful near Naralex's dream, because something in it has turned sour." },
     },
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother made us, and she is in every root and stone of the Barrens. When the oases sicken, I feel it the way you might feel a fever in a friend." } },
     green_dragons = { { id = "tp_green_dragons", text = "Ysera's flight guards the Dream and the great trees where its doors open. They are not cruel, but they are old, and they do not always remember that small things like us can be hurt." } },
@@ -1191,7 +1191,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back with something for me? The Barrens is full of things worth bottling, most of them still alive, which I find so wasteful." },
     { id = "g_away", when = { away = 14 }, text = "Back after {away}, and still breathing, which is more than my samples can say. Do you have anything for me?" },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown considerably since I sent you out for those first samples. Stronger hands mean bigger jars, so I'm delighted." },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear someone here believed a tale you spun them. How delightful; the living are so trusting, and I do enjoy watching them learn." },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "Someone here believed a tale you spun them, I'm told. How delightful; the living are so trusting, and I do enjoy watching them learn." },
   },
 
   notice = {

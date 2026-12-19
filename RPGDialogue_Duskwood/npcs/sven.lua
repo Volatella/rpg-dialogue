@@ -115,7 +115,7 @@ P:NPC {
           text = "Jitters told you he only watched, did he? As if that makes it smaller, when it makes it bigger." },
         { id = "h_priest", when = { class = "PRIEST" },
           text = "Pray if you want to, priest; I stopped. I'll stand next to you while you do it, though, and that's as far as I go." },
-        { id = "h_quiet", when = { metBefore = true }, text = "You came back, and most don't. Sit if you like, but I don't talk much; the forest does it for me." },
+        { id = "h_quiet", when = { metBefore = true }, text = "Most don't come back, but you did. Sit if you like, but I don't talk much; the forest does it for me." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "I've a farm I can't go back to and a family I can't bring back, so if you're looking for something to fight, the Defias on my land would be a start." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "I remember when this forest was green. Do your spirits remember too?" },
       },

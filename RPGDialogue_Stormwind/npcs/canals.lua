@@ -38,7 +38,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Every tavern keeper from here to the Trade District drinks on his promises, and I keep the tally. He calls it good business, and I call it the reason I go grey." } },
       choices = {
-        { text = "Keep your tally. Promises poured should be promises paid.", next = "BACK", reply = "I keep telling him the very same, and he pours anyway. You'd make a better wine merchant than my brother.", fx = { align = { honor = 1 } } },
+        { text = "Keep your tally. Promises poured should be promises paid.", next = "BACK", reply = "That's what I tell him every week, and he pours anyway. You'd make a better wine merchant than my brother.", fx = { align = { honor = 1 } } },
         { text = "Let him pour. Generous men bring custom back.", next = "BACK", reply = "Generous men go broke too, friend, and slowly. I'll keep my tally, all the same.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -529,7 +529,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Not if you mean to keep the seams, dear, because nothing I sew stretches that far. Your people must have some trick to it, and I'd give a good deal to know it, though I suspect you'll say it's Elune's business and not a tailor's." } },
       choices = {
-        { text = "A druid's secrets aren't mine to share, Rema, and I'll keep them.", next = "BACK", reply = "Of course, dear, and I'd not ask you to break a confidence. I'll keep wondering.", fx = { align = { honor = 1 } } },
+        { text = "A druid's secrets aren't mine to share, Rema, and I'll keep them.", next = "BACK", reply = "Fair enough, dear, and I'd not ask you to break a confidence. I'll keep wondering.", fx = { align = { honor = 1 } } },
         { text = "I'd tell you if I knew, and you could sell it citywide.", next = "BACK", reply = "That's sweet, dear, though I suspect the druids would have something to say about it.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1281,7 +1281,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, and welcome. You're one of the few who reads the manifest before lifting a crate, and I do appreciate it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the ropes there. Anyone can work the harbor, as I've said, but if a crate falls on you, I'll not be weeping." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Watch the ropes there. Anyone can work the harbor, as I've said, but if a crate falls on you, I'll not be weeping." },
     { id = "g_harbor", text = "Anyone can work the harbor, but if a crate falls on you, that's your own affair. Now, what is it?" },
   },
 

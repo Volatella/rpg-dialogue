@@ -640,7 +640,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I saved you something from my pocket, but I can't remember which pocket." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'm not showing you anything from my pockets today, and I'm not playing with you either." },
     { id = "g_default", text = "Hello! Do you want to see what I found? It's in this pocket, or it might be in the other one." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! I've found three new things since you went, and one of them is still alive." },
+    { id = "g_back", when = { metBefore = true }, text = "You're back! I've found three new things since you went, and one of them is still alive." },
   },
   notice = {
     { id = "n_herb", cat = "wonder", when = { profession = "Herbalism" },
@@ -836,7 +836,7 @@ P:NPC {
       choices = { { text = "A good report. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     told = {
-      lines = { { id = "t_default", text = "That there are bandits in red masks in the woods, and that a great big gnoll called Hogger lives down past the Stonefield farm. We aren't allowed to march that way, and I don't want to, whatever Dana says." } },
+      lines = { { id = "t_default", text = "They told me there are bandits in red masks in the woods, and that a great big gnoll called Hogger lives down past the Stonefield farm. We aren't allowed to march that way, and I don't want to, whatever Dana says." } },
       choices = { { text = "Stay well away from him. Something else.", next = "BACK" } },
     },
     friendly = {
@@ -845,7 +845,7 @@ P:NPC {
     },
     ysecret = {
       narr = "She checks that Cameron isn't listening, then leans close.",
-      lines = { { id = "yse_default", text = "That the man who sells the wagon goods at the crossroads isn't from Elwynn at all, he's from Westfall, and he left because his farm was taken by the red masks. He told me not to tell anyone, but you aren't anyone, you're a hero." } },
+      lines = { { id = "yse_default", text = "The biggest one is that the man who sells the wagon goods at the crossroads isn't from Elwynn at all, he's from Westfall, and he left because his farm was taken by the red masks. He told me not to tell anyone, but you aren't anyone, you're a hero." } },
       choices = {
         { text = "You shouldn't share what he told you.", next = "yshare" },
         { text = "Let me take this in another direction.", next = "BACK" },

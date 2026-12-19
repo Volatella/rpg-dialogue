@@ -477,7 +477,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know who came in tonight, who left early and who paid. Ask, and I'll tell you the part that's safe to say aloud." } },
+    knows = { { id = "tp_knows", text = "Who came in tonight, who left early and who paid, I know all of it. Ask, and I'll tell you the part that's safe to say aloud." } },
     background = { { id = "tp_bg", text = "Stormwind docks, then a Blackwater ship, then this corner, and I've no plans to change the order.", next = "origin" } },
     advice = { { id = "tp_ad", text = "Find the exits, sit with your back to a wall, and never count your coin where anyone can watch you do it." } },
     defias = { { id = "tp_defias", text = "Red bandanas in pockets, asking who buys Stormwind silver. Kebok answers them, and I don't." } },
@@ -829,7 +829,7 @@ P:NPC {
       },
     },
     k_nelf = {
-      lines = { { id = "kne_default", text = "I know it, in my head, but my hands haven't learned it yet, and my hands are what kept me alive in Desolace. Sit there a while and don't sell me to anybody, and maybe they'll come round." } },
+      lines = { { id = "kne_default", text = "In my head I know it, but my hands haven't learned it yet, and my hands are what kept me alive in Desolace. Sit there a while and don't sell me to anybody, and maybe they'll come round." } },
       choices = {
         { text = "I'll prove it, because my word holds.", next = "BACK", reply = "Then prove it, and I'll learn to trust you a little at a time. My hands will catch up eventually.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Trust nobody. That's the wiser lesson anyway.", next = "BACK", reply = "Desolace taught me the same lesson, and it hasn't failed me yet. Trust is for orcs with nothing to lose.", fx = { align = { honor = -1 } } },
@@ -1305,7 +1305,7 @@ P:NPC {
     k_druid = {
       lines = {
         { id = "kdr_default", text = "I know some of its druids, and I've slept in Moonglade's grass on a night I needed to, under a moon I've known for a thousand years. The druids taught my people to be patient with the world, and I've tried to keep the lesson, even here, where nothing is patient at all." },
-        { id = "kdr_tauren", when = { race = "Tauren" }, text = "I know some of its druids, and you're proof the Circle is wiser than the war in Ashenvale. I've slept in Moonglade's grass on a night I needed to, and I'd guess you have too." },
+        { id = "kdr_tauren", when = { race = "Tauren" }, text = "Some of its druids are friends of mine, and you're proof the Circle is wiser than the war in Ashenvale. I've slept in Moonglade's grass on a night I needed to, and I'd guess you have too." },
       },
       choices = {
         { text = "Nature's balance comes before any war.", next = "BACK", reply = "The druids have kept it for ten thousand years. War is a passing thing, and the forest remains.", fx = { align = { order = 1 }, learn = { "cenarion_circle" } } },

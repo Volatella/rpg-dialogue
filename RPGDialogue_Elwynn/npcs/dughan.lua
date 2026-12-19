@@ -21,7 +21,7 @@ P:NPC {
       text = "A kaldorei, in Goldshire. Your people were a long while finding their way to the Alliance, so you'll forgive an old soldier if he's slow finding his way to a welcome." },
     { id = "g_nelf_soft", when = { race = "NightElf", npcFlagBefore = "dughan_nelf_soft" }, priority = 10,
       text = "Ah, the night elf who set me straight. I've told the story at the Lion's Pride twice now, and I only got it wrong the once." },
-    { id = "g_prejlock1", when = { prejudiced = true }, text = "I know what you are, and I know where you sleep, under the Lion's Pride. I'm told to leave that cellar alone, so I will, but don't mistake an order for a welcome." },
+    { id = "g_prejlock1", when = { prejudiced = true }, text = "Don't think I don't know what you are, or where you sleep, under the Lion's Pride. I'm told to leave that cellar alone, so I will, but don't mistake an order for a welcome." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "In the Second War I saw what the Horde's warlocks did to the men on the line. You'll forgive me if I keep my hand near my sword while we talk." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've done right by Goldshire, and I've counted every time. I still don't like what follows you, and I'll still be watching it." },
     { id = "g_op_peace_against", when = { gossip = { topic = "peace", stance = "against" } }, text = "Farley tells me you'd never make peace with the orcs. Good, keep that, but save it for the orcs, and not for every Defias in a scarf." },
@@ -34,7 +34,7 @@ P:NPC {
     { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "Look at you, back after {away} and walking like a veteran. I sent a greenhorn out of this town, and I'll take back whatever this is gladly." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "When I first sent you after kobolds, you could barely hold that blade straight. Now I'd put you on my roster before half my guards." },
     { id = "g_word_intim", when = { word = "intimidated" }, text = "One of my guards says you've been leaning on folk in Goldshire. I'll have no bullying in my town, whatever good you've done me." },
-    { id = "g_word_helped", when = { word = "helped" }, text = "I hear you've been pitching in around Goldshire, and folk have noticed. Take a number like everyone else, but take my thanks first." },
+    { id = "g_word_helped", when = { word = "helped" }, text = "Word from Goldshire says you've been pitching in, and folk have noticed. Take a number like everyone else, but take my thanks first." },
   },
 
   notice = {
@@ -84,7 +84,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else, Marshal.", next = "BACK" } },
     },
     op_varian_2 = {
-      lines = { { id = "op_varian_r2", text = "Keep your voice down in my office. You may be right, and that's exactly why it shouldn't be said where Remy can hear it and sell it by supper." } },
+      lines = { { id = "op_varian_r2", text = "Lower your voice in my office. You may be right, and that's exactly why it shouldn't be said where Remy can hear it and sell it by supper." } },
       choices = { { text = "Let me ask you about something else, Marshal.", next = "BACK" } },
     },
     op_varian_3 = {

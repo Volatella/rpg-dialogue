@@ -612,7 +612,7 @@ P:NPC {
       big = true,
       lines = { { id = "vi3_default", text = "He looked at de shell a long time, and den he said power without aim be how Zalazane started. He never said anything dat frightened me more, mon, and I practised nothin' but small hexes for a whole week after." } },
       choices = {
-        { text = "He's right. Learn the aim before the power.", next = "BACK", reply = "I know, I know, and I be tryin', mon. Small hexes, clean hexes, and one day big ones dat go where I point.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "He's right. Learn the aim before the power.", next = "BACK", reply = "Yah, yah, and I be tryin', mon. Small hexes, clean hexes, and one day big ones dat go where I point.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Power like yours shouldn't be kept on a leash.", next = "BACK", reply = "Dat be what I thought too, till I saw his face. Don't say it where he can hear, mon, or we both be frogs.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1386,7 +1386,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Questions carry well on the wind in this valley, young one, so send it another." },
         { id = "h_again2", text = "Spirits are patient, young one, and so am I." },
-        { id = "h_again3", text = "You have more to ask, and that is no fault. A shaman who stops asking has stopped learning." },
+        { id = "h_again3", text = "More to ask? That is no fault. A shaman who stops asking has stopped learning." },
       },
       choices = {
         { text = "The spirits should be respected, not commanded.", next = "BACK", reply = "Yes. A spirit that is asked will stay; a spirit that is ordered will only wait to leave.", fx = { align = { light = 1 } } },
@@ -1976,7 +1976,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still in one piece, I see. I'll admit, I've begun to look forward to your visits, which is rare round the back of the Den." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in my sight? Speak plainly and quickly, because I've recruits to test and little patience left for you." },
     { id = "g_default", text = "You've come round the back of the Den, where the grunts prefer not to look. Either you are lost, or you were sent." },
-    { id = "g_lock", when = { class = "WARLOCK" }, text = "I know that look. You've heard something whispering at the edge of your thoughts, and you came to find out what it wants." },
+    { id = "g_lock", when = { class = "WARLOCK" }, text = "There's that look. You've heard something whispering at the edge of your thoughts, and you came to find out what it wants." },
     { id = "g_back", when = { metBefore = true }, text = "Come closer. Speak plainly, and keep your voice low while you do it." },
   },
   notice = {
@@ -2148,7 +2148,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, friend. Step over the circle; I trust you not to smudge it." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the circle. I spent the morning on it." },
-    { id = "g_default", text = "Mind the circle on the ground, if you would. It's only chalk, but I spent the morning on it." },
+    { id = "g_default", text = "Don't scuff the circle on the ground, if you would. It's only chalk, but I spent the morning on it." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "You're the new student, then. Stand outside the circle until I say otherwise, and we'll get along well." },
     { id = "g_orclock", when = { race = "Orc", class = "WARLOCK" }, text = "Another young orc who wants the old fire. Stand outside the circle and keep your hands where I can see them, and we'll start from there." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back, and nothing has followed you, which is always a good start." },
@@ -2929,7 +2929,7 @@ P:NPC {
     },
     x4_complain = {
       lines = {
-        { id = "x4_complain_1", text = "Of course they are. Complaining is half of trade, friend; a customer who grumbles with me about goblins is a customer who feels like we're on the same side, and that customer comes back." },
+        { id = "x4_complain_1", text = "Practised? They'd better be. Complaining is half of trade, friend; a customer who grumbles with me about goblins is a customer who feels like we're on the same side, and that customer comes back." },
       },
       choices = {
         { text = "That's shrewd of you.", next = "x4_complain2" },
@@ -3056,9 +3056,9 @@ P:NPC {
     third = "{name} met Krunn, the orc who teaches mining at the forge in Razor Hill.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Mind the cart, friend. Come in. I'll show you a new vein." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Watch the cart, friend. Come in. I'll show you a new vein." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the cart. Ore or lessons? Pick one." },
-    { id = "g_default", text = "Mind the cart, it's full and the wheel's bad. What do you want, ore or lessons?" },
+    { id = "g_default", text = "Stay clear of the cart, it's full and the wheel's bad. What do you want, ore or lessons?" },
     { id = "g_miner", when = { profession = "Mining" }, text = "There's rock dust on your boots, and not from the road. Good. Let's see what you've been finding." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the wilds? Find anything worth swinging at?" },
     { id = "g_away", when = { away = 14 }, text = "Been a while. The hills haven't moved, and neither have I." },
@@ -3369,7 +3369,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Step round de racks. Not through. Please." },
     { id = "g_default", text = "Step round de dryin' racks, please, not through dem. Every leaf on dere was a mornin's walk." },
     { id = "g_herb", when = { profession = "Herbalism" }, text = "Your fingers be green at de nails, so you already know de first part. Show me what you carry, and I tell you what you did to it wrong." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Good, de earthroot came up fresh after de dew, and I want somebody to show it to." },
+    { id = "g_back", when = { metBefore = true }, text = "Ya come back! Good, de earthroot came up fresh after de dew, and I want somebody to show it to." },
     { id = "g_away", when = { away = 14 }, text = "You been gone a season, near enough. De peacebloom came and went without you, but dere be always another." },
   },
   notice = {
@@ -3789,7 +3789,7 @@ P:NPC {
     burning_blade = { { id = "tp_blade", text = "Orcs who went crawling back to the demons, after all it cost us to be free of them. I'd not sell them a bent rivet." } },
     thrall = { { id = "tp_thrall", text = "The Warchief wears Doomhammer's own plate. I saw it once, close, and I have been trying to match the riveting ever since." } },
     quilboar = { { id = "tp_quilboar", text = "They make shields out of hide and thorn. It is poor work, but I'll say they hold them properly, which is more than some recruits do." } },
-    _none = { { id = "tp_none", text = "I know nothing of that. Ask me about iron and I'll answer all day." } },
+    _none = { { id = "tp_none", text = "Nothing of that reaches me. Ask me about iron and I'll answer all day." } },
   },
 }
 
@@ -3807,7 +3807,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You. Good. The imps like you. That's rare." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Keep your voice down. The imps listen." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Quietly. The imps listen." },
     { id = "g_default", text = "Keep your voice down in here. The imps listen, and they repeat what they hear to things you'd rather not meet." },
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "Another of Nartok's students. Let me see how your demon stands when you speak to it, and then I'll know what you need from me." },
     { id = "g_back", when = { metBefore = true }, text = "So, you return. Has it obeyed you since we last spoke, or has it only let you think so?" },
@@ -4176,7 +4176,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Glue sets in its own time, so I've time to talk." },
         { id = "h_again2", text = "Bowyers have more patience than most, so take your time." },
-        { id = "h_again3", text = "Mind the staves behind you, and ask what you like." },
+        { id = "h_again3", text = "Don't back into the staves behind you, and ask what you like." },
       },
       choices = {
         { text = "A bow made without trees is a marvel.", next = "BACK", reply = "It is. Few understand the work.", fx = { align = { honor = 1 } } },
@@ -4567,7 +4567,7 @@ P:NPC {
         { id = "h_other", when = { class = { "WARRIOR", "ROGUE", "MAGE", "PRIEST", "SHAMAN", "WARLOCK", "DRUID" } }, text = "Harruk. I train the beasts that hunters keep, so I've no lessons for you, but I'll talk about animals with anyone who'll stand still." },
       },
       again = {
-        { id = "h_again", text = "Keep your voice low; the wolf is settling." },
+        { id = "h_again", text = "Softly; the wolf is settling." },
         { id = "h_again2", text = "Until feeding time, I've nowhere to be." },
         { id = "h_again3", text = "Beasts are patient, and they've taught me to be." },
       },
@@ -5188,7 +5188,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, warlock. I have watched the road for you, and I find I am glad that it brought you back to Razor Hill." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I have little to say to those who waste my time, and you have wasted a fair amount of it." },
-    { id = "g_default", text = "You have the look of someone searching for a trainer. If your craft is the one I think it is, we should speak, and if it isn't, I'll not keep you." },
+    { id = "g_default", text = "Something about you says you're searching for a trainer. If your craft is the one I think it is, we should speak, and if it isn't, I'll not keep you." },
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "I have been watching the road for you, warlock. Word of each of Nartok's students comes up from the valley before the student does." },
     { id = "g_active", when = { questActive = TODO_QUEST("Gan'rul's Summons") }, text = "You are still in Razor Hill. Gan'rul Bloodeye is not an orc who enjoys waiting, and the Cleft of Shadow is no farther than it was yesterday." },
     { id = "g_back", when = { metBefore = true }, text = "We meet again. I'm still at my post, as you see." },

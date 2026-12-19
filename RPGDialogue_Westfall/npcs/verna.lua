@@ -66,7 +66,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Every morning, and I'll not pretend otherwise. But if a warrior could take it back from the thieves, I'd want to go home, and Theodore would want to go home, and Blanchy would want her stall back." } },
       choices = {
         { text = "I'll help you take your farm back.", next = "BACK", reply = "Oh, dear, don't say that unless you mean it, because Theodore will start packing tonight. But thank you, truly, thank you.", fx = { align = { honor = 1 } } },
-        { text = "The farm's gone, Verna. Make a home here.", next = "BACK", reply = "I know, dear, I know it, I just haven't said it aloud. Here or there, as long as we're together, I'll make it a home.", fx = { align = { honor = -1 } } },
+        { text = "The farm's gone, Verna. Make a home here.", next = "BACK", reply = "You're right, dear, I just haven't said it aloud. Here or there, as long as we're together, I'll make it a home.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

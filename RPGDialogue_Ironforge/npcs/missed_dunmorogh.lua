@@ -268,7 +268,7 @@ P:NPC {
       },
     },
     imp = {
-      lines = { { id = "i_default", text = "Of course it does, because talking back is the only weapon it's allowed. Take it to Wren Darkspring at the next bench and let her bore it into manners, and in the meantime, never once answer it in anger." } },
+      lines = { { id = "i_default", text = "Naturally it does, because talking back is the only weapon it's allowed. Take it to Wren Darkspring at the next bench and let her bore it into manners, and in the meantime, never once answer it in anger." } },
       choices = { { text = "Wren first, then. Back to the lessons.", next = "lessons" } },
     },
     shards = {
@@ -276,7 +276,7 @@ P:NPC {
       choices = { { text = "Bags that whisper. I'll keep it in mind.", next = "lessons" } },
     },
     gnomes = {
-      lines = { { id = "gn_default", text = "Of course they are, because after the fall we needed a power that didn't depend on a working boiler, and some of us found one. Humans have their cellar under the Slaughtered Lamb, but in Ironforge nearly every warlock you'll meet stands about three feet tall." } },
+      lines = { { id = "gn_default", text = "Oh, they certainly are, because after the fall we needed a power that didn't depend on a working boiler, and some of us found one. Humans have their cellar under the Slaughtered Lamb, but in Ironforge nearly every warlock you'll meet stands about three feet tall." } },
       choices = {
         { text = "And the dwarves never took it up?", next = "dwarves2" },
         { text = "Does Mekkatorque know?", next = "gnomes2" },
@@ -299,7 +299,7 @@ P:NPC {
       choices = { { text = "That's one way to make use of it.", next = "BACK" } },
     },
     holy = {
-      lines = { { id = "hy_default", text = "I keep an imp the size of a cat in a corner of a hall that the troggs would overrun in a week without us. You may tell me it's a stain on Anvilmar, and I'll tell you how many recruits it's kept alive, and we'll both go to bed believing ourselves." } },
+      lines = { { id = "hy_default", text = "There's an imp the size of a cat in a corner of a hall that the troggs would overrun in a week without us. You may tell me it's a stain on Anvilmar, and I'll tell you how many recruits it's kept alive, and we'll both go to bed believing ourselves." } },
       choices = {
         { text = "It's a stain all the same. The Light would find another way.", next = "BACK", reply = "The Light had a long while to find one in Gnomeregan, and it was busy.", fx = { align = { light = 1 } } },
         { text = "If it keeps recruits alive, I won't judge you.", next = "BACK", reply = "A rarer sort of priest than Branstock, then, and he's the rarest I know.", fx = { align = { light = -1 } } },
@@ -439,7 +439,7 @@ P:NPC {
       choices = { { text = "Boots it is. Something else.", next = "BACK" } },
     },
     cloth = {
-      lines = { { id = "c_default", text = "Aye, an' I'll no' argue wi' a spellcaster, for I've seen what ye do tae folk who argue. Still, a robe stops a club about as well as a kind word does, so stand behind somebody in mail." } },
+      lines = { { id = "c_default", text = "I'll no' argue wi' a spellcaster, for I've seen what ye do tae folk who argue. Still, a robe stops a club about as well as a kind word does, so stand behind somebody in mail." } },
       choices = { { text = "That's the plan. Something else.", next = "BACK" } },
     },
     taught = {
@@ -744,7 +744,7 @@ P:NPC {
         { id = "h_again_x0", when = { race = "Dwarf" }, text = "Eh? Speak intae the right ear, {g:lad|lass}, the left's been useless since that wager." },
       },
       choices = {
-        { text = "A mortar crew should own up when a shell lands wide.", next = "BACK", reply = "Aye, an' I write every one down, even the one that took the roof off the outhouse.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A mortar crew should own up when a shell lands wide.", next = "BACK", reply = "Right ye are, an' I write every one down, even the one that took the roof off the outhouse.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Blame the wind. Nobody can prove where a shell was aimed.", next = "BACK", reply = "Shorty tried that once, an' the captain had the both of us cleanin' shells fer a week.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What are you shooting at out here?", next = "range" },
         { text = "How do you aim that thing?", next = "aim" },
@@ -907,7 +907,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Aye? Quick, now, before Angus gets bored an' fires wi'out me." },
-        { id = "h_again2", text = "Mind the mortar, it's loaded, an' I'd sooner it went off at troggs than at you." },
+        { id = "h_again2", text = "Don't bump the mortar, it's loaded, an' I'd sooner it went off at troggs than at you." },
         { id = "h_again_x0", when = { race = "Gnome" }, text = "Still no improvements, mind. What else, wee one?" },
       },
       choices = {
@@ -1275,7 +1275,7 @@ P:NPC {
     },
     wish = {
       narr = "He looks at his rifle for a long moment before he answers.",
-      lines = { { id = "xwish_default", text = "Aye, an' I've never said that out loud before. But I swore my oath tae the mountaineers, an' a dwarf who leaves his post fer a dream isnae worth the beard on his face. Or is he?" } },
+      lines = { { id = "xwish_default", text = "I've never said that out loud before. But I swore my oath tae the mountaineers, an' a dwarf who leaves his post fer a dream isnae worth the beard on his face. Or is he?" } },
       choices = {
         { text = "Your post comes first. The League will still be there.", next = "BACK", reply = "Right enough, though the League keeps callin'. Perhaps when my years are up.", fx = { align = { order = 1 } } },
         { text = "Life's short. Go and dig, if that's your heart.", next = "BACK", reply = "Ye'll have me packin' my bags, ye will. I'll think on it, I promise, but no' till the pass is quiet.", fx = { align = { order = -1 }, affinity = 1 } },

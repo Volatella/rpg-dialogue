@@ -65,13 +65,13 @@ P:NPC {
       },
       choices = {
         { text = "The worgs aren't to blame. Rend's orcs made them cruel.", next = "BACK", reply = "Aye, ye're right, an' that's the saddest part. The beasts were never the trouble; it's the hands that feed 'em.", fx = { align = { light = 1 } } },
-        { text = "A worg's a worg. I'll kill every one I see.", next = "BACK", reply = "Aye, an' the worgs'd say the same o' you. Mind the big ones by the altar.", fx = { align = { light = -1 } } },
+        { text = "A worg's a worg. I'll kill every one I see.", next = "BACK", reply = "Fair enough, an' the worgs'd say the same o' you. Mind the big ones by the altar.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, John.", next = "BACK" },
       },
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Aye, an' that was the trouble, because he charged the Dark Irons like there was honour to be had in it, an' there wasnae. I'm alive because I ran, an' he's not here because he didn't, an' I've had a long while tae wonder which o' us was the fool." } },
+      lines = { { id = "xapala_default", text = "That was the whole trouble, because he charged the Dark Irons like there was honour to be had in it, an' there wasnae. I'm alive because I ran, an' he's not here because he didn't, an' I've had a long while tae wonder which o' us was the fool." } },
       choices = {
         { text = "He did right. A charge for honour is never foolish.", next = "BACK", reply = "Maybe he did, an' maybe that's why he's a hero an' I'm a drunk. I'll drink tae him either way.", fx = { align = { honor = 1 } } },
         { text = "You did right, John. A live dwarf can still fight.", next = "BACK", reply = "Ye think so? *hic* Then I'll fight the next jug wi' renewed vigour. Thank ye, friend, truly.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -446,7 +446,7 @@ P:NPC {
     },
     worries = {
       { id = "wy_1", text = "That Windsor's still alive down there an' he knows I ran. I don't mind him dead near as much as I mind him knowin'." },
-      { id = "wy_2", text = "That the ale's goin' tae get me before the orcs do, an' nobody'll be left who saw what happened that day. I'm the only witness, an' I'm a poor one." },
+      { id = "wy_2", text = "I'm feared the ale's goin' tae get me before the orcs do, an' nobody'll be left who saw what happened that day. I'm the only witness, an' I'm a poor one." },
     },
     hopes = {
       { id = "hp_1", text = "That somebody brings Windsor out o' that mountain, an' he looks at me an' says it's all right. I'd give up the drink for that, I think, or at least cut it back tae the evenin'." },
@@ -702,7 +702,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "I know what's worth money around here, buddy, and that's most things, if you look at 'em properly. Ask me about any of these." },
+      { id = "tp_knows", text = "What's worth money around here, buddy? Most things, if you look at 'em properly. Ask me about any of these." },
     },
     background = { { id = "tp_bg", text = "Booty Bay born, by way of every ruin that ever had a rumour attached to it. The Seven are just the latest rumour.", next = "seven" } },
     advice = { { id = "tp_ad", text = "Never pay for anything you can find, my friend, and never find anything you can't sell." } },
@@ -757,7 +757,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "A very generous gentleman who pays very generously, on time and in full, and doesn't like his name in anybody's mouth, so I'll just call him my patron. He wants to know about dragonkin, and I want to know about dragonkin, so the contract's lovely, I'm sure, completely lovely." } },
       choices = {
         { text = "A patron who hides his name hides worse. Be careful.", next = "BACK", reply = "I know, pal, I know, and I lie awake thinking about it some nights. But the gold is very, very good.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Gold's gold, Tinkee. Take it and ask no questions.", next = "BACK", reply = "I keep telling myself so, and it works most of the time. Thank you for saying it out loud.", fx = { align = { order = -1 } } },
+        { text = "Gold's gold, Tinkee. Take it and ask no questions.", next = "BACK", reply = "Most of the time I can tell myself that, and it works. Thank you for saying it out loud.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -790,7 +790,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "That they're cleverer than anybody gives them credit for, and that the black ones nest in the mountain and send their whelps to bother everybody else. I'd love to know whether your Circle studies dragons too, pal, because I've a few notes I'd trade, though only note for note, and only for good ones." } },
+      lines = { { id = "xdruid_default", text = "They're cleverer than anybody gives them credit for, and the black ones nest in the mountain and send their whelps to bother everybody else. I'd love to know whether your Circle studies dragons too, pal, because I've a few notes I'd trade, though only note for note, and only for good ones." } },
       choices = {
         { text = "Dragons should be studied carefully, not provoked. Mind your experiments.", next = "BACK", reply = "Oh, I'm careful, very careful, I promise, pal! It's the provoking part that happens by accident.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Dragons are beasts like any other. Study them however you like.", next = "BACK", reply = "Beasts that pay very well to be studied, according to my patron. I'll keep studying, then.", fx = { align = { order = -1 } } },
@@ -1698,7 +1698,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Lok'tar, friend! The riders know you now, and so do I. Climb up, and I'll send you home on the strongest one." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. The riders will carry you because you wear the Horde's colours, but I will not pretend to like it." },
     { id = "g_default", text = "Lok'tar, {class}. Do you need a rider, or are you lost?" },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The riders are rested, and so am I, almost, though I still cough up black every morning from the ash." },
+    { id = "g_back", when = { metBefore = true }, text = "You live. Good. The riders are rested, and so am I, almost, though I still cough up black every morning from the ash." },
   },
 
   notice = {
@@ -1901,6 +1901,6 @@ P:NPC {
     thrall = { { id = "tp_thrall", text = "The Warchief sent me to a rock full of goblins, and I go where he sends me. I've stood in worse places for him, and at least the goblins pay their bills." } },
     blackrock_spire = { { id = "tp_blackrock_spire", text = "The Blackrock in the Spire are what the Horde used to be, and the Warchief means to see them gone. I'll fly anyone who wants to help." } },
     firegut = { { id = "tp_firegut", text = "The Firegut ogres on Dreadmaul Rock shoot at my wind riders. I'd like to see them gone, and I'm not picky about how." } },
-    _none = { { id = "tp_none", text = "I keep wind riders, nothing more. Ask the goblins; they know everything, for a price, and they'll tell you the price twice." } },
+    _none = { { id = "tp_none", text = "Wind riders are my work, nothing more. Ask the goblins; they know everything, for a price, and they'll tell you the price twice." } },
   },
 }

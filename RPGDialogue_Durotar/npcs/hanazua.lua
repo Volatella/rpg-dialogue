@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "You been gone {away}, mon, and Hana'zua still be here, which surprise both of us. Come sit a moment." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 6 }, text = "Look at you now, mon. You walked into this valley the same as me, and you be walking out of it a hunter of something bigger than scorpids." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "The recruits say good things about you around the fire, mon. Hana'zua be glad, because the valley need more names worth saying." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I hear somebody in the valley be angry with you, mon. Mend it if you can, because the trials be hard enough with friends." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "Word in the valley be dat somebody angry with you, mon. Mend it if you can, because the trials be hard enough with friends." },
   },
 
   notice = {
@@ -161,6 +161,6 @@ P:NPC {
     internment = { { id = "tp_internment", text = "The Darkspear never sat in the human camps, mon, but the orcs here did, and they don't talk about it. I see what the chains took from them, and it make me want a song even more." } },
     second_war = { { id = "tp_second_war", text = "The old orcs talk about the Second War like it was a feast, mon, and then they stop talking all at once. I think they lose more than they say." } },
     centaur = { { id = "tp_centaur", text = "The Kolkar centaur ride the western ridge, mon, and Lar Prowltusk, the scout down by Sen'jin, say they be planning something. If I live through this scorpid, I want to be there when he stop them." } },
-    _none = { { id = "tp_none", text = "Never heard of dat, mon. Ask me about scorpids, because now I be an expert." } },
+    _none = { { id = "tp_none", text = "Dat don't ring no bell, mon. Ask me about scorpids, because now I be an expert." } },
   },
 }

@@ -325,7 +325,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hello, friend! I found a new rock for my necklace. Do you want to see?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Please don't step there. Go away, please." },
     { id = "g_default", text = "Hello! Please don't step there, because I haven't looked at those rocks yet." },
-    { id = "g_miner", when = { profession = "Mining" }, text = "You have a pick! Do you find shiny rocks with it, and do you ever have any left over?" },
+    { id = "g_miner", when = { profession = "Mining" }, text = "A pick! Do you find shiny rocks with it, and do you ever have any left over?" },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! My bucket is heavier than last time, look." },
   },
   notice = {
@@ -692,7 +692,7 @@ P:NPC {
       },
     },
     w5_tauren2 = {
-      lines = { { id = "w5_tauren2_l", text = "I keep the diggers alive, {class}. I don't decide where they dig. But I've stood on this wall and watched that tauren sit on the ridge above us every evening since, just sitting, and I'll tell ye, I'd sleep easier if he'd shout." } },
+      lines = { { id = "w5_tauren2_l", text = "My job's keepin' the diggers alive, {class}. I don't decide where they dig. But I've stood on this wall and watched that tauren sit on the ridge above us every evening since, just sitting, and I'll tell ye, I'd sleep easier if he'd shout." } },
       choices = {
         { text = "The dig should stop. Those hills are their graves.", next = "BACK", reply = "Ye'll not find many on this wall who'd say it, but ye'll find a few who'd not argue.", fx = { align = { light = 1 } } },
         { text = "Ironforge needs what's under Bael Modan. The dig goes on.", next = "BACK", reply = "That's the General's view, aye, and it's my orders. I'll hold the wall.", fx = { align = { light = -1 } } },
@@ -775,7 +775,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, you! Mind the lines, though ye always do. I've found somethin'!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the string lines! Don't touch anything." },
-    { id = "g_default", text = "Mind the string lines, {class}! Every one of them marks a layer, and if ye kick one I'll have to measure the whole trench again." },
+    { id = "g_default", text = "Watch them string lines, {class}! Every one of them marks a layer, and if ye kick one I'll have to measure the whole trench again." },
     { id = "g_miner", when = { profession = "Mining" }, text = "Ah, ye know yer way round a pick, I can tell by yer hands. Come and look at this seam, then, and tell me I'm not seeing things." },
     { id = "g_back", when = { metBefore = true }, text = "Ye're back, and we're a full hand's breadth deeper than when ye left. That's fast work, for careful work." },
   },
@@ -989,7 +989,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Heggin Stonewhisker, chief engineer, which means everything that breaks in Bael'dun is my fault by sundown. I keep the crane lifting and the flying machines flying, and I do it with whatever parts the last supply flight remembered to bring." } },
       again = {
         { id = "h_again", text = "Aye, what else? Talk while I tighten this." },
-        { id = "h_again2", text = "Mind the chain, and ask what ye like." },
+        { id = "h_again2", text = "Step over the chain, an' ask what ye like." },
       },
       choices = {
         { text = "Good engineering keeps the dig safe.", next = "BACK", reply = "Aye, it does. Most dinnae notice.", fx = { align = { order = 1 } } },
@@ -1190,7 +1190,7 @@ P:NPC {
       },
     },
     tell = {
-      lines = { { id = "t_default", text = "That they miss the snow, mostly, and that they're not certain the hole's worth what it's costing. I pour another and say the League knows its business, and I hope by the stone that I'm telling them the truth." } },
+      lines = { { id = "t_default", text = "They tell me they miss the snow, mostly, and that they're not certain the hole's worth what it's costing. I pour another and say the League knows its business, and I hope by the stone that I'm telling them the truth." } },
       choices = { { text = "You carry more than the kegs, then.", next = "BACK", fx = { affinity = 1 } } },
     },
     name = {

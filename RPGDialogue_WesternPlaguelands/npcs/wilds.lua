@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're someone else, aren't you? Not John. It's so cold, and you're making it colder, so please, just go." },
     { id = "g_john", when = { ["not"] = { questDone = TODO_QUEST("Two Halves Become One") } }, text = "John, is that you? Oh, no, you're someone else, aren't you, but have you seen him anywhere?" },
     { id = "g_cold", when = { ["not"] = { questDone = TODO_QUEST("Two Halves Become One") } }, text = "It's so cold in the house, and I'm sure I lit the fire, didn't I, so why is it still so cold?" },
-    { id = "g_free", when = { questDone = TODO_QUEST("Two Halves Become One") }, text = "You came back, and I remember you now, I remember everything. It's so much quieter, remembering." },
+    { id = "g_free", when = { questDone = TODO_QUEST("Two Halves Become One") }, text = "Here again, and I remember you now, I remember everything. It's so much quieter, remembering." },
   },
 
   react = { { id = "r_stealth", on = "stealth", text = "Someone's there, I know it, even though I can't see you. I can't see anything clearly anymore." } },
@@ -258,7 +258,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've returned, little one. I'm glad you came; the Earth Mother gave me a little more time, and I hoped to spend some of it with you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. My voice is weak and my legs are worse, and I've little time to spend on talk, so speak quickly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back so soon? My voice is weak and my legs are worse, and I've little time to spend on talk, so speak quickly." },
     { id = "g_dying", text = "Come closer, little one, for my voice doesn't carry the way it did, and neither do my legs." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned, and I'm still here, though not for long, so let's not waste the time the Earth Mother has left me." },
     { id = "g_dead", when = { any = { { questActive = TODO_QUEST("Glyphed Oaken Branch") }, { questDone = TODO_QUEST("Glyphed Oaken Branch") } } },
@@ -326,7 +326,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "That the land is sick in its bones and can't remember how to be whole. I hear the earth groaning under the Writhing Haunt, and I've no strength left to answer it, so I'd ask you to listen for me, and tell it that someone still cares." } },
+      lines = { { id = "xhsham_default", text = "The land is sick in its bones and can't remember how to be whole. I hear the earth groaning under the Writhing Haunt, and I've no strength left to answer it, so I'd ask you to listen for me, and tell it that someone still cares." } },
       choices = {
         { text = "I'll listen for you, Mulgris, and answer it.", next = "BACK", reply = "Thank you. The earth will know your voice, and perhaps it will remember how to be whole.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The land here is lost. Save your strength.", next = "BACK", reply = "Lost, perhaps, but not forgotten, and the land remembers who listens. I will keep my strength for the end.", fx = { align = { light = -1 } } },
@@ -501,11 +501,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back to me! I'm so glad, friend; your kindness has been the only warm thing in these long, cold days." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you're here! I'm so glad, friend; your kindness has been the only warm thing in these long, cold days." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back. I'm sorry, I've no strength for talk today, and I'd rather sit with my thoughts of Pamela." },
     { id = "g_pamela", when = { ["not"] = { questDone = TODO_QUEST("Auntie Marlene") } }, text = "Have you come from the east, from Darrowshire? Please, have you seen a little girl on the road?" },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Auntie Marlene") }, metBefore = true }, text = "Oh, you came back to me! Did you find... no, I'll let you speak first, as I promised myself I would." },
-    { id = "g_found", when = { questDone = TODO_QUEST("Auntie Marlene") }, text = "You came back to me. I've been sitting with what you told me about Pamela, and it's easier to bear with a little company." },
+    { id = "g_found", when = { questDone = TODO_QUEST("Auntie Marlene") }, text = "With me again. I've been sitting with what you told me about Pamela, and it's easier to bear with a little company." },
   },
 
   notice = {
@@ -549,7 +549,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Only that it feels cold and still from here, and the birds won't fly over it. I've not found the courage to walk east since, but some nights I hear Pamela singing, very far away, and I'd give anything to know whether she's really out there." } },
       choices = {
         { text = "I'll ask the spirits, and I'll find her.", next = "BACK", reply = "Thank you. If she's singing, I want to know where, and if she isn't, I want to know why.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Some answers are worse than silence, Marlene.", next = "BACK", reply = "I know, but silence has had me long enough. Please, if you're willing.", fx = { align = { light = -1 } } },
+        { text = "Some answers are worse than silence, Marlene.", next = "BACK", reply = "Perhaps, but silence has had me long enough. Please, if you're willing.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Marlene?", next = "BACK" },
       },
     },
@@ -1033,7 +1033,7 @@ P:NPC {
         { text = "I'll help you rest.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Kirtonos the Herald") } }, reply = "Rest? How kind you are, and how strange to hear it from the living. Go gently through the house, then, and if you find the master's guests below, do not let them keep you.", fx = { affinity = 2, trait = { kind = 1 }, align = { light = 1 } } },
         { text = "Rest well, Eva. You've both earned it.", next = "END", when = { questDone = TODO_QUEST("Kirtonos the Herald") }, reply = "Lucien says the same, in his way, which is to say nothing and bow very low.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Should Caer Darrow's gardens be burned clean or regrown?", next = "xdruid", when = { class = "DRUID" } },
-        { text = "I'm here for the Scholomance, not for ghosts.", next = "END", reply = "Of course, {g:sir|madam}. Mind the stairs as you go, and mind what waits at the bottom of them.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "I'm here for the Scholomance, not for ghosts.", next = "END", reply = "As you like, {g:sir|madam}. Mind the stairs as you go, and mind what waits at the bottom of them.", fx = { affinity = -1, align = { light = -1 } } },
       },
     },
     xrogue = {

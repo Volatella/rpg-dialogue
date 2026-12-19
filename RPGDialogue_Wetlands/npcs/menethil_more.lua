@@ -25,7 +25,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' back in one piece. Sit, an' tell me what ye saw on the roads, all of it." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've grown a deal tougher since last ye reported tae me. I'd send ye through Algaz alone now, an' I wouldnae say that lightly." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word reached the keep that ye were caught in a lie in the harbor. I live on reports, so the ones ye give me had best be true." },
-    { id = "g_word_intim", when = { word = "intimidated" }, text = "I hear ye've been leanin' on the harbor folk. They've the Dragonmaw at the gate already, so they've no need o' more fright from ye." },
+    { id = "g_word_intim", when = { word = "intimidated" }, text = "Word's come tae me ye've been leanin' on the harbor folk. They've the Dragonmaw at the gate already, so they've no need o' more fright from ye." },
   },
 
   notice = {
@@ -152,7 +152,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "That they're in the pass in strength, an' they're no' just raidin', they're diggin' in, which orcs don't do without a reason. Somethin' to the east is pushin' them, or pullin' them, an' I'd give a year's pay tae know what." } },
+      lines = { { id = "xapala_default", text = "The reports say they're in the pass in strength, an' they're no' just raidin', they're diggin' in, which orcs don't do without a reason. Somethin' to the east is pushin' them, or pullin' them, an' I'd give a year's pay tae know what." } },
       choices = {
         { text = "Report it all to the Captain. He'll decide.", next = "BACK", reply = "Aye, that's my job, an' his. Ye've a sound head, an' I'll see the report reaches him tonight.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Forget orders. I'll scout east and find out myself.", next = "BACK", reply = "Forget orders? In this keep? Ye'd have the Captain's boot up yer backside before ye'd left the gate. Report tae me first, an' then go scout all ye like.", fx = { align = { order = -1 } } },
@@ -267,7 +267,7 @@ P:NPC {
 
     through = {
       lines = {
-        { id = "t_default", text = "I know, I read it twice. Ye've done more against them than half the garrison, so the Captain'll want to see ye, an' I'd go before he asks twice." },
+        { id = "t_default", text = "Aye, I read it twice. Ye've done more against them than half the garrison, so the Captain'll want to see ye, an' I'd go before he asks twice." },
       },
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 2, standing = { menethil = 1 } } } },
     },
@@ -392,7 +392,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Aye, if ye would, an' say it loud enough that the raptors hear it too. I've been prayin' myself every night, but I'm a weaver, no' a priest, an' I'm no' sure anyone's listenin'." } },
       choices = {
         { text = "Someone's always listening, Tarrel. Keep praying.", next = "BACK", reply = "Is there? I hope so, an' I'll keep at it, for it's all I can do from here. Ma knees are worn flat from the chapel floor.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Prayers won't find her. Someone has to go east.", next = "BACK", reply = "Aye, an' I know it, an' it's eatin' me alive. Go east, then, an' I'll keep prayin' while ye do.", fx = { align = { light = -1 } } },
+        { text = "Prayers won't find her. Someone has to go east.", next = "BACK", reply = "I know it, an' it's eatin' me alive. Go east, then, an' I'll keep prayin' while ye do.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Tarrel.", next = "BACK" },
       },
     },
@@ -513,7 +513,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know Merrin's letters by heart, an' a little about the dig. Ask what ye like." } },
+    knows = { { id = "tp_knows", text = "Merrin's letters I've got by heart, an' a little about the dig. Ask what ye like." } },
     background = { { id = "tp_bg", text = "I'm a weaver, an' Merrin's husband, an' right now mostly the second." } },
     advice = { { id = "tp_ad", text = "Write home often. Somebody's always waitin' on a bridge for it." } },
     dragonmaw = { { id = "tp_dragonmaw", text = "One more reason the letters might not come." } },
@@ -747,7 +747,7 @@ P:NPC {
     { id = "g_active", when = { questActive = TODO_QUEST("Fiora Longears") }, text = "Fiora Longears is waiting across the water in Auberdine! Off you go, and give her my love." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and I'd hoped you'd finally taken ship for Kalimdor! Still on dry land, friend, or have you a sea tale to tell me?" },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown into a proper adventurer since you first stood on my dock! Kalimdor could use a soul like you, and so could the sea." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone in the harbor round to your view! You'd make a fine ship's recruiter, friend, and I mean that as high praise." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Word on the water is you talked someone in the harbor round to your view! You'd make a fine ship's recruiter, friend, and I mean that as high praise." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Somebody on the docks has been singing your praises like a sea shanty! I always said you had the makings of a legend." },
   },
 
@@ -843,7 +843,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "That the trees are taller than Stormwind's cathedral and the moon shines brighter on the far side of the sea, and that any of them could make a new life there. Half of that's true, and I'd thank you not to tell them which half." } },
+      lines = { { id = "xdruid_default", text = "I tell them the trees are taller than Stormwind's cathedral and the moon shines brighter on the far side of the sea, and that any of them could make a new life there. Half of that's true, and I'd thank you not to tell them which half." } },
       choices = {
         { text = "Tell them the truth. They deserve to know where they're sailing.", next = "BACK", reply = "The truth? Why, friend, the truth is the best sales pitch I've got! Taller trees and brighter moons, every word of it.", fx = { align = { honor = 1 } } },
         { text = "Every sailor stretches a tale. Let them dream a little.", next = "BACK", reply = "A little dream goes a long way, friend, and it gets them on the boat. I'll take your advice.", fx = { affinity = 1, align = { honor = -1 } } },

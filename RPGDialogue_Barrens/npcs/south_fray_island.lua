@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on Fray Island, then. Good; the grate missed you, and I'll admit I did too. Step up when you're ready, warrior." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back. The grate's there if you want it, but I'll be watching how you fight, and I'll not be watching kindly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for more, then. The grate's there if you want it, but I'll be watching how you fight, and I'll not be watching kindly." },
     { id = "g_island", text = "Fray Island. If you came for the view, the boat leaves when the tide turns." },
     { id = "g_affray", when = { questActive = TODO_QUEST("The Affray") }, text = "The grate's waiting, and so are the challengers. Step on when you're ready, and not before." },
     { id = "g_won", when = { questDone = TODO_QUEST("The Affray") }, text = "You walked off my grate on your own feet. Most don't, so I remember the ones who do." },
@@ -199,7 +199,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I fought for pay and for causes, and I found I liked testing fighters better than burying them. Fray Island suited me, so I stayed." } },
     advice = { { id = "tp_ad", text = "Never stop moving in a fight, and never stop to admire a hit. The one you admired is the one that gets back up." } },
-    _none = { { id = "tp_none", text = "I know fighting and I know this island. Anything else, ask in Ratchet." } },
+    _none = { { id = "tp_none", text = "Fighting I know, and this island. Anything else, ask in Ratchet." } },
   },
 }
 

@@ -345,7 +345,7 @@ P:NPC {
       { id = "gv1", text = "My problem, kid? You cost me money, or you cost me time, and time is money, so either way you're in the red." },
       { id = "gv_pers", when = { grudge = "persuade" }, text = "You tried to squeeze me, pal, in my own port. Nobody squeezes Melbin Powderfuse, because I'm the one who does the squeezing round here." },
       { id = "gv_wronged", when = { grudge = "wronged" }, text = "You talked about my port like it was a heap of sand with some planks on it. It is, pal, but it's my heap, and I built every plank." },
-      { id = "gv_rival", when = { grudge = "rival" }, text = "I hear you've been doing favours for the Venture Company boys. Anybody who helps those clowns can find another port to dock in." },
+      { id = "gv_rival", when = { grudge = "rival" }, text = "Somebody saw you doing favours for the Venture Company boys. Anybody who helps those clowns can find another port to dock in." },
     },
     amends = {
       { id = "am1", text = "Spend some money, kid, a lot of it, and spend it here. Gold has a lovely way of healing old wounds." },
@@ -640,7 +640,7 @@ P:NPC {
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's a fine place for an explorer, full of pirates and trouble. I'd send you there, but you'd come back with fewer coins and more stories." } },
     theramore = { { id = "tp_theramore", text = "Theramore's a nice little town on the coast of Dustwallow, and Lady Proudmoore keeps it tidy. I hear they don't care much for goblins, though." } },
     ratchet = { { id = "tp_ratchet", text = "Ratchet's a good port for anyone heading into the Barrens, explorer. The beer's warm and the sharks are hungry, so watch your toes." } },
-    _none = { { id = "tp_none", text = "Never heard of it, explorer! Ask me tomorrow, though, because somebody'll have told me by then over a bowl of stew." } },
+    _none = { { id = "tp_none", text = "Not a clue, explorer! Ask me tomorrow, though, because somebody'll have told me by then over a bowl of stew." } },
   },
 }
 
@@ -883,7 +883,7 @@ P:NPC {
       },
       choices = {
         { text = "Some people are hard to kill. Maybe she is.", next = "BACK", reply = "Maybe she is, and maybe she's out there somewhere, watching me drink. I'd like to think so.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Everyone dies, Gray. Even the good ones.", next = "BACK", reply = "I know they do. I just keep forgetting, and then I remember.", fx = { align = { light = -1 } } },
+        { text = "Everyone dies, Gray. Even the good ones.", next = "BACK", reply = "They do, yes. I just keep forgetting, and then I remember.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1218,7 +1218,7 @@ P:NPC {
         { id = "xwc_default", text = "Boar, because it's always boar, but cooked slow overnight with river onions so it sits in you like a brick and keeps you standing, and it's cheap, buddy. The Brotherhood boys eat it before patrols, and they've never once complained, at least not to my face." },
       },
       choices = {
-        { text = "Plain food for plain work. That's how it should be.", next = "BACK", reply = "I keep sayin' it, buddy! Plain food, full bellies, and nobody complains till payday.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Plain food for plain work. That's how it should be.", next = "BACK", reply = "That's what I been sayin', buddy! Plain food, full bellies, and nobody complains till payday.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Bland food makes bland fighters. Spice it up.", next = "BACK", reply = "Spice it up, {g:he|she} says, like I'm made of pepper! Okay, buddy, I'll throw in a little somethin'.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

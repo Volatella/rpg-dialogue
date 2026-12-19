@@ -258,7 +258,7 @@ P:NPC {
       lines = { { id = "pu_default", text = "You remember them? Rows and rows of them, orange right up to the hills, and somebody still remembers. Thank you for that." } },
       choices = {
         { text = "They'll grow again.", next = "BACK", reply = "Do you think so? I'd like to see that, just once more before I'm too old to carry them.", fx = { affinity = 3, align = { light = 1 } } },
-        { text = "Those fields are gone, friend. Best let them go.", next = "BACK", reply = "I know, friend, I know, but it's a hard thing to let go of a field you planted. Verna's better at it than me.", fx = { align = { light = -1 } } },
+        { text = "Those fields are gone, friend. Best let them go.", next = "BACK", reply = "You're right, friend, but it's a hard thing to let go of a field you planted. Verna's better at it than me.", fx = { align = { light = -1 } } },
       },
     },
     rogue = {

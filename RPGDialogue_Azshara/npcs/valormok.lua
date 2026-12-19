@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and I'll admit you've been useful. I still don't trust easily, but I'm glad of your hands here." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back in Ashenvale, and I'll admit you've been useful. I still don't trust easily, but I'm glad of your hands here." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm. I'll use your hands, but I'll not trust them, so say your piece and stand where I can see you." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "Thrall broke the demon's hold on us, and you went looking for it again. I'll use your hands here, but I'll never trust them." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "My father died in the camps still sick for the blood Gul'dan's warlocks fed us. Don't stand so close." },
@@ -300,7 +300,7 @@ P:NPC {
     { id = "g_done", when = { questDone = TODO_QUEST("Stealing Knowledge") }, text = "My favourite partner in crime. How's the tablet trade treating you?" },
     { id = "g_away", when = { away = 14 }, text = "It's been {away}, and nobody brought me ale in all that time, so I'm hoping you did." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Word is you sold somebody in camp a story and they bought every word, which is the first thing I've heard about you that I'd pay for, though you'd do well not to try it on me." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear someone caught you lying, and the whole point is not getting caught, partner, because sloppy work makes the rest of us look bad." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word on the dock is someone caught you lying, and the whole point is not getting caught, partner, because sloppy work makes the rest of us look bad." },
   },
 
   notice = {
@@ -359,7 +359,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "If they mind, they've not said so to me, and I've been digging a good while. The Highborne were demon-lovers who brought ruin on their own city, so I don't lose sleep over their ghosts. Ag'tor would tell you to leave it be, but Ag'tor isn't the one buying his way back to Orgrimmar." } },
       choices = {
-        { text = "Dig away. The Horde needs coin more than ghosts need tablets.", next = "BACK", reply = "I keep telling them that in Orgrimmar. The Horde needs coin, and the dead don't spend it.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Dig away. The Horde needs coin more than ghosts need tablets.", next = "BACK", reply = "That's what I've been telling Orgrimmar. The Horde needs coin, and the dead don't spend it.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "The dead deserve better, even Highborne dead.", next = "BACK", reply = "Even demon-loving Highborne? You've a soft heart for a shaman. I'll keep digging.", fx = { align = { honor = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -518,7 +518,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I keep my ears open; it's the only entertainment in Valormok. Here's what I've heard." } },
+    knows = { { id = "tp_knows", text = "Ears open, always; it's the only entertainment in Valormok. Here's what I've heard." } },
     background = { { id = "tp_bg", text = "A warrior of Orgrimmar who said no to the wrong orc. Now I sell old stones to strangers.", next = "exile" } },
     advice = { { id = "tp_ad", text = "Get paid before you deliver, unless the buyer's a mage on a cliff. Then pray." } },
     xylem = { { id = "tp_xylem", text = "Dangerous, polite and very rich. I don't know which of those worries me most.", next = "xylem" } },
@@ -635,7 +635,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "The salt gets in their feathers and the naga shriek from the bay all night, and a wind rider wants open plains, not a cursed coast. I don't blame them; I'd sooner be in Durotar myself, but the Horde needs a perch here." } },
       choices = {
-        { text = "The Horde needs the perch. That's reason enough.", next = "BACK", reply = "I know it. I'll keep them here as long as the Horde needs.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The Horde needs the perch. That's reason enough.", next = "BACK", reply = "It is. I'll keep them here as long as the Horde needs.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Then fly them somewhere better. Nobody's watching.", next = "BACK", reply = "Somebody's always watching, priest, and I've given my word. They'll stay.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

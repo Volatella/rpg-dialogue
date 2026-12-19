@@ -42,7 +42,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Talking keeps me from listening to the caverns, so please, keep on." },
-        { id = "h_again2", text = "Keep your voice down, whatever you have to say." },
+        { id = "h_again2", text = "Quietly, now, whatever you have to say." },
       },
       choices = {
         { text = "What happened to Naralex?", next = "naralex" },
@@ -216,7 +216,7 @@ P:NPC {
       },
     },
     hides = {
-      lines = { { id = "hd_default", text = "That the change comes from inside, through the water they drink. The beasts closest to the deep pools are the most twisted, and the ones near the entrance are only a little wrong, so the nightmare spreads from the center outward." } },
+      lines = { { id = "hd_default", text = "The hides say the change comes from inside, through the water they drink. The beasts closest to the deep pools are the most twisted, and the ones near the entrance are only a little wrong, so the nightmare spreads from the center outward." } },
       choices = {
         { text = "I'd guess it could spread beyond the caverns.", next = "spread" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -420,7 +420,7 @@ P:NPC {
       },
     },
     tauren2 = {
-      lines = { { id = "t2_default", text = "That the plains were given to us as they are, dry and wide, and that we learned to live by what they offer. A green Barrens would be another land with the same name. Arch Druid Hamuul hears those elders, and he hears me, and he has not yet said which of us is right." } },
+      lines = { { id = "t2_default", text = "The elders hold that the plains were given to us as they are, dry and wide, and that we learned to live by what they offer. A green Barrens would be another land with the same name. Arch Druid Hamuul hears those elders, and he hears me, and he has not yet said which of us is right." } },
       choices = {
         { text = "And what do you believe?", next = "tauren3" },
         { text = "Can we turn to something else, Falla?", next = "BACK" },
@@ -428,7 +428,7 @@ P:NPC {
     },
     tauren3 = {
       big = true,
-      lines = { { id = "t3_default", text = "That the Earthmother does not ask us to love only what is easy. Naralex saw thirst and wished to end it, and that wish was good, though his reaching was too proud. I would see him woken and taught, not left to the dark as a lesson to others." } },
+      lines = { { id = "t3_default", text = "I believe the Earthmother does not ask us to love only what is easy. Naralex saw thirst and wished to end it, and that wish was good, though his reaching was too proud. I would see him woken and taught, not left to the dark as a lesson to others." } },
       choices = {
         { text = "Mercy for one who meant well is no weakness.", next = "BACK", reply = "So I have said in Thunder Bluff, to fewer nods than I hoped for. It gladdens me to hear it on this hill.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "He broke the land. Let him bear what he made.", next = "BACK", reply = "He bears it now, little one, every hour, in a dream he cannot leave. I think the debt is nearly paid.", fx = { align = { light = -1 } } },
@@ -452,7 +452,7 @@ P:NPC {
       choices = { { text = "I'll go to Tonga. Something else.", next = "BACK", fx = { learn = { "oases" } } } },
     },
     shuhalo = {
-      lines = { { id = "su_default", text = "I know it, and I do not ask you to love them. I ask only that you remember the night elves taught our first druids in a generation, Hamuul among them. It is hard to learn from a people and then refuse them pity when they stumble." } },
+      lines = { { id = "su_default", text = "I do not deny it, and I do not ask you to love them. I ask only that you remember the night elves taught our first druids in a generation, Hamuul among them. It is hard to learn from a people and then refuse them pity when they stumble." } },
       choices = { { text = "That is fairly said. Something else.", next = "BACK" } },
     },
     kaldorei = {
@@ -492,7 +492,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back into the dark again, friend. Elune bless you for it; I am a little less afraid with you beside me." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Into the dark again, friend. Elune bless you for it; I am a little less afraid with you beside me." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back. I would be gladder of it if I knew your heart better, but the caverns leave me little choice in my company." },
     { id = "g_default", text = "You made it this far, stranger. Then perhaps, Elune willing, you can make it further, with me." },
     { id = "g_back", when = { metBefore = true }, text = "You returned to the dark for him. I had not let myself count on it." },
@@ -514,7 +514,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Of all Naralex's disciples, I am the last who still walks these caverns with a clear mind. I have the means to wake him, but not the strength to fight my way to him alone, and my shan'do has slept too long already." },
-        { id = "h_cleared", when = { cleared = "Wailing Caverns" }, text = "You came back. I feel him stirring more each time someone reaches his chamber, as if the nightmare loosens a little with every blow struck against it." },
+        { id = "h_cleared", when = { cleared = "Wailing Caverns" }, text = "There you are. I feel him stirring more each time someone reaches his chamber, as if the nightmare loosens a little with every blow struck against it." },
       },
       again = {
         { id = "h_again", text = "We should not wait long, for even the kaldorei cannot outlast a nightmare." },

@@ -131,7 +131,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     living = {
-      lines = { { id = "lv_default", text = "Of course, and better than it helps us, since a living body wants to heal and only needs a push. Your Horde's healing potions are brewed in this very room by people who can't drink them, which I think is a rather fine joke, if a quiet one." } },
+      lines = { { id = "lv_default", text = "Certainly, and better than it helps us, since a living body wants to heal and only needs a push. Your Horde's healing potions are brewed in this very room by people who can't drink them, which I think is a rather fine joke, if a quiet one." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     lesson = {

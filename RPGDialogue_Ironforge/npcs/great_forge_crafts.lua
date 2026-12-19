@@ -49,7 +49,7 @@ P:NPC {
           text = "Ye'll no' like the answer, but ye asked. My father lent Stormwind's quartermasters a cartload o' blades after the Second War, an' the crown's still thinkin' about payin' for half o' them." },
       },
       choices = {
-        { text = "A smith should sign only work he forged with his own hands.", next = "BACK", reply = "Aye, an' one who doesnae is no smith at all, just a seller o' other folks' sweat.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A smith should sign only work he forged with his own hands.", next = "BACK", reply = "Well said, an' one who doesnae is no smith at all, just a seller o' other folks' sweat.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Buy a fine blade cheap, stamp your mark on it, and sell it.", next = "BACK", reply = "Get away from my anvil wi' talk like that, for it's the sort o' thing a Dark Iron would do.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Did Stormwind ever pay what it owed?", next = "hu_view2" },
         { text = "You sound like a dwarf who's been stiffed.", next = "hu_view2" },
@@ -208,7 +208,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Louder, an' keep yer soft hands off my anvil while ye do it." },
-        { id = "h_again2", text = "Mind the sparks off the Great Anvil, for they'll singe a beard. Now, what is it?" },
+        { id = "h_again2", text = "Stand clear of the sparks off the Great Anvil, for they'll singe a beard. Now, what is it?" },
       },
       choices = {
         { text = "Teach me the craft.", next = "BUSINESS" },
@@ -279,7 +279,7 @@ P:NPC {
 
     k_pally = {
       lines = {
-        { id = "kp_default", text = "Aye, an' many a paladin's walked away from this forge wi' a hammer they'll carry till they die. Bring me yours some day an' I'll tell ye straight whether it's worthy o' the Light ye put through it." },
+        { id = "kp_default", text = "Many a paladin's walked away from this forge wi' a hammer they'll carry till they die. Bring me yours some day an' I'll tell ye straight whether it's worthy o' the Light ye put through it." },
         { id = "kp_dwarf", when = { race = "Dwarf" },
           text = "Spoken like a {g:son|daughter} o' Ironforge. There's been a paladin's hammer on the Great Anvil every week since Uther's day, an' I've made a few that've seen more battles than their owners." },
       },
@@ -457,7 +457,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Aye, an' worse than hurt, for the troggs came up through the deep seams near Gnomeregan an' took two o' my best before we could seal the shaft. The lads still work, but they work wi' one eye on the dark, an' I'd give a lot for them tae sleep easy again." } },
+      lines = { { id = "xapriest_default", text = "Worse than hurt, for the troggs came up through the deep seams near Gnomeregan an' took two o' my best before we could seal the shaft. The lads still work, but they work wi' one eye on the dark, an' I'd give a lot for them tae sleep easy again." } },
       choices = {
         { text = "Then I'll pray for them, and the two you lost.", next = "BACK", reply = "Bless ye. I'll tell the lads; they'll be glad someone remembered the two we couldnae bring home.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers won't seal a shaft. Send more guards down there.", next = "BACK", reply = "Aye, I've asked, an' the guards are stretched thin, but I'll ask again, an' I'll tell them ye said so too.", fx = { align = { light = -1 } } },
@@ -642,7 +642,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "My own brother Emrul, every week, though he'll deny it. Ye might think a recipe's a small thing, but a good cook's livelihood rests on knowin' what nobody else knows, much like yer trade." } },
       choices = {
         { text = "A recipe's a cook's secret. I'll respect yours.", next = "BACK", reply = "Thank ye kindly, an' I'll give ye a taste o' somethin' Emrul's never managed tae steal, which is very rare indeed.", fx = { align = { honor = 1 } } },
-        { text = "Secrets are meant to be pried loose. That's the fun.", next = "BACK", reply = "Aye, an' that's what Emrul says every week, so my best recipes stay in my head an' no' on paper.", fx = { align = { honor = -1 } } },
+        { text = "Secrets are meant to be pried loose. That's the fun.", next = "BACK", reply = "That's just what Emrul says every week, so my best recipes stay in my head an' no' on paper.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -827,7 +827,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Better pepper, I'd hope! It came in damp through the Wetlands, an' I swear the whole crate's been sulkin' since. Daryl says I'm daft tae think spices have moods, but Daryl also says he's the better-lookin' brother, so ye can see where his judgment lies." } },
       choices = {
-        { text = "Damp pepper should be sold as damp pepper, and cheaper.", next = "BACK", reply = "Aye, an' it is, wi' a sign tae say so, though my brother calls that bad business.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Damp pepper should be sold as damp pepper, and cheaper.", next = "BACK", reply = "So it is, wi' a sign tae say so, though my brother calls that bad business.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Dry the crate out and sell it as fresh. Nobody would ever know.", next = "BACK", reply = "The Kettle would know, an' my brother's tongue would know, so I'll thank ye for nothin'.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll not pretend, Emrul. Spices have no spirits.", next = "BACK", reply = "Ha, fair enough, an' Daryl would agree wi' ye, but I'll still be talkin' tae my pepper when nobody's watchin'.", fx = { align = { honor = 1 } } },
         { text = "For a fair price, I'll whisper sweet things to your pepper.", next = "BACK", reply = "Hah! A business proposal I can respect, an' I'll pay ye in pepper, if it ever stops sulkin' long enough tae be sold.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -954,7 +954,7 @@ P:NPC {
 
     prices = {
       lines = {
-        { id = "pr_default", text = "Of course he does, for he's never bought a thing in his life; he just sends his students tae me. Spice comes a long way tae reach a mountain, an' somebody has tae pay the gryphon." },
+        { id = "pr_default", text = "Naturally he does, for he's never bought a thing in his life; he just sends his students tae me. Spice comes a long way tae reach a mountain, an' somebody has tae pay the gryphon." },
       },
       choices = {
         { text = "Fair prices are a duty to your customers.", next = "BACK", reply = "They are. But fair includes the caravan's wages, an' caravans dinnae come cheap through the Wetlands.", fx = { align = { honor = 1 } } },
@@ -992,7 +992,7 @@ P:NPC {
     booty_bay = { { id = "tp_booty_bay", text = "The finest spices in the world come through Booty Bay, an' I pay through the beard fer them. My brother complains about my prices, but I'd like tae see him haggle wi' a goblin." } },
     gadgetzan = { { id = "tp_gadgetzan", text = "Gadgetzan sells spices from the desert that'd blister yer tongue, an' I keep a pinch on the shelf fer the brave. Daryl says it's a menace, an' he's right." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Faire buys my cheapest spices an' sells them back tae the crowds as Darkmoon magic. I'm no' complainin', mind, fer they pay on time." } },
-    _none = { { id = "tp_none", text = "Never heard of it, an' I've heard of most things that come through the Great Forge." } },
+    _none = { { id = "tp_none", text = "I cannae place it, an' I've heard of most things that come through the Great Forge." } },
   },
 }
 
@@ -1026,7 +1026,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "Aye, an' gladly, though I'm a physician first an' a believer second. A bandage I understand: clean it, bind it, keep it dry. What the priests do I've stopped askin' about, an' what ye do I havenae even begun tae ask, but a soldier doesnae care where the healin' comes from, so long as it comes." } },
+      lines = { { id = "xdsham_default", text = "Gladly, though I'm a physician first an' a believer second. A bandage I understand: clean it, bind it, keep it dry. What the priests do I've stopped askin' about, an' what ye do I havenae even begun tae ask, but a soldier doesnae care where the healin' comes from, so long as it comes." } },
       choices = {
         { text = "A healer should treat friend and foe alike, without asking questions.", next = "BACK", reply = "The very oath I took, an' I've stitched up dwarves I'd no' share a table wi'.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Bandages are dear. Save them for those who can repay you.", next = "BACK", reply = "Then ye'll never make a physician, for the ones who cannae pay bleed just the same.", fx = { align = { honor = -1 } } }, -- dp_stance

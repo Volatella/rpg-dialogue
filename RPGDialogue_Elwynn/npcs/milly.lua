@@ -15,7 +15,7 @@ P:NPC {
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! Mind the vines, and come try the new vintage, it's lovely." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the vines, and mind your step, and mind your manners." },
-    { id = "g_vines", text = "Mind the vines!" },
+    { id = "g_vines", text = "Not the vines!" },
     { id = "g_crates", when = { questActive = TODO_QUEST("Milly's Harvest") }, text = "Have you any crates for me? Even a few would help." },
     { id = "g_thanks", when = { questDone = TODO_QUEST("Milly's Harvest") }, text = "There's my harvest hero. Mind the vines all the same." },
   },

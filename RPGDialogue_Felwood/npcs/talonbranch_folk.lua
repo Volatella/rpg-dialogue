@@ -34,7 +34,7 @@ P:NPC {
   nodes = {
     dd_deadwood = {
       lines = {
-        { id = "ddd_default", text = "I know, and I know why it had to be. The Deadwood ate and drank what this land gave them, and the fel took them from the inside, so now they turn on the Timbermaw and on us alike. I grieve for them as I would for a herd lost to bad water." },
+        { id = "ddd_default", text = "It had to be, and I understand why. The Deadwood ate and drank what this land gave them, and the fel took them from the inside, so now they turn on the Timbermaw and on us alike. I grieve for them as I would for a herd lost to bad water." },
       },
       choices = {
         { text = "Then the corrupted should be put down before it spreads.", next = "BACK", reply = "A hunter's answer, and some days I cannot argue with it. I only pray we can still tell the sick from the lost.", fx = { align = { light = -1 } } },
@@ -204,7 +204,7 @@ P:NPC {
     furbolgs = { { id = "tp_furb", text = "The Timbermaw are the only sane furbolgs left in the north, and they guard the only good road to Winterspring. Be polite to them, as you would be to any proud host." } },
     cenarion_circle = { { id = "tp_circ", text = "The Circle gathers druids of the People and of the elves alike, and here at the Sanctuary we are the Emerald Circle. Greta Mosshoof, Maybess Riverbreeze and I are the only tauren among us, so we keep each other company." } },
     advice = { { id = "tp_ad", text = "Look at a creature's eyes before you decide it is a monster. Most of the time it will be one, but not always." } },
-    _none = { { id = "tp_none", text = "I know the land and the beasts and very little else, I am afraid. Ask Kelek; he reads more books than I ever will." } },
+    _none = { { id = "tp_none", text = "The land and the beasts are all I know, I am afraid. Ask Kelek; he reads more books than I ever will." } },
   },
 }
 

@@ -206,7 +206,7 @@ P:NPC {
     },
     xoutsider = {
       lines = {
-        { id = "xo_default", text = "Of course you can! We need every pair of hands we can get, and the vuldren and the cirrusflies won't ask where you were born before they bite you. Speak to Elatrell or Rorian, and they'll find you something useful." },
+        { id = "xo_default", text = "You certainly can! We need every pair of hands we can get, and the vuldren and the cirrusflies won't ask where you were born before they bite you. Speak to Elatrell or Rorian, and they'll find you something useful." },
         { id = "xo_tauren", when = { race = "Tauren" },
           text = "Of course you can, and the Windshapers say your people welcomed ours in Mulgore, so you've a head start on friendship here. Speak to Elatrell or Rorian, and mind the low branches." },
         { id = "xo_dwarf", when = { race = "Dwarf" },
@@ -254,7 +254,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the grove's paths and most of the faces in the village, so ask and I'll help if I can." } },
+    knows = { { id = "tp_knows", text = "The grove's paths and most of the village faces are familiar to me, so ask and I'll help if I can." } },
     advice = { { id = "tp_ad", text = "Watch the edges of the paths, because they crumble, and never turn your back on a vuldren that's stopped eating." } },
     windstones = { { id = "tp_stones", text = "Dalia the Collector is the one to ask about windstones. She knows where to look, and she'll tell you how precious they've become." } },
     two_orders = { { id = "tp_orders", text = "The orders don't fight in the grove, and that's the most I'll say about them.", next = "xorders" } },
@@ -451,7 +451,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the elements, and the silence where the wind used to be. Ask, and I'll tell you what I can." } },
+    knows = { { id = "tp_knows", text = "The elements are my study, and so is the silence where the wind used to be. Ask, and I'll tell you what I can." } },
     advice = { { id = "tp_ad", text = "Be patient with the elements, because they owe you nothing, and be grateful when they answer anyway." } },
     two_orders = { { id = "tp_orders", text = "They'd build a new house; we'd call the old family home. I know which one I'd rather live in.", next = "orders" } },
     al_aketh = { { id = "tp_aketh", text = "They looked at the silence and decided the loudest voice in Skywall must be the right one. Al'Akir doesn't care for us, and never did." } },
@@ -1019,7 +1019,7 @@ P:NPC {
   topics = {
     windstones = { { id = "tp_stones", text = "Windstones or coin. I like the stones better, and so does everyone, so they keep getting dearer." } },
     advice = { { id = "tp_ad", text = "Keep your edge oiled and your grip dry, and come and see me before it breaks, not after." } },
-    _none = { { id = "tp_none", text = "I know steel, friend, and not much else. Ask in the grove." } },
+    _none = { { id = "tp_none", text = "Steel's my trade, friend, and not much else. Ask in the grove." } },
   },
 }
 
@@ -1155,7 +1155,7 @@ P:NPC {
       },
     },
     xdal2 = {
-      lines = { { id = "x2_default", text = "That their city floats too, by magic instead of wind, and that nobody there had heard of us until the High Order came knocking. I'd love to see their faces when one of my jerkins walks through the gate." } },
+      lines = { { id = "x2_default", text = "My cousin says their city floats too, by magic instead of wind, and that nobody there had heard of us until the High Order came knocking. I'd love to see their faces when one of my jerkins walks through the gate." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xmul = {

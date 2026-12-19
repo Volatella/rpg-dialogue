@@ -409,7 +409,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's my favourite visitor! Come and stand by the mill; you're better company than the sawdust." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well? Say what you need, and don't keep an honest man from his work." },
-    { id = "g_default", text = "Mind the sawdust, friend; it gets everywhere and never comes out." },
+    { id = "g_default", text = "Careful of the sawdust, friend; it gets everywhere and never comes out." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the lumber camp! Come to watch an honest man work, or to keep him from it?" },
   },
   notice = {
@@ -555,7 +555,7 @@ P:NPC {
       lines = { { id = "re_default", text = "Once a year, at harvest, she lets us finish an hour early. The rest of the time she says the city's waiting on us, and the trouble is, she's right." } },
       choices = {
         { text = "A firm hand keeps the camp fed.", next = "BACK", reply = "Maybe, though my back doesn't agree. The city's waiting, as Raelen says.", fx = { align = { order = 1 } } },
-        { text = "Nobody should be worked that hard.", next = "BACK", reply = "I keep telling myself so, but the beams don't cut themselves. Still, it's nice to hear.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Nobody should be worked that hard.", next = "BACK", reply = "So I tell myself, but the beams don't cut themselves. Still, it's nice to hear.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

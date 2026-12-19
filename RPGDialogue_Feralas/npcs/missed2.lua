@@ -584,7 +584,7 @@ P:NPC {
       },
     },
     letters = {
-      lines = { { id = "l_default", text = "That the ogres are numerous, the elves are entrenched on their island, and the tauren remain determined to feed me. I leave out the weather, because nobody at home would believe so much rain." } },
+      lines = { { id = "l_default", text = "I write that the ogres are numerous, the elves are entrenched on their island, and the tauren remain determined to feed me. I leave out the weather, because nobody at home would believe so much rain." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     tauren = {

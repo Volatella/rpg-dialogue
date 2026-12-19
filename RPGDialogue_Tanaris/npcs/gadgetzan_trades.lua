@@ -17,7 +17,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, my favorite bidder! For you, pal, front row seats and a whisper on what's selling cheap." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh, you. The auction's open to everyone, more's the pity. Place your bid and step back." },
-    { id = "o_sw_admire", when = { gossip = { topic = "steamwheedle", stance = "admire" } }, text = "I hear you're a fan of the Cartel! Smart customer, and smart customers get the best seats at the auction, figuratively speakin'." },
+    { id = "o_sw_admire", when = { gossip = { topic = "steamwheedle", stance = "admire" } }, text = "Word on the dock is you're a fan of the Cartel! Smart customer, and smart customers get the best seats at the auction, figuratively speakin'." },
     { id = "g_default", text = "Buying or selling, friend? Either way the Cartel takes its little slice, and either way I'm happy to see you, because happy auctioneers get better prices." },
     { id = "g_back", when = { metBefore = true }, text = "Hey hey! Something of yours sold while you were out, or it didn't, and either way I've got a listing with your name on it." },
   },
@@ -238,7 +238,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, it's you. Bring your animal round. I'll find a bit of extra water for it, the clean stuff." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the troughs, pal. Water's dear. I'll stable your beast, and that's the extent of my charity." },
-    { id = "g_default", text = "Mind the troughs, pal, they're full, which is more water than my purse can afford since the Water Company raised the rate." },
+    { id = "g_default", text = "Don't splash the troughs, pal, they're full, which is more water than my purse can afford since the Water Company raised the rate." },
   },
 
   notice = {
@@ -397,7 +397,7 @@ P:NPC {
       },
     },
     beasts_scorpid = {
-      lines = { { id = "bs_default", text = "I keep what hunters bring me, and some of them bring scorpids. You feed them with long tongs and you never, ever turn your back on one, and that's all the training I got." },
+      lines = { { id = "bs_default", text = "I stable what hunters bring me, and some of them bring scorpids. You feed them with long tongs and you never, ever turn your back on one, and that's all the training I got." },
         { id = "bs_hunter", when = { class = "HUNTER" }, text = "You'd know better than me why anyone tames a scorpid. I feed them with long tongs and count my fingers afterwards, and so far I've always got ten." } },
       choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
@@ -759,7 +759,7 @@ P:NPC {
           text = "A warrior? You've got the shoulders for a pick, buddy, I'll give you that, and the patience of someone who hits things for fun, and that's most of the trade." },
         { id = "h_huntcl", when = { class = "HUNTER" },
           text = "You've a hunter's eyes, and they're looking at the hills instead of at me, which means you've already spotted something worth digging up or worth shooting." },
-        { id = "h_druidcl", when = { class = "DRUID" }, text = "I know you druids don't love a pick in the ground, but I only dig where nothing grows, and out here that's nearly everywhere." },
+        { id = "h_druidcl", when = { class = "DRUID" }, text = "You druids don't love a pick in the ground, I know, but I only dig where nothing grows, and out here that's nearly everywhere." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Good, because there's ogres and bandits in every hill worth mining around here, and I'd sooner send students with someone like you than on their own." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "You won't need a pick, I suppose, with a demon to do the digging, though I've never yet seen one that would." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, wanting to learn mining? Well, I've taught stranger, and the ore doesn't care who's swinging the pick." },

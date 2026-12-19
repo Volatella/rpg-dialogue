@@ -263,7 +263,7 @@ P:NPC {
       },
       choices = {
         { text = "The floors were very clean.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "I've tried to deserve those years.", next = "BACK", reply = "You have, and I've watched you do it. The floors were proud of you too.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I've tried to deserve those years.", next = "BACK", reply = "So you have, and I've watched you do it. The floors were proud of you too.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "I left the Abbey behind me, and I don't miss it.", next = "BACK", reply = "Then I'm sorry to hear it, and I'll not hold you here. The Abbey still remembers you fondly.", fx = { align = { light = -1 } } },
       },
     },

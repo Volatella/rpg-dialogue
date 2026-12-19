@@ -167,7 +167,7 @@ P:NPC {
     },
     tears = {
       lines = {
-        { id = "te_default", text = "Of course I do. A tear tells me where to stitch thicker next time, and it tells me what's out on the roads, which is more than the wardens bother to." },
+        { id = "te_default", text = "Every one of them. A tear tells me where to stitch thicker next time, and it tells me what's out on the roads, which is more than the wardens bother to." },
       },
       choices = {
         { text = "What have the tears told you lately?", next = "tears_lately" },
@@ -222,7 +222,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Good to see you. Set your blade down and I'll give it the proper edge, not the quick one." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome, friend. Set your blade down and I'll give it the proper edge, not the quick one." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Repairs, yes. Sharpening, yes. Chatter, no. Put it on the anvil." },
     { id = "g_default", text = "Weapons, repairs, sharpening. Just don't draw anything in the village, or the wardens will have words with both of us." },
     { id = "g_worn", when = { durability = { max = 0.3 } }, text = "That edge has seen better years. Put it on the anvil and let me look at it." },
@@ -422,7 +422,7 @@ P:NPC {
     hello = {
       hub = true,
       lines = {
-        { id = "h_dd_timbermaw", when = { reputation = { faction = "Timbermaw Hold", min = "friendly" } }, text = "You came through the Timbermaw tunnel without a scratch, I see. The furbolgs only let their friends walk it unchallenged, so you must have done right by them in Felwood." },
+        { id = "h_dd_timbermaw", when = { reputation = { faction = "Timbermaw Hold", min = "friendly" } }, text = "Not a scratch on you from the Timbermaw tunnel, I see. The furbolgs only let their friends walk it unchallenged, so you must have done right by them in Felwood." },
         { id = "h_dd_deadwood", when = { killed = { name = "Deadwood", min = 30 } }, text = "The furbolgs who come to trade say the Deadwood have lost many of their warriors, and that an outsider did much of it. They didn't say your name, but they described your boots." },
         { id = "h_default", key = true, text = "I'm My'lanna, and I keep the food and drink for Nighthaven: kaldorei cooking, fresh bread, moonberry juice and cool water from springs the druids keep clean. Anyone who walks this far deserves a proper meal, Horde or Alliance or something in between." },
       },
@@ -518,7 +518,7 @@ P:NPC {
     },
     favourites = {
       lines = {
-        { id = "fa_default", text = "Of course I do; it's the first thing I learn about anyone. Loganaar likes his fish plain, Dendrite pretends not to take a second roll, and Bunthen the wind rider master eats anything at all and says thank you every time." },
+        { id = "fa_default", text = "I make a point of it; it's the first thing I learn about anyone. Loganaar likes his fish plain, Dendrite pretends not to take a second roll, and Bunthen the wind rider master eats anything at all and says thank you every time." },
       },
       choices = {
         { text = "And what would you guess is mine?", next = "favourites_mine" },

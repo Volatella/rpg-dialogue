@@ -28,7 +28,7 @@ P:NPC {
     { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "Ha, there ye are, after {away} away! I'd started tae think the trolls had finally got ye, an' I'm glad tae be wrong." },
     { id = "g_away_long", when = { away = 60 }, text = "Well, look what the wind blew back tae the Keep after {away} away! Sit doon an' tell me every fight ye've had, for I'll wager there were plenty." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've come on a fair bit since we last spoke, I can see it in yer shoulders. The Witherbark'll see it too, an' I'd like tae be there watchin'." },
-    { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear ye put a proper fright intae someone at the Peak. That's grand for trolls, but go easy on my own lads." },
+    { id = "g_word_scared", when = { word = "intimidated" }, text = "The lads tell me ye put a proper fright intae someone at the Peak. That's grand for trolls, but go easy on my own lads." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "The riders have been sayin' good things about ye in the hall, an' a Wildhammer doesnae praise lightly. Come in, then, for ye've earned yer welcome." },
   },
 
@@ -189,7 +189,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_dwarf_default", text = "Odds is a strong word for brothers who argue at the same table, though we've been arguing since the War of the Three Hammers and we'll argue long after this one. Ironforge digs and counts and we ride and drink, and each of us thinks the other forgot what it means to be a dwarf." } },
       choices = {
-        { text = "The Wildhammer are right to keep their own skies.", next = "BACK", reply = "Aye, an' it's good tae hear it said. We'll keep our sky an' share our hammers when they're needed.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The Wildhammer are right to keep their own skies.", next = "BACK", reply = "It's good tae hear it said. We'll keep our sky an' share our hammers when they're needed.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "The clans should stand as one again, under one king.", next = "BACK", reply = "One king? Magni's a fine dwarf, but the Wildhammer bow tae the storm an' nae crown. Ask me again in a hundred years.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -502,8 +502,8 @@ P:NPC {
       { id = "wo_3", text = "Watch the Revantusk on the coast, who've kept tae their side o' the hills so far. I'd no' wager my beard they'll keep doin' it." },
     },
     worries = {
-      { id = "wy_1", text = "That the Vilebranch an' the Witherbark will stop fightin' each other an' come fer the Peak together. I've seen trolls do it before, an' it wasnae pretty." },
-      { id = "wy_2", text = "That the young riders think the Wildhammer are a story from the Second War an' no' a living clan. I worry they'll forget what we fought fer, an' why." },
+      { id = "wy_1", text = "I worry the Vilebranch an' the Witherbark will stop fightin' each other an' come fer the Peak together. I've seen trolls do it before, an' it wasnae pretty." },
+      { id = "wy_2", text = "It troubles me that the young riders think the Wildhammer are a story from the Second War an' no' a living clan. I worry they'll forget what we fought fer, an' why." },
     },
     hopes = {
       { id = "hp_1", text = "Some day I'll see every troll tribe in the Hinterlands driven back intae the dark, an' my riders flyin' over a land at peace. Then I'll drink fer a month!" },
@@ -594,7 +594,7 @@ P:NPC {
     { id = "g_prej_over", when = { race = "Gnome", prejudiced = "overcome" }, text = "Ye've been round my birds an' not one o' them has bolted, so I'll admit ye're no' like the rest o' yer tinkerin' lot. Come in." },
     { id = "g_aviary", text = "Aye, what is it? I'd rather be up in the air than down here talkin', but the gryphons won't take orders from the ground, so somebody has tae." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, an' the gryphons noticed before I did, which tells ye somethin'. Right, what is it?" },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear ye talked someone at the Peak intae somethin'. Dinnae try it wi' me, for I answer tae gryphons, an' they dinnae listen tae reason either." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "The gryphons squawk that ye talked someone at the Peak intae somethin'. Dinnae try it wi' me, for I answer tae gryphons, an' they dinnae listen tae reason either." },
   },
 
   notice = {
@@ -676,7 +676,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll earn it, the same as any Wildhammer.", next = "BACK", reply = "Will ye now? Well, that's the right answer, at least. Save Sharpbeak, an' we'll see if the birds agree wi' me.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Ironforge's gryphons fly well enough without your blessing.", next = "BACK", reply = "Aye, an' who d'ye think taught Ironforge's riders tae stay in the saddle? Off wi' ye, before the birds hear ye talkin' like that.", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "Ironforge's gryphons fly well enough without your blessing.", next = "BACK", reply = "Do they, now? An' who d'ye think taught Ironforge's riders tae stay in the saddle? Off wi' ye, before the birds hear ye talkin' like that.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "You sound sour about Ironforge. Bad blood?", next = "dw_bronze2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -745,7 +745,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Aye, for every night they come tae steal eggs or kill the young. The Vilebranch an' the Witherbark think the Hinterlands are theirs, an' we think they're ours, an' the gryphons just want tae be left alone." } },
       choices = {
-        { text = "Drive them out. The gryphons deserve safe aeries.", next = "BACK", reply = "Aye, an' my riders will lead the way. Bring me back the eggs if ye can.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Drive them out. The gryphons deserve safe aeries.", next = "BACK", reply = "Gladly, an' my riders will lead the way. Bring me back the eggs if ye can.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Guard the aeries, but leave the trolls their hills.", next = "BACK", reply = "Leave 'em the hills, an' they'll come back for the eggs. But I hear ye, an' I'll think on it.", fx = { align = { light = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1098,7 +1098,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "I hear the owls an' the wolves, an' lately I hear them go quiet near Jintha'Alor, which troubles me. The beasts know when the land's sick, an' they flee the sickness long before we see it." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I hear the owls an' the wolves, an' lately I hear them go quiet near Jintha'Alor, which troubles me. Keep {pet} close in the forest, for the Vilebranch would take a hunter's beast for their altars as soon as the hunter." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The owls an' the wolves talk tae me, an' lately they go quiet near Jintha'Alor, which troubles me. Keep {pet} close in the forest, for the Vilebranch would take a hunter's beast for their altars as soon as the hunter." },
       },
       choices = {
         { text = "The land is sick, and Jintha'Alor has to be cleansed.", next = "BACK", reply = "Aye, it does, an' soon. I can smell their fires from the Peak on a west wind, an' I'll pray ye're the one tae put them out.", fx = { align = { light = 1 } } },
@@ -1203,7 +1203,7 @@ P:NPC {
       },
     },
     spirits = {
-      lines = { { id = "s_default", text = "That they're tired, an' that they've been bled for a long time, an' they'd like it tae stop. It's nothin' clever, for the old ones rarely say anythin' clever." } },
+      lines = { { id = "s_default", text = "They say they're tired, an' that they've been bled for a long time, an' they'd like it tae stop. It's nothin' clever, for the old ones rarely say anythin' clever." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     eyes = {
@@ -1329,7 +1329,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_table_default", text = "Fewer than I'd like and more than the trolls would like, because the road from Hillsbrad runs through Vilebranch country and they don't let a lone traveller pass easily. Those who come in company tend to arrive, and those who come alone tend to arrive late or not at all." } },
       choices = {
-        { text = "We look out for each other. That's how we made it.", next = "BACK", reply = "Aye, an' that's the only way through Vilebranch country. The ones who come up that road in twos an' threes are the ones I see again.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "We look out for each other. That's how we made it.", next = "BACK", reply = "True enough, an' that's the only way through Vilebranch country. The ones who come up that road in twos an' threes are the ones I see again.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A clever traveller goes alone and goes unseen.", next = "BACK", reply = "Alone an' unseen, an' I've buried a few who tried. Mind the road.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1364,8 +1364,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "That the owls are gettin' bolder an' the wolves hungrier, an' that somethin' big's been crashin' about near the Overlook Cliffs. Half the riders think it's a troll an' half think it's a beast, an' nobody's been brave enough tae land an' settle it." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the owls are gettin' bolder an' somethin' big's been crashin' about near the Overlook Cliffs. An' that's {pet}, is it? It can have the scraps from the kitchen, for the gryphons won't share." },
+        { id = "xhuntcl_default", text = "The riders say the owls are gettin' bolder an' the wolves hungrier, an' that somethin' big's been crashin' about near the Overlook Cliffs. Half the riders think it's a troll an' half think it's a beast, an' nobody's been brave enough tae land an' settle it." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Word is the owls are gettin' bolder an' somethin' big's been crashin' about near the Overlook Cliffs. An' that's {pet}, is it? It can have the scraps from the kitchen, for the gryphons won't share." },
       },
       choices = {
         { text = "I'll go and settle it. Rumours do nobody any good.", next = "BACK", reply = "Settle it, aye, an' come back wi' the story. I'll want every word o' it for the bar.", fx = { align = { order = 1 } } },

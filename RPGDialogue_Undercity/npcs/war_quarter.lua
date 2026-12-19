@@ -127,7 +127,7 @@ P:NPC {
     },
 
     shadow = {
-      lines = { { id = "sh_default", text = "Of course. The shadow is the other side of the same coin, and our priests learn both, because the Scourge doesn't wait for us to settle our theology. The Devouring Plague we teach is the Lich King's own sickness turned back against his servants." } },
+      lines = { { id = "sh_default", text = "Without question. The shadow is the other side of the same coin, and our priests learn both, because the Scourge doesn't wait for us to settle our theology. The Devouring Plague we teach is the Lich King's own sickness turned back against his servants." } },
       choices = {
         { text = "I'd have thought using the plague would trouble you.", next = "shadow_plague" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -748,7 +748,7 @@ P:NPC {
   },
 
   topics = {
-    _none = { { id = "tp_none", text = "Never heard of it. Ask someone who reads, and tell them the watch sent you." } },
+    _none = { { id = "tp_none", text = "Name means nothing to me. Ask someone who reads, and tell them the watch sent you." } },
   },
 }
 

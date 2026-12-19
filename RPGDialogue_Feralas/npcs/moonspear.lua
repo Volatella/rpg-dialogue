@@ -209,7 +209,7 @@ P:NPC {
       },
       choices = {
         { text = "A boy king's promise is still a promise. Keep faith with it.", next = "BACK",
-          reply = "You have never waited for a ship that didn't come, I think. Still, the High Priestess would agree with you, and I'll not argue with her in her absence.",
+          reply = "Never once have you waited for a ship that didn't come, I think. Still, the High Priestess would agree with you, and I'll not argue with her in her absence.",
           fx = { align = { honor = 1 } } },
         { text = "Then hold Feralas yourselves and let Stormwind keep its envoys.", next = "BACK",
           reply = "We do it, whatever Darnassus signs. The naga don't read treaties, and neither do I.",
@@ -308,7 +308,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah! You've come back, and I've so much to tell you. Mind the books and come in, please." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I'm rather busy with my work, I'm afraid, so I hope you'll forgive me if I don't stop for long." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's you again. I'm rather busy with my work, I'm afraid, so I hope you'll forgive me if I don't stop for long." },
     { id = "o_horde_war", when = { gossip = { topic = "horde", stance = "war" } }, text = "My husband says you'd drive the Horde out of Feralas. Please don't say so in front of him again, because he's already fighting one war and sleeping too little for it." },
     { id = "g_default", text = "Ishnu-alah! Yes, may I help you? Forgive the books; they multiply when I'm not looking, like moonmoths." },
     { id = "g_relic", when = { questDone = TODO_QUEST("Delivering the Relic") }, text = "Still working on that relic of yours, I'm afraid. It's being very stubborn, much like the man who sent it." },

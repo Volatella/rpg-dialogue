@@ -137,7 +137,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Room is the one thing I never have enough of, friend. I'd sooner the beasts had the hills than the alleys, but {pet} looks better kept than most of my masons. Mind it doesn't chew the scaffolding; the masons have enough to complain about without that." },
       },
       choices = {
-        { text = "A city should make room for the ones who keep its roads safe.", next = "BACK", reply = "I keep telling the House so, and they keep telling me wolves stain the cobbles. I'll keep trying, for what it's worth.", fx = { align = { order = 1 } } },
+        { text = "A city should make room for the ones who keep its roads safe.", next = "BACK", reply = "I've told the House as much, more than once, and they tell me wolves stain the cobbles. I'll keep trying, for what it's worth.", fx = { align = { order = 1 } } },
         { text = "Beasts belong outside the walls. Mine waits by the gate.", next = "BACK", reply = "You'd make my life a great deal easier if every hunter in this city thought the same. The stable master would thank you too.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -306,7 +306,7 @@ P:NPC {
           text = "You have Lady Prestor's ear, I hear, and I'd ask you to be careful with it. When the court is pleased with someone, the rest of us in this office usually find out what it costs." },
         { id = "h_rivalfoe", when = { rivalFavor = { max = -2 } },
           text = "Word is that Lady Prestor found you tiresome. Don't repeat this, but you're in good company: the court said the same of every mason who asked to be paid." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "I know you'll see the Cathedral with a priest's eyes. The masons raised the Cathedral before the House refused to pay them, so I can't look at it the way you do." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "You'll see the Cathedral with a priest's eyes, I expect. The masons raised the Cathedral before the House refused to pay them, so I can't look at it the way you do." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "The Silver Hand speaks often of justice, so I'd be curious to hear what you think is owed to the men who rebuilt this city." },
         { id = "h_default", text = "Baros Alexston, City Architect. Every street you walked to get here, someone drew first, and usually it was me." },
         { id = "h_letter", tags = { "news" }, when = { questActive = TODO_QUEST("The Unsent Letter") },

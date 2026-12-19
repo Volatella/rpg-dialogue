@@ -20,7 +20,7 @@ P:NPC {
     { id = "o_fan_distrust", when = { gossip = { topic = "fandral", stance = "distrust" } }, text = "Ha, Mar'alith says you think Staghelm's proud and cold! That makes two of us, or three if you count Huum, though he'd never say it out loud." },
     { id = "g_default", text = "Ho there! Come to help keep an eye on the crazies? Pull up a bit of sand; it's no Mulgore grass, but it'll do." },
     { id = "g_back", when = { metBefore = true }, text = "There they are! I keep hearing your name from the western camps, and never in a happy voice." },
-    { id = "g_council", when = { questDone = TODO_QUEST("Dukes of the Council") }, text = "I hear about your fights with the Abyssal Council all the time, {name}. Keep it up!" },
+    { id = "g_council", when = { questDone = TODO_QUEST("Dukes of the Council") }, text = "Tales of your fights with the Abyssal Council reach me all the time, {name}. Keep it up!" },
   },
 
   notice = {
@@ -276,7 +276,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You walk among us again, {name}, and the spirits greet you as I do, warmly. Come, sit by the fire." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The spirits are wary of you, and so am I, so speak with care on this ground." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You walk here again. The spirits are wary of you, and so am I, so speak with care on this ground." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The spirits of this desert flee from you, and I will not call them back for your sake. Speak, and I will listen, but no more than that." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "You walk with a thing the Earth Mother never made. I will not share my fire with it, or with you." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "The spirits have grown used to you, slowly, as they grow used to a scar. I am the same; I will not welcome you, but I no longer turn away." },
@@ -482,7 +482,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know what the land remembers, and some of what it fears. Ask, and I'll tell what I may." } },
+    knows = { { id = "tp_knows", text = "What the land remembers I know, and some of what it fears. Ask, and I'll tell what I may." } },
     background = { { id = "tp_bg", text = "A druid of the Circle, from Mulgore, who came because the spirits called. My brother came because I did." } },
     advice = { { id = "tp_ad", text = "Walk softly in the old ruins. The dead notice footsteps." } },
     twilights_hammer = { { id = "tp_hammer", text = "They dance on graves and call it worship. I'll see their camps empty before I leave this desert." } },
@@ -510,7 +510,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back! Come and look at this clasp, because I've been waiting for someone with sense to see it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in my workshop? Mind the bench and keep your hands to yourself, because some of these things are very old." },
-    { id = "g_default", text = "Mind the bench, please. Everything on it is either sharp or very, very old, and when a kaldorei calls a thing old, you may believe her." },
+    { id = "g_default", text = "Please keep clear of the bench. Everything on it is either sharp or very, very old, and when a kaldorei calls a thing old, you may believe her." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you. Come and look at this clasp and tell me if you'd believe it." },
   },
 
@@ -722,9 +722,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, mortal, and the sands welcome you. My watch has been lighter since you came." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The sands have shifted since you were last here, mortal, and so has my patience." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, mortal? The sands have shifted since you were last here, and so has my patience." },
     { id = "g_default", text = "Look behind you, mortal, and see how the hive stirs." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned. The sands have shifted a little since you were last here." },
+    { id = "g_back", when = { metBefore = true }, text = "The sands have shifted a little since you were last here, mortal." },
     { id = "g_risen", when = { questDone = TODO_QUEST("What Tomorrow Brings") }, text = "It is as it should be. My watch nears its end." },
   },
 

@@ -176,7 +176,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hullo, {g:lad|lass}! The stone hasnae moved, but ye've the look o' a proper League prospector now, an' I'm glad o' it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the edge, as always, an' mind yer business while ye're about it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stay back from the edge, as always, an' keep tae yer business while ye're about it." },
     { id = "g_default", text = "Mind the edge, {g:lad|lass}, the quarry's deeper than it looks." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? The stone hasn't moved since ye left, more's the pity." },
   },
@@ -216,7 +216,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope you're the one who sees it.", next = "BACK", reply = "So do I, friend. So do I.", fx = { affinity = 1 } },
-        { text = "It's just a line, Gehn.", next = "BACK", reply = "Aye, an' a coin's just a circle. Depends who's lookin'." },
+        { text = "It's just a line, Gehn.", next = "BACK", reply = "Is it? An' a coin's just a circle. Depends who's lookin'." },
       },
     },
     w2_lost = {
@@ -1093,10 +1093,10 @@ P:NPC {
     third = "{name} met Tog Rustsprocket, a gnome refugee from Gnomeregan living in Kharanos.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back again! I've a spring here that's practically begging for a second pair of hands, and yours are the best I know." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back. Careful of the spring, please, and careful not to stay too long, if you don't mind." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, splendid, it's you! I've a spring here that's practically begging for a second pair of hands, and yours are the best I know." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. Careful of the spring, please, and careful not to stay too long, if you don't mind." },
     { id = "g_default", text = "Oh, hello! Careful, that spring is under roughly forty pounds of tension." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! Good, I could use a second pair of hands, figuratively." },
+    { id = "g_back", when = { metBefore = true }, text = "Perfect timing! I could use a second pair of hands, figuratively." },
   },
   start = "hello",
   nodes = {
@@ -1572,7 +1572,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a face I'm glad to see! You've stacked more iron here than half the dwarves in the ward, and don't think I haven't noticed." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Right. Bars on the stack if you've got them, and if you haven't, there's no point standing in my light." },
     { id = "g_default", text = "Iron, friend! The army runs on it, so do you have any?" },
-    { id = "g_back", when = { metBefore = true }, text = "Good to see you again. The stack's taller, thanks to folk like you." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. The stack's taller, thanks to folk like you." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Alliance Needs Iron Bars!") }, text = "Still gathering those bars? The smiths will melt down every one you bring." },
     { id = "g_qdone", when = { questDone = TODO_QUEST("The Alliance Needs Iron Bars!") }, tags = { "news" }, text = "Your iron's already gone to the smiths, and it'll be a soldier's breastplate by the end of the week." },
   },
@@ -1700,7 +1700,7 @@ P:NPC {
     },
     yworry = {
       lines = {
-        { id = "ycorpor_yworry_d", text = "That the bars come in faster than the smiths can use them, and then the gates open before the armour's done. A soldier can march in half a breastplate, but he won't march home in one." },
+        { id = "ycorpor_yworry_d", text = "I worry the bars come in faster than the smiths can use them, and then the gates open before the armour's done. A soldier can march in half a breastplate, but he won't march home in one." },
       },
       choices = {
         { text = "Should the call go out for more smiths?", next = "ysmiths" },
@@ -2191,7 +2191,7 @@ P:NPC {
     gingerbread = { { id = "ymaceyj_tp_gingerbread", text = "Gingerbread is the queen of Winter Veil. Buy it here, wrapped properly, or don't bother." } },
 
     gnomeregan = { { id = "tp_gnomer", text = "I lost my shop there, so I joined a company that has a lot of shops. It seemed sensible at the time." } },
-    _none = { { id = "tp_none", text = "Never heard of it, and if I can't sell it, I don't need to." } },
+    _none = { { id = "tp_none", text = "Doesn't ring a bell, and if I can't sell it, I don't need to." } },
   },
 }
 
@@ -2358,9 +2358,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and Ashenvale is better for your blade. Elune smiles on you, I think, and so do the Sentinels." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The Sentinels will take any blade against the Warsong, though I would not have chosen yours." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you come. The Sentinels will take any blade against the Warsong, though I would not have chosen yours." },
     { id = "g_default", text = "Ishnu-alah. Have you come to fight for Ashenvale?" },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The Warsong are still cutting our trees." },
+    { id = "g_back", when = { metBefore = true }, text = "Elune has guided you back. The Warsong are still cutting our trees." },
   },
   start = "hello",
   nodes = {
@@ -2502,9 +2502,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Elune-adore, friend. You return, and the crates feel fuller simply for your being here, for your bandages have always been well made." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Set down your bandages if you bring any, and I will count them, as I count everything else in this ward." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So. You have come back. Set down your bandages if you bring any, and I will count them, as I count everything else in this ward." },
     { id = "g_default", text = "Elune-adore. Do you bring bandages for the wounded to come?" },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The crates are fuller, but not yet full." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, you are back. The crates are fuller, but not yet full." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Alliance Needs Runecloth Bandages!") }, text = "The bandages will be needed, sooner than the young ones believe. Bring what you can." },
     { id = "g_qdone", when = { questDone = TODO_QUEST("The Alliance Needs Runecloth Bandages!") }, tags = { "news" }, text = "Your bandages are packed and labelled. Each one is a soldier who may yet come home." },
   },
@@ -2668,7 +2668,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. You return, and the lotus seems to bloom more readily when your hands are the ones that gather it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. If you bring lotus, set it down gently, and if you do not, I would ask you to leave me to my sorting." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you bring lotus, set it down gently, and if you do not, I would ask you to leave me to my sorting." },
     { id = "g_default", text = "Ishnu-alah. Have you brought lotus, or only curiosity?" },
     { id = "g_back", when = { metBefore = true }, text = "You return. I hope the fields were generous." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Alliance Needs Purple Lotus!") }, text = "Lotus is the slowest of our collections, I am sorry to say. Search the hills of the Hinterlands and the Feralas jungles." },
@@ -2740,7 +2740,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I am Master Nightsong, and I gather purple lotus for the alchemists who will brew the army's potions. It is a scarce flower, and the war has made it scarcer still." } },
-      again = { { id = "h_again", text = "Softly; the petals bruise if you breathe on them." }, { id = "h_again2", text = "I am listening." } },
+      again = { { id = "h_again", text = "Softly; the petals bruise if you breathe on them." }, { id = "h_again2", text = "Speak, then; I am listening." } },
       choices = {
         { text = "Where does purple lotus grow?", next = "where" },
         { text = "Is the collection going well?", next = "going" },
@@ -2772,7 +2772,7 @@ P:NPC {
     alchemy = {
       lines = { { id = "alchemy_default", text = "I have had many centuries to learn it, and I am still a student. The dwarves think me slow, but I have never once ruined a batch." } },
       choices = {
-        { text = "Patience is the greatest skill of all.", next = "BACK", reply = "You have the root of herbalism already, then. You will make a fine one someday.", fx = { align = { order = 1 } } },
+        { text = "Patience is the greatest skill of all.", next = "BACK", reply = "Then the root of herbalism is in you already. You will make a fine one someday.", fx = { align = { order = 1 } } },
         { text = "Some things need doing quickly, not perfectly.", next = "BACK", reply = "Some things, yes, but never potions.", fx = { align = { order = -1 } } },
         { text = "One more thing, then.", next = "BACK" },
       },
@@ -2842,10 +2842,10 @@ P:NPC {
     third = "{name} met Donal Osgood, who recruits for the League of Arathor in Ironforge's Hall of Arms.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again! The League of Arathor speaks well of you, and I'm proud to call you comrade." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well met again! The League of Arathor speaks well of you, and I'm proud to call you comrade." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Good to see you, I suppose. The League takes anyone willing to fight, and I'll not pretend I'm glad it's you." },
     { id = "g_default", text = "For Arathor! Have you come to fight for the basin?" },
-    { id = "g_back", when = { metBefore = true }, text = "Good to see you again. The Defilers haven't yet given up, and neither have we." },
+    { id = "g_back", when = { metBefore = true }, text = "There's a welcome sight. The Defilers haven't yet given up, and neither have we." },
   },
   start = "hello",
   nodes = {
@@ -3010,7 +3010,7 @@ P:NPC {
       },
       choices = {
         { text = "That's worth counting for.", next = "BACK", reply = "Yeah. Yeah, I suppose it is. Don't tell him I said so." },
-        { text = "It's still just leather.", next = "BACK", reply = "I keep telling myself the same, and it keeps not working." },
+        { text = "It's still just leather.", next = "BACK", reply = "Every morning I tell myself the same, and it keeps not working." },
       },
     },
     q4_letters = {
@@ -3260,7 +3260,7 @@ P:NPC {
       },
     },
     sniff = {
-      lines = { { id = "sniff_default", text = "Of course I do! An underdone raptor will make a whole squad sick, and I'll not have that on my conscience." } },
+      lines = { { id = "sniff_default", text = "Every single one! An underdone raptor will make a whole squad sick, and I'll not have that on my conscience." } },
       choices = {
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -3345,7 +3345,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Katrina Shimmerstar, purveyor of Hallow's End sweets and masks! It's a holiday the Forsaken started, if you can believe it, but the candy's far too good to leave to them." } },
       again = { { id = "h_again", text = "Pick a sweet while you think, sweetie, but mind the green ones." }, { id = "h_again2", text = "Better be quick, before the candy runs out." } },
       choices = {
-        { text = "Hallow's End sweets should be sold as plainly as their wrappers say.", next = "BACK", reply = "Of course, which is why every wrapper lists exactly what's inside, down to the last pinch of sugar.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Hallow's End sweets should be sold as plainly as their wrappers say.", next = "BACK", reply = "Quite right, which is why every wrapper lists exactly what's inside, down to the last pinch of sugar.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Hide a trick in every sweet. That's the holiday spirit.", next = "BACK", reply = "It's the Forsaken spirit, perhaps, but not the one I want my customers taking home.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The Forsaken started this holiday?", next = "forsaken" },
         { text = "What can you tell me about the masks?", next = "masks" },
@@ -3645,7 +3645,7 @@ P:NPC {
     },
     w2_worst_wolves = {
       lines = {
-        { id = "w2_worst_wolves_l0", text = "Aye, an' I'll say it plain. They fight for their home, same as us. That doesnae mean I'll let them have it, but I'll no' pretend they're cowards. Drek'Thar's no coward." },
+        { id = "w2_worst_wolves_l0", text = "I'll say it plain. They fight for their home, same as us. That doesnae mean I'll let them have it, but I'll no' pretend they're cowards. Drek'Thar's no coward." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -3757,7 +3757,7 @@ P:NPC {
 
     hall_of_arms = { { id = "tp_hall", text = "Best place in the city to find a fighter. I've signed up more dwarves here than in all of Dun Morogh." } },
     frostmane = { { id = "tp_frost", text = "The Frostmane are nothin' compared to the Frostwolves, believe me." } },
-    _none = { { id = "tp_none", text = "Never heard of it. Ask somebody who doesnae live in the snow." } },
+    _none = { { id = "tp_none", text = "Means nothin' tae me. Ask somebody who doesnae live in the snow." } },
   },
 }
 
@@ -3782,7 +3782,7 @@ P:NPC {
   nodes = {
     q4_thel = {
       lines = {
-        { id = "q4_thel_l", text = "That the walls are holdin' an' the troggs are no', which is better than when I left. The Mountaineers have the Silver Stream Mine half cleared, they say, an' the folk who fled to Ironforge with me are startin' tae talk about goin' home." },
+        { id = "q4_thel_l", text = "Good news, mostly: the walls are holdin' an' the troggs are no', which is better than when I left. The Mountaineers have the Silver Stream Mine half cleared, they say, an' the folk who fled to Ironforge with me are startin' tae talk about goin' home." },
       },
       choices = {
         { text = "Will you go back?", next = "q4_thel2" },
@@ -4446,9 +4446,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. You return, and I am pleased, for you are the only one here who seems to share my amusement at all this fish." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. If you bring fish, set it by the barrels, and if you bring only questions, I fear the barrels need me more." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, I see. If you bring fish, set it by the barrels, and if you bring only questions, I fear the barrels need me more." },
     { id = "g_default", text = "Ishnu-alah. Have you brought fish, or only questions?" },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The barrels are fuller, thanks to you." },
+    { id = "g_back", when = { metBefore = true }, text = "Elune keep you, friend. The barrels are fuller, thanks to you." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Alliance Needs Spotted Yellowtail!") }, text = "Spotted yellowtail runs in the warm southern seas, around Feralas and Tanaris. Cook them well before you bring them." },
     { id = "g_qdone", when = { questDone = TODO_QUEST("The Alliance Needs Spotted Yellowtail!") }, tags = { "news" }, text = "Your fish are salted and packed. The soldiers will eat well in the desert." },
   },
@@ -4469,7 +4469,7 @@ P:NPC {
       },
       choices = {
         { text = "A good vow to keep.", next = "BACK", reply = "It is. And a heavy one, some evenings. Thank you." },
-        { text = "I'll guard against the barrels with you.", next = "BACK", reply = "You have the makings of a Sentinel, or a dwarf. I am not sure which." },
+        { text = "I'll guard against the barrels with you.", next = "BACK", reply = "There's the makings of a Sentinel in you, or a dwarf. I am not sure which." },
       },
     },
     q4_catch = {
@@ -4510,7 +4510,7 @@ P:NPC {
     },
     w2_hunt_tell = {
       lines = {
-        { id = "w2_hunt_tell_l0", text = "That the desert will have prey enough for both of us soon. She does not believe me, I think, but she lies down again. Cats are patient when they must be, and so are Sentinels." },
+        { id = "w2_hunt_tell_l0", text = "I tell her the desert will have prey enough for both of us soon. She does not believe me, I think, but she lies down again. Cats are patient when they must be, and so are Sentinels." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -4808,7 +4808,7 @@ P:NPC {
     },
     w2_oldest = {
       lines = {
-        { id = "w2_oldest_l0", text = "That the first flame was a gift tae the world from somethin' greater, before dwarves or elves or men, an' that every fire since is a wee piece o' that first one. Midsummer's when we remember it, an' feed it, so it doesnae forget us." },
+        { id = "w2_oldest_l0", text = "The oldest says the first flame was a gift tae the world from somethin' greater, before dwarves or elves or men, an' that every fire since is a wee piece o' that first one. Midsummer's when we remember it, an' feed it, so it doesnae forget us." },
       },
       choices = {
         { text = "Do you believe it?", next = "w2_oldest_believe" },
@@ -5183,7 +5183,7 @@ P:NPC {
       choices = { { text = "I'll believe you, then. Something else.", next = "BACK" } },
     },
     horde = {
-      lines = { { id = "ho_default", text = "Of course they do. Greatfather Winter visits Orgrimmar as well, and on the night of the Feast, a child of the Horde wishes for the same warm hearth that a child of the Alliance does." } },
+      lines = { { id = "ho_default", text = "Indeed they do. Greatfather Winter visits Orgrimmar as well, and on the night of the Feast, a child of the Horde wishes for the same warm hearth that a child of the Alliance does." } },
       choices = {
         { text = "Then the season belongs to everyone.", next = "BACK", reply = "Ho ho! Now that is the true spirit of Winter Veil.", fx = { align = { order = -1 } } },
         { text = "Gifts for the Horde seem a mistake to me.", next = "BACK", reply = "Perhaps, but I'll go on hoping you see it differently someday.", fx = { align = { order = 1 } } },
@@ -5236,7 +5236,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a friend of the mountain, and a welcome face at these gates. Go on through, and may the forges keep ye warm." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I know yer face, and I'll be watchin' it while ye're inside these gates. State yer business and keep movin'." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yer face is on my list, an' I'll be watchin' it while ye're inside these gates. State yer business and keep movin'." },
     { id = "g_default", text = "Halt and state yer business, then go on yer way, because the gates of Ironforge are open to friends of the mountain." },
   },
   notice = {

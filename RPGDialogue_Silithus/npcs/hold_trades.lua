@@ -191,7 +191,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Keep your dusts sealed, always. One sandstorm and you'll be enchanting with a pinch of desert and a dead beetle." } },
     cenarion_circle = { { id = "tp_cc", text = "The Circle holds the line against the hives. I make sure the people holding it have what they need." } },
     silithid_hives = { { id = "tp_silithid_hives", text = "The shards that come back from the hives are full of strange magic, old and humming. I enchant with them very carefully, and never at night." } },
-    elune = { { id = "tp_elune", text = "I keep a prayer to Elune tucked in each formula, written very small. My teacher said it was superstition, and my teacher's enchantments never held." } },
+    elune = { { id = "tp_elune", text = "Every formula of mine has a prayer to Elune tucked in it, written very small. My teacher said it was superstition, and my teacher's enchantments never held." } },
     dalaran = { { id = "tp_dalaran", text = "The mages of Dalaran think enchanting is a lesser art, and they have never once asked a kaldorei enchanter to teach them. Their loss, I say." } },
     _none = { { id = "tp_none", text = "I'm afraid I know very little outside my craft, though Elune may know more." } },
   },
@@ -448,7 +448,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "One day I mean to fight beside them. For now I serve their beasts, as a squire serves the ones who fight, and I'd sooner throw a scorpid over the wall than let one near a stall in my charge." } },
       choices = {
-        { text = "Service is honourable. Earn it slowly and you'll earn it well.", next = "BACK", reply = "I keep telling myself so, and it means more coming from someone who's already earned their sword.", fx = { align = { honor = 1 } } },
+        { text = "Service is honourable. Earn it slowly and you'll earn it well.", next = "BACK", reply = "Some days I almost believe it, and it means more coming from someone who's already earned their sword.", fx = { align = { honor = 1 } } },
         { text = "Titles mean nothing. Pick up a sword and fight now.", next = "BACK", reply = "I'd like to, truly, but I'd be dead within the hour, and then the beasts would have nobody to fan them.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

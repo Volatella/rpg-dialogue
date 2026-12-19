@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back! Come and see the new foals; they're shy, but they'll take to you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the gate and be quick. I'll sell you a horse if I must, but I'll not enjoy it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Shut the gate behind you and be quick. I'll sell you a horse if I must, but I'll not enjoy it." },
     { id = "g_default", text = "Mind the gate. They're gentle, but they're not stupid, and they know an open gate." },
     { id = "g_ready", when = { any = { { race = "Human" }, { reputation = { faction = "Stormwind", min = "exalted" } } }, minLevel = 40 }, text = "Come to choose a horse, have you? Take your time." },
   },

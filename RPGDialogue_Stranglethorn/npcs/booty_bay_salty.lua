@@ -583,7 +583,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "Deckhand out of Menethil, taken by the Bloodsail, rescued by the Blackwater, and never left.", next = "origin" } },
     bloodsail = { { id = "tp_bloodsail", text = "They've got my snuff, and I'll not rest until I've got it back." } },
     defias = { { id = "tp_defias", text = "They've made Westfall's tobacco fields a dangerous place, and the price of leaf has doubled since." } },
-    _none = { { id = "tp_none", text = "Never heard of it, {g:lad|lass}, and if it's not snuff or Bloodsail, I've nae interest in learning." } },
+    _none = { { id = "tp_none", text = "Cannae say I know it, {g:lad|lass}, and if it's not snuff or Bloodsail, I've nae interest in learning." } },
   },
 }
 
@@ -601,7 +601,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "I know that step, and it's a welcome one! Come sit by the window, friend, and tell me what you've seen, since I can't." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "I know that step, and I've not missed it. Say what you want, and mind ye don't trip on anything on the way out." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "That step I'd know anywhere, and I've not missed it. Say what you want, and mind ye don't trip on anything on the way out." },
     { id = "g_window", when = { ["not"] = { questDone = TODO_QUEST("Keep An Eye Out") } }, text = "Who's that? Don't tell me, let me guess from yer boots, because I'm getting better at it, though I'd rather not have to." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Keep An Eye Out") }, metBefore = true }, text = "I know that step! Ye've been here before, and ye've a heavy left heel, so come sit by the window and tell me what ye see." },
     { id = "g_away", when = { away = 14 }, text = "That step's been gone {away}, by my count, and I count everything now that I can't watch it. Welcome back, whoever ye are." },
@@ -1175,6 +1175,6 @@ P:NPC {
     knows = { { id = "tp_knows", text = "Prices, pal, and who's buying, and who's selling, and where the good relics are hiding." } },
     background = { { id = "tp_bg", text = "Undermine trader, newly arrived, robbed by pirates, and still in business out of sheer spite.", next = "origin" } },
     steamwheedle = { { id = "tp_steamwheedle", text = "The Cartel runs the port and the Baron runs the Cartel's port, and I pay rent to both, so I'm a big fan." } },
-    _none = { { id = "tp_none", text = "Never heard of it, pal, and if I can't sell it, I don't need to know about it." } },
+    _none = { { id = "tp_none", text = "News to me, pal, and if I can't sell it, I don't need to know about it." } },
   },
 }

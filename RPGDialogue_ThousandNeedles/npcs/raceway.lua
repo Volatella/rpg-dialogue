@@ -27,7 +27,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "My favorite spectator returns! You bet on us last time? Smart, kid, so bet again, and bet bigger." },
     { id = "g_away", when = { away = 14 }, text = "My favorite spectator, back after {away}! You missed a dozen races, and we won most of them, so bet on us again." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Word around the track is somebody fell for one of your stories, and I respect that. Half of racing is getting the other guy to believe something, ask any gnome." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked somebody into seeing things your way out here. You ever want to sell race tickets, kid, you've got a job waiting." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "The pit crew says you talked somebody into seeing things your way out here. You ever want to sell race tickets, kid, you've got a job waiting." },
   },
 
   notice = {
@@ -416,7 +416,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Salty venom burns hot and clean, very efficient! I need dozens of tails a week, though, and I'll admit the scorpids are starting to look at me funny." } },
       choices = {
-        { text = "Take fewer tails. The flats need their scorpids.", next = "BACK", reply = "I know, I know, and I've been rationing, really I have, though the engine's very fond of them and so am I.", fx = { align = { light = 1 } } },
+        { text = "Take fewer tails. The flats need their scorpids.", next = "BACK", reply = "Okay, okay, I've been rationing, really I have, though the engine's very fond of them and so am I.", fx = { align = { light = 1 } } },
         { text = "There are plenty of scorpids. Keep racing.", next = "BACK", reply = "Wonderful, then I'll keep my order in, though I have noticed the scorpids following me home lately.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -674,7 +674,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Oh, just a little whisper here an' there, maybe a loose bolt that wasn't loose a minute ago. Nothin' that'd hurt anybody, mind, just enough to make the right car win." } },
       choices = {
         { text = "I don't fix races, Kravel.", next = "BACK", reply = "No? Well, that's a shame, friend, because ye've got the hands for it, an' the face nobody'd suspect.", fx = { align = { honor = 1 } } },
-        { text = "Every race has a price, I suppose.", next = "BACK", reply = "Aye, an' I know most o' them by heart, so if ye ever want tae place a bet, come an' see old Kravel first.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Every race has a price, I suppose.", next = "BACK", reply = "Every one, an' I know most o' them by heart, so if ye ever want tae place a bet, come an' see old Kravel first.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let's speak of something else, Kravel.", next = "BACK" },
       },
     },
@@ -691,7 +691,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Nothin' I'd tell a druid, or anyone else with a straight face. Let's say a car runs faster when the right man's paid, an' slower when the wrong man hasn't, an' leave the rest to the wind." } },
       choices = {
-        { text = "Everyone cheats. At least you're honest about it.", next = "BACK", reply = "Aye, an' honesty's my best policy, which is why I'm so very good at the rest of it.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Everyone cheats. At least you're honest about it.", next = "BACK", reply = "Honesty's my best policy, aye, which is why I'm so very good at the rest of it.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Cheating spoils the race. Stop it.", next = "BACK", reply = "Stop it? Friend, I'm only one dwarf, an' the wind's been fixin' races out here long before I arrived.", fx = { align = { honor = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -804,7 +804,7 @@ P:NPC {
     },
     x_rogue = {
       lines = {
-        { id = "xr_default", text = "Keep your voice down, friend, and your hands where I can see them, because I know exactly what you are. Nobody's rigged a thing out here, and if somebody had, the last soul they'd tell is a professional." },
+        { id = "xr_default", text = "Hush, friend, and your hands where I can see them, because I know exactly what you are. Nobody's rigged a thing out here, and if somebody had, the last soul they'd tell is a professional." },
       },
       choices = {
         { text = "Cut me in, or I talk to the crews.", next = "BACK", reply = "Ha, there's a professional, an' I'll cut ye in, but quietly, an' ye'll forget my name when ye leave.", fx = { affinity = -1, align = { honor = -1 } } },

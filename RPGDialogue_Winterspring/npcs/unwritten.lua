@@ -460,7 +460,7 @@ P:NPC {
     third = "{name} honored Elder Brightspear, a night elf ancestor among the ruins of Kel'Theril.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have found me again in the snow, friend, and that pleases me. Stand with me a while, and remember the wells as they were." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "So you have found me again in the snow, friend, and that pleases me. Stand with me a while, and remember the wells as they were." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Kel'Theril again. The snow is cold, and I am in no mood to be warmed by you today." },
     { id = "g_default", text = "Peace, traveler. The snow is cold, but the memory of this place is colder." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The Lunar Festival has come, and you found me even here. That pleases me." },
@@ -628,7 +628,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Elune's light on you, traveller. The moon watches all, and it sees what you've done." },
     { id = "g_default", text = "Elune's light on you, traveller. Winterspring is cold, but the moon is bright here." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The moon is up. On nights like this, I can almost hear her singing over the snow." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Elune sees you, even in the blizzard." },
+    { id = "g_back", when = { metBefore = true }, text = "Elune brings you back, and she sees you, even in the blizzard." },
   },
   start = "hello",
   nodes = {

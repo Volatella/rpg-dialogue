@@ -18,7 +18,7 @@ P:NPC {
   greetings = {
     { id = "g_prejlock1", when = { prejudiced = true }, text = "You will not bring that darkness to the Lightbringer's door. Stand where you are, and speak from there." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I can bless most who climb this hill, but not one who keeps company with demons. Say what you need, and keep your distance from the tomb." },
-    { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You have come again and left the tomb untroubled, and I have prayed over what that means. You may come a little closer, though not inside." },
+    { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "Once more you have come and left the tomb untroubled, and I have prayed over what that means. You may come a little closer, though not inside." },
     { id = "g_peace", text = "Peace, traveler. Walk softly here; this is a resting place." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back to the tomb. Few do twice, and fewer still come to pay respects rather than to ask for something." },
     { id = "g_away", when = { away = 14 }, text = "It's been {away} since you last stood here, and the Scourge have walked past the hill a dozen times since. None of them came in." },
@@ -321,8 +321,8 @@ P:NPC {
       { id = "wo_3", text = "Watch your own heart, traveler, in a land like this one. Grief turns to hatred very quickly, and hatred is what made the Crusade what it is." },
     },
     worries = {
-      { id = "wy_1", text = "That the Crusade will one day come up this hill with torches, and I'll be too old to stop them. I pray for strength every morning, and some mornings the prayer feels very thin." },
-      { id = "wy_2", text = "That the Silver Hand will be remembered only as the Crusade remembers it, all fire and no mercy. Uther deserved better than that." },
+      { id = "wy_1", text = "My fear is that the Crusade will one day come up this hill with torches, and I'll be too old to stop them. I pray for strength every morning, and some mornings the prayer feels very thin." },
+      { id = "wy_2", text = "I worry the Silver Hand will be remembered only as the Crusade remembers it, all fire and no mercy. Uther deserved better than that." },
     },
     hopes = {
       { id = "hp_1", text = "I hope to see the fields below this hill planted again, and children playing where the plague once spread. Then I'll know Uther's tomb kept its watch for a reason." },

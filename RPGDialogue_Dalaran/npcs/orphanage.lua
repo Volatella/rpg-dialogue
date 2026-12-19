@@ -73,7 +73,7 @@ P:NPC {
     },
     kirin = {
       lines = {
-        { id = "ki_default", text = "I know nearly everything, because I listen at the bakery window. They're the wizards who run Dalaran, and there's a council, and nobody will tell you who's on it, which Paige says is how you know it's important." },
+        { id = "ki_default", text = "I've heard nearly everything, because I listen at the bakery window. They're the wizards who run Dalaran, and there's a council, and nobody will tell you who's on it, which Paige says is how you know it's important." },
         { id = "ki_horde", when = { faction = "Horde" }, text = "You're from the Horde, aren't you? Paige says the Archmage let your lot in because the city needed every pair of hands, and she says it in the voice that means don't argue." },
       },
       choices = {
@@ -166,7 +166,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! The Baron's awake, so you can say hello if you're very, very gentle." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! The Baron's awake, so you can say hello if you're very, very gentle." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Please go away. The Baron doesn't like you, and I don't think I do either." },
     { id = "g_default", text = "Shh, the Baron's asleep. Talk quietly, please." },
     { id = "g_pet", when = { pet = true }, text = "Is your pet friendly with rabbits? Please keep it by the door." },

@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "Since you rode out {away} ago, the Kolkar moved twice and the Gelkis once, so you've some catching up to do. Sit down and I'll show you the map." },
     { id = "g_away_long", when = { away = 60 }, text = "You've been away {away}, and I'd struck you off my list of swords, which I don't do lightly with so few to hold this ridge. I'll gladly write you back on, if you're staying." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown a good deal since we last talked, and I can see it from here. A fighter like you is worth a squad on this ridge, and I mean to use you that way." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone at the Point round to your way of thinking, and I'd like that knack on my side when I next deal with the clans. The Gelkis enjoy a good argument, and the Magram don't." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "The Sentinels say you talked someone at the Point round to your way of thinking, and I'd like that knack on my side when I next deal with the clans. The Gelkis enjoy a good argument, and the Magram don't." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word on the ridge is that someone caught you in a lie, and I play enough games with the centaur to know what that costs. Lie to them if you must, but don't lie to the people holding this post with you." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I've buried soldiers the Burning Blade sent back to me in pieces, and every one of those cultists started with a summoning circle. Keep your hands where I can see them." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "You'll be watched while you're in my camp. Take that as an order rather than an insult, though I'd not blame you for taking it as both." },
@@ -371,7 +371,7 @@ P:NPC {
     },
     _gated = {
       { id = "gt1", text = "That's not something I discuss with anyone I haven't taken the measure of. Do some work for the Point, and we'll speak again." },
-      { id = "gt2", text = "I know the answer, and I'm keeping it. Out here I'm careful about who learns what." },
+      { id = "gt2", text = "The answer's mine to keep, for now. Out here I'm careful about who learns what." },
     },
     knows = {
       { id = "tp_knows", text = "Keeping three clans at each other's throats means knowing what each one is up to. Ask, and I'll tell you what's safe to tell." },
@@ -442,7 +442,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to the grove, and Elune's light seems kinder for it. Come, the Circle has need of friends like you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The grove has not forgotten your last visit, and neither have I, so speak and then go." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Elune brings you back. The grove has not forgotten your last visit, and neither have I, so speak and then go." },
     { id = "g_keeper", text = "You stand before a keeper of the grove, under Elune's eye. Speak carefully; my time is the Circle's, not mine." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The Legion burned my people's forests with the very fire you carry. Speak from where you stand, and come no nearer to the grove." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I will not call you welcome here, and I will not pretend to. Say what you must, and then go." },
@@ -566,12 +566,12 @@ P:NPC {
           text = "You've grown strong, so hear it: a princess of the earth, Theradras, holds the body of one dear to the Circle, and we mean to take it back." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "You smell of the arcane, and my people remember where that scent led the Highborne. Still, you came to the Circle's camp openly, so I will speak with you." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Something clings to you as smoke clings to cloth, and I can smell it from across the clearing. Say what you have come to say, and do not call anything here." },
-        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I know the stench of the Burning Legion's craft, and it is on you. Do not call anything into this clearing while I live." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You have never once broken your word in this clearing. I still mistrust what you are, but I will speak with you." },
-        { id = "h_roguecl", when = { class = "ROGUE" }, text = "You came into the clearing without a sound, and the birds did not stir. That is a gift the Circle respects, though I would know what you meant to do with it." },
+        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "The stench of the Burning Legion's craft is unmistakable, and it is on you. Do not call anything into this clearing while I live." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Not once have you broken your word in this clearing. I still mistrust what you are, but I will speak with you." },
+        { id = "h_roguecl", when = { class = "ROGUE" }, text = "Not a sound as you entered the clearing, and the birds did not stir. That is a gift the Circle respects, though I would know what you meant to do with it." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman. The Circle has spoken with tauren who hear the elements for a long time, but I did not expect to hear the earth answer one of Ironforge." },
       },
-      again = { { id = "h_again", text = "You have another question; ask it plainly, as Malfurion's students are taught to." } },
+      again = { { id = "h_again", text = "Another question; ask it plainly, as Malfurion's students are taught to." } },
       choices = {
         { text = "What business brings the Circle here?", next = "mission" },
         { text = "The earth here feels sick underfoot.", next = "earth" },
@@ -660,7 +660,7 @@ P:NPC {
     { id = "g_busy", text = "Got a lot on out here, friend. Wrecks to pick, reagents to fetch, an' only the one of me." },
     { id = "g_away", when = { away = 14 }, text = "Well, look who's back! Ye've been gone {away}, an' I've picked three new wrecks clean that ye missed, so ye'll have tae make do wi' the stories." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Folk round the Point say ye've been doin' right by us, an' I'm glad tae hear it, because there's no' many as bother. Ye're welcome at my stall whenever ye like." },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear ye've a silver tongue, friend, an' someone at the Point swallowed every word ye said. Mind ye don't try it on old Kreldig, because I've haggled wi' the Reclaimers an' lived." },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "Gossip travels: ye've a silver tongue, friend, an' someone at the Point swallowed every word ye said. Mind ye don't try it on old Kreldig, because I've haggled wi' the Reclaimers an' lived." },
   },
 
   notice = {
@@ -898,8 +898,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Some brothers do, and loudly. I've seen what the Scourge does with the souls of the dead, so I can't blame them for distrusting anyone who speaks to spirits, but I'm willing to be proven wrong." } },
       choices = {
-        { text = "The Crusade's zeal has its place against the Scourge.", next = "BACK", reply = "I am glad you see it, though I pray it never has to be turned against anyone but the dead.", fx = { align = { order = 1 } } },
-        { text = "Your Crusade's zeal frightens me more than the dead.", next = "BACK", reply = "I hear that often out here, and I am beginning to wonder whether the people who say it are right.", fx = { align = { order = -1 } } },
+        { text = "The Crusade's zeal has its place against the Scourge.", next = "BACK", reply = "Then we agree, though I pray it never has to be turned against anyone but the dead.", fx = { align = { order = 1 } } },
+        { text = "Your Crusade's zeal frightens me more than the dead.", next = "BACK", reply = "Many say so out here, and I am beginning to wonder whether the people who say it are right.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1028,7 +1028,7 @@ P:NPC {
       },
     },
     undead_op = {
-      lines = { { id = "un_default", text = "I hear the Horde has taken in a whole kingdom of the walking dead and calls them allies, and some say they're not Scourge at all. Tell me plainly, friend: can any of the risen be saved, or must all of them be put down?" } },
+      lines = { { id = "un_default", text = "Travellers tell me the Horde has taken in a whole kingdom of the walking dead and calls them allies, and some say they're not Scourge at all. Tell me plainly, friend: can any of the risen be saved, or must all of them be put down?" } },
       choices = {
         { text = "All of them. The Crusade has the right of it.", next = "un_all", fx = { affinity = 2, align = { order = 1 }, opinion = { undeath = "hate", scarlet_crusade = "admire" } } },
         { text = "The Forsaken broke free of the Lich King. They're different.", next = "un_free", fx = { affinity = -1, opinion = { forsaken = "pity" } } },
@@ -1083,7 +1083,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll pray with you.", next = "BACK", reply = "I do not know what we are praying for yet, but I am glad not to be doing it alone.", fx = { affinity = 3, align = { light = 2 }, trait = { pious = 1 } } },
-        { text = "Take off the tabard, Brother.", next = "BACK", reply = "I know, I know, and I have thought of it every night since, but I am not ready yet, and I am ashamed of that.", fx = { affinity = -1, align = { honor = 1 }, trait = { stern = 1 } } },
+        { text = "Take off the tabard, Brother.", next = "BACK", reply = "You are right, and I have thought of it every night since, but I am not ready yet, and I am ashamed of that.", fx = { affinity = -1, align = { honor = 1 }, trait = { stern = 1 } } },
       },
     },
     raleigh_lie = {
@@ -1264,7 +1264,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" },
           text = "A druid, come down to Desolace. Most of your kind take one look at the dust and go straight back to Feralas, and I can't say I blame them." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "Walk as softly as you like, but my floorboards have learned every trick, and they'll tell me if you come down for a midnight snack. Sit, and I'll bring you something all the same." },
-        { id = "h_magecl", when = { class = "MAGE" }, text = "You have a mage's look. Could you warm the hearth a little? I'm only joking, though the dust does make the fire sulk, and I'd not say no." },
+        { id = "h_magecl", when = { class = "MAGE" }, text = "Ah, a mage, by the look of you. Could you warm the hearth a little? I'm only joking, though the dust does make the fire sulk, and I'd not say no." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin of the Silver Hand, at the edge of Desolace. Sit, and let me feed you before you go down, because I've seen what that dust does to armour, and to the people inside it." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "You're welcome at my hearth like anyone else, but leave whatever follows you outside, please. The soldiers here have seen what the Burning Blade do with theirs." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman. Sit by the fire, if you like; the spirits of this land have little warmth left, and you look as though you've been listening to them a long while." },
@@ -1310,7 +1310,7 @@ P:NPC {
     maraudon = { { id = "tp_maraudon", text = "The druids speak of Maraudon in hushed voices, as of a tomb that should not be opened. Those who go in come back thirsty, and some come back not at all." } },
     teldrassil = { { id = "tp_teldrassil", text = "I left Teldrassil for this dusty mountain because someone had to keep a fire lit for travelers. On quiet nights I can almost hear its leaves." } },
     tyrande = { { id = "tp_tyrande", text = "The High Priestess keeps our people safe, even out here, where her reach is long and thin. I set a cup aside for her each evening, a foolish habit, I suppose." } },
-    _none = { { id = "tp_none", text = "I keep the hearth; ask the Captain for news. Elune keeps the rest, and she seldom shares it." } },
+    _none = { { id = "tp_none", text = "My work is the hearth; ask the Captain for news. Elune keeps the rest, and she seldom shares it." } },
   },
 }
 
@@ -1331,7 +1331,7 @@ P:NPC {
     { id = "g_post", text = "You're in Desolace now, and the demons' servants are thick here, as they were in our clans before Thrall freed us. Are you here to fight them?" },
     { id = "g_away", when = { away = 14 }, text = "You left {away} ago, and the Burning Blade has not rested since. If you're here to fight, there are more of them now than when you left." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown stronger since we last spoke, and I've no use for small talk about it. Thunder Axe Fortress is where I'd see that strength spent, for the Horde." },
-    { id = "g_word_threat", when = { word = "intimidated" }, text = "I hear you put fear into someone at the post, and I don't mind that, so long as it was the right someone. Save your threats for the cultists, because they've earned them." },
+    { id = "g_word_threat", when = { word = "intimidated" }, text = "The grunts talk of you putting fear into someone at the post, and I don't mind that, so long as it was the right someone. Save your threats for the cultists, because they've earned them." },
   },
 
   notice = {
@@ -1537,7 +1537,7 @@ P:NPC {
     },
     xorig_ghost = {
       lines = {
-        { id = "xgh_default", text = "I know. You were the scout who always came back, and in Desolace that's the only kind worth remembering. Do the Kolkar still move the way they did when you watched them?" },
+        { id = "xgh_default", text = "No need to tell me. You were the scout who always came back, and in Desolace that's the only kind worth remembering. Do the Kolkar still move the way they did when you watched them?" },
       },
       choices = {
         { text = "They're bolder than ever, and they're watching this post.", next = "BACK", fx = { affinity = 2 } },
@@ -1642,7 +1642,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll do it.", next = "BACK", reply = "Bring it back to me, and I will see the Warchief hears your name.", fx = { affinity = 3, align = { honor = 1 } } },
-        { text = "I'd have taken the glory over a post, and gone myself.", next = "BACK", reply = "You have never held a post, and you have never seen what happens when it is left empty.", fx = { align = { honor = -1 } } },
+        { text = "I'd have taken the glory over a post, and gone myself.", next = "BACK", reply = "Spoken like one who has never held a post, or seen what happens when it is left empty.", fx = { align = { honor = -1 } } },
       },
     },
 
@@ -1695,7 +1695,7 @@ P:NPC {
     },
     intimidate = {
       success = {
-        { id = "s1", text = "I know strength when I see it, and I don't insult it by pretending otherwise. Lok'tar, {class}; I'd rather hunt beside you than stand in your way." },
+        { id = "s1", text = "Strength is plain when I see it, and I don't insult it by pretending otherwise. Lok'tar, {class}; I'd rather hunt beside you than stand in your way." },
         { id = "s2", text = "There's something in your eye that I've seen in few besides the demons, and I mean that with respect. Speak, and I'll listen." },
       },
       fail = {
@@ -1733,7 +1733,7 @@ P:NPC {
       { id = "gt2", text = "I'll keep that to myself until I know what kind of {class} you are." },
     },
     knows = {
-      { id = "tp_knows", text = "I know what my hunt has taught me. Ask, and I'll answer if it serves the Horde." },
+      { id = "tp_knows", text = "My hunt has taught me a few things. Ask, and I'll answer if it serves the Horde." },
     },
     burning_blade = { { id = "tp_blade", text = "The Blade are orcs who still kneel to the old fire. In Durotar they hide in caves and here they hide behind satyrs, but I find them either way.", next = "blade" } },
     background = { { id = "tp_ba", text = "Keldran sent me to clear demons out of Desolace. I'll tell you more about myself when the job is done, which means not soon." } },
@@ -2016,7 +2016,7 @@ P:NPC {
     },
     fisher = {
       lines = {
-        { id = "fs_default", text = "That the best catch here is the one somebody else already caught. Talk to the trolls at Shadowprey; they've been fishing this coast longer than any of us has been in Desolace." },
+        { id = "fs_default", text = "Know this: the best catch here is the one somebody else already caught. Talk to the trolls at Shadowprey; they've been fishing this coast longer than any of us has been in Desolace." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -2029,7 +2029,7 @@ P:NPC {
     xhcast = {
       big = true,
       lines = {
-        { id = "xhcast_default", text = "That the land remembers whatever is done to it, and much has been done to this one. The Burning Blade foul the ground near Thunder Axe, and the Kodo Graveyard has a heaviness to it that no spell could lift, so walk softly and you'll do better than most." },
+        { id = "xhcast_default", text = "Mostly that the land remembers whatever is done to it, and much has been done to this one. The Burning Blade foul the ground near Thunder Axe, and the Kodo Graveyard has a heaviness to it that no spell could lift, so walk softly and you'll do better than most." },
       },
       choices = {
         { text = "I'll walk softly and leave the land as I found it.", next = "BACK", reply = "Softly is all the land asks, and more than most who come through here give it.", fx = { affinity = 1, align = { honor = 1 } } },

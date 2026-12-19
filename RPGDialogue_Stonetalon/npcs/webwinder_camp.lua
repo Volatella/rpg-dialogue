@@ -238,7 +238,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend, and welcome back. Watch the valley with me a while; it feels less lonely with you here." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Watch the valley or move along, as you please, but I'll ask you not to disturb my watch." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. Watch the valley or move along, as you please, but I'll ask you not to disturb my watch." },
     { id = "g_hello", text = "Ishnu-alah, {class}. Watch the valley with me a moment, if you've time, beneath Elune's patient eye." },
     { id = "g_embers", when = { questActive = TODO_QUEST("Enraged Spirits") }, text = "Bring me the smoldering embers of the Charred Vale's fire elementals, and the Vale may breathe again." },
     { id = "g_ancients", when = { questActive = TODO_QUEST("Wounded Ancients") }, text = "Bring me shrapnel from a wounded treant, {class}. Gaxim thinks the goblins' weapons poisoned them, and I'd like to know if he's right." },

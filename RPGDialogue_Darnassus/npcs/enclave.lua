@@ -142,7 +142,7 @@ P:NPC {
           text = "Still here, yes, and still digging. A visionary keeps odd hours, and the dirt doesn't mind the dark." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "Oh, a rogue! Have you come to dig too? No, of course you haven't, nobody does, but you're welcome to stand there and look thoughtful." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A real mage, here among the dirt piles! Could you make these move themselves? No, the druids would have my ears for it, forget I asked." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Mind the dirt with those heavy boots, warrior, because I've only just got that pile exactly where I want it." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Step lightly in those heavy boots, warrior, because I've only just got that pile exactly where I want it." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Don't let your beast dig in my piles, hunter, because the last one undid three days of my work." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Oh, you've a smell about you like a snuffed candle. At last, someone else the druids look down on! Mind the dirt, though, because it's been arranged very carefully." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Please don't step in the dirt, shaman. I am a visionary, you know, held back by lesser minds for a good few centuries now, and I think your spirits would understand." },
@@ -313,7 +313,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "That the loudest fighter is the easiest to find, and usually the first to die. The Gnarlpine went for the shouting camps first every time, so think on that before you bang your shield again." } },
+      lines = { { id = "xwarcl_default", text = "I learned that the loudest fighter is the easiest to find, and usually the first to die. The Gnarlpine went for the shouting camps first every time, so think on that before you bang your shield again." } },
       choices = {
         { text = "A warrior stands in the open so others can hide.", next = "BACK", reply = "Braver than most, and I mean that kindly for once. Just be sure the others actually hide.", fx = { align = { honor = 1 } } },
         { text = "Quiet works. I'll learn to use it.", next = "BACK", reply = "Good, because the Gnarlpine will still be listening for the shouting. Let them listen while you walk past.", fx = { align = { honor = -1 } } },
@@ -376,7 +376,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "That the rot in Darkshore's woods is creeping across the water into ours, and that nobody in the Enclave seems to be in a hurry about it. I had to send a rogue to learn that much, so you may judge for yourself how hard the druids were looking." } },
+      lines = { { id = "xdruid_default", text = "The rot in Darkshore's woods is creeping across the water into ours, and nobody in the Enclave seems to be in a hurry about it. I had to send a rogue to learn that much, so you may judge for yourself how hard the druids were looking." } },
       choices = {
         { text = "The Circle will act once it has proof, so bring it to them.", next = "BACK", reply = "The Circle will act once its debating is finished, perhaps in a century or two. Bring them proof if you like, but bring it quickly.", fx = { align = { order = 1 } } },
         { text = "Then I won't wait for the Circle, and I'll go and look myself.", next = "BACK", reply = "Good, but go quietly and come back alive, because proof does no good bleeding out in Darkshore. Tell me what you find before you tell them.", fx = { affinity = 1, align = { order = -1 } } },
@@ -474,7 +474,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I hear what moves in the dark parts of the forest. Choose your question carefully; I don't answer twice." } },
+    knows = { { id = "tp_knows", text = "Whatever moves in the dark parts of the forest, I hear it. Choose your question carefully; I don't answer twice." } },
     background = { { id = "tp_bg", text = "I teach rogues. What I did before that isn't anyone's business." } },
     advice = { { id = "tp_ad", text = "Watch the hands, not the face. The face lies more often." } },
     satyrs = { { id = "tp_satyrs", text = "Old enemies, twisted from our own people. They hide on the edges of Teldrassil, and they know more than they should." } },

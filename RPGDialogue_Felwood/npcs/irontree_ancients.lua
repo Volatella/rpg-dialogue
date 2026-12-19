@@ -181,7 +181,7 @@ P:NPC {
       choices = {
         { text = "Must I really face them alone?", next = "corrupters_how" },
         { text = "I will be worthy of it.", next = "BACK", reply = "You will be, or you will not be anything at all. That is how the Ancients test.", fx = { align = { honor = 1 }, trait = { brave = 1 } } },
-        { text = "A weapon is a weapon. I'll take it however I must.", next = "BACK", reply = "You have not understood, and the bark will know it. Think on it longer before you come back.", fx = { align = { honor = -1 } } },
+        { text = "A weapon is a weapon. I'll take it however I must.", next = "BACK", reply = "Hmmm. You do not understand yet, and the bark will know it. Think on it longer before you come back.", fx = { align = { honor = -1 } } },
       },
     },
     hnt_leaf = {
@@ -513,7 +513,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know strings and sinew, and I know when to be silent." } },
+    knows = { { id = "tp_knows", text = "Strings and sinew are my craft, and silence is my habit." } },
     background = { { id = "tp_bg", text = "I am an Ancient of Lore who died at Hyjal, and that is all of it worth telling." } },
     _none = { { id = "tp_none", text = "Hrm. I do not know. Ask Hastat, who will tell you at length, and then at greater length." } },
   },

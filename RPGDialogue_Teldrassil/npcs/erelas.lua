@@ -150,7 +150,7 @@ P:NPC {
     },
     wildkin_learned = {
       lines = {
-        { id = "wl_default", text = "That they're capable of great gentleness, and of terrible fury when something they think is important is threatened. That sounds to me less like a beast and more like a guardian." },
+        { id = "wl_default", text = "I've learned they're capable of great gentleness, and of terrible fury when something they think is important is threatened. That sounds to me less like a beast and more like a guardian." },
         { id = "wl_feathers", when = { questDone = TODO_QUEST("Favored of Elune?") },
           text = "That the feathers you brought hold a power the wildkin never seem to use, as though it were given to them rather than learned. That's what makes me think of Elune." },
       },
@@ -172,7 +172,7 @@ P:NPC {
     altar = {
       big = true,
       lines = {
-        { id = "al_default", text = "That the wildkin in those caves were left to guard something sacred to Elune, and they've kept the watch longer than any of us remember. The Arch Druid will make of it what he likes, but I'll never look at an owlbeast the same way again." },
+        { id = "al_default", text = "It told me the wildkin in those caves were left to guard something sacred to Elune, and they've kept the watch longer than any of us remember. The Arch Druid will make of it what he likes, but I'll never look at an owlbeast the same way again." },
       },
       choices = {
         { text = "Then we should stop hunting them.", next = "BACK", reply = "I would like that, and I think Elune might too. Tell the Sentinels, if you can make them listen.", fx = { align = { light = 1 } } },

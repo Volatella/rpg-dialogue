@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_away_long", when = { away = 60 }, text = "You have been gone {away}, and the demons in Dae'gun did not wait for you, but I am glad you came back, for I have buried enough who did not." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You have grown stronger since we last stood together, and I can hear it in how you move, so perhaps now you are ready to hunt beside me in Dae'gun." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The mountain speaks of what you have done for it, and I have heard it even at my fires in Dae'gun. That is a good name to carry." },
-    { id = "g_word_threat", when = { word = "intimidated" }, text = "I hear you made someone on this mountain afraid of you, and a blade that frightens its own allies is held wrong, so save it for the demons." },
+    { id = "g_word_threat", when = { word = "intimidated" }, text = "Someone on this mountain is afraid of you now, and a blade that frightens its own allies is held wrong, so save it for the demons." },
   },
 
   notice = {
@@ -341,7 +341,7 @@ P:NPC {
       { id = "gt2", text = "I will keep my silence on that. Trust is forged as a blade is forged, slowly, and ours is still in the fire." },
     },
     knows = {
-      { id = "tp_knows", text = "I know blades and demons and the slopes between here and Dae'gun. Ask about those, and you will get a straight answer." },
+      { id = "tp_knows", text = "My knowledge is blades and demons and the slopes between here and Dae'gun. Ask about those, and you will get a straight answer." },
       { id = "tp_knows_cold", when = { disposition = { max = 34 } }, text = "Ask, if you must. I will decide if the question deserves an answer." },
     },
     background = { { id = "tp_bg", text = "I was born in the camps, freed by Thrall, and taught the blade by an old master who never told me his true name. That is all of my story worth telling." } },
@@ -359,7 +359,7 @@ P:NPC {
     the_elements = { { id = "tp_the_elements", text = "A shaman saved my life once, when I should have died. I have honoured the spirits since, though I do not hear them as he did." } },
     _none = { { id = "tp_none", text = "I know nothing of that. Ask someone who spends less time with a sword in hand and less blood on the snow." } },
     grievance = {
-      { id = "gv_1", text = "You have not stood beside me in Dae'gun, and you speak as though you had. That is my grievance." },
+      { id = "gv_1", text = "You speak as though you had stood beside me in Dae'gun, and you never have. That is my grievance." },
       { id = "gv_wr", when = { grudge = { worst = "wronged" } }, text = "You spoke to me without honour, and I have little else left. I will not overlook it." },
       { id = "gv_enemy", when = { grudge = "enemy" }, text = "Your people and mine bled on this mountain together, and now you look at me like an enemy. I find that harder than the demons." },
     },

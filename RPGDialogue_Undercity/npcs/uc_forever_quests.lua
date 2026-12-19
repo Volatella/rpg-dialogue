@@ -308,7 +308,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Diversify, buddy. If one business blows up, and believe me they do, you've got another one standing." } },
     trade = { { id = "tp_tr", text = "Cuts, shaves, a little tonic and the lost and found. Plus whatever else turns a profit this week." } },
     steamwheedle = { { id = "tp_sw", text = "Good people, great margins, and they keep the zeppelins flying, which keeps my customers coming. I'm independent, though, pal, because I like to keep the whole cut." } },
-    _none = { { id = "tp_none", text = "Never heard of it, buddy, and if I haven't heard of it, it's not making anybody any money." } },
+    _none = { { id = "tp_none", text = "Can't say I know it, buddy, and if I haven't heard of it, it's not making anybody any money." } },
   },
 }
 
@@ -327,7 +327,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, friend! My wife would thank you herself if she could, and I thank you on her behalf, truly." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, friend! My wife would thank you herself if she could, and I thank you on her behalf, truly." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you again. I'll move along if you'd like, I don't want any trouble, I'm only asking for my wife." },
     { id = "g_default", text = "Spare a copper, friend? Not for me, I've no use for it, but for my wife, if you'd be so kind." },
     { id = "g_back", when = { metBefore = true }, text = "You came back. Folk don't, mostly, once they've given a copper and gone." },
@@ -487,7 +487,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the Dark Lady's eyes rest easier on you than on most. That speaks well of you, {class}, and I am glad to see it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Stand straight in the Royal Quarter, {class}, because the Dark Lady is watching, and I am watching too." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, you are back. Stand straight in the Royal Quarter, {class}, because the Dark Lady is watching, and I am watching too." },
     { id = "g_default", text = "Stand straight in the Royal Quarter, {class}. The Dark Lady's eyes are on all of us here, and on my kind most of all." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Good; the work above us isn't done, and won't be for some time." },
     { id = "g_active", when = { questActive = TODO_QUEST("Light's Justice") }, text = "Have you taken those limbs from the Scourge in the ruins above? Our kin need replacement parts." },
@@ -814,6 +814,6 @@ P:NPC {
     background = { { id = "tp_bg", text = "Darkspear, born on the islands, Raider by trade. Boom first, mon, always." } },
     advice = { { id = "tp_ad", text = "Take the tower early, and don't let the cove go. Everything else you can win back." } },
     echo_isles = { { id = "tp_ei", text = "Our home, mon, but Zalazane and his hexed trolls sit on them now, and our people wait at Sen'jin Village. One day we go back, and Zalazane don't." } },
-    _none = { { id = "tp_none", text = "Never heard of it, mon. Ask me about the islands, I know the islands." } },
+    _none = { { id = "tp_none", text = "Dat name mean nothin' to me, mon. Ask me about the islands, I know the islands." } },
   },
 }

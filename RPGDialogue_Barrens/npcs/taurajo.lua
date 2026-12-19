@@ -661,7 +661,7 @@ P:NPC {
     },
     learned = {
       lines = {
-        { id = "l_bone", text = "That the quilboar sharpen bone better than most smiths sharpen steel, and the centaur don't sharpen anything at all; they just hit harder. I'm writing it all down for the Warchief, and he may never read it, but I'm writing it anyway." },
+        { id = "l_bone", text = "I've learned that the quilboar sharpen bone better than most smiths sharpen steel, and the centaur don't sharpen anything at all; they just hit harder. I'm writing it all down for the Warchief, and he may never read it, but I'm writing it anyway." },
       },
       choices = { { text = "Somebody should.", next = "BACK", fx = { affinity = 2, trait = { curious = 1 } } } },
     },
@@ -769,7 +769,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "That the lions are bolder here and the thunder lizards are larger, and the quilboar of Razorfen set traps in the brush for anything that walks. Rest well tonight, because the southern Barrens rewards a hunter who's slept." },
+        { id = "xhuntcl_default", text = "The hunters say the lions are bolder here and the thunder lizards are larger, and the quilboar of Razorfen set traps in the brush for anything that walks. Rest well tonight, because the southern Barrens rewards a hunter who's slept." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} can rest by the fire tonight, and so should you, because the lions are bolder down here and the quilboar set traps in the brush." },
       },
       choices = {
@@ -815,7 +815,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Not like this, because the drought has driven them in close to the camp after the kodo and the scraps. The herders want them all killed, but I keep thinking they're only hungry, the same as everyone else in the southern Barrens." } },
       choices = {
         { text = "The herds come first. Thin the packs before they strike.", next = "BACK", reply = "The herders will be glad you said so, and so will their kodo. Be swift with the packs, then, and let the spirits sort out the rest.", fx = { align = { order = 1 } } },
-        { text = "The hyenas belong here too. Find a way to live alongside them.", next = "BACK", reply = "I keep telling the herders the same, and they keep laughing at me. If you find that way, come back and teach it to all of us.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The hyenas belong here too. Find a way to live alongside them.", next = "BACK", reply = "I've said as much to the herders, and they only laugh at me. If you find that way, come back and teach it to all of us.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

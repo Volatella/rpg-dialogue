@@ -26,7 +26,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "Ye've been away {away}, by my count, an' I've done a great many laps o' this Hall missin' a sensible voice. Walk wi' me an' tell me where ye've been." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've grown a fair bit since last we walked together, an' it's in yer step as much as yer shoulders. The Light's been wi' ye on the road, I think." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Word's reached the Hall that ye've given somebody in the city cause fer anger. Walk wi' me a while, an' then go an' set it right." },
-    { id = "g_word_pleased", when = { word = "pleased" }, text = "I hear somebody in the city's been speakin' well o' ye, an' that does an old priest's heart good. Kindness travels faster than ye'd think in these halls." },
+    { id = "g_word_pleased", when = { word = "pleased" }, text = "A little bird tells me somebody in the city's been speakin' well o' ye, an' that does an old priest's heart good. Kindness travels faster than ye'd think in these halls." },
   },
 
   notice = {
@@ -89,7 +89,7 @@ P:NPC {
     },
     opn_light_r_devotion = {
       lines = {
-        { id = "opn_light_r_devotion", text = "Aye, an' keep feelin' it on the days ye've broken one, for those are the days it matters. Brandur Ironhammer, our paladin trainer, would like ye; he says the same thing louder." },
+        { id = "opn_light_r_devotion", text = "Good, an' keep feelin' it on the days ye've broken one, for those are the days it matters. Brandur Ironhammer, our paladin trainer, would like ye; he says the same thing louder." },
       },
       choices = {
         { text = "Let me take this another way, Father.", next = "BACK" },
@@ -144,7 +144,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "That the arcane is no enemy o' the Light, only a different road, an' a dangerous one if ye walk it carelessly. They came tae us wi' nothin' after Gnomeregan, an' they've given us more than they took." } },
+      lines = { { id = "xmage_default", text = "They've shown us that the arcane is no enemy o' the Light, only a different road, an' a dangerous one if ye walk it carelessly. They came tae us wi' nothin' after Gnomeregan, an' they've given us more than they took." } },
       choices = {
         { text = "The Light and the arcane can work together. I believe that.", next = "BACK", reply = "So do I! The gnomes have taught me more about it than any book, though they did set my sleeve alight doin' it.", fx = { align = { light = 1 } } },
         { text = "The arcane needs no blessing from the Light, High Priest.", next = "BACK", reply = "Maybe it doesnae, an' I'll no' insist, but it'll give it anyway, for the Light's never been one for askin' permission.", fx = { align = { light = -1 } } },
@@ -282,7 +282,7 @@ P:NPC {
     },
     pacing_tell = {
       lines = {
-        { id = "pt_default", text = "That the Light keeps nae ledger, an' I'm a dwarf, so I'd know a ledger if I saw one. Then I sit wi' them a while, which does more good than anythin' I say." },
+        { id = "pt_default", text = "I tell them the Light keeps nae ledger, an' I'm a dwarf, so I'd know a ledger if I saw one. Then I sit wi' them a while, which does more good than anythin' I say." },
       },
       choices = {
         { text = "Sitting with someone is a prayer too.", next = "BACK", reply = "Aye, the best kind. The Light's no' in the words, {g:lad|lass}, it's in the stayin', an' anyone can stay.", fx = { affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },
@@ -607,7 +607,7 @@ P:NPC {
       { id = "fv_2", text = "If ye travel north, bring back word o' any priest who's held true tae the Light in the plaguelands. I keep a list, an' it's shorter than I'd like." },
     },
     friendship = {
-      { id = "fr_1", text = "Aye, an' a dear one, {name}. A priest has a great many folk he prays for, an' very few he prays wi', an' ye're one o' those." },
+      { id = "fr_1", text = "A dear one, {name}. A priest has a great many folk he prays for, an' very few he prays wi', an' ye're one o' those." },
       { id = "fr_2", text = "Gladly, for ye've a kind heart an' a strong arm, an' I've nae better wish for any friend. My door's always open tae ye, day or night." },
       { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A friend an' kin in the Light, which is the dearest bond I know. When I'm gone, I'd like tae think ye'll say a prayer for this old dwarf now an' then." },
     },
@@ -671,8 +671,8 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's yerself again. Ye walk in the Light wi' a steady step these days, an' I'm proud tae see it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I know ye, an' I know what ye've done. Say what ye need an' be on yer way, for I've no patience left for ye." },
-    { id = "g_prejlock1", when = { prejudiced = true }, text = "I know fel when it walks intae my hall, an' it just did. Say what ye need an' keep yer hands where I can see them." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yer name an' yer deeds are known tae me. Say what ye need an' be on yer way, for I've no patience left for ye." },
+    { id = "g_prejlock1", when = { prejudiced = true }, text = "Fel has a stink tae it when it walks intae my hall, an' it just did. Say what ye need an' keep yer hands where I can see them." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "The Light'll hear anyone, but I'm no' the Light, an' I've no' got its patience. What d'ye want?" },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "Ye've come back often enough wi'out trouble that I've stopped reachin' for my mace. I'm still prayin' for ye, mind, an' still watchin'." },
     { id = "g_warn", text = "Don't turn yer back on the Light; it may be the one thing that saves ye some day." },
@@ -696,7 +696,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I'd like tae think so, though I've heard it argued both ways in this very Hall. The Light's no' a jealous thing, whatever some priests say, an' a dwarf who listens tae the stone might hear the Light in it as well. But if ye ever have tae choose, I'll pray ye choose the one that'll save ye." } },
       choices = {
-        { text = "The Light judges by deeds, so a priest should judge fairly too.", next = "BACK", reply = "Aye, an' I try, though some days it's harder than others, an' ye'd no' believe how hard.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "The Light judges by deeds, so a priest should judge fairly too.", next = "BACK", reply = "I try, though some days it's harder than others, an' ye'd no' believe how hard.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A priest should judge harshly. Mercy breeds more sin.", next = "BACK", reply = "Mercy breeds forgiveness, an' forgiveness is what the Light's for, whatever ye may think.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The Light and the earth can share one dwarf, Theodrus.", next = "BACK", reply = "Aye, they can. There's room in a dwarf's heart for more than one kind o' listenin', whatever the younger priests say.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The earth was here first. The Light's a guest in it.", next = "BACK", reply = "Maybe it was. But a guest that's stayed this long has earned its chair by the fire, I'd say.", fx = { align = { light = -1 } } },
@@ -936,7 +936,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Now an' then, wi' claw marks they've tried tae stitch themselves, an' badly, for a hunter will mend his beast before he mends himself. Yer {pet} looks well cared for, which tells me ye're the sort tae forget yer own wounds." },
       },
       choices = {
-        { text = "My beast first, always. That's the hunter's way.", next = "BACK", reply = "I know it. But come tae me before ye try stitchin' yerself again, for yer beast deserves a hunter wi' steady hands.", fx = { align = { light = 1 } } },
+        { text = "My beast first, always. That's the hunter's way.", next = "BACK", reply = "Aye, the hunter's way. But come tae me before ye try stitchin' yerself again, for yer beast deserves a hunter wi' steady hands.", fx = { align = { light = 1 } } },
         { text = "I mend myself first. A dead hunter feeds no beast.", next = "BACK", reply = "That's sense, an' rarer than ye'd think among hunters, so come by whenever ye need mendin', an' bring the beast too.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1582,13 +1582,13 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Aye, an' no' the sort that comes from a forge. One o' them raised his hands an' the ground went red under my boots. They say Thaurissan's folk still talk tae the fire they called down, an' I'll no' forget the sound o' it. If ye can talk tae the same fire, I'd like tae know whose side it's on." } },
       choices = {
         { text = "Fire serves whoever has the discipline to master it.", next = "BACK", reply = "Discipline, aye, but I've never seen a Dark Iron wi' much o' that, an' they still had the fire answerin' them like a hound.", fx = { align = { order = 1 } } },
-        { text = "Fire belongs to no one. That's why it's dangerous.", next = "BACK", reply = "Aye, an' that's what frightened me. The Dark Irons think it does, an' that's how ye get a Searing Gorge.", fx = { align = { order = -1 } } },
+        { text = "Fire belongs to no one. That's why it's dangerous.", next = "BACK", reply = "That's what frightened me. The Dark Irons think it does, an' that's how ye get a Searing Gorge.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Aye, an' they left my friend Narm in far worse trouble, so I'll no' complain about mine. If ye know a herb for worry, though, I'd take a whole sack o' it." } },
+      lines = { { id = "xdruid_default", text = "They did, an' they left my friend Narm in far worse trouble, so I'll no' complain about mine. If ye know a herb for worry, though, I'd take a whole sack o' it." } },
       choices = {
         { text = "Then let's find Narm. Worry wants doing, not herbs.", next = "BACK", reply = "Ha, ye're right, an' I'd be on my way already if these stitches would let me, so go for me, an' bring Narm back laughin'.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Heal first. Rushing back will only get you killed.", next = "BACK", reply = "Aye, ye're right, an' I know it, but every hour I lie here is an hour Narm's holdin' them off alone.", fx = { align = { honor = -1 } } },
@@ -1636,7 +1636,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "That they fight dirty an' they fight hard, an' they'll no' give ya the courtesy o' a fair fight. I went at them the honest way, all hammer an' oath, an' look where it got me, flat on my back wi' a priest sewin' my side." } },
+      lines = { { id = "xapala_default", text = "The danger's foes who fight dirty an' fight hard, an' who'll no' give ya the courtesy o' a fair fight. I went at them the honest way, all hammer an' oath, an' look where it got me, flat on my back wi' a priest sewin' my side." } },
       choices = {
         { text = "I'll still fight them fairly, because that's what makes us different.", next = "BACK", reply = "Aye, it does. Bring a few friends, though, for honest an' alone is what got me these stitches.", fx = { align = { honor = 1 } } },
         { text = "Then I'll fight them their way. Honour can wait.", next = "BACK", reply = "Ha, I'll no' tell Tiza ye said that, but I'll admit I lay here last night wishin' I'd thought o' it before they did.", fx = { align = { honor = -1 } } },
@@ -1810,7 +1810,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, come in, mind the frost, and I'll say it plainly: you're one of my favourite people to teach." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the frost on the floor, and mind your step, since I'm not in a teaching mood today." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "The floor's slick with frost, and mind your step, since I'm not in a teaching mood today." },
     { id = "g_advice", text = "Well met! Here's free advice, and I've run the numbers on it: make friends with a mage, because our sleeves are absolutely full of tricks, and roughly a third of them work as intended." },
     { id = "g_mage", when = { class = "MAGE" }, text = "Ah, one of us! Come in, come in, mind the frost on the floor; that was a demonstration." },
   },
@@ -1828,7 +1828,7 @@ P:NPC {
   nodes = {
     bk_tele = {
       big = true,
-      lines = { { id = "bkt_default", text = "Of course it did, because that's where the rune was anchored, between the mages and the priests, so everyone who comes home arrives in time for evening prayers. The landing point drifts about a hand's width a year, which I think means the mountain is breathing and the Kirin Tor think means I'm wrong." } },
+      lines = { { id = "bkt_default", text = "It always does, because that's where the rune was anchored, between the mages and the priests, so everyone who comes home arrives in time for evening prayers. The landing point drifts about a hand's width a year, which I think means the mountain is breathing and the Kirin Tor think means I'm wrong." } },
       choices = {
         { text = "A mage should teleport only those who've paid the fare.", next = "BACK", reply = "Exactly, because the Mystic Ward has costs, and the rune doesn't anchor itself for free.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Teleport your friends for nothing. The Ward will never know.", next = "BACK", reply = "The Ward always knows, actually, because the rune keeps a record, and Tabetha reads it.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -2073,7 +2073,7 @@ P:NPC {
           reply = "I know, I know, and I do try to, honestly. But you can't stop a gnome wondering, any more than you can stop a moonwell glowing, and at least my wondering doesn't glow.",
           fx = { align = { light = 1 }, opinion = { night_elves = "respect" } } },
         { text = "If it's power, it can be measured. Keep asking.", next = "BACK",
-          reply = "I keep telling them! I've sent four letters to the Temple of the Moon, each one politer than the last, and the fourth one had a drawing of a very small, very respectful thermometer.",
+          reply = "Tell that to the priestesses! I've sent four letters to the Temple of the Moon, each one politer than the last, and the fourth one had a drawing of a very small, very respectful thermometer.",
           fx = { align = { light = -1 }, opinion = { night_elves = "secretive" } } },
       },
     },
@@ -2104,7 +2104,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I hear everything twice in this Hall, once from the mages and once from the priests, and they never agree. Here's my half." } },
+    knows = { { id = "tp_knows", text = "Everything gets said twice in this Hall, once from the mages and once from the priests, and they never agree. Here's my half." } },
     background = { { id = "tp_bg", text = "I train mages here, and before the troggs gave us all an early recess, I taught arcane theory in Gnomeregan. I've got a brother called Dink who trains mages too, so yes, we've heard all the jokes." } },
     advice = { { id = "tp_ad", text = "Befriend a mage! And if you are one, befriend a priest, because a mage alone is mostly a fire looking for somewhere to happen." } },
     dalaran = { { id = "tp_dalaran", text = "Dalaran's the greatest city of mages in the world, and they're rebuilding it, and I'd love to go back. Then again, they'd want to know where I picked up some of my tricks, and I've no intention of telling them." } },
@@ -2146,7 +2146,7 @@ P:NPC {
   nodes = {
     mi_flicker = {
       big = true,
-      lines = { { id = "mif_default", text = "Of course it flickered, because you were thinking about the dwarf and not about the far end, and a portal goes wherever your attention goes. Fix the destination in your mind before anyone steps through, and let them worry about their own beards." } },
+      lines = { { id = "mif_default", text = "It flickered because you were thinking about the dwarf and not about the far end, and a portal goes wherever your attention goes. Fix the destination in your mind before anyone steps through, and let them worry about their own beards." } },
       choices = {
         { text = "A portal should open only where the mage truly intends.", next = "BACK", reply = "Precisely, which is why concentration matters, and why I despair of most students.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Open a portal wherever you like. Precision is for clerks.", next = "BACK", reply = "Precision is for anyone who wishes to arrive with all their limbs, which I gather excludes you.", fx = { align = { honor = -1 } } }, -- dp_stance

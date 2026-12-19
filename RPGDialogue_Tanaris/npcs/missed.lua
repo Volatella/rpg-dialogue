@@ -15,10 +15,10 @@ P:NPC {
     third = "{name} met the ghost Gaeriyan on the cliffs above Gadgetzan, who knows the secret under a gravestone in the town's graveyard.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have crossed over to find me again, {class}, and an old spirit is grateful. Sit a while in the quiet with me." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Once more you cross over to find me, {class}, and an old spirit is grateful. Sit a while in the quiet with me." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Across the veil once more, are you? I am weary, and the desert is quiet, so speak plainly and let me rest." },
     { id = "g_default", text = "Please, leave an old spirit to his peace. I have watched this desert a long while, and I have little left to say to it." },
-    { id = "g_meet", when = { questActive = TODO_QUEST("Meet at the Grave") }, text = "You have drunk something bitter and crossed over to find me. Very few trouble to do so, {class}, and so I shall hear what you have come to ask." },
+    { id = "g_meet", when = { questActive = TODO_QUEST("Meet at the Grave") }, text = "Something bitter has passed your lips, and you crossed over to find me. Very few trouble to do so, {class}, and so I shall hear what you have come to ask." },
     { id = "g_grave", when = { questActive = TODO_QUEST("A Grave Situation") }, text = "You have not yet been to the graveyard, I think. The stone will keep, but the elixir in your veins will not." },
     { id = "g_done", when = { questDone = TODO_QUEST("A Grave Situation") }, text = "I have given you all the knowledge I had, {name}. May luck go with you, and with the one whose sword it is." },
   },

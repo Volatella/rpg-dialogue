@@ -106,7 +106,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Blindweed, firebloom, and a twisted thistle that grows only near the Tainted Scar, and each is stronger and stranger than it should be. The mages want to know if it's the fel magic doing it, and I want to know if it's useful, so we're both very busy." } },
       choices = {
         { text = "Twisted plants should be destroyed, Nina, not brewed into potions.", next = "BACK", reply = "Destroyed? They're the only things that grow here, and they make the best fire ward in Azeroth. I'll take the risk.", fx = { align = { light = 1 } } },
-        { text = "If they're useful, use them. Something good should come of this place.", next = "BACK", reply = "I keep telling myself so. Last month a fire ward made from Blasted Lands firebloom kept a whole patrol alive in the Scar, and I'll keep brewing for that.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "If they're useful, use them. Something good should come of this place.", next = "BACK", reply = "Some nights I have to tell myself so. Last month a fire ward made from Blasted Lands firebloom kept a whole patrol alive in the Scar, and I'll keep brewing for that.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

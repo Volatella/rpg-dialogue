@@ -127,7 +127,7 @@ P:NPC {
         { id = "kt_default", text = "Harsh, perhaps, but a craft done well takes a lifetime even for us, and we have long lifetimes. Better two crafts mastered than six half-learned, I think." },
       },
       choices = {
-        { text = "Mastery takes focus. You're right.", next = "BACK", reply = "I am glad you see it, for most of the young ones do not. Choose well, and give your two crafts your whole heart.", fx = { align = { order = 1 } } },
+        { text = "Mastery takes focus. You're right.", next = "BACK", reply = "Well said, for most of the young ones do not. Choose well, and give your two crafts your whole heart.", fx = { align = { order = 1 } } },
         { text = "I'd rather learn a little of everything.", next = "BACK", reply = "A little of everything, and mastery of nothing; many humans make that choice. I would rather you mastered something.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -210,7 +210,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, welcome back! I've found a new patch of peacebloom, and I saved it to show you!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome. If you've come to learn, I'll teach you. If not, please keep off the beds." },
     { id = "g_default", text = "Welcome! Have you come to learn the plants, or just to smell the silverleaf?" },
-    { id = "g_back", when = { metBefore = true }, text = "Mind the flowerbeds! Did you pick gently? I'll know if you didn't." },
+    { id = "g_back", when = { metBefore = true }, text = "Off the flowerbeds! Did you pick gently? I'll know if you didn't." },
   },
 
   notice = {
@@ -463,7 +463,7 @@ P:NPC {
     },
     why_druids = {
       lines = {
-        { id = "wd_default", text = "That the earth remembers every cut, and that the dwarves have been cutting so long their mountains have stopped forgiving them. I don't know if that's true, but I keep my cuts small, just in case." },
+        { id = "wd_default", text = "They say the earth remembers every cut, and that the dwarves have been cutting so long their mountains have stopped forgiving them. I don't know if that's true, but I keep my cuts small, just in case." },
       },
       choices = { { text = "A sensible habit. Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
     },

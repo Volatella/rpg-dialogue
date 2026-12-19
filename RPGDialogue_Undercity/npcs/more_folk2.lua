@@ -1202,8 +1202,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return. Stand at the front, if you like; you're one of the few who doesn't feed the demons, and the students might learn from you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Stand at the back and keep your corrections to yourself; I have little patience for interruptions today." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again. Stand at the front, if you like; you're one of the few who doesn't feed the demons, and the students might learn from you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So you've come back. Stand at the back and keep your corrections to yourself; I have little patience for interruptions today." },
     { id = "g_1", text = "If you have come for the lecture, stand at the back and do not feed anything that appears in the circle." },
     { id = "g_2", when = { class = "WARLOCK" }, text = "A practitioner. You may stay for the lecture, and you may keep your corrections to yourself until the students have gone." },
     { id = "g_3", when = { metBefore = true }, text = "You return. The class begins again shortly, as it always does, and I am told repetition is the mother of learning." },
@@ -1260,7 +1260,7 @@ P:NPC {
     },
     w3_stage = {
       lines = {
-        { id = "w3_stage_1", text = "Of course I do; the audience is the demon. A creature of the Nether respects presence long before it respects power, and a summoner who mumbles will find herself giving orders to something that has stopped listening." },
+        { id = "w3_stage_1", text = "Certainly; the audience is the demon. A creature of the Nether respects presence long before it respects power, and a summoner who mumbles will find herself giving orders to something that has stopped listening." },
       },
       choices = {
         { text = "And the imp heckles you?", next = "w3_heckle" },
@@ -1360,7 +1360,7 @@ P:NPC {
       },
     },
     orc = {
-      lines = { { id = "orc_1", text = "I know it, and I do not mock it. Your people were handed this art by a master who meant to spend them. I teach it here with no master in the room, and I ask my students to remember your people's lesson before they learn any of mine." } },
+      lines = { { id = "orc_1", text = "True, and I do not mock it. Your people were handed this art by a master who meant to spend them. I teach it here with no master in the room, and I ask my students to remember your people's lesson before they learn any of mine." } },
       choices = {
         { text = "Then you teach it better than Gul'dan did.", next = "BACK", reply = "A low fence to clear, but I thank you for it." },
         { text = "I have another question for you.", next = "BACK" },
@@ -1639,7 +1639,7 @@ P:NPC {
     },
     w3_lesson = {
       lines = {
-        { id = "w3_lesson_1", text = "That the Keep keeps things, dear, picks and people alike, and that nobody goes in there with anything they can't afford to lose. They nod, and they go in anyway, and I hand them the cheap set." },
+        { id = "w3_lesson_1", text = "I tell them the Keep keeps things, dear, picks and people alike, and that nobody goes in there with anything they can't afford to lose. They nod, and they go in anyway, and I hand them the cheap set." },
       },
       choices = {
         { text = "Sensible. Something else.", next = "BACK" },
@@ -1753,7 +1753,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a face I am glad to see! Come and sit by me, friend; the floor and I are on good terms today, and so are we." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Forgive me if I do not rise, {class}. I am tired today, and too tired for much talk." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still walking, I see. Forgive me if I do not rise, {class}. I am tired today, and too tired for much talk." },
     { id = "g_1", text = "Forgive me if I do not rise, friend, for the floor and I have reached an understanding today." },
     { id = "g_2", when = { race = "Tauren" }, text = "A face from home! Come and sit by me a moment, and let me smell the grass on you, if any of it has lasted this far." },
     { id = "g_3", when = { questActive = TODO_QUEST("Seeping Corruption") }, text = "The chemists say you are gathering something on my account. Walk carefully, then, and may the Earth Mother see you back." },
@@ -1836,7 +1836,7 @@ P:NPC {
       },
       again = {
         { id = "hello_a1", text = "Ask what you will. Talking is easier than standing." },
-        { id = "hello_a2", text = "I am glad of the company, truly." },
+        { id = "hello_a2", text = "The company is welcome, truly." },
         { id = "hello_a3", text = "Yes, friend?" },
       },
       choices = {
@@ -2161,7 +2161,7 @@ P:NPC {
     },
     d2_light = {
       lines = {
-        { id = "d2_light_1", text = "I know they do, and I know they won't get it. But if a druid wants to come and say a word over them, I'll not stop you, because nothing else has worked and I'm too stubborn to throw them out." },
+        { id = "d2_light_1", text = "Oh, they do, and I know they won't get it. But if a druid wants to come and say a word over them, I'll not stop you, because nothing else has worked and I'm too stubborn to throw them out." },
       },
       choices = {
         { text = "I'll see what I can do.", next = "BACK" },
@@ -2234,7 +2234,7 @@ P:NPC {
     buyers2 = {
       lines = { { id = "buyers2_1", text = "Gloomweed, mostly, and doom weed from Tirisfal, and I'm not paid to wonder what it's for. I know what those do in a garden, though. Nothing grows for a yard around either one. I shouldn't think they're any kinder in a bottle." } },
       choices = {
-        { text = "You know more than you let on.", next = "BACK", reply = "I know plants. The rest I leave upstairs, where it's wanted." },
+        { text = "You know more than you let on.", next = "BACK", reply = "Plants are what I know. The rest I leave upstairs, where it's wanted." },
         { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
@@ -2687,7 +2687,7 @@ P:NPC {
       },
     },
     tailors = {
-      lines = { { id = "tailors_1", text = "I know what they buy, and that's as good. Victor Ward takes ten spools of cheap white a week, since his beginners waste nine. Rhiannon buys grey wool by the stone. And Josephine Lister buys black silk thread and pays without a word, as if I'd handed her a relic." } },
+      lines = { { id = "tailors_1", text = "What they buy I know, and that's as good. Victor Ward takes ten spools of cheap white a week, since his beginners waste nine. Rhiannon buys grey wool by the stone. And Josephine Lister buys black silk thread and pays without a word, as if I'd handed her a relic." } },
       choices = {
         { text = "And which of them is the best?", next = "tailors2" },
         { text = "Lister sounds a difficult customer.", next = "BACK", reply = "Difficult, and worth every minute of it, love. I'd not swap her for an easy one." },
@@ -3168,7 +3168,7 @@ P:NPC {
       },
       again = {
         { id = "hello_a1", text = "Was there more, friend?" },
-        { id = "hello_a2", text = "Mind the board. I can talk and throw." },
+        { id = "hello_a2", text = "Stand clear of the board. I can talk and throw." },
         { id = "hello_a3", text = "Ask away. Watch this one first, though." },
       },
       choices = {

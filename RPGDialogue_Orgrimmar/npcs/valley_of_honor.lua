@@ -18,7 +18,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back from the gulch with honor, and I respect that. The night elves know your face now, {class}, and they fear it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back from the gulch with honor, and I respect that. The night elves know your face now, {class}, and they fear it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Either go to the gulch and earn something, or stop wasting my time with talk." },
     { id = "g_hi", text = "The gulch is always open, and the night elves are always waiting in it. Will you go and earn your honor, or aren't you going?" },
     { id = "g_back", when = { metBefore = true }, text = "Back from the fighting? Either you liked the gulch or you've come to complain about it, and I only listen to one of those." },
@@ -144,7 +144,7 @@ P:NPC {
       },
     },
     veteran = {
-      lines = { { id = "ve_default", text = "I know you have, because I've seen your name on the lists more times than most. Tell me, then, what's the gulch like now from the inside, and are we winning?" } },
+      lines = { { id = "ve_default", text = "That you have; I've seen your name on the lists more times than most. Tell me, then, what's the gulch like now from the inside, and are we winning?" } },
       choices = {
         { text = "We're winning, as long as the carriers keep running.", next = "BACK", fx = { affinity = 2 } },
         { text = "We're losing. Too many glory-hunters, not enough defenders.", next = "BACK", fx = { affinity = 1, trait = { blunt = 1 } } },
@@ -176,8 +176,8 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The wolves know your scent now, and they're glad of it, and so am I. Come into the yard, {class}, and give them a scratch." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Near my wolves again? Keep your hands to yourself and away from them; they remember who treats them poorly, and so do I." },
-    { id = "g_hi", text = "Mind the wolves, {class}. They know you're new, and they like to see if you'll flinch, the way any orc would." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back, and the wolves remember you. That's either a good thing or a bad one, depending on how you smelled last time." },
+    { id = "g_hi", text = "Easy around the wolves, {class}. They know you're new, and they like to see if you'll flinch, the way any orc would." },
+    { id = "g_back", when = { metBefore = true }, text = "The wolves remember you. That's either a good thing or a bad one, depending on how you smelled last time." },
     { id = "g_mounted", when = { mounted = true }, text = "Off the beast before you come into my yard, if you please. The wolves don't like strangers riding in on their own territory." },
   },
 
@@ -887,7 +887,7 @@ P:NPC {
     },
   },
   topics = {
-    _none = { { id = "tp_none", text = "I know nothing about that, mon, and my spears don't neither. Ask me about spears and staves." } },
+    _none = { { id = "tp_none", text = "Dat be outside my ken, mon, and my spears don't neither. Ask me about spears and staves." } },
   },
 }
 
@@ -908,7 +908,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bring your beast here. Let me see it, an' let me see you too, because I wonder." },
     { id = "g_hi", text = "Bring your beast here, let me see it. Oh, an' you as well, I suppose." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "Ah, {pet}! You be looking well, and you've been fed properly, I see." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back, and so did your beast, which be the more important part. Let me have a look." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it home, and so did your beast, which be the more important part. Let me have a look." },
     { id = "g_croc", when = { pet = { family = "Crocolisk" } }, text = "A crocolisk, and it already be looking at my ankles. Keep it fed, mon, because I still got the marks from the last one." },
     { id = "g_nopet", when = { class = "HUNTER", ["not"] = { pet = { type = "Beast" } } }, text = "A hunter with no beast at your heel? Either you left it with the stable master or you lost it, and I hope for your sake it be the first." },
   },
@@ -1092,7 +1092,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome to Boomstick Imports, friend! For you, the best boomsticks!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome to Boomstick Imports. Everything's for sale. Full price." },
     { id = "g_hi", text = "Welcome to Boomstick Imports, friend, where everything goes bang and almost nothing goes bang in the wrong direction." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back, and the Earth Mother smiles on that. I have new stock in from the coast, and some of it is barely singed." },
+    { id = "g_back", when = { metBefore = true }, text = "The Earth Mother smiles on your return. I have new stock in from the coast, and some of it is barely singed." },
   },
   notice = {
     { id = "n_rich", cat = "purse", when = { money = { min = 500000 } },

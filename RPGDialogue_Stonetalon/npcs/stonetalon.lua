@@ -1454,8 +1454,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "That the wyverns are hunting closer to the road, and the harpies have grown bold enough to swoop at caravans. A hunter who could thin them out would have every traveller in Sun Rock buying them a drink." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the wyverns are hunting closer to the road, and the harpies have grown bold enough to swoop at caravans. Your {pet} is welcome by my fire, {class}, and if it snores, it'll not be the loudest in here." },
+        { id = "xhuntcl_default", text = "The wyverns are hunting closer to the road, and the harpies have grown bold enough to swoop at caravans. A hunter who could thin them out would have every traveller in Sun Rock buying them a drink." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Wyverns, for one, are hunting closer to the road, and the harpies have grown bold enough to swoop at caravans. Your {pet} is welcome by my fire, {class}, and if it snores, it'll not be the loudest in here." },
       },
       choices = {
         { text = "I'll thin them out for the travellers' sake.", next = "BACK", reply = "The first drink is on the travellers, and I'll tell them who to thank. They'll be glad to stop running from shadows.", fx = { align = { honor = 1 } } },
@@ -1605,7 +1605,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Peace, little one, and Elune's light upon you. The grove welcomes you gladly, as it welcomes few who walk this road." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned, little one. The grove is wary of you today, and so am I, so tread softly while you speak." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come again, little one. The grove is wary of you today, and so am I, so tread softly while you speak." },
     { id = "g_grove", text = "Peace, little one, and Elune's light upon you. This grove is old, and wise, and wary; tread softly and you'll find it kind." },
     { id = "g_away", when = { away = 14 }, text = "Little one, you have returned after {away}, and the grove has grown a little older while you were gone. Tread softly, and welcome back." },
     { id = "g_word_angered", when = { word = "angered" }, text = "I heard someone on the peak was left angry after speaking with you, little one. Anger spreads like fire in dry timber, so I'd ask you to be careful." },
@@ -2105,7 +2105,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I keep the inn on the peak. There isn't much more to it than that, and I like it that way." } },
+    background = { { id = "tp_bg", text = "The inn on the peak is mine. There isn't much more to it than that, and I like it that way." } },
     advice = { { id = "tp_ad", text = "You look worn through. Rest under a roof tonight, and let Elune see to your dreams." } },
     elune = { { id = "tp_elune", text = "Elune watches over the travellers who sleep beneath her stars. I ask her to guide your dreams each night, and I hope she listens." } },
     tyrande = { { id = "tp_tyrande", text = "Tyrande Whisperwind is our high priestess and our leader, and she watches over us all. I have seen her only once, in Darnassus, and I have never forgotten it." } },

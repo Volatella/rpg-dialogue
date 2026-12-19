@@ -102,7 +102,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The old bridge stood longer than my grandfather lived and the fish never complained, so I'd say the lake has made its peace with stone. It's the catapult shot sinking in the shallows that worries me, because the murlocs have started building on it." } },
       choices = {
-        { text = "Stone that's well laid belongs there. Build it properly.", next = "BACK", reply = "I keep telling the lads so. A well-laid stone sits in the lake like it grew there.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Stone that's well laid belongs there. Build it properly.", next = "BACK", reply = "Tell the lads that, would you? A well-laid stone sits in the lake like it grew there.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Give the lake its shallows back. Build less, and build lighter.", next = "BACK", reply = "Lighter? You'd have this bridge float off in the first spring flood. No, it's stone or nothing.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -204,7 +204,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, you made it back! Sit on the stone pile and tell me everything you fought, because Dmitri never lets me go anywhere." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hello again. I used to tell the others I wanted to be like you, but I've stopped saying it." },
     { id = "g_default", text = "Hello! Are you here to fight the gnolls? You look like you're here to fight the gnolls." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back, so tell me you fought something out there, because I've been dying to know!" },
+    { id = "g_back", when = { metBefore = true }, text = "Back already? Tell me you fought something out there, because I've been dying to know!" },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = { "WARRIOR", "PALADIN" } },

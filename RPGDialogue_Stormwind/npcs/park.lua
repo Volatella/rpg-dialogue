@@ -576,7 +576,7 @@ P:NPC {
     nordrassil = { { id = "tp_nordrassil", text = "Nordrassil was the World Tree, and the herbs that grew at its roots had no equal anywhere. I'd go to Hyjal to see what's left, if the guardians there would let me." } },
     teldrassil = { { id = "tp_teldrassil", text = "Teldrassil is our home now, and its herbs are fine, though not as fine as Nordrassil's. I don't say that in front of the druids, because they're sensitive about it." } },
     knows = {
-      { id = "tp_knows", text = "I know plants, and the people who walk through the Park on their way to somewhere else. Ask, but make it worth my time." },
+      { id = "tp_knows", text = "Plants I know, and the people who walk through the Park on their way to somewhere else. Ask, but make it worth my time." },
     },
     background = { { id = "tp_bg", text = "I tended the groves of Ashenvale for longer than this city has stood, and now I study the herbs here, which I know better than anyone in this city. What more would you need to know?" } },
     advice = { { id = "tp_ad", text = "Take the leaf and leave the root. Then there's something to pick next year." } },

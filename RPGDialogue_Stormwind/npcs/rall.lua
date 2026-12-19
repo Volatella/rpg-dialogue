@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I feel what you carry the way you'd feel a draught from an open grave. The doors are open to you, but I'll be standing between you and the altar." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Charity is owed to all, and I'll give you mine, but trust is something else. You'll have to earn that, and I doubt you will." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've been here often enough, and done no harm I could find. Charity I've always given you; a little trust may be due as well, a very little." },
-    { id = "g_op_crusade", when = { opinion = { topic = "scarlet_crusade", stance = "hardline" } }, text = "I hear you've a taste for the Crusade's way of doing things. Sit with me a while before you ride north, and let me tell you what Hearthglen was before the red." },
+    { id = "g_op_crusade", when = { opinion = { topic = "scarlet_crusade", stance = "hardline" } }, text = "They tell me you've a taste for the Crusade's way of doing things. Sit with me a while before you ride north, and let me tell you what Hearthglen was before the red." },
     { id = "g_test", text = "Ready? No one ever is, so come anyway." },
     { id = "g_wilhelm", tags = { "news" }, when = { questRecent = { TODO_QUEST("Tome of Divinity"), days = 2 } }, text = "Wilhelm sent you, and he thinks well of you. Let us see if he's right." },
     { id = "g_tome", when = { questActive = TODO_QUEST("The Tome of Divinity") }, text = "Still at your task? Good, because haste is not a virtue in this work." },

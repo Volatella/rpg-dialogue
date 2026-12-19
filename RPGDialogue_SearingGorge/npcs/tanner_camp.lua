@@ -51,7 +51,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Scraping can wait. It always does." },
         { id = "h_again2", text = "Company's rare enough out here that I'm not about to waste it." },
-        { id = "h_again3", text = "Mind the vent behind you; it breathes every few minutes." },
+        { id = "h_again3", text = "Don't stand over the vent behind you; it breathes every few minutes." },
       },
       choices = {
         { text = "What is elemental leatherworking?", next = "craft" },
@@ -166,7 +166,7 @@ P:NPC {
     },
     gorge_learn = {
       lines = {
-        { id = "gl_default", text = "That the vents breathe on a rhythm, and a hide laid near one cures evenly if you turn it on the breath. That earth elementals shed dust that sets a dye harder than any mordant. And that I can stand at a lava vent without shaking now, which I couldn't do in spring." },
+        { id = "gl_default", text = "I've learned that the vents breathe on a rhythm, and a hide laid near one cures evenly if you turn it on the breath. That earth elementals shed dust that sets a dye harder than any mordant. And that I can stand at a lava vent without shaking now, which I couldn't do in spring." },
       },
       choices = {
         { text = "You learned all that out here, alone?", next = "BACK", fx = { affinity = 1, trait = { curious = 1 } } },
@@ -212,7 +212,7 @@ P:NPC {
     grievance = {
       { id = "dp_gv", text = "You've been careless here, and the Gorge doesn't forgive carelessness." },
     },
-    knows = { { id = "tp_knows", text = "I know leather, and I know this corner of the Gorge better than I'd like. Ask away." } },
+    knows = { { id = "tp_knows", text = "Leather's my craft, and this corner of the Gorge I know better than I'd like. Ask away." } },
     background = { { id = "tp_bg", text = "A tanner's daughter from Stormwind who wanted to know why the hides crack. The question brought me here." } },
     advice = { { id = "tp_ad", text = "Lay a hide near a vent some evening and watch it, and you'll learn more than I could teach you in a week." } },
     _none = { { id = "tp_none", text = "I'm afraid I wouldn't know. Out here, news comes on the wind, and the wind doesn't say much." } },

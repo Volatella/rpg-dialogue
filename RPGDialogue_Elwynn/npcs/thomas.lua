@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you, friend. The bridge is quieter with you around, and I'm glad of it." },
+    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Glad to have you back, friend. The bridge is quieter with you around, and I'm glad of it." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Cross the bridge, then, and keep walking." },
     { id = "hum_g1", when = { race = "Human" }, priority = 5,
       text = "A Stormwind citizen. Keep to the road, and if you see anything east of this bridge, report it to me before you tell the inn." },
@@ -60,7 +60,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I sent two of them north along the river, and they never came back, so I'll take any help, even from spirits." } },
       choices = {
         { text = "I'll find them, Thomas. That's a promise.", next = "BACK", reply = "I'll hold you to that, and I'll be waiting at this bridge for whatever news you bring. Go carefully, because whatever took two soldiers won't think twice about you.", fx = { align = { order = 1 } } },
-        { text = "They're probably dead. Don't hope too much.", next = "BACK", reply = "I know the odds as well as you do, but a man who stops hoping for his own soldiers has no business giving them orders. I'll keep hoping until somebody proves me wrong.", fx = { align = { order = -1 } } },
+        { text = "They're probably dead. Don't hope too much.", next = "BACK", reply = "Believe me, I know the odds, but a man who stops hoping for his own soldiers has no business giving them orders. I'll keep hoping until somebody proves me wrong.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -201,7 +201,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You've a tracker's eye, hunter. If you can read tracks, I've some by the lake I'd like explained, and none of them are friendly." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf at my bridge. If you've come from the east, you'll know the forest grows less friendly with every mile." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "You've a look about you I don't care for, friend. I'll take what help I can get on this bridge, but whatever walks with you stays on the east side of it." },
-        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I know that smell, and I know what it means. Whatever walks with you stays across the river, and so do you, unless you've good reason." },
+        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "That smell I'd know anywhere, and I know what it means. Whatever walks with you stays across the river, and so do you, unless you've good reason." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "It's you again. You've done this bridge some good, so come across, though your friend still waits on the other side." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Prowler", min = 20 } }, text = "Fewer prowlers on the road these past nights, and the loggers say it's your doing. That's one less thing for me to watch from this bridge, and I'm grateful for it." },
         { id = "h_dshaman", when = { ["not"] = { questDone = TODO_QUEST("Report to Thomas") }, class = "SHAMAN", faction = "Alliance" }, text = "So, a shaman. I asked Marshal Dughan for soldiers and got you, and you'll do. Can your spirits find my two missing men?" },
@@ -332,7 +332,7 @@ P:NPC {
 
     farmhand = {
       lines = {
-        { id = "fh_default", text = "I know it, and I'd have held one if I'd been sent. That's no comfort to you, and I'm not offering it as one." },
+        { id = "fh_default", text = "True enough, and I'd have held one if I'd been sent. That's no comfort to you, and I'm not offering it as one." },
       },
       choices = {
         { text = "It's something, coming from a soldier.", next = "BACK", reply = "It's all a soldier's got to give, I'm afraid. Westfall deserved better than us, and I'll not pretend otherwise.", fx = { align = { order = 1 }, affinity = 2 } },

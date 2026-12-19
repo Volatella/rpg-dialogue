@@ -211,7 +211,7 @@ P:NPC {
     grievance = {
       { id = "dp_gv", text = "Ye've been careless on the ridge, an' careless gets diggers killed." },
     },
-    knows = { { id = "tp_knows", text = "I know this dig, an' the hills round it, an' every bone we pulled out o' them. Ask." } },
+    knows = { { id = "tp_knows", text = "This dig's mine, an' the hills round it, an' every bone we pulled out o' them. Ask." } },
     background = { { id = "tp_bg", text = "I'm a digger for the Explorers' League an' a weaver's wife, an' I'm better at the first than the second." } },
     advice = { { id = "tp_ad", text = "Never turn yer back on a quiet raptor, for a quiet one's a hungry one." } },
     explorers_league = { { id = "tp_league", text = "We dig where nobody else will, an' sometimes we find out why." } },

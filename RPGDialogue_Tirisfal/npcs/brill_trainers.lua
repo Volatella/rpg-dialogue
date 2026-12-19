@@ -329,7 +329,7 @@ P:NPC {
       },
     },
     m_nova = {
-      lines = { { id = "mn_default", text = "Of course it did; it's the best spell in the book for a mage caught too close, which in the Scarlet fields is every mage. Freeze them, step back three paces, and decide what they deserve while they're still deciding whether to pray." } },
+      lines = { { id = "mn_default", text = "It did, and well it should; it's the best spell in the book for a mage caught too close, which in the Scarlet fields is every mage. Freeze them, step back three paces, and decide what they deserve while they're still deciding whether to pray." } },
       choices = {
         { text = "I'll freeze them and let them flee, if they will.", next = "m_road", reply = "Generous. They won't flee, mostly, but it's nice to offer.", fx = { align = { light = 1 } } },
         { text = "Frozen men don't flee. I finish them.", next = "m_road", reply = "Efficient. Rupert would approve, and I'm not sure that's a compliment.", fx = { align = { light = -1 } } },
@@ -344,7 +344,7 @@ P:NPC {
       lines = { { id = "mt_default", text = "Have you ever tried to finish a sentence in the Magic Quarter? Nobody there lets me. Renee's fire is warm, so come back now and then and tell me where you've been; I live on other people's travels these days." } },
       choices = {
         { text = "I'll come back and tell you everything.", next = "m_road", reply = "Promise? Then I'll keep the good chair for you, and I'll tell Renee it's for a hero.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I'll be too busy for taverns.", next = "m_road", reply = "Of course you will; they all are. The ceiling will remember you, at least.", fx = { align = { light = -1 } } },
+        { text = "I'll be too busy for taverns.", next = "m_road", reply = "So you will; they all are. The ceiling will remember you, at least.", fx = { align = { light = -1 } } },
         { text = "Back to the road.", next = "m_road" },
       },
     },
@@ -503,7 +503,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Marion Call. I teach the quiet arts to anyone with quick hands and a reason to use them. Brill's a small town, so I also hear most of what's said in it, and I tell Magistrate Sevren the parts that matter." },
       },
       again = {
-        { id = "h_again", text = "Keep your voice low; Renee's tables have ears." },
+        { id = "h_again", text = "Lower, please; Renee's tables have ears." },
         { id = "h_again2", text = "Go on. I hear everything, as always." },
         { id = "h_again3", text = "Is there more? Lean in if there is, I'd sooner not raise my voice." },
       },

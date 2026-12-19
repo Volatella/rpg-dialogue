@@ -136,7 +136,7 @@ P:NPC {
     },
     yorc = {
       lines = {
-        { id = "yyorc_v0", when = { race = "Orc" }, text = "You came up through the Valley yourself, I think. You have the look. Welcome home, and come back if you need a meal or a friendly face." },
+        { id = "yyorc_v0", when = { race = "Orc" }, text = "The Valley raised you too, I think. You have the look. Welcome home, and come back if you need a meal or a friendly face." },
         { id = "yyorc_d", text = "You came up through the Valley yourself, I think. You have the look. Welcome home, then, and come back if you need a meal or a friendly face." },
       },
       choices = {

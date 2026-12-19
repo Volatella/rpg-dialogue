@@ -30,7 +30,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and welcome back. Stand at the map with me, soldier, for you've helped win back more of Arathi than most of my men." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "State your name for the roll, then. No, I know it; say your business quickly, for I've farms to win back and little patience left for those who waste my time." },
-    { id = "g_prejlock1", when = { prejudiced = true }, text = "I know a warlock when one walks into my camp. You'll find no welcome here from me." },
+    { id = "g_prejlock1", when = { prejudiced = true }, text = "So a warlock walks into my camp. You'll find no welcome here from me." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I fought the Horde when its warlocks burned the Arathi farms in the Second War. Say your business quickly." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've fought for the League without bringing your arts to my table, and I've noticed. Stand at the map, then, but I'll keep an eye on you." },
     { id = "g_default", text = "Another sword for Arathi? Stand easy, soldier, and look at this map with me." },
@@ -991,7 +991,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know beasts, and wolves best of all." } },
+    knows = { { id = "tp_knows", text = "Beasts I understand, and wolves best of all." } },
     _none = { { id = "tp_none", text = "No answer from me on that. Ask the wolves; they know as much as I do." } },
   },
 }

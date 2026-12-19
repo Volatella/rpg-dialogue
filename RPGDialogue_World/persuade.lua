@@ -558,7 +558,7 @@ P:Persuade { id = "joke_innkeeper", role = "innkeeper",
       { id = "s2", text = "Oh, that's a keeper! I'll have the whole common room groaning at it by nightfall." },
     },
     fail = {
-      { id = "f1", text = "I hear that one every night around closing, friend, and it's never once been funny." },
+      { id = "f1", text = "That one gets told every night around closing, friend, and it's never once been funny." },
     },
   },
 }
@@ -1029,7 +1029,7 @@ P:Pool { id = "grudges_priest", role = "priest", askOnly = true, topics = {
 
 P:Pool { id = "grudges_militia", role = "militia", askOnly = true, topics = {
   grievance = {
-    { id = "g1", text = "You came through our fields and trampled half the crop. Some of us have to eat this winter." },
+    { id = "g1", text = "You tramped right through our fields and flattened half the crop. Some of us have to eat this winter." },
     { id = "g2", text = "You rode off when the raiders came and left us to it. We remember, every one of us." },
     { id = "g3", text = "You think you're better than us because you've proper armour. We're the ones who stayed." },
   },
@@ -1148,11 +1148,11 @@ P:Generic { id = "fondness", topics = {
   confide = {
     { id = "cf1", text = "Most folk only see what's in front of them. You'd be surprised what's said when they think nobody's listening." },
     { id = "cf2", text = "This place looks quiet, but nothing here is ever as quiet as it looks." },
-    { id = "cf3", text = "I keep my ears open and my mouth shut, mostly. For you, I'll open it a little." },
+    { id = "cf3", text = "My ears stay open and my mouth stays shut, mostly. For you, I'll open it a little." },
     { id = "cf4", text = "There's more going on around here than anyone admits, and I've heard a fair bit of it." },
     { id = "cf5", text = "I've lived here long enough to know when folk are lying, and lately a good few of them are." },
     { id = "cf6", text = "People tell me things because I don't look like I'd repeat them. Mostly I don't, but you're different." },
-    { id = "cf7", text = "I hear more than I should, standing where I stand all day, and some of it has stuck with me." },
+    { id = "cf7", text = "More reaches my ears than ought to, standing where I stand all day, and some of it has stuck with me." },
     { id = "cf8", text = "I don't gossip as a rule, but something's been on my mind, and you're the one I'd tell." },
     { id = "cf9", text = "Nobody asks me what I think, {name}, so I've had a long while to think it." },
     { id = "cf_earned", when = { fondness = { best = "earned" } }, text = "You've done right by me, so I'll do right by you and tell you what I've been hearing." },
@@ -1162,7 +1162,7 @@ P:Generic { id = "fondness", topics = {
     { id = "cf_rival", when = { fondness = "rival" }, text = "You've no love for the folk I can't abide either, so I know this won't find its way back to them." },
     { id = "cf_values", when = { fondness = "values" }, text = "You'd do the right thing with what I tell you, I know that much, so here's something worth knowing." },
     { id = "cf_al_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "You understand that some truths are better kept in the dark, so I'll trust you with one." },
-    { id = "cf_al_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "I know you'll not twist what I tell you, which is more than I can say for most." },
+    { id = "cf_al_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "You'll not twist what I tell you, and that's is more than I can say for most." },
     { id = "cf_al_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "You'll know what to do with this better than I would, I expect, so here it is." },
     { id = "cf_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "You'll want to know this, being the sort who keeps order. I've been wondering whom to tell." },
     { id = "cf_rog", when = { class = "ROGUE" }, text = "You'd find this out yourself soon enough, the way your sort listens at doors, so I'll save you the trouble." },
@@ -1246,8 +1246,8 @@ P:Generic { id = "fondness", topics = {
     { id = "wy3", text = "I worry about the people I've lost touch with. You never know which letter was the last one." },
     { id = "wy4", text = "Money, mostly, if I'm honest. It's not noble, but it keeps a body awake all the same." },
     { id = "wy5", text = "I worry about you lot, out there. I see faces come through here and some of them never come back." },
-    { id = "wy_h", when = { faction = "Horde" }, text = "That the peace won't last. We've built so much since the camps, and it all hangs on so little." },
-    { id = "wy_a", when = { faction = "Alliance" }, text = "That the kingdom's coming apart while the nobles bicker. The king's a boy, and the court's full of wolves." },
+    { id = "wy_h", when = { faction = "Horde" }, text = "I worry the peace won't last. We've built so much since the camps, and it all hangs on so little." },
+    { id = "wy_a", when = { faction = "Alliance" }, text = "The kingdom's coming apart while the nobles bicker, that's what. The king's a boy, and the court's full of wolves." },
     { id = "wy_scourge", when = { race = "Scourge" }, text = "You, a little. I wonder sometimes how much of who you were is still in there, and whether it hurts to remember." },
     { id = "wy_dwarf", when = { race = "Dwarf" }, text = "Your folk, if I'm honest. Ironforge has lost so many to Gnomeregan and Grim Batol, and dwarves never speak of it." },
     { id = "wy_gnome", when = { race = "Gnome" }, text = "Your people. Every time I see a gnome I think of Gnomeregan, and of all the ones who never came out." },
@@ -1263,15 +1263,15 @@ P:Generic { id = "fondness", topics = {
     { id = "wy_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "That folk with hearts like yours burn out. The world asks so much of the kind ones and gives them so little back." },
     { id = "wy_al_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "That whatever you've been dealing with is dealing with you as well. Be careful, would you?" },
     { id = "wy_al_chaos", when = { alignment = { axis = "order", max = -30 } }, text = "That you'll cross one too many of the folk who make the rules. I like you free, but I'd like you alive more." },
-    { id = "wy_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "That the folk you take orders from don't deserve your loyalty. Not all of them do, you know." },
+    { id = "wy_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "I fear the folk you take orders from don't deserve your loyalty. Not all of them do, you know." },
     { id = "wy_al_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "That someone will use your good word against you. Honest folk make easy marks for clever liars." },
     { id = "wy_orc", when = { race = "Orc", ["not"] = { npcRace = "Orc" } }, text = "That folk still look at your people and see the old Horde. You've shown me different, but not everyone's been listening." },
     { id = "wy_human", when = { race = "Human" }, text = "That your kingdoms are falling apart in the north while the south looks away. Lordaeron was your people's too." },
     { id = "wy_ne", when = { race = "NightElf" }, text = "That your people are losing their forests to axes and fire. I've seen what Ashenvale looks like now, and it grieves me." },
     { id = "wy_low", when = { maxLevel = 15 }, text = "That you'll go out there before you're ready. I've seen it happen, and I'd not want it to be you." },
-    { id = "wy_high", when = { minLevel = 50 }, text = "That the fights you're heading into now are the sort that don't send people home: Blackrock, the Plaguelands, all of it." },
+    { id = "wy_high", when = { minLevel = 50 }, text = "The fights you're heading into now are the sort that don't send people home: Blackrock, the Plaguelands, all of it." },
     { id = "wy_h2", when = { faction = "Horde" }, text = "The Alliance in Ashenvale and the Barrens, and the centaur on every side. We're hemmed in, and nobody wants to say it." },
-    { id = "wy_a2", when = { faction = "Alliance" }, text = "That the Horde grows stronger every year while we argue over who pays for Stormwind's walls." },
+    { id = "wy_a2", when = { faction = "Alliance" }, text = "The Horde grows stronger every year while we argue over who pays for Stormwind's walls." },
   },
   hopes = {
     { id = "hp1", text = "A quiet year. Just one, with no war and no plague and nobody new to bury. That would do." },
@@ -1282,24 +1282,24 @@ P:Generic { id = "fondness", topics = {
     { id = "hp_h", when = { faction = "Horde" }, text = "That our children never see the inside of an internment camp. That's all any of us want, really." },
     { id = "hp_a", when = { faction = "Alliance" }, text = "That Lordaeron rises again someday. Maybe not in my time, but someday." },
     { id = "hp_scourge", when = { race = "Scourge" }, text = "That you find some peace, {name}, whatever peace means for the Forsaken. And that the Lich King pays for what he did to you." },
-    { id = "hp_ne", when = { race = "NightElf" }, text = "That the forests your people love heal in time, and that you keep faith with the world you nearly lost." },
+    { id = "hp_ne", when = { race = "NightElf" }, text = "I hope the forests your people love heal in time, and that you keep faith with the world you nearly lost." },
     { id = "hp_tauren", when = { race = "Tauren" }, text = "That your people see the herds run free across the plains again, and that your elders live to see it." },
     { id = "hp6", text = "That someday I can sit at a window and watch the road without wondering what's coming down it." },
     { id = "hp7", text = "That my children will think me a better person than I was. I'm working at it, slowly." },
     { id = "hp8", text = "To see the sea again. I grew up beside it, and I've not smelled salt air in years." },
-    { id = "hp9", text = "That the people I've wronged forgave me in the end, wherever they are now." },
+    { id = "hp9", text = "I'd like to think the people I've wronged forgave me in the end, wherever they are now." },
     { id = "hp_earned", when = { fondness = { best = "earned" } }, text = "That you'll still be coming through here years from now, {name}, with a story and a kind word. I'd like that." },
     { id = "hp_town", when = { fondness = "town" }, text = "That this town stays the sort of place that knows a good person when it sees one. It knew you, didn't it?" },
-    { id = "hp_values", when = { fondness = "values" }, text = "That the world comes round to our way of seeing things. It might, with enough folk like you pushing it." },
-    { id = "hp_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "That the Light keeps you, {name}, and that you keep it in turn. The world needs both of you." },
+    { id = "hp_values", when = { fondness = "values" }, text = "I'd like the world to come round to our way of seeing things. It might, with enough folk like you pushing it." },
+    { id = "hp_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "May the Light keep you, {name}, and may you keep it in turn. The world needs both of you." },
     { id = "hp_al_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "That honest folk get the last word for once. You'd be a fine one to give it." },
     { id = "hp_al_chaos", when = { alignment = { axis = "order", max = -30 } }, text = "That you never have to bow to anyone you don't respect. I've bowed to a few too many myself." },
-    { id = "hp_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "That the order you keep so faithfully turns out to be worth keeping. I think it might, with you in it." },
+    { id = "hp_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "I hope the order you keep so faithfully turns out to be worth keeping. I think it might, with you in it." },
     { id = "hp_al_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "That whatever you've learned in the dark, you bring it back to use for good. I believe you will." },
     { id = "hp_orc", when = { race = "Orc" }, text = "That your people get to be known for what they build and not what they burned. They're well on the way, I think." },
     { id = "hp_dwarf", when = { race = "Dwarf" }, text = "That your folk drive the Dark Irons out of Blackrock someday, and that I'm near enough to hear the cheering in Ironforge." },
     { id = "hp_gnome", when = { race = "Gnome" }, text = "That your people take Gnomeregan back and clean it out properly. I'd dearly love to see the inside of it once." },
-    { id = "hp_troll", when = { race = "Troll" }, text = "That the Darkspear take back the Echo Isles from Zalazane, and that there's a great feast when they do." },
+    { id = "hp_troll", when = { race = "Troll" }, text = "I want to see the Darkspear take back the Echo Isles from Zalazane, and a great feast when they do." },
     { id = "hp_tauren2", when = { race = "Tauren" }, text = "That your people's plains stay green and quiet, and that the centaur learn at last to leave them be." },
     { id = "hp_scourge2", when = { race = "Scourge" }, text = "That you find some peace, {name}, whatever peace means for your kind. You've earned some." },
     { id = "hp_human", when = { race = "Human" }, text = "That your young king grows up well, and that his father comes home to see it." },
@@ -1425,7 +1425,7 @@ P:Pool { id = "fondness_guard", role = "guard", askOnly = true, topics = {
   },
   worries = {
     { id = "y1", text = "That something comes over the wall one night and I'm the one who didn't see it. That's every guard's dream, I think." },
-    { id = "y2", text = "That they'll cut the watch again. There are fewer of us every year, and the walls don't get any shorter." },
+    { id = "y2", text = "They'll cut the watch again, I expect. There are fewer of us every year, and the walls don't get any shorter." },
     { id = "y3", text = "My feet, if I'm honest. Twenty years standing on stone, and they let me know about every one of them." },
   },
   hopes = {
@@ -1522,7 +1522,7 @@ local function tradeFondness() return {
   worries = {
     { id = "y1", text = "Supplies, always. One bad road or one burned caravan and I've nothing on my shelves for a month." },
     { id = "y2", text = "The roads. Bandits, beasts and broken wheels all cost me more than I'll ever make back." },
-    { id = "y3", text = "That the big trading houses will swallow little folk like me whole and never notice." },
+    { id = "y3", text = "One day the big trading houses will swallow little folk like me whole and never notice." },
   },
   hopes = {
     { id = "h1", text = "A shop of my own in a big city, with my name above the door in gold letters." },
@@ -1745,7 +1745,7 @@ P:Pool { id = "fondness_citizen", role = "citizen", askOnly = true, topics = {
     { id = "f2", text = "If you see my neighbour's boy out on the roads, send him home. He thinks he's a hero, and he isn't yet." },
   },
   friendship = {
-    { id = "fr1", text = "Of course I count you a friend. You're the only one of your sort who's ever asked after my family." },
+    { id = "fr1", text = "I count you a friend, and gladly. You're the only one of your sort who's ever asked after my family." },
     { id = "fr2", text = "Proudly. I tell people I know you, and you should see their faces." },
   },
   never_told = {
@@ -1812,7 +1812,7 @@ P:Pool { id = "fondness_worker", role = "worker", askOnly = true, topics = {
   },
   worries = {
     { id = "y1", text = "My back, my wages and my family, in that order most days, and the other way round on the bad ones." },
-    { id = "y2", text = "That the work dries up. When the building stops, so does the bread." },
+    { id = "y2", text = "I'm afraid the work will dry up. When the building stops, so does the bread." },
   },
   hopes = {
     { id = "h1", text = "That someday I'll build something with my name on it, even if it's only one little stone in a corner." },
@@ -1993,11 +1993,11 @@ cityFondness("orgrimmar", "Orgrimmar", -20, function() return {
     { id = "w_org2", text = "Watch Ragefire Chasm beneath the city. The Burning Blade crawl through it like maggots in a wound." },
   },
   worries = {
-    { id = "y_org1", text = "That the bloodlust never truly left us, and only sleeps. I feel it sometimes when the drums are loud." },
+    { id = "y_org1", text = "I fear the bloodlust never truly left us, and only sleeps. I feel it sometimes when the drums are loud." },
     { id = "y_org2", text = "The Warsong in Ashenvale. Grom's people fight bravely, but every tree they fell makes the night elves hate us more." },
   },
   hopes = {
-    { id = "h_org1", text = "That the Horde grows strong enough that no one ever thinks to chain us again, and wise enough not to need war." },
+    { id = "h_org1", text = "I want the Horde to grow strong enough that no one ever thinks to chain us again, and wise enough not to need war." },
     { id = "h_org2", text = "That I live to see the Horde known for its honour instead of its old crimes. Thrall believes it can be, and so do I." },
   },
   favor = {
@@ -2031,14 +2031,14 @@ cityFondness("thunderbluff", "Thunder Bluff", -20, function() return {
   },
   watchout = {
     { id = "w_tb1", text = "Beware the Grimtotem, friend. Magatha smiles at Cairne's side, but her heart is a stone at the bottom of a river." },
-    { id = "w_tb2", text = "Mind the edges of the bluffs at night. The winds are strong up here, and they have taken careless walkers before." },
+    { id = "w_tb2", text = "Keep back from the edges of the bluffs at night. The winds are strong up here, and they have taken careless walkers before." },
   },
   worries = {
     { id = "y_tb1", text = "The centaur grow bolder every season, and the quilboar too. Our herds cannot run where the land is full of enemies." },
-    { id = "y_tb2", text = "That the young ones forget the old songs. A people who forget their songs soon forget themselves." },
+    { id = "y_tb2", text = "The young ones forget the old songs, and that troubles me. A people who forget their songs soon forget themselves." },
   },
   hopes = {
-    { id = "h_tb1", text = "That the great kodo return to the plains in their thousands, as they did when I was a calf." },
+    { id = "h_tb1", text = "I long to see the great kodo return to the plains in their thousands, as they did when I was a calf." },
     { id = "h_tb2", text = "That An'she shines long on Mulgore, and that our people never have to wander again." },
   },
   favor = {
@@ -2076,10 +2076,10 @@ cityFondness("undercity", "Undercity", -20, function() return {
   },
   worries = {
     { id = "y_uc1", text = "That I'll wake one night and find the Lich King's voice back in my head. We all fear it, whether we admit it or not." },
-    { id = "y_uc2", text = "That the living will never let us be. They burned us once already, and they'd happily do it again." },
+    { id = "y_uc2", text = "The living will never let us be; I'm sure of it. They burned us once already, and they'd happily do it again." },
   },
   hopes = {
-    { id = "h_uc1", text = "That the Dark Lady has her revenge on Arthas, and that I'm in the crowd to watch it." },
+    { id = "h_uc1", text = "I want the Dark Lady to have her revenge on Arthas, with me in the crowd to watch it." },
     { id = "h_uc2", text = "That someday I can walk into a town I once lived in without anybody screaming." },
   },
   favor = {
@@ -2120,8 +2120,8 @@ cityFondness("ironforge", "Ironforge", -20, function() return {
     { id = "y_if2", text = "The Dark Irons, always. Thaurissan's folk have hated us for centuries, and they're nae done with us yet." },
   },
   hopes = {
-    { id = "h_if1", text = "That the Explorers' League finds the truth of the titans, and that it proves us dwarves were made of the finest stone." },
-    { id = "h_if2", text = "That the Wildhammer and the Bronzebeards sit at one table again, and that I'm there to see who drinks whom under it." },
+    { id = "h_if1", text = "I'd like the Explorers' League to find the truth of the titans, and for it to prove us dwarves were made of the finest stone." },
+    { id = "h_if2", text = "I'd see the Wildhammer and the Bronzebeards sit at one table again, with me there to see who drinks whom under it." },
   },
   favor = {
     { id = "f_if1", text = "Raise a mug to my old da when ye next sit down in a tavern. He'd have liked ye." },
@@ -2200,11 +2200,11 @@ cityFondness("darnassus", "Darnassus", -20, function() return {
   },
   worries = {
     { id = "y_dn1", text = "We gave up our immortality on Hyjal, and so few of us know how to be mortal. I am not sure I do." },
-    { id = "y_dn2", text = "That the World Tree will not heal the world as we hoped. Teldrassil is beautiful, but it does not feel as Nordrassil did." },
+    { id = "y_dn2", text = "I fear the World Tree will not heal the world as we hoped. Teldrassil is beautiful, but it does not feel as Nordrassil did." },
   },
   hopes = {
     { id = "h_dn1", text = "That Malfurion wakes from the Emerald Dream and finds his people worthy of him." },
-    { id = "h_dn2", text = "That the forests of Ashenvale sing again as they did before the axes came." },
+    { id = "h_dn2", text = "I pray the forests of Ashenvale sing again as they did before the axes came." },
   },
   favor = {
     { id = "f_dn1", text = "Walk gently in the forests, and plant something wherever you take something. That is all Elune asks, and all I ask." },
@@ -2245,7 +2245,7 @@ cityFondness("stormwind", "Stormwind City", -20, function() return {
   },
   hopes = {
     { id = "h_sw1", text = "That King Varian comes home, and that Stormwind is a kingdom to be proud of when he does." },
-    { id = "h_sw2", text = "That the lad on the throne gets to be a boy a little while longer. He's carrying too much for his age." },
+    { id = "h_sw2", text = "I'd like the lad on the throne to be a boy a little while longer. He's carrying too much for his age." },
   },
   favor = {
     { id = "f_sw1", text = "Help the farmers out in Westfall when you can. Those people fed this city, and the city's forgotten them." },
@@ -2253,7 +2253,7 @@ cityFondness("stormwind", "Stormwind City", -20, function() return {
   },
   friendship = {
     { id = "fr_sw1", text = "A friend, and a true one. Stormwind's lucky to have you, and so am I." },
-    { id = "fr_sw2", text = "Of course I do, {name}. You've stood by me, and I'll stand by you, and that's all there is to it." },
+    { id = "fr_sw2", text = "Every day, {name}. You've stood by me, and I'll stand by you, and that's all there is to it." },
     { id = "fr_sw3", text = "Friend? Aye, and I'd say so out loud in the middle of Cathedral Square." },
   },
   never_told = {

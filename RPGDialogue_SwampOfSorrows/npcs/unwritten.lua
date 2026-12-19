@@ -189,7 +189,7 @@ P:NPC {
     third = "{name} spoke with one of the hunters of Stonard.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back with all your toes again. Come, sit, and tell me what's moving out in the reeds." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "All your toes again, I see. Come, sit, and tell me what's moving out in the reeds." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Move along, softly. I've heard about you, and I'd rather the crocolisks had your company than me." },
     { id = "g_default", text = "Move softly here, stranger. The crocolisks hear a footstep long before you see them." },
     { id = "g_back", when = { metBefore = true }, text = "You came back with all your toes. You must be learning the swamp." },
@@ -360,7 +360,7 @@ P:NPC {
     crocolisks = { { id = "tp_xcrocolisks", text = "Tasty and dangerous. Hunt them from the shore, not in the water." } },
     misty_valley = { { id = "tp_xmisty_valley", text = "The lost ones live there. Do not hunt in that valley." } },
     background = { { id = "tp_bg", text = "I hunt for Stonard, and the swamp is my larder and my enemy both." } },
-    _none = { { id = "tp_none", text = "I know tracks and teeth, not that. Ask in the great hall." } },
+    _none = { { id = "tp_none", text = "Tracks and teeth I know, not that. Ask in the great hall." } },
   },
 }
 
@@ -406,7 +406,7 @@ P:NPC {
     },
     x8_rain = {
       lines = {
-        { id = "x8_rain_1", text = "That the water is restless, as always, and that someone in the Sorrowmurk is singing who should not be. Stand with me a moment and listen, and tell me what you hear." },
+        { id = "x8_rain_1", text = "The water is restless, as always, and someone in the Sorrowmurk is singing who should not be. Stand with me a moment and listen, and tell me what you hear." },
         { id = "x8_rain_2", when = { class = "SHAMAN" }, text = "That the water is restless, and that someone in the Sorrowmurk is singing who should not be. You walk with the spirits too, so stand with me and listen, and tell me what you hear." },
       },
       choices = {
@@ -931,7 +931,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I know where the ground holds and where it swallows, and I lead the caravans and the new arrivals between Stonard and the roads. More grunts have been lost to the mire than to the trolls, and that is not a joke." } },
-      again = { { id = "h_again", text = "I know every dry path through these reeds, so tell me what you need." } },
+      again = { { id = "h_again", text = "There's no dry path through these reeds I haven't walked, so tell me what you need." } },
       choices = {
         { text = "How do you tell firm ground from mire?", next = "ground" },
         { text = "Which road out is safest?", next = "roads" },

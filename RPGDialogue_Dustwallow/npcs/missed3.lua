@@ -517,7 +517,7 @@ P:NPC {
       },
     },
     prints = {
-      lines = { { id = "p_default", text = "That they were made by something heavy that was in no hurry to leave. That is all the ash will say, and the rest is waiting in the mud to the west." } },
+      lines = { { id = "p_default", text = "They were made by something heavy that was in no hurry to leave. That is all the ash will say, and the rest is waiting in the mud to the west." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     swamp = {
@@ -663,7 +663,7 @@ P:NPC {
       },
     },
     live2 = {
-      lines = { { id = "lv2_default", text = "That they wait, mostly, and that they're better at it than I am. A marine is used to a hammock and a ration, {class}, not to sleeping with one eye on the water. I'll be honest, I think about walking into Theramore and getting it over with." } },
+      lines = { { id = "lv2_default", text = "A man learns they wait, mostly, and that they're better at it than I am. A marine is used to a hammock and a ration, {class}, not to sleeping with one eye on the water. I'll be honest, I think about walking into Theramore and getting it over with." } },
       choices = { { text = "Don't do that just yet. Something else.", next = "BACK" } },
     },
     ogres = {

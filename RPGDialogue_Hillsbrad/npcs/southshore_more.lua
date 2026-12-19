@@ -287,7 +287,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "That they came out of the forests to fight the Legion on Hyjal, from what the few Lordaeron men who came back from Kalimdor told me, and then went back in and shut the door. A historian hates a shut door, but I suppose your people had their reasons." } },
+      lines = { { id = "xdruid_default", text = "I'd write that they came out of the forests to fight the Legion on Hyjal, from what the few Lordaeron men who came back from Kalimdor told me, and then went back in and shut the door. A historian hates a shut door, but I suppose your people had their reasons." } },
       choices = {
         { text = "Some doors should stay shut. Not every history wants telling.", next = "BACK", reply = "Some don't, and I've learned that the hard way. I'll leave out what the druids would rather keep.", fx = { align = { order = 1 } } },
         { text = "Write it all down. Secrets have cost us too much.", next = "BACK", reply = "They have, and I've watched them do it. I'll write every word I can find.", fx = { affinity = 1, align = { order = -1 } } },
@@ -306,8 +306,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "That the lions came down out of Alterac after the war, when the ogres drove them from the high meadows, and the farmers have hated them ever since. Before that, my grandfather wrote, a wolf was the worst thing in the hills, and now it's barely worth a line." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the lions came down out of Alterac after the war, mostly, but would you mind if I wrote down {pet}'s name? A hunter's companion in Southshore during the Forsaken troubles is exactly the sort of detail historians a hundred years from now will thank me for." },
+        { id = "xhuntcl_default", text = "The records say the lions came down out of Alterac after the war, when the ogres drove them from the high meadows, and the farmers have hated them ever since. Before that, my grandfather wrote, a wolf was the worst thing in the hills, and now it's barely worth a line." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They say the lions came down out of Alterac after the war, mostly, but would you mind if I wrote down {pet}'s name? A hunter's companion in Southshore during the Forsaken troubles is exactly the sort of detail historians a hundred years from now will thank me for." },
       },
       choices = {
         { text = "Record it all. Someone should keep the town's memory straight.", next = "BACK", reply = "It's the job, and I'm glad someone sees the use in it. Most folk think I'm wasting ink.", fx = { align = { order = 1 } } },
@@ -354,8 +354,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "That the orcs brought them, mostly, and the Horde's warlocks blackened whole hillsides in the Second War before Durnholde's camps took the orcs in. But there are older pages about Alterac's court magi dabbling where they shouldn't, and those I keep under the floorboards, because nobody in Southshore wants to read that their grandparents' lords were no better." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "That the orcs brought them, mostly, and the Horde's warlocks blackened whole hillsides in the Second War, though I never thought I'd have one of their servants standing in my study. There are older pages about Alterac's court magi too, but those stay under the floorboards, and I'll thank your demon to stop staring at the boards." },
+        { id = "xlock_default", text = "The orcs brought them, mostly, and the Horde's warlocks blackened whole hillsides in the Second War before Durnholde's camps took the orcs in. But there are older pages about Alterac's court magi dabbling where they shouldn't, and those I keep under the floorboards, because nobody in Southshore wants to read that their grandparents' lords were no better." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Most say the orcs brought them, and the Horde's warlocks blackened whole hillsides in the Second War, though I never thought I'd have one of their servants standing in my study. There are older pages about Alterac's court magi too, but those stay under the floorboards, and I'll thank your demon to stop staring at the boards." },
       },
       choices = {
         { text = "Write it all down, Kundric. The truth should be kept.", next = "BACK", reply = "I will, every blackened hill and every name. Leave it to Stormwind, and someone who's never seen the place will write it for me.", fx = { affinity = 1, align = { honor = 1 } } },
@@ -481,7 +481,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know a shelf's worth that nobody's asked about in years. Please, ask about any of it." } },
+    knows = { { id = "tp_knows", text = "There's a shelf's worth here that nobody's asked about in years. Please, ask about any of it." } },
     background = { { id = "tp_bg", text = "I write down Southshore; that's the whole of it, and more interesting than it sounds." } },
     advice = { { id = "tp_ad", text = "Keep a journal. Nobody remembers anything properly, least of all heroes." } },
     alterac = { { id = "tp_alterac", text = "Alterac was a kingdom undone by its own king, and I've three shelves on it and none of them are cheerful.", next = "alterac" } },
@@ -558,8 +558,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "That the lions are bolder, the Syndicate are hungrier, and something's been dragging sheep from the farms near Durnholde and leaving tracks nobody can name. Farmer Malvew swears it's a lion, but Malvew swears everything's a lion." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the lions are bolder and the Syndicate hungrier, mostly. And what's {pet} drinking? I'm joking, of course, though the last hunter's cat lapped up half a mug of Bilger's stout and slept under the Lieutenant's chair, which is a story I still tell." },
+        { id = "xhuntcl_default", text = "Lately they say the lions are bolder, the Syndicate are hungrier, and something's been dragging sheep from the farms near Durnholde and leaving tracks nobody can name. Farmer Malvew swears it's a lion, but Malvew swears everything's a lion." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The lions are bolder and the Syndicate hungrier, mostly. And what's {pet} drinking? I'm joking, of course, though the last hunter's cat lapped up half a mug of Bilger's stout and slept under the Lieutenant's chair, which is a story I still tell." },
       },
       choices = {
         { text = "I'll tell you only what I've seen, not what I've guessed.", next = "BACK", reply = "Only what you've seen? The best kind of rumour to trade, and the rarest. I'll pour you something for it.", fx = { align = { honor = 1 } } },
@@ -1147,7 +1147,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know horses and the things that take 'em, and that's about it, friend. What you want?" } },
+    knows = { { id = "tp_knows", text = "Horses and the things that take 'em, friend; that's my whole education. What you want?" } },
     background = { { id = "tp_bg", text = "I brush horses in Southshore and swear at lions; my granddaddy did the same." } },
     advice = { { id = "tp_ad", text = "Don't leave your horse tied by the road overnight, not round here." } },
     syndicate = { { id = "tp_syndicate", text = "The Syndicate are horse thieves with fancy names, an' I'd as soon see 'em eaten by lions." } },
@@ -1348,7 +1348,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know food, and who in Southshore eats what, and who doesn't pay. Ask away." } },
+    knows = { { id = "tp_knows", text = "Food's my trade, and so is who in Southshore eats what, and who doesn't pay. Ask away." } },
     background = { { id = "tp_bg", text = "I cook in Southshore, and I'm the best at it, and that's my story." } },
     advice = { { id = "tp_ad", text = "Eat before you go up into Alterac; the ogres won't feed you." } },
     forsaken = { { id = "tp_forsaken", text = "The dead up the hill eat nothing, and I've never understood a soul who doesn't like a good bisque. I pity them, truth be told." } },
@@ -1757,7 +1757,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the bay, the tides and the murlocs' bad habits. Pick one." } },
+    knows = { { id = "tp_knows", text = "The bay, the tides or the murlocs' bad habits: pick one." } },
     background = { { id = "tp_bg", text = "Southshore fisherman, Southshore teacher; that's the beginning and the end." } },
     advice = { { id = "tp_ad", text = "Fish the turning tide, and keep one eye on the strand." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's fishing is the best in the world, and I'd go there if I didn't love this bay so much. They catch sharks in the harbour, I'm told, and sometimes the sharks catch them." } },

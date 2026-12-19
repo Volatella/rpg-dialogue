@@ -51,7 +51,7 @@ P:NPC {
     },
     x8_me = {
       lines = {
-        { id = "x8_me_1", text = "You came to a beach that stinks of fish men and you have not run back to Stonard, which puts you ahead of half the grunts I'm sent. Tell me, {class}, do you fight the murlocs because you hate them, or because you were asked?" },
+        { id = "x8_me_1", text = "Here you stand on a beach that stinks of fish men and you have not run back to Stonard, which puts you ahead of half the grunts I'm sent. Tell me, {class}, do you fight the murlocs because you hate them, or because you were asked?" },
         { id = "x8_me_2", when = { class = { "WARRIOR", "SHAMAN" } }, text = "You came to this stinking beach in good kit and you have not flinched at the tide, which puts you ahead of half the grunts I'm sent. Tell me, {class}, do you fight the murlocs because you hate them, or because you were asked?" },
       },
       choices = {

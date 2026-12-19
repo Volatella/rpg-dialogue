@@ -20,7 +20,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My star pupil, back in the Cleft! I knew you'd return in one piece, and I have three new things to teach you, so come in." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. You. Mind the circle and keep your demon on its leash, because I'm in no mood to clean up after a careless student." },
-    { id = "g_hi", text = "Mind the circle on the floor, it's still warm. Now, what brings you down to the Cleft?" },
+    { id = "g_hi", text = "Don't step on the circle; it's still warm. Now, what brings you down to the Cleft?" },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "There you are, my star pupil. I was beginning to think the Barrens had eaten another of mine." },
     { id = "g_succ", when = { class = "WARLOCK", pet = { family = "Succubus" } }, text = "And how is your succubus behaving? Firmly, I hope, because they only respect a hand that never loosens." },
     { id = "g_ophek", when = { questActive = TODO_QUEST("Gan'rul's Summons") }, text = "Ophek sent you, and Ophek doesn't send me fools. Stand in the light where I can see you properly, young one." },
@@ -221,7 +221,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, warlock. Few return to old Cazul twice, and fewer still are welcome. Sit, then, and let us speak of the debt." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "I know that step. I am blind, not deaf, and I heard you coming. Say what you want, and do not waste an old man's breath." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "That step is familiar. I am blind, not deaf, and I heard you coming. Say what you want, and do not waste an old man's breath." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Most who come down here want power, and very few of them are willing to pay for it. Come closer, warlock, so I can hear which kind you are." },
     { id = "g_other", text = "My legs are old and my eyes are gone, and I don't care to say how I lost them. What business could you possibly have with a blind old orc, {class}?" },
   },
@@ -273,7 +273,7 @@ P:NPC {
       },
     },
     cz_hear2 = {
-      lines = { { id = "cz_hear2_l", text = "That the Searing Blade gather in the depths beneath the city, and that their master Bazzalan grows bolder. The guards know already, {class}, and the Warchief knows too, so I sit here and wait to hear whose footsteps come back up." } },
+      lines = { { id = "cz_hear2_l", text = "They say the Searing Blade gather in the depths beneath the city, and that their master Bazzalan grows bolder. The guards know already, {class}, and the Warchief knows too, so I sit here and wait to hear whose footsteps come back up." } },
       choices = {
         { text = "Then I'll go down and see for myself.", next = "BACK", fx = { learn = { "burning_blade" } } },
         { text = "Can we turn to something else, Cazul?", next = "BACK" },
@@ -365,7 +365,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Forgive me, I'm glad of any kind face these days, and yours is kinder than most. Is there news from the Crossroads?" },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you again! Forgive me, I'm glad of any kind face these days, and yours is kinder than most. Is there news from the Crossroads?" },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Is it Dogran? No, only you. If you've no news of him, then I've no time to talk, and I'm sorry, but I don't." },
     { id = "g_hi", text = "Have you come from the Barrens? Forgive me, I ask everyone, but I can't help it." },
     { id = "g_news", when = { class = "WARLOCK", questActive = TODO_QUEST("Blind Cazul") }, text = "Have you come with news of Dogran? He was to have returned days ago, and I've heard nothing at all." },
@@ -461,7 +461,7 @@ P:NPC {
       lines = { { id = "ba_default", text = "The Barrens are more dangerous than the city, and everyone knows it, with the centaur and the quilboar and the Alliance in Northwatch. I keep telling myself he's a grunt and this is what grunts do, but it doesn't help as much as it should." } },
       choices = {
         { text = "Grunts serve where they're sent. He'd want you proud.", next = "BACK", reply = "He would, wouldn't he, and I'm trying to be. Thank you for saying it.", fx = { align = { order = 1 } } },
-        { text = "No promotion is worth leaving you alone up here.", next = "BACK", reply = "I keep thinking the same, and I hate myself for it. He'd be ashamed to hear me say so.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "No promotion is worth leaving you alone up here.", next = "BACK", reply = "Some nights I think the same, and I hate myself for it. He'd be ashamed to hear me say so.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

@@ -617,7 +617,7 @@ P:NPC {
       lines = { { id = "w5_first_l", text = "The tower watch, little one, every morning. The grunts up on Thork's towers have been staring at the Kolkar all night, and nobody should face the sunrise on an empty stomach. Travellers get the second batch, and they grumble about it." } },
       choices = {
         { text = "Does Thork pay for the watch's bread?", next = "w5_first2" },
-        { text = "Grunts won't share bread with a dead stranger. Will you?", next = "BACK", when = { race = "Scourge" }, reply = "Of course I will. You may not need it, but you can carry it to someone who does." },
+        { text = "Grunts won't share bread with a dead stranger. Will you?", next = "BACK", when = { race = "Scourge" }, reply = "Gladly. You may not need it, but you can carry it to someone who does." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -639,7 +639,7 @@ P:NPC {
     raid = {
       lines = { { id = "r_default", text = "Sergra Darkthorn sends soldiers after them, and they come back with the grain more often than not. I'd rather the Kolkar learned to farm, but I don't think they're interested." } },
       choices = {
-        { text = "Give them seed instead of swords, and see.", next = "BACK", reply = "You have a tauren's heart, and I'd try it gladly if the Kolkar would sit still long enough. The Earth Mother gives seed to anyone, but not everyone wants to plant it.", fx = { align = { light = 1 } } },
+        { text = "Give them seed instead of swords, and see.", next = "BACK", reply = "Spoken with a tauren's heart, and I'd try it gladly if the Kolkar would sit still long enough. The Earth Mother gives seed to anyone, but not everyone wants to plant it.", fx = { align = { light = 1 } } },
         { text = "Raiders understand swords better than seed.", next = "BACK", reply = "Perhaps they do, and Sergra's soldiers would agree with you. I only bake the bread, so I'll leave the swords to those who carry them.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -663,7 +663,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else, Moorane.", next = "BACK" } },
     },
     fuss = {
-      lines = { { id = "fu_default", text = "Of course I do, somebody has to, and the soldiers here think a strip of dried kodo and a swallow of grog counts as supper. Now look at me, little one, and tell me when you last sat down to a proper meal." } },
+      lines = { { id = "fu_default", text = "I do, because somebody has to, and the soldiers here think a strip of dried kodo and a swallow of grog counts as supper. Now look at me, little one, and tell me when you last sat down to a proper meal." } },
       choices = {
         { text = "This morning, truthfully, and I eat well.", next = "fu_well", fx = { affinity = 1, trait = { honest = 1 } } },
         { text = "I can't remember, to tell the truth.", next = "fu_forgot", fx = { affinity = 2 } },
@@ -844,7 +844,7 @@ P:NPC {
     },
   },
   topics = {
-    _none = { { id = "tp_none", text = "Never heard of it, pal, and if I can't sell it or stable it, I'm not interested." } },
+    _none = { { id = "tp_none", text = "Can't say I know it, pal, and if I can't sell it or stable it, I'm not interested." } },
     background = { { id = "tp_bg", text = "I shoveled for the Ratchet caravans until I figured out the guy holding the ledger never touches the shovel. Now I hold the ledger, pal, and also the shovel, because labor's expensive." } },
     advice = { { id = "tp_ad", text = "Read the contract before you sign it, pal, and especially the part under the kodo stain." } },
     steamwheedle = { { id = "tp_steam", next = "costs_cartel", text = "The Cartel's my boss, my insurance and my landlord all at once, pal, and it costs about what that sounds like." }, { id = "tp_steam2", text = "Neutral and profitable, that's the Cartel, and I'm both, on a good day." } },

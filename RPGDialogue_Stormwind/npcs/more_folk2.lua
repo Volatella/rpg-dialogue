@@ -176,7 +176,7 @@ P:NPC {
     rumors = { { id = "tp_x_rumors", text = "A hunter came through with a white wolf she swore she'd found in Dun Morogh's high passes. I've never seen its like, and I've been looking ever since." } },
     background = { { id = "tp_bg", text = "Raised among the rams of Dun Morogh, and stubborn as one. Ask anyone in the district." } },
     advice = { { id = "tp_ad", text = "Feed yer beast before ye feed yerself, and it'll never forget it." } },
-    _none = { { id = "tp_none", text = "I know beasts, {g:lad|lass}, not that. Ask me something with fur on it." } },
+    _none = { { id = "tp_none", text = "Beasts are my trade, {g:lad|lass}, not that. Ask me something with fur on it." } },
   },
 }
 
@@ -220,7 +220,7 @@ P:NPC {
         { id = "h_again2", text = "Mind ye don't point anything at the window. Now, what is it?" },
       },
       choices = {
-        { text = "A gunsmith should stamp his name on every barrel he sells.", next = "BACK", reply = "Aye, an' mine's on every one o' these, for I'll answer for the lot.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A gunsmith should stamp his name on every barrel he sells.", next = "BACK", reply = "Right ye are, an' mine's on every one o' these, for I'll answer for the lot.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell a cracked barrel to a human; he'll never know.", next = "BACK", reply = "He'll know when it bursts in his face, an' then the whole district'll know who sold it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your guns.", next = "BUSINESS" },
         { text = "Are guns really better than bows?", next = "bows" },
@@ -345,7 +345,7 @@ P:NPC {
         { id = "q7_gnome_l0", text = "Gnomes make cleverer guns, which isnae the same thing at all. A gnomish rifle has nine movin' parts where a dwarf's has three, an' every one o' the extra six is another way tae lose a finger." },
       },
       choices = {
-        { text = "A gnome would say the six are improvements.", next = "q7_gnome2", when = { race = "Gnome" }, reply = "Aye, an' every gnome who's said it tae me had all ten fingers, so I'll grant ye the argument's still open." },
+        { text = "A gnome would say the six are improvements.", next = "q7_gnome2", when = { race = "Gnome" }, reply = "Och, every gnome who's said it tae me had all ten fingers, so I'll grant ye the argument's still open." },
         { text = "So you'd never sell a gnomish gun?", next = "q7_gnome2" },
       },
     },
@@ -364,7 +364,7 @@ P:NPC {
     advice = { { id = "tp_x_advice", text = "Keep yer powder dry and yer barrel clean, and never point it at anything ye wouldn't pay to replace." } },
     background = { { id = "tp_bg", text = "Born in Ironforge, apprenticed to a gunsmith, and sent south to sell to the humans. Best thing that ever happened to me." } },
     trade = { { id = "tp_trade", text = "Guns, powder and shot. Everything else is just something ye wear while ye shoot." } },
-    _none = { { id = "tp_none", text = "Never heard of it. Is it loud? If it's not loud, I don't know it." } },
+    _none = { { id = "tp_none", text = "Doesn't ring a bell. Is it loud? If it's not loud, I don't know it." } },
   },
 }
 
@@ -734,7 +734,7 @@ P:NPC {
     third = "{name} met Heinrich Stone, the blade merchant of Old Town.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you, friend. I've a short blade on the rack with a balance I think your hand will like." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a welcome face. I've a short blade on the rack with a balance I think your hand will like." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Blades again? They're sharp and so am I today, so buy or move along." },
     { id = "g_x1", when = { class = { "WARRIOR", "PALADIN" } }, text = "There's a hand that knows a hilt. Try anything on the rack, and tell me if the balance offends you." },
     { id = "g_x2", when = { timeOfDay = "night" }, text = "Late for buying steel, friend. I'll sell it, but I'll ask what the hurry is." },
@@ -1250,7 +1250,7 @@ P:NPC {
       },
       choices = {
         { text = "Westfall, to help the militia.", next = "q7_spare2", fx = { trait = { brave = 1 } }, reply = "Westfall. Then you're bound where the masons went, and I hope you meet kinder folk than they've become." },
-        { text = "Duskwood, if I've the nerve.", next = "q7_spare2", when = { minLevel = 18 }, reply = "Mind the dark there, friend; it's not the kind a lamp fixes." },
+        { text = "Duskwood, if I've the nerve.", next = "q7_spare2", when = { minLevel = 18 }, reply = "Careful of the dark there, friend; it's not the kind a lamp fixes." },
         { text = "Nowhere in particular.", next = "q7_spare2", reply = "Nowhere's where I've been these ten years, and it's crowded." },
         { text = "To a bed, and a long sleep.", next = "q7_spare2", fx = { trait = { witty = 1 } }, reply = "Now that's a destination I remember fondly." },
       },
@@ -1331,7 +1331,7 @@ P:NPC {
       lines = { { id = "d6_smith_a", text = "Ironforge forges for weight and Stormwind forges for show, and that's nae as unkind as it sounds. A human knight wants to be seen on the field and a dwarf wants to walk off it, and the best armour in this hall does both." } },
       choices = {
         { text = "Which matters more, in the end?", next = "d6_smith2" },
-        { text = "Spoken like a dwarf.", next = "BACK", reply = "Aye, an' I'll take that as the compliment it is. Dwarven armour is meant tae bring ye home." },
+        { text = "Spoken like a dwarf.", next = "BACK", reply = "I'll take that as the compliment it is. Dwarven armour is meant tae bring ye home." },
         { text = "Let's turn to something else.", next = "BACK" },
       },
     },
@@ -1844,7 +1844,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, {g:brother|sister}. You have fought well since we last spoke, and the hall is glad of you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'd not trust you to hold a line, and I'll not pretend otherwise." },
     { id = "g_default", text = "Ishnu-alah. This hall is for those who have fought under the Alliance's banners. If you are one, be welcome; if you are not yet, be patient." },
-    { id = "g_2", when = { metBefore = true }, text = "You have returned. The hall has not changed, and I have not moved." },
+    { id = "g_2", when = { metBefore = true }, text = "Returned, then. The hall has not changed, and I have not moved." },
     { id = "g_3", when = { race = "NightElf" }, text = "Elune-adore, {g:brother|sister}. It is good to hear a voice from home among so much stone." },
   },
   notice = {
@@ -1884,7 +1884,7 @@ P:NPC {
       },
     },
     d6_humans = {
-      lines = { { id = "d6_humans_a", text = "That they are brave and very loud, and that they forget quickly, which may be how they stay brave. Your footmen will march into a battle that killed their fathers, singing, and my sisters do not understand how." } },
+      lines = { { id = "d6_humans_a", text = "We think them brave and very loud, and we see that they forget quickly, which may be how they stay brave. Your footmen will march into a battle that killed their fathers, singing, and my sisters do not understand how." } },
       choices = {
         { text = "Short lives make for bold soldiers.", next = "BACK", reply = "Bold, and quick to forgive themselves. My sisters find it strange, and I find it a little enviable." },
         { text = "Do you understand it?", next = "d6_humans2" },
@@ -1936,7 +1936,7 @@ P:NPC {
     },
     learned = {
       lines = {
-        { id = "learned_1", text = "That the forest has eyes, and that a tree they felled at dusk might cost them four by dawn. It did not stop them. It has slowed them, and I have learned to count that as a victory." },
+        { id = "learned_1", text = "They learned that the forest has eyes, and that a tree they felled at dusk might cost them four by dawn. It did not stop them. It has slowed them, and I have learned to count that as a victory." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -2686,7 +2686,7 @@ P:NPC {
     },
     e3_pub2 = {
       lines = {
-        { id = "e3_pub2_l0", text = "Aye, an' he's never once asked. He sets down my mug an' leaves the bottle, an' on the day the mine fell he sets down two, an' I drink one an' leave the other for my brother." },
+        { id = "e3_pub2_l0", text = "He's never once asked, no. He sets down my mug an' leaves the bottle, an' on the day the mine fell he sets down two, an' I drink one an' leave the other for my brother." },
       },
       choices = {
         { text = "That's a good barkeep. Something else.", next = "BACK" },
@@ -3210,7 +3210,7 @@ P:NPC {
     },
     farmers = {
       lines = {
-        { id = "farmers_1", text = "That the Defias take what they please west of the river, and that the militia at Sentinel Hill is brave and thin on the ground. One fellow bought a shirt for his son and wouldn't say where the boy was going." },
+        { id = "farmers_1", text = "They tell me the Defias take what they please west of the river, and that the militia at Sentinel Hill is brave and thin on the ground. One fellow bought a shirt for his son and wouldn't say where the boy was going." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -3322,7 +3322,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! I knew you'd come back to the leather end, and I've a jerkin that'll fit you like a second skin." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well, look who it is. Look all you like, but don't come asking me to sell against Aldric for your sake." },
     { id = "g_default", text = "Hello there! Leather's at this end, and don't let Aldric catch your eye on the way past." },
-    { id = "g_2", when = { metBefore = true }, text = "You came back to the right counter, I see. Good." },
+    { id = "g_2", when = { metBefore = true }, text = "Right counter this time, I see. Good." },
     { id = "g_3", when = { class = { "ROGUE", "HUNTER", "DRUID" } }, text = "Now you look like someone who moves for a living. Come and feel this jerkin." },
   },
   notice = {
@@ -4152,7 +4152,7 @@ P:NPC {
       },
       choices = {
         { text = "Small comforts hold a city together.", next = "BACK", reply = "I'll tell my mother someone agreed with me.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "There's a war on, and you're selling cheese.", next = "BACK", reply = "I know there is. Soldiers eat cheese too, friend, and I'd sooner feed them than be no use at all.", fx = { align = { light = -1 } } },
+        { text = "There's a war on, and you're selling cheese.", next = "BACK", reply = "There is, and soldiers eat cheese too, friend. I'd sooner feed them than be no use at all.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -4400,7 +4400,7 @@ P:NPC {
     third = "{name} met Erika Tate, who sells cooking supplies at the Pig and Whistle Tavern in Stormwind's Old Town.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again, and nobody's been poisoned, so you must be cooking it right. Take what you need from the slate." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and nobody's been poisoned, so you must be cooking it right. Take what you need from the slate." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yes? The price is on the slate, and the slate doesn't haggle, so pay and be off." },
     { id = "g_default", text = "Afternoon. Spices, flour, salt and oil, all at the price on the slate. The slate doesn't argue, and neither do I." },
     { id = "g_2", when = { metBefore = true }, text = "Back again? Then the last lot can't have poisoned anyone. What do you need?" },
@@ -5948,7 +5948,7 @@ P:NPC {
     },
     odd = {
       lines = {
-        { id = "odd_1", text = "I keep a slate. A gnome wanted forty candles and wouldn't say why. A paladin wanted a symbol of kings and had no idea what one was for. And a gentleman from the Lamb asked what I'd charge for a shard of something I don't sell and won't name." },
+        { id = "odd_1", text = "It's all on my slate. A gnome wanted forty candles and wouldn't say why. A paladin wanted a symbol of kings and had no idea what one was for. And a gentleman from the Lamb asked what I'd charge for a shard of something I don't sell and won't name." },
       },
       choices = {
         { text = "What did you tell the gentleman?", next = "lamb" },
@@ -6086,7 +6086,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah. You have returned, and I have a great many more questions, so please sit." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I will teach you, since Lilyssia asks it, but I find I have few questions for you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come again. I will teach you, since Lilyssia asks it, but I find I have few questions for you." },
     { id = "g_default", text = "Ishnu-alah. You have come to learn, or to buy, and Maria tells me I must ask which before I begin talking." },
     { id = "g_2", when = { metBefore = true }, text = "You return. Good. I have thought of more questions since you left." },
     { id = "g_3", when = { race = "NightElf" }, text = "Elune-adore, {g:brother|sister}. It is restful to hear my own tongue among so much stone." },
@@ -6281,7 +6281,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good day again. Your hems are straight this time, and I am pleased to see it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Your hem is down again, and I find I have no wish to point it out." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you are back. Your hem is down again, and I find I have no wish to point it out." },
     { id = "g_default", text = "Good day to you." },
     { id = "g_2", when = { metBefore = true }, text = "Good day again. Your hem has come down on the left, and I shall try not to look at it." },
     { id = "g_3", when = { race = "NightElf" }, text = "Ishnu-alah. It is good to see one of our own in this quarter of stone and smoke." },

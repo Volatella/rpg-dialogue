@@ -16,7 +16,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Come in and mind the bolts. The healers ask after you, you know, because your cloth always arrives when it is needed most." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back with more? Set down what you've brought and I'll count it, and I'll count it twice, {class}, as I do for everyone now." },
-    { id = "g_drag", text = "Mind the bolts of cloth on the floor, {class}. Every one of them will be bandages someday." },
+    { id = "g_drag", text = "Step around the bolts of cloth on the floor, {class}. Every one of them will be bandages someday." },
     { id = "g_wool", when = { questActive = TODO_QUEST("A Donation of Wool") }, text = "Wool, is it? Set it on the table and I'll count it in front of you." },
     { id = "g_rune", when = { questDone = TODO_QUEST("A Donation of Runecloth") }, text = "Runecloth from you again, I hope. The healers never stop asking for it." },
     { id = "g_away", when = { away = 21 }, text = "The pile's gone down twice in the {away} you've been gone. Bandages go fast in a city full of soldiers who think a sparring match isn't finished until somebody bleeds." },

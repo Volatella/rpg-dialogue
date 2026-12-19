@@ -235,7 +235,7 @@ P:NPC {
         { id = "mf_default", text = "Not forgotten, never that, only buried. Since all these strange happenings began, every lord and captain in Stormwind wants a book, a map or an opinion by Tuesday, and a quiet man at the edge of the world gets pushed to the bottom of the pile." },
       },
       choices = {
-        { text = "The man watching the Portal should come first.", next = "BACK", reply = "I keep saying so, but the man watching the Portal doesn't have a seat at court. I'll keep looking for those essays, I promise you.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The man watching the Portal should come first.", next = "BACK", reply = "I've said it at court until I'm hoarse, but the man watching the Portal doesn't have a seat there. I'll keep looking for those essays, I promise you.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Stormwind's lords keep the city standing. They come first.", next = "BACK", reply = "They keep it standing, I'll grant, and they do love to remind me of it while they wait for their maps. Nethergarde can wait a day, I suppose.", fx = { align = { order = 1 } } },
         { text = "What strange happenings?", next = "happenings" },
       },

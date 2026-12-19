@@ -47,7 +47,7 @@ P:NPC {
 
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "That the fish decides when the fight starts, not you, and if you yank too early you lose him. I've watched young soldiers lose a hundred fights by swinging too soon, and I've never seen one lose by waiting a breath longer." } },
+      lines = { { id = "xwarcl_default", text = "Fishing taught me the fish decides when the fight starts, not you, and if you yank too early you lose him. I've watched young soldiers lose a hundred fights by swinging too soon, and I've never seen one lose by waiting a breath longer." } },
       choices = {
         { text = "You're right. Patience wins more fights than strength.", next = "BACK", reply = "Now there's a soldier who'd make a fisher, given a few quiet years. Sit with that thought a while, and the fights will come to you.", fx = { align = { order = 1 } } },
         { text = "Waiting gets you killed. Strike first and strike hardest.", next = "BACK", reply = "The last soldier told me the same, and the snapper took his line and half his pole. Strike first if you like, kid, but strike at the right time.", fx = { align = { order = -1 } } },
@@ -236,7 +236,7 @@ P:NPC {
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Darkmoon Faire comes through sometimes and sets up a fishing contest, and the youngsters always think they can beat old Heming. They never do." } },
     second_war = { { id = "tp_second_war", text = "I was fishing these waters during the Second War, and the orc ships scared the fish worse than they scared me. The snapper didn't come back for a whole season." } },
     theramore = { { id = "tp_theramore", text = "I fished off Theramore once, and the fish there are fat and lazy and practically jump into the boat. Proudmoore's people don't know what they've got." } },
-    _none = { { id = "tp_none", text = "Never heard of it, and if it doesn't swim, I don't much care." } },
+    _none = { { id = "tp_none", text = "Can't say I know it, and if it doesn't swim, I don't much care." } },
   },
 }
 

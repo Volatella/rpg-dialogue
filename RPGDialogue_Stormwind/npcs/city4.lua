@@ -264,7 +264,7 @@ P:NPC {
       },
     },
     army_letter = {
-      lines = { { id = "al_default", text = "That the army stands with Lakeshire and I'd carry his words to the throne. The rest I wrote in confidence. Don't break the seal on the road." } },
+      lines = { { id = "al_default", text = "I wrote that the army stands with Lakeshire and that I'd carry his words to the throne. The rest I wrote in confidence. Don't break the seal on the road." } },
       choices = {
         { text = "I wouldn't.", next = "BACK", reply = "Good. Carry it straight to Lakeshire, and the Magistrate will thank you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I make no promises about seals, General.", next = "BACK", reply = "In that case I'll find another courier, and you'll hand that letter back. Seals are a soldier's word.", fx = { align = { honor = -1 } } },
@@ -859,7 +859,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Your animal stays by the door, and you'll keep your bow unstrung while you're in the throne room." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid in the throne room. You'll keep whatever shape you walked in with, because a bear before the king is not something my guards are paid to handle." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "You've the cellar's smell on you. You'll leave whatever follows you at the doors of the Keep, and you'll keep your hands where my guards can see them." },
-        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I know exactly what you are, and I don't care who vouched for you. Stand where my guards can see you and keep that creature out of this hall." },
+        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "Don't think I can't tell what you are, and I don't care who vouched for you. Stand where my guards can see you and keep that creature out of this hall." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You again. You've given my guards no cause yet, so you may speak, but you'll do it from right where you stand." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman in the throne room. Behave as though you know where you are standing, and keep your spirits outside the hall." },
       },
@@ -1006,7 +1006,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Something with berries in it, and I'd charge the same as for anything else. My foot says walk faster and my wife says sell more, so if you like it, tell your friends in the Park." } },
       choices = {
         { text = "I'll tell them. A city should feed everyone who walks it.", next = "BACK", reply = "Bless you, friend. Tell them Thomas's rolls are worth the walk.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "My friends gather their own food, Thomas. They don't need your rolls.", next = "BACK", reply = "Of course, friend, but if they ever change their minds, the berry rolls are fresh at dawn.", fx = { align = { honor = -1 } } },
+        { text = "My friends gather their own food, Thomas. They don't need your rolls.", next = "BACK", reply = "Fair enough, friend, but if they ever change their minds, the berry rolls are fresh at dawn.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1023,7 +1023,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Not much, because it's dry as parchment and tastes of nothing, and folk come back to mine within the week. Still, every time I see a mage pull a loaf from the air, my feet ache a little more." } },
       choices = {
-        { text = "A good trade is worth keeping, even when magic is easier.", next = "BACK", reply = "I keep telling myself so, friend, every time a mage conjures a loaf.", fx = { align = { order = 1 } } },
+        { text = "A good trade is worth keeping, even when magic is easier.", next = "BACK", reply = "Every time a mage conjures a loaf, friend, I tell myself the same.", fx = { align = { order = 1 } } },
         { text = "If magic does the job better, the trade should change.", next = "BACK", reply = "Maybe it will, friend, but not before my foot gives out. Good bread doesn't conjure.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

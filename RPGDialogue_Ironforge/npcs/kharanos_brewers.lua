@@ -246,7 +246,7 @@ P:NPC {
   },
 
   topics = {
-    _none = { { id = "tp_none", text = "Never heard of it, an' I'd wager the Thunderbrews haven't either." } },
+    _none = { { id = "tp_none", text = "Can't say I know it, an' I'd wager the Thunderbrews haven't either." } },
   },
 }
 
@@ -756,7 +756,7 @@ P:NPC {
     },
     dd_oz_leper = {
       lines = {
-        { id = "dd_oz_leper1", text = "I know, and I know you had to, because they're past reasoning with while the sickness is in them. That's exactly why Razzle and I work through the night on the Recombobulator, so one day nobody will have to choose between their own skin and a sick neighbour's." },
+        { id = "dd_oz_leper1", text = "Don't apologise; you had to, because they're past reasoning with while the sickness is in them. That's exactly why Razzle and I work through the night on the Recombobulator, so one day nobody will have to choose between their own skin and a sick neighbour's." },
       },
       choices = {
         { text = "I'll help with the cure, then, not just the killing.", next = "BACK", reply = "Oh, wonderful! Every helper raises our odds by at least four percent, and I've done the sums.", fx = { affinity = 1, align = { light = 1 } } },
@@ -878,7 +878,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Yer beast's stall is clean an' the straw's fresh, for I like a rider who looks after their animal." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yer beast can stay, for it's done nothin' wrong. Ye, on the other hand, can mind yer manners in my stables." },
-    { id = "g_default", text = "Mind the cub, he's sleepin', an' mind the ram, he's not. What can I do for ye?" },
+    { id = "g_default", text = "Hush fer the cub, he's sleepin', an' watch the ram, he's not. What can I do for ye?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Yer beast'll be glad o' the straw, I'd wager." },
   },
 

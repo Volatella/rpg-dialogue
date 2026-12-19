@@ -256,7 +256,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You have the hunger, and the patience to feed it slowly. Few warlocks have both, and fewer live long enough to use them." },
+      { id = "dp_rg", text = "The hunger is in you, and the patience to feed it slowly. Few warlocks have both, and fewer live long enough to use them." },
     },
     grievance = {
       { id = "dp_gv", text = "You've been tiresome, and the tiresome have a way of becoming sacrifices. Mend your manner." },

@@ -40,7 +40,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_maybell_default", text = "It crosses my mind every time one rides past, and then I think about Tommy Joe on the other side of the river and I stay put. Running off is only romantic if you're running toward something, and he's right here." } },
       choices = {
-        { text = "Your family needs you. Don't throw that away lightly.", next = "BACK", reply = "I know they do, and I'd not leave them for anything in the world. But I'll not give up Tommy Joe either.", fx = { align = { order = 1 } } },
+        { text = "Your family needs you. Don't throw that away lightly.", next = "BACK", reply = "They do, and I'd not leave them for anything in the world. But I'll not give up Tommy Joe either.", fx = { align = { order = 1 } } },
         { text = "Follow your heart, Maybell. Rules are no reason to stay.", next = "BACK", reply = "My heart's right across the river, so it hasn't far to go. I'll stay, but thank you for saying it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -216,7 +216,7 @@ P:NPC {
       },
       choices = {
         { text = "Good for you.", next = "BACK", reply = "I'll tell Tommy Joe you said so. He'll grin all day.", fx = { affinity = 2, align = { order = -1 } } },
-        { text = "Feud or no feud, your families deserve the truth.", next = "BACK", reply = "I know they do, and they'll get it one day. Just not before Pa's had his supper.", fx = { align = { order = 1 } } },
+        { text = "Feud or no feud, your families deserve the truth.", next = "BACK", reply = "Aye, and they'll get it one day. Just not before Pa's had his supper.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

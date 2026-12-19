@@ -25,7 +25,7 @@ P:NPC {
     { id = "g_mate", when = { questActive = TODO_QUEST("Gyromast's Revenge") }, text = "Where be me first mate? Bring him round, and quick, or it's shackles and sharks for ye!" },
     { id = "g_away", when = { away = 14 }, text = "Back after {away}! I thought the Threshadons had ye, I did, and I'd started composin' a shanty about it." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've filled out yer boots since ye fetched me key, landlubber. Ye could almost crew a proper ship now." },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear ye've been spinnin' tall tales up and down the coast. That's a proper pirate's habit, and I approve!" },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "A wee bird tells me ye've been spinnin' tall tales up and down the coast. That's a proper pirate's habit, and I approve!" },
   },
 
   notice = {

@@ -515,7 +515,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you're back. Good, because you're the only one who brings iron instead of advice." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Make it quick. Oslow says I'm to be civil to you, and I'm trying." },
     { id = "g_x1", when = { questActive = TODO_QUEST("The Everstill Bridge") }, text = "Fetching iron for Oslow, are you? Good. We're down to bent nails and what Dmitri can beg." },
-    { id = "g_default", text = "Mind the stones, {class}. They're heavier than they look." },
+    { id = "g_default", text = "Those stones are heavier than they look, {class}." },
     { id = "g_back", when = { metBefore = true }, text = "Look who's still standing. Good." },
     { id = "g_tools", when = { questActive = TODO_QUEST("The Lost Tools") }, text = "You're after Oslow's toolbox? It went down with the boat, off the end of the pier. Good luck to you." },
   },
@@ -1138,7 +1138,7 @@ P:NPC {
     prices = {
       big = true,
       lines = {
-        { id = "prices_1", text = "I know how they look. But I pay the gryphon master and the wagoner before I see a copper, and I lose one load in three, and I've not raised a price this year that didn't go up on me first." },
+        { id = "prices_1", text = "They look dear, don't they? But I pay the gryphon master and the wagoner before I see a copper, and I lose one load in three, and I've not raised a price this year that didn't go up on me first." },
       },
       choices = {
         { text = "That's fair. You're keeping the trades alive here.", next = "BACK", reply = "I'd rather be thought honest than cheap, and I'm glad you see it.", fx = { align = { light = 1 }, affinity = 1 } },

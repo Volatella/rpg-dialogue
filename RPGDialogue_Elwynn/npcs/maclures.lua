@@ -168,7 +168,7 @@ P:NPC {
       },
     },
     feud_know = {
-      lines = { { id = "fk_default", text = "I know they're Stonefields and I'm a Maclure, and that's all the knowing I need. Gramma Stonefield could tell you her version, I expect, and every word of it would be wrong." } },
+      lines = { { id = "fk_default", text = "They're Stonefields and I'm a Maclure, and that's all the knowing I need. Gramma Stonefield could tell you her version, I expect, and every word of it would be wrong." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { skeptical = 1 } } } },
     },
     feud_bury = {
@@ -229,7 +229,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Know whose land you're standing on. Out here, with Stonefields across the fence, it matters plenty." } },
     maybell_tommy = { { id = "tp_mt", text = "What's that? My Maybell and who? I'll not hear gossip about my own daughter, and I'll not hear that name.", next = "feud" } },
     defias = { { id = "tp_defias", text = "The Defias cross my land at night, but they'll not cross it with my grapes." } },
-    _none = { { id = "tp_none", text = "Never heard of it, and I'm not sure I want to. Ask in Goldshire." } },
+    _none = { { id = "tp_none", text = "Can't say I know it, and I'm not sure I want to. Ask in Goldshire." } },
     heroes_vigil = { { id = "tp_heroes_vigil", text = "My grandfather's name is on the stone at Stone Cairn Lake, and I'll have you know there isn't a Stonefield beside it. Make of that what you like." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Faire buys our wine by the barrel when it's at Goldshire, and they pay in honest coin. I'd sell to them before I'd sell to certain folk across the river." } },
     holy_light = { { id = "tp_holy_light", text = "I pray to the Light every morning for a good harvest and a sensible daughter. The harvest comes most years." } },

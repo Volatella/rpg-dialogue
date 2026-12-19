@@ -127,7 +127,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there something more you would ask? I have time; the tree grows slowly, and so do my answers." },
-        { id = "h_again2", text = "I am listening, though my mind is half on the soil." },
+        { id = "h_again2", text = "Speak, though my mind is half on the soil." },
       },
       choices = {
         { text = "The timberlings here seem angry.", next = "timber" },
@@ -253,7 +253,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I'm standing straighter every day, friend, and I still think of you each time I take a step." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Forgive me, but I'm tired, and the venom still aches, so please say what you need." },
     { id = "g_road", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") } }, text = "Forgive me for not rising, friend. The venom has made my legs into water." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! I'm standing now, mostly, and I have you to thank for it." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello again! I'm standing now, mostly, and I have you to thank for it." },
   },
 
   notice = {
@@ -317,7 +317,7 @@ P:NPC {
         { id = "xma_default", text = "A spell? I would not know, and forgive me, I am not sure I want to learn it from a stranger's magic. Dirania is bringing a remedy of herbs, and our people trust herbs more than spells." },
       },
       choices = {
-        { text = "Herbs it is. I won't interfere.", next = "BACK", reply = "I am sorry to be so wary of your magic. Dirania knows these herbs better than anyone.", fx = { align = { order = 1 } } },
+        { text = "Herbs it is. I won't interfere.", next = "BACK", reply = "Forgive me for being so wary of your magic. Dirania knows these herbs better than anyone.", fx = { align = { order = 1 } } },
         { text = "If she's late, I'm trying the spell.", next = "BACK", reply = "Please do not, for I would rather be poisoned by a spider than by a spell. She will not be late, I hope.", fx = { align = { order = -1 } } },
         { text = "What happened in the cave?", next = "cave" },
       },
@@ -345,7 +345,7 @@ P:NPC {
     },
     dd_spiders = {
       lines = {
-        { id = "dds_default", text = "I keep dreaming of their legs on the stone, and then I wake and remember that there are fewer of them now. Thank you for that, though I hope it wasn't on my account alone." },
+        { id = "dds_default", text = "Every night I dream of their legs on the stone, and then I wake and remember that there are fewer of them now. Thank you for that, though I hope it wasn't on my account alone." },
       },
       choices = {
         { text = "After what they did to you, they had it coming.", next = "BACK", reply = "That's kind of you to say, though I'm not sure the spiders knew they were doing anything wrong. Still, I won't pretend I'm sorry.", fx = { align = { light = -1 } } },

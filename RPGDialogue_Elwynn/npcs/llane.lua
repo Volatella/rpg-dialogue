@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you, recruit. Come, I'll show you a guard stance that'll save your life someday." },
+    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Back for more, recruit? Come, I'll show you a guard stance that'll save your life someday." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'll train you, because that's my duty, but I don't have to like it." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I stood in a shield line in the Second War and watched a demon walk through it like it was paper. Don't bring one into my yard." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "You let something else bleed for you, and then you call it fighting. I've no respect for that, and I'll not pretend I have." },

@@ -65,7 +65,7 @@ P:NPC {
     },
     d2_bad2 = {
       lines = {
-        { id = "d2_bad2_1", text = "That the grain from Andorhal was safe, signed by a magistrate who had looked at it and seen nothing wrong. I was a clerk who filed that report, and I've filed my own reports very differently ever since." },
+        { id = "d2_bad2_1", text = "The report said the grain from Andorhal was safe, signed by a magistrate who had looked at it and seen nothing wrong. I was a clerk who filed that report, and I've filed my own reports very differently ever since." },
       },
       choices = {
         { text = "You couldn't have known.", next = "BACK", reply = "No one could, and that is the lesson. Assume the grain is poisoned, and you'll be wrong less often." },
@@ -232,7 +232,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're late again, and unwelcome besides. Stand at the back and try not to summon anything." },
     { id = "g_default", text = "If you're not a warlock, you're in the wrong room, and if you are, you're late." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Another student. Show me what you've learned, and then I'll show you how little it is." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned, which means you either learned something or forgot it, and we shall shortly see which." },
+    { id = "g_back", when = { metBefore = true }, text = "Returned, I see, which means you either learned something or forgot it, and we shall shortly see which." },
     { id = "g_taint", when = { class = "WARLOCK", taint = { min = 40 } }, text = "You reek of the Nether, student, the way a drunk reeks of the cask. Stand over there, downwind of my circles, until I've decided what to do about you." },
   },
 
@@ -743,7 +743,7 @@ P:NPC {
       },
     },
     old2 = {
-      lines = { { id = "o2_default", text = "I hear it weekly, and I take no pleasure in the answer. Royal Overseer Bauhaus keeps the census of who we were, so if you want your old name set down somewhere, take it to him, because a bank can only record what you bring it now." } },
+      lines = { { id = "o2_default", text = "That question comes weekly, and I take no pleasure in the answer. Royal Overseer Bauhaus keeps the census of who we were, so if you want your old name set down somewhere, take it to him, because a bank can only record what you bring it now." } },
       choices = {
         { text = "Then I'll start again with what I have.", next = "BACK", fx = { affinity = 1 } },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1207,7 +1207,7 @@ P:NPC {
         { id = "w3_lost_1", text = "Lost one? I've lost dozens, to the canal mostly, and one to a rat the size of a dog who ran off with a satchel of cheese meant for a troll customer. The cheese was gone in a moment, but I found the satchel a week later by the Apothecarium drain, and it was still perfectly sound!" },
       },
       choices = {
-        { text = "You're proud the satchel survived the rat.", next = "BACK", reply = "Of course I am, because that's the whole point of a good bag! I told the next six customers about it." },
+        { text = "You're proud the satchel survived the rat.", next = "BACK", reply = "Proud as can be, because that's the whole point of a good bag! I told the next six customers about it." },
         { text = "Rats the size of dogs? Where?", next = "w3_rats" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1299,7 +1299,7 @@ P:NPC {
       },
     },
     herbs = {
-      lines = { { id = "h2_default", text = "Of course they do, if you've got them in with your whetstone and your boots! You want a proper herb pouch, with the stiff sides, so the stalks lie flat and nothing leans on them." } },
+      lines = { { id = "h2_default", text = "They will, if you've got them in with your whetstone and your boots! You want a proper herb pouch, with the stiff sides, so the stalks lie flat and nothing leans on them." } },
       choices = {
         { text = "Do you stock one?", next = "herbs2" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1416,7 +1416,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there something further, darling, or are we simply admiring the stock?" },
-        { id = "h_again2", text = "Mind the sleeves while you talk." },
+        { id = "h_again2", text = "Watch the sleeves while you talk." },
         { id = "h_again3", text = "Yes, dear? I'm only pinning, and I can pin and listen at once." },
       },
       choices = {
@@ -1907,7 +1907,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Look, if you must. Don't touch the grain." },
     { id = "g_default", text = "Staves. Good wood, well cut. Have a look." },
     { id = "g_druid", when = { class = { "MAGE", "PRIEST", "WARLOCK", "SHAMAN", "DRUID" } }, text = "You'll want something to lean on and channel through. I've ash and yew both." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back. The staff held up, then, or you'd have come back sooner." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again. The staff held up, then, or you'd have come back sooner." },
   },
 
   notice = {
@@ -2096,7 +2096,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Thirsty again? The water's free from the canal, if you'd rather not pay for mine." },
     { id = "g_default", text = "Mushrooms and water. The finest the Undercity has to offer, which isn't saying much." },
     { id = "g_living", when = { race = { "Orc", "Troll", "Tauren" } }, text = "A living customer! You'll actually taste these. I'm almost jealous." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back for more, which either means they were good or you're not fussy. I shan't ask which." },
+    { id = "g_back", when = { metBefore = true }, text = "Back for more, which either means they were good or you're not fussy. I shan't ask which." },
   },
 
   notice = {
@@ -2693,7 +2693,7 @@ P:NPC {
     },
     w3_goblins = {
       lines = {
-        { id = "w3_goblins_1", text = "I know it, and I count on it. Anything I wish the Steamwheedle to believe, I write in plain Orcish, and anything that matters goes by a rider through the Barrens, who's never failed me yet." },
+        { id = "w3_goblins_1", text = "Believe me, I know, and I count on it. Anything I wish the Steamwheedle to believe, I write in plain Orcish, and anything that matters goes by a rider through the Barrens, who's never failed me yet." },
       },
       choices = {
         { text = "Clever, Bloodfist. Something else.", next = "BACK" },
@@ -3358,9 +3358,9 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've stepped round the mark. Splendid. I've a portal rune polished and waiting for a sensible student." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Stand on the mark, if you like. I can't promise what will arrive on top of you." },
-    { id = "g_default", text = "Mind the mark on the floor. That is where things arrive, and they do not look first." },
+    { id = "g_default", text = "Step around the mark on the floor. That is where things arrive, and they do not look first." },
     { id = "g_mage", when = { class = "MAGE" }, text = "A mage. Then you have walked here, I suppose, and you would like never to do so again." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned by the stairs. I had hoped to see you step out of the air by now." },
+    { id = "g_back", when = { metBefore = true }, text = "By the stairs again, I see. I had hoped to see you step out of the air by now." },
   },
 
   notice = {
@@ -3499,7 +3499,7 @@ P:NPC {
     },
   },
   topics = {
-    dalaran = { { id = "tp_dal", text = "I know its arrival mark as I know my own name. I shall very likely never use it again, and I keep it polished in my memory all the same." } },
+    dalaran = { { id = "tp_dal", text = "Its arrival mark I know as well as my own name. I shall very likely never use it again, and I keep it polished in my memory all the same." } },
     kirin_tor = { { id = "tp_kt", text = "They taught me to cross the world in a step, and then drew a line I may not cross. I admire the consistency of the first lesson more than the second." } },
     advice = { { id = "tp_ad", text = "Never open a door to a place you have only heard described. Go there on foot first, once, and look at the floor." } },
     forsaken = { { id = "tp_fs", text = "We have no pulse to steady before a casting, which is a real advantage. I mention it to living mages whenever they become tiresome." } },
@@ -3570,7 +3570,7 @@ P:NPC {
         { id = "h_mount", when = { class = "WARLOCK", minLevel = 60, questBefore = TODO_QUEST("Mor'zul Bloodbringer") }, text = "Martha Strain. You've come as far as this hall can take you, so I'll tell you what I tell very few. There's a human named Mor'zul Bloodbringer in the Burning Steppes, near the Altar of Storms, and he knows a working that will put a dreadsteed under you." },
       },
       again = {
-        { id = "h_again", text = "Mind the voidwalker in the corner, he's sulking. Now, what was it?" },
+        { id = "h_again", text = "Pay no heed to the voidwalker in the corner, he's sulking. Now, what was it?" },
         { id = "h_again2", text = "I can shelve and listen at once, and the books will mind their manners while I do." },
         { id = "h_again3", text = "Out with it before something in here gets bored." },
       },
@@ -3609,7 +3609,7 @@ P:NPC {
     },
 
     fel = {
-      lines = { { id = "fe_default", text = "Of course he does, because that's what they're for. A felhunter is a hound bred to hunt magic and eat it, which is why the mages upstairs go quiet when one walks by, and why you'll never lose one to a Scarlet's spells for long." } },
+      lines = { { id = "fe_default", text = "He does, because that's what they're for. A felhunter is a hound bred to hunt magic and eat it, which is why the mages upstairs go quiet when one walks by, and why you'll never lose one to a Scarlet's spells for long." } },
       choices = {
         { text = "Can I stop him eating the wrong things?", next = "BACK", reply = "Feed him from your own hand now and then, a scrap of mana, and he'll learn whose table to wait at. Kaal's hasn't learned yet, but Kaal's is a glutton." },
         { text = "Back to the books, then.", next = "BACK" },
@@ -3640,7 +3640,7 @@ P:NPC {
     },
     fond2 = {
       big = true,
-      lines = { { id = "f2_default", text = "That the demon likes them, and that it's loyal, when it is neither, and the moment the leash slips it will prove it. I tell every student so, and they nod, and then they give the thing a pet name. Do you think I'm too hard on them?" } },
+      lines = { { id = "f2_default", text = "They believe the demon likes them, and that it's loyal, when it is neither, and the moment the leash slips it will prove it. I tell every student so, and they nod, and then they give the thing a pet name. Do you think I'm too hard on them?" } },
       choices = {
         { text = "No. A leash is a leash. Never forget it.", next = "BACK", reply = "Then say that to yourself each night, and you may keep all your fingers.", fx = { align = { order = 1 } } },
         { text = "Yes. Even a demon answers to decent treatment.", next = "BACK", reply = "It answers to it, certainly, and takes note of it, and waits. But I've heard worse philosophies.", fx = { align = { order = -1 } } },

@@ -9,14 +9,14 @@ P:Pool {
   id = "ask_guard", role = "guard", askOnly = true,
   topics = {
     knows = {
-      { id = "kn1", text = "I hear a good deal standing at this post, and most of it I'd rather not have heard. Here's what I can speak to, if it helps you." },
+      { id = "kn1", text = "A guard hears a good deal standing at this post, and most of it I'd rather not have heard. Here's what I can speak to, if it helps you." },
       { id = "kn2", text = "You learn a town's business standing at its gate, whether you want to or not, so ask me about any of this and I'll tell you what came past." },
       { id = "kn_warm", when = { disposition = { min = 65 } }, text = "For you I'll tell what I can, and I won't make you fill out a report first." },
       { id = "kn_cold", when = { disposition = { max = 34 } }, text = "I'll answer what I'm paid to answer, and not a word past it." },
     },
     trade = {
       { id = "tr1", text = "I stand here, I watch the road, and I stop anyone who needs stopping, though most days nobody does, and those are the good days." },
-      { id = "tr2", text = "I keep the peace, {class}, which mostly keeps itself, but a guard has to be seen doing it or folk start to wonder." },
+      { id = "tr2", text = "The peace is my charge, {class}, and it mostly keeps itself, but a guard has to be seen doing it or folk start to wonder." },
       { id = "tr_cold", when = { disposition = { max = 34 } }, text = "I stop people who need stopping, and right now I'm deciding about you." },
     },
     advice = {
@@ -24,7 +24,7 @@ P:Pool {
       { id = "ad_w2_gnome", when = { race = "Gnome" }, text = "Don't leave any of your contraptions running unattended near the gate. The last one walked off on its own and we spent the afternoon chasing it." },
       { id = "ad_w2_nightelf", when = { race = "NightElf" }, text = "Folk here aren't used to someone who can vanish into the shadows the way your people do, so stay visible near the guardposts and save us all a fright." },
       { id = "ad_w2_troll", when = { race = "Troll" }, text = "Keep the voodoo for the hunting grounds, if you please. The peons start muttering every time a troll draws a circle in the dust." },
-      { id = "ad_w2_tauren", when = { race = "Tauren" }, text = "Mind the doorframes, friend, because this town was built by folk a head shorter than you, and I've seen more than one brave knocked senseless by a lintel." },
+      { id = "ad_w2_tauren", when = { race = "Tauren" }, text = "Duck under the doorframes, friend, because this town was built by folk a head shorter than you, and I've seen more than one brave knocked senseless by a lintel." },
       { id = "ad_w2_undead", when = { race = "Scourge" }, text = "Keep your hood up in the busier streets. It's nothing against you, but the children haven't got used to the Dark Lady's people yet." },
       { id = "ad_w2_orc", when = { race = "Orc" }, text = "If a fight finds you here, bring it to the guards before you bring it to your axe. The Warchief's law holds inside these walls the same as in Orgrimmar." },
       { id = "ad_w2_human", when = { race = "Human" }, text = "Keep your papers handy if you're heading north. The checkpoints past the Thandol Span have grown fussy since the trouble at Dun Modr." },
@@ -64,7 +64,7 @@ P:Pool {
       { id = "kn_cold", when = { disposition = { max = 34 } }, text = "I'll tell you what's common talk at the bar, and you'll pay for your drink like anyone else." },
     },
     trade = {
-      { id = "tr_w2_horde", when = { faction = "Horde" }, text = "I keep a fire for any who serve the Horde, and the stew's the same for an orc as for a tauren, though the tauren eat less meat and more of my bread." },
+      { id = "tr_w2_horde", when = { faction = "Horde" }, text = "There's a fire here for any who serve the Horde, and the stew's the same for an orc as for a tauren, though the tauren eat less meat and more of my bread." },
       { id = "tr_w2_alliance", when = { faction = "Alliance" }, text = "Soldiers, miners, pilgrims to the Cathedral and the odd lost gnome: I feed them all, and I water the ale only a little, whatever they tell you." },
       { id = "tr1", text = "I offer beds, bowls and a fire, and everything else folk bring in with them, news and mud and arguments, and I sweep up all three come morning." },
       { id = "tr2", text = "I listen for a living, if I'm honest, and the stew is just how I get paid for it." },
@@ -212,7 +212,7 @@ P:Pool {
     },
     trade = {
       { id = "tr1", text = "I keep the birds fed, the saddles sound and the riders from falling off, and most days I manage two out of the three." },
-      { id = "tr2", text = "I keep the routes open between here and every roost the birds know, and I count every rider back in at dusk." },
+      { id = "tr2", text = "My job is keeping the routes open between here and every roost the birds know, and I count every rider back in at dusk." },
       { id = "tr_horde", when = { faction = "Horde" }, text = "My wind riders are proud beasts, and they'll carry you across the Barrens if you treat them like warriors, not like mules." },
       { id = "tr_alliance", when = { faction = "Alliance" }, text = "The gryphons come from the Wildhammer stock in the Hinterlands, and they know it, so mind your manners in the saddle." },
     },
@@ -274,7 +274,7 @@ P:Pool {
     },
     trade = {
       { id = "tr1", text = "I keep things safe, yours and everyone else's, and safe is boring, {class}, but boring is the whole of the service." },
-      { id = "tr_cold", when = { disposition = { max = 34 } }, text = "I keep things safe for people I trust, and for everyone else I keep them safe anyway, but I keep a closer eye." },
+      { id = "tr_cold", when = { disposition = { max = 34 } }, text = "Things stay safe here for people I trust, and for everyone else I keep them safe anyway, but I keep a closer eye." },
     },
     advice = {
       { id = "ad1", text = "Don't carry everything you own into a dungeon. Leave some of it in the vault with me, because I'll still be here when you come back, which is more than I can promise for you." },
@@ -513,7 +513,7 @@ P:Pool {
   id = "ask_citizen", role = "citizen", askOnly = true,
   topics = {
     knows = {
-      { id = "kn1", text = "I keep my ears open even if I keep my head down, and you'd be surprised what drifts past. Here's what I can tell you." },
+      { id = "kn1", text = "Nobody notices someone who keeps their head down, and you'd be surprised what drifts past. Here's what I can tell you." },
       { id = "kn_cold", when = { disposition = { max = 34 } }, text = "I don't know you, so I'll stick to what everybody round here already knows." },
     },
     trade = {
@@ -547,7 +547,7 @@ P:Pool {
     },
     trade = {
       { id = "tr1", text = "I find people who need things done and people who can do them, and today, {class}, you look like the second sort." },
-      { id = "tr2", text = "I keep a list of troubles, and I hand them to whoever looks able, and then I wait and hope I chose well." },
+      { id = "tr2", text = "There's always a list of troubles on my desk, and I hand them to whoever looks able, and then I wait and hope I chose well." },
     },
     advice = {
       { id = "ad1", text = "Read the whole job before you take it, because the part at the bottom of the page is usually the part that bites." },

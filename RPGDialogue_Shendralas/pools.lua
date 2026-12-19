@@ -36,6 +36,6 @@ P:Pool {
     centaur = { { id = "yshendr_tp_centaur", text = "The centaur in the valley are cruel and loud. They do not understand what they walk upon." } },
 
     highborne = { { id = "t_highborne", text = "We were the Highborne, once, and proud of it. I still catch myself smoothing a robe that rotted away ten thousand years ago." } },
-    _none = { { id = "t_none", text = "I am sorry, stranger, I do not remember. So much is gone, and I am never sure which parts." } },
+    _none = { { id = "t_none", text = "Forgive me, stranger, I do not remember. So much is gone, and I am never sure which parts." } },
   },
 }

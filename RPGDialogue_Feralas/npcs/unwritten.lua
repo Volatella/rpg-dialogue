@@ -260,7 +260,7 @@ P:NPC {
       lines = { { id = "d_default", text = "So everyone tells us, and I'm sure they're right. I keep a sword, and Paige keeps me from using it, and between us we've done all right so far." } },
       choices = {
         { text = "Go home before your luck runs out.", next = "BACK", reply = "You sound like my mother. She'd like you.", fx = { align = { order = 1 } } },
-        { text = "Good for you. See it while you can.", next = "BACK", reply = "I keep saying so!", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Good for you. See it while you can.", next = "BACK", reply = "That's what I said!", fx = { affinity = 1, align = { order = -1 } } },
       },
     },
     xbest = {
@@ -611,7 +611,7 @@ P:NPC {
         { id = "yykri_back_d", text = "I don't know. Family's family, and a sister's wedding is a sister's wedding, but I think I'd stop being myself if I went back to sitting behind a counter in the Trade District." },
       },
       choices = {
-        { text = "Go home. Your sisters need you there.", next = "BACK", reply = "I know, I know. I'll write to Kelly tonight, and mean it.", fx = { align = { honor = 1 } } },
+        { text = "Go home. Your sisters need you there.", next = "BACK", reply = "You're right, you're right. I'll write to Kelly tonight, and mean it.", fx = { align = { honor = 1 } } },
         { text = "Stay. You've earned a life of your own.", next = "BACK", reply = "Thank you. I needed someone to say it who wasn't one of my sisters.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1258,7 +1258,7 @@ P:NPC {
   start = "hello",
   nodes = {
     hello = {
-      lines = { { id = "h_default", text = "I keep the outpost in thread and dye, and I tend the moonwell when the others are on patrol. It is quiet work, and I am glad of it." } },
+      lines = { { id = "h_default", text = "Thread and dye for the outpost come from me, and I tend the moonwell when the others are on patrol. It is quiet work, and I am glad of it." } },
       again = { { id = "h_again", text = "Softly, if you would, traveller; the moonwell is still, and I like to keep it so." } },
       choices = {
         { text = "Tending the moonwell is sacred work.", next = "BACK", reply = "It is. Thank you for honouring it.", fx = { align = { light = 1 } } },
@@ -1373,7 +1373,7 @@ P:NPC {
     thousand_needles = { { id = "tp_ythousand_needles", text = "The Needles lie to the east. The light there is harsh, and the tauren are kind." } },
     thalanaar = { { id = "tp_xthalanaar", text = "A small post on the edge of the Needles. Quiet, mostly, and I like it that way." } },
     moonwell = { { id = "tp_xmoonwell", text = "I tend it when the others are on patrol. It is quiet work." } },
-    _none = { { id = "tp_none", text = "I know little of that, traveller. Ask the Sentinels." } } },
+    _none = { { id = "tp_none", text = "That is beyond me, traveller. Ask the Sentinels." } } },
 }
 
 -- Miblon Snarltooth: gnoll guarding the Evoroot nursery.

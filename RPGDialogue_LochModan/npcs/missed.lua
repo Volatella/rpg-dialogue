@@ -17,7 +17,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, friend, and I am glad of it. There is a seat by the fire, and I kept it warm for you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have found your way back. There is a bed if you need one, and I will thank you to leave Daryl's stories to Daryl." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in Thelsamar, then. There is a bed if you need one, and I will thank you to leave Daryl's stories to Daryl." },
     { id = "g_default", text = "Be welcome at the Farstrider Lodge, {class}. There is a bed if you need one, and a seat by the fire if you only need to stop walking for a while." },
     { id = "g_back", when = { metBefore = true }, text = "You have found your way back to us. The loch has a way of drawing hunters twice, I have noticed." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "You keep late hours. The dwarves are long abed, and it is only the elf and the owls awake to greet you." },
@@ -220,7 +220,7 @@ P:NPC {
       },
       choices = {
         { text = "Will you keep her?", next = "w2_bench_keep" },
-        { text = "A hunter shouldn't abandon an injured beast.", next = "BACK", reply = "Aye, an' if that one comes back for her, she'll hear it from me first.", fx = { align = { honor = 1 } } },
+        { text = "A hunter shouldn't abandon an injured beast.", next = "BACK", reply = "Too right, an' if that one comes back for her, she'll hear it from me first.", fx = { align = { honor = 1 } } },
         { text = "A lame beast is no use to a hunter.", next = "BACK", reply = "That hunter's nae use tae a beast, then, an' I'll thank ye no' tae say it again near the kit.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -260,7 +260,7 @@ P:NPC {
         { id = "hp_default", text = "Ye feed it, ye keep it alive, an' ye dinnae let it go hungry, an' then ye wait a long while. A beast's loyalty grows slower than a beard an' falls out quicker, an' a beast that's been neglected too long will walk off one night an' no' come back." },
         { id = "hp_pet", when = { pet = { type = "Beast" } }, text = "Give {pet} here a moment, an' let me look at its eyes. Aye, it's fed, an' it trusts ye some, so keep doin' what ye're doin' an' it'll trust ye more, for loyalty grows slow an' falls out quick." },
       },
-      again = { { id = "hp_again", text = "Mind the bench. Was there more?" } },
+      again = { { id = "hp_again", text = "Careful of the bench. Was there more?" } },
       choices = {
         { text = "What should I feed it here at the Loch?", next = "hp_feed" },
         { text = "Can my beast learn tricks from wild beasts?", next = "hp_wild" },
@@ -301,7 +301,7 @@ P:NPC {
       choices = { { text = "That's a fine thing to say. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     scars = {
-      lines = { { id = "s_default", text = "Aye, an' every one's a lesson I only needed the once. This one across the thumb was a wolf pup who thought I was takin' his supper, an' he was right, so I've nae complaint." } },
+      lines = { { id = "s_default", text = "Aye, every one, an' each a lesson I only needed the once. This one across the thumb was a wolf pup who thought I was takin' his supper, an' he was right, so I've nae complaint." } },
       choices = {
         { text = "You don't hold it against them?", next = "grudge" },
         { text = "I have another question for you.", next = "BACK" },

@@ -93,7 +93,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "That they are dreamers who mistake sleep for wisdom, while the true heirs of this world wake and act. Your Circle bows to them, I know, and bowing is the only thing mortals do well, so perhaps you will be useful after all." } },
+      lines = { { id = "xdruid_default", text = "They are dreamers who mistake sleep for wisdom, while the true heirs of this world wake and act. Your Circle bows to them, I know, and bowing is the only thing mortals do well, so perhaps you will be useful after all." } },
       choices = {
         { text = "The green dragons guard the Dream well. I won't hear them mocked.", next = "BACK", reply = "Loyal to your sleeping masters, then, how touching. They will not wake to thank you for it, druid.", fx = { align = { order = 1 } } },
         { text = "Perhaps they sleep too much. I'll keep my own counsel, Cyrus.", next = "BACK", reply = "Your own counsel, yes, which is a better master than a sleeper. Perhaps you are not as foolish as the rest of your Circle.", fx = { affinity = 1, align = { order = -1 } } },

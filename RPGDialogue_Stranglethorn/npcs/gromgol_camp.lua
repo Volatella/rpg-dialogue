@@ -23,7 +23,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, and your beast was glad to smell you coming, and so am I. Come in; the raptors have stopped hissing at your step." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Your beast is fed and rested. It is a better creature than you, so take it and go." },
-    { id = "g_default", text = "Mind the stakes and keep your hands where the raptors can see them, because they bite what surprises them." },
+    { id = "g_default", text = "Watch the stakes and keep your hands where the raptors can see them, because they bite what surprises them." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Your beast remembers me, even if you have forgotten my name, so come in." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "Your own kind are a long way from here, and the grunts at the gate are watching you. Say what you want and go." },
   },
@@ -661,7 +661,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and you came back hungry, I can see it. Sit at my fire; the rule still holds, eat first and talk after." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back at my fire, and hungry, I can see it. Sit; the rule still holds, eat first and talk after." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You will eat, because nobody in Grom'gol goes hungry. But you eat at the edge of my fire, and you eat quietly." },
     { id = "g_default", text = "Eat first and talk after, that is the rule at my fire, and nobody in this camp has broken it and kept their supper." },
     { id = "g_back", when = { metBefore = true }, text = "You came back for the stew, I knew it. Everyone comes back for the stew." },
@@ -815,7 +815,7 @@ P:NPC {
     },
 
     troll = {
-      lines = { { id = "tr_default", text = "Of course you know it, it was a Darkspear who showed it to me, and he laughed for an hour when I tasted it raw. Tell me, how much do your people put in? I have been guessing, and the grunts have been paying for my guesses." } },
+      lines = { { id = "tr_default", text = "You would know it, since it was a Darkspear who showed it to me, and he laughed for an hour when I tasted it raw. Tell me, how much do your people put in? I have been guessing, and the grunts have been paying for my guesses." } },
       choices = {
         { text = "A pinch only. You're using far too much.", next = "BACK",
           reply = "A pinch! That explains the quiet grunt. Thank you, friend." },

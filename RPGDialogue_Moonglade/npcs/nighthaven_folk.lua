@@ -580,7 +580,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I keep the birds fed, and they keep me up till moonset squabbling. There isn't much more to it." } },
+    background = { { id = "tp_bg", text = "I feed the birds, and they keep me up till moonset squabbling. There isn't much more to it." } },
     advice = { { id = "tp_ad", text = "Hold on tight over Felwood, and don't look down. The birds don't like what they see there either." } },
     nordrassil = { { id = "tp_nordrassil", text = "My birds hatched on Hyjal, and they squabble less when the wind blows from the north. I think they're homesick." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw throw rocks at my birds when they fly too low. I've stopped arguing with the furbolgs and started flying higher." } },

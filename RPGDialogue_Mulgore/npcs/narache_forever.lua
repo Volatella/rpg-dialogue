@@ -18,7 +18,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, {name}, my friend. Sit, and let me tell you about the trades. You'd be good at any of them." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ah, {name}. Have you thought about a trade? It might do you good to learn some patience." },
     { id = "g_default", text = "Ah, {name}. Have you thought about taking up a trade? Sit, and let us talk about it." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned, and I am glad, because a trade is not chosen in one morning. Take all the time you need." },
+    { id = "g_back", when = { metBefore = true }, text = "Good that you came back, because a trade is not chosen in one morning. Take all the time you need." },
     { id = "g_gather", when = { any = { { profession = "Mining" }, { profession = "Skinning" }, { profession = "Herbalism" } } }, text = "You have begun to gather, I see. Now you must think about what your hands will make of it." },
   },
   notice = {
@@ -34,7 +34,7 @@ P:NPC {
         { id = "h_nontauren", when = { ["not"] = { race = "Tauren" } }, text = "A guest on Red Cloud Mesa, and far from home. The Earth Mother's gifts are the same here as anywhere, so let me tell you which of our teachers can show you how to use them." },
       },
       again = {
-        { id = "h_again", text = "You have more on your mind, little one?" },
+        { id = "h_again", text = "Is there more on your mind, little one?" },
         { id = "h_again2", text = "There is no hurry on the mesa." },
       },
       choices = {
@@ -565,7 +565,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "How can I help you? Quickly, please." },
     { id = "g_default", text = "How can I help you?" },
     { id = "g_mine", when = { profession = "Mining" }, text = "There is stone dust on your hands, so you have been working. Good." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back, and that is good. The stone has waited." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. The stone has waited, and so have I." },
   },
   notice = {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },

@@ -98,7 +98,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "My whetstone is never far from my hand, young one." },
-        { id = "h_again2", text = "I am listening, though my hands are busy." },
+        { id = "h_again2", text = "Speak, though my hands are busy." },
       },
       choices = {
         { text = "How did you come to Bloodvenom Post?", next = "xcame" },
@@ -174,7 +174,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, traveller, and even this poisoned wood seems a little gentler for it. Be welcome, friend." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. The forest weeps around us, as always, and I would ask you not to add to its sorrows." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Welcome back, though the forest weeps around us, as always, and I would ask you not to add to its sorrows." },
     { id = "g_default", text = "Be welcome, traveller, though this is no glad place to meet. The forest weeps around us." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "Another year turned and another festival come. Even in this poisoned wood, the ancestors find their way to those who remember them." },
     { id = "g_back", when = { metBefore = true }, text = "You come back to this blighted wood. That takes courage, or foolishness." },
@@ -357,7 +357,7 @@ P:NPC {
     third = "{name} freed Arko'narin from Shadow Hold, and she has not forgotten it.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! My hands have finally stopped shaking, friend, so let me thank you properly this time." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! My hands have finally stopped shaking, friend, so let me thank you properly this time." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back, are you? I'm out and I'm grateful, but Rakaiah's still down there, so don't waste my time standing about." },
     { id = "g_default", text = "Out. We're actually out. I'll thank you properly when my hands stop shaking." },
     { id = "g_q", when = { questActive = TODO_QUEST("Retribution of the Light") }, text = "Rakaiah's still down there, and so is Trey. Don't come back up without both of them settled." },

@@ -23,7 +23,7 @@ P:Pool {
     { id = "g_party", when = { party = true }, text = "There are others with you, master. I have counted them, and I have placed myself where the blows will come from." },
     { id = "g_drunk", when = { drunk = { min = 2 } }, text = "You are swaying, master, so I will lean the other way. Between the two of us we will stay upright." },
     { id = "g_low", when = { maxLevel = 15 }, text = "You are still small, master, and so I am still enough. Speak, and I will listen." },
-    { id = "g_high", when = { minLevel = 50 }, text = "You have grown heavy with power, master, and the things in the Nether have begun to notice you. I noticed you first." },
+    { id = "g_high", when = { minLevel = 50 }, text = "Power sits heavy on you now, master, and the things in the Nether have begun to notice you. I noticed you first." },
     { id = "g_cold", when = { race = "Scourge" }, text = "Master, you are cold, and I am cold, so we do not trouble each other. That is a kind of comfort, I think." },
     { id = "g_poor", when = { money = { max = 100 } }, text = "Your purse makes no sound when you walk. I do not know what gold is for, only that you count it, and today there is nothing to count." },
   },
@@ -170,7 +170,7 @@ P:Pool {
       },
       choices = {
         { text = "Nothing. Kindness doesn't need paying back.", next = "BACK", reply = "It is a strange coin, master, and I will hold it carefully until I understand what it buys.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Loyalty. That's what praise buys from a servant.", next = "BACK", reply = "You have paid twice, master, because you had my loyalty already. I will keep the second payment with the first.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "Loyalty. That's what praise buys from a servant.", next = "BACK", reply = "Twice now you have paid, master, because you had my loyalty already. I will keep the second payment with the first.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -178,7 +178,7 @@ P:Pool {
       narr = "The voidwalker bows its great head, slowly, until its shackles touch the ground.",
       lines = {
         { id = "sc_default", text = "I was slow, master, and something reached you that should have reached me. I am sorry for it, though sorry does not change what has already happened." },
-        { id = "sc_deaths", when = { deaths = { min = 5 } }, text = "You have died more than once while I stood nearby, and each time I have asked myself where I should have been instead. I have not found the answer, but I am still asking." },
+        { id = "sc_deaths", when = { deaths = { min = 5 } }, text = "More than once you have died while I stood nearby, and each time I have asked myself where I should have been instead. I have not found the answer, but I am still asking." },
       },
       choices = {
         { text = "If it happens again, I'll find a voidwalker who's faster.", next = "scold_replace" },
@@ -206,7 +206,7 @@ P:Pool {
       narr = "It is quiet for so long that you begin to think it has not heard you.",
       lines = {
         { id = "pa_default", text = "Before you, I was not anything, master. I was a piece of the emptiness between the worlds that had no shape yet, and then you gave me this one." },
-        { id = "pa_high", when = { minLevel = 40 }, text = "You have asked before, master, in other ways, and I have given you the same answer each time. Before you, I was the space where nothing was, and that space did not have a voice to remember with." },
+        { id = "pa_high", when = { minLevel = 40 }, text = "This question has come before, master, in other ways, and I have given you the same answer each time. Before you, I was the space where nothing was, and that space did not have a voice to remember with." },
       },
       choices = {
         { text = "Tell me about the Twisting Nether.", next = "past_nether" },
@@ -487,7 +487,7 @@ P:Pool {
         { id = "ps_default", text = "Then I unmake myself, master, all at once, and pour what I was around you like a cloak. It is the only thing I own, and so it is the only gift I have ever given anyone, and I have given it to you many times." },
       },
       choices = {
-        { text = "I'll only ask it when there's nothing else left.", next = "BACK", reply = "I know, master. You always wait until the very end, and I always know it is coming before you do.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "I'll only ask it when there's nothing else left.", next = "BACK", reply = "Yes, master. You always wait until the very end, and I always know it is coming before you do.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "That's what you're for. I'll ask whenever it helps.", next = "BACK", reply = "Then ask, master, whenever it helps. I am always enough for one more.", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -777,7 +777,7 @@ P:Pool {
     threat = {
       narr = "It sinks lower, until its shackles rest on the ground, and waits.",
       lines = {
-        { id = "th_default", text = "I know, master. You could unmake me with a word, or feed me to your own strength, and I would not resist. I am not frightened of it, but I will remember that you wanted me to know it." },
+        { id = "th_default", text = "That is true, master. You could unmake me with a word, or feed me to your own strength, and I would not resist. I am not frightened of it, but I will remember that you wanted me to know it." },
       },
       choices = {
         { text = "Fear keeps a demon obedient. Never forget whose you are.", next = "BACK", reply = "I will never forget whose I am, master. I would only ask you to remember that I was not afraid.", fx = { affinity = -1, align = { light = -1 }, trait = { stern = 1 } } },
@@ -804,7 +804,7 @@ P:Pool {
     xorc = {
       big = true,
       lines = {
-        { id = "xo_default", text = "I know, master. Gul'dan's warlocks drank the life out of Draenor to feed their spells, and the land died under them, and your people came through the Dark Portal looking for a new one. You carry their craft, but you were not there." },
+        { id = "xo_default", text = "It is so, master. Gul'dan's warlocks drank the life out of Draenor to feed their spells, and the land died under them, and your people came through the Dark Portal looking for a new one. You carry their craft, but you were not there." },
       },
       choices = {
         { text = "I'll use their power without repeating their crimes.", next = "BACK", reply = "Few of your people have tried it, master, and fewer managed. Thrall's Horde is watching you to see if it can be done, and so am I.", fx = { align = { light = 1 }, learn = { "thrall" } } },

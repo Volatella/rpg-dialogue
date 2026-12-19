@@ -376,7 +376,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Keep your voice down; the shadows here are for listening." },
-        { id = "h_again2", text = "Keep your voice soft, if you have more." },
+        { id = "h_again2", text = "Softly, then, if you have more." },
         { id = "h_again3", text = "Still here? Good, you're learning patience, at least." },
       },
       choices = {
@@ -469,7 +469,7 @@ P:NPC {
     w_best2 = {
       lines = {
         { id = "w_best2_default", text = "In Ashenvale, watching the Warsong camps for the Sentinels, and they do not know she is one of mine. She writes to me once a year, in a hand that changes every time, and I burn every letter after I have read it twice." },
-        { id = "w_best2_w1", when = { class = "ROGUE" }, text = "You have a little of that patience in you, I think. Do not waste the first week proving yourself to me; spend it watching." },
+        { id = "w_best2_w1", when = { class = "ROGUE" }, text = "There is a little of that patience in you, I think. Do not waste the first week proving yourself to me; spend it watching." },
       },
       choices = {
         { text = "Patience beats cleverness.", next = "BACK", fx = { trait = { patient = 1 } } },

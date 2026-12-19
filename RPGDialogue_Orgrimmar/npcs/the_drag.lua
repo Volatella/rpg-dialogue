@@ -140,7 +140,7 @@ P:NPC {
       },
     },
     son_nice = {
-      lines = { { id = "sn_default", text = "Of course he's nicer than me, I raised him to be nice so I could be the one who counts the money. That's called division of labor, and it's the secret of every successful family business." } },
+      lines = { { id = "sn_default", text = "Sure he's nicer than me, I raised him to be nice so I could be the one who counts the money. That's called division of labor, and it's the secret of every successful family business." } },
       choices = { { text = "I have another question for you, Dran.", next = "BACK" } },
     },
     necklace = {
@@ -332,7 +332,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend. Mind the bolts, but I trust you near them. Come, sit." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the bolts, {class}. They're stacked for Rashona, and I'd rather they stayed stacked." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hands off the bolts, {class}. They're stacked for Rashona, and I'd rather they stayed stacked." },
     { id = "g_hi", text = "Mind the bolts, {class}; they're stacked for Rashona, the cloth quartermaster, and she counts every one like a warband counts its dead." },
     { id = "g_back", when = { metBefore = true }, text = "Back for another lesson? Show me your stitches first, and I'll tell you if you're ready." },
     { id = "g_still", text = "Stand still a moment, would you? I'm not measuring you, I only like to know what I'm talking to." },

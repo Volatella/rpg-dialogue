@@ -16,9 +16,9 @@ P:NPC {
     third = "{name} met Rokar Bladeshadow, an aged orc who farms a small plot east of Razorwind Canyon.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Mind the rows, friend, though you always do. Come and see what grew this season." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Step lightly in the rows, friend, though you always do. Come and see what grew this season." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the rows. Two seasons of work. Don't ruin them." },
-    { id = "g_default", text = "Mind the rows, {class}. It took me two seasons to coax anything green out of this dirt, and I'll not have it trampled in an afternoon." },
+    { id = "g_default", text = "Keep off the rows, {class}. It took me two seasons to coax anything green out of this dirt, and I'll not have it trampled in an afternoon." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "You walk on the outside of your feet, young one. I know who teaches that, and I know you didn't come here for vegetables." },
     { id = "g_back", when = { metBefore = true }, text = "Good, you kept to the path this time. Harroc could learn from you." },
   },
@@ -179,7 +179,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hail. Rokar's at the front. Go talk to him." },
     { id = "g_default", text = "Hail, {class}. If you're looking for the old one, he's at the front, and if you're looking for work, there's a second shovel." },
     { id = "g_war", when = { class = "WARRIOR" }, text = "That's a real axe you've got. I swing a hoe all day and tell myself it's the same motion, and it isn't." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! Nobody comes back out here, except the lizards." },
+    { id = "g_back", when = { metBefore = true }, text = "Look at that, a visitor twice! Nobody comes back out here, except the lizards." },
   },
   notice = {
     { id = "n_soldier", cat = "soldier", when = { class = { "HUNTER", "SHAMAN" } },

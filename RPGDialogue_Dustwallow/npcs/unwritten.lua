@@ -53,7 +53,7 @@ P:NPC {
       },
     },
     hello = {
-      lines = { { id = "h_default", text = "I keep vials, solvents and the odd herb that doesn't grow here. Half the guard buys healing draughts from the alchemists I supply, so I like to think I've saved a few of them." } },
+      lines = { { id = "h_default", text = "I stock vials, solvents and the odd herb that doesn't grow here. Half the guard buys healing draughts from the alchemists I supply, so I like to think I've saved a few of them." } },
       again = { { id = "h_again", text = "Shut the door behind you if you're staying; the damp's already got into the fadeleaf twice this week." } },
       choices = {
         { text = "What grows well in the marsh?", next = "marsh" },
@@ -165,7 +165,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, you. Mind the sparks, but come in. I've something to teach you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the sparks. Blades on the rack. Buy or learn." },
-    { id = "g_default", text = "Mind the sparks. If you want a blade, they're on the rack, and if you want to learn to make one, roll up your sleeves." },
+    { id = "g_default", text = "Stand clear of the sparks. If you want a blade, they're on the rack, and if you want to learn to make one, roll up your sleeves." },
   },
   notice = {
     { id = "n_smith", cat = "craft", when = { profession = "Blacksmithing" },
@@ -719,7 +719,7 @@ P:NPC {
       },
     },
     xmage = {
-      lines = { { id = "xxmage_d", text = "Of course. Mageweave takes an enchantment better than any linen, and I can teach you to cut a robe that won't catch on a staff. Dalaran's patterns, though I'll thank you not to tell Dalaran." } },
+      lines = { { id = "xxmage_d", text = "Gladly. Mageweave takes an enchantment better than any linen, and I can teach you to cut a robe that won't catch on a staff. Dalaran's patterns, though I'll thank you not to tell Dalaran." } },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -796,7 +796,7 @@ P:NPC {
       },
     },
     hello = {
-      lines = { { id = "h_default", text = "I keep the garrison patched up and teach first aid to anyone who'll learn. In this marsh it's fever as often as swords, and fever doesn't care how brave you are." } },
+      lines = { { id = "h_default", text = "My days go to patching up the garrison and teaching first aid to anyone who'll learn. In this marsh it's fever as often as swords, and fever doesn't care how brave you are." } },
       again = { { id = "h_again", text = "Quickly, please, I've a soldier with marsh rot on the cot and he will not stop picking at it." } },
       choices = {
         { text = "Would you ever treat a deserter?", next = "hl_desert" },
@@ -942,7 +942,7 @@ P:NPC {
       },
     },
     hello = {
-      lines = { { id = "h_default", text = "I keep the watch rotation and pass reports up to Captain Vimes. Between the deserters, the Horde scouts and the dragons, there's never a short report." } },
+      lines = { { id = "h_default", text = "The watch rotation's mine, and I pass reports up to Captain Vimes. Between the deserters, the Horde scouts and the dragons, there's never a short report." } },
       again = { { id = "h_again", text = "Brief as you can, please; Captain Vimes wants this rotation sheet before the evening bell." } },
       choices = {
         { text = "What's in the reports lately?", next = "reports" },
@@ -1611,7 +1611,7 @@ P:NPC {
       lines = { { id = "xxtell_d", text = "The truth, plain, and let her decide what to do with it. Some in the garrison would rather I bent a report toward war, and some toward peace." } },
       choices = {
         { text = "Report it plain. The Lady can only judge what she's told.", next = "BACK", reply = "Aye. That's the job, and I'll not dress it up for anyone.", fx = { align = { order = 1 } } },
-        { text = "If it keeps the peace, soften it a little.", next = "BACK", reply = "I hear you, and I won't pretend I've not thought it. But a soft report gets soldiers killed later.", fx = { align = { order = -1 } } },
+        { text = "If it keeps the peace, soften it a little.", next = "BACK", reply = "Fair point, and I won't pretend I've not thought it. But a soft report gets soldiers killed later.", fx = { align = { order = -1 } } },
       },
     },
     xtauren = {
@@ -1672,12 +1672,12 @@ P:NPC {
     tb_sh_doctor = {
       lines = { { id = "tbshdoctor_default", text = "I haven't told him yet. He'd only look at me over his spectacles and say nothing, which is worse than shouting, and then I'd stay because of the look." } },
       choices = {
-        { text = "You'll have to tell him eventually.", next = "BACK", reply = "I know. I've written him three letters about it, and I've burned all three." },
+        { text = "You'll have to tell him eventually.", next = "BACK", reply = "Believe me, I've written him three letters about it, and I've burned all three." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     tb_sh_stay = {
-      lines = { { id = "tbshstay_default", text = "I keep telling myself so, and it sounds right every time I say it. There will be other ships, won't there? Theramore is nothing but ships." } },
+      lines = { { id = "tbshstay_default", text = "I tell myself so, and it sounds right every time I say it. There will be other ships, won't there? Theramore is nothing but ships." } },
       choices = {
         { text = "There will, and you'll be a better medic by then.", next = "BACK", reply = "Thank you. I think I needed someone to say it out loud.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },

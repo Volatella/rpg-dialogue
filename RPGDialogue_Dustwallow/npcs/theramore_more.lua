@@ -16,8 +16,8 @@ P:NPC {
 
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Mind the roost, but I know ye will. The birds are glad to see ye." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the roost. It's slick. Pay an' fly." },
-    { id = "g_roost", text = "Mind the roost, {g:lad|lass}, it's slick. Everything on this island is slick, the birds included, and my beard's no' been dry since I got here." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Watch yer feet on the roost. It's slick. Pay an' fly." },
+    { id = "g_roost", text = "Tread soft on the roost, {g:lad|lass}, it's slick. Everything on this island is slick, the birds included, and my beard's no' been dry since I got here." },
     { id = "g_back", when = { metBefore = true }, text = "Back on the isle in one piece? Good, that's what I like to see from my passengers, aye." },
   },
 
@@ -64,7 +64,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Smell them, more like, and they won't fly within a mile of the Wyrmbog no matter how I coax them. I don't blame them, mind; Onyxia's brood nests down there, and a gryphon knows a bigger predator when it smells one." } },
       choices = {
         { text = "Train them out of it. A mount must obey.", next = "BACK", reply = "Ye cannae train a gryphon out o' knowin' what a dragon smells like, {g:lad|lass}, an' I wouldnae want to. A bird that ignores its nose is a dead bird.", fx = { align = { order = 1 } } },
-        { text = "Trust their noses. They know the marsh better than we do.", next = "BACK", reply = "Aye, an' I've stopped arguin' with them about it. If they say the Wyrmbog's a bad place, I believe them.", fx = { align = { order = -1 } } },
+        { text = "Trust their noses. They know the marsh better than we do.", next = "BACK", reply = "Right ye are, an' I've stopped arguin' with them about it. If they say the Wyrmbog's a bad place, I believe them.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -175,7 +175,7 @@ P:NPC {
     },
     dragons_talk = {
       lines = {
-        { id = "dt_default", text = "That there's something big nesting down there and the small ones are just its servants. Soldiers say a lot after dark, mind, but my birds believe it, and I trust my birds over any soldier." },
+        { id = "dt_default", text = "Talk is there's something big nesting down there and the small ones are just its servants. Soldiers say a lot after dark, mind, but my birds believe it, and I trust my birds over any soldier." },
       },
       choices = { { text = "So would I.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -206,7 +206,7 @@ P:NPC {
     theramore = { { id = "tp_theramore", text = "Theramore's the dampest posting I've had, and I've been posted to Wetlands. The gryphons hate it, I hate it, and we're both still here." } },
     wildhammer = { { id = "tp_wildhammer", text = "The Wildhammer would laugh at me for fussing over feathers, but they don't have to fly gryphons through a swamp. Their birds are a fine breed, I'll say that much." } },
     ratchet = { { id = "tp_ratchet", text = "There's a boat to Ratchet and a gryphon to everywhere else, and I'd take the gryphon, though I'm hardly the one to ask." } },
-    _none = { { id = "tp_none", text = "I know birds and weather and very little else, {g:lad|lass}. Try the citadel; they know everything there, or say they do." } },
+    _none = { { id = "tp_none", text = "Birds and weather are all I'm good for, {g:lad|lass}. Try the citadel; they know everything there, or say they do." } },
   },
 }
 
@@ -224,7 +224,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite supplier, back again! Come and smell the pot, because it's the best batch I've made all season." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Kitchen's busy. Mind the pot, and mind your elbows, because I've a stew to finish and no room for clumsiness." },
-    { id = "g_pot", text = "Mind the pot, it's hot and it's precious. That's a week of tortoise hunting simmering in there." },
+    { id = "g_pot", text = "Keep back from the pot, it's hot and it's precious. That's a week of tortoise hunting simmering in there." },
     { id = "g_back", when = { metBefore = true }, text = "There's my favorite supplier, or one of them, anyway, since the list is short!" },
   },
 
@@ -445,7 +445,7 @@ P:NPC {
     jaina = { { id = "tp_jaina", text = "The Lady likes my chowder, or she's too polite to say otherwise, and either way I count it as a victory. She needs feeding more than anyone here." } },
     booty_bay = { { id = "tp_booty_bay", text = "The cooks in Booty Bay do things with sea salt and pepper that'd make a priest swear. I'd go back for a month and learn, if the place weren't full of pirates." } },
     lordaeron = { { id = "tp_lordaeron", text = "I cooked in a Lordaeron manor before the plague, roast and pudding every night. Now it's tortoise and marsh greens, and I'll confess the tortoise is growing on me." } },
-    _none = { { id = "tp_none", text = "Never heard of it, and I'd not know how to cook it if I had." } },
+    _none = { { id = "tp_none", text = "Not a thing I've heard of, and I'd not know how to cook it if I had." } },
   },
 }
 
@@ -575,7 +575,7 @@ P:NPC {
           text = "The tent's full, so go in and decide who needs you first. The loudest patient is rarely the worst one, so remember that." },
         { id = "h_done", when = { questDone = TODO_QUEST("Triage") },
           text = "You came through triage with your head clear and your hands steady. There are surgeons with letters after their names who couldn't say the same." },
-        { id = "h_roguecl", when = { class = "ROGUE" }, text = "You have the hands of someone who knows where to put a blade, and I'm glad to see they're steady. The marsh teaches me what poisons do to a body, and I suspect you've studied them from the other side." },
+        { id = "h_roguecl", when = { class = "ROGUE" }, text = "Those are the hands of someone who knows where to put a blade, and I'm glad to see they're steady. The marsh teaches me what poisons do to a body, and I suspect you've studied them from the other side." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "I'll be frank, there's a smell on you I remember from the field hospitals. I've bandaged too many soldiers who met the old Horde's warlocks to feel easy, but a patient is a patient, so tell me where it hurts." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "That smell is the field hospitals all over again. I'll keep my oath and treat you if I must, but don't expect warmth." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "I've watched you long enough to know you're not the ones I remember. Not quite, anyway. Where does it hurt?" },
@@ -681,7 +681,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "I know wounds, and I know what causes them in this marsh, which turns out to be most things. Ask." },
+      { id = "tp_knows", text = "Wounds are my business, and so is what causes them in this marsh, which turns out to be most things. Ask." },
     },
     background = { { id = "tp_bg", text = "I patched soldiers in Lordaeron, and then on the boats, and now here. The wounds change; the work doesn't." } },
     advice = { { id = "tp_ad", text = "Clean the wound before you close it. Every bad death I've seen in this marsh started with a dirty bandage." } },

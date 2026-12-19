@@ -462,8 +462,8 @@ P:NPC {
       { id = "wo_3", text = "Watch the ley lines around the city, which haven't been quite right since the disruption. If the air tastes of copper, step back." },
     },
     worries = {
-      { id = "wy_1", text = "That the wards will fail before we've finished rebuilding behind them. We hold the barrier together with stubbornness and too few magi, and stubbornness wears thin." },
-      { id = "wy_2", text = "That the council will remember the shame of Kel'Thuzad better than its lessons. We hid things once, and the hiding helped the Scourge." },
+      { id = "wy_1", text = "I fear the wards will fail before we've finished rebuilding behind them. We hold the barrier together with stubbornness and too few magi, and stubbornness wears thin." },
+      { id = "wy_2", text = "I worry the council will remember the shame of Kel'Thuzad better than its lessons. We hid things once, and the hiding helped the Scourge." },
     },
     hopes = {
       { id = "hp_1", text = "Someday I want Dalaran to open its gates to the world again, without a barrier between us and everyone who needs us. That's what the Kirin Tor were meant for." },
@@ -540,7 +540,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Another call upon my time. Is it urgent, or merely interesting?" },
     { id = "g_helped", when = { questDone = TODO_QUEST("Friend of the Kirin Tor") }, text = "Ah, the mote-bearer. Come in, but mind the circle on the floor." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and not once in all that time have the wards been quiet. Is it urgent, then, or merely a visit?" },
-    { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear you frightened someone in the streets. This city has had enough of fear, so please take yours outside the walls." },
+    { id = "g_word_scared", when = { word = "intimidated" }, text = "The guards tell me you frightened someone in the streets. This city has had enough of fear, so please take yours outside the walls." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Someone in the city was misled, I'm told, and your name came up. I am very busy, but not too busy to remember that." },
   },
 
@@ -848,7 +848,7 @@ P:NPC {
       { id = "wo_2", text = "Watch anyone who offers to sell you a book from our vaults. Most are forgeries, and the ones that aren't are worse." },
     },
     worries = {
-      { id = "wy_1", text = "That the wards will fail while I'm asleep. I don't sleep much, as a result, and it shows in my temper." },
+      { id = "wy_1", text = "My fear is that the wards will fail while I'm asleep. I don't sleep much, as a result, and it shows in my temper." },
       { id = "wy_2", text = "That we're rebuilding the city exactly as it was, with all the same mistakes. Antonidas would have told us to build it better, and nobody's listening." },
     },
     hopes = {
@@ -886,7 +886,7 @@ P:NPC {
       { id = "gt2", text = "That's not something I'll go into with you, at least not yet. I'm careful about whom I tell things, and I've had cause to be." },
     },
     knows = {
-      { id = "tp_knows", text = "I know wards, portals and the state of this Citadel's foundations, which is to say, poor. Choose one." },
+      { id = "tp_knows", text = "My studies are wards, portals and the state of this Citadel's foundations, which is to say, poor. Choose one." },
       { id = "tp_knows_cold", when = { disposition = { max = 34 } }, text = "Ask quickly, and I'll answer if it's short." },
     },
     background = { { id = "tp_bg", text = "I've been Kirin Tor since before the dome, and I'll be Kirin Tor when it's long forgotten. That's all the history I have time for." } },

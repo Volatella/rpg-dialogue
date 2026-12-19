@@ -72,7 +72,7 @@ P:Views { topic = "hogger", views = {
 
 P:Views { topic = "murlocs_east", views = {
   { id = "real", text = "If folk hear gurgling in the reeds, it's murlocs. Simple as that.", fx = { opinion = { murlocs_east = "believe" }, trait = { practical = 1 } }, replies = {
-    { id = "a", text = "I keep saying so. Nothing else in Elwynn makes a noise like that, and nothing else chews nets." },
+    { id = "a", text = "That's what I've been saying. Nothing else in Elwynn makes a noise like that, and nothing else chews nets." },
     { id = "b", text = "Most likely. They're thick down on the Westfall coast, so why not up the rivers too." },
   } },
   { id = "rumor", text = "Sounds like Remy's gossip to me. I'll believe it when I see one.", fx = { align = { order = -1 }, opinion = { murlocs_east = "doubt" }, trait = { skeptical = 1 } }, replies = {
@@ -88,7 +88,7 @@ P:Views { topic = "murlocs_east", views = {
 P:Views { topic = "the_collector", views = {
   { id = "catch", text = "Anyone running gold for the Defias deserves a blade, not a whisper.", fx = { align = { honor = 1 }, opinion = { the_collector = "hunt" }, trait = { brave = 1 } }, replies = {
     { id = "a", text = "Best find him before he finds out you're asking. The schedule's the only lead anyone's had." },
-    { id = "b", text = "Keep your voice down when you say it, at least. Goldshire has more ears than it lets on." },
+    { id = "b", text = "Say it quietly, at least. Goldshire has more ears than it lets on." },
   } },
   { id = "careful", text = "I'd rather not end up on the wrong side of whoever he answers to.", fx = { align = { honor = -1 }, opinion = { the_collector = "fear" }, trait = { cautious = 1 } }, replies = {
     { id = "a", text = "Wise. Men who collect gold for thieves answer to worse men, and those men keep lists." },

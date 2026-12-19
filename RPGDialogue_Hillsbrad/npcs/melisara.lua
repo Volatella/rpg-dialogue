@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You. Good. I've a head or two to collect, and I'd rather collect them with you." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Speak quickly, and then leave. I've no patience for you." },
     { id = "g_default", text = "Speak, and be quick about it. I have heads to collect." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. I hope you bring progress and not excuses." },
+    { id = "g_back", when = { metBefore = true }, text = "Still standing, I see. I hope you bring progress and not excuses." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}. Sharlindra asked where you were, and I had no answer to give her." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You are more dangerous than when we met. Good; the ogres are not getting any smaller." },
     { id = "g_maulers", when = { questObjective = { TODO_QUEST("The Crown of Will"), left = { min = 1 } } }, text = "Your task is unfinished. Shall I inform Sharlindra of your ineptitude?" },

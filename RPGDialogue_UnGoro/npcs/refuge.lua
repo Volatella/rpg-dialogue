@@ -75,7 +75,7 @@ P:NPC {
     },
     op_explorers_r4 = {
       lines = {
-        { id = "op_explorers_r4", text = "Of course it is, and I'd never say a word against it in your hearing. Just mind they share the credit when they print the maps." },
+        { id = "op_explorers_r4", text = "It is, and I'd never say a word against it in your hearing. Just mind they share the credit when they print the maps." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -525,7 +525,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Come in, come in, and listen to the crystals, because they've been humming a new tune since you left." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the crystals and keep your hands to yourself, because some of them don't hum kindly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hands off the crystals, because some of them don't hum kindly." },
     { id = "g_cave", text = "Welcome to my cave! Mind the crystals, because some of them hum. The humming is fine; it's when they stop humming that you should worry." },
   },
 
@@ -761,7 +761,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "We did, a little, but Williden can't spare the guards, and the ones we have are needed on the ridge to keep the raptors out of the Refuge. I keep tellin' myself that's sensible budgeting, friend, and I keep not believing it." } },
       choices = {
-        { text = "Holding the ridge is the right call, however hard it is.", next = "BACK", reply = "I know, I know, and I'd not ask Williden to do otherwise. But it's very hard, waiting.", fx = { align = { order = 1 } } },
+        { text = "Holding the ridge is the right call, however hard it is.", next = "BACK", reply = "It is, it is, and I'd not ask Williden to do otherwise. But it's very hard, waiting.", fx = { align = { order = 1 } } },
         { text = "Rules be hanged. Someone should have gone after him.", next = "BACK", reply = "Nobody listened when I said so, because I'm not very loud. Maybe you'll go?", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -906,7 +906,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "I hear things on the supply runs, friend, when I'm not worrying, which isn't often! Ask me about any of these." },
+      { id = "tp_knows", text = "The supply runs bring me news, friend, when I'm not worrying, which isn't often! Ask me about any of these." },
     },
     background = { { id = "tp_ba", text = "I'm a Booty Bay girl, a supply runner and a worrier, in that order, friend, and sometimes all at once." } },
     advice = { { id = "tp_ad", text = "Pack twice the water you think you'll need, friend, even if it costs twice as much. Ringo didn't, and look how that went." } },

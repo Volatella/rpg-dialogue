@@ -73,7 +73,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Cold, an' boring, an' then suddenly very warm an' very loud, which is how I ended up lyin' here. The Defias have folk watchin' the watchers, so if ye ever do that work, look behind ye more than ye look ahead." } },
       choices = {
-        { text = "I'd serve the king's eyes proudly, Henze.", next = "BACK", reply = "Aye, an' they'd be glad o' ye, I'd wager. Just mind what I said about watchin' behind.", fx = { align = { order = 1 } } },
+        { text = "I'd serve the king's eyes proudly, Henze.", next = "BACK", reply = "They'd be glad o' ye, I'd wager. Just mind what I said about watchin' behind.", fx = { align = { order = 1 } } },
         { text = "I'd never spy for nobles. The work's thankless and deadly.", next = "BACK", reply = "Thankless an' deadly, aye, an' ye've just described my last job. I'll no' argue.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

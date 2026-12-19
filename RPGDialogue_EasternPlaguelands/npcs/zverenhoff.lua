@@ -181,7 +181,7 @@ P:NPC {
     },
 
     balnazzar = {
-      lines = { { id = "ba_default", text = "That the Crusade may have been steered by a demon for longer than any of them knows. Many of them are simply frightened men who wanted to save their homes, and somebody very old and very cruel made good use of that." } },
+      lines = { { id = "ba_default", text = "I suspect the Crusade may have been steered by a demon for longer than any of them knows. Many of them are simply frightened men who wanted to save their homes, and somebody very old and very cruel made good use of that." } },
       choices = {
         { text = "Will they believe it, if they're told?", next = "balnazzar_believe", fx = { trait = { skeptical = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },

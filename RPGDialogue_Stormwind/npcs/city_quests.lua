@@ -289,9 +289,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. You return, and the young trees seem a little less lonely for it, as do I. Sit with me a while." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. This park is the one quiet corner of Stormwind, and I would ask you to keep it that way while you are here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, I see. This park is the one quiet corner of Stormwind, and I would ask you to keep it that way while you are here." },
     { id = "g_default", text = "Ishnu-alah, stranger. Stormwind is a loud city, and this park is the only corner of it where I can hear myself think." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The trees here are young and a little lonely, and so am I, so sit a while." },
+    { id = "g_back", when = { metBefore = true }, text = "Elune brings you back. The trees here are young and a little lonely, and so am I, so sit a while." },
   },
 
   notice = {
@@ -405,7 +405,7 @@ P:NPC {
       },
     },
     letters = {
-      lines = { { id = "le_default", text = "That the bears of the forest have grown savage, that the Blackwood furbolgs have turned on their neighbours, and that the moonwells near the coast taste wrong. His last letter stopped in the middle of a sentence, and the next began as if nothing had happened, and I have not slept well since.", fx = { learn = { "furbolgs" } } } },
+      lines = { { id = "le_default", text = "He writes that the bears of the forest have grown savage, that the Blackwood furbolgs have turned on their neighbours, and that the moonwells near the coast taste wrong. His last letter stopped in the middle of a sentence, and the next began as if nothing had happened, and I have not slept well since.", fx = { learn = { "furbolgs" } } } },
       choices = {
         { text = "What does he think is causing it?", next = "cause" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -492,7 +492,7 @@ P:NPC {
     xhuman = {
       lines = { { id = "xh_default", text = "Is an old debt not enough? We stood together at Mount Hyjal, or so I am told, and I would help a human's brother if he came to me. If that is not enough, I can only say please, which is all I have left to offer." } },
       choices = {
-        { text = "The Alliance is bound together. I'll go.", next = "BACK", reply = "You have my thanks, then, and my brother's when you reach him. We do not forget those who keep faith.", fx = { align = { order = 1 } } },
+        { text = "The Alliance is bound together. I'll go.", next = "BACK", reply = "Then my thanks are yours, and my brother's when you reach him. We do not forget those who keep faith.", fx = { align = { order = 1 } } },
         { text = "I'll go because you asked, not for any alliance.", next = "BACK", reply = "Honest, and I value honesty above oaths. Go well, and tell my brother his worried sibling sent you.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

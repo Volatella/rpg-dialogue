@@ -30,7 +30,7 @@ P:NPC {
     { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "You were gone {away}, and I was back to talking to the vultures. Good, you can take their place." },
     { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "Lok'tar! You vanish for {away} and come back with more muscle than you left with! The road east will be glad of it, even if the ogres won't." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Look at you, stronger than the last time you climbed my tower, and strength like that is earned in blood! Now I can send you somewhere properly dangerous." },
-    { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear you scared one of my people so badly they're still twitching. That's good work, but save it for the Dark Irons." },
+    { id = "g_word_scared", when = { word = "intimidated" }, text = "One of my people is still twitching from the scare you gave them. That's good work, but save it for the Dark Irons." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Kargath's been talking about you, and it's good talk for once. Keep it up, because the vultures don't sing anyone's praises." },
   },
 
@@ -225,7 +225,7 @@ P:NPC {
     },
     dd_gt_rank = {
       lines = {
-        { id = "dd_gt_rank1", text = "I know where it was earned. Against the Alliance, in valleys far from here, while the Dark Iron sits in his mountain and laughs at us both. I do not say the fighting there is wasted, but remember who our oldest enemy is when the horns stop." },
+        { id = "dd_gt_rank1", text = "Where it was earned is no secret. Against the Alliance, in valleys far from here, while the Dark Iron sits in his mountain and laughs at us both. I do not say the fighting there is wasted, but remember who our oldest enemy is when the horns stop." },
       },
       choices = {
         { text = "The Alliance is the enemy that matters, Warlord.", next = "BACK", reply = "Today, perhaps. But the Dark Irons will still be in that mountain long after the Alliance has gone home.", fx = { align = { honor = -1 } } },
@@ -506,7 +506,7 @@ P:NPC {
     { id = "g_fire", text = "Oh, a new face at the fire! Sit, sit, darling, and you simply must tell me something dreadful, because it's been a dull week in the dust, and the dead do get so bored." },
     { id = "g_away", when = { away = 14 }, text = "Darling, you've been gone {away}, and it's been simply the dullest stretch of dust imaginable. Sit down and tell me everything dreadful." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Everyone's been saying the loveliest things about you, darling, and I adore being the last to hear gossip almost as much as being the first. Do sit." },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear you put one over on somebody in Kargath, darling, and I'm only cross that I wasn't there to watch." },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "Word in Kargath is you put one over on somebody, darling, and I'm only cross that I wasn't there to watch." },
   },
 
   notice = {
@@ -1245,7 +1245,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Say it quickly, then." },
-        { id = "h_again2", text = "Keep your voice down; the wind carries." },
+        { id = "h_again2", text = "Easy, now; the wind carries." },
       },
       choices = {
         { text = "What do you watch for near Blackrock Spire?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
@@ -1361,7 +1361,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "I watch, I remember, and I'll talk about these if you ask me plainly." },
     },
-    blackrock = { { id = "tp_blackrock", text = "I know their shift changes, their drinking songs and their names, because that's my job." } },
+    blackrock = { { id = "tp_blackrock", text = "Their shift changes, their drinking songs and their names; I have them all, because that's my job." } },
     background = { { id = "tp_ba", text = "I watch, I report, and I keep the rest to myself, as a scout of the Horde should. That's the whole story." } },
     advice = { { id = "tp_ad", text = "Count the guards on your way in, and count them again on your way out. If the numbers don't match, run." } },
     blackrock_spire = { { id = "tp_blackrock_spire", text = "The Blackrock in the Spire are planning something. I don't know what yet, but I'll know before anyone else." } },
@@ -1500,7 +1500,7 @@ P:NPC {
       lines = {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "Something with horns is trailing you. Keep it off the hearth, because the last one decided my stew needed more fire, and the grunts haven't forgiven either of us." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "A mage at my fire. You could conjure your own bread and water, I know, so I'll take it kindly that you came in anyway." },
-        { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "I know a rogue's walk when I see one. My grunts sleep with their coin under their pillows when your kind take a bunk, so be a good guest and let them snore in peace." },
+        { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "That's a rogue's walk if I ever saw one. My grunts sleep with their coin under their pillows when your kind take a bunk, so be a good guest and let them snore in peace." },
         { id = "h_shamancl", when = { class = "SHAMAN" },
           text = "A shaman at my fire. The grunts swear one of yours called down a storm on the Dark Irons at the Gorge last week, and the storm gets bigger every time they tell it." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } },

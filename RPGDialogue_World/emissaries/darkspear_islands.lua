@@ -17,7 +17,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, mon! De Darkspear Raiders be glad of you, and so be I, so sit and tell me where you been." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ya back, mon! De Darkspear Raiders be glad of you, and so be I, so sit and tell me where you been." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it be you again, mon. De islands be waitin', so make it quick and don't waste my time." },
     { id = "g_default", text = "Hey, mon, you got a strong arm and a free afternoon? The Darkspear Raiders be needing both on the old islands." },
     { id = "g_low", when = { maxLevel = 29 }, text = "Sorry, {class}, but you not experienced enough for de Darkspear Islands yet. Come back when the jungle won't swallow you whole, ya?" },

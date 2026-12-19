@@ -588,7 +588,7 @@ P:NPC {
     },
     confide = {
       { id = "cf_1", text = "I'm hard on the recruits because I buried too many who were coddled. The Valley of Trials is the gentlest thing they'll ever face, and most of them never believe me." },
-      { id = "cf_2", text = "I keep a tally of every recruit who's passed through the Den. The ones who died on their first trip to the Barrens, I keep a second tally for, and I read it more often." },
+      { id = "cf_2", text = "Every recruit who's passed through the Den goes on my tally. The ones who died on their first trip to the Barrens, I keep a second tally for, and I read it more often." },
     },
     trust = {
       { id = "tr_1", text = "Trust Zureetha and Galgar here in the Valley, and trust Gar'Thok in Razor Hill. They're hard, the same as me, and hard folk don't lie to recruits." },
@@ -684,7 +684,7 @@ P:NPC {
       },
     },
     w2watch2 = {
-      lines = { { id = "w2wt2_default", text = "That they're afraid, mostly. They change the guard too often, they light too many fires, and they argue in loud voices about who will be favoured when the old power returns. Frightened orcs are dangerous, but they make mistakes, and I count every one." } },
+      lines = { { id = "w2wt2_default", text = "They're afraid, mostly. They change the guard too often, they light too many fires, and they argue in loud voices about who will be favoured when the old power returns. Frightened orcs are dangerous, but they make mistakes, and I count every one." } },
       choices = { { text = "Then their mistakes are yours.", next = "BACK" }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     xfpala = {

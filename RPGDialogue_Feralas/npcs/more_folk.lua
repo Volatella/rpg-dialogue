@@ -1146,7 +1146,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "The forest speaks kindly of you, friend. Sit, and let us listen together." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "The forest is speaking. You are not listening. What do you want?" },
     { id = "g_default", text = "The forest is speaking today, if you will listen. What brings you to me?" },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The forest remembers your footsteps; so do I." },
+    { id = "g_back", when = { metBefore = true }, text = "You be back. The forest remembers your footsteps; so do I." },
   },
   notice = {
     { id = "n_form", cat = "form", when = { form = { "bear", "cat" } },
@@ -1359,7 +1359,7 @@ P:NPC {
         { id = "hello_default", key = true, text = "I am Troyas Moonbreeze. I study what the ancients of Feralas left behind them, and at present I am seeking a relic called the Morrow Stone, which is said to lie hidden in the Ruins of Ravenwind." },
         { id = "hello_2", when = { questBefore = TODO_QUEST("In Search of Knowledge") }, text = "Before I send anyone into the ruins, I must be sure of my reading. There is a history of Feralas in the Temple library at Darnassus, kept by Daryn Lightwind, and I need what it says of the stave." },
         { id = "hello_3", when = { questActive = TODO_QUEST("The Stave of Equinex") }, text = "The Stave of Equinex is the key. Draw a flame from each of the four monoliths in the Ruins of Ravenwind, Byltan, Lahassa, Samha and Imbel, and bring them together at the Equinex Monolith." },
-        { id = "hello_4", when = { questActive = TODO_QUEST("The Morrow Stone") }, text = "You have the stave in your hands. Then the Morrow Stone is within our reach at last, and I find that my hands are not quite steady." },
+        { id = "hello_4", when = { questActive = TODO_QUEST("The Morrow Stone") }, text = "The stave is in your hands. Then the Morrow Stone is within our reach at last, and I find that my hands are not quite steady." },
         { id = "hello_5", when = { questDone = TODO_QUEST("The Morrow Stone") }, text = "The Morrow Stone is everything the old texts promised and a good deal that they left out. I shall be years in understanding it, and I do not grudge a day of them." },
       },
       again = {
@@ -1507,7 +1507,7 @@ P:NPC {
     },
   },
   topics = {
-    knows = { { id = "tp_knows", text = "I know the old places of this forest, who built them, and a little of why. Ask, and I will tell you what the stones have told me." } },
+    knows = { { id = "tp_knows", text = "The old places of this forest are my study: who built them, and a little of why. Ask, and I will tell you what the stones have told me." } },
     background = { { id = "tp_background", text = "I came with the General's expedition to read the ruins while the Sentinels held them. My wife Angelas came to keep me from walking into the sea with my nose in a book." } },
     highborne = { { id = "tp_highborne", text = "They built wonders here, and then they broke the world. I study their work as a healer studies a poison." } },
     dire_maul = { { id = "tp_dire_maul", text = "Eldre'Thalas is the greatest of their cities, and the ogres use its libraries for kindling. Scholar Runethorn weeps over it, and I do not blame her." } },
@@ -1946,7 +1946,7 @@ P:NPC {
       again = {
         { id = "hello_again1", text = "While the flask cools, I can spare a moment." },
         { id = "hello_again2", text = "One slow boil's worth of time is yours." },
-        { id = "hello_again3", text = "I am listening, though my eyes must stay on this flame." },
+        { id = "hello_again3", text = "Speak on, though my eyes must stay on this flame." },
       },
       choices = {
         { text = "Patience is the first ingredient of alchemy.", next = "BACK", reply = "Yes. You have learned it well, I see.", fx = { align = { order = 1 } } },
@@ -2017,7 +2017,7 @@ P:NPC {
     },
     herbs = {
       lines = {
-        { id = "herbs_default", text = "You have a good eye. Logannas buys from every gatherer who lands at the dock, and I take the best of what he has before he sells the rest to travellers." },
+        { id = "herbs_default", text = "Well spotted. Logannas buys from every gatherer who lands at the dock, and I take the best of what he has before he sells the rest to travellers." },
       },
       choices = {
         { text = "What grows best in this forest?", next = "herbs_best" },
@@ -2386,7 +2386,7 @@ P:NPC {
     },
     damp = {
       lines = {
-        { id = "damp_default", text = "I keep the loaves in cedar boxes with a twist of dried kelp in each, and I bake small and often. A large loaf in this air is a sponge by nightfall." },
+        { id = "damp_default", text = "The loaves go in cedar boxes with a twist of dried kelp in each, and I bake small and often. A large loaf in this air is a sponge by nightfall." },
       },
       choices = {
         { text = "Small and often. I'll remember that.", next = "BACK" },
@@ -2437,7 +2437,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "The sun is kind, and so is your return, friend. Show me your hands; I'll teach you something rare." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "The hides are stretched. Learn, or leave them be." },
     { id = "g_default", text = "The hides are stretched and the sun is kind today. Come, and tell me what your hands have learned." },
-    { id = "g_2", when = { metBefore = true }, text = "You return. Show me your stitching, and I will know how you have spent your days." },
+    { id = "g_2", when = { metBefore = true }, text = "Welcome again. Show me your stitching, and I will know how you have spent your days." },
   },
   notice = {
     { id = "n_1", cat = "craft", when = { profession = "Leatherworking" },
@@ -3027,7 +3027,7 @@ P:NPC {
     },
     east_today = {
       lines = {
-        { id = "east_today_default", text = "That the centaur are riding south, and that nobody is burning anything, which makes it a good day. I send word to Falfindel each dusk, and he writes it down, and that is how a quiet post keeps its watch." },
+        { id = "east_today_default", text = "It tells me the centaur are riding south, and that nobody is burning anything, which makes it a good day. I send word to Falfindel each dusk, and he writes it down, and that is how a quiet post keeps its watch." },
       },
       choices = {
         { text = "Has there ever been a bad day?", next = "east_bad" },
@@ -3098,7 +3098,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_background", text = "I keep hippogryphs, as my mother did in Ashenvale. The General asked for someone who would not mind the quiet." } },
+    background = { { id = "tp_background", text = "Hippogryphs are my charge, as they were my mother's in Ashenvale. The General asked for someone who would not mind the quiet." } },
     advice = { { id = "tp_advice", text = "If you ride east from here, carry twice the water that you think you need. The Needles give none." } },
     grimtotem = { { id = "tp_grimtotem", text = "They hold the cliffs to the west and they watch us as I watch them. So far, watching has been enough." } },
     sentinels = { { id = "tp_b_sentinels", text = "The Sentinels here are few, and they know every stone of the pass. I would not trade them for a company from the city." } },

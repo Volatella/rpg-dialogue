@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. The roots under the Sepulcher grow a little easier when you walk here, and so do I." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Walk softly here, and speak softly too, because the roots are tired, and so, today, am I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Welcome again, traveler. Walk softly here, and speak softly too, because the roots are tired, and so, today, am I." },
     { id = "g_default", text = "Walk softly here, friend. The roots under the Sepulcher are older than its stones, and they are very tired." },
     { id = "g_tauren", when = { race = "Tauren" }, text = "Earth Mother keep you, child of the plains. It does my heart good to hear hooves on this soil that aren't my own." },
     { id = "g_shell", when = { questActive = TODO_QUEST("Mura Runetotem") }, text = "You carry something from Tonga Runetotem at the Crossroads, I think. I can feel it from here, like warmth from a banked fire." },
@@ -208,7 +208,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "I know trees and the things that grow under them, and a little of what the deathstalkers tell me. Ask, and I'll answer as plainly as I can." },
+      { id = "tp_knows", text = "Trees I know, and the things that grow under them, and a little of what the deathstalkers tell me. Ask, and I'll answer as plainly as I can." },
     },
     worgen = { { id = "tp_worgen", text = "They hunt like wolves but hate like men, and wolves never hate. Whatever Arugal called up, it isn't of the wild." } },
     wailing_caverns = { { id = "tp_caverns", text = "Tonga's worry, and now mine. Druids went there to dream and the land around the caves began to change, and I'm not certain the dreamers are the ones in charge of it." } },
@@ -238,7 +238,7 @@ P:NPC {
     { id = "g_quest", when = { questActive = TODO_QUEST("The Deathstalkers") }, text = "You've been watching me since you came in. I'm very dull, I promise you, and so is everything I carry." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Deathstalkers") }, text = "I lost a letter not long ago, a very ordinary letter, and somebody went to a lot of trouble on a dark road for it. You wouldn't know anything about that, I'm sure." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, were you? I've walked to Brill and back four times since, and my boots have the holes to prove it." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear somebody caught you in a lie. It happens to the best of us, friend, though it has never once happened to me." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Somebody caught you in a lie, I gather. It happens to the best of us, friend, though it has never once happened to me." },
   },
 
   notice = {

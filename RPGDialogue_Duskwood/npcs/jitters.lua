@@ -89,7 +89,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep watch tonight, Jitters. You can sleep.", next = "BACK", reply = "You'd do that, for me? I don't think anyone's watched over me since I was a boy, and I might actually close my eyes tonight.", fx = { align = { light = 1 } } },
-        { text = "Nothing's there. You've got to stop jumping at shadows.", next = "BACK", reply = "I know, I know there's nothing, but knowing doesn't stop the breathing. Maybe one day it will, if I'm lucky, and I'm never lucky.", fx = { align = { light = -1 } } },
+        { text = "Nothing's there. You've got to stop jumping at shadows.", next = "BACK", reply = "There's nothing, I'm sure there's nothing, but knowing doesn't stop the breathing. Maybe one day it will, if I'm lucky, and I'm never lucky.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Jitters.", next = "BACK" },
       },
     },
@@ -114,7 +114,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Run, probably, though I'm not a good runner anymore, and then I'd let them catch me, because I'm so tired. Sven would say I've earned whatever came, and some nights I think he's right." } },
       choices = {
         { text = "You've suffered enough. I won't be the one to judge you.", next = "BACK", reply = "You won't? Nobody's said that to me before, not once, and I don't know what to do with it. Thank you, I think.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "You let a family die. Someone must answer for that.", next = "BACK", reply = "I know, I know someone must, and I've been waiting for it to be me. Just make it quick, whoever it is.", fx = { align = { light = -1 } } },
+        { text = "You let a family die. Someone must answer for that.", next = "BACK", reply = "Someone must, yes, someone must, and I've been waiting for it to be me. Just make it quick, whoever it is.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Jitters?", next = "BACK" },
       },
     },
@@ -294,7 +294,7 @@ P:NPC {
 
     rogue = {
       lines = {
-        { id = "ro_default", text = "I know they don't, I know! I didn't run from the Brotherhood, I ran from the mine, so tell them that... no, wait, don't tell them anything at all." },
+        { id = "ro_default", text = "They don't, they don't! I didn't run from the Brotherhood, I ran from the mine, so tell them that... no, wait, don't tell them anything at all." },
       },
       choices = {
         { text = "I won't tell them.", next = "BACK", reply = "Thank you, oh, thank you, I owe you more than I can pay, which is nothing. I'll stay right here and be very quiet.", fx = { affinity = 2, align = { honor = 1 } } },
@@ -318,7 +318,7 @@ P:NPC {
       { id = "dp_gv", text = "You scare me, and that's saying something, because everything scares me. Please be nicer." },
     },
     knows = {
-      { id = "tp_knows", text = "I know things, I do, I hear them from out here, and some of them I wish I didn't. Ask me about any of this, but quietly, please, quietly." },
+      { id = "tp_knows", text = "Things drift out here, they do, and some of them I wish hadn't. Ask me about any of this, but quietly, please, quietly." },
     },
     background = { { id = "tp_bg", text = "I'm Jitters, and that's all there is of me now, because the rest I wrote down and gave away." } },
     advice = { { id = "tp_ad", text = "Never pick anything up in a mine, never, I don't care how old it looks; just leave it in the rocks where it is." } },

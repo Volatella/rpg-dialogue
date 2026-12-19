@@ -18,10 +18,10 @@ P:NPC {
     third = "{name} met Elfarran of the Silverwing Sentinels, who sends volunteers to Warsong Gulch.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you still standing. Come, stand with us a while." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still standing, I see. Come, stand with us a while." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The Sentinels have need of fighters, though I would rather Ashenvale were defended by others than you." },
     { id = "g_default", text = "Ishnu-alah, {class}. If you have come to defend Ashenvale, the Silverwing Sentinels have need of you." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Good; the gulch has not grown any quieter since we last spoke." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again? Good; the gulch has not grown any quieter since we last spoke." },
   },
   notice = {
     { id = "n_ne", cat = "watch", when = { race = "NightElf" },
@@ -440,7 +440,7 @@ P:NPC {
     },
     x_gnome = {
       lines = {
-        { id = "x_gnome_l0", text = "Aye, an' they're braver than they look, buildin' contraptions in the snow. Mind ye don't stand too close tae one when it's switched on." },
+        { id = "x_gnome_l0", text = "Och, they're braver than they look, buildin' contraptions in the snow. Mind ye don't stand too close tae one when it's switched on." },
       },
       choices = {
         { text = "I'll keep my distance. Something else.", next = "BACK" },
@@ -992,7 +992,7 @@ P:NPC {
     },
     e3_wrap2 = {
       lines = {
-        { id = "e3_wrap2_l0", text = "Of course I do, pal, they expect it, and if I charged 'em what I charge the kids, they'd think it was cheap and walk off to Khole. Pricing's a kindness, you see, and every noble in this city sleeps better knowing he overpaid." },
+        { id = "e3_wrap2_l0", text = "Sure I do, pal, they expect it, and if I charged 'em what I charge the kids, they'd think it was cheap and walk off to Khole. Pricing's a kindness, you see, and every noble in this city sleeps better knowing he overpaid." },
       },
       choices = {
         { text = "That's a goblin kindness. Something else.", next = "BACK" },
@@ -1060,7 +1060,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on my side of the stall again! Guchie owes me another silver, and you're my lucky charm, pal." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's the tightwad. Bargains are still bargains, but don't expect me to throw in the bow for free." },
     { id = "g_default", text = "Hey, hey, Winter Veil bargains right here, pal! Guchie's got the fancy stuff, but I've got the stuff people actually buy." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back to my side of the stall! Guchie owes me a silver, she said you wouldn't." },
+    { id = "g_back", when = { metBefore = true }, text = "Look who's on my side of the stall! Guchie owes me a silver, she said you wouldn't." },
   },
   start = "hello",
   nodes = {
@@ -1124,7 +1124,7 @@ P:NPC {
       lines = { { id = "gu_default", text = "We get along great, as long as she stays on her side of the stall and I stay on mine. She says I cheapen the brand, and I say I'm the only one sellin' it, so we're square." } },
       choices = {
         { text = "Sounds like she's right, honestly.", next = "BACK", reply = "Hey, whose side are you on? Never mind, don't answer, you'll hurt sales.", fx = { align = { honor = 1 } } },
-        { text = "Volume beats margin, every time.", next = "BACK", reply = "I keep tellin' her! You're a sharp one, pal.", fx = { align = { honor = -1 } } },
+        { text = "Volume beats margin, every time.", next = "BACK", reply = "Been tellin' her for years! You're a sharp one, pal.", fx = { align = { honor = -1 } } },
       },
     },
     x_low = {
@@ -1526,7 +1526,7 @@ P:NPC {
     },
     e3_scale2 = {
       lines = {
-        { id = "e3_scale2_l0", text = "Of course, it was the reference standard for the whole confectionery level, and I wasn't going to let the troggs have it. The recipes were in my satchel and the standard was in my boot, which is why I walked out lopsided and why I lost the other boot." },
+        { id = "e3_scale2_l0", text = "Naturally, it was the reference standard for the whole confectionery level, and I wasn't going to let the troggs have it. The recipes were in my satchel and the standard was in my boot, which is why I walked out lopsided and why I lost the other boot." },
       },
       choices = {
         { text = "Priorities are priorities. Something else.", next = "BACK" },
@@ -1634,7 +1634,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Squire Rowe, sworn to Marshal Reginald Windsor. He rode for Blackrock Mountain and never came home, but I keep his horse fed and his post watched, because a squire doesn't stop serving.", fx = { learn = { "windsor" } } } },
       again = {
-        { id = "h_again", text = "Of course. I'll keep one eye on the road while you ask." },
+        { id = "h_again", text = "Gladly. I'll keep one eye on the road while you ask." },
         { id = "h_again2", text = "Please, keep talking. It passes the time." },
       },
       choices = {
@@ -2706,7 +2706,7 @@ P:NPC {
     { id = "g_default", text = "Welcome to Stormwind, citizen. Mind the canals, keep the peace, and ask if you've lost your way." },
   },
   notice = {
-    { id = "n_dwarf", cat = "race", when = { race = "Dwarf" }, text = "Good to see a {g:son|daughter} of Ironforge in the city. The tram to your folk runs from the Dwarven District, if you're homesick." },
+    { id = "n_dwarf", cat = "race", when = { race = "Dwarf" }, text = "It's a fine thing to see a {g:son|daughter} of Ironforge in the city. The tram to your folk runs from the Dwarven District, if you're homesick." },
     { id = "n_pal", cat = "class", when = { class = "PALADIN" }, text = "Light be with you, {class}. The Cathedral of Light is in the square to the north, but I expect you know that better than I do." },
   },
   start = "hello",

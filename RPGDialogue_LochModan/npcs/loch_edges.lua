@@ -60,7 +60,7 @@ P:NPC {
         { id = "h_again2", text = "Quiet-like, if ye please. The fish have ears, whatever the scholars in Ironforge say, an' I've caught more fish than they have." },
       },
       choices = {
-        { text = "A fisher should throw the small ones back, by rights.", next = "BACK", reply = "Aye, an' that's why there's still fish in this loch for yer grandbairns tae catch.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A fisher should throw the small ones back, by rights.", next = "BACK", reply = "Just so, an' that's why there's still fish in this loch for yer grandbairns tae catch.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "If it bites my hook, it's mine, whatever its size.", next = "BACK", reply = "Then ye'll empty the shallows in a season an' sit here wonderin' where the perch went.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'd like to learn.", next = "BUSINESS" },
         { text = "What's in the loch?", next = "loch" },
@@ -93,7 +93,7 @@ P:NPC {
     },
     wd_cheese = {
       lines = {
-        { id = "wd_cheese_1", text = "Aye, an' they're the fattest trout in Khaz Modan because of it. Dinnae tell Khara I told ye, for she'd sell cheese at the counter an' charge ye double for the privilege." },
+        { id = "wd_cheese_1", text = "Och, an' they're the fattest trout in Khaz Modan because of it. Dinnae tell Khara I told ye, for she'd sell cheese at the counter an' charge ye double for the privilege." },
       },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK", fx = { affinity = 1 } },
@@ -557,7 +557,7 @@ P:NPC {
     },
     margol_alone = {
       lines = {
-        { id = "ma_default", text = "Aye, an' I'd do it again, though maybe wi' a heavier axe. My sergeant called it the bravest daft thing he'd ever seen, an' then he put me on gate duty for a year so I couldnae do it twice." },
+        { id = "ma_default", text = "I did, an' I'd do it again, though maybe wi' a heavier axe. My sergeant called it the bravest daft thing he'd ever seen, an' then he put me on gate duty for a year so I couldnae do it twice." },
       },
       choices = {
         { text = "Brave is never daft.", next = "BACK", reply = "Is it no'? Ye'd make a fine sergeant, an' I'd follow ye anywhere. Brave an' daft both, that's me.", fx = { align = { order = -1 }, affinity = 1 } },
@@ -606,7 +606,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know this gate, an' what's behind it, an' who's tried tae get through. That's enough for anyone." } },
+    knows = { { id = "tp_knows", text = "I watch this gate, an' what's behind it, an' who's tried tae get through. That's enough for anyone." } },
     background = { { id = "tp_bg", text = "The gate's been mine since I came back from the Gorge without my axe." } },
     advice = { { id = "tp_ad", text = "Go round through the Badlands. Ye'll get there slower, but ye'll get there." } },
     dark_iron = { { id = "tp_di", text = "The Dark Irons would come up this pass in a heartbeat if I let them, so I don't." } },

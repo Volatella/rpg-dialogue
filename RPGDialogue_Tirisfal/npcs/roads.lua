@@ -687,7 +687,7 @@ P:NPC {
       },
       choices = {
         { text = "Ambition's fine. Just don't lose yourself to it.", next = "BACK", reply = "I'll try, though I've no idea what I'd lose that the plague didn't take already. Thank you for caring, though.", fx = { align = { order = -1 } } },
-        { text = "Do your work and trust your masters. Smart.", next = "BACK", reply = "I keep telling myself so. It sounds better when you say it, somehow.", fx = { align = { order = 1 } } },
+        { text = "Do your work and trust your masters. Smart.", next = "BACK", reply = "Some days I almost believe it myself. It sounds better when you say it, somehow.", fx = { align = { order = 1 } } },
       },
     },
     johaan = {

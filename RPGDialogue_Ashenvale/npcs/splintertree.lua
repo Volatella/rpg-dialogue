@@ -262,7 +262,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "You. Fine; you're one of the few who doesn't waste my time." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, were you? I counted every wagon that came through while you were away, and I'll tell you now that most of them arrived in pieces." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've put on some real weight in the shoulders since I last saw you, the useful kind. Maybe now you could ride beside a wagon and make sure it gets where it's going." },
-    { id = "g_word_threat", when = { word = "intimidated" }, text = "I hear you leaned on somebody here until they folded, and I've written that down too. Lean on the Sentinels next time, because they're the ones burning my wagons." },
+    { id = "g_word_threat", when = { word = "intimidated" }, text = "The ledger says you leaned on somebody here until they folded, and I've written that down too. Lean on the Sentinels next time, because they're the ones burning my wagons." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Somebody told me you talked them round to your way of thinking, which is more than I've managed with this camp in a year. If you've got words left over, try them on the quartermaster." },
   },
 
@@ -278,7 +278,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Kaldorei druids do, because a wagon tips over awful easy when a bear walks into the ox team. I've lost four that way this season, and I've written each one down, so I'll know who to be angry at." } },
       choices = {
         { text = "They're defending their home. I'd do the same in their place.", next = "BACK", reply = "Maybe, but I'm not in their place, I'm in mine, and mine has four dead oxen in it. Still, I'll not argue.", fx = { align = { honor = 1 } } },
-        { text = "Then the wagons need guards who'll put those bears down.", next = "BACK", reply = "I keep asking for exactly that, and nobody listens. Maybe they'll listen to you.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Then the wagons need guards who'll put those bears down.", next = "BACK", reply = "Exactly what I've begged for, and nobody listens. Maybe they'll listen to you.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -525,7 +525,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "You smell like da woods, druid. You be listening to dis forest more than any of us, so tell me, is it angry with da Horde or only with da axes?" },
       },
       again = {
-        { id = "h_again", text = "Keep your voice down out here, mon, and tell me what you be needin'." },
+        { id = "h_again", text = "Easy on the voice out here, mon, and tell me what you be needin'." },
         { id = "h_again2", text = "Be quick, mon. Last fella who stood here chattin' took an arrow in the backside, and he still be sittin' sideways." },
       },
       choices = {

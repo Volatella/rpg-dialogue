@@ -20,13 +20,13 @@ P:NPC {
     { id = "g_overheard", when = { overheard = "ex_magni_archesonus" }, text = "Ye caught the bit about Uldaman, did ye? My brother's always findin' somethin', and I'm always the last tae read about it." },
     { id = "g_king", text = "Ye stand before the King of Ironforge. Speak up; the forges are loud." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "One o' mine, by the look o' ye. Welcome home, whatever road ye've been walkin'." },
-    { id = "g_hero", when = { minLevel = 50 }, text = "I know that face, an' so does every tavern from here tae Stormwind. Come, sit, an' tell me how the world's been treatin' ye." },
+    { id = "g_hero", when = { minLevel = 50 }, text = "That face is known in every tavern from here tae Stormwind. Come, sit, an' tell me how the world's been treatin' ye." },
     { id = "g_incursion", when = { questDone = TODO_QUEST("Old Ironforge Incursion") },
       text = "There's the one who went down under my hall an' came back up again. Come in, come in." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone from the mountain {away}, an' the forges kept singin' without ye. Welcome back tae Ironforge all the same." },
     { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "Ha! Ye've been away {away}, an' ye've come back carryin' yerself like a proper warrior o' the Alliance. Whatever ye've been fightin', I'd wager it fared worse than ye." },
     { id = "g_word_helped", when = { word = "helped" }, text = "My people tell me ye've been lendin' a hand about the city these past days. That's the sort o' news a king likes tae hear over his supper." },
-    { id = "g_word_intim", when = { word = "intimidated" }, text = "I hear ye've been throwin' yer weight about among my folk. Ironforge doesnae take kindly tae bullies, friend, so mind yerself in my hall." },
+    { id = "g_word_intim", when = { word = "intimidated" }, text = "Tales reach my throne that ye've been throwin' yer weight about among my folk. Ironforge doesnae take kindly tae bullies, friend, so mind yerself in my hall." },
   },
 
   notice = {
@@ -141,7 +141,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "A great deal, I'd guess. Ye listen tae the forest an' we listen tae the mountain, an' the both of us know the world's older than any crown sittin' on it, mine included." } },
       choices = {
         { text = "The land comes before any crown, Your Majesty.", next = "BACK", reply = "The mountain would agree wi' ye, an' I'll no' quarrel, because I've felt its moods, an' I know it was here long before a Bronzebeard sat down.", fx = { align = { order = -1 } } },
-        { text = "A strong crown is what keeps the land safe.", next = "BACK", reply = "Aye, an' that's the burden o' it, keepin' the land safe while the land itself doesnae care who wears the crown, but somebody must.", fx = { align = { order = 1 } } },
+        { text = "A strong crown is what keeps the land safe.", next = "BACK", reply = "That's the burden o' it, keepin' the land safe while the land itself doesnae care who wears the crown, but somebody must.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -358,7 +358,7 @@ P:NPC {
         { id = "dw_default", text = "Madoran Bronzebeard broke their armies at our gates in the War o' the Three Hammers, an' they've never forgiven us for it. Some grudges outlive everyone who started them." },
       },
       choices = {
-        { text = "Then it's time someone ended it.", next = "BACK", reply = "Aye, an' I'd like tae be the king who does it, but it takes two tae end a feud an' Thaurissan's heirs are bowin' tae a fire lord. Bring me a Dark Iron who'll talk instead o' fight, an' I'll listen.", fx = { affinity = 1, trait = { brave = 1 }, align = { honor = 1 } } },
+        { text = "Then it's time someone ended it.", next = "BACK", reply = "Och, I'd like tae be the king who does it, but it takes two tae end a feud an' Thaurissan's heirs are bowin' tae a fire lord. Bring me a Dark Iron who'll talk instead o' fight, an' I'll listen.", fx = { affinity = 1, trait = { brave = 1 }, align = { honor = 1 } } },
         { text = "Grudges can be set down, too.", next = "BACK", reply = "Aye, they can, an' I'd set mine down tomorrow if the Dark Iron would, but they've no' shown the slightest sign o' wantin' tae.", fx = { align = { light = 1 }, trait = { kind = 1 } } },
         { text = "Some grudges are earned. Keep this one, and keep the gate shut.", next = "BACK", reply = "That's the Senate's answer, an' usually mine too, though I'd like tae think my grandchildren might one day open it for somethin' better.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
       },

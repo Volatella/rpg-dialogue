@@ -208,7 +208,7 @@ P:NPC {
       { id = "dp_rg", text = "You have shown kindness to a ghost in a cage, and Elune sees it. So do I." },
     },
     grievance = {
-      { id = "dp_gv", text = "You have been cruel to a prisoner, and Elune sees that too." },
+      { id = "dp_gv", text = "That was cruelty to a prisoner, and Elune sees that too." },
     },
     background = { { id = "tp_ba", text = "A night elf of Darkshore, a servant of the Hammer, a penitent, and now a ghost, which is the most honest of the four." } },
     advice = { { id = "tp_ad", text = "Beware of people who befriend you quickly and ask you to change slowly, mortal. That is how I was lost." } },

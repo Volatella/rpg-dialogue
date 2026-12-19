@@ -28,7 +28,7 @@ P:NPC {
     { id = "g_light", when = { class = { "PRIEST", "PALADIN" } }, text = "Glory under the Light, {class}. Come in." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and still breathing. In Duskwood that's worth a nod, so here's mine." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've hardened since you first came to my door, and I can see it in how you stand. The dead out there will notice it too." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear someone in town caught you lying. I watch hands and I watch faces, so keep yours honest in this house." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Someone in town caught you lying, they say. I watch hands and I watch faces, so keep yours honest in this house." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Word is you've set someone in Darkshire against you. We stand together here or we don't stand at all, so mend it." },
   },
 
@@ -232,7 +232,7 @@ P:NPC {
     },
     druid = {
       lines = {
-        { id = "dr_default", text = "I know it, and I said as much, but it doesn't change what my crossbow sees in the dark. Change back where there's light to see you by, and we'll get along." },
+        { id = "dr_default", text = "True enough, and I said as much, but it doesn't change what my crossbow sees in the dark. Change back where there's light to see you by, and we'll get along." },
       },
       choices = { { text = "Then I'll keep to the lamplight.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -310,8 +310,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "That the worgs circle a post three times before they rush it, and the spiders hang their webs just above head height. A hunter with sharp eyes could have saved me a few good men." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the worgs circle a post three times before they rush it, and the spiders hang their webs just above head height. Your {pet} watches the trees the way I used to, so trust it, because a beast's nose is better than any watchman's eyes out here." },
+        { id = "xhuntcl_default", text = "I can tell you the worgs circle a post three times before they rush it, and the spiders hang their webs just above head height. A hunter with sharp eyes could have saved me a few good men." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Well, the worgs circle a post three times before they rush it, and the spiders hang their webs just above head height. Your {pet} watches the trees the way I used to, so trust it, because a beast's nose is better than any watchman's eyes out here." },
       },
       choices = {
         { text = "I'll put those lessons to use and keep the roads safe.", next = "BACK", reply = "Of all the hunters I've told, you're the first who listened. The roads need you.", fx = { align = { honor = 1 } } },
@@ -1308,7 +1308,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and I'm truly glad of it. You've been more help to Darkshire than any envoy Stormwind has ever sent us." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and I'm truly glad of it. You've been more help to Darkshire than any envoy Stormwind has ever sent us." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you're from Stormwind, I've a list, and if you've come to waste my time, I've a longer one." },
     { id = "g_op_watch_holding", when = { gossip = { topic = "night_watch", stance = "holding" } }, text = "The Lord Mayor tells me you think the Watch is enough, and he told me in that voice he uses when he's lost an argument. I've been enjoying it all week." },
     { id = "g_council", text = "If you're from Stormwind, I have a list for you, and if you're from anywhere else, a shorter one." },
@@ -1538,7 +1538,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     dwarf = {
-      lines = { { id = "dw_default", text = "Of course I have, and to Menethil, and to the Earl of somewhere I've since forgotten. Ironforge at least answered within the year, which puts it well ahead of the Stormwind House of Nobles." } },
+      lines = { { id = "dw_default", text = "I have, and to Menethil, and to the Earl of somewhere I've since forgotten. Ironforge at least answered within the year, which puts it well ahead of the Stormwind House of Nobles." } },
       choices = {
         { text = "Darkshire should look after itself.", next = "BACK", reply = "We are, and we will, but I'd still like help. Thank you.", fx = { align = { order = -1 } } },
         { text = "The Alliance will answer. Keep writing.", next = "BACK", reply = "I will, as long as there's ink. Ironforge, at least, answers.", fx = { affinity = 1, align = { order = 1 } } },
@@ -1753,7 +1753,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I keep the beds at the Raven, and that's my story; a short one's safer, in Duskwood." } },
+    background = { { id = "tp_bg", text = "I make the beds at the Raven, and that's my story; a short one's safer, in Duskwood." } },
     advice = { { id = "tp_ad", text = "Sleep with your boots where you can find them in the dark, because you never know." } },
     night_watch = { { id = "tp_watch", text = "Half of them sleep here between shifts, and I don't charge, since they never stay long enough to count." } },
     worgen = { { id = "tp_worgen", text = "They don't come into the square, not yet, and I keep the shutters closed in case 'yet' turns up." } },

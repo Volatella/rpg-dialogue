@@ -154,8 +154,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Mind the shavings, friend, but you can stand close. I trust you." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the shavings. Totems don't carve themselves, and they don't like you near them." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Careful of the shavings, friend, but you can stand close. I trust you." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Keep out of the shavings. Totems don't carve themselves, and they don't like you near them." },
     { id = "g_hi", text = "Mind the shavings. Totems don't carve themselves, though the spirits in the wood would like you to think so." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome, shaman. Let me see your totems; they always tell me how you've been using them." },
   },
@@ -458,7 +458,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend. Ursyn says good things of you, and I'm inclined to agree." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ursyn says things of you that I don't care for. I doubt you'll explain them." },
     { id = "o_kt_admire", when = { gossip = { topic = "kirin_tor", stance = "admire" } }, text = "Ursyn Ghull says you admire the Kirin Tor. They'd admire you right into a cell, if you were one of us, so think on that." },
-    { id = "g_hi", text = "Mind the wards on the floor. They're not decorative, and I've no interest in scraping up another careless visitor." },
+    { id = "g_hi", text = "Stay off the wards on the floor. They're not decorative, and I've no interest in scraping up another careless visitor." },
     { id = "g_back", when = { metBefore = true }, text = "Still unburned, I see. Your control must be improving, which is more than I expected of the living." },
   },
 
@@ -532,7 +532,7 @@ P:NPC {
       lines = { { id = "mpo_default", text = "Certainly not. Carry the ones who'll be useful at the other end and let the rest walk; walking builds character, and most of the living could do with more." } },
       choices = {
         { text = "I'll carry anyone in need, useful or not.", next = "m_road", reply = "Admirable, and exhausting. Thurston will adore you, which I don't recommend.", fx = { align = { light = 1 } } },
-        { text = "Only the useful ones. You're right.", next = "m_road", reply = "Of course I'm right. It's the only thing the grave didn't take from me.", fx = { align = { light = -1 } } },
+        { text = "Only the useful ones. You're right.", next = "m_road", reply = "I'm always right. It's the only thing the grave didn't take from me.", fx = { align = { light = -1 } } },
         { text = "Back to the road.", next = "m_road" },
       },
     },
@@ -783,7 +783,7 @@ P:NPC {
       },
     },
     m_others = {
-      lines = { { id = "mot_default", text = "That they're the reason we're still standing, honestly. A mage alone lasts about as long as a candle in the wind, and every Forsaken mage in this cave owes his second life to a warrior or a hunter who stood in front of him." } },
+      lines = { { id = "mot_default", text = "We think they're the reason we're still standing, honestly. A mage alone lasts about as long as a candle in the wind, and every Forsaken mage in this cave owes his second life to a warrior or a hunter who stood in front of him." } },
       choices = {
         { text = "Then we'll keep standing in front of you.", next = "BACK", reply = "Much obliged. I'll keep the frost off your back in return, which is the least I can do.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Mages should learn to stand alone.", next = "BACK", reply = "Some do, and they're very impressive right up until the second wolf arrives.", fx = { align = { honor = -1 } } },
@@ -939,7 +939,7 @@ P:NPC {
       },
     },
     flowers = {
-      lines = { { id = "fw_default", text = "Of course I did, it was the first gift anyone gave me after I died. Her mother came to fetch her the next day looking terrified, so I waved, and she waved back, and that was the start of a lovely, nervous friendship." } },
+      lines = { { id = "fw_default", text = "I did indeed; it was the first gift anyone gave me after I died. Her mother came to fetch her the next day looking terrified, so I waved, and she waved back, and that was the start of a lovely, nervous friendship." } },
       choices = {
         { text = "Do other tauren come down here?", next = "visitors" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1284,7 +1284,7 @@ P:NPC {
     },
     x_pr = {
       lines = {
-        { id = "xp1", text = "You have chosen the Light, and I have chosen the shadow, and we will both heal a wounded Horde soldier just as well. I will not argue with your faith unless you start preaching it." },
+        { id = "xp1", text = "So, you chose the Light, and I chose the shadow, and we will both heal a wounded Horde soldier just as well. I will not argue with your faith unless you start preaching it." },
       },
       choices = {
         { text = "A fair truce. Something else.", next = "BACK" },
@@ -1477,7 +1477,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, my friend. The Light is warmer when you come down these steps, and I am always glad of your company." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back. The Light welcomes all, and so must I, but I'll ask you to be brief; my strength is not what it was." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back once more. The Light welcomes all, and so must I, but I'll ask you to be brief; my strength is not what it was." },
     { id = "g_default", text = "Welcome back to the Light, friend. Whatever brought you down these steps, you are welcome at my side." },
     { id = "g_paladin", when = { class = "PALADIN" }, text = "Welcome back to the Light, {class}. Do you require training, or only a moment's quiet among those who understand?" },
     { id = "g_other", when = { ["not"] = { class = "PALADIN" } }, text = "You may not be a paladin, but you may yet find solace in the Light, should you seek it." },
@@ -1654,7 +1654,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Peace, {class}. Spirit Rise is a quiet place. Keep it so." },
     { id = "g_default", text = "Peace, {class}. Spirit Rise is a quiet place, and I try to keep it so." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Mu'sha is bright tonight. On nights like this the spirits come close to the rise, and I like to be here when they do." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back to the rise. The wind is gentle today; stand with me a while." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, the rise brings you back. The wind is gentle today; stand with me a while." },
   },
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },

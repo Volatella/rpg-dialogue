@@ -113,7 +113,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Listen well, hunter. The satyrs of Bashal'Aran leave tracks like goats and a stink like the Legion, and you will know them when you find them." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, come to a ghost. Then perhaps you can feel what still haunts Bashal'Aran, besides myself." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "So, a paladin at Bashal'Aran. I did not think to see one of your order speak kindly to a Highborne shade, but I will not refuse the help." },
-        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "You came up through the ruins without stirring a single satyr, and I did not hear you until you stood beside me. Bashal'Aran could use someone who walks as quietly as you." },
+        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "Not a single satyr stirred as you came up through the ruins, and I did not hear you until you stood beside me. Bashal'Aran could use someone who walks as quietly as you." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "You speak with spirits, shaman. I am one of them now, I suppose, so tell me, can your spirits still hear the old city?" },
       },
       again = {
@@ -226,7 +226,7 @@ P:NPC {
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "remtravel_human_soft" }, priority = 10,
       text = "Ah, it's you! The careful one! Come and look, I've found another fragment, and I want your eyes on it before mine wander off." },
     { id = "g_default", text = "Ah, a visitor! Mind the trench, {g:lad|lass}, I've only just dug it and I'd hate to lose another one in there." },
-    { id = "g_back", when = { metBefore = true }, text = "I know your face, I'm nearly sure of it, which puts you ahead of half my notes!" },
+    { id = "g_back", when = { metBefore = true }, text = "That face is familiar, I'm nearly sure of it, which puts you ahead of half my notes!" },
     { id = "g_nelf", when = { race = "NightElf" }, priority = 5,
       text = "Ah. One o' the Sentinels' folk, come tae count my trenches again, I suppose. Count away, {g:lad|lass}, there's eleven, an' I've labelled every one." },
     { id = "g_soft", when = { npcFlagBefore = "remtravel_soft" }, priority = 10,
@@ -871,7 +871,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, friend, and you weren't followed. Good; I'm glad of it, and glad of you, though I'll keep my voice low." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, friend, and nobody on your heels. Good; I'm glad of it, and glad of you, though I'll keep my voice low." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quiet, please! You came back, and you've likely brought the Blackwood with you, so say what you need and quickly." },
     { id = "g_default", text = "Quiet, friend, please! The Blackwood are just outside, and they'll hear us if we talk above a whisper." },
     { id = "g_back", when = { metBefore = true }, text = "You came back, and you weren't followed, I hope. Good, then we can speak." },
@@ -981,7 +981,7 @@ P:NPC {
       },
       again = {
         { id = "h_again1", text = "Quickly, for they patrol often, and furbolg ears are sharper than a Sentinel's." },
-        { id = "h_again2", text = "Keep your voice low; whatever wounded me may still be near." },
+        { id = "h_again2", text = "Speak softly; whatever wounded me may still be near." },
       },
       choices = {
         { text = "How do we get you out?", next = "escape" },

@@ -655,7 +655,7 @@ P:NPC {
     { id = "g_default", text = "You may come in, provided you touch nothing on the lower shelves. Some of it is fragile, and some of it is listening." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Ah, one of ours. Leave your minion by the door, if you please, because mine dislikes competition and I dislike scorch marks." },
     { id = "g_gnome", when = { class = "WARLOCK", race = "Gnome" }, text = "A gnome who calls demons, and not a single scorch mark on you yet. Do sit, and tell me what Gnomeregan would have made of your choice of study." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned, and in one piece. I shall take that as evidence you were listening last time." },
+    { id = "g_back", when = { metBefore = true }, text = "In one piece, I see. I shall take that as evidence you were listening last time." },
     { id = "g_search", when = { questActive = TODO_QUEST("In Search of Menara Voidrender") }, text = "You have been looking for me, I gather. Most who do have been sent by someone who would rather not be seen asking." },
   },
   notice = {
@@ -847,7 +847,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to Taurajo, warrior, and you carry yourself better than before. I am glad to see the lesson took root." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. Stand there, and show me that you have learned something since last we spoke, because I have yet to see it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here again. Stand there, and show me that you have learned something since last we spoke, because I have yet to see it." },
     { id = "g_default", text = "Stand easy. You are among friends at Taurajo, and there are few enough places in the Barrens where that can be said." },
     { id = "g_war", when = { class = "WARRIOR" }, text = "You carry yourself as one who has won a few fights and has begun to wonder what the fighting is for. That is the right time to come to me." },
     { id = "g_back", when = { metBefore = true }, text = "You return to the camp. Sit by the fire, and tell me what the road has taught you." },
@@ -959,7 +959,7 @@ P:NPC {
       choices = { { text = "The hill, then. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     w_hyjal = {
-      lines = { { id = "wh_default", text = "That the demons do not tire, and that a warrior who fights them must find something in himself that does not tire either. I saw Grom Hellscream's Warsong break free of their curse, and I saw what it cost them, and I learned that rage is a fire that must be fed by something other than yourself." } },
+      lines = { { id = "wh_default", text = "I learned that the demons do not tire, and that a warrior who fights them must find something in himself that does not tire either. I saw Grom Hellscream's Warsong break free of their curse, and I saw what it cost them, and I learned that rage is a fire that must be fed by something other than yourself." } },
       choices = {
         { text = "Then I'll fight for the herd, not for the rage.", next = "BACK", reply = "Good. Feed the fire with what you guard, and it will never burn you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Rage freed the Warsong. I'll trust mine.", next = "BACK", reply = "Grom's rage freed them because he turned it on its makers. Be sure yours knows where to turn.", fx = { align = { light = -1 } } },
@@ -1002,7 +1002,7 @@ P:NPC {
     third = "{name} met Kirge Sternhorn, a brave of Camp Taurajo who needed word carried north to Thork at the Crossroads.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back by the road again, and whole. Good; I'm glad to see a friendly face come up from the south." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The road brought you back again, and whole. Good; I'm glad to see a friendly face come up from the south." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned. Tell me what you saw on the road, if anything, and then let me get back to watching it." },
     { id = "g_default", text = "Hail, traveler. You came in by the road, so tell me, did you pass anyone on it?" },
     { id = "g_back", when = { metBefore = true }, text = "You return, and whole. The road has been kinder to you than to some." },
@@ -1229,7 +1229,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_after", when = { questDone = TODO_QUEST("The Escape") }, text = "You came back to the fen, pal? I parked the shredder where the Company'll never look, but I still jump every time a foreman whistles, so keep your voice down." },
+        { id = "h_after", when = { questDone = TODO_QUEST("The Escape") }, text = "Back in the fen, pal? I parked the shredder where the Company'll never look, but I still jump every time a foreman whistles, so keep your voice down." },
         { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("The Escape") } }, text = "Pilot Wizzlecrank, Venture Company, shredder division, and I'd like to make that formerly on all three counts. I got a machine, I got the plans in my boot, and I got a real strong wish to be anywhere that ain't this swamp." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Ignition") },
           text = "Listen, listen, I'm gettin' out, and I'm takin' the shredder with me. Only the supervisor pulled all the keys last week on account of somebody else tryin' the same thing. Get me my key off Lugwizzle, and I'll make it worth your while." },
@@ -1520,7 +1520,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hungry for more? Good. Wash your hands, and I'll teach you a new recipe." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the pot. Learn or eat. Pick one." },
-    { id = "g_default", text = "Mind the pot. If you're here to learn, wash your hands, and if you're here to eat, sit." },
+    { id = "g_default", text = "Don't knock the pot. If you're here to learn, wash your hands, and if you're here to eat, sit." },
     { id = "g_cook", when = { profession = "Cooking" }, text = "You cook. Taste this and tell me what it's missing. Don't say salt; Tarban always says salt." },
     { id = "g_back", when = { metBefore = true }, text = "Back. Burn anything since?" },
     { id = "g_away", when = { away = 14 }, text = "Been a while. The pot's the same pot. Grub's the same Grub." },
@@ -1806,7 +1806,7 @@ P:NPC {
     cairne = { { id = "tp_cairne", text = "An oven that will still be used next year: that is Cairne's gift to us. I do not think the young ones know what a wonder that is." } },
     oases = { { id = "tp_oases", text = "The grain near them grows wrong now, tall and hollow. Tonga Runetotem asked me for a sheaf of it, and looked grave when I gave it." } },
     advice = { { id = "tp_ad", text = "Do not open the oven to look. The bread knows when you doubt it." } },
-    _none = { { id = "tp_none", text = "I know flour and fire, friend. That is beyond both." } },
+    _none = { { id = "tp_none", text = "Flour and fire are my trade, friend. That is beyond both." } },
   },
 }
 
@@ -2737,7 +2737,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "If you have a companion, I will see to it. Not you." },
     { id = "g_default", text = "Be welcome, traveller. If you have a companion who needs rest and water, I will see to it as I would my own." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "Ah, and who is this? Let {pet} come to me in its own time. There is no hurry in my stable." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned, and the beasts are glad of it. They lift their heads when they hear your step." },
+    { id = "g_back", when = { metBefore = true }, text = "The beasts are glad of your return. They lift their heads when they hear your step." },
     { id = "g_away", when = { away = 14 }, text = "Many suns have passed. Those you left with me are well and fat, and a little spoiled, I confess." },
   },
   notice = {
@@ -2993,12 +2993,12 @@ P:NPC {
       lines = { { id = "gb_default", text = "Through Ratchet, yes. A goblin trader comes up the coast road twice a season with indigo and a dark purple that smells of the sea, and he wants hides in return, or silver, or anything else he can sell for more than he paid." } },
       choices = {
         { text = "Does he cheat you?", next = "goblin2" },
-        { text = "Goblins sell to the Alliance as well, you know.", next = "BACK", reply = "I know it. Once a hide leaves my hands it goes where it goes; I only ask that no beast was wasted." },
+        { text = "Goblins sell to the Alliance as well, you know.", next = "BACK", reply = "True enough. Once a hide leaves my hands it goes where it goes; I only ask that no beast was wasted." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     goblin2 = {
-      lines = { { id = "gb2_default", text = "I am sure he does, a little, and he is cheerful about it, which makes it hard to stay angry. As for the Alliance, the hides go where the hides go once they leave my hands. I only ask that no beast was wasted in the taking of them." } },
+      lines = { { id = "gb2_default", text = "He does, a little, I am sure, and he is cheerful about it, which makes it hard to stay angry. As for the Alliance, the hides go where the hides go once they leave my hands. I only ask that no beast was wasted in the taking of them." } },
       choices = {
         { text = "That's a generous way to see it.", next = "BACK", reply = "Perhaps it is only a tired way. I have traded a long time." },
         { text = "Let me take this another way, Yonada.", next = "BACK" },
@@ -3032,7 +3032,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Greetings. Every piece was living. Remember that." },
     { id = "g_default", text = "Greetings, friend. Every piece on this rack was a living thing on these plains, and I can tell you the story of each, if you have the patience." },
     { id = "g_druid", when = { class = "DRUID" }, text = "My kin in Thunder Bluff will be glad, druid, that another has heard the call. Come, I have leather that will not bind you when you change your shape." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The armor has served you, I hope, and you have honored the one who wore the hide first." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. The armor has served you, I hope, and you have honored the one who wore the hide first." },
     { id = "g_away", when = { away = 14 }, text = "The grass has grown and been grazed since I saw you last. Be welcome again." },
   },
   notice = {
@@ -4804,7 +4804,7 @@ P:NPC {
     { id = "g_default", text = "A visitor. Do stand a little to the left, you are in my light, and I am told the living find the draught from the circle unpleasant." },
     { id = "g_mage", when = { class = { "MAGE", "PRIEST" } }, text = "Ah, you carry a great deal of magic about with you. How appetising you would be to the creatures I study. Do come in." },
     { id = "g_active", when = { questActive = TODO_QUEST("Shard of a Felhound") }, text = "You have not brought my shard yet, I see. No matter. I have a great deal of time, and you, presumably, have somewhat less." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned. How conscientious. Most people find one conversation with me sufficient." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again? How conscientious. Most people find one conversation with me sufficient." },
   },
   notice = {
     { id = "n_forsaken", cat = "race", when = { race = "Scourge" },
@@ -4967,7 +4967,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You climbed again, friend. Sit; I'll teach you something new." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You climbed a long way. Mind the hides." },
-    { id = "g_default", text = "You have climbed a long way to find a leatherworker, friend. Sit, and mind the hides drying by the wall, for some of them are not quite like any you have seen." },
+    { id = "g_default", text = "A long climb to find a leatherworker, friend. Sit, and mind the hides drying by the wall, for some of them are not quite like any you have seen." },
     { id = "g_lw", when = { profession = "Leatherworking" }, text = "Ah, one who knows the craft. Come and feel this scale, and tell me whether you have ever worked anything like it. I had not, before this place." },
     { id = "g_back", when = { metBefore = true }, text = "You have returned to the hill. Have you been below, and what did you bring up with you?" },
     { id = "g_away", when = { away = 14 }, text = "It has been long. The caverns have not grown quieter while you were gone, and neither have my questions about them." },
@@ -5034,7 +5034,7 @@ P:NPC {
     },
     deviate3 = {
       big = true,
-      lines = { { id = "dv3_default", text = "That the beasts are slain whether I work their hides or not, and that to leave them rotting honors nothing. But I have asked myself whether I do right to make a trade of a corruption, and to teach others to seek it out." } },
+      lines = { { id = "dv3_default", text = "I say that the beasts are slain whether I work their hides or not, and that to leave them rotting honors nothing. But I have asked myself whether I do right to make a trade of a corruption, and to teach others to seek it out." } },
       choices = {
         { text = "Use what the hunt gives. Waste honors nobody.", next = "BACK", reply = "My people teach the same, and I have leaned on it. I am glad to hear it from another mouth.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Ebru is right. A sickness shouldn't become a livelihood.", next = "BACK", reply = "It may be so. When the dreamer below is woken and the caverns healed, I will set these patterns aside, and gladly.", fx = { align = { light = 1 } } },
@@ -5114,12 +5114,12 @@ P:NPC {
     third = "{name} met Kalldan Felmoon, the night elf who sells leatherworking patterns above the Wailing Caverns.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You have found me again, friend. Handle the leather as you like today." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Found me again, friend. Handle the leather as you like today." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You found me. Handle the leather with care." },
     { id = "g_default", text = "You have found me, then. I sell to those who work leather, and I ask only that you handle the patterns with clean hands." },
     { id = "g_elf", when = { race = "NightElf" }, text = "Ishnu-alah. It is long since I heard a voice from home on this hill. You have come about the dreamer, I think, or you would not be so far from the forest." },
     { id = "g_horde", when = { faction = "Horde" }, text = "You need not look for a blade in my hand. I have kept my stall among your people for some time now, and they have learned that I am here for the caverns and not for the war." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Is there news from below, or have you only come for thread?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back again, I see. Is there news from below, or have you only come for thread?" },
   },
   notice = {
     { id = "n_orc", cat = "race", when = { race = "Orc" },

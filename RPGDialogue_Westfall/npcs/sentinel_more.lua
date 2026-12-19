@@ -384,7 +384,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. Your beast's been calm all week, which is more than I can say for the others." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep your voice low by the stalls, and keep your distance from me. I've heard enough." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quiet by the stalls, and keep your distance from me. I've heard enough." },
     { id = "g_stable", text = "Easy, now. Keep your voice low near the stalls; half of them came in skittish." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "Bringing someone in, or taking someone out? Either way, they've been well looked after." },
   },
@@ -478,7 +478,7 @@ P:NPC {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "The horses settle around priests, I've noticed, and maybe they know something I don't." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "You'll want a warhorse one day, I suppose, but these lads have seen too much for charging." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "The horses went quiet when you walked up, which is either a very good sign or a very bad one, and I'll take it as good." },
-        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Mind the horses, mage, they don't care for sparks, and one bolted last week at a cookfire." },
+        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Keep back from the horses, mage, they don't care for sparks, and one bolted last week at a cookfire." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. The animals like you; I can hear it. They're the only sensible folk in Westfall, you know." },
       },
       again = {
@@ -531,7 +531,7 @@ P:NPC {
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Darkmoon Faire has a stable full of beasts I've never seen the like of, striped and spotted and stranger. I'd give a year's wages to tend them for a single night." } },
     wildhammer = { { id = "tp_wildhammer", text = "The Wildhammers ride gryphons the way we ride horses, without saddles, and they talk to them the same way I talk to my beasts. I've great respect for them, and none at all for anyone who kicks a mount." } },
     ratchet = { { id = "tp_ratchet", text = "A hunter came back from Ratchet with a raptor that bit everything it saw except him. I've never been so frightened in my own stable, and never so impressed." } },
-    background = { { id = "tp_bg", text = "I keep the animals while the people fight. Someone has to, and I'm better with animals." } },
+    background = { { id = "tp_bg", text = "While the people fight, I tend the animals. Someone has to, and I'm better with animals." } },
     advice = { { id = "tp_ad", text = "Water your beast before yourself. It's carrying more than you are." } },
     moonbrook = { { id = "tp_moonbrook", text = "Ask the grey in the end stall. He won't go near the place, and I don't blame him.", next = "horse" } },
     _none = { { id = "tp_none", text = "Couldn't say. If it's not in a stall, it's not my business." } },
@@ -735,7 +735,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you, and you came in quiet from the east again. Good work; crouch down here, out of the sightline, and we'll talk." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Get down. Keep your voice down and stay out of the sightline, because I'm not losing this post to your carelessness." },
-    { id = "g_default", text = "Keep your voice down and step out of the sightline. Now, who told you where to find me?" },
+    { id = "g_default", text = "Hush, and step out of the sightline. Now, who told you where to find me?" },
     { id = "g_2", when = { metBefore = true }, text = "Returned, and from the east this time. Better." },
     { id = "g_3", when = { class = "ROGUE", questActive = TODO_QUEST("Klaven's Tower") }, text = "You know the job. The tower's still there, and so is the chest. Don't come back to chat until it's open." },
   },
@@ -1613,7 +1613,7 @@ P:NPC {
       lines = {
         { id = "q7_read_l0", text = "Boots worn from more roads than one, and hands that keep still while you wait, which means you've a plan and not a grievance. You looked at the stair before you looked at me, so you've been in a fight lately." },
         { id = "q7_read_l1", when = { class = { "PRIEST", "PALADIN" } }, text = "Hands that keep still and eyes that go to the wounded before the door, so you'd heal before you'd fight. You looked at the inn's back room before you looked at me." },
-        { id = "q7_read_l2", when = { class = "ROGUE" }, text = "You came round the side, not up the path, and you counted the spears on the wall before you counted me. You'd have got past most doorkeepers." },
+        { id = "q7_read_l2", when = { class = "ROGUE" }, text = "You took the side way, not the path, and you counted the spears on the wall before you counted me. You'd have got past most doorkeepers." },
       },
       choices = {
         { text = "You're right on every count.", next = "q7_read2", reply = "I usually am, and it's a lonely sort of gift." },
@@ -1682,7 +1682,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and I'm so glad! You've kept every vial upright so far, which makes you the best assistant I've ever had." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Careful. Mind the vials, please, for I've not forgotten the sample you knocked over the last time you were here." },
-    { id = "g1", text = "Mind the vials on the table, please. Each one is a different farm, and I'd rather not have to walk to them all again." },
+    { id = "g1", text = "Don't jostle the vials on the table, please. Each one is a different farm, and I'd rather not have to walk to them all again." },
     { id = "g2", when = { timeOfDay = "night" }, text = "Still awake? So am I. The samples don't care what hour it is, and neither, it seems, do I." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back. Good; I've more questions than hands, and you've been useful to both." },
     { id = "g_wells", when = { questActive = ALBA_WELLS }, text = "Have you been to the Jansen and Molsen wells yet? Keep the kit upright, or the samples will be worthless." },
@@ -1854,7 +1854,7 @@ P:NPC {
 
   topics = {
     westfall = { { id = "tp_westfall", text = "It was the breadbasket of the kingdom once, and the soil remembers it. Stop poisoning it and the wheat will come back, though not this year." } },
-    defias = { { id = "tp_defias", text = "I know them by what they leave in the water. That's enough to dislike them, whatever their grievance with the nobles." } },
+    defias = { { id = "tp_defias", text = "What they leave in the water tells me all I need. That's enough to dislike them, whatever their grievance with the nobles." } },
     deadmines = { { id = "tp_deadmines", text = "Stormwind says they've been empty since the First War. The well water says otherwise, and I trust the water more." } },
     murlocs = { { id = "tp_murlocs", text = "Hardy creatures, but their gills take in everything the sea carries. If the shore is sick, they'll be the first to show it." } },
     _none = { { id = "tp_none", text = "I couldn't tell you. If it isn't in the soil or the water, I'm afraid I've not been paying attention." } },

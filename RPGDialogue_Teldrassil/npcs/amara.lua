@@ -15,14 +15,14 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, {class}, and the road seems safer for it. Elune's blessing on you, friend; walk beside us a while." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Keep to the road and your eyes on the trees, and spare me any trouble while you're here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, I see. Keep to the road and your eyes on the trees, and spare me any trouble while you're here." },
     { id = "g_road", text = "Keep to the road, and keep your eyes on the trees beside it. The Gnarlpine like to watch before they strike." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Road to Darnassus") }, text = "Their den lies up the northern path, {class}. The road will not clear itself." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Road to Darnassus") }, text = "The merchants have stopped asking for escorts since you cleared the ambushers. Elune's light on you, {class}." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "A fine night for the road, with the moon this high. She watches it with me." },
     { id = "g_away", when = { away = 14 }, text = "A friend returns to the road after {away}. Welcome back to it." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 6 }, text = "You were new to the road when you first cleared it for me, and now you carry yourself like a Sentinel. Elune has been generous with you." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I hear there were sharp words with someone in Dolanaar. Settle it, {class}, because a quarrel on the road is how ambushes begin." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "Word on the road is there were sharp words with someone in Dolanaar. Settle it, {class}, because a quarrel on the road is how ambushes begin." },
   },
 
   notice = {
@@ -39,7 +39,7 @@ P:NPC {
         { id = "ddu_default", text = "Nhemai saw it first. Without Ursal feeding them his fel moss they are frightened more than fierce, and frightened things are easier to turn back than to kill." },
       },
       choices = {
-        { text = "Then turn them back. They were the Sentinels' friends once.", next = "BACK", reply = "You have been listening to Athridas. I will try, though the road comes first, and so do the carts upon it.", fx = { align = { light = 1 } } },
+        { text = "Then turn them back. They were the Sentinels' friends once.", next = "BACK", reply = "So, you've been listening to Athridas. I will try, though the road comes first, and so do the carts upon it.", fx = { align = { light = 1 } } },
         { text = "Frightened or not, they attack travellers. They should die.", next = "BACK", reply = "You speak like a Sentinel on her third night without sleep. I do not say you are wrong, only that I hope you are.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Priestess.", next = "BACK" },
       },

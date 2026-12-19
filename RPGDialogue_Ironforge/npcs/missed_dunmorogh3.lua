@@ -229,7 +229,7 @@ P:NPC {
       },
     },
     d0_watch_camps = {
-      lines = { { id = "d0wc_default", text = "That they're no' raidin', which frightened me more than if they were. They watch the gates, they count the patrols, an' they send runners south, so somebody under Blackrock wants tae know how Ironforge guards its door." } },
+      lines = { { id = "d0wc_default", text = "They told me they're no' raidin', which frightened me more than if they were. They watch the gates, they count the patrols, an' they send runners south, so somebody under Blackrock wants tae know how Ironforge guards its door." } },
       choices = {
         { text = "Then Tiza must hear of it.", next = "BACK", fx = { trait = { brave = 1 } } },
         { text = "I'd like to talk about something else, Narm.", next = "BACK" },
@@ -533,7 +533,7 @@ P:NPC {
       },
     },
     d0_seats = {
-      lines = { { id = "d0se_default", text = "Aye, an' they're meant tae be. Every empty stool is for somebody who isnae comin' home, an' we set a plate there anyway, for a dwarf should never go hungry, even after." } },
+      lines = { { id = "d0se_default", text = "They're meant tae be. Every empty stool is for somebody who isnae comin' home, an' we set a plate there anyway, for a dwarf should never go hungry, even after." } },
       choices = {
         { text = "Is one of them for someone of yours?", next = "d0_seats_yours" },
         { text = "My people keep a chair for the fallen too.", next = "BACK", when = { race = "Human" }, reply = "Do ye, now? Then we've more in common than the beards suggest. Sit in this one an' fill it for a while." },
@@ -571,7 +571,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     human = {
-      lines = { { id = "hu_default", text = "Aye, an' why not? My own father marched beside the Silver Hand, an' he said Uther never once asked whether the dwarf next tae him prayed the same way. A hero like that belongs tae whoever he bled fer." } },
+      lines = { { id = "hu_default", text = "Why not? My own father marched beside the Silver Hand, an' he said Uther never once asked whether the dwarf next tae him prayed the same way. A hero like that belongs tae whoever he bled fer." } },
       choices = { { text = "That's a fair answer. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     fireworks = {
@@ -584,7 +584,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I keep the festival at the gates each year. I set the table an' mind the fireworks, an' I've the patience fer both." } },
+    background = { { id = "tp_bg", text = "Every year the festival at the gates falls tae me. I set the table an' mind the fireworks, an' I've the patience fer both." } },
     scourge = { { id = "tp_sc", text = "The dead hold Lordaeron, an' Uther's Tomb sits in the middle o' them. It hasnae stopped folk goin' tae pay their respects." } },
     _none = { { id = "tp_none", text = "I couldnae say, friend, I only know the festival an' who it's fer. Have a bite an' ask inside the gates." } },
   },

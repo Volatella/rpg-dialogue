@@ -94,7 +94,7 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "Welcome, warrior. You'll be wanting a safe place for your spare arms, I expect, since carrying three swords into the Crusade's camps seems excessive." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "Good day. I'd ask that your beast wait outside the counting room, {class}; it isn't personal, but the ledgers are very old and very dry." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest. The old Church of the Light kept an account here before the city fell, and I confess I've never known quite whom to close it in favour of." },
-        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "Of course, warlock. I'll keep your valuables safe, though I'd ask you not to store anything that moves." },
+        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "As you like, warlock. I'll keep your valuables safe, though I'd ask you not to store anything that moves." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin, keeping a vault in the Undercity. I'd ask you not to bless the ledgers, because some of them are older than the plague and quite fragile, but I confess I'm curious what the Light makes of our accounts." },
       },
       again = {
@@ -277,7 +277,7 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "Careful, mage. The beasts don't like the cold you carry, so stand back a little from the cages." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin, and one of ours. The beasts went very still when you came in, and I can't tell yet whether it's the Light that calms them or frightens them." },
       },
-      again = { { id = "h_again", text = "Keep your voice gentle, if you would; the beasts already think I'm something to run from." } },
+      again = { { id = "h_again", text = "Gently, if you would; the beasts already think I'm something to run from." } },
       choices = {
         { text = "Do the beasts here fear the Forsaken, Anya?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Shall I ask the beasts' spirits to trust you, Anya?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -1316,7 +1316,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "I'd say yes and take your coin, but I suspect the Light would sulk. Still, the Scourge doesn't fight fair, and a holy hammer that leaves a little something behind in the wound would be a lovely thing to see." } },
       choices = {
-        { text = "A poisoner should label every vial clearly for the buyer.", next = "BACK", reply = "Of course. A mislabelled vial kills the wrong man, and that's poor craftsmanship.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A poisoner should label every vial clearly for the buyer.", next = "BACK", reply = "Always. A mislabelled vial kills the wrong man, and that's poor craftsmanship.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Let them guess what's in the vial. That's half the fun.", next = "BACK", reply = "Ha! Half the fun, and all of the funerals. I'll stick to my labels.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The Light needs no poison. I fight cleanly.", next = "BACK", reply = "Cleanly, and so the Scourge goes on standing a little longer. I'll respect it, and keep my vials.", fx = { align = { honor = 1 } } },
         { text = "Against the Scourge, any edge is a fair one.", next = "BACK", reply = "Exactly! I'll show you my stock, and we'll make your hammer sing.", fx = { align = { honor = -1 } } },
@@ -1452,7 +1452,7 @@ P:NPC {
     new_plague = { { id = "tp_plague", text = "Oh, that's the apothecaries' business, and far above my little shop. I hear things, but I don't repeat them." } },
     forsaken = { { id = "tp_forsaken", text = "The Forsaken appreciate a fine poison more than any other people, because we're the only ones who can taste it without worrying. Try this one, it's divine." } },
     scourge = { { id = "tp_scourge", text = "The Scourge spread its plague without any craft at all, just grain and rot and numbers. A poison should be an art, and theirs was an insult to the trade." } },
-    booty_bay = { { id = "tp_booty_bay", text = "I hear Booty Bay has some very interesting customers in my line of work. The pirates there pay well and ask no questions, which is my favorite kind of customer." } },
+    booty_bay = { { id = "tp_booty_bay", text = "Word from the south says Booty Bay has some very interesting customers in my line of work. The pirates there pay well and ask no questions, which is my favorite kind of customer." } },
     _none = { { id = "tp_none", text = "Can't say I know that one! Ask me about anything that kills, and I'll talk all day." } },
   },
 }
@@ -1695,7 +1695,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "That the thing you want comes when it's ready and not when you swing at it. I've watched warriors take up a rod after a hard campaign, and they're the stillest anglers I know, once they've stopped thrashing the water." } },
+      lines = { { id = "xwarcl_default", text = "It teaches you that the thing you want comes when it's ready and not when you swing at it. I've watched warriors take up a rod after a hard campaign, and they're the stillest anglers I know, once they've stopped thrashing the water." } },
       choices = {
         { text = "Patience, then. I'll learn to sit still.", next = "BACK", reply = "Good. You'll find it's harder than any fight.", fx = { align = { order = 1 } } },
         { text = "I'd rather wade in and grab the fish.", next = "BACK", reply = "Wet and empty-handed is how you'll come out, friend. I've seen it happen.", fx = { align = { order = -1 } } },

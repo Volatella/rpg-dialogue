@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_rep_tb_f", when = { rep = { faction = "Thorium Brotherhood", min = "Friendly" } }, text = "I hear the Thorium Brotherhood thinks well of you. Odd friends for one of ours, but useful ones out here." },
+    { id = "dp_rep_tb_f", when = { rep = { faction = "Thorium Brotherhood", min = "Friendly" } }, text = "Word from the Brotherhood is they think well of you. Odd friends for one of ours, but useful ones out here." },
     { id = "g_op_dragons", when = { opinion = { topic = "black_dragonflight", stance = "respect" } }, text = "Word's come down the road that you've spoken well of the black dragonflight, deputy. I'll assume it was a joke, and I'll expect you not to repeat it inside my walls." },
     { id = "g_default", text = "Another Alliance face this far north? That's the best news I've had all week." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the mountain in one piece, I see. Pull up a crate; it's the only furniture we have." },
@@ -24,7 +24,7 @@ P:NPC {
     { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "There you are! I'd marked you gone {away} and begun to fear the mountain had you. Pull up a crate, not the one with the nails in it, and tell me where you've been." },
     { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "Look at you, gone {away} and come back looking like you could take Blackrock on your own. Sit down, because I've work worthy of that." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown into a real fighter since we last spoke. The Steppes need that more than another crate of hardtack, and Light knows we've plenty of those, all of it gone soft." },
-    { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear you put the fear into someone on the ridge. We're few enough up here, so save it for the Blackrock orcs." },
+    { id = "g_word_scared", when = { word = "intimidated" }, text = "Someone on the ridge got the fear put into them, and they say you did it. We're few enough up here, so save it for the Blackrock orcs." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The Vigil's been singing your praises, quietly, since the orcs can hear us. You've my thanks as well." },
   },
 
@@ -598,7 +598,7 @@ P:NPC {
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You have earned some measure of my respect on this ridge, and I did not expect to give it. That does not mean I have forgotten Hyjal." },
     { id = "g_op_prestor", when = { gossip = { topic = "prestor", stance = "distrust" } }, text = "The Marshal tells me you share his doubts about Lady Prestor. I've never met her, but I notice that everyone who has grows very quiet when her name comes up." },
     { id = "g_default", text = "Ishnu-alah. Mind the edge of the ridge; the ground is softer than it looks." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Good; I have been reading the smoke over the mountain, and I'd welcome another pair of eyes." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are. Good; I have been reading the smoke over the mountain, and I'd welcome another pair of eyes." },
     { id = "g_proved", when = { questDone = TODO_QUEST("Dragonkin Menace") }, text = "The dragonkin below the ridge remember you now. So do I." },
     { id = "g_away", when = { away = 14 }, text = "You return after {away} away. The smoke over the mountain has not thinned at all while you were gone, so I'm glad of your eyes again; mine have been weeping from it for a week." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Someone on the ridge carries a grievance after speaking with you. Anger travels quickly in a camp this small, like fire in dry grass." },
@@ -793,7 +793,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Something walks with you that does not belong among the Alliance. That doesn't sit easily with me, but I've learned to judge people by what they do, and you haven't done anything yet." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "My people learned long ago what the arcane can draw down on a world, mage, so I'll be watching your hands while we talk." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "My brother fell at Hyjal fighting the creatures you bargain with. I will speak with you, because the Marshal needs every hand, but that is all." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You have done good work here, and I have watched every bit of it. Go on; I am listening." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Good work you have done here, and I have watched every bit of it. Go on; I am listening." },
         { id = "h_default", key = true,
           text = "I am Helendis Riverhorn, sent from Darnassus to learn what is happening in these mountains. Life in the Steppes is all conflict, and I have spent a long while working out who profits from it." },
         { id = "h_menace", when = { questActive = TODO_QUEST("Dragonkin Menace") },
@@ -929,7 +929,7 @@ P:NPC {
           text = "Your faith and mine agree on more than our priests admit. The Light and Elune both say the same here: end the suffering, and don't confuse the beast with the hand that made it cruel." },
       },
       choices = {
-        { text = "I'll remember that, Helendis.", next = "BACK", reply = "I am glad of it, for it is a lesson most learn too late, if they learn it at all.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I'll remember that, Helendis.", next = "BACK", reply = "See that you do, for it is a lesson most learn too late, if they learn it at all.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "A beast is a beast, and I won't waste pity on it.", next = "BACK", reply = "You will sleep better than I do, and perhaps that is no bad thing. Kill it cleanly, all the same.", fx = { align = { light = -1 }, affinity = -1, trait = { skeptical = 1 } } },
       },
     },
@@ -1038,7 +1038,7 @@ P:NPC {
     },
     taunt = {
       success = {
-        { id = "s1", text = "You have a sharper eye than I gave you credit for, and a sharper tongue besides. An old reader of ruins ought to be laughed at now and then." },
+        { id = "s1", text = "Your eye is sharper than I gave you credit for, and your tongue besides. An old reader of ruins ought to be laughed at now and then." },
         { id = "s2", text = "Few would dare speak so to one of the kaldorei on so short an acquaintance, and I find it refreshing. You are not easily awed, which will serve you well near that mountain." },
       },
       fail = {
@@ -1086,7 +1086,7 @@ P:NPC {
       { id = "wo_2", text = "Watch the lava flows at dusk, when the heat makes the air shimmer and the ground looks firmer than it is. I have seen an orc step onto stone that was not stone." },
     },
     worries = {
-      { id = "wy_1", text = "That the black flight is closer to the heart of Stormwind than anyone dares say, and that by the time they believe me, the dragon will be sitting at the king's own table. That is a thought I keep only for friends." },
+      { id = "wy_1", text = "I believe the black flight is closer to the heart of Stormwind than anyone dares say, and that by the time they believe me, the dragon will be sitting at the king's own table. That is a thought I keep only for friends." },
       { id = "wy_2", text = "That I am growing used to the smoke. When I first came here I could not sleep for the stench of it, and now I barely notice, and that frightens me." },
     },
     hopes = {
@@ -1108,7 +1108,7 @@ P:NPC {
     },
     grievance = {
       { id = "gv_al_chaos", when = { alignment = { axis = "order", max = -30 } }, text = "You live as though nothing came before you and nothing will come after, taking what you like and leaving the rest in ruins. My people learned what that costs at the Well of Eternity." },
-      { id = "gv1", text = "You have tried my patience, and my people have a great deal of patience to try. That should tell you something." },
+      { id = "gv1", text = "My patience has been tried, and my people have a great deal of patience to try. That should tell you something." },
       { id = "gv_prejud", when = { grudge = { worst = "prejudice" } }, text = "My brother died at Mount Hyjal fighting the Legion, and you carry its fire in your hands. I cannot look past that, though I have tried." },
       { id = "gv_tone", when = { grudge = "tone" }, text = "You speak to me as the soldiers here speak to their mules. My people remember courtesy, even in a land of ash." },
     },
@@ -1135,7 +1135,7 @@ P:NPC {
     },
     tyrande = { { id = "tp_tyrande", text = "Tyrande sent me to read the old places, and I've read many of them. This one is the hardest." } },
     nordrassil = { { id = "tp_nordrassil", text = "Nordrassil still stands on Hyjal, wounded, and the Circle tends it. We gave up our immortality to save the world, and here in the smoke I feel every year of it." } },
-    _none = { { id = "tp_none", text = "I know the land, not that. Marshal Maxwell may know, or he will pretend to, which is nearly as useful." } },
+    _none = { { id = "tp_none", text = "The land I can tell you of, not that. Marshal Maxwell may know, or he will pretend to, which is nearly as useful." } },
     _gated = {
       { id = "gt1", text = "That is knowledge I share only with those I have come to trust, and I do not know you well enough. Give it time." },
       { id = "gt2", text = "I will not speak of that yet. I have weighed you, and the scales have not settled." },
@@ -1441,7 +1441,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I keep hoping so. The elementals at the gate burn hotter every week, and my mages throw frost at them until they faint, so if you could only ask them to step aside, I'd be grateful forever." } },
+      lines = { { id = "xdsham_default", text = "Every day I hope so. The elementals at the gate burn hotter every week, and my mages throw frost at them until they faint, so if you could only ask them to step aside, I'd be grateful forever." } },
       choices = {
         { text = "I'll ask the fire to stand aside before I fight it.", next = "BACK", reply = "That's kind, though I don't think they'll listen. They never listen to me, anyway.", fx = { align = { light = 1 } } },
         { text = "This fire serves Ragnaros. I'll break it, not bargain with it.", next = "BACK", reply = "Then break it, please, and quickly, before my mages faint again. Thank you.", fx = { align = { light = -1 } } },
@@ -1525,7 +1525,7 @@ P:NPC {
       },
     },
     mages_hats = {
-      lines = { { id = "mh_default", text = "Of course I do; I'm the one who signed their papers. I've kept every one of their singed hats in my tent, and I count them at night, which I know is silly." } },
+      lines = { { id = "mh_default", text = "Every one of them; I'm the one who signed their papers. I've kept every one of their singed hats in my tent, and I count them at night, which I know is silly." } },
       choices = {
         { text = "It isn't silly.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },

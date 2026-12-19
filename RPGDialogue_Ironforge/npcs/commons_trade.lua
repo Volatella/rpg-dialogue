@@ -510,8 +510,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Aye, an' arrows too, for the elves an' the humans who come through, though the dwarves buy the shot by the sackful. Ye'd no' believe how many hunters leave Ironforge wi' a fine rifle an' nothin' tae put in it." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Aye, an' arrows too, though the dwarves buy the shot by the sackful. An' a wee bit o' meat for yer {pet}, if ye like, for a hungry beast is a cranky beast, same as a hungry dwarf." },
+        { id = "xhuntcl_default", text = "Arrows too, mind, for the elves an' the humans who come through, though the dwarves buy the shot by the sackful. Ye'd no' believe how many hunters leave Ironforge wi' a fine rifle an' nothin' tae put in it." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That I do, an' arrows besides, though the dwarves buy the shot by the sackful. An' a wee bit o' meat for yer {pet}, if ye like, for a hungry beast is a cranky beast, same as a hungry dwarf." },
       },
       choices = {
         { text = "I'll buy enough for me and leave some for others.", next = "BACK", reply = "That's very kind, an' the next hunter will thank ye, for there's nothin' worse than an empty quiver in the Wetlands.", fx = { align = { honor = 1 } } },

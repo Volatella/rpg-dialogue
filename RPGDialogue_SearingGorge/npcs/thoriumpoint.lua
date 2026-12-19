@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "Ye've been gone {away}, an' everythin' that went wrong at the Point in that time was my responsibility too. Glad tae have ye back, then." },
     { id = "g_away_long", when = { away = 60 }, text = "I'd marked ye down as lost tae the Dark Irons after {away} away. Strike that from the ledger, then, an' get back tae work." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've grown a fair bit since we last spoke, an' the Brotherhood notices that sort o' thing. There's harder work for ye now." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear somebody at the Point caught ye in a lie. Everythin' here is my responsibility, an' that includes the truth, so don't make me sort it out." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Somebody at the Point caught ye in a lie, so I'm told. Everythin' here is my responsibility, an' that includes the truth, so don't make me sort it out." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The Brotherhood's been sayin' good things about ye. That's rare praise from a lot o' dwarves who mostly talk about ore." },
     { id = "g_haldin_sworn", when = { race = "Dwarf", thread = { id = "dwarf_haldin", state = "resolved" } }, text = "Haldin's been singin' louder since he took the oath, an' the lads have started singin' back. Welcome tae Thorium Point, Bronzebeard." },
     { id = "g_haldin_home", when = { race = "Dwarf", thread = { id = "dwarf_haldin", state = "soured" } }, text = "Haldin went home on the caravan, an' the third forge has been quiet since. What d'ye need?" },
@@ -80,7 +80,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Trust's earned here, by everyone, an' we know somethin' about servin' a dark master an' walkin' away. If the Light took ye back after the Scourge had ye, then ye're not so different from us, an' I'll give ye the same chance I'd give any o' my own." } },
       choices = {
-        { text = "Anyone can walk away from darkness. You proved it.", next = "BACK", reply = "Aye, an' it's a comfort tae hear it from one who's walked the same road. Ye're welcome at the Point.", fx = { align = { light = 1 } } },
+        { text = "Anyone can walk away from darkness. You proved it.", next = "BACK", reply = "It's a comfort tae hear it from one who's walked the same road. Ye're welcome at the Point.", fx = { align = { light = 1 } } },
         { text = "Some chains never break. I'll judge each one myself.", next = "BACK", reply = "That's fair, an' it's what I'd do in yer boots. Judge us by what we do, an' we'll do the same for ye.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -131,7 +131,7 @@ P:NPC {
       },
       choices = {
         { text = "Every leash needs a strong hand, and mine is strong.", next = "BACK", reply = "Every fool says that too, warlock. I'll be watchin' yer leash, an' so will the Brotherhood.", fx = { align = { light = -1 } } },
-        { text = "Some powers should never be called at all.", next = "BACK", reply = "Aye, an' my folk learned that the hard way. Ye've more sense than Thaurissan ever did.", fx = { align = { light = 1 } } },
+        { text = "Some powers should never be called at all.", next = "BACK", reply = "My folk learned that the hard way. Ye've more sense than Thaurissan ever did.", fx = { align = { light = 1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -296,7 +296,7 @@ P:NPC {
         { id = "a_default", text = "Anyone who pays, Alliance or Horde, it makes no odds. We've had one master, an' we'll no' have another." },
       },
       choices = {
-        { text = "Free trade suits me better than any master.", next = "BACK", reply = "Aye, an' it's the only kind o' freedom worth havin'. Welcome tae the Point.", fx = { affinity = 2, align = { order = -1 } } },
+        { text = "Free trade suits me better than any master.", next = "BACK", reply = "Right ye are, it's the only kind o' freedom worth havin'. Welcome tae the Point.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "Picking no side is still picking a side, Oilfist.", next = "BACK", reply = "Maybe it is, an' if so, it's the side o' nobody's chains. I'll live wi' that.", fx = { align = { order = 1 } } },
       },
     },
@@ -339,7 +339,7 @@ P:NPC {
       },
       choices = {
         { text = "Fire can be talked down, if someone's brave enough to try.", next = "BACK", reply = "Then ye're braver than me, an' I'll watch from the wall. Mind yer eyebrows.", fx = { align = { order = 1 }, affinity = -1 } },
-        { text = "Some fires you just let burn out.", next = "BACK", reply = "Aye, an' that's my thinkin' too. Ye've a good head for a shaman.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Some fires you just let burn out.", next = "BACK", reply = "That's my thinkin' too. Ye've a good head for a shaman.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "How did the Brotherhood break free?", next = "escape" },
       },
     },
@@ -385,7 +385,7 @@ P:NPC {
     { id = "g_rest", text = "Och, what is it now, when I'd just sat down? Fine, fine, out with it." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's ye, good! Ye can do the thing they want me tae do, an' everyone's happy." },
     { id = "g_away", when = { away = 14 }, text = "Och, ye've been gone {away}, an' they've had me doin' the work the whole time. Ye can take it off my hands now, I'd say." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear ye talked somebody round tae doin' somethin'. Could ye talk them round tae doin' my bit as well?" },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Ye talked somebody round tae doin' somethin', the lads say. Could ye talk them round tae doin' my bit as well?" },
   },
 
   notice = {
@@ -577,7 +577,7 @@ P:NPC {
       lines = { { id = "bn_default", text = "Safe as bairns ever are on a cliff over a lava pit, which is no' very, but the spiders were the worst of it. Ye'd think a Dark Iron child would have more sense than tae poke a burnin' spider, but they're braver than us, for they've never known the whip." },
       },
       choices = {
-        { text = "Let them stay brave. That's what you escaped for.", next = "BACK", reply = "Aye, an' that's the best part o' them. I'd no' trade it for anythin'.", fx = { align = { light = 1 }, affinity = 2 } },
+        { text = "Let them stay brave. That's what you escaped for.", next = "BACK", reply = "Och, that's the best part o' them. I'd no' trade it for anythin'.", fx = { align = { light = 1 }, affinity = 2 } },
         { text = "Brave children get burned. Teach them fear.", next = "BACK", reply = "We knew fear plenty, friend, an' I'll no' teach it tae them. They'll learn caution soon enough.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -680,7 +680,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Oiled steel, sweat an' a bit o' bravado, aye, that's a warrior, while a Dark Iron from the Cauldron smells o' soot an' sulfur. My eyes are long gone, but my nose has never let the Point down, an' I'll put it up against any lookout in Khaz Modan." } },
       choices = {
         { text = "Your nose has kept the Point safe. That deserves respect.", next = "BACK", reply = "Well, now, that's a kindly thing tae say tae an old lookout. Ye smell honest too, for what it's worth.", fx = { align = { light = 1 } } },
-        { text = "A blind lookout's a danger, Captain, nose or no nose.", next = "BACK", reply = "Aye, an' a seein' one who sleeps on watch is a worse one. Ask Hansel how many Dark Irons got past me.", fx = { align = { light = -1 } } },
+        { text = "A blind lookout's a danger, Captain, nose or no nose.", next = "BACK", reply = "Maybe so, but a seein' one who sleeps on watch is a worse one. Ask Hansel how many Dark Irons got past me.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -700,7 +700,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Arcane leaves a smell like a storm that hasnae broken yet, an' ye're wearin' it like perfume. I've a nose for trouble, an' yer kind are trouble that usually means well, which is the worst sort." } },
       choices = {
-        { text = "Meaning well still counts for something, Captain.", next = "BACK", reply = "Aye, an' I'll grant it, for most o' the trouble I've smelled meant ill. Just keep the storm off my walls.", fx = { align = { light = 1 } } },
+        { text = "Meaning well still counts for something, Captain.", next = "BACK", reply = "That it does, an' I'll grant it, for most o' the trouble I've smelled meant ill. Just keep the storm off my walls.", fx = { align = { light = 1 } } },
         { text = "Good intentions are worth nothing. Results are.", next = "BACK", reply = "Then ye're a different smell altogether, an' I'll keep my nose on ye. The last mage who talked like that singed my eyebrows.", fx = { align = { light = -1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },
@@ -1032,7 +1032,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_kills", tags = { "news" }, when = { killed = { name = "Dark Iron", min = 30 } }, text = "I hear the Dark Iron have learned to fear your name, and I'm glad of it, though fear is only the beginning of what they owe." },
+        { id = "h_kills", tags = { "news" }, when = { killed = { name = "Dark Iron", min = 30 } }, text = "The Dark Iron have learned to fear your name, and I'm glad of it, though fear is only the beginning of what they owe." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "So the druid comes to the Gorge. You'd heal this Gorge, I suppose, and grow grass over the bones of everyone the Dark Iron killed here, which seems a strange sort of mercy." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "Ah, one of the arcane. Your kind measure fire and give it names, and I suppose that's mastery of a sort, though naming a fire has never avenged anyone." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Elements bend to you, shaman. Then you'll know the fire of this Gorge does not burn by chance, and that it answers to those with the will to command it." },
@@ -1049,7 +1049,7 @@ P:NPC {
           text = "The torch is nearly ready. Every piece you bring brings my father's killers closer to the reckoning they deserve." },
         { id = "h_father", when = { metBefore = true },
           text = "I dream of him, and of what they did. You'd think the dreams would fade, but they don't, and good; I don't want them to." },
-        { id = "h_warcl", when = { class = "WARRIOR" }, text = "You have a fighter's arms. Good, for I need a strong arm against the Dark Iron, and one that won't hesitate when the moment comes to strike." },
+        { id = "h_warcl", when = { class = "WARRIOR" }, text = "Look at those arms; a fighter's arms. Good, for I need a strong arm against the Dark Iron, and one that won't hesitate when the moment comes to strike." },
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "I see a hunter's patience in you. Then you know how to follow a quarry for days and wait for the right moment, which is a skill I have had to learn." },
       },
       again = { { id = "h_again", text = "Say it, and then we move. We have work to do." } },

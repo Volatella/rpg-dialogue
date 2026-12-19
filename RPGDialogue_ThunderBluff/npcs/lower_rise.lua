@@ -17,7 +17,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "o_cairne_soft", when = { opinion = { cairne = "soft" } }, text = "I hear you've been telling people the Chieftain has grown soft. I write down who says that, you know, and I write down who they say it to." },
+    { id = "o_cairne_soft", when = { opinion = { cairne = "soft" } }, text = "People say you've been telling folk the Chieftain has grown soft. I write down who says that, you know, and I write down who they say it to." },
     { id = "o_sylv_trust", when = { gossip = { topic = "sylvanas", stance = "trust" } }, text = "They tell me you'd trust the Dark Lady with the Horde. I'd very much like to know what you've seen of her that I haven't." },
     { id = "g_hi", text = "Sit if you like, but keep your voice low. Everyone on this mesa listens for a living." },
     { id = "g_back", when = { metBefore = true }, text = "Traveller, welcome; I had a question I meant to ask someone who travels." },
@@ -400,7 +400,7 @@ P:NPC {
       { id = "sp_values", when = { grudge = "values" }, text = "I think you'd sell the High Chieftain to Magatha for a good story and a full purse. I've written that down, too." },
     },
     _gated = {
-      { id = "gt1", text = "I know the answer, but I'm careful about whom I hand my findings to, and I don't know you well enough yet." },
+      { id = "gt1", text = "Oh, I have the answer, but I'm careful about whom I hand my findings to, and I don't know you well enough yet." },
       { id = "gt2", text = "That one stays in my notes for now. Give me cause to trust you with it, and I'll tell you all of it." },
     },
     knows = { { id = "tp_knows", text = "I know a little about a great many things, and rather more about the people who wish I didn't. Pick one." } },
@@ -429,7 +429,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back! Sit, friend, and tell me how my brother is doing; I'd ask him myself, but he never says." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the feathers on the mat, because I've already sorted them twice, and I'm not doing it again." },
-    { id = "g_hi", text = "Mind the feathers on the mat, friend. They're sorted for the ancestors, though I know it doesn't look it." },
+    { id = "g_hi", text = "Step around the feathers on the mat, friend. They're sorted for the ancestors, though I know it doesn't look it." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you've come back. Sit, and tell me if the harpies are still screaming on the cliffs north of the Bluff." },
     { id = "g_active", when = { questActive = TODO_QUEST("Preparation for Ceremony") }, text = "Azure feathers and bronze ones, six of each. The Windfury keep the best of them, so you'll have to take them from the harpies themselves." },
     { id = "g_done", when = { questDone = TODO_QUEST("Preparation for Ceremony") }, text = "The headdress is finished, and my brother complained it was too fine, which is how I knew it was right." },
@@ -723,7 +723,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "Stonespire, born in the south, too old to go back and too stubborn to stop wanting to." } },
     advice = { { id = "tp_ad", text = "Don't let anyone tell you how long to grieve. They'll always say it's been long enough." } },
     grimtotem = { { id = "tp_gt", text = "Angry people with a leader who knows how to use that. I've been angry for thirty years, so I know what it looks like." } },
-    _none = { { id = "tp_none", text = "Never heard of it, and I'm too old to start caring now. My ancestors' land is all the caring I've got left." } },
+    _none = { { id = "tp_none", text = "The name means nothing to me, and I'm too old to start caring now. My ancestors' land is all the caring I've got left." } },
   },
 }
 

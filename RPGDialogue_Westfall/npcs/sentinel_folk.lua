@@ -148,7 +148,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Your beast can sleep by the fire, if it doesn't mind the militia snoring; most of them sound worse than a bear." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "The militia will stand up straighter just seeing you, and then they'll ask you to bless their soup." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid from the great forest, and you've come all this way to our dust. I'll find you a room with a window, because I'd guess you hate a closed roof." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Mind the dust, shaman; it gets everywhere. Most guests sleep in their boots, and I've stopped minding." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Shake off the dust, shaman; it gets everywhere. Most guests sleep in their boots, and I've stopped minding." },
       },
       again = {
         { id = "h_again", text = "Mind the dust on the bench; I've only just swept it. Now, what else?" },
@@ -567,7 +567,7 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You'll need to leave that shield on the ground while you ride, or my gryphon will think you're attacking it." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Your beast stays on the ground, I'm afraid; the gryphons don't share their backs with anything that might bite." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "The birds don't mind priests, since you smell of candles and not of blood." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Mind the plate, because it pinches the feathers, and the gryphons will let you know about it." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Careful with that plate, because it pinches the feathers, and the gryphons will let you know about it." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Keep that smoky little thing off the perch, would you? The birds have long memories and short tempers." },
       },
       again = {
@@ -705,7 +705,7 @@ P:NPC {
   nodes = {
     dd_riell_t = {
       lines = {
-        { id = "dd_riell_t_a", text = "You have, and the Defias have noticed too, because their scouts move in threes now instead of pairs. That means they're scared, and scared men make mistakes, which is when the militia gets them." },
+        { id = "dd_riell_t_a", text = "Plenty, and the Defias have noticed too, because their scouts move in threes now instead of pairs. That means they're scared, and scared men make mistakes, which is when the militia gets them." },
       },
       choices = {
         { text = "Then I'll keep them scared, wherever their scouts come from.", next = "dd_riell_t2", fx = { align = { light = 1 } } },
@@ -918,7 +918,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you, friend. I've a few good strings set aside for you, and yes, they're still extra." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there you are, friend. I've a few good strings set aside for you, and yes, they're still extra." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Bows are priced, strings are extra, and I'm not haggling with you today." },
     { id = "g_bows", text = "Bows, arrows, and a quiver if you've the coin. Strings are extra, mind; strings are always extra." },
   },

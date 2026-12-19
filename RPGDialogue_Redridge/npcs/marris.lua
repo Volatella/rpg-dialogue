@@ -28,7 +28,7 @@ P:NPC {
     { id = "g_keeshan", when = { questDone = TODO_QUEST("Missing In Action") }, text = "You brought Keeshan home, and I won't forget it." },
     { id = "g_away", when = { away = 14 }, text = "The Blackrock haven't let up for a single day since you left {away} ago. Good to have another blade back on the lake." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've come on a good deal since I first sent you east. I'd count you as two guards now, and I need every one I can count." },
-    { id = "g_word_intim", when = { word = "intimidated" }, text = "I hear you've been putting the fear into folk in town. Save it for the orcs, because Lakeshire's frightened enough already." },
+    { id = "g_word_intim", when = { word = "intimidated" }, text = "Folk tell me you've been putting the fear into people in town. Save it for the orcs, because Lakeshire's frightened enough already." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The guards tell me you've been pulling your weight around Lakeshire. That's one fewer thing on my list, and I thank you for it." },
   },
 

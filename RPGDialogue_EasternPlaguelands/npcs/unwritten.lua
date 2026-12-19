@@ -59,7 +59,7 @@ P:NPC {
       },
     },
     hello = {
-      lines = { { id = "h_default", text = "I keep watch over Light's Hope Chapel, where the Scourge can't tread, though they test it every night. Stratholme lies to the north and the Plaguewood to the west, and both are full of things that never sleep." } },
+      lines = { { id = "h_default", text = "My post is Light's Hope Chapel, where the Scourge can't tread, though they test it every night. Stratholme lies to the north and the Plaguewood to the west, and both are full of things that never sleep." } },
       again = { { id = "h_again", text = "Make it brief; I'm on watch." } },
       choices = {
         { text = "The Dawn's watch rules keep Light's Hope alive. I'll respect them.", next = "BACK", reply = "Good. One sleeping sentry, and the dead would be inside the walls by morning.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -313,7 +313,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Elune-adore, you have come back to us. The land feels a little lighter when you walk it, friend." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The Circle bids me welcome all who fight the blight, and so I will, though my heart is not in it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "So you have come again. The Circle bids me welcome all who fight the blight, and so I will, though my heart is not in it." },
     { id = "g_default", text = "Ishnu-alah, traveller. You stand at the edge of a wound in the world, and I am here to see that it does not spread." },
     { id = "g_back", when = { metBefore = true }, text = "Elune-adore, you have returned. The land still weeps, but your strength helps it heal." },
   },
@@ -327,7 +327,7 @@ P:NPC {
   nodes = {
     x3_chapel = {
       lines = {
-        { id = "x3_chapel_1", text = "You have a good eye for it. The priests say this ground was hallowed long before the plague came, and whatever they did here still holds, for the Scourge will not cross it, and the grass along the wall remembers how to be grass." },
+        { id = "x3_chapel_1", text = "That's a good eye you have. The priests say this ground was hallowed long before the plague came, and whatever they did here still holds, for the Scourge will not cross it, and the grass along the wall remembers how to be grass." },
       },
       choices = {
         { text = "Could the Circle learn something from what the priests did?", next = "x3_chapel2" },
@@ -432,7 +432,7 @@ P:NPC {
       },
       choices = {
         { text = "Burn it all and let it start anew.", next = "BACK", reply = "Fire is a teacher too, but a cruel one.", fx = { align = { light = -1 } } },
-        { text = "Tend it now. The land deserves our care.", next = "BACK", reply = "I am glad. That is my own belief.", fx = { align = { light = 1 } } },
+        { text = "Tend it now. The land deserves our care.", next = "BACK", reply = "Then we agree. That is my own belief.", fx = { align = { light = 1 } } },
       },
     },
     xhumans = {
@@ -615,7 +615,7 @@ P:NPC {
     third = "{name} met Archmage Angela Dosantos of the Brotherhood of the Light, who studies the floating citadel of Naxxramas.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have returned, and I am glad. You have seen more of the Scourge than most, and I value your counsel." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It heartens me to see you again. You have seen more of the Scourge than most, and I value your counsel." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quickly, please. I have little time for idle visits, so tell me what you've seen and let me work." },
     { id = "g_default", text = "I can see you've fought the Scourge and lived. Good, because I need people who know what it costs." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. The citadel has not moved since you left, and I find that more troubling than if it had." },
@@ -768,7 +768,7 @@ P:NPC {
 
     w9_vow = {
       lines = {
-        { id = "w9_vow_d", text = "That they go into the citadel when ordered, and come out when they can, and say nothing of what they saw to anyone outside the Brotherhood. It is not the oath of the old Silver Hand, which promised the Light would carry us, and I think it is more honest for that." },
+        { id = "w9_vow_d", text = "They swear that they go into the citadel when ordered, and come out when they can, and say nothing of what they saw to anyone outside the Brotherhood. It is not the oath of the old Silver Hand, which promised the Light would carry us, and I think it is more honest for that." },
         { id = "w9_vow_v1", when = { class = "PALADIN" }, text = "You will have sworn the Silver Hand's oath, I expect, as I did. Ours is plainer: go in when ordered, come out when you can, and speak of it to no one outside the Brotherhood, because what is in that citadel spreads by being spoken of." },
       },
       choices = {
@@ -853,7 +853,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "You stand where you are needed, and you do not ask how many of you there are. The Brotherhood respects that above all things." },
-      { id = "rg_earned", when = { fondness = "earned" }, text = "You have brought me proof from the field more times than I can count, and you never once asked for a reward. That is how a soldier of the Light behaves." },
+      { id = "rg_earned", when = { fondness = "earned" }, text = "More times than I can count you've brought me proof from the field, and you never once asked for a reward. That is how a soldier of the Light behaves." },
       { id = "rg_paladin", when = { class = "PALADIN" }, text = "The Light names you {g:brother|sister}, and you carry it as Mograine did, steadily and without fear. I am glad to have you in this chapel." },
       { id = "rg_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "The Light is strong in you, and it shows in how you fight and how you speak. The Brotherhood could use a hundred more like you." },
       { id = "rg_al_dark", when = { alignment = { axis = "light", max = -30 } }, text = "There is a shadow on you, and I will not pretend I do not see it. Still, you fight the Scourge, and the Brotherhood takes any blade that does." },
@@ -1304,8 +1304,8 @@ P:NPC {
     third = "{name} found Master Craftsman Omarion caged inside Naxxramas, near death but still teaching.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I'm still here, a bit less of me, but enough to be glad to see you, friend. Truly glad." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back. I'm still here, though not for long, and I'd rather spend the time on my work than on you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Friend, you're back! I'm still here, a bit less of me, but enough to be glad to see you, friend. Truly glad." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "It's you again. I'm still here, though not for long, and I'd rather spend the time on my work than on you." },
     { id = "g_default", text = "You're real? You're not one of them? Light be praised, then listen quickly, for I've not much time." },
     { id = "g_back", when = { metBefore = true }, text = "You came back. I'm still here, if a bit less of me." },
   },
@@ -1428,7 +1428,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome, welcome! Hand over the writ, an' I'll count it twice, but I'll smile while I do it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the crates. Writ or no writ, I'll count everything twice where ye're concerned." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep yer hands off the crates. Writ or no writ, I'll count everything twice where ye're concerned." },
     { id = "g_default", text = "Mind the crates! If ye've a writ, hand it over. If ye haven't, find one." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again. I hope ye brought something heavy." },
   },
@@ -1828,7 +1828,7 @@ P:NPC {
     third = "{name} spoke with a freed spirit of Darrowshire.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back to see me again! I can feel the light more clearly when you're here, stranger." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come to see me again! I can feel the light more clearly when you're here, stranger." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still here, living one? I'm grateful, truly, but I'd rather face the light alone, if you don't mind." },
     { id = "g_default", text = "I'm free. Oh, Light, I'm free of it. Thank you, stranger, thank you." },
     { id = "g_back", when = { metBefore = true }, text = "Another of us loosed from those things. Bless you for every one." },
@@ -1966,7 +1966,7 @@ P:NPC {
     third = "{name} was haunted for a time by a poltergeist of Darrowshire.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! At last, someone who listens to me, because no one else ever does." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Finally, you're back! At last, someone who listens to me, because no one else ever does." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Listen, listen! I'll mutter at you whether you like it or not, so you may as well stand still for it." },
     { id = "g_default", text = "You can see me. Good. Then you'll listen, because no one else will." },
     { id = "g_back", when = { metBefore = true }, text = "Still here, and so am I. You won't be rid of me that easily." },

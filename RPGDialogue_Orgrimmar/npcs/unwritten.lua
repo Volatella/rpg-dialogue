@@ -15,7 +15,7 @@ P:NPC {
     third = "{name} met Orphan Matron Battlewail, who keeps the orphanage in Orgrimmar's Drag.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! The little ones will be glad, because they still talk about you, and I'll admit I'm glad too, so wipe your boots." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look who it is! The little ones will be glad, because they still talk about you, and I'll admit I'm glad too, so wipe your boots." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Wipe your boots and lower your voice, because I have twenty children behind me and no patience for another." },
     { id = "g_default", text = "Wipe your boots before you come any closer, {class}. I have scrubbed this step twice today already." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it's you. The little ones still ask about the warrior who stood in my doorway, so you made an impression on somebody." },
@@ -116,7 +116,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Matron Battlewail, and this house is for the children the wars left behind. Tosamina and I feed them, mend them and teach them to be orcs, which is three jobs and none of them easy." } },
       again = {
         { id = "h_again", text = "Quickly, before someone climbs onto the roof again." },
-        { id = "h_again2", text = "I am listening, {class}, though I am also counting heads." },
+        { id = "h_again2", text = "Go on, {class}, though I am also counting heads." },
       },
       choices = {
         { text = "What do you tell the children at night?", next = "bwb_night" },
@@ -323,9 +323,9 @@ P:NPC {
     third = "{name} met Apothecary Jezel, a Forsaken collecting purple lotus for the Horde's war effort.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have returned, and I am almost pleased. You are one of the few who brings what I ask without a lecture on the subject." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've returned with all your limbs, and I am almost pleased. You are one of the few who brings what I ask without a lecture on the subject." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The errand-runner returns. I have a ledger to keep and lotus to sort, so be brief, {class}, and do try to be useful." },
-    { id = "g_default", text = "You have come to the war effort, or else you are lost. Either way, I could use purple lotus, {class}." },
+    { id = "g_default", text = "Either you have come to the war effort or you are lost. Either way, I could use purple lotus, {class}." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Purple Lotus!") }, text = "The lotus does not pick itself, I am sorry to say. Bring it soon, while the war still has a use for it." },
   },
   notice = {
@@ -447,7 +447,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     y_worry = {
-      lines = { { id = "y_worry_d", text = "That the Society will send someone to see whether my lotus goes into elixirs or into something less wholesome. They do not trust anything done far from Undercity, and some of the orcs here would welcome an excuse to blame us." } },
+      lines = { { id = "y_worry_d", text = "I worry the Society will send someone to see whether my lotus goes into elixirs or into something less wholesome. They do not trust anything done far from Undercity, and some of the orcs here would welcome an excuse to blame us." } },
       choices = {
         { text = "Does it go into something less wholesome?", next = "y_secret" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -486,7 +486,7 @@ P:NPC {
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Lean Wolf Steaks!") }, text = "Where are my steaks? The grunts are already eating their boots." },
   },
   notice = {
-    { id = "n_cook", cat = "profession", when = { profession = "Cooking" }, text = "You have a cook's burns on your fingers. Good, I need someone who can tell a steak from a sandal." },
+    { id = "n_cook", cat = "profession", when = { profession = "Cooking" }, text = "Those are a cook's burns on your fingers. Good, I need someone who can tell a steak from a sandal." },
   },
   start = "hello",
   nodes = {
@@ -886,7 +886,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You are back, and whole! I am always glad to see you unhurt, friend, for it means one fewer bandage, and one more pair of willing hands." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Bring bandages if you can, {class}, but do not stand between me and the work, please; there is a great deal of it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Bring bandages if you can, {class}, but do not stand between me and the work, please; there is a great deal of it." },
     { id = "g_default", text = "Peace to you, {class}. Are you wounded? No? Good, then perhaps you can help me tend the ones who will be." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Wool Bandages!") }, text = "The bandages will save lives, friend. Every one you bring is a warrior who comes home." },
   },
@@ -994,7 +994,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I learned healing in Thunder Bluff and practice it wherever I am needed. Today that is Orgrimmar." } },
     silithus = { { id = "y_tp_sil", text = "Silithus is far, hot and full of insects. I hope my bandages arrive before the wounded do." } },
     thunder_bluff = { { id = "y_tp_tb", text = "Thunder Bluff is where I learned everything I know. The winds there are cleaner than this smoke." } },
-    _none = { { id = "tp_none", text = "I am sorry, friend, but I do not know about that. I know about wounds." } },
+    _none = { { id = "tp_none", text = "Forgive me, friend, but I do not know about that. I know about wounds." } },
   },
 }
 
@@ -1015,7 +1015,7 @@ P:NPC {
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Peacebloom!") }, text = "The peacebloom grows nearly everywhere, friend, so do not let me keep you from it." },
   },
   notice = {
-    { id = "n_herb", cat = "profession", when = { profession = "Herbalism" }, text = "You have an herbalist's eye. You must have noticed the peacebloom along every road from here to the Barrens." },
+    { id = "n_herb", cat = "profession", when = { profession = "Herbalism" }, text = "There's an herbalist's eye in that face. You must have noticed the peacebloom along every road from here to the Barrens." },
   },
   start = "hello",
   nodes = {
@@ -1366,7 +1366,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I dug copper in life and I dig it in death. Not much changed, except the pay." } },
     hillsbrad = { { id = "y_tp_hb", text = "Hillsbrad had good copper and bad lords. Now the copper is all that's left worth having." } },
     venture_company = { { id = "y_tp_vc", text = "The Venture Company would sell your bones as ore if they could smelt them." } },
-    _none = { { id = "tp_none", text = "Never heard of it, {class}. I spend my days underground." } },
+    _none = { { id = "tp_none", text = "Nothing I know of, {class}. I spend my days underground." } },
   },
 }
 
@@ -1506,7 +1506,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The Earth Mother walks with you, friend, and brings you back to me. Stand among the crates with me a while; I am glad of the company." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I guard these supplies with care, and I watch those who come near them with the same care. Speak your business." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, you have come back. I guard these supplies with care, and I watch those who come near them with the same care. Speak your business." },
     { id = "g_default", text = "Be welcome, {class}. I guard these supplies and I gather more of them, so if you bring bandages, you are a friend." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Runecloth Bandages!") }, text = "The runecloth bandages, friend. Do not forget them." },
   },
@@ -1600,7 +1600,7 @@ P:NPC {
       },
     },
     y_fear = {
-      lines = { { id = "y_fear_d", text = "That the young ones who go to Silithus will forget the bluffs. War changes a tauren, friend, and not always back." } },
+      lines = { { id = "y_fear_d", text = "I fear the young ones who go to Silithus will forget the bluffs. War changes a tauren, friend, and not always back." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     y_magatha = {
@@ -1765,7 +1765,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The hunter returns! Sit, friend, and tell me of your quarry, for I have a fine arrow put aside for someone who earns it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I trade with hunters who keep their word, and I am still deciding whether you are one of them." },
-    { id = "g_default", text = "You have the look of someone who hunts, {class}. Sit, if you like, and we shall talk of quarry." },
+    { id = "g_default", text = "Something in your eyes says you hunt, {class}. Sit, if you like, and we shall talk of quarry." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the hunt? Then tell me what you caught, or show me." },
   },
   notice = {
@@ -1981,7 +1981,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     y_dark = {
-      lines = { { id = "y_dark_d", text = "You have sharp ears. Some say Silas trades in things stranger than tickets, and there are cards in his tent that nobody may touch. I have seen a grown troll weep after a reading from Sayge." } },
+      lines = { { id = "y_dark_d", text = "Those are sharp ears on you. Some say Silas trades in things stranger than tickets, and there are cards in his tent that nobody may touch. I have seen a grown troll weep after a reading from Sayge." } },
       choices = {
         { text = "Does that trouble you?", next = "y_trouble" },
         { text = "I have another question for you.", next = "BACK" },
@@ -2264,7 +2264,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, welcome back. Few heroes come back to me with armor worth rebuilding, but you are one of them, {class}." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. I have a proposition for those who have earned it, and I am not yet sure you are among them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, back again. I have a proposition for those who have earned it, and I am not yet sure you are among them." },
     { id = "g_default", text = "A moment, {class}. I have a proposition for someone who has seen the inside of Blackrock Spire." },
   },
   notice = {
@@ -2545,7 +2545,7 @@ P:NPC {
       },
     },
     alliance = {
-      lines = { { id = "a_default", text = "Of course! Gold doesn't care who spends it. There's a Smokywood stall in Ironforge too, run by my other cousin." } },
+      lines = { { id = "a_default", text = "Sure thing! Gold doesn't care who spends it. There's a Smokywood stall in Ironforge too, run by my other cousin." } },
       choices = {
         { text = "That's just smart business.", next = "BACK", reply = "See? You've got a head for numbers, pal. The Cartel could use you.", fx = { align = { honor = -1 } } },
         { text = "Selling to our enemies is treachery.", next = "BACK", reply = "Treachery? It's commerce, friend!", fx = { align = { honor = 1 } } },
@@ -3666,7 +3666,7 @@ P:NPC {
       lines = { { id = "y_tell_d", text = "Tell 'em everything? Pal, a broker who talks is a broker with no customers. I fixed it quiet, and nobody's the worse. You think I owe the city a confession?" } },
       choices = {
         { text = "Yes. The city's safety comes first.", next = "BACK", reply = "Fine, fine, maybe a small confession. Don't hold your breath.", fx = { align = { order = 1 } } },
-        { text = "No. You fixed it. That's enough.", next = "BACK", reply = "I keep tellin' myself so, pal.", fx = { align = { order = -1 } } },
+        { text = "No. You fixed it. That's enough.", next = "BACK", reply = "Every night I tell myself that, pal.", fx = { align = { order = -1 } } },
       },
     },
   },
@@ -4202,7 +4202,7 @@ P:NPC {
     },
     dk_ci_sky = {
       lines = {
-        { id = "dkcs_default", text = "You have the heart of a plainswalker, child. But do not judge them too harshly. A people who were caged for a generation will build walls first and open the sky later. Give them time." },
+        { id = "dkcs_default", text = "That is a plainswalker's heart speaking, child. But do not judge them too harshly. A people who were caged for a generation will build walls first and open the sky later. Give them time." },
       },
       choices = {
         { text = "That's fair.", next = "BACK" },
@@ -4261,7 +4261,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend! The elders have spoken well of you, and I am glad to see you walking toward the Valley of Wisdom again." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The Lunar Festival welcomes all, so go to the Valley of Wisdom, though I would not expect a warm welcome there." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So you have returned. The Lunar Festival welcomes all, so go to the Valley of Wisdom, though I would not expect a warm welcome there." },
     { id = "g_default", text = "Hail, friend! The Lunar Festival has come, and all are welcome to celebrate it." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The Lunar Festival is here at last! The elders have returned, and the Valley of Wisdom is full of light." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back! Have you visited the Valley of Wisdom yet?" },
@@ -4274,7 +4274,7 @@ P:NPC {
   nodes = {
     x4_omen = {
       lines = {
-        { id = "x4_omen_1", text = "You have heard true, friend, though I wish you had not heard it from a grunt in a tavern. They call it Omen, an ancient beast that sleeps beneath the lake in Moonglade, and it rises when too many fireworks are set off above the water." },
+        { id = "x4_omen_1", text = "The tale is true, friend, though I wish you had not heard it from a grunt in a tavern. They call it Omen, an ancient beast that sleeps beneath the lake in Moonglade, and it rises when too many fireworks are set off above the water." },
       },
       choices = {
         { text = "Someone wakes it on purpose? Who would do that?", next = "x4_omen2" },
@@ -4827,7 +4827,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome, warrior. The Horde rewards those who fight for it, and you have." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome, warrior. The Horde rewards those who fight for it. Prove you have." },
     { id = "g_default", text = "Welcome, warrior. The Horde rewards those who fight for it, and I see that the rewards reach the right hands." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Your name grows on the battlefield, I hear." },
+    { id = "g_back", when = { metBefore = true }, text = "You live. Good. Your name grows on the battlefield, I hear." },
   },
   notice = {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" }, text = "A child of Mulgore among the Horde's champions. The Earth Mother is proud, I think." },
@@ -5013,7 +5013,7 @@ P:NPC {
       choices = { { text = "Orgrimmar is never dull.", next = "BACK" }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     hello = {
-      lines = { { id = "h_default", text = "I keep the peace in Orgrimmar, by the Warchief's order. Brawlers, thieves, and the odd drunk ogre; I've seen all of them on these streets before noon." } },
+      lines = { { id = "h_default", text = "Keeping the peace in Orgrimmar is my duty, by the Warchief's order. Brawlers, thieves, and the odd drunk ogre; I've seen all of them on these streets before noon." } },
       again = { { id = "h_again", text = "Something more? Keep it short." } },
       choices = {
         { text = "What does the Warchief ask of his grunts?", next = "thrall" },

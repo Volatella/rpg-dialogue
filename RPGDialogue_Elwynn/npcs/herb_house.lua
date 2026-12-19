@@ -127,7 +127,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Shaman, hold on, I'm stirring. Fire, water and earth are all in my cauldron, so I'd guess your spirits know a little alchemy." },
       },
       again = {
-        { id = "h_again", text = "Mind the green flask while you ask; it isn't finished." },
+        { id = "h_again", text = "Don't touch the green flask while you ask; it isn't finished." },
         { id = "h_again2", text = "I can stir and talk, though not always both well." },
       },
       choices = {

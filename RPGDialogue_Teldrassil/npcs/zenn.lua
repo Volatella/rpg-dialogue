@@ -193,7 +193,7 @@ P:NPC {
       },
       choices = {
         { text = "You were never my friend, Zenn.", next = "BACK", reply = "Perhaps not, little one, but I was useful, which is better than most friends manage. Off you go, then, with my blessing and my best wishes for your conscience.", fx = { align = { honor = 1 } } },
-        { text = "It wasn't personal. The Council asked.", next = "BACK", reply = "Of course it wasn't, nothing ever is with the Council. Go and tell them Zenn bears no grudge, and watch them wonder why.", fx = { align = { honor = -1 } } },
+        { text = "It wasn't personal. The Council asked.", next = "BACK", reply = "Naturally it wasn't, nothing ever is with the Council. Go and tell them Zenn bears no grudge, and watch them wonder why.", fx = { align = { honor = -1 } } },
         { text = "I'll be going.", next = "END" },
       },
     },

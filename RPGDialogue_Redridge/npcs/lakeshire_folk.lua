@@ -715,7 +715,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "That they eat babies and curse the crops, which is silly, because the gnolls already ate the crops. I only pass on the nice parts, so I'll tell everyone you said please and thank you, if you'll let me." },
+        { id = "xlock_default", text = "Folk say they eat babies and curse the crops, which is silly, because the gnolls already ate the crops. I only pass on the nice parts, so I'll tell everyone you said please and thank you, if you'll let me." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "That they eat babies and curse the crops, which is silly, though yours keeps staring at my tray like it's thinking about something. I only pass on the nice parts, so I'll tell everyone it sat still and minded its manners, if you'll make sure it does." },
       },
       choices = {
@@ -916,7 +916,7 @@ P:NPC {
   topics = {
     sylvanas = { { id = "tp_sylvanas", text = "A soldier at table four says the dead have a queen now, love, a dead elf with a voice that kills. I took his plate away, because nobody needs to hear that over stew." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Darkmoon Faire's a lovely day out, and I heard the fortune-teller there told Brianna she'd marry a sailor. She's been watching the docks ever since, though she'll deny it." } },
-    jaina = { { id = "tp_jaina", text = "I hear Lady Jaina Proudmoore keeps an island all her own over the sea, and she's not wed, love, not to anyone. The girls of Lakeshire can't decide whether that's romantic or just sensible." } },
+    jaina = { { id = "tp_jaina", text = "They say Lady Jaina Proudmoore keeps an island all her own over the sea, and she's not wed, love, not to anyone. The girls of Lakeshire can't decide whether that's romantic or just sensible." } },
     onyxia = { { id = "tp_onyxia", text = "Somebody told me there's a black dragon in a swamp past Theramore, sleeping on the gold of every ship that ever sank there. I don't believe a word of it, love, but it made a lovely story for the table by the window." } },
     bolvar = { { id = "tp_bolvar", text = "The Highlord's a handsome man for a regent, love, and I'll hear nothing said against him. I've only seen a portrait, mind, but a portrait's enough for me." } },
     prestor = { { id = "tp_prestor", text = "Lady Prestor's at the Highlord's side every day, the soldiers say, and I've no love for her. Call it gossip if you like, love, but a lady who's never been seen in a market makes me suspicious." } },
@@ -1051,7 +1051,7 @@ P:NPC {
           text = "Flowers? You've hardly arrived and you're buying flowers, so somebody's caught your eye. Daffodils, then; they're my favourite." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Mind the flowerbeds, warrior, please, because those boots look like they've trampled worse than marigolds." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "I grow herbs for the healer, priest, so you and I are in the same trade, more or less, only my patients are roots." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Mind the flowerbeds, paladin, please, because even holy boots trample marigolds." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Spare the flowerbeds, paladin, please, because even holy boots trample marigolds." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Oh, you're a mage! Could you warm the soil a little on frosty nights? My seedlings would thank you, and so would I." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "My garden's gentle, shaman, so be gentle with it. Do your earth spirits like flowers?" },
         { id = "h_lakeborn", when = { origin = "human_redridge_born" },
@@ -1183,7 +1183,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "The goulash brought you back, or you've nowhere else to go. Either way, sit down." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and you look like you've lived on hardtack the whole time. Sit down and eat before you fall over in my kitchen." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "One of the guards was saying good things about you over his goulash, and he doesn't say good things about anyone. Sit down, then." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I hear you've got someone in town properly cross with you. Leave it outside, because I'll not have shouting over my pots." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "Someone in town's properly cross with you, from what I'm told. Leave it outside, because I'll not have shouting over my pots." },
   },
 
   notice = {

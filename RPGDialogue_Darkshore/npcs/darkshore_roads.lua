@@ -48,7 +48,7 @@ P:NPC {
           text = "A {g:priest|priestess} of Elune, I think, though the light's poor here. You may think me strange, a kaldorei learning a human faith, but I've found the two don't argue as much as you'd expect." },
       },
       again = {
-        { id = "h_again", text = "Keep your voice down when you ask it." },
+        { id = "h_again", text = "Ask it quietly, then." },
         { id = "h_again2", text = "The tower isn't going anywhere, more's the pity." },
       },
       choices = {
@@ -155,7 +155,7 @@ P:NPC {
     light = {
       big = true,
       lines = {
-        { id = "li_default", text = "That there's something in us that can stand against the dark without needing the moon to be up. Delgren says the Light and Elune may be two faces of the same thing, and I've no idea if that's true, but I like that he wonders about it." },
+        { id = "li_default", text = "It says there's something in us that can stand against the dark without needing the moon to be up. Delgren says the Light and Elune may be two faces of the same thing, and I've no idea if that's true, but I like that he wonders about it." },
         { id = "li_pala", when = { class = "PALADIN" }, text = "You'd know better than I would, {class}. To me it's still new, like a road I've only walked by night. But it's there when the moon isn't, and every night I'm surer of that." },
         { id = "li_nelf", when = { race = "NightElf" }, text = "You'll think it strange, coming from one of our own. But it's something in us that stands against the dark without waiting for the moon, and I can't stop listening for it now that Delgren's shown me where to listen." },
       },
@@ -218,7 +218,7 @@ P:NPC {
     },
     w_nights2 = {
       lines = {
-        { id = "w_nights2_default", text = "That there are more of them each week, and that they never sleep at the same hours twice, as if someone is teaching them to be careful. Whoever leads the Dark Strand has done this before. That frightens me more than the fel fire." },
+        { id = "w_nights2_default", text = "There are more of them each week, and they never sleep at the same hours twice, as if someone is teaching them to be careful. Whoever leads the Dark Strand has done this before. That frightens me more than the fel fire." },
         { id = "w_nights2_w1", when = { class = "PALADIN" }, text = "You walk the Light's road as Delgren does. When you see him, tell him I am still watching, and that I have not stopped praying in his way, or in Elune's." },
       },
       choices = {
@@ -344,7 +344,7 @@ P:NPC {
     },
 
     after = {
-      lines = { { id = "af_default", text = "That they sang of their city's beauty right up until the day it drowned in its own power, and that the singing didn't stop when the walls did. I think that's why the spirits are angry, because nobody ever told them the song was over." } },
+      lines = { { id = "af_default", text = "The stories say they sang of their city's beauty right up until the day it drowned in its own power, and that the singing didn't stop when the walls did. I think that's why the spirits are angry, because nobody ever told them the song was over." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 

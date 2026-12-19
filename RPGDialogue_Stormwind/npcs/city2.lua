@@ -469,7 +469,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "{g:Brother|Sister}, welcome back. Come and kneel with me; you've been in my prayers since you last stood here." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The Light asks me to teach all who come, so I will, though I find it hard today." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. The Light asks me to teach all who come, so I will, though I find it hard today." },
     { id = "g_paladin", when = { class = "PALADIN" }, text = "{g:Brother|Sister}. Come and kneel a moment before we begin." },
     { id = "g_other", when = { ["not"] = { class = "PALADIN" } }, text = "The Light keep you, friend. The Cathedral has a quiet corner for anyone who needs one." },
   },
@@ -740,7 +740,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Aye, an' better ones than ye'll find anywhere in the Trade District, though I'd rather make a paladin's hammer than a knife for a back. A hammer's honest about what it's for." } },
+      lines = { { id = "xrogue_default", text = "Right ye are, an' better ones than ye'll find anywhere in the Trade District, though I'd rather make a paladin's hammer than a knife for a back. A hammer's honest about what it's for." } },
       choices = {
         { text = "I'd rather look a man in the eye than stab him.", next = "BACK", reply = "Good, then ye'll have a hammer from me any day. An honest weapon fer an honest face.", fx = { align = { honor = 1 } } },
         { text = "A knife in the back ends a fight quicker, Elmore.", next = "BACK", reply = "Aye, it does, an' it leaves ye no friends at the end of it. I'll make yer knife, but I'll nae admire it.", fx = { align = { honor = -1 } } },
@@ -1145,7 +1145,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Come in, have some cheddar, and keep your voice low, for you're one of the few I'd trust with anything but cheese." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Cheese. We sell cheese here, and that's all, and that's all you'll get from me today, friend." },
     { id = "g_cheese", text = "Cheese. We sell cheese, and that's all we do here: cheese." },
-    { id = "g_diplomat", when = { questActive = TODO_QUEST("The Missing Diplomat") }, text = "Keep your voice down and buy some cheddar. Look natural." },
+    { id = "g_diplomat", when = { questActive = TODO_QUEST("The Missing Diplomat") }, text = "Hush, now, and buy some cheddar. Look natural." },
   },
 
   notice = {

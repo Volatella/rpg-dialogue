@@ -222,7 +222,7 @@ P:NPC {
 
     xdead = {
       lines = {
-        { id = "xd_default", text = "Of course they will, friend, and the Dark Lady knows it better than any of us. Until then we smile at them, as well as these faces smile, and we keep our blades oiled." },
+        { id = "xd_default", text = "They will, friend, and the Dark Lady knows it better than any of us. Until then we smile at them, as well as these faces smile, and we keep our blades oiled." },
       },
       choices = {
         { text = "Then let's take what we need from them first.", next = "BACK", reply = "Patience, friend, patience. Take too soon and they'll notice, and we're not ready for that conversation yet.", fx = { align = { light = -1 }, affinity = 1 } },

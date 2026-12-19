@@ -85,8 +85,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "This roster has to be done before the dusk watch." },
-        { id = "h_again2", text = "Keep your voice down, if you please, and I'll answer." },
-        { id = "h_again3", text = "Mind the ink, and ask your question." },
+        { id = "h_again2", text = "Lower your voice, if you please, and I'll answer." },
+        { id = "h_again3", text = "Watch the ink, and ask your question." },
       },
       choices = {
         { text = "Who is in the missing column of your ledger?", next = "se_missing" },
@@ -244,7 +244,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you, friend! Sit by the fire, and tell me where you've been walking; I'd like to know you're still safe out there." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a welcome sight, friend! Sit by the fire, and tell me where you've been walking; I'd like to know you're still safe out there." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in camp! Where have you been walking, then? You'll forgive me if I ask, and if I'm curious about the answer." },
     { id = "g_default", text = "Sit down, friend, sit, the fire's the only dry place in this camp and you look like you've walked the river road." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Where have you been walking, then? Anything stirring out by the Colonel's camp?" },

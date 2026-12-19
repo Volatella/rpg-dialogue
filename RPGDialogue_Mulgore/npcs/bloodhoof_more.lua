@@ -25,7 +25,7 @@ P:NPC {
     { id = "g_default", text = "Come closer, young one. In my time I could hear the flutter of a prey's heart, but now you must speak up if you want your words heard." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again. Sit by an old hunter a while; my stories have nowhere else to go." },
     { id = "g_cloak", when = { questActive = TODO_QUEST("The Demon Scarred Cloak") }, text = "That hide on your back, I know that hide. Earth Mother, let me look at it closely, young one." },
-    { id = "g_away", when = { away = 14 }, text = "You have been gone {away}. The plains have turned a little, and so have you, I think." },
+    { id = "g_away", when = { away = 14 }, text = "The plains have turned a little in the {away} you were gone, and so have you, I think." },
   },
 
   notice = {
@@ -217,7 +217,7 @@ P:NPC {
           text = "Leather for you, I think, light and quiet, the way the plains like it. Have a look, and tell me if anything pinches." },
       },
       again = {
-        { id = "h_again3", text = "Mind the awl on that bench. What can I tell you?" },
+        { id = "h_again3", text = "Careful of the awl on that bench. What can I tell you?" },
         { id = "h_again", text = "Stay a while if you like. I can talk and sew at the same time." },
         { id = "h_again2", text = "Leather won't mind a little talk, friend." },
       },
@@ -546,7 +546,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "The kodo lift their heads when you come, friend, and they do not do that for everyone. Come, sit with us." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "The kodo are listening, and they remember. Speak gently, for they have not forgotten you, and neither have I." },
     { id = "g_default", text = "The kodo are listening, so speak gently. They remember rudeness longer than I do." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The kodo remember you, which is either good or bad, depending on what you said last time." },
+    { id = "g_back", when = { metBefore = true }, text = "Back among the herds, I see. The kodo remember you, which is either good or bad, depending on what you said last time." },
   },
 
   notice = {
@@ -747,7 +747,7 @@ P:NPC {
     },
     w7_kept = {
       lines = {
-        { id = "w7_kept_l1", text = "I keep them, for a season at least, in case the hunter is only late. Then I find them a new home with a hunter who needs a companion, and I tell the new hunter the old one's name, so the beast is not forgotten." },
+        { id = "w7_kept_l1", text = "They stay with me for a season at least, in case the hunter is only late. Then I find them a new home with a hunter who needs a companion, and I tell the new hunter the old one's name, so the beast is not forgotten." },
       },
       choices = {
         { text = "Do the beasts take to new hunters?", next = "w7_kept2" },

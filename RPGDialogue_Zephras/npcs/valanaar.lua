@@ -21,7 +21,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back. That's very kind of you, and the stool by the fire is yours, if you want it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're here again. That's very kind of you, and the stool by the fire is yours, if you want it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Winds be with you. Forgive me, but I'm not in the mood for company today." },
     { id = "g_default", text = "Winds be with you. Forgive me; I wasn't expecting anyone to stop." },
     { id = "g_again", when = { metBefore = true }, text = "You came back. That's kind of you. The stool by the fire's still warm, if you want it." },
@@ -204,7 +204,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know Ban'aethal, what's left of it, and old craftsmanship. Ask about those." } },
+    knows = { { id = "tp_knows", text = "Ban'aethal, what's left of it, and old craftsmanship are what I know. Ask about those." } },
     advice = { { id = "tp_ad", text = "Hold on to the people you love, and if they go back for supplies, go with them." } },
     windstones = { { id = "tp_stones", text = "Men have killed for them since the islands began to fall. That tells you what they're worth now." } },
     highborne = { { id = "tp_highborne", text = "Our Highborne ancestors made things that outlast us, and I've spent my life learning how they did it. The craft is worthy, whatever we think of the crafters." } },
@@ -550,7 +550,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I hear everything said at the Calmbreeze, and believe about a third of it. The rest I let the wind carry off." } },
+    knows = { { id = "tp_knows", text = "Everything said at the Calmbreeze reaches my ears, and I believe about a third of it. The rest I let the wind carry off." } },
     _none = { { id = "tp_none", text = "Not that I've heard over the bar, and on an isle this small I hear a good deal over the bar." } },
     the_elements = { { id = "tp_the_elements", text = "When the winds were with us, the skycutters ran and the inn was full every night. Now it's mostly Swimmers, and Swimmers doesn't pay." } },
     highborne = { { id = "tp_highborne", text = "Our ancestors were Highborne, and they'd have had servants to wipe these tables. I've got a rag and a sore back." } },

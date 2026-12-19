@@ -20,7 +20,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and the stones seem calmer for it. I'm glad to see you, truly." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Here you are again, and the stones seem calmer for it. I'm glad to see you, truly." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "It's you. Stay clear of the stones, please, and tell me quickly what you need." },
     { id = "g_default", text = "Careful near the stones. The winds here are neither kind nor gentle any more." },
     { id = "g_rorian", when = { questActive = TODO_QUEST("Elemental Unrest") }, text = "Rorian sent you? Good. I could use another pair of hands." },

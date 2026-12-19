@@ -221,7 +221,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back to Nijel's Point, and the vines of Maraudon have one more friend for it. Sit with me a while, {class}." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Nijel's Point has you again, and the vines of Maraudon have one more friend for it. Sit with me a while, {class}." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you interrupt me. I have prayed over those vines longer than you have been alive, so say what you need and let me return to it." },
     { id = "g_default", text = "Ishnu-alah, {class}. You've the look of someone who might go where I cannot." },
     { id = "g_active", when = { questActive = TODO_QUEST("Vyletongue Corruption") }, text = "Fill the vial at the orange pool, then pour it on the vines. Be ready for what Vyletongue sends out of them." },

@@ -225,7 +225,7 @@ P:NPC {
     },
     kaldorei_songs = {
       lines = {
-        { id = "ks_default", text = "That the elves drank from a well of magic until it drank them back, and when it broke, it broke the whole world with it. The trolls lost land to the sea that night same as the elves did, and the elves still walk about like it be somebody else's fault." },
+        { id = "ks_default", text = "Dey say the elves drank from a well of magic until it drank them back, and when it broke, it broke the whole world with it. The trolls lost land to the sea that night same as the elves did, and the elves still walk about like it be somebody else's fault." },
       },
       choices = {
         { text = "Their pride broke the world. They should answer for it.", next = "BACK", reply = "Gadrin think so too, on his sour days. But careful, child, because a grudge carried too long get heavier than the spear you carry with it.", fx = { align = { light = -1 }, opinion = { night_elves = "responsible" } } },

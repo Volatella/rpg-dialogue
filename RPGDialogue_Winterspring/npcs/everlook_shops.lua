@@ -323,7 +323,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Hey, friend! Step anywhere you like, I'll warn you about the wires. You're my favorite!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hey, careful where you step. That's a live wire, and I'm not sure I'd warn you twice." },
     { id = "g_default", text = "Hey, hey, careful where you step, pal, that's a live wire and it's very proud of itself!" },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! Most people don't, and I'm still workin' out whether that's the imploder or my personality." },
+    { id = "g_back", when = { metBefore = true }, text = "Look who's back! Most people don't, and I'm still workin' out whether that's the imploder or my personality." },
   },
 
   notice = {

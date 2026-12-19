@@ -26,7 +26,7 @@ P:NPC {
       text = "The cubs born this spring are calm, friend, every one I have seen. I owe that to you more than to any of my potions." },
     { id = "g_away", when = { away = 14 }, text = "Away {away}, friend, and you still have all your fingers, I see. The bears have not had the better of you yet." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown much since you first helped me with the thistle bears. Strength and gentleness together are rare, so keep both." },
-    { id = "g_word_helped", when = { word = "helped" }, text = "I hear you've been helping folk in the village these past days. A healer's work, in its way, and I'm glad of it." },
+    { id = "g_word_helped", when = { word = "helped" }, text = "The village speaks well of your help these past days. A healer's work, in its way, and I'm glad of it." },
   },
 
   notice = {
@@ -258,7 +258,7 @@ P:NPC {
     },
     caught = {
       lines = {
-        { id = "ca_default", text = "That the sickness lives in the blood and grows worse in the dark of the moon, which I would never have learned from a corpse. The bear sleeps more quietly with the potion, though she is not cured, and she may never be." },
+        { id = "ca_default", text = "The sickness lives in the blood and grows worse in the dark of the moon, which I would never have learned from a corpse. The bear sleeps more quietly with the potion, though she is not cured, and she may never be." },
       },
       choices = {
         { text = "Then the potion is a start.", next = "BACK", fx = { affinity = 2 } },
@@ -316,7 +316,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "I know bears better than I know people, but I listen to both. Ask, and I'll answer what I can." },
+      { id = "tp_knows", text = "Bears are easier for me than people, but I listen to both. Ask, and I'll answer what I can." },
     },
     background = { { id = "tp_bg", text = "I tend the beasts of this shore for the Circle. Lately that means tending sick ones, and washing bear froth off my sleeves twice a day." } },
     advice = { { id = "tp_ad", text = "If a bear foams at the mouth, do not let it close on you, and wash any bite in the moonwell before you sleep." } },
@@ -411,7 +411,7 @@ P:NPC {
     xlock = {
       lines = {
         { id = "xwl_default", text = "I am sure you do, and that is exactly why Delgren would want you in irons rather than in his camp. If you want to be useful, tell me where they meet, and then go somewhere the Sentinels are not." },
-        { id = "xwl_demon", when = { pet = { type = "Demon" } }, text = "I am sure you do, and you bring the proof of it with you, standing there at your shoulder for every Sentinel to see. Delgren would want you in irons for less, so tell me where they meet, and then take that creature somewhere the Sentinels are not." },
+        { id = "xwl_demon", when = { pet = { type = "Demon" } }, text = "Oh, I believe you do, and you bring the proof of it with you, standing there at your shoulder for every Sentinel to see. Delgren would want you in irons for less, so tell me where they meet, and then take that creature somewhere the Sentinels are not." },
       },
       choices = {
         { text = "I'll tell you everything, and fight them too.", next = "BACK", reply = "Then Delgren may yet be glad of you. Tell me everything, and fight well.", fx = { align = { light = 1 } } },

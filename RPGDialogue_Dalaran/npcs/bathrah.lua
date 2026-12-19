@@ -17,7 +17,7 @@ P:NPC {
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, young one, de wind tell me you were coming, and it sound happy about it. Sit with me." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You come again. De wind not so warm when you near, and Bath'rah notice." },
-    { id = "g_default", text = "You have traveled far, young one. Sit, and let de wind look at you." },
+    { id = "g_default", text = "Dere be a long road behind you, young one. Sit, and let de wind look at you." },
     { id = "g_back", when = { metBefore = true }, text = "You come back to old Bath'rah. De wind told me you would." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and still I watch, mon. Cyclonian be patient, and so be I." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "De fire in your eyes be brighter now. Maybe you be dat champion after all." },

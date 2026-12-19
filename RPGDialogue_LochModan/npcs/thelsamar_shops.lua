@@ -105,7 +105,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Aye, an' they fly gentler wi' a hurt rider, though nobody taught them that. I've carried mountaineers home that didnae make the landin', an' I sit wi' them after till someone comes." } },
+      lines = { { id = "xapriest_default", text = "That they do, an' they fly gentler wi' a hurt rider, though nobody taught them that. I've carried mountaineers home that didnae make the landin', an' I sit wi' them after till someone comes." } },
       choices = {
         { text = "That's a holy duty, Thorgrum, whatever name you pray to.", next = "BACK", reply = "Is it? I'd no' have called it that, but I'll take it, an' thank ye for sayin' so.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead are past caring who sits with them.", next = "BACK", reply = "Maybe they are, but I'm no', an' neither is the bird. We sit wi' them anyway.", fx = { align = { light = -1 } } },
@@ -640,7 +640,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Worry? No. Annoy, aye. A miner wants tae think he found the seam by sweat an' skill, an' then some shaman walks past an' says the rock told him where it was. I've lost two customers tae a shaman's word, an' I'm still decidin' whether tae be cross." } },
       choices = {
-        { text = "Blasting powder should only go to those who know how to use it.", next = "BACK", reply = "Aye, an' I ask every buyer, for I've seen what happens when a fool gets a keg.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Blasting powder should only go to those who know how to use it.", next = "BACK", reply = "I ask every buyer, for I've seen what happens when a fool gets a keg.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell powder to anyone with coin. It's their own risk.", next = "BACK", reply = "It's my risk too, when they blow the roof off half the street.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Sweat and skill are honest. I'd not take that from anyone.", next = "BACK", reply = "Aye, that's my thinkin' exactly. A miner's pride is in the sweat, an' I'd no' take it from him either.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "No need to sweat when the rock tells you where to dig.", next = "BACK", reply = "No need tae sweat? Then ye'll never know the joy o' findin' it yerself. I'll sell ye a pick anyway.", fx = { align = { honor = -1 } } },

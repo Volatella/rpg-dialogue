@@ -156,7 +156,7 @@ P:NPC {
 
     prophecy = {
       lines = {
-        { id = "pr_default", text = "That the summoning of Hakkar the Soulflayer will grant the Atal'ai immortality, and return the glory of the old empire. Jammal'an believes it utterly, and a man who believes utterly cannot be warned, not by his priests and not by the loa." },
+        { id = "pr_default", text = "It foretells that the summoning of Hakkar the Soulflayer will grant the Atal'ai immortality, and return the glory of the old empire. Jammal'an believes it utterly, and a man who believes utterly cannot be warned, not by his priests and not by the loa." },
       },
       choices = {
         { text = "You don't believe the prophecy?", next = "prophecy_why" },

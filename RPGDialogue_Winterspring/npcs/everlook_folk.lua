@@ -37,8 +37,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Of course it is, because a demon's real and Umi's yeti is just fur on a pile of gears! Not that I'd want it in my room, so if it starts sniffing about my door, I'll scream, and that'll only be because I'm being polite." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Of course it is, because the yeti's just gears, and that thing of yours is looking at me like it knows what my insides taste like! I'm not screaming yet, but I'm thinking about it very hard, so maybe steer it away from my door." },
+        { id = "xlock_default", text = "Sure it is, because a demon's real and Umi's yeti is just fur on a pile of gears! Not that I'd want it in my room, so if it starts sniffing about my door, I'll scream, and that'll only be because I'm being polite." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "You bet it is, because the yeti's just gears, and that thing of yours is looking at me like it knows what my insides taste like! I'm not screaming yet, but I'm thinking about it very hard, so maybe steer it away from my door." },
       },
       choices = {
         { text = "A demon is nothing to laugh about, Legacki. Keep away from mine.", next = "BACK", reply = "Oh, don't be so serious, darling, it's terribly bad for the complexion. I'll keep my distance from your little pet if you keep it away from my good rug.", fx = { align = { light = 1 } } },
@@ -221,7 +221,7 @@ P:NPC {
     { id = "g_default", text = "Careful, careful! Nothing on that bench is finished, and some of it is cold enough to take your skin off." },
     { id = "g_horns", when = { questActive = TODO_QUEST("Chillwind Horns") }, text = "Horns, uncracked horns! Tell me you didn't drop any of them on the way here." },
     { id = "g_away", when = { away = 14 }, text = "Careful, careful, you've been gone {away} and the bench is in a different order now! Don't touch anything until I tell you what's frozen." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked somebody round in town, and if you've a knack for that, you might try it on Tinkee, who still thinks I'm slow. Mind the bench while you think about it." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Rumor has it you talked somebody round in town, and if you've a knack for that, you might try it on Tinkee, who still thinks I'm slow. Mind the bench while you think about it." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word is somebody caught you out in a fib, and I'll say I prefer my measurements honest and my customers likewise. Mind the bench." },
   },
 
@@ -248,7 +248,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "That the chillwind horns hold the cold because the cold is the only thing they know, and anything warm and bright disturbs it. I've no proof yet, and Tinkee in the Burning Steppes is waiting on these, so I'd rather not discover it on her order." } },
+      lines = { { id = "xapala_default", text = "My theory is that the chillwind horns hold the cold because the cold is the only thing they know, and anything warm and bright disturbs it. I've no proof yet, and Tinkee in the Burning Steppes is waiting on these, so I'd rather not discover it on her order." } },
       choices = {
         { text = "A sound precaution. I'll keep my distance from the bench.", next = "BACK", reply = "Very sensible, and I'll mark you down as a cooperative variable. Warm bodies near the bench raise the temperature two degrees at least, and the horns don't like it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Theories are for testing. I'd hold a horn and see.", next = "BACK", reply = "Absolutely not, no, please, the last one cracked when a paladin breathed on it! I test under controlled conditions, friend, and you are not a controlled condition.", fx = { align = { order = -1 } } },
@@ -281,7 +281,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Density, I'd call it, though you'd say there's a spirit of the ice in them, and we could both be right. The chimaera live in that wind, and the cold gets into the horn the way rust gets into iron. Tinkee wants them whole for her work, so I take them uncracked or not at all." } },
       choices = {
         { text = "A horn's a horn. Take as many as Tinkee pays for.", next = "BACK", reply = "Well, I'll take as many as she pays for, certainly, but I won't waste a beast for nothing. I'm precise, not greedy.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Respect the beast that gave the horn, Felnok.", next = "BACK", reply = "Of course, I'm not some kobold with a sack! Each horn gets labelled and logged, which is the most respect a goblin can give anything.", fx = { align = { honor = 1 } } },
+        { text = "Respect the beast that gave the horn, Felnok.", next = "BACK", reply = "Obviously! I'm not some kobold with a sack! Each horn gets labelled and logged, which is the most respect a goblin can give anything.", fx = { align = { honor = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -561,7 +561,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "For my family, if any of them still live, and for their rest if they don't. I've stopped asking the Light for answers, so if your prayers go somewhere else, send them anyway; I'll take whatever is listening." } },
       choices = {
         { text = "I'll pray for their rest, and for yours.", next = "BACK", reply = "That's kind of you, and I'll try to take that prayer in. It's been a long time since anyone prayed for me.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The dead don't need prayers. Some of us walk regardless.", next = "BACK", reply = "I know, and I'm sorry if it sounded otherwise. I only meant that I don't know who's listening anymore.", fx = { align = { light = -1 } } },
+        { text = "The dead don't need prayers. Some of us walk regardless.", next = "BACK", reply = "Certainly, and I'm sorry if it sounded otherwise. I only meant that I don't know who's listening anymore.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -986,11 +986,11 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The snow has new tracks to keep, friend, now you've returned. Walk with me, and we'll hunt together." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back. The snow carries tracks a long way, and I've not forgotten yours, so speak plainly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Your tracks found me again. The snow carries tracks a long way, and I've not forgotten yours, so speak plainly." },
     { id = "g_default", text = "The snow carries tracks a long way. Have you come to hunt, or to watch?" },
     { id = "g_away", when = { away = 14 }, text = "The snow has covered your old tracks in the {away} you were gone, but I am glad to see you making new ones." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You have grown stronger since we last spoke, and I think now you would stand your ground when the bear charges, which is the only measure I trust." },
-    { id = "g_word_threat", when = { word = "intimidated" }, text = "I hear you made someone in Everlook afraid, and fear is a hunter's tool, but not one to use on the people around the fire." },
+    { id = "g_word_threat", when = { word = "intimidated" }, text = "The wind says you made someone in Everlook afraid, and fear is a hunter's tool, but not one to use on the people around the fire." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The traders say you have helped Everlook, and I have heard it from more than one of them. That is a good track to leave behind you." },
   },
 
@@ -1227,7 +1227,7 @@ P:NPC {
     thrall = { { id = "tp_thrall", text = "Thrall is a good warchief, and he's been a friend to the tauren. He hunts like an orc, though, all charge and no patience." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw are proud hunters in their own way, and they guard their tunnels well. I've learned to respect them, and they've learned to respect me." } },
     everlook = { { id = "tp_everlook", text = "Everlook is a good place to rest between hunts, and the goblins don't bother you much. The cold keeps the meat fresh, too." } },
-    _none = { { id = "tp_none", text = "I know tracks and beasts, and the Earth Mother's ways in the snow. That is neither." } },
+    _none = { { id = "tp_none", text = "Tracks and beasts, and the Earth Mother's ways in the snow: those I know. That is neither." } },
   },
 }
 

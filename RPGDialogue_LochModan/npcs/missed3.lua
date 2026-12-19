@@ -14,7 +14,7 @@ P:NPC {
     third = "{name} met Mountaineer Hammerfall, who guards the gate at Algaz Station.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "I know ye, an' I'm glad tae see ye've come back through. Pass, friend, an' mind the tunnel." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, an' I'm glad tae see ye've come back through. Pass, friend, an' mind the tunnel." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'll mark yer face an' let ye by, an' that's all ye'll get from me." },
     { id = "g_default", text = "Hold there. This is Algaz Station, an' beyond it the road belongs tae the orcs as much as tae us, so tell me where ye're bound." },
     { id = "g_back", when = { metBefore = true }, text = "I know ye. Pass, an' mind yerself in the tunnels." },
@@ -138,7 +138,7 @@ P:NPC {
     },
     yham_lost = {
       lines = {
-        { id = "yyham_lost_d", text = "I keep a ledger, an' every name in it has a mark beside it: a tick if they came back through, an' a ring if they didnae. There's eleven rings since I took this post, an' I know every one o' their faces." },
+        { id = "yyham_lost_d", text = "There's a ledger at my elbow, an' every name in it has a mark beside it: a tick if they came back through, an' a ring if they didnae. There's eleven rings since I took this post, an' I know every one o' their faces." },
       },
       choices = {
         { text = "Do you search for them?", next = "yham_search" },
@@ -604,7 +604,7 @@ P:NPC {
     },
     w2_news = {
       lines = {
-        { id = "w2_news_l0", text = "That they're wet, mostly, an' I believe them, for they come out o' the tunnel steamin' like puddin's. After that it's raptors, an' crocolisks, an' the orcs at Grim Batol, an' then they ask where the ale is." },
+        { id = "w2_news_l0", text = "They tell me they're wet, mostly, an' I believe them, for they come out o' the tunnel steamin' like puddin's. After that it's raptors, an' crocolisks, an' the orcs at Grim Batol, an' then they ask where the ale is." },
       },
       choices = {
         { text = "What do they say about Grim Batol?", next = "w2_news_batol" },
@@ -626,7 +626,7 @@ P:NPC {
         { id = "h_again2", text = "Aye, go on, I like a chat, an' Hammerfall's no' much o' one." },
       },
       choices = {
-        { text = "Every guard at Algaz is doing their duty to Ironforge.", next = "BACK", reply = "Aye, an' that's what I tell myself when I'm missin' the warm halls an' my mam's cookin'.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "Every guard at Algaz is doing their duty to Ironforge.", next = "BACK", reply = "True enough, an' that's what I tell myself when I'm missin' the warm halls an' my mam's cookin'.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "If you miss home, just go. Nobody can really stop you.", next = "BACK", reply = "That's no' how it works, an' ye know it. Somebody has tae ask folk how they are.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "You're awfully cheerful for a border post.", next = "yyut_cheer" },
         { text = "An elf feels welcome, thank you.", next = "yyut_elf", when = { race = "NightElf" } },
@@ -1240,7 +1240,7 @@ P:NPC {
     third = "{name} met Mountaineer Dokkin, who patrols the tunnel to the Wetlands.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "I know that step, an' it's a welcome one. Walk softly wi' me a while, friend." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "That's a welcome step. Walk softly wi' me a while, friend." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hush, an' pass. I'd sooner listen tae the tunnel than tae ye." },
     { id = "g_default", text = "Softly, friend, softly. Sound carries a long way in here, an' no' only tae dwarven ears." },
     { id = "g_back", when = { metBefore = true }, text = "I know that step. Welcome back tae the dark." },
@@ -1267,7 +1267,7 @@ P:NPC {
         { id = "x6_far2_l0", text = "Raptors, mostly, come up from the south marsh, an' crocolisks that think a dwarf looks like supper. The Dragonmaw keep tae the east toward Grim Batol, so it's the beasts ye watch for at that end an' the orcs at this one." },
       },
       choices = {
-        { text = "Beasts one end, orcs the other. Charming tunnel.", next = "BACK", reply = "Aye, an' I'm paid the same for both, which is no' much." },
+        { text = "Beasts one end, orcs the other. Charming tunnel.", next = "BACK", reply = "Charmin' it is, an' I'm paid the same for both, which is no' much." },
         { text = "Good to know before I cross. What else?", next = "BACK" },
       },
     },
@@ -1472,7 +1472,7 @@ P:NPC {
     },
     w2_disrespect_gnome = {
       lines = {
-        { id = "w2_disrespect_gnome_l0", text = "That the king he was hangin' his lantern on had held these hills against trolls when the gnomes still lived in burrows. He took it down an' bowed, very low, an' I think he meant it." },
+        { id = "w2_disrespect_gnome_l0", text = "I told him the king he was hangin' his lantern on had held these hills against trolls when the gnomes still lived in burrows. He took it down an' bowed, very low, an' I think he meant it." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -1813,7 +1813,7 @@ P:NPC {
     },
     w2_trogtrack = {
       lines = {
-        { id = "w2_trogtrack_l0", text = "That they're comin' from the south, no' the dig, an' in bigger bands than last year. Three weeks ago I found a print bigger than any trogg I've seen, an' it wasnae alone." },
+        { id = "w2_trogtrack_l0", text = "They tell me the troggs are comin' from the south, no' the dig, an' in bigger bands than last year. Three weeks ago I found a print bigger than any trogg I've seen, an' it wasnae alone." },
       },
       choices = {
         { text = "Bigger? How much bigger?", next = "w2_trogtrack_big" },
@@ -2243,7 +2243,7 @@ P:NPC {
       },
       choices = {
         { text = "Go home. Your son needs his father.", next = "BACK", reply = "Aye, maybe he does. I'll write him tonight, an' see what the pipe says.", fx = { align = { honor = 1 } } },
-        { text = "Stay on the road. The young ones need you more.", next = "BACK", reply = "Aye, an' that's the thought that keeps me on it. It's good tae hear somebody agree.", fx = { align = { honor = -1 } } },
+        { text = "Stay on the road. The young ones need you more.", next = "BACK", reply = "Well said, an' that's the thought that keeps me on it. It's good tae hear somebody agree.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

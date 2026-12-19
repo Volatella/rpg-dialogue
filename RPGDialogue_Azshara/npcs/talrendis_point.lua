@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "The Earthmother has brought you back to the border after {away}, friend, and I am glad of it. The ghosts have walked further from the shrine in that time." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You have grown stronger since we last spoke, and I can feel it the way the earth feels a heavier step. Walk gently here all the same, for the Sentinels notice such things too." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "The Sentinels say one of their own caught you in a lie, friend, and here a guest lives on his promises. I would mend that quickly, for both our sakes." },
-    { id = "g_word_pleased", when = { word = "pleased" }, text = "I hear you spoke kindly to someone at the Point, and they have been easier since, and that is how a guest earns his place, friend." },
+    { id = "g_word_pleased", when = { word = "pleased" }, text = "The wind tells me you spoke kindly to someone at the Point, and they have been easier since, and that is how a guest earns his place, friend." },
   },
 
   notice = {
@@ -43,7 +43,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "That the elves broke this land long ago and it has not forgiven them. You and I are both guests here, friend, so we must listen more than we speak." } },
+      lines = { { id = "xdsham_default", text = "They tell me the elves broke this land long ago and it has not forgiven them. You and I are both guests here, friend, so we must listen more than we speak." } },
       choices = {
         { text = "We'll listen, and help where we can.", next = "BACK", reply = "Listening is the way, friend, and the land will notice it. Walk with the Earth Mother.", fx = { align = { light = 1 } } },
         { text = "Guest or not, I'll take what this land owes me.", next = "BACK", reply = "This land owes nothing to anyone, friend, least of all to guests. I hope you will think on that.", fx = { align = { light = -1 } } },
@@ -73,7 +73,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "When something goes wrong in a camp, the stranger is the first to be looked at, and here I am the stranger. I do not hold it against them; they have lost much to the satyrs. But I would ask you not to give them a reason to look at me again." } },
       choices = {
         { text = "I'll walk openly, then, for your sake.", next = "BACK", reply = "That is a kindness, friend, to me and to them both.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "They'll never know I was here. That's the point.", next = "BACK", reply = "I know that is the point, and it is what worries them. I would ask you to be seen, here.", fx = { align = { honor = -1 } } },
+        { text = "They'll never know I was here. That's the point.", next = "BACK", reply = "That is the point, yes, and it is what worries them. I would ask you to be seen, here.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -345,7 +345,7 @@ P:NPC {
           text = "You have met Ogtinc, on the cliff above the ruins. He is the proof that not all of them are lost, and I would like to believe there are others like him." },
       },
       choices = {
-        { text = "They deserve pity, not arrows.", next = "BACK", reply = "I am glad you see it. The furbolgs here were friends to everyone once.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "They deserve pity, not arrows.", next = "BACK", reply = "Good, you see it. The furbolgs here were friends to everyone once.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A hostile furbolg is still hostile.", next = "BACK", reply = "Still hostile, yes, and I will not ask you to stand still before it. Only remember what it was.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
       },
     },
@@ -452,7 +452,7 @@ P:NPC {
   },
   topics = {
     grievance = {
-      { id = "gv1", text = "You have made trouble for my hosts, and I am their guest. A guest's anger is a quiet thing, but it is anger all the same." },
+      { id = "gv1", text = "My hosts have had trouble from you, and I am their guest. A guest's anger is a quiet thing, but it is anger all the same." },
       { id = "gv_values", when = { grudge = "values" }, text = "You speak of this land as something to be taken. The Earth Mother gave it to no one, and least of all to you." },
       { id = "gv_town", when = { grudge = "town" }, text = "The Sentinels speak of you with narrowed eyes, and I have learned to trust what they see in the dark." },
     },
@@ -469,7 +469,7 @@ P:NPC {
       { id = "gt2", text = "I would rather keep that to myself for now. When we know each other better, ask me again, and I will not turn you away." },
     },
     knows = {
-      { id = "tp_knows", text = "I know a little of this land, mostly from walking it and listening. Ask what you will, and you will have it plainly, as I learned it." },
+      { id = "tp_knows", text = "This land has taught me a little, mostly from walking it and listening. Ask what you will, and you will have it plainly, as I learned it." },
       { id = "tp_knows_warm", when = { disposition = { min = 70 } }, text = "For you, friend, I will tell everything I know, and say plainly where my knowing runs out." },
     },
     background = {
@@ -644,7 +644,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Poorly. They will not eat the grass past the ridge, and one of them sickened after drinking from the stream below the Legashi camp. I keep them on water carried up from the sea, and I ask Elune each night to make the Sentinels' work go quicker." } },
       choices = {
-        { text = "Drive the satyrs back and the land will mend. That's our work.", next = "BACK", reply = "I am glad you will help with it. The land remembers who healed it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Drive the satyrs back and the land will mend. That's our work.", next = "BACK", reply = "Then your help is welcome. The land remembers who healed it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Move the roost somewhere safer. The beasts come first.", next = "BACK", reply = "Perhaps, but where? Azshara is wounded everywhere. I will stay and carry the water.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else.", next = "BACK" },
       },
@@ -715,13 +715,13 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I keep the hippogryphs of Talrendis Point and see that they come home. There is little else to my story." } },
+    background = { { id = "tp_bg", text = "The hippogryphs of Talrendis Point are in my care, and I see that they come home. There is little else to my story." } },
     advice = { { id = "tp_ad", text = "Fly in daylight when you can. Azshara's storms come up fast, and I've already fished two soaked Sentinels out of the bay this season." } },
     sentinels = { { id = "tp_sent", text = "My sisters keep the bridge, and I keep the birds that bring them help. It is a fair division of labour." } },
     elune = { { id = "tp_elune", text = "Elune watches over my birds at night, and the birds know it, because they sleep sound when she is full. On dark moons they fret, and so do I." } },
     loramus = { { id = "tp_loramus", text = "There is a hermit on an island in the bay, and my hippogryphs will not fly over him. I have never asked them why." } },
     teldrassil = { { id = "tp_teldrassil", text = "My birds came from Teldrassil, raised in the branches, and they miss it, I think. This coast is too salty for them." } },
     tyrande = { { id = "tp_tyrande", text = "High Priestess Tyrande rode a hippogryph into battle in the old wars, and the birds remember it in their blood. I am certain of that." } },
-    _none = { { id = "tp_none", text = "I keep birds, not secrets. Ask the Sentinels, or Loh'atu, the tauren by the fire; he has listened to this land almost as long as we have." } },
+    _none = { { id = "tp_none", text = "My charges have feathers, not secrets. Ask the Sentinels, or Loh'atu, the tauren by the fire; he has listened to this land almost as long as we have." } },
   },
 }

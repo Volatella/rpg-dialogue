@@ -153,7 +153,7 @@ P:NPC {
       big = true,
       lines = { { id = "ps_default", text = "Now we teach them a lesson, so they remember who's the customer here. Then we go back to paying them, because the arrangement worked fine until they got greedy, and fine is all I ask for on my wage." } },
       choices = {
-        { text = "A deal's a deal. Make them keep it.", next = "BACK", reply = "I keep tellin' the boss exactly that, and it's nice to hear somebody else say it, because an arrangement nobody enforces is just a donation.", fx = { align = { order = 1 } } },
+        { text = "A deal's a deal. Make them keep it.", next = "BACK", reply = "I tell the boss exactly that, every day, and it's nice to hear somebody else say it, because an arrangement nobody enforces is just a donation.", fx = { align = { order = 1 } } },
         { text = "Stop paying them. Hang a few instead.", next = "BACK", reply = "Hang 'em? Do you know what rope costs out here, buddy, and who'd I pay off next season if every bruiser in Tanaris was danglin' from the wall?", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

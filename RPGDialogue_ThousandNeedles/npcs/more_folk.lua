@@ -13,9 +13,9 @@ P:NPC {
     third = "{name} met Myriam Moonsinger, a night elf watching the Razorfen Downs for signs of the Scourge.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back up the hill! I am glad, because watching the quilboar alone is a lonely duty." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've climbed the hill again! I am glad, because watching the quilboar alone is a lonely duty." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Down, quickly. Keep your voice low and your business brief, because I am watching the camp below." },
-    { id = "g_hi", text = "Keep your voice low. The quilboar below have sharp ears, and sharper spears." },
+    { id = "g_hi", text = "Quietly, now. The quilboar below have sharp ears, and sharper spears." },
     { id = "g_back", when = { metBefore = true }, text = "You came back up the hill. Good; I have been alone with what I've seen for too long." },
     { id = "g_host", when = { questActive = TODO_QUEST("A Host of Evil") }, text = "How goes the hunt? Every one of them you put down is one fewer kneeling to that diplomat." },
     { id = "g_hostdone", when = { questDone = TODO_QUEST("A Host of Evil") }, text = "The camps below are thinner since you went among them. I will keep watching, but I watch with more hope now." },
@@ -52,7 +52,7 @@ P:NPC {
       },
     },
     boar = {
-      lines = { { id = "boar_d", text = "That they are older in this land than most travellers believe, and prouder. The Razorfen say the great thorns grew from the blood of Agamaggan, their boar spirit, when he fell in the War of the Ancients, and they have defended his briars ever since." } },
+      lines = { { id = "boar_d", text = "I learned that they are older in this land than most travellers believe, and prouder. The Razorfen say the great thorns grew from the blood of Agamaggan, their boar spirit, when he fell in the War of the Ancients, and they have defended his briars ever since." } },
       choices = {
         { text = "And now the briars hide the Scourge.", next = "boar_now" },
         { text = "A strange spirit for a people to worship.", next = "boar_odd" },
@@ -70,7 +70,7 @@ P:NPC {
       lines = { { id = "boar_odd_d", text = "No stranger than a moon or a stag, and Agamaggan bled for this world when the Legion first came. I did not come to judge the quilboar's faith, only to learn it, though I confess I did not expect to find it so twisted." } },
       choices = {
         { text = "That's fair. Let me ask you something else.", next = "BACK" },
-        { text = "I meant no insult to their spirit.", next = "BACK", reply = "I know. Few strangers mean it, and most still manage it." },
+        { text = "I meant no insult to their spirit.", next = "BACK", reply = "So they all say. Few strangers mean it, and most still manage it." },
       },
     },
     cold = {
@@ -233,7 +233,7 @@ P:NPC {
     },
     w7_name3 = {
       lines = {
-        { id = "w7_name3_l1", text = "I know, I know, and I will, when the time comes. But a list is something to hold on to while I sweep, and I have swept a great deal." },
+        { id = "w7_name3_l1", text = "Yes, yes, and I will, when the time comes. But a list is something to hold on to while I sweep, and I have swept a great deal." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -274,7 +274,7 @@ P:NPC {
       },
       choices = {
         { text = "They are. Here they'll be cared for.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "That's a comfortable story for a nest robber.", next = "BACK", reply = "I know. I have thought so myself, on the nights when the wild ones call from the west.", fx = { trait = { stern = 1 } } },
+        { text = "That's a comfortable story for a nest robber.", next = "BACK", reply = "Perhaps. I have thought so myself, on the nights when the wild ones call from the west.", fx = { trait = { stern = 1 } } },
       },
     },
     anxious = {
@@ -536,7 +536,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and I am glad of it. The swarm grows, but it grows slower when you are near." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I have a camp to guard and tunnels to count, so speak quickly and then go." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again? I have a camp to guard and tunnels to count, so speak quickly and then go." },
     { id = "g_hi", text = "Lok'tar. If Belgrom sent you, speak quickly; if he did not, tell me why you are standing in my camp." },
     { id = "g_back", when = { metBefore = true }, text = "It is well that you return. The swarm has not waited for you, and neither have I." },
     { id = "g_swarm", when = { questActive = TODO_QUEST("The Swarm Grows") }, text = "The dig is south-east of here, on the edge of the flats. Kill what crawls out of it, and bring me pieces to send to Orgrimmar." },
@@ -586,7 +586,7 @@ P:NPC {
     },
     w7_left2 = {
       lines = {
-        { id = "w7_left2_l1", text = "That the rock was hollow under the dig, and warm, and that it clicked at night like a thousand beetles. I cannot read Dwarvish well, but I read enough to know the last line was a prayer, and that it stopped halfway." },
+        { id = "w7_left2_l1", text = "They said the rock was hollow under the dig, and warm, and that it clicked at night like a thousand beetles. I cannot read Dwarvish well, but I read enough to know the last line was a prayer, and that it stopped halfway." },
         { id = "w7_left2_l2", when = { race = "Dwarf" }, text = "You will read it better than I did, so I will tell you plainly: your people heard the swarm long before we came, and stayed for their relics. The last page is a prayer to the titans, and it ends in the middle." },
       },
       choices = {
@@ -837,7 +837,7 @@ P:NPC {
     },
     spirits = {
       lines = {
-        { id = "spirits_d", text = "That they are thirsty. This was a sea once, the old tales say, and the wind in the spires still sounds like water to those who listen. Tell me whether you hear it, when you go down." },
+        { id = "spirits_d", text = "They say they are thirsty. This was a sea once, the old tales say, and the wind in the spires still sounds like water to those who listen. Tell me whether you hear it, when you go down." },
       },
       choices = {
         { text = "I'll listen for it.", next = "BACK", fx = { affinity = 1 } },

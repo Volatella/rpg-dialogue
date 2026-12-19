@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back already. You took the stairs more quietly this time. Progress." },
     { id = "g_away", when = { away = 14 }, text = "You've been out of the city {away}, and you thought nobody was counting. Somebody in this building always is." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've come along since I last saw you, and someone here made a note of it. I haven't decided yet what the note says." },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear someone in the city swallowed a story of yours whole. Tidy work, though if it had been sloppier we'd be having a different conversation." },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "My people tell me someone in the city swallowed a story of yours whole. Tidy work, though if it had been sloppier we'd be having a different conversation." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "One of the city's people caught you in a lie, I'm told. Don't try one on me, because I won't need to catch it." },
   },
 
@@ -266,7 +266,7 @@ P:NPC {
 
     defias = {
       lines = {
-        { id = "d_default", text = "That they're no gang, because gangs don't keep shipping schedules, smuggle from Redridge to Westfall, or plant people inside Stormwind. Someone is building something.",
+        { id = "d_default", text = "They're no gang at all, because gangs don't keep shipping schedules, smuggle from Redridge to Westfall, or plant people inside Stormwind. Someone is building something.",
           fx = { learn = { "defias" } } },
       },
       choices = {
@@ -352,7 +352,7 @@ P:NPC {
     lamb = {
       big = true,
       lines = {
-        { id = "lamb_l", text = "Of course it does. Gakin the Darkbinder knows we watch, I know he knows, and so long as nothing with horns walks up the cellar stairs into the Mage Quarter, the arrangement suits the crown." },
+        { id = "lamb_l", text = "Naturally it does. Gakin the Darkbinder knows we watch, I know he knows, and so long as nothing with horns walks up the cellar stairs into the Mage Quarter, the arrangement suits the crown." },
         { id = "lamb_cellar", when = { origin = "human_lamb_cellar" },
           text = "You went down those cellar stairs young, didn't you; your name's in a ledger of mine with a question mark beside it. Gakin knows we watch, and so long as nothing with horns walks up into the Mage Quarter, the arrangement suits the crown." },
       },
@@ -516,7 +516,7 @@ P:NPC {
     },
     _gated = {
       { id = "gt1", text = "That's not for you, not yet. Information in this building is paid for in trust, and you're short of it." },
-      { id = "gt2", text = "I know the answer, and I'm choosing not to give it to you. Earn a place on my good side and ask again." },
+      { id = "gt2", text = "The answer's in my head, and it's staying there for now. Earn a place on my good side and ask again." },
     },
     si7 = { { id = "tp_si7", text = "SI:7 is the King's eyes and ears, and in his absence, they're the Regent's. We hear more than we say and say less than we know, which is how it should be." } },
     the_stockade = { { id = "tp_the_stockade", text = "The Stockade's riot was not an accident, and it was not entirely the prisoners' idea. I'll say no more than that, except that I'd like the names of the people who've been paying the guards." } },
@@ -1428,7 +1428,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "They try, love, especially on market days when everyone's just been paid, but I've a nose for them now. I don't call the guards, mostly, because I'd rather pour them a bowl of stew and tell them to come back when they can pay for it." } },
       choices = {
         { text = "Call the guards, Allison, because thieves should answer to the law.", next = "BACK", reply = "Maybe I should, love, but a hungry thief with a full belly doesn't come back hungry. I'll think on it.", fx = { align = { order = 1 } } },
-        { text = "A bowl of stew does more good than the Stockade.", next = "BACK", reply = "I keep telling the guard captain the same, and he keeps telling me I'm soft. Maybe we're both right.", fx = { align = { order = -1 } } },
+        { text = "A bowl of stew does more good than the Stockade.", next = "BACK", reply = "The guard captain hears that from me every week, and he tells me I'm soft. Maybe we're both right.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1494,7 +1494,7 @@ P:NPC {
         { id = "h_pt_allison", tags = { "news" }, when = { party = true },
           text = "Oh, a whole party of you, love! Wipe your boots, the lot of you, and if you're going to argue about how to split the takings, do it at the corner table where the bankers can't hear." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Sit down, love, you look like you've been up with the sick all night, and I've a pot of something hot on." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Mind the doorframe with that hammer, and don't you go starting any fights with my regulars." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Watch the doorframe with that hammer, and don't you go starting any fights with my regulars." },
         { id = "h_default", text = "Allison. The Gilded Rose, between the bank and the auction house, which means everyone who comes in has either just got rich or just got poor. I feed both." },
         { id = "h_new", when = { maxLevel = 12 },
           text = "First time in the city? It's loud, it's big, and the canals are deeper than they look. Stay here and you'll at least get a decent breakfast." },

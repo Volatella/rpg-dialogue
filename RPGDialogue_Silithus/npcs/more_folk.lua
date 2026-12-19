@@ -326,7 +326,7 @@ P:NPC {
     },
     rivals = {
       big = true,
-      lines = { { id = "ri_default", text = "I know. I have watched their camp grow by Hive'Zora, and I tell Kirika every new tent. They are late, but they are many, and dwarves do not stop once they start." } },
+      lines = { { id = "ri_default", text = "Believe me, I have watched their camp grow by Hive'Zora, and I tell Kirika every new tent. They are late, but they are many, and dwarves do not stop once they start." } },
       choices = {
         { text = "Then we strike their gatherers before they catch up.", next = "BACK", reply = "Ha! Kirika will like you. But we strike in the open, where the Circle cannot say we broke their peace.", fx = { align = { honor = -1 } } },
         { text = "We beat them by gathering more, not by ambush.", next = "BACK", reply = "Honourable, and the Circle would agree. Gather fast, then, and let the dwarves eat our dust.", fx = { align = { honor = 1 } } },
@@ -389,7 +389,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to this place, friend, and an old watcher finds he is glad of your company. Sit, if you would." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I have watched this place for nearly a thousand years, and I am watching you too." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you come. I have watched this place for nearly a thousand years, and I am watching you too." },
     { id = "g_default", text = "It was here, nearly a thousand years past, that the Qiraji began their march. I remember it, and I am still here." },
     { id = "g_back", when = { metBefore = true }, text = "You return to this place. Few do, unless they are bound to it, as I am." },
   },
@@ -558,7 +558,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Come in, friend, come in. I've a clean waterskin set aside for you, one the sand hasn't got into yet." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Waterskins, rope, lamp oil. All of it has sand in it, and that's the end of what I've got to say." },
     { id = "g_default", text = "Come in out of the wind, friend. I've waterskins, rope and lamp oil, and all of it has sand in it, same as everything else here." },
-    { id = "g_2", when = { metBefore = true }, text = "Good to see you back. Folk who go out toward the hives don't always return, so I notice the ones who do." },
+    { id = "g_2", when = { metBefore = true }, text = "Back in one piece, I see. Folk who go out toward the hives don't always return, so I notice the ones who do." },
   },
   notice = {
     { id = "n_1", cat = "weary", when = { durability = { max = 0.35 } },
@@ -893,7 +893,7 @@ P:NPC {
     },
   },
   topics = {
-    knows = { { id = "tp_knows", text = "I know the dead, the wounded, and the mojo that keeps one from becomin' the other. Ask, mon, and I'll tell you what be safe to tell." } },
+    knows = { { id = "tp_knows", text = "De dead, de wounded, and de mojo dat keeps one from becomin' the other, dat be my trade. Ask, mon, and I'll tell you what be safe to tell." } },
     background = { { id = "tp_background", text = "I be Darkspear. De Warchief's Legion marched to de desert, and dey needed someone who could talk to what don't breathe." } },
     silithid_hives = { { id = "tp_silithid_hives", text = "Hive'Regal be de one we watch. It hums at night, mon, like a big drum under de ground, and I don't like de rhythm." } },
     ahn_qiraj = { { id = "tp_ahn_qiraj", text = "Behind de wall? De spirits go very quiet when I ask about dat. I've learned to stop askin'." } },

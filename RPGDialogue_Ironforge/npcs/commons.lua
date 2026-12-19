@@ -474,7 +474,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know where tae find things, which is better than knowin' them. Here's what's on my shelves." } },
+    knows = { { id = "tp_knows", text = "Findin' things is my gift, which is better than knowin' them. Here's what's on my shelves." } },
     background = { { id = "tp_bg", text = "I find books for the Explorers' League, an' for anyone else who asks nicely. I'm good at it, an' I'll admit I'm proud o' that." } },
     advice = { { id = "tp_ad", text = "Read the old accounts before ye walk intae the old places. They'll tell ye where the floor gives way.", next = "past" } },
     scarlet_monastery = { { id = "tp_monastery", text = "A seminary once, an' a fortress o' zealots now, wi' a fine library I'd dearly love tae borrow from.", next = "monastery" } },
@@ -897,7 +897,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "That they stand firm at the gates o' Khaz Modan while the rest o' the Alliance squabbles over coin. The Dark Irons press us from the south an' the troggs from below, an' the King would sooner see a warrior at Thelsamar than at a banquet in Stormwind." } },
+      lines = { { id = "xwarcl_default", text = "My King asks that they stand firm at the gates o' Khaz Modan while the rest o' the Alliance squabbles over coin. The Dark Irons press us from the south an' the troggs from below, an' the King would sooner see a warrior at Thelsamar than at a banquet in Stormwind." } },
       choices = {
         { text = "Then I'll serve wherever the King needs me.", next = "BACK", reply = "The King will be glad tae hear it. He needs every warrior who'll go where they're sent, an' there's fewer than ye'd think.", fx = { align = { order = 1 } } },
         { text = "I'll go where the fighting suits me, Advisor.", next = "BACK", reply = "Suit yerself, but the King's needs dinnae always match the fightin' ye like, so mind ye dinnae end up somewhere ye're no' needed.", fx = { align = { order = -1 } } },
@@ -921,7 +921,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Somebody's been foulin' the forge vents an' loosenin' bolts on the tram, an' I'd stake my beard it's Dark Iron agents walkin' among us in plain coats. A quiet hand could find them before the guards blunder in, an' the King would remember who did it." } },
       choices = {
         { text = "Then point me at the Dark Irons. I'll serve the throne.", next = "BACK", reply = "I'll see the King hears o' it. A quiet hand in the right place is worth a dozen guards in the wrong one.", fx = { align = { order = 1 } } },
-        { text = "The Circle looks after its own, Advisor, not the King.", next = "BACK", reply = "Aye, an' the Circle will find the King looks after his own too, an' I'd rather no' see the two o' ye come tae blows.", fx = { align = { order = -1 } } },
+        { text = "The Circle looks after its own, Advisor, not the King.", next = "BACK", reply = "Maybe so, an' the Circle will find the King looks after his own too, an' I'd rather no' see the two o' ye come tae blows.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1815,7 +1815,7 @@ P:NPC {
       },
       choices = {
         { text = "A goat?", next = "guards_goat" },
-        { text = "The guards are only doing their jobs.", next = "BACK", reply = "Aye, an' I dinnae fault them. I'll keep answerin' their questions wi' questions all the same, matey.", fx = { align = { order = 1 }, affinity = -1 } },
+        { text = "The guards are only doing their jobs.", next = "BACK", reply = "I dinnae fault them for it. I'll keep answerin' their questions wi' questions all the same, matey.", fx = { align = { order = 1 }, affinity = -1 } },
         { text = "Someone has to keep the guards on their toes.", next = "BACK", reply = "Har! Aye, matey, an' I'll take that job gladly, for nobody else in Ironforge wants it.", fx = { align = { order = -1 }, affinity = 1 } },
       },
     },

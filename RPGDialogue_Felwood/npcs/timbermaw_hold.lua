@@ -165,7 +165,7 @@ P:NPC {
     trust = {
       lines = {
         { id = "tr_default", text = "With deeds, done over and over until the hold stops counting them. Grazle and Nafien at the southern door will tell you what the Deadwood carry, and the feathers and beads you bring back are how we remember who helped us." },
-        { id = "tr_friend", when = { reputation = { faction = "Timbermaw Hold", min = "friendly" } }, text = "You have already begun, and the hold has noticed. Keep on, and in time the shamans will know your name without asking Gorn." },
+        { id = "tr_friend", when = { reputation = { faction = "Timbermaw Hold", min = "friendly" } }, text = "Already you have begun, and the hold has noticed. Keep on, and in time the shamans will know your name without asking Gorn." },
       },
       choices = {
         { text = "Do you need outsiders at all?", next = "trust_ask" },
@@ -242,7 +242,7 @@ P:NPC {
     },
     xshaman = {
       lines = {
-        { id = "xs_default", text = "That the mountain is still clean under our feet, shaman, and that the rot stops at our door. The spirits of the hold are old and stubborn, like Gorn, and they do not like strangers either, so be polite to them." },
+        { id = "xs_default", text = "They tell us the mountain is still clean under our feet, shaman, and that the rot stops at our door. The spirits of the hold are old and stubborn, like Gorn, and they do not like strangers either, so be polite to them." },
       },
       choices = {
         { text = "I'll greet them with respect.", next = "BACK", fx = { affinity = 1 } },

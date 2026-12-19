@@ -177,7 +177,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, dear! Come in, come in; the bombay's been at the window all morning waiting for you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. Welcome, I suppose. Mind Mister Whiskers, and the kittens cost what they cost, dear." },
     { id = "g_default", text = "Oh, hello, dear! Mind where you step, that's Mister Whiskers, and he was there first. Have you come about a kitten?" },
-    { id = "g_2", when = { metBefore = true }, text = "You came back! The bombay's been asking after you. Well, she looked at the door twice, which is the same thing." },
+    { id = "g_2", when = { metBefore = true }, text = "Back again! The bombay's been asking after you. Well, she looked at the door twice, which is the same thing." },
     { id = "g_3", when = { class = "HUNTER" }, text = "Now you keep that beast of yours on its manners, dear. My babies were here first, and the tabby has never lost a fight." },
   },
   notice = {
@@ -477,7 +477,7 @@ P:NPC {
     waste = {
       big = true,
       lines = {
-        { id = "waste_1", text = "I hear that weekly, usually from someone whose trousers are tied on with twine. Clothes are the first thing anyone knows of you. A woodsman who keeps his collar mended is telling the world he hasn't given up, and the world answers accordingly." },
+        { id = "waste_1", text = "Somebody says that every week, usually someone whose trousers are tied on with twine. Clothes are the first thing anyone knows of you. A woodsman who keeps his collar mended is telling the world he hasn't given up, and the world answers accordingly." },
       },
       choices = {
         { text = "Care in small things shows care in all things.", next = "BACK", reply = "Precisely! I shall embroider that on something.", fx = { align = { order = 1 }, affinity = 1 } },

@@ -903,7 +903,7 @@ P:NPC {
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     b2_1 = {
-      lines = { { id = "b2_1_l", text = "Of course! Selling cloth without knowing how to sew is like selling water without knowing how to drink, dearie, and nobody'd pay for that." } },
+      lines = { { id = "b2_1_l", text = "You bet! Selling cloth without knowing how to sew is like selling water without knowing how to drink, dearie, and nobody'd pay for that." } },
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     s_1 = {

@@ -21,7 +21,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for steel, are you? I'll sell you a sword, but I'll not pretend I'm sorry to see you go." },
     { id = "g_1", text = "Good day to you. Have a look, by all means, and I'll tell you the truth about anything you pick up." },
     { id = "g_2", when = { class = { "WARRIOR", "ROGUE" } }, text = "You've the walk of someone who uses these for a living. Then I'll not waste your time with the handsome ones." },
-    { id = "g_3", when = { metBefore = true }, text = "You came back. I'm always glad of that, since a good many don't." },
+    { id = "g_3", when = { metBefore = true }, text = "Back again, then. I'm always glad of that, since a good many never are." },
   },
 
   notice = {
@@ -348,7 +348,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Tell me about your last fight; did the plate hold? I've polished a new set for you." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Home from the field! Tell me about your last fight; did the plate hold? I've polished a new set for you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back to gawk at my plate? Look if you must, but don't touch the shine." },
     { id = "g_1", text = "Welcome! Everything's been polished this morning, so please do try it on, and I'll buff the fingerprints off after." },
     { id = "g_2", when = { class = { "WARRIOR", "PALADIN" } }, text = "You've worn plate in a real fight, haven't you? I can tell by the dents. Would you tell me about one of them, when you've a moment?" },
@@ -877,7 +877,7 @@ P:NPC {
         { id = "d2_demand2_1", text = "Every morning, and I've learned that wondering is free and asking is not. I note what he takes in my own book, though, because a list like that tells you more about this city than anything the heralds cry in the Royal Quarter." },
       },
       choices = {
-        { text = "What does it tell you?", next = "BACK", reply = "That the Society is very busy, and very thirsty for glass. I'll leave the rest to you." },
+        { text = "What does it tell you?", next = "BACK", reply = "It tells me the Society is very busy, and very thirsty for glass. I'll leave the rest to you." },
         { text = "Let me ask you something else, Felicia.", next = "BACK" },
       },
     },
@@ -1858,7 +1858,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Good day once more. I shall serve you, as is proper, though I shan't pretend to pleasure." },
     { id = "g_1", text = "Good day. Do wipe your hands before you touch the hilts, if you'd be so kind, since the wire is silver." },
     { id = "g_2", when = { money = { min = 1000000 } }, text = "Ah. Now here is a customer who understands that a weapon is also an introduction. Allow me to show you the case, and not the rack." },
-    { id = "g_3", when = { metBefore = true }, text = "You return. I had thought you might, since quality has a way of bringing people back." },
+    { id = "g_3", when = { metBefore = true }, text = "Back so soon. I had thought you might, since quality has a way of bringing people back." },
   },
 
   notice = {
@@ -2018,7 +2018,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I've a troll glaive in, from Stranglethorn, and you'll want to hear all about it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Just in time! I've a troll glaive in, from Stranglethorn, and you'll want to hear all about it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back among my swords? Look at the ordinary ones, if you must, and leave the foreign ones alone." },
     { id = "g_1", text = "Oh, good, a customer! Come and look at this, I've only just unpacked it and nobody here will let me explain it." },
     { id = "g_2", when = { race = { "Orc", "Troll", "Tauren" } }, text = "Wait, don't move. Is that made by your own people? May I see how the haft is bound? I've only ever had drawings." },
@@ -2247,7 +2247,7 @@ P:NPC {
     },
     d2_dwarfish = {
       lines = {
-        { id = "d2_dwarfish_1", text = "You have, and I'm glad of it, since the goblins sell to you and you put their work to good use. An orc with a blunderbuss is a sight to see, and a troll with a long rifle is a better one." },
+        { id = "d2_dwarfish_1", text = "Indeed you have, and I'm glad of it, since the goblins sell to you and you put their work to good use. An orc with a blunderbuss is a sight to see, and a troll with a long rifle is a better one." },
       },
       choices = {
         { text = "Show me your long rifle.", next = "BUSINESS" },
@@ -3183,7 +3183,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a client whose paperwork I trust. Sign here, and here, and we're finished in record time." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Sign every line, initial every page, and expect me to check each one twice." },
     { id = "g_1", text = "State your business plainly, and have your deposit in your hand when you do." },
-    { id = "g_2", when = { metBefore = true }, text = "You have dealt here before. Your account is in order. See that it remains so." },
+    { id = "g_2", when = { metBefore = true }, text = "Your name is in the ledger from before. Your account is in order. See that it remains so." },
     { id = "g_3", when = { money = { max = 3000 } }, text = "You have barely the price of a deposit. I advise you to be very sure of what you list." },
   },
 
@@ -3534,7 +3534,7 @@ P:NPC {
     },
     d2_hope2 = {
       lines = {
-        { id = "d2_hope2_1", text = "Of course I will, and I'll lose, because Bethor Iceshard's people will want it for the magic in it. But I'll have held it first, and turned it in the light, and that's the part I'm really after." },
+        { id = "d2_hope2_1", text = "I will, and I'll lose, because Bethor Iceshard's people will want it for the magic in it. But I'll have held it first, and turned it in the light, and that's the part I'm really after." },
       },
       choices = {
         { text = "A magpie's honest wish.", next = "BACK", reply = "I've been called worse, and usually by Leeka." },
@@ -3547,7 +3547,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the best thing in there?", next = "d2_hoard2" },
-        { text = "Your secret's safe.", next = "BACK", reply = "I know it is, or I'd never have let it slip. Mostly I know it." },
+        { text = "Your secret's safe.", next = "BACK", reply = "Of course it is, or I'd never have let it slip. Mostly I know it." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

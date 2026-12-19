@@ -31,7 +31,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "You have been gone {away}, which to one of my years is scarcely the turning of a page, and yet I find I noticed your absence. Come, the overlook has kept your place." },
     { id = "g_away_long", when = { away = 60 }, text = "Away {away}, and now you climb back to the overlook as though the world had been kind to you in the meantime. I hope it was, for it rarely troubles to be kind to those who visit ruins." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You have grown since we last spoke, and I can feel the change in you as my people once felt the tides of the Well. Power suits some and ruins others, and I am curious which you will be." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I am told you talked someone of this valley round to your view, which is a rarer art here than sorcery, and my people valued it once, before we came to value power more." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone of this valley round to your view, which is a rarer art here than sorcery, and my people valued it once, before we came to value power more." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word reaches even this overlook that you were caught in a falsehood, and I confess I am sorry to hear it, for my people told many lies to themselves, and you can see from here where they led." },
   },
 
@@ -816,7 +816,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Do not go into Eldre'Thalas looking for treasure; go looking for understanding, or do not go at all. The city punishes greed, and it has had a long time to practice." } },
     dire_maul = { { id = "tp_dire_maul", text = "Eldre'Thalas survived the Sundering, and then it survived ten thousand years of our own Prince, and now it has ogres in the courtyards and a name that sounds like a tavern brawl. I find \"Dire Maul\" more insulting than the ogres." } },
     elune = { { id = "tp_elune", text = "There is a temple of Elune in these ruins, and I come out at night to watch the moonlight lie on it. I was never devout, but I find I cannot stay away." } },
-    tyrande = { { id = "tp_tyrande", text = "I am told a priestess named Tyrande Whisperwind leads our cousins now, from a great tree in the north. I remember a young novice of that name, though I may be flattering my memory." } },
+    tyrande = { { id = "tp_tyrande", text = "Word reaches me that a priestess named Tyrande Whisperwind leads our cousins now, from a great tree in the north. I remember a young novice of that name, though I may be flattering my memory." } },
     satyrs = { { id = "tp_satyrs", text = "Some of my peers went to the Legion willingly and came back with hooves and horns, and I knew a few of them by name. I do not pray for them, but I remember them." } },
     centaur = { { id = "tp_centaur", text = "The Magram dig among the bones of my city's dead and raise them for their wars, and the bones were never asked. I watch from my overlook and do nothing, which is a habit I learned in the library." } },
     quilboar = { { id = "tp_quilboar", text = "The Bristleback squabble over the ground at the valley's edge, and I watch them as one watches ants. I mean no cruelty by it, only that I have watched too many larger things squabble over the same ground." } },
@@ -856,7 +856,7 @@ P:NPC {
     },
     friendship = {
       { id = "fr_1", text = "I believe I do, though I am sadly out of practice; my last friend was a scholar who died before your kingdoms had names. You remind me of her a little, in your patience." },
-      { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "You have helped my people when I could not, and listened to me when I could not stop talking. That is friendship by any reckoning I know." },
+      { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "When I could not help my people, you did, and you listened to me when I could not stop talking. That is friendship by any reckoning I know." },
     },
     never_told = {
       { id = "nt_1", text = "On the night of the purge, I hid in the deepest stacks of the library with my hands over my ears. I tell the spirits I was reading, and they are too kind to correct me." },

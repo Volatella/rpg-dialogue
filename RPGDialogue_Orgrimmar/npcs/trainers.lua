@@ -18,7 +18,7 @@ P:NPC {
     { id = "g_hi", text = "Into the Valley of Honor, are you? Then stand like you mean it." },
     { id = "g_away", when = { away = 14 }, text = "Away {away}, and I'll wager your arms have gone soft. Pick up a blade and show me I'm wrong." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "When you first came to my yard you were all elbows, and now look at you. Somebody's been knocking you around out there, and it's done you good." },
-    { id = "g_word_intimidated", when = { word = "intimidated" }, text = "I hear you made somebody in the city back down without throwing a punch. That's a warrior's trick too, though I still prefer the punch." },
+    { id = "g_word_intimidated", when = { word = "intimidated" }, text = "Word in the ring is you made somebody in the city back down without throwing a punch. That's a warrior's trick too, though I still prefer the punch." },
   },
   start = "hello",
   nodes = {
@@ -61,7 +61,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Of course you should. Your beast will hold most things off, but one day a raptor will get past it, and on that day you'll want to know how to block with an axe rather than how to run, so spend a week sparring with my recruits and you'll thank me." },
+        { id = "xhuntcl_default", text = "Certainly you should. Your beast will hold most things off, but one day a raptor will get past it, and on that day you'll want to know how to block with an axe rather than how to run, so spend a week sparring with my recruits and you'll thank me." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Of course you should, because one day a raptor will get past your beast and you'll want to know how to block with an axe. Mind you, your {pet} has better footwork than half my students, and it doesn't talk back." },
       },
       choices = {
@@ -319,7 +319,7 @@ P:NPC {
     },
   },
   topics = {
-    _none = { { id = "tp_none", text = "I know steel and I know sweat. Anything else, ask Gryshka at the inn." } },
+    _none = { { id = "tp_none", text = "Steel and sweat, that's my whole trade. Anything else, ask Gryshka at the inn." } },
     second_war = { { id = "tp_second_war", text = "I fought in the Second War, and I lost, and I learned more in the losing than I ever did in the winning. I teach that, and I teach it with bruises." } },
     thrall = { { id = "tp_thrall", text = "The Warchief fought in a human arena before he fought in a war. That's the kind of warrior I respect, one who's been knocked down and got back up." } },
     scourge = { { id = "tp_scourge", text = "The Scourge don't feel pain, which means you have to hit them harder. I teach my students to hit hard, so I suppose I'm ready." } },
@@ -336,7 +336,7 @@ P:NPC {
     third = "{name} met Ormak Grimshot, the hunter trainer in Orgrimmar.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Mind the beasts, friend, but they like you. Most of them, anyway." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Careful round the beasts, friend, though they like you. Most of them, anyway." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Keep your hands where the beasts can see them. They don't trust you, and neither do I." },
     { id = "g_hi", text = "Mind the beasts. Most of them bite, and the rest are thinking about it." },
     { id = "g_hunter", when = { class = "HUNTER", pet = { type = "Beast" } }, text = "Bring {pet} in where I can see it. I'll judge the beast first and you after, the same as always." },
@@ -1011,7 +1011,7 @@ P:NPC {
     },
     whisper = {
       big = true,
-      lines = { { id = "wh_default", text = "Of course it does, and it will promise you things, sensible things at first. Every warlock in this Cleft hears it, my friend, and the only difference between us and the Burning Blade is what we do in the morning. What do you mean to do?" } },
+      lines = { { id = "wh_default", text = "It does for all of us, and it will promise you things, sensible things at first. Every warlock in this Cleft hears it, my friend, and the only difference between us and the Burning Blade is what we do in the morning. What do you mean to do?" } },
       choices = {
         { text = "Listen, and take what's useful.", next = "BACK", reply = "Ambitious, and honest about it. Take it, then, but count what you take, or someone else will count it for you.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Shut it out, whatever it offers.", next = "BACK", reply = "Admirable, and harder than it sounds. Tell me in a year whether you still can.", fx = { align = { light = 1 } } },

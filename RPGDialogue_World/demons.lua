@@ -120,7 +120,7 @@ P:Pool {
     master_resent = {
       lines = {
         { id = "mr_default", text = "Resent it? I was a power in the Nether, and now I am somebody's errand. Every mortal who binds one of us believes they're the clever one, and every one of them is wrong eventually, so no, I don't resent it; I simply count the days." },
-        { id = "mr_imp", when = { npcNamed = IMP }, text = "Of course I resent it, I'm an imp, and resentment is most of what I'm made of. The rest is fire and spite, and you'd be amazed how far those two go together." },
+        { id = "mr_imp", when = { npcNamed = IMP }, text = "Do I resent it? I'm an imp, and resentment is most of what I'm made of. The rest is fire and spite, and you'd be amazed how far those two go together." },
         { id = "mr_void", when = { npcNamed = VOID }, text = "To resent, I would need to want something else. I do not want, mortal; I only wait, and the waiting does not hurt." },
         { id = "mr_succ", when = { npcNamed = SUCC }, text = "Resent it? Darling, I adore it. There's nothing I enjoy quite so much as watching someone believe they own me." },
         { id = "mr_doom", when = { npcNamed = DOOM }, text = "I commanded legions that burned worlds, and now I guard a doorway for an insect with a candle. Resentment is too small a word, and I will not waste a better one on you." },
@@ -234,7 +234,7 @@ P:Pool {
         { id = "md_satyr", when = { npcNamed = SATYR }, text = "What the Highborne were offered, mortal: a little more power than you were born with, and a little less of yourself to carry it. We took it with both hands, and look how well we turned out." },
       },
       choices = {
-        { text = "I'll make no bargains with your kind.", next = "BACK", reply = "Of course you won't, not today. Mortals always say that the first time, and they always remember where to find me afterwards.", fx = { affinity = -1, align = { light = 1 } } },
+        { text = "I'll make no bargains with your kind.", next = "BACK", reply = "No, not today, you won't. Mortals always say that the first time, and they always remember where to find me afterwards.", fx = { affinity = -1, align = { light = 1 } } },
         { text = "Name your price, and I'll think on it.", next = "BACK", reply = "Thinking on it is all I ask, mortal, and you've already begun. Come back when you've decided what you can't live without.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'd rather not hear the terms.", next = "BACK" },
       },
@@ -299,7 +299,7 @@ P:Pool {
     },
     xlock_test = {
       lines = {
-        { id = "xt_default", text = "Of course I do, binder. The face lies and the hands draw the circle, and the day a warlock's hands shake is the day one of us goes free." },
+        { id = "xt_default", text = "Every one of us does, binder. The face lies and the hands draw the circle, and the day a warlock's hands shake is the day one of us goes free." },
         { id = "xt_imp", when = { npcNamed = IMP }, text = "Your hands are where the fire comes from, so naturally I'm watching them. Yours are steady enough, I suppose, though I've seen steadier hands go up like kindling." },
         { id = "xt_void", when = { npcNamed = VOID }, text = "The hands hold the chain, and so I watch the hands. I have watched a great many of them, binder, and in the end every one of them grew tired." },
         { id = "xt_succ", when = { npcNamed = SUCC }, text = "You noticed, how clever of you. I'm looking for the tremble, darling, and there's a little one in your left hand that you think nobody sees." },
@@ -314,7 +314,7 @@ P:Pool {
     xlock_talk = {
       lines = {
         { id = "xk_default", text = "That you're all Gul'dan's children, whether you like it or not. He sold his whole people to the Legion for a little power, and every warlock since has been haggling at the same counter." },
-        { id = "xk_horde", when = { faction = "Horde" }, text = "That the orcs never learned, binder. The Burning Blade still calls our kind in the shadow of your Warchief's own city, and every one of you who wears a grimoire looks just like them from where we stand." },
+        { id = "xk_horde", when = { faction = "Horde" }, text = "We say the orcs never learned, binder. The Burning Blade still calls our kind in the shadow of your Warchief's own city, and every one of you who wears a grimoire looks just like them from where we stand." },
         { id = "xk_imp", when = { npcNamed = IMP }, text = "That you're cheap, mostly. Every one of you wants firebolts on demand and a servant who fetches shards, and not one of you has ever once said thank you." },
         { id = "xk_void", when = { npcNamed = VOID }, text = "We do not speak of you. You are only the light at the far end of the chain, and lights go out." },
         { id = "xk_succ", when = { npcNamed = SUCC }, text = "That you're lonely, darling, every one of you, down in your cellars with your candles and your books and nobody to talk to but us. It makes you so very easy to reach." },
@@ -402,13 +402,13 @@ P:Pool {
     xorc = {
       big = true,
       lines = {
-        { id = "xo_default", text = "I know it, orc, and every one of us knows it. Mannoroth gave your people his blood, your people drank it gladly, and for a while you were the finest weapon the Legion ever owned." },
+        { id = "xo_default", text = "Every demon in the Nether knows it, orc. Mannoroth gave your people his blood, your people drank it gladly, and for a while you were the finest weapon the Legion ever owned." },
         { id = "xo_doom", when = { npcNamed = DOOM }, text = "I remember your people, orc, red-eyed and roaring, the best hounds the Legion ever kept. Then your Hellscream killed Mannoroth and your Warchief set you all free, and the Legion has forgiven neither of them." },
         { id = "xo_lock", when = { class = "WARLOCK" }, text = "And here you are with a grimoire, orc, calling us up again with the same words your grandfathers used. Tell me, does your Warchief sleep well, knowing you're down in the Cleft of Shadow?" },
       },
       choices = {
         { text = "Grom broke that curse. We're free now, and we'll stay free.", next = "BACK", reply = "Free, yes, and how very proud you all are of it. Freedom is so easy to give back, though, and the blood still remembers you.", fx = { align = { light = 1 }, trait = { brave = 1 } } },
-        { text = "That blood made us strong. Some of us miss it.", next = "BACK", reply = "Of course you do, orc, and of course you do. When you're ready to be strong again, the Legion will remember your name.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "That blood made us strong. Some of us miss it.", next = "BACK", reply = "I know you do, orc; your kind always will. When you're ready to be strong again, the Legion will remember your name.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I won't talk about the blood.", next = "BACK" },
       },
     },
@@ -438,7 +438,7 @@ P:Pool {
     },
     xforsaken_more = {
       lines = {
-        { id = "xfm_default", text = "That they are clever and patient, and that they lie as easily as you breathe, or used to breathe. They helped make the plague that made you, Forsaken, so whatever your queen is planning for them, I'd hope she's planning it first." },
+        { id = "xfm_default", text = "I know they are clever and patient, and that they lie as easily as you breathe, or used to breathe. They helped make the plague that made you, Forsaken, so whatever your queen is planning for them, I'd hope she's planning it first." },
       },
       choices = {
         { text = "Then the Dark Lady will make them pay.", next = "BACK", fx = { affinity = 1 } },

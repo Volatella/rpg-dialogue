@@ -157,7 +157,7 @@ P:NPC {
     },
     ne_pray2 = {
       lines = {
-        { id = "npr2_default", text = "That the arrow goes where it should, and nowhere else. A Sentinel who hits what she did not mean to hit has failed twice over, and I have seen it break better archers than me." },
+        { id = "npr2_default", text = "I pray the arrow goes where it should, and nowhere else. A Sentinel who hits what she did not mean to hit has failed twice over, and I have seen it break better archers than me." },
       },
       choices = { { text = "Let's speak of something else, Sentinel.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -601,7 +601,7 @@ P:NPC {
       },
     },
     sick2 = {
-      lines = { { id = "sk2_default", text = "That the tree is young and that young things take ill easily, which is what they say of everything this season. Denalan at Lake Al'Ameth is franker than most, and he tells me the plants have changed too. I trust the beasts' judgment above anyone's, and the beasts are uneasy." } },
+      lines = { { id = "sk2_default", text = "The druids tell me the tree is young and that young things take ill easily, which is what they say of everything this season. Denalan at Lake Al'Ameth is franker than most, and he tells me the plants have changed too. I trust the beasts' judgment above anyone's, and the beasts are uneasy." } },
       choices = { { text = "Then I'll watch them as I travel. Something else.", next = "BACK", fx = { learn = { "teldrassil" } } } },
     },
     xdruid = {
@@ -775,7 +775,7 @@ P:NPC {
       },
     },
     young2 = {
-      lines = { { id = "yo2_default", text = "That the furbolgs are hitting harder than they used to. I've a shield on the back wall with the boss stove right in, and the girl who carried it swears a single Gnarlpine did it with a club. Ten years ago they'd have run from a raised voice." } },
+      lines = { { id = "yo2_default", text = "They tell me the furbolgs are hitting harder than they used to. I've a shield on the back wall with the boss stove right in, and the girl who carried it swears a single Gnarlpine did it with a club. Ten years ago they'd have run from a raised voice." } },
       choices = {
         { text = "Then the young ones shouldn't be sent at all.", next = "BACK", reply = "I've thought it, some nights. But they will go regardless, and I'd rather they went carrying my work.", fx = { align = { light = 1 } } },
         { text = "Hard knocks make hard fighters. Send them.", next = "BACK", reply = "When the fighter lives through them. That's my half of the bargain.", fx = { align = { light = -1 } } },
@@ -951,7 +951,7 @@ P:NPC {
       },
     },
     fire2 = {
-      lines = { { id = "fi2_default", text = "I know it, and I am sorry to be a cause of worry. She believes a shield is a kindness and a blade is a grief, and she is not wrong. But the blades will be sold whatever she believes, and better by one who takes no pleasure in it." } },
+      lines = { { id = "fi2_default", text = "So I gather, and I am sorry to be a cause of worry. She believes a shield is a kindness and a blade is a grief, and she is not wrong. But the blades will be sold whatever she believes, and better by one who takes no pleasure in it." } },
       choices = {
         { text = "That is exactly who should sell them.", next = "BACK", reply = "So I tell myself each morning. It is good to hear it in another voice.", fx = { align = { honor = 1 } } },
         { text = "A trade you grieve over is the wrong trade.", next = "BACK", reply = "Perhaps. I have thought of bows, or of ploughs. But the Gnarlpine would not wait while I learned.", fx = { align = { honor = -1 } } },
@@ -1251,7 +1251,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The glade sighs gladly at your step, young one. Sit with me, and let the forest hear your voice again." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. The glade is listening, young one, and it does not care for what it hears in your walk today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, you return. The glade is listening, young one, and it does not care for what it hears in your walk today." },
     { id = "g_hello", text = "Softly, young one. The glade is listening, and I should like to know what it hears when you walk in it." },
     { id = "g_back", when = { metBefore = true }, text = "You have come back to me. The forest remembers your step, and so do I." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Woodland Protector") }, text = "Have you the fel moss? Handle it with a leaf, never with your bare fingers." },
@@ -1447,8 +1447,8 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You still walk loudly. Stand there, with the wind behind you, and tell me what you need before the beasts hear you." },
     { id = "g_hello", text = "You walk loudly. That can be mended. What brings you to me?" },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "Stand there, hunter, where the wind is behind you, and tell me what you smell." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Let me see how you carry your bow before you speak." },
-    { id = "g_done", when = { questDone = TODO_QUEST("Taming the Beast") }, text = "You have a companion at your side, and it chose to stay. Good. That is all the proof I ask." },
+    { id = "g_back", when = { metBefore = true }, text = "So, you are back. Let me see how you carry your bow before you speak." },
+    { id = "g_done", when = { questDone = TODO_QUEST("Taming the Beast") }, text = "A companion at your side, and it chose to stay. Good. That is all the proof I ask." },
     { id = "g_path", when = { any = { { questActive = TODO_QUEST("The Hunter's Path") }, { questActive = TODO_QUEST("Taming the Beast") } } }, text = "You come to be tested, and the beasts of Teldrassil will do the testing. I only hand you the rod and watch." },
     { id = "g_trained", when = { questDone = TODO_QUEST("Training the Beast") }, text = "The hunter who went to Darnassus with a beast at heel. It gladdens me to see you both again." },
   },
@@ -2336,7 +2336,7 @@ P:NPC {
     },
     pass2 = {
       lines = {
-        { id = "pass2_default", text = "That the island is gentler than it looks and less gentle than it was. That Keldamyr's beds are good, and Corithras Moonrage at the moonwell will answer a courteous question. And that the satyr by the lake is to be left alone, which they never do." },
+        { id = "pass2_default", text = "I tell them the island is gentler than it looks and less gentle than it was. I tell them Keldamyr's beds are good, and Corithras Moonrage at the moonwell will answer a courteous question. And I warn them that the satyr by the lake is to be left alone, which they never do." },
       },
       choices = {
         { text = "Nobody ever does. Something else.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -3224,7 +3224,7 @@ P:NPC {
     },
     x5_arynia2 = {
       lines = {
-        { id = "x5_arynia2_default", text = "I hear it in her voice, the way I hear it in a blade that has been used too often. She has seen a great deal, and the calm ones are the ones who have stopped expecting things to get better." },
+        { id = "x5_arynia2_default", text = "It is in her voice, the way I hear it in a blade that has been used too often. She has seen a great deal, and the calm ones are the ones who have stopped expecting things to get better." },
       },
       choices = {
         { text = "Then I'll help her drive the harpies back.", next = "BACK", reply = "She would be grateful, though she would never say it." },
@@ -3234,7 +3234,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Alanna Raveneye, and I teach the art of enchantment to those willing to walk this far for it. I keep to the Oracle Glade because the craft is half listening, and one cannot listen in a village." },
-        { id = "h_ench", when = { profession = "Enchanting" }, text = "You have begun the art already. There is more I can show you, when you have gathered the dusts and essences for it and are ready to give up something you made." },
+        { id = "h_ench", when = { profession = "Enchanting" }, text = "So, you've begun the art already. There is more I can show you, when you have gathered the dusts and essences for it and are ready to give up something you made." },
       },
       again = {
         { id = "h_again", text = "Yes? Ask. I am here, mostly." },
@@ -3626,7 +3626,7 @@ P:NPC {
     },
     pale = {
       lines = {
-        { id = "pale_default", text = "You have a good eye. I bleach mine in moonlight on the lake shore at Al'Ameth, as it was done before there was a Darnassus to buy from. It takes three nights longer, and it gives a grey that the city dyers cannot quite match." },
+        { id = "pale_default", text = "That's a good eye. I bleach mine in moonlight on the lake shore at Al'Ameth, as it was done before there was a Darnassus to buy from. It takes three nights longer, and it gives a grey that the city dyers cannot quite match." },
       },
       choices = {
         { text = "Is the lake still safe for that?", next = "pale2" },
@@ -3907,7 +3907,7 @@ P:NPC {
     sentinels = { { id = "tp_sentinels", text = "Half the Sentinels on this tree wore my mail before they wore the Temple's. I look for my rivets when they pass." } },
     teldrassil = { { id = "tp_teldrassil", text = "The grells grow bolder each season, and I sell more shields because of it. I take no pleasure in the trade." } },
     advice = { { id = "tp_advice", text = "Loosen your buckles when the fighting is done. Leather that is never rested tears when you need it most." } },
-    _none = { { id = "tp_none", text = "I know armor and little else. Tenaron Stormgrip, up in the tree, is the one to ask." } },
+    _none = { { id = "tp_none", text = "Armor I know, and little else. Tenaron Stormgrip, up in the tree, is the one to ask." } },
   },
 }
 
@@ -4020,7 +4020,7 @@ P:NPC {
     },
     stance = {
       lines = {
-        { id = "stance_default", text = "Of course I do. A bow is cut to a body, and a body that stands badly will blame the bow. So I watch the feet first, and if the feet are wrong I say so, and nobody thanks me until about a month later." },
+        { id = "stance_default", text = "Always. A bow is cut to a body, and a body that stands badly will blame the bow. So I watch the feet first, and if the feet are wrong I say so, and nobody thanks me until about a month later." },
       },
       choices = {
         { text = "Do you sell to the ones who won't listen?", next = "stance2" },
@@ -4642,7 +4642,7 @@ P:NPC {
     tyrande = { { id = "tp_tyrande", text = "I share the High Priestess's name and nothing else that I can prove. I have bowed to her once, at a distance." } },
     teldrassil = { { id = "tp_teldrassil", text = "I saw this tree when it was a seedling at my knee. I try to remember that when people speak ill of it." } },
     advice = { { id = "tp_advice", text = "Learn where the bread is and where the grells are. Everything else about Shadowglen can wait until tomorrow." } },
-    _none = { { id = "tp_none", text = "I am afraid I do not know. Tenaron Stormgrip will, if you do not mind the climb." } },
+    _none = { { id = "tp_none", text = "That I cannot tell you. Tenaron Stormgrip will, if you do not mind the climb." } },
   },
 }
 
@@ -4660,7 +4660,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Your light has returned to these roots. I am glad, walking one; the forest feels less lonely when you are near." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. Your light is unsettled today, walking one, and I would rather drift away than share it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Returned, walking one? Your light is unsettled today, and I would rather drift away than share it." },
     { id = "g_default", text = "You hear me, then. Few walking ones do, and fewer stop to listen." },
     { id = "yg_0", when = { race = "NightElf" }, text = "A kaldorei. Your light is familiar. Perhaps we walked these woods together, before I was what I am now." },
     { id = "yg_1", when = { class = "DRUID" }, text = "Little druid. The trees told me you would come. They are glad of it." },

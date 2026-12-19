@@ -60,7 +60,7 @@ P:NPC {
           text = "The halves join, and the pendant is whole. Go to Dendrite with it; he'll teach you the shape, and you'll never fear deep water again." },
       },
       again = {
-        { id = "h_again", text = "Keep your voice low, if there is more." },
+        { id = "h_again", text = "Quietly, then, if there is more." },
         { id = "h_again2", text = "The shrine can bear a few more questions." },
       },
       choices = {

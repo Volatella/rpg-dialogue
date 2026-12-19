@@ -98,7 +98,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Softly, for the Lady's business is not shouted in an orc fort." },
-        { id = "h_again2", text = "I am listening, {class}. The stones are, too." },
+        { id = "h_again2", text = "Speak, {class}. I am listening, and the stones are, too." },
       },
       choices = {
         { text = "Who is the Lady?", next = "lady" },
@@ -182,7 +182,7 @@ P:NPC {
       },
       choices = {
         { text = "Drum Fel should hear about this.", next = "BACK", reply = "Tell him, and he will laugh, because he does not believe in anything he cannot strike with an axe. Go, if you must.", fx = { align = { honor = 1 } } },
-        { text = "Your prayers are your own business, Zaruk.", next = "BACK", reply = "I am glad you see it. Drum Fel's war is his, and mine is older.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Your prayers are your own business, Zaruk.", next = "BACK", reply = "You understand, then. Drum Fel's war is his, and mine is older.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

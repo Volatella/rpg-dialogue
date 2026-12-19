@@ -178,7 +178,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the south road, the weight o' a barrel, an' that I'll never trust a smile again. Ask me anythin'." } },
+    knows = { { id = "tp_knows", text = "Here's my learnin': the south road, the weight o' a barrel, an' that I'll never trust a smile again. Ask me anythin'." } },
     background = { { id = "tp_bg", text = "Born in Kharanos, I haul for the League now, an' I'm a lot jumpier than I was a month ago.", next = "why" } },
     _none = { { id = "tp_none", text = "I couldnae tell ye, friend, I only know the road an' the barrels." } },
   },
@@ -247,7 +247,7 @@ P:NPC {
     },
     lt_tr_guard = {
       lines = {
-        { id = "lttg_default", text = "Aye, an' they do their best, the Mountaineers, I'll no' say otherwise. Cobbleflint sends a patrol along the dam road twice a week now, an' they've cleared more snares than I can count. If everyone ran about wi' sticks, they'd be cleanin' up after us an' the troggs both." },
+        { id = "lttg_default", text = "Oh, they do their best, the Mountaineers, I'll no' say otherwise. Cobbleflint sends a patrol along the dam road twice a week now, an' they've cleared more snares than I can count. If everyone ran about wi' sticks, they'd be cleanin' up after us an' the troggs both." },
       },
       choices = {
         { text = "Twice a week is a good start.", next = "BACK" },
@@ -390,7 +390,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know rams, ponies, hunters' beasts an' my family's business, which is everyone's business in Thelsamar." } },
+    knows = { { id = "tp_knows", text = "Ask me about rams, ponies, hunters' beasts an' my family's business, which is everyone's business in Thelsamar." } },
     _none = { { id = "tp_none", text = "Ask my brother, he's the one who listens tae gossip. I only listen tae the rams." } },
   },
 }

@@ -1,5 +1,8 @@
 # RPG Dialogue: Dungeons changelog
 
+## 1.20.0 (2026-12-19): Hearthside Manners
+- More stock openers speak in each NPC's own voice.
+
 ## 1.19.0 (2026-12-18): Who Goes There
 - NPC introductions and sizing-ups open in each speaker's own voice.
 

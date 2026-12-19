@@ -103,7 +103,7 @@ P:NPC {
     lr_gnome = {
       lines = { { id = "lrg_default", text = "Bought? They bought half my stock every season, an' paid on time, which is more than I can say for dwarves. Since the city fell, the ones in Tinker Town buy scrap an' fuses an' talk about goin' home, an' I sell it tae them cheap an' dinnae argue." } },
       choices = {
-        { text = "We'll take Gnomeregan back one day.", next = "BACK", reply = "Aye, an' when ye do, I'll be first in line tae sell ye the powder for it." },
+        { text = "We'll take Gnomeregan back one day.", next = "BACK", reply = "When ye do, I'll be first in line tae sell ye the powder for it." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1246,7 +1246,7 @@ P:NPC {
       },
     },
     fire = {
-      lines = { { id = "fi_default", text = "I know, I know, but Belm and I have an agreement: frost and arcane indoors, fire out on the snow, and the bucket for the students who forget which is which. We've had three small fires and one very fast evacuation." } },
+      lines = { { id = "fi_default", text = "Oh, believe me, I've heard it, but Belm and I have an agreement: frost and arcane indoors, fire out on the snow, and the bucket for the students who forget which is which. We've had three small fires and one very fast evacuation." } },
       choices = {
         { text = "Tell me about the evacuation.", next = "fire_evac" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -1441,7 +1441,7 @@ P:NPC {
     belm = { { id = "tp_belm", text = "Innkeeper Belm. He sees everythin' an' admits tae nothin'. He'd have made a fine rogue, an' I've told him so." } },
     solm = { { id = "tp_solm", text = "Solm Hargrin starts them at Anvilmar. He sends me the ones wi' quick hands an' slow tempers." } },
     background = { { id = "tp_bg", text = "I'm a kitchen hand, friend, an' ye can ask anybody in the place." } },
-    _none = { { id = "tp_none", text = "Never heard of it. An' if I had, I'd say the same." } },
+    _none = { { id = "tp_none", text = "Cannae say I know it. An' if I did, I'd say the same." } },
   },
 }
 
@@ -1491,7 +1491,7 @@ P:NPC {
         { id = "q4_news2_l", text = "The carters, always, for a carter's got nae reason tae lie an' every reason tae get home. Belm only disbelieves bad news because it's bad for trade, an' I tell him the troggs won't stop at Thelsamar just because he's got rooms tae let." },
       },
       choices = {
-        { text = "Belm has a business to protect.", next = "BACK", reply = "Aye, an' I've a stool tae protect, an' mine's the better cause." },
+        { text = "Belm has a business to protect.", next = "BACK", reply = "So he has, an' I've a stool tae protect, an' mine's the better cause." },
         { text = "You're right to listen to the road.", next = "BACK", reply = "Course I am. I'm always right. Ask anyone but Belm." },
       },
     },
@@ -1706,7 +1706,7 @@ P:NPC {
       choices = { { text = "The trainers send their students to you.", next = "customers_send" }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     customers_send = {
-      lines = { { id = "customers_send_default", text = "Aye, an' I send mine tae them. A lad comes in for a needle an' cannae thread it, I point him tae Ironforge an' Jormund Stonebrow. It costs me nothin', an' he comes back in a year buyin' silk thread instead o' coarse." } },
+      lines = { { id = "customers_send_default", text = "I send mine tae them, as it happens. A lad comes in for a needle an' cannae thread it, I point him tae Ironforge an' Jormund Stonebrow. It costs me nothin', an' he comes back in a year buyin' silk thread instead o' coarse." } },
       choices = { { text = "That's a long way to look ahead.", next = "BACK", reply = "A dwarf in trade has nothin' but time an' stock.", fx = { trait = { practical = 1 } } }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     thrift = {
@@ -1922,7 +1922,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you tried hiding the hammers?", next = "w2_wrong_hide" },
-        { text = "Order is the backbone of good work.", next = "BACK", reply = "Aye, an' a smith who cannae find his hammer is only half a smith.", fx = { align = { order = 1 } } },
+        { text = "Order is the backbone of good work.", next = "BACK", reply = "Just so, an' a smith who cannae find his hammer is only half a smith.", fx = { align = { order = 1 } } },
         { text = "A little disorder never hurt a forge.", next = "BACK", reply = "Tell that tae the lad who grabbed the hot tongs instead o' the cold ones last winter.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -2249,7 +2249,7 @@ P:NPC {
       choices = { { text = "He heals them, all the same.", next = "BACK", reply = "He does, and I've noted it, so I don't pretend the man is a hypocrite.", fx = { trait = { kind = 1 } } }, { text = "Back to the craft, then.", next = "BACK" } },
     },
     rule = {
-      lines = { { id = "rule_default", text = "That the demon is never on your side. An imp will flatter you and a voidwalker will obey you, and both are measuring the binding the whole time for the place it is weakest, so a student who tells me \"my imp likes me\" is sent home that day." } },
+      lines = { { id = "rule_default", text = "The first rule is that the demon is never on your side. An imp will flatter you and a voidwalker will obey you, and both are measuring the binding the whole time for the place it is weakest, so a student who tells me \"my imp likes me\" is sent home that day." } },
       choices = { { text = "That seems severe.", next = "rule_severe" }, { text = "I'll keep my opinions of my imp to myself.", next = "BACK" } },
     },
     rule_severe = {
@@ -2434,7 +2434,7 @@ P:NPC {
       choices = {
         { text = "Gimrizz is right. Listen long enough and it will own you.", next = "BACK", reply = "He says it word for word, so I keep a clock running and stop when it rings.", fx = { align = { order = 1 } } },
         { text = "Keep talking. Knowledge is worth the risk.", next = "BACK", reply = "Yes! I go carefully, though, since I'm cheerful, not stupid.", fx = { align = { order = -1 } } },
-        { text = "What has the imp told you?", next = "BACK", reply = "That the Legion is very large and very old and doesn't think about us at all, which I found oddly comforting." },
+        { text = "What has the imp told you?", next = "BACK", reply = "It tells me the Legion is very large and very old and doesn't think about us at all, which I found oddly comforting." },
       },
     },
     notes = {
@@ -2477,7 +2477,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "I've found the ball-peen hammer at last! I was hopin' ye'd come so I could show ye, for ye helped me look." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the tongs on the floor, for I'll no' be warnin' ye twice today." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Watch the tongs on the floor, for I'll no' be warnin' ye twice today." },
     { id = "g_hi", text = "Welcome tae the forge! Mind yer feet, there's a pair o' tongs on the floor somewhere, an' they may still be hot." },
     { id = "g_back", when = { metBefore = true }, text = "Ye havenae seen a wee ball-peen hammer on yer travels, have ye? I had it a minute ago." },
     { id = "g_smith", when = { profession = "Blacksmithing" }, text = "A smith, grand! Grab that bar an' hold it steady, I've three jobs on an' two hands." },
@@ -2516,7 +2516,7 @@ P:NPC {
         { id = "h_again2", text = "Aye, ask! An' if ye see my ball-peen hammer while ye're at it, shout." },
       },
       choices = {
-        { text = "A smith should own up to mistakes in the forge.", next = "BACK", reply = "Aye, an' I own up tae a great many, for I lose a hammer every hour an' I tell everyone.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A smith should own up to mistakes in the forge.", next = "BACK", reply = "I own up tae a great many, for I lose a hammer every hour an' I tell everyone.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Blame the apprentice. Masters don't make mistakes.", next = "BACK", reply = "That's how ye end up wi' nae apprentice at all, an' I need someone tae help me find my tongs.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me in blacksmithing.", next = "BUSINESS" },
         { text = "You seem to have lost something.", next = "lost" },
@@ -2728,7 +2728,7 @@ P:NPC {
       choices = { { text = "What did the priest say?", next = "wounded_priest" }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     wounded_priest = {
-      lines = { { id = "wounded_priest_default", text = "That the Light sustains. I said the Light could carry the tray up the stair, then, an' save my knees. He carried it himself after that, every evenin', an' he's never mentioned it since." } },
+      lines = { { id = "wounded_priest_default", text = "He said the Light sustains. I said the Light could carry the tray up the stair, then, an' save my knees. He carried it himself after that, every evenin', an' he's never mentioned it since." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     regulars = {
@@ -2863,7 +2863,7 @@ P:NPC {
       choices = { { text = "Spirit for the wound. I'll remember.", next = "BACK", fx = { affinity = 1 } }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     boil = {
-      lines = { { id = "boil_default", text = "Aye, an' I'm laughed at for it. I noticed, years back, that the wounds I'd bound wi' fresh-washed linen healed, an' the ones I'd bound in a hurry wi' whatever was tae hand went black. I dinnae ken why. I only ken it's so." } },
+      lines = { { id = "boil_default", text = "I'm laughed at for it, too. I noticed, years back, that the wounds I'd bound wi' fresh-washed linen healed, an' the ones I'd bound in a hurry wi' whatever was tae hand went black. I dinnae ken why. I only ken it's so." } },
       choices = { { text = "Has anyone else taken it up?", next = "boil_else" }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
     boil_else = {
@@ -3391,11 +3391,11 @@ P:NPC {
         { id = "h_default", text = "Cook Ghilm, they call me, an' I've stopped answerin' tae anythin' else. I cook for the Gol'Bolar crews, an' since they've nae stone tae cut, I've started teachin' them tae cook as well. It keeps their hands busy an' their minds off troggs." },
       },
       again = {
-        { id = "h_again", text = "Mind the kettle, it spits. Now, what was it?" },
+        { id = "h_again", text = "Stand back from the kettle, it spits. Now, what was it?" },
         { id = "h_again2", text = "Aye, ask away! An' grab a bowl while ye're at it, there's always enough." },
       },
       choices = {
-        { text = "A cook should feed the whole crew the same, from boss to digger.", next = "BACK", reply = "Aye, an' I do, for the boss eats from the same pot as the diggers, whatever he might wish.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A cook should feed the whole crew the same, from boss to digger.", next = "BACK", reply = "I do, for the boss eats from the same pot as the diggers, whatever he might wish.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Give the boss the best cuts. That's how you keep your job.", next = "BACK", reply = "It'd keep my job, aye, but I'd lose the crew's respect, an' that's worth more than any boss.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me to cook.", next = "BUSINESS" },
         { text = "What do you cook from, up here?", next = "larder" },
@@ -3855,7 +3855,7 @@ P:NPC {
       lines = { { id = "d0kw_default", text = "Seven and a half! And I know because I watch them, which is what Rudra says you do with any animal. Rabbits thump their back feet when they're scared and stop eating when they're sad, and Fluffy only ever thumps at Uncle Veron." } },
       choices = {
         { text = "Does Fluffy always thump at Uncle Veron?", next = "d0_know_veron" },
-        { text = "Gnomes keep rabbits too, you know.", next = "BACK", when = { race = "Gnome" }, reply = "I know! That's why they buy them. A gnome lady said a rabbit is exactly the right size for a gnome to love, so I gave her the brown one." },
+        { text = "Gnomes keep rabbits too, you know.", next = "BACK", when = { race = "Gnome" }, reply = "That's why they buy them! A gnome lady said a rabbit is exactly the right size for a gnome to love, so I gave her the brown one." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a friendly face! Your table's free, and I've asked Joachim to keep a glass polished for you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Pay first, if you please. I've learned that much about you." },
     { id = "g_default", text = "Welcome to the Blue Recluse! Find a seat that's staying where it is, friend, and I'll see somebody brings you a drink." },
-    { id = "g_back", when = { metBefore = true }, text = "Good to see you again. Your usual table's free, and so far today nobody has enchanted it." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back, friend. Your usual table's free, and so far today nobody has enchanted it." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "A late one, is it? The apprentices are only now getting loud, so you've come at the lively hour." },
   },
   notice = {
@@ -352,7 +352,7 @@ P:NPC {
         { id = "h_default", text = "I am Master Wood. The warriors of this city train behind that door, and I stand before it, where I can see what sort of person each of them is before they have picked anything up." },
       },
       again = {
-        { id = "h_again", text = "You have another question. Ask it properly, and I will answer it." },
+        { id = "h_again", text = "Another question, then. Ask it properly, and I will answer it." },
         { id = "h_again2", text = "Yes? Stand up straight when you speak to me." },
       },
       choices = {
@@ -506,7 +506,7 @@ P:NPC {
     third = "{name} met Wilhelm Strang, the mail armour merchant at Limited Immunity in Old Town.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you back! I've a hauberk on the rack that'd sit on your shoulders like it was made for them." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a welcome face! I've a hauberk on the rack that'd sit on your shoulders like it was made for them." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Right. The mail's on the rack, and Osric's plate is across the way, if you'd rather bother him." },
     { id = "g_default", text = "Limited Immunity. The mail's with me and the plate's with Osric, and you're welcome to try the weight of either." },
     { id = "g_back", when = { metBefore = true }, text = "Good to see you back. Any broken links since last time, or have you been lucky?" },

@@ -449,7 +449,7 @@ P:NPC {
     thrall = { { id = "tp_thrall", text = "The Warchief built the wind rider routes, and I keep them running, rain or not. Mostly rain." } },
     dark_portal = { { id = "tp_dark_portal", text = "The wind riders won't fly near the Dark Portal, not for anything. They smell something there that I can't." } },
     gadgetzan = { { id = "tp_gadgetzan", text = "Gadgetzan's the driest place my beasts have ever landed, and they loved it. I'd give a lot to fly there again." } },
-    _none = { { id = "tp_none", text = "I know the sky and the riders, not much else. Try Karakul at the inn." } },
+    _none = { { id = "tp_none", text = "The sky and the riders I know, not much else. Try Karakul at the inn." } },
   },
 }
 

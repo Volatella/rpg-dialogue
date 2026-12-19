@@ -95,7 +95,7 @@ P:Pool {
     al_aketh = { { id = "yt_aketh", text = "They came in once, shaved heads and grey robes, and asked for water. I gave it. I'll not give them a room." } },
     gustberry = { { id = "yt_gust", text = "Gustberry pie, my mother's recipe. The berries only grow on the windward cliffs, so every pie's a small act of courage." } },
     windstones = { { id = "t_stones", text = "Windstones or coin, either will buy you a bed, though I'll admit I like the stones better." } },
-    _none = { { id = "t_none", text = "I hear a lot by this fire, but not that." } },
+    _none = { { id = "t_none", text = "Plenty is said by this fire, but not that." } },
   },
 }
 

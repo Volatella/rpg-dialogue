@@ -76,7 +76,7 @@ P:NPC {
     },
     xorig_aketh = {
       lines = {
-        { id = "xak_default", text = "I know what you wore, because your aura still carries a little of that chill, and I'll not pretend it doesn't trouble me. But the Windshapers took you in, and I'll honor that. Tell me truly, what made you turn from Lorthuna?" },
+        { id = "xak_default", text = "Your aura tells me what you wore, for it still carries a little of that chill, and I'll not pretend it doesn't trouble me. But the Windshapers took you in, and I'll honor that. Tell me truly, what made you turn from Lorthuna?" },
       },
       choices = {
         { text = "I saw what her beacon would cost us all.", next = "BACK", fx = { affinity = 1 } },
@@ -225,7 +225,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the Windshapers' mind, and the spirits' silence. Ask about either." } },
+    knows = { { id = "tp_knows", text = "The Windshapers' mind and the spirits' silence are what I know. Ask about either." } },
     advice = { { id = "tp_ad", text = "Exercise your gifts, and never trust anyone who says the spirits don't matter." } },
     two_orders = { { id = "tp_orders", text = "We would bring the spirits home. They would replace them. Only one of those is gratitude.", next = "highorder" } },
     al_aketh = { { id = "tp_aketh", text = "They looked across Skywall, saw Al'Akir's might, and knelt to it. That isn't faith; it's fear in grey robes." } },
@@ -355,7 +355,7 @@ P:NPC {
         { id = "ws_default", text = "That we're reckless and arrogant, which is rich, because they'll entertain no idea about this crisis but their own. Frankly, kneeling to uncaring spirits isn't so very different from what the Al'Aketh do, so tell me, which of us is the arrogant one?" },
       },
       choices = {
-        { text = "Fair point. Self-reliance beats waiting on spirits.", next = "BACK", reply = "Of course it does, and I'm glad you see it. The High Order will welcome you.", fx = { opinion = { zep_high_order = "trust", zep_windshapers = "foolish" }, affinity = 2, align = { order = 1 }, learn = { "two_orders" } } },
+        { text = "Fair point. Self-reliance beats waiting on spirits.", next = "BACK", reply = "It does, and I'm glad you see it. The High Order will welcome you.", fx = { opinion = { zep_high_order = "trust", zep_windshapers = "foolish" }, affinity = 2, align = { order = 1 }, learn = { "two_orders" } } },
         { text = "Comparing them to the Al'Aketh is beneath you.", next = "BACK", reply = "Beneath me, perhaps, but not beneath the truth. Think on it, youngster.", fx = { opinion = { zep_windshapers = "respect" }, affinity = -2, align = { order = -1 }, learn = { "two_orders" } } },
         { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "two_orders" } } },
       },
@@ -547,7 +547,7 @@ P:NPC {
     arts2 = {
       big = true,
       lines = {
-        { id = "ak_a2_default", text = "Of course it is, and that's what manners are for. So tell me, when you've a choice between a fair fight and a living one, which do you take?" },
+        { id = "ak_a2_default", text = "Naturally it is, and that's what manners are for. So tell me, when you've a choice between a fair fight and a living one, which do you take?" },
       },
       choices = {
         { text = "The fair one. A dishonest win isn't worth having.", next = "BACK", reply = "Ren's favourite pupil, I see. I'll remember you fondly at the funeral.", fx = { align = { honor = 1 }, trait = { brave = 1 } } },
@@ -625,7 +625,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "ak_tp_knows", text = "I know who walks the hill paths after dark, and who'd rather I didn't. Ask, and I'll decide how much to tell you." } },
+    knows = { { id = "ak_tp_knows", text = "I watch who walks the hill paths after dark, and who'd rather I didn't. Ask, and I'll decide how much to tell you." } },
     advice = { { id = "ak_tp_ad", text = "Never stand in a doorway, never sit with your back to one, and never tell anyone the third thing." } },
     al_aketh = { { id = "ak_tp_aketh", text = "Grey robes, shaved heads and a great deal of staring at the sky. They're watching Thendal, and I'm watching them, and so far I'm better at it.", next = "watch" } },
     two_orders = { { id = "ak_tp_orders", text = "Both orders would like you to believe the other is lying, and both are right more often than they'd care to hear." } },
@@ -819,7 +819,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've come back to me, friend. Sit among the roots and tell me what the forest said to you today." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Mind the roots as you come in, and mind your words while you're here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you come. Mind the roots as you come in, and mind your words while you're here." },
     { id = "g_default", text = "Well met, friend. Mind the roots as you come in; they were here long before the floor was." },
     { id = "g_druid", when = { class = "DRUID" }, text = "Ah, you've come back to me. Sit, and tell me what the forest said to you today." },
     { id = "g_outsider", when = { ["not"] = { race = "Skyborne" } }, text = "A guest from below the clouds, here among the roots. Be welcome, and be easy." },

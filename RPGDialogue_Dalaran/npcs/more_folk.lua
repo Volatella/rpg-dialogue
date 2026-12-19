@@ -405,11 +405,11 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the Frostwolves are glad of it! You have fought like one of our own, and I have work for you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. There is fighting enough, and I will give you some, but I will be watching how you do it." },
-    { id = "g_default", text = "You came to fight for the Frostwolves? Good. There is plenty of fighting." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for more? There is fighting enough, and I will give you some, but I will be watching how you do it." },
+    { id = "g_default", text = "Here to fight for the Frostwolves? Good. There is plenty of fighting." },
     { id = "g_back", when = { metBefore = true }, text = "You return. The Stormpike have not run out of towers, so neither have I run out of work." },
     { id = "g_mine", when = { questActive = TODO_QUEST("Capture a Mine") }, text = "You have not yet captured a mine! Find one we do not hold, and defeat its leader." },
-    { id = "g_towers", when = { questActive = TODO_QUEST("Towers and Bunkers") }, text = "You have not yet assaulted a tower or bunker. Are you waiting for others to claim your glory?" },
+    { id = "g_towers", when = { questActive = TODO_QUEST("Towers and Bunkers") }, text = "Not one tower or bunker has fallen to you yet. Are you waiting for others to claim your glory?" },
     { id = "g_graves", when = { questActive = TODO_QUEST("The Graveyards of Alterac") }, text = "Attack a graveyard held by the Alliance, and pull their banner from the ground." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "You are on the wrong side of the mountain, Alliance. Walk away while you can." },
   },
@@ -620,7 +620,7 @@ P:NPC {
       },
     },
     q7_ledger2 = {
-      lines = { { id = "q7_ledger2_l", text = "I keep two now, one in Common for the sergeant and one in Darnassian for myself. They agree in every figure, but only the second records which dwarf asked for ale and when, and I find that the more useful of the two." } },
+      lines = { { id = "q7_ledger2_l", text = "Two ledgers now, one in Common for the sergeant and one in Darnassian for myself. They agree in every figure, but only the second records which dwarf asked for ale and when, and I find that the more useful of the two." } },
       choices = {
         { text = "Keep that second ledger safe.", next = "BACK", reply = "Always. A secret kept in a language nobody reads is the safest kind." },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -792,7 +792,7 @@ P:NPC {
     { id = "g_default", text = "The Frostwolf stores are open to those the clan has reason to thank. State your business, and close the flap behind you." },
     { id = "g_back", when = { metBefore = true }, text = "Returned, I see, and still breathing, if you are the breathing kind. Let us see whether the clan thinks better of you than last time." },
     { id = "g_rep", when = { reputation = { faction = "Frostwolf Clan", min = "revered" } }, text = "The orcs say your name at their fires. I have checked the ledger, and for once the talk and the figures agree." },
-    { id = "g_alliance", when = { faction = "Alliance" }, text = "You have walked to the wrong side of the mountain. I issue nothing to the Alliance but directions, and those lead away." },
+    { id = "g_alliance", when = { faction = "Alliance" }, text = "You're on the wrong side of the mountain, friend. I issue nothing to the Alliance but directions, and those lead away." },
   },
 
   notice = {

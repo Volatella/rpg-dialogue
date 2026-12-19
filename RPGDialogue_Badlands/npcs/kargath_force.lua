@@ -102,7 +102,7 @@ P:NPC {
         { id = "sf_default", text = "Some, perhaps, if the bindings are broken. Others are too far gone, and the kindest thing is to return them to the fire they came from, though it grieves me to say it." },
       },
       choices = {
-        { text = "Mercy means freeing them, whatever the cost.", next = "BACK", reply = "You have a kind heart, and the spirits will feel it. It may cost you burns, my friend, so let me see to them after.", fx = { align = { light = 1 } } },
+        { text = "Mercy means freeing them, whatever the cost.", next = "BACK", reply = "A kind heart beats in you, and the spirits will feel it. It may cost you burns, my friend, so let me see to them after.", fx = { align = { light = 1 } } },
         { text = "A mad spirit must simply be destroyed.", next = "BACK", reply = "Destroyed, yes, when there is no other way, but never simply. Grieve for them as they go, as the Earth Mother grieves.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -407,7 +407,7 @@ P:NPC {
         { id = "xh_default", text = "Patience, and a good beast, and knowing when not to shoot. Too many young hunters think the kill is the hunt; the kill is only where it ends." },
       },
       choices = {
-        { text = "The hunt is the waiting. You're right.", next = "BACK", reply = "You have the patience of the plains, and it serves you well. May your aim stay true and your quarry be worthy.", fx = { align = { order = 1 }, trait = { patient = 1 } } },
+        { text = "The hunt is the waiting. You're right.", next = "BACK", reply = "The patience of the plains is in you, and it serves you well. May your aim stay true and your quarry be worthy.", fx = { align = { order = 1 }, trait = { patient = 1 } } },
         { text = "The kill is all that matters in the end.", next = "BACK", reply = "In the end, perhaps. But you'll go hungry a great many nights before then, young one, if you won't learn to wait.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -638,7 +638,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I be Darkspear from the islands, then Durotar, an' now here. Next stop, who knows, mon." } },
     advice = { { id = "tp_ad", text = "Don't walk the ridge in daylight, an' don't trust a quiet mountain." } },
-    _none = { { id = "tp_none", text = "Never heard of it, mon. Ask somebody who sleep better than me." } },
+    _none = { { id = "tp_none", text = "Don't know dat one, mon. Ask somebody who sleep better than me." } },
   },
 }
 

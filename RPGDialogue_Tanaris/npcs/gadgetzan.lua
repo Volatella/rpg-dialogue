@@ -26,7 +26,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and it's been hot every single day of it, you'll be shocked to hear! Come in, come in, because I've made improvements since you left, mostly to the side effects." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Look at you, you've grown into a proper adventurer since we last spoke, and that's exactly the sort of person who needs an elixir. Stronger customers make braver test subjects, I always say, and braver test subjects make better advertising." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Word around town is that you sold somebody a story they bought whole, and in Gadgetzan that's practically a trade license. Just remember my bruisers keep the peace, and the peace includes my customers." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone round in town, and that's a talent I respect, because half my business is persuasion and the other half is the elixir, and the elixir's the easy part." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Somebody tells me you talked someone round in town, and that's a talent I respect, because half my business is persuasion and the other half is the elixir, and the elixir's the easy part." },
   },
 
   notice = {
@@ -574,8 +574,8 @@ P:NPC {
       { id = "wo_2", text = "Watch the sand trolls from Zul'Farrak. They come out of the dunes when you least expect it, and they're not interested in buying anything." },
     },
     worries = {
-      { id = "wy_1", text = "That the water's running out, pal. Every month the wells give a little less and the Water Company charges a little more, and one day there won't be any left to sell." },
-      { id = "wy_2", text = "That the elixir will never be anything more than a funny story at the tavern. I've bet my whole fortune on it, sweetheart, and a goblin who loses his fortune doesn't get another one." },
+      { id = "wy_1", text = "I'm afraid the water's running out, pal. Every month the wells give a little less and the Water Company charges a little more, and one day there won't be any left to sell." },
+      { id = "wy_2", text = "My nightmare is that the elixir will never be anything more than a funny story at the tavern. I've bet my whole fortune on it, sweetheart, and a goblin who loses his fortune doesn't get another one." },
     },
     hopes = {
       { id = "hp_1", text = "To see the elixir on the shelf in every port from Everlook to Booty Bay, with my face on the label. That's the dream, pal, and I'm closer every day, even if it doesn't look like it." },
@@ -1685,7 +1685,7 @@ P:NPC {
     { id = "g_shifty", text = "What do I do? A bit of this and a bit of that, pal, all of it profitable, and you can't have any." },
     { id = "g_away", when = { away = 14 }, text = "Away {away} and back again, chum, and I'd bet you didn't bring me anything worth buying, so prove me wrong if you can." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Word is you pulled one over on somebody in town, and I'll admit I'm impressed, though I'm counting my coins while we talk, because professional courtesy only goes so far." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked some fool in town round to your way of thinking, and I'd like to know what you charge for that. I wouldn't pay it, mind, but I like to know the going rate." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Rumour has it you talked some fool in town round to your way of thinking, and I'd like to know what you charge for that. I wouldn't pay it, mind, but I like to know the going rate." },
   },
 
   notice = {
@@ -2055,7 +2055,7 @@ P:NPC {
     },
     xcl_zf = {
       big = true,
-      lines = { { id = "xcl_zf_default", text = "That the Sandfury are pulling back from the road, that the Bruisers are drinking on duty to celebrate, and that a dwarf at table three is selling a map to the chief's treasure. The map's a fake, because I watched him draw it, but he's sold two already and I've taken a cut of both." } },
+      lines = { { id = "xcl_zf_default", text = "Word at the bar is that the Sandfury are pulling back from the road, that the Bruisers are drinking on duty to celebrate, and that a dwarf at table three is selling a map to the chief's treasure. The map's a fake, because I watched him draw it, but he's sold two already and I've taken a cut of both." } },
       choices = {
         { text = "Tell the Bruisers. A cheat shouldn't drink in your inn.", next = "BACK", reply = "I might, friend, though the Bruisers are drinking on duty, so I'd have to find one sober enough to care first.", fx = { align = { order = 1 } } },
         { text = "Let him sell. Fools pay for their own lessons.", next = "BACK", reply = "Fools pay, and I pour, pal! I'll take my cut of the drinks he buys with the proceeds.", fx = { affinity = 1, align = { order = -1 } } },
@@ -2403,7 +2403,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "He's tried everything else! He's sent letters, he's sent sailors, and once a parrot that shouted my debts from the window. And now you've walked up with that thing breathing brimstone on me, which I hope is a coincidence, because I'd take the parrot back any day." },
       },
       choices = {
-        { text = "Pay what you owe, and you'll have nothing to fear.", next = "BACK", reply = "I know, friend, I know, and I mean to, I really do, as soon as the shipment comes in, which it won't.", fx = { align = { order = 1 } } },
+        { text = "Pay what you owe, and you'll have nothing to fear.", next = "BACK", reply = "Sure, friend, sure, and I mean to, I really do, as soon as the shipment comes in, which it won't.", fx = { align = { order = 1 } } },
         { text = "Nobody sent me. This time.", next = "BACK", reply = "Oh, thank goodness, pal, because I was ready to jump in the harbour, and I can't swim.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -2761,7 +2761,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "I know metal, pal, and I know who's buying it. Ask, but don't waste my time, because my time's billed by the hour." },
+      { id = "tp_knows", text = "Metal's my business, pal, and so is who's buying it. Ask, but don't waste my time, because my time's billed by the hour." },
     },
     scholomance = { { id = "tp_scholomance", text = "I've never been, and I'm never going, pal. I make the key and somebody else gets to use it, which is the best arrangement there is: all profit and no ghosts." } },
     steamwheedle = { { id = "tp_cartel", text = "The Cartel keeps the bruisers paid and the trade roads open, and I pay my share for it. I complain about it plenty, but I pay." } },

@@ -15,7 +15,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back! The Light and my steel have kept you whole, I see, and I'm proud of both." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The armour is for sale, as always, but I'll not bless yours with any warmth." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. The armour is for sale, as always, but I'll not bless yours with any warmth." },
     { id = "g_default", text = "Welcome to Righteous Plates. Armour fit for the Light's own defenders, and for anyone else with the coin." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. Has the Light, and my steel, kept you whole?" },
   },
@@ -238,7 +238,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "I would, and I'd not ask you to change a word of your own prayers in return. A blessing is a gift, and nobody asks whose god made a gift before they're glad of it." } },
       choices = {
         { text = "Then I'll take it gladly, and give you one back.", next = "BACK", reply = "The loveliest bargain I've made all week. Thank you, dear.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Keep your blessing, Theresa. Elune's is enough for me.", next = "BACK", reply = "Of course, dear, and Elune's is a fine one. I'll keep mine for the next traveller.", fx = { align = { light = -1 } } },
+        { text = "Keep your blessing, Theresa. Elune's is enough for me.", next = "BACK", reply = "As you like, dear, and Elune's is a fine one. I'll keep mine for the next traveller.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -561,7 +561,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "Of course they mix, because half my workshop runs on fire and lightning! Lilliam says they don't, but she's no fun." } },
+      lines = { { id = "xdsham_default", text = "They certainly mix, because half my workshop runs on fire and lightning! Lilliam says they don't, but she's no fun." } },
       choices = {
         { text = "An engineering supplier should test every batch of powder.", next = "BACK", reply = "Absolutely, which is why the back wall of the shop is new.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the damp powder anyway; most of it will still go bang.", next = "BACK", reply = "Most of it, yes, and the rest goes bang somewhere unexpected, and that's when people get hurt.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -641,7 +641,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Of course! A well-made bomb has saved more lives than any sword, because it ends things quickly. Lilliam says I'm too cheerful about it, but she's never seen a troll camp go up." } },
+      lines = { { id = "xapala_default", text = "Absolutely! A well-made bomb has saved more lives than any sword, because it ends things quickly. Lilliam says I'm too cheerful about it, but she's never seen a troll camp go up." } },
       choices = {
         { text = "War should be fought with honour, not with bombs.", next = "BACK", reply = "Honour's very nice, but bombs end things quickly, and quickly saves people. I'll leave the philosophy to Lilliam.", fx = { align = { honor = 1 } } },
         { text = "Whatever ends a battle quickest saves the most lives.", next = "BACK", reply = "Exactly! You understand engineering ethics perfectly. Lilliam will be furious.", fx = { affinity = 1, align = { honor = -1 } } },

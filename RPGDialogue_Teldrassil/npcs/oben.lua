@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back to the den, and you can still see me. Good; it's a comfort, friend, to be heard by someone who doesn't growl." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back in the den, and you can still see me. Good; it's a comfort, friend, to be heard by someone who doesn't growl." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back already? I've been shouting at furbolgs for days, and I'd hoped for better company than you, if I'm honest." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Druid of the Claw") } }, text = "You can see me, then. Good, because I have been shouting at furbolgs for days and they never listen." },
     { id = "g_charm", when = { questActive = TODO_QUEST("The Sleeping Druid") }, text = "The shaman carry the charm on their belts. Bring me one, and let us see what holds my body to them." },

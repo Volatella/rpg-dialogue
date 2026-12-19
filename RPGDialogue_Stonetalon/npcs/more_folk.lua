@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_hi", text = "You stand at the mouth of the Talondeep Path. Few come here without a reason, so tell me yours." },
     { id = "g_back", when = { metBefore = true }, text = "You return to my fire. Sit, and let us see what you have learned since." },
     { id = "g_lore1", when = { questActive = TODO_QUEST("Test of Lore") }, text = "Dorn sent you. Now you stand before Braug, and your easy tests are behind you." },
-    { id = "g_done", when = { questDone = TODO_QUEST("Test of Lore") }, text = "You have walked further on the path of lore since we last spoke. Dorn chose well when he sent you to me." },
+    { id = "g_done", when = { questDone = TODO_QUEST("Test of Lore") }, text = "Your feet have gone further on the path of lore since we last spoke. Dorn chose well when he sent you to me." },
   },
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
@@ -220,7 +220,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hungry, mon? Meat's fresh, mostly. Pay first, then eat. Denni'ka not trust you yet." },
     { id = "g_hi", text = "Hungry, mon? Denni'ka got meat fresh from the hunt, and only a little bit of spider in it." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more, mon? I knew you'd come back, dey always do." },
-    { id = "g_back2", when = { metBefore = true }, text = "You came back, mon! And the spiders didn't get you, so dat's two good things." },
+    { id = "g_back2", when = { metBefore = true }, text = "Back again, mon! And the spiders didn't get you, so dat's two good things." },
     { id = "g_away", when = { away = 14 }, text = "{away} gone! I saved you nothin', mon, but I got fresh." },
   },
   notice = {
@@ -523,7 +523,7 @@ P:NPC {
     },
     work_leave = {
       lines = {
-        { id = "work_leave_d", text = "Keep your voice down! ...There's a fella called Ziz Fizziks set up across the crag, no friend of the Company, and he says so out loud. He's still breathin', which gives a goblin ideas, and I ain't sayin' another word." },
+        { id = "work_leave_d", text = "Shh, not so loud! ...There's a fella called Ziz Fizziks set up across the crag, no friend of the Company, and he says so out loud. He's still breathin', which gives a goblin ideas, and I ain't sayin' another word." },
       },
       choices = {
         { text = "I never heard it.", next = "BACK", fx = { affinity = 1, trait = { discreet = 1 } } },

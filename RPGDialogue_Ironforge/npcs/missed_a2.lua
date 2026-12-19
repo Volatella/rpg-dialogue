@@ -35,14 +35,14 @@ P:NPC {
       },
       choices = {
         { text = "And what do the faces say?", next = "w2_read_faces" },
-        { text = "A sealed letter is a sacred trust.", next = "BACK", reply = "Aye, an' I've kept every one o' them sealed for twelve years.", fx = { align = { honor = 1 } } },
+        { text = "A sealed letter is a sacred trust.", next = "BACK", reply = "It is, an' I've kept every one o' them sealed for twelve years.", fx = { align = { honor = 1 } } },
         { text = "One peek wouldn't hurt anyone.", next = "BACK", reply = "One peek, an' I'd never stop peekin'. I know myself well enough for that.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w2_read_faces = {
       lines = {
-        { id = "w2_read_faces_l0", text = "That the war's no' going the way the songs say. Too many faces go grey at the second line. But now an' then someone laughs, or weeps for joy, an' that keeps my feet movin'." },
+        { id = "w2_read_faces_l0", text = "They say the war's no' going the way the songs say. Too many faces go grey at the second line. But now an' then someone laughs, or weeps for joy, an' that keeps my feet movin'." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },

@@ -30,7 +30,7 @@ P:NPC {
     { id = "g_done", when = { questDone = TODO_QUEST("Into The Temple of Atal'Hakkar") }, text = "There's my partner in history! Sit down; I'll tell ye what the League said about it." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}! I've been explorin' the bottom o' my mug while ye were away; it's no' much of an expedition." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Look at ye now, all scars an' stories. Ye remind me o' myself, back when I could climb a stair without stoppin' halfway." },
-    { id = "g_word_pleased", when = { word = "pleased" }, text = "I hear good things about ye in the District. The League likes folk with good names, an' so do I." },
+    { id = "g_word_pleased", when = { word = "pleased" }, text = "Good things are said about ye in the District, an' the League likes folk with good names. So do I." },
   },
 
   notice = {

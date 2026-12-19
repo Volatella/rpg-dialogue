@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Elune's light on you, friend, and welcome back. The Sentinels speak well of you, and so do I." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Ashenvale burns while we talk, so tell me what you need and be quick." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Ashenvale burns while we talk, so tell me what you need and be quick." },
     { id = "g_default", text = "Elune's light on you, friend. The Silverwing Sentinels have need of strong arms in Warsong Gulch, if you've a mind to lend yours." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned, and I'm glad of it. Every day I stand here, the orcs fell more of Ashenvale, so I hope you've come with good news." },
     { id = "g_marks", when = { carrying = { 20558, min = 3 } }, text = "I can see the Gulch's marks at your belt, which means you've stood at Silverwing Hold and come back. Hand them over when you're ready, and the Sentinels will know your name." },

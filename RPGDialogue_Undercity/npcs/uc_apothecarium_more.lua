@@ -18,8 +18,8 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back! Do come in, my patient's been asking after you. Well, groaning after you, but I take it as a compliment." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the bucket and state your business. My patient's ill again, and I've little time for anything else." },
-    { id = "g_hi", text = "Mind the bucket, my patient's been ill again. Now, what can I do for you?" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Careful of the bucket and state your business. My patient's ill again, and I've little time for anything else." },
+    { id = "g_hi", text = "Step round the bucket, my patient's been ill again. Now, what can I do for you?" },
     { id = "g_vials", when = { questActive = TODO_QUEST("Seeping Corruption") }, text = "Have you filled the vials? Thersa's colour is going from grey to green, and I'd like the samples before she reaches blue." },
   },
 

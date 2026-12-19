@@ -86,7 +86,7 @@ P:NPC {
     },
     x_father3 = {
       lines = {
-        { id = "x_father3_l0", text = "I know, and I let him think it works. The children think he's off on an adventure, and I'll let them think it a while longer." },
+        { id = "x_father3_l0", text = "Oh, I'm aware, and I let him think it works. The children think he's off on an adventure, and I'll let them think it a while longer." },
       },
       choices = {
         { text = "He'll be home soon. Something else.", next = "BACK", fx = { affinity = 1 } },

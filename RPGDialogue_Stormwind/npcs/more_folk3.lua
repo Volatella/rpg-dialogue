@@ -36,11 +36,11 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "I've a handle across my knee, an' I'll be testin' it the whole while ye talk." },
-        { id = "hello_again2", text = "Mind the wedges; I'm only sortin' them, so talk away." },
+        { id = "hello_again2", text = "Don't fret about the wedges; I'm only sortin' them, so talk away." },
         { id = "hello_again3", text = "Aye?" },
       },
       choices = {
-        { text = "A good pick's worth paying for, and a fair seller will say so plainly.", next = "BACK", reply = "Aye, an' I'll put my name tae every handle on that rack.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A good pick's worth paying for, and a fair seller will say so plainly.", next = "BACK", reply = "Well said, an' I'll put my name tae every handle on that rack.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell cracked handles to the humans; they'll blame the rock.", next = "BACK", reply = "They'll blame the rock once, an' then they'll come lookin' for the dwarf who sold it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see the mining supplies.", next = "BUSINESS" },
         { text = "What should a miner carry?", next = "carry" },
@@ -992,7 +992,7 @@ P:NPC {
         { id = "hello_again3", text = "Aye?" },
       },
       choices = {
-        { text = "A good shot is earned by years at the range, and nothing else.", next = "BACK", reply = "Aye, an' I've the years an' the deaf ear tae prove it.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A good shot is earned by years at the range, and nothing else.", next = "BACK", reply = "True enough, an' I've the years an' the deaf ear tae prove it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Shoot from behind your pet and let it take the blows.", next = "BACK", reply = "Well, that's half what a pet's for, but ye'll still need tae hit the target, {g:lad|lass}.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "Are you really the best shot in the city?", next = "best" },
@@ -1047,14 +1047,14 @@ P:NPC {
       },
     },
     hp_dwarf = {
-      lines = { { id = "hpd_default", text = "Aye, an' don't let Einris tell ye different! Our grandfathers made the first ones in Ironforge's forges, an' there's nae sound in the world like a Bronzebeard rifle echoin' off the mountains above Kharanos." } },
+      lines = { { id = "hpd_default", text = "Ye've the right of it, an' don't let Einris tell ye different! Our grandfathers made the first ones in Ironforge's forges, an' there's nae sound in the world like a Bronzebeard rifle echoin' off the mountains above Kharanos." } },
       choices = {
         { text = "Then I'll make the mountains ring.", next = "BACK", reply = "Ha! Mind ye don't start an avalanche, though.", fx = { trait = { brave = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     hp_elf = {
-      lines = { { id = "hpe2_default", text = "Aye, an' yer people's bows are fine things, I'll grant ye that much. But I've seen a bowstring snap in the cold, an' I've never seen powder refuse tae burn, so long as ye keep it dry." } },
+      lines = { { id = "hpe2_default", text = "Oh, yer people's bows are fine things, I'll grant ye that much. But I've seen a bowstring snap in the cold, an' I've never seen powder refuse tae burn, so long as ye keep it dry." } },
       choices = {
         { text = "A bow never blew up in anyone's face.", next = "BACK", reply = "Ha! Fair point, an' I've the eyebrows tae prove it. Ye win that one.", fx = { trait = { witty = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
@@ -1213,7 +1213,7 @@ P:NPC {
       lines = {
         { id = "hp_default", text = "Three things, mostly. A beast ye've kept alive long enough tae trust ye, a trap laid where the quarry will run, an' the sense tae drop and play dead when all else fails. Learn those and ye'll grow old, which is more than most of my pupils managed." },
       },
-      again = { { id = "hp_again", text = "Aye, an' what's next? Ask it, an' I'll tell ye where the scar is that taught me." } },
+      again = { { id = "hp_again", text = "Good. Now, what's next? Ask it, an' I'll tell ye where the scar is that taught me." } },
       choices = {
         { text = "Tell me about traps.", next = "hp_trap", when = { minLevel = 14 } },
         { text = "Tell me about playing dead.", next = "hp_feign", when = { minLevel = 20 } },
@@ -1367,7 +1367,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah. You return, and the tree seems glad of it, as am I." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Sit, if you must, but I find my balance harder to keep with you near." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back. Sit, if you must, but I find my balance harder to keep with you near." },
     { id = "g_default", text = "Ishnu-alah. Sit beneath the tree, if you wish. It was here before the walls, and it does not mind them." },
     { id = "g_2", when = { metBefore = true }, text = "You return. The Park is quieter for it, or perhaps I only listen better when you are here." },
     { id = "g_3", when = { class = "DRUID" }, text = "Welcome, young druid. If you have come to learn, sit, and we will begin with your breathing before we begin with anything else." },
@@ -1433,7 +1433,7 @@ P:NPC {
       choices = { { text = "That gives me some hope. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     trees = {
-      lines = { { id = "trees_1", text = "You have good eyes. Their roots lie in soil laid over cut stone and they drink from a canal, but they grow all the same, and I count that a lesson worth more than most of mine." } },
+      lines = { { id = "trees_1", text = "Good eyes. Their roots lie in soil laid over cut stone and they drink from a canal, but they grow all the same, and I count that a lesson worth more than most of mine." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     pupil = {
@@ -1559,11 +1559,11 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. You return, and the wild has marked you well since you were last here. Sit with me, and tell me of your path." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I see the wild in you still, but I see your haste as well, and that is a thing I would ask you to slow." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Elune guides you back. I see the wild in you still, but I see your haste as well, and that is a thing I would ask you to slow." },
     { id = "g_default", text = "Ishnu-alah. You have the look of one who is going somewhere, and I should like to know where." },
     { id = "g_2", when = { metBefore = true }, text = "You return, and you are changed a little. The wild does that, between visits." },
     { id = "g_3", when = { class = "DRUID" }, text = "Greetings, young druid. Let me look at you, for I can usually tell how far along the path one has come." },
-    { id = "g_4", when = { questActive = TODO_QUEST("Heeding the Call") }, text = "You have heard it, then. Good. Moonglade is expecting you, and Dendrite Starblaze does not like to be kept waiting, though he will never say so." },
+    { id = "g_4", when = { questActive = TODO_QUEST("Heeding the Call") }, text = "So you've heard it. Good. Moonglade is expecting you, and Dendrite Starblaze does not like to be kept waiting, though he will never say so." },
     { id = "dr_g_young", when = { class = "DRUID", maxLevel = 9 }, text = "Ishnu-alah, young one. There is wildness in you already, though it has no shape yet, so come to me again when it begins to press against your skin." },
   },
   notice = {
@@ -1726,7 +1726,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back. Your companions remember you fondly, and so, I find, do I." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I will tend your beasts, as is my duty, though I wonder if they would rather I kept them." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you come. I will tend your beasts, as is my duty, though I wonder if they would rather I kept them." },
     { id = "g_default", text = "Greetings. I can help you recover a lost companion, or keep one safe until you return." },
     { id = "g_2", when = { metBefore = true }, text = "So, you have come home to them. Your beasts knew your step before I did." },
     { id = "g_3", when = { class = "HUNTER" }, text = "Greetings, hunter. Bring your companion into the shade, and let me see how you have kept it." },
@@ -1746,7 +1746,7 @@ P:NPC {
         { id = "hello_1", text = "I am Sylista. Jenova Stoneshield keeps the stable in the Dwarven District, and I keep this one, for hunters who would rather their beasts slept under leaves than under a roof. Most of my charges came across the sea with their masters." },
       },
       again = {
-        { id = "hello_again1", text = "Keep your voice low, for the sabers are listening even when they seem to sleep." },
+        { id = "hello_again1", text = "Softly, now, for the sabers are listening even when they seem to sleep." },
         { id = "hello_again2", text = "Softly, please. The owl has only now settled." },
         { id = "hello_again3", text = "Yes?" },
       },
@@ -1911,7 +1911,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, the thirsty one. I shall count the barrels as you come in, and once more as you go." },
     { id = "g_default", text = "Welcome, welcome! Mind the barrels, please. I have counted them, and I shall count them again when you leave." },
     { id = "g_2", when = { metBefore = true }, text = "Ah, you return to the cellar! Then your palate is not beyond saving." },
-    { id = "g_3", when = { questActive = TODO_QUEST("Dry Times") }, text = "You have come for Lakeshire's cask! It has been waiting, and I have turned it every week so that it should not sulk." },
+    { id = "g_3", when = { questActive = TODO_QUEST("Dry Times") }, text = "Ah, Lakeshire's cask! It has been waiting, and I have turned it every week so that it should not sulk." },
   },
   notice = {
     { id = "n_1", cat = "drink", when = { drunk = true },
@@ -1933,7 +1933,7 @@ P:NPC {
         { id = "hello_again3", text = "Yes?" },
       },
       choices = {
-        { text = "A vintner should sell each cask for what it truly is.", next = "BACK", reply = "Of course, and a merlot that is called something it is not will sulk all winter.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A vintner should sell each cask for what it truly is.", next = "BACK", reply = "Quite so, and a merlot that is called something it is not will sulk all winter.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Top up the old casks with cheap Westfall wine.", next = "BACK", reply = "And have Lakeshire send it back with a rude letter? Never, my friend.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'd like to buy some wine.", next = "BUSINESS" },
         { text = "What makes a merlot great?", next = "great" },
@@ -2450,11 +2450,11 @@ P:NPC {
     third = "{name} met Captain Melris Malagan, who commands Stormwind's city guard from the Trade District square.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again. Your name's come up in my reports, and only for the right reasons." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Glad you're here. Your name's come up in my reports, and only for the right reasons." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. My guards have your name, and they'll be watching where you go." },
     { id = "g_default", text = "Citizen. Keep the peace and you'll have no quarrel with my guards." },
     { id = "g_2", when = { metBefore = true }, text = "Still clean, I see. No complaints against you yet, which is more than I can say for most." },
-    { id = "g_3", when = { origin = "human_city_guard" }, text = "I know that stance, and you've worn the tabard. It's good to see one of ours." },
+    { id = "g_3", when = { origin = "human_city_guard" }, text = "That stance gives you away; you've worn the tabard. It's good to see one of ours." },
   },
   notice = {
     { id = "n_1", cat = "kit", when = { durability = { max = 0.3 } },
@@ -2617,7 +2617,7 @@ P:NPC {
     },
   },
   topics = {
-    rumors = { { id = "tp_rumors", text = "I hear the House of Nobles means to vote the guard's wages down again. I'd ask who gains by a hungry watch, but I've a fair notion." } },
+    rumors = { { id = "tp_rumors", text = "Talk in the barracks is that the House of Nobles means to vote the guard's wages down again. I'd ask who gains by a hungry watch, but I've a fair notion." } },
     defias = { { id = "tp_defias", text = "They're inside the walls. I'll not say that to a merchant, but you asked me straight." } },
     background = { { id = "tp_background", text = "Twenty-two years in the guard, from gate-boy up. I was on the wall the night the Stonemasons rioted, and I've not thought well of the House of Nobles since." } },
     advice = { { id = "tp_advice", text = "If you see something amiss in this city, tell a guard, and then tell a second one." } },
@@ -3614,7 +3614,7 @@ P:NPC {
     },
     farstriders = {
       lines = {
-        { id = "farstriders_1", text = "That the quarry is never where the tracks are, because the tracks are where it was. You read what it wanted, and then you go to where it will want that again. I have found that it works on courtiers as well." },
+        { id = "farstriders_1", text = "They taught that the quarry is never where the tracks are, because the tracks are where it was. You read what it wanted, and then you go to where it will want that again. I have found that it works on courtiers as well." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -3955,7 +3955,7 @@ P:NPC {
     },
     cellar = {
       lines = {
-        { id = "cellar_1", text = "I know what I'm allowed to know, and I guess the rest. You people keep it quiet and nobody's gone missing who'd be missed. That's a low bar, and I'd thank you to keep clearing it." },
+        { id = "cellar_1", text = "What I'm allowed to know, I know, and I guess the rest. You people keep it quiet and nobody's gone missing who'd be missed. That's a low bar, and I'd thank you to keep clearing it." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },

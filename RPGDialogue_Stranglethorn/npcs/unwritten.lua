@@ -189,7 +189,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, dat step I know well, and I am glad of it. Sit by old Falthir, friend, and tell me what you carried out of Zul'Gurub." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I know dat step, and I wish I did not. Say what you carry, and keep your hands where I can hear dem." },
     { id = "g_default", text = "Ah, footsteps I do not know, and dey smell of salt and jungle. Come, sit, and tell old Falthir what you carry." },
-    { id = "g_back", when = { metBefore = true }, text = "I know dat step! You came back, and you walk heavier, which means you have been fightin'." },
+    { id = "g_back", when = { metBefore = true }, text = "Dat step again! You be back, and you walk heavier, which means you have been fightin'." },
   },
   notice = {
     { id = "n_troll", cat = "race", when = { race = "Troll" },
@@ -391,7 +391,7 @@ P:NPC {
     },
 
     d6_eye = {
-      lines = { { id = "d6_eye_a", text = "Of course I did, mon, it is my work. I see de boots first, because boots tell me how far you walked to get here, and de hands second, because hands tell me what you do when you arrive." } },
+      lines = { { id = "d6_eye_a", text = "Ya, mon, I did, it is my work. I see de boots first, because boots tell me how far you walked to get here, and de hands second, because hands tell me what you do when you arrive." } },
       choices = {
         { text = "And what did you see in mine?", next = "d6_eye2" },
         { text = "The spirits on this isle feel restless.", next = "d6_eye2_g", when = { class = "SHAMAN" } },
@@ -1194,7 +1194,7 @@ P:NPC {
       },
     },
     w8_hide2 = {
-      lines = { { id = "w8_hide2_a", text = "I know, I know, he always finds me, and then he just stands there smiling and saying the number, and the number keeps getting bigger! If he ever sends somebody after me with something from the jungle, I think I'll just jump in the bay and be done with it." } },
+      lines = { { id = "w8_hide2_a", text = "Yes, yes, he always finds me, and then he just stands there smiling and saying the number, and the number keeps getting bigger! If he ever sends somebody after me with something from the jungle, I think I'll just jump in the bay and be done with it." } },
       choices = {
         { text = "Don't jump. Nobody's worth that.", next = "BACK", fx = { trait = { kind = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1312,7 +1312,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to an old spirit's vigil, and Elune's light seems brighter for it. Be welcome, friend, at the gates of Zul'Gurub." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I will greet you as the festival asks, traveller, though I sense little peace in your heart today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you come. I will greet you as the festival asks, traveller, though I sense little peace in your heart today." },
     { id = "g_default", text = "Be welcome, traveller. Few come to these gates with peace in their hearts, so I am glad of the company." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "Even here, in the shadow of Zul'Gurub, the Lunar Festival finds me, and Elune's light with it. Sit with me a moment, child, and remember the ones who came before you." },
     { id = "g_back", when = { metBefore = true }, text = "You return to an old spirit's vigil. The moon remembers you, and so do I." },
@@ -1527,7 +1527,7 @@ P:NPC {
     { id = "g_default", text = "Ho, you found me. Not many think to climb up here, and fewer manage it without falling into the bay." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The new moon rises over the bay, and an old tauren stands on a goblin's roof to greet it. The ancestors laugh at that, I think, and they are glad you climbed up to find me." },
     { id = "g_back", when = { metBefore = true }, text = "Back on my roof again, little one? Mind the gulls; they think it belongs to them." },
-    { id = "g_quest", when = { questActive = TODO_QUEST("Winterhoof the Elder") }, text = "You have come seeking the elders. Sit a moment, and receive the blessing of the Earth Mother." },
+    { id = "g_quest", when = { questActive = TODO_QUEST("Winterhoof the Elder") }, text = "So, you come seeking the elders. Sit a moment, and receive the blessing of the Earth Mother." },
   },
   notice = {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" }, text = "A shu'halo, this far from Mulgore. The Earth Mother walks with her children wherever the sea takes them." },
@@ -2379,7 +2379,7 @@ P:NPC {
     third = "{name} met a Rebel Watchman guarding the Rebel Camp in northern Stranglethorn.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you back, and welcome. Lieutenant Doren's inside, and the lads at the fire speak well of you." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back safe, then, and welcome. Lieutenant Doren's inside, and the lads at the fire speak well of you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. State your business, and keep your hands where I can see them." },
     { id = "g_default", text = "Halt there. You're not a troll and you're not a panther, so I suppose you can pass." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the jungle. Lieutenant Doren's inside if you've business with him." },
@@ -2716,7 +2716,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", text = "I serve Molthor, who is de Hand of King Rastakhan, and I guard his fire while he gathers blades against de Soulflayer. If you have come to help, speak to de Hand, and if you have come to stare, stare quickly." } },
-      again = { { id = "h_again", text = "You have more to say? Say it, and den let me return to my watch." } },
+      again = { { id = "h_again", text = "More to say? Say it, and den let me return to my watch." } },
       choices = {
         { text = "Every blade against Hakkar should answer to the Hand.", next = "BACK", reply = "Yes. Scattered tribes fell to de Soulflayer once already, so dis time we stand under one command.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Let each tribe fight Hakkar in its own way.", next = "BACK", reply = "Each tribe its own way is how de Gurubashi fell, stranger. Molthor will not let it happen again.", fx = { align = { order = -1 } } }, -- dp_stance

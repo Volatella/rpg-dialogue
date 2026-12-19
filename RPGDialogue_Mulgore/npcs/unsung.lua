@@ -370,7 +370,7 @@ P:NPC {
       lines = {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken who carries the Light. The elements are listening to you very carefully, and so am I." },
         { id = "h_default", key = true, text = "I am Meela Dawnstrider, and I teach the young shaman of Narache to hear the earth, fire, water and air. The elements are not tools, and the first lesson is learning to listen before you ask them for anything." },
-        { id = "h_shaman", when = { class = "SHAMAN" }, text = "You have been listening to the spirits, I can tell, because you walk more softly than you did. Are you ready for a new lesson?" },
+        { id = "h_shaman", when = { class = "SHAMAN" }, text = "Someone has been listening to the spirits, I can tell, because you walk more softly than you did. Are you ready for a new lesson?" },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "The earth holds you up, warrior, though you may never have thanked it for that." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "Your beast hears the elements better than you do, hunter, so watch its ears when the wind changes." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "The elements are quiet around you, priest, as they are around anyone who listens to something they cannot hear, and I find I respect that." },
@@ -440,7 +440,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome back, friend. The plains are good to you, and so, I think, are you to them." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You have returned. The plains will judge whether you've learned anything, as will I." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Back again, are you? The plains will judge whether you've learned anything, as will I." },
     { id = "g_druid", when = { class = "DRUID" }, text = "Welcome, young druid. The plains have been good to you, I think, because you walk like you belong on them." },
     { id = "g_other", when = { ["not"] = { class = "DRUID" } }, text = "Welcome, friend. The grass is green on the mesa this season, which is a good sign." },
   },
@@ -685,7 +685,7 @@ P:NPC {
     },
   },
   topics = {
-    _none = { { id = "tp_none", text = "I know the beasts and the grass, but I don't know that. Ask Grull Hawkwind; he roams farther than I do." } },
+    _none = { { id = "tp_none", text = "Beasts and grass I can tell you about, but not that. Ask Grull Hawkwind; he roams farther than I do." } },
     emerald_dream = { { id = "tp_emerald_dream", text = "The Emerald Dream is where the druids go in sleep, and the night elves taught us how. I am grateful to them for that, whatever the orcs think of them." } },
     elune = { { id = "tp_elune", text = "The night elves pray to Elune, and the tauren pray to the Earth Mother. I think they are both looking at the same moon, but the night elves never let us say so." } },
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother made every creature in Mulgore, and I spend my days learning about them. I am more interested in the plainstriders than in the people, I confess." } },
@@ -710,7 +710,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Hah, you. Good. You're one of the few worth my time. Let's see what you've learned." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Fine. Stand straight and show me you're worth training, because I've doubts." },
-    { id = "o_dw_distrust", when = { gossip = { topic = "dwarves", stance = "distrust" } }, text = "I hear you think the dwarves would dig up the whole world. Good, because then you'll understand why my braves keep their axes sharp near Bael'dun." },
+    { id = "o_dw_distrust", when = { gossip = { topic = "dwarves", stance = "distrust" } }, text = "You think the dwarves would dig up the whole world, the braves tell me. Good, because then you'll understand why my braves keep their axes sharp near Bael'dun." },
     { id = "g_war", when = { class = "WARRIOR" }, text = "A warrior comes down from the mesa! Come here, and let us see whether Harutt taught you anything." },
     { id = "g_other", when = { ["not"] = { class = "WARRIOR" } }, text = "Welcome to Bloodhoof, stranger. Keep your weapon sheathed in the village, as the bull keeps his horns low in the herd, and we will get along." },
   },

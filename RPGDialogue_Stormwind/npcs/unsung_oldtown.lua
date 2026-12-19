@@ -116,7 +116,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Swing a two-hander, do you? Your spirits would love the weight of it." },
       },
       again = {
-        { id = "h_again", text = "Mind the edges on that rack, friend, and tell me what you're after." },
+        { id = "h_again", text = "Those edges on the rack will bite, friend, so tell me what you're after." },
         { id = "h_again2", text = "I've nothing to do but polish, so ask." },
         { id = "h_again3", text = "Anything else on your mind? Talk while I oil this blade; it's good company for both of us." },
       },
@@ -826,7 +826,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "The loudest thing about any thief is what they've just stolen, and I've seen more than one caught by the jingle in their pack. A good bag keeps its secrets, which is the whole point of a bag." } },
       choices = {
-        { text = "My pack holds nothing I'd need to hide, Alyssa.", next = "BACK", reply = "Of course not, love. It's a lovely bag all the same, and very quiet.", fx = { align = { honor = 1 } } },
+        { text = "My pack holds nothing I'd need to hide, Alyssa.", next = "BACK", reply = "Not a thing, love. It's a lovely bag all the same, and very quiet.", fx = { align = { honor = 1 } } },
         { text = "A quiet bag is worth its weight in coin.", next = "BACK", reply = "There's a customer who understands. I'll find you one that won't clink.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

@@ -23,15 +23,15 @@ P:NPC {
     { id = "g_rep1", when = { rep = { faction = "Cenarion Circle", min = "Honored" } }, text = "The Circle speaks well of you, little one, and the glade hears what the Circle says. Sit, and be welcome in my father's grove." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "My father died to orcs drunk on a demon's blood, and you drink from the same well. You may rest in this glade, but do not mistake me for your friend." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Something of the Nether walks in my father's glade again. Speak, mortal, and keep it away from the water." },
-    { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You have come to Moonglade often and kept its peace each time. I still feel the Nether on you, but I will grant that you have not let it loose here." },
+    { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "Often now you have come to Moonglade and kept its peace each time. I still feel the Nether on you, but I will grant that you have not let it loose here." },
     { id = "g_glade", text = "Be welcome in Moonglade, little one. Every creature that comes in peace may rest here." },
     { id = "g_druid", when = { class = "DRUID" }, text = "A child of the Circle. Come, walk with me a little, for the glade is glad of you." },
     { id = "g_initiate", when = { origin = "nightelf_druid_initiate" }, text = "One of the Circle's sleepers, newly woken, and still rubbing the Dream from your eyes. Come, little one, for the glade is the one place in this world that stayed as you left it." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The trees remember your step, and so do I." },
+    { id = "g_back", when = { metBefore = true }, text = "Elune brings you back. The trees remember your step, and so do I." },
     { id = "g_away", when = { away = 14 }, text = "Moonglade has waited {away} for you, little one, as it waits for everything, patiently. Rest here, and tell me what the world has done to you." },
     { id = "g_away_long", when = { away = { min = 60, levels = 10 } }, text = "The long roads are in your step, little one, and you have grown much in {away}. Rest awhile, for Moonglade is patient with all who return to it." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You have grown since we last spoke, as a sapling grows between one spring and the next, so take care that you grow straight, little one, for strength bends easily." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I am told that one of the glade's folk parted from you in anger, little one, and Moonglade is a place of peace. I trust you will remember that, as all who walk here must." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "Word has reached me that one of the glade's folk parted from you in anger, little one, and Moonglade is a place of peace. I trust you will remember that, as all who walk here must." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "One of the glade's folk spoke warmly of you to me today, and such words carry far in Moonglade, so the trees are glad of you, little one, and so am I." },
   },
 
@@ -333,7 +333,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the satyrs and the Council must be driven out first.", next = "BACK", reply = "My father's children have done that before, and will again. But a forest cleared of enemies and left sick is only an emptier sickness.", fx = { align = { order = 1 } } },
-        { text = "Heal what you can and let the forest fight for itself.", next = "BACK", reply = "You have listened to the druids. The forest is stronger than it looks, and it remembers what it was.", fx = { align = { order = -1 } } },
+        { text = "Heal what you can and let the forest fight for itself.", next = "BACK", reply = "Spoken like one who has listened to the druids. The forest is stronger than it looks, and it remembers what it was.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Keeper.", next = "BACK" },
       },
     },
@@ -732,7 +732,7 @@ P:NPC {
     worgen = { { id = "tp_worgen", text = "Wolves that are not wolves, in the human forests. I have heard of them, and I am troubled, for such things do not happen without a cause." } },
     emerald_dream = {
       { id = "tp_emerald_dream", text = "The Dream is the world as it was meant to be, before the Well and the Sundering, and Ysera keeps it. Lately something stirs at its edges that I do not like, little one, and I watch the glade more closely for it." },
-      { id = "tp_emerald_dream2", when = { class = "DRUID" }, text = "You have walked the Dream's edges yourself, I think. If you see shadow where there should be green, come to me at once and tell me plainly." },
+      { id = "tp_emerald_dream2", when = { class = "DRUID" }, text = "The Dream's edges are not strange to you, I think. If you see shadow where there should be green, come to me at once and tell me plainly." },
     },
     green_dragons = { { id = "tp_green_dragons", text = "Ysera's children are my old friends, and they have kept the Dream's gates since before the Sundering. Of late they speak less and watch more, and that is not their way." } },
     nordrassil = { { id = "tp_nordrassil", text = "Nordrassil is the oldest of the World Trees, and it bears the wounds of Hyjal still. I would sooner the Circle tended it than raise new trees in its place, but I am not asked." } },
@@ -792,7 +792,7 @@ P:NPC {
     },
     friendship = {
       { id = "fr_1", text = "Gladly, little one. I have been friend to few mortals in ten thousand years, for they pass so quickly, and I am glad to count you among them." },
-      { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "You have tended what my father loved and asked nothing for it, so yes, you are a friend of Moonglade and of its keeper." },
+      { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "What my father loved, you have tended without asking anything for it, so yes, you are a friend of Moonglade and of its keeper." },
     },
     never_told = {
       { id = "nt_1", text = "I have never gone to my brother Zaetar's grave beneath Maraudon, little one, because Theradras guards it and her grief is greater than mine. I am ashamed that I have let her keep him alone." },
@@ -1197,7 +1197,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "I keep track of everything that passes through Nighthaven, so the Keeper needn't. Ask, and I'll tell you what I've noted." },
+      { id = "tp_knows", text = "Everything that passes through Nighthaven goes in my notes, so the Keeper needn't. Ask, and I'll tell you what I've noted." },
     },
     background = { { id = "tp_bg", text = "I've served the Keeper as majordomo for longer than I'll admit, and I keep his house and the Circle's ledgers." } },
     advice = { { id = "tp_ad", text = "Write things down. The Keeper remembers ten thousand years, and he still asks me which day the Timbermaw honey is due." } },
@@ -1230,7 +1230,7 @@ P:NPC {
     { id = "g_druid", when = { class = "DRUID", maxLevel = 12 }, text = "A young druid, fresh from the trainer? Good. The Circle has been expecting you, even if you didn't know it." },
     { id = "g_away", when = { away = 14 }, text = "Balance be with you, and welcome back after {away}. The village is still lovely this time of year, I'm pleased to report, though it was lovely when you left as well." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown a good deal since your last visit, and I'd ask whether the trials did it, except I suspect you found harder ones on your own." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone in the village round, which is impressive, since most of them have been arguing with each other for a few thousand years, so do let me know your secret." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "The village is saying you talked someone round, which is impressive, since most of them have been arguing with each other for a few thousand years, so do let me know your secret." },
   },
 
   notice = {
@@ -1590,7 +1590,7 @@ P:NPC {
     { id = "g_druid", when = { class = "DRUID" }, text = "{g:Brother|Sister}, come in. If you're ready to learn, then I'm ready to teach." },
     { id = "g_initiate", when = { origin = "nightelf_druid_initiate" }, text = "Peace, initiate. You still move like someone half in the Dream, careful of a world that might change while you blink, and that's no bad thing, but sit, because Moonglade at least will stay put while you learn it." },
     { id = "g_away", when = { away = 14 }, text = "Peace, friend, and welcome back after {away}. I hope you found a little stillness on the road, because I suspect you needed it." },
-    { id = "g_word_threat", when = { word = "intimidated" }, text = "I hear you frightened someone in the village. Fear is a storm that leaves the one who raised it shaking too, so sit a while and see whether that's true of you." },
+    { id = "g_word_threat", when = { word = "intimidated" }, text = "A villager came to me shaken by you. Fear is a storm that leaves the one who raised it shaking too, so sit a while and see whether that's true of you." },
   },
 
   notice = {
@@ -1647,7 +1647,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr_lgb_default", text = "It's meant to, at first, because the bear isn't a shape you wear so much as a weight you agree to carry for someone else. The Great Bear Spirit will have told you about the body and the heart, and the heaviness is the heart, so don't be in a hurry to be rid of it." } },
       choices = {
-        { text = "Then I'll carry it, and stand where others can't.", next = "d_road", reply = "You have the bear's whole lesson there, and you've said it better than most. Stand, then, and let the others get behind you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll carry it, and stand where others can't.", next = "d_road", reply = "That is the bear's whole lesson, and you've said it better than most. Stand, then, and let the others get behind you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'd rather be quick than heavy. The bear can wait.", next = "d_road", reply = "Many young druids say so, and most come back to the bear the first time a friend falls beside them. It'll still be there when you want it.", fx = { align = { honor = -1 } } },
         { text = "Did the bear feel heavy on you, at first?", next = "d_bear2" },
         { text = "Back to the road.", next = "d_road" },
@@ -1930,7 +1930,7 @@ P:NPC {
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest of the Horde, in Nighthaven. Balance is something you carry, priest, and yours looks heavier than most, so sit, if you'd like to set it down for a moment." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "You came in so softly. You carry your balance on the balls of your feet, I see, which is good for a quick exit and poor for sitting still." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "The grove stirred when you came in. You carry power enough that the grove can feel it, and power is the heaviest thing there is to keep in balance." },
-        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I keep the balance, and the fel has no place on the scale at all. Speak your business, and keep your servant out of the glade." },
+        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "Balance is my charge, and the fel has no place on the scale at all. Speak your business, and keep your servant out of the glade." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Welcome, and the scale still steady. All right; what can I do for you?" },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Balance is something you carry, and yours has something heavy and hungry sitting on one side of the scale, so I'd guess it's hard going." },
       },
@@ -2217,7 +2217,7 @@ P:NPC {
           text = "You come to learn the bear, so learn this first: strength that cannot wait is not strength. It is only noise." },
         { id = "h_not", when = { ["not"] = { class = "DRUID" } },
           text = "Not of the Circle, this one. Still, you came all this way to sit with an old bear. There is some wisdom in that." },
-        { id = "h_return", when = { metBefore = true }, text = "You came back, and most do not. They think one visit is a lesson learned, when it is only a lesson begun." },
+        { id = "h_return", when = { metBefore = true }, text = "You return, and most do not. They think one visit is a lesson learned, when it is only a lesson begun." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A healer of the Horde sits before me. You have tended wounds, little one, and the bear understands that sort of strength." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "One who walks softly comes before me. The bear walks softly too, little one, but only until it needs to stand." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "A wielder of the old fire comes before me. Your power is quick, little one, and the bear is slow, yet the bear has outlived every mage who thought that mattered." },
@@ -2905,7 +2905,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "The wind riders bring travellers, and travellers bring stories. Ask, and I'll tell you what I've heard." },
     },
-    background = { { id = "tp_bg", text = "I keep the wind riders for the Circle and fly druids home to the Bluff, and that is work enough for one tauren." } },
+    background = { { id = "tp_bg", text = "The Circle's wind riders are in my care, and I fly druids home to the Bluff, and that is work enough for one tauren." } },
     advice = { { id = "tp_ad", text = "Hold on with your knees, not your hands, and don't look down until you're over water." } },
     cenarion_circle = { { id = "tp_circle", text = "The Circle took my people in when others would not, and we remember that. The tauren remember everything kind." } },
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother's breath carries my wind riders, and her eye watches over them at night. I give thanks to her each time they land safely." } },

@@ -55,7 +55,7 @@ P:NPC {
     },
     opn_stromgarde_r_retake = {
       lines = {
-        { id = "opn_stromgarde_r_retake", text = "Aye, an' I'll drink tae it, if I ever get leave tae drink. Tell Captain Nials that if ye pass Refuge Pointe; she'll like hearin' it from someone who isnae under her command." },
+        { id = "opn_stromgarde_r_retake", text = "Well said, an' I'll drink tae it, if I ever get leave tae drink. Tell Captain Nials that if ye pass Refuge Pointe; she'll like hearin' it from someone who isnae under her command." },
       },
       choices = {
         { text = "Let's speak of something else, Rhag.", next = "BACK" },

@@ -128,7 +128,7 @@ P:NPC {
     warlock_xy = {
       big = true,
       lines = {
-        { id = "wxy_default", text = "Of course they do; you people are always interested in the darker parts, it's practically your entire curriculum. I'll show you nothing that summons anything, because I don't care to have my tower eaten, but you may look at the warding glyphs, from a distance." },
+        { id = "wxy_default", text = "They always do; you people are always interested in the darker parts, it's practically your entire curriculum. I'll show you nothing that summons anything, because I don't care to have my tower eaten, but you may look at the warding glyphs, from a distance." },
       },
       choices = {
         { text = "Wards are the useful part. I'll study them.", next = "BACK", reply = "A wise choice, and the one I'd have made at your age. Wards are where all the real cleverness lives.", fx = { align = { light = 1 }, affinity = 1 } },
@@ -581,7 +581,7 @@ P:NPC {
     regard = {
       { id = "rg_1", text = "You are competent, my friend, and you know it without being tiresome about it. You would be astonished how rarely those two arrive in the same person." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You did what I asked, you did it well, and you came back with all your limbs attached. That puts you well ahead of my apprentices." },
-      { id = "rg_tone", when = { fondness = "tone" }, text = "You have the manners to listen while I am explaining something, which Sanath has never managed in all his years. I find it very restful." },
+      { id = "rg_tone", when = { fondness = "tone" }, text = "Ah, someone with the manners to listen while I am explaining something, which Sanath has never managed in all his years. I find it very restful." },
       { id = "rg_chaos", when = { fondness = "alignment", alignment = { axis = "order", max = -30 } }, text = "You don't bow to councils or committees either, my friend, and I like you all the better for it. Dalaran would have hated you, which I mean as the highest praise." },
     },
     confide = {
@@ -597,7 +597,7 @@ P:NPC {
       { id = "wo_2", text = "Be careful of Magus Rimtori's people if you meet them. Thalassians on an expedition are perfectly polite right up until they want what you have." },
     },
     worries = {
-      { id = "wy_1", text = "I am not getting any younger, my friend, and the Highborne wrote a great deal more than one human can read in a lifetime. I worry that I shall die halfway through the good part." },
+      { id = "wy_1", text = "I'm not getting any younger, my friend, and the Highborne wrote a great deal more than one human can read in a lifetime. I worry that I shall die halfway through the good part." },
       { id = "wy_2", text = "The night elves keep threatening to come and tidy up my tower, as they put it. I worry that one day they will do it while I am out, and burn ten thousand years of learning because it frightened them." },
     },
     hopes = {

@@ -877,7 +877,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Terl Arakor. I travel the Wetlands with my wagon, picking up this and that, and I see a good deal more than the folk who stay behind Menethil's walls. If you want to know what's out there, I'm your man." } },
       again = {
         { id = "h_again", text = "I've seen most of this marsh from the wagon seat. What do you want to hear about?" },
-        { id = "h_again2", text = "Mind the wagon, and ask what you need." },
+        { id = "h_again2", text = "Lean on the wagon if you like, and ask what you need." },
       },
       choices = {
         { text = "What have you seen at Whelgar's Excavation?", next = "whelgar" },
@@ -1023,7 +1023,7 @@ P:NPC {
     },
     sd_report = {
       lines = {
-        { id = "sd_report_1", text = "That the humans are fewer than the stories say and stronger than they look. Their kingdoms are scarred by the war, but they rebuild their walls with a stubbornness I have only seen in the oldest trees." },
+        { id = "sd_report_1", text = "I will tell them the humans are fewer than the stories say and stronger than they look. Their kingdoms are scarred by the war, but they rebuild their walls with a stubbornness I have only seen in the oldest trees." },
       },
       choices = {
         { text = "Will the Sentinels believe you?", next = "sd_believe" },

@@ -18,7 +18,7 @@ P:NPC {
     third = "{name} met Antur Fallow, a young tauren torn between her Rite of Strength and her father's errand.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I'm glad, truly. I've been thinking about what you said, and I think I know my path a little better now." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I'm glad, truly. I've been thinking about what you said, and I think I know my path a little better now." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you again. I'm still sitting here with my furs and my spear, and I don't need anyone telling me what to do with them." },
     { id = "g_default", text = "Greetings, traveller. Are you heading down to Bloodhoof Village, by any chance?" },
     { id = "g_back", when = { metBefore = true }, text = "You came back. I hoped you would, though I did not like to say so." },
@@ -28,7 +28,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("A Task Unfinished") } }, text = "I am Antur Fallow, and I am on my Rite of Strength, or I should be. My father asked me to carry these furs to Bloodhoof Village, and I cannot do both before the sun sets." },
-        { id = "h_q", when = { questActive = TODO_QUEST("A Task Unfinished") }, text = "You have the furs? Then my father's trade is in good hands, and I can go and prove myself without shame." },
+        { id = "h_q", when = { questActive = TODO_QUEST("A Task Unfinished") }, text = "Are those the furs? Then my father's trade is in good hands, and I can go and prove myself without shame." },
         { id = "h_done", when = { questDone = TODO_QUEST("A Task Unfinished") }, text = "My father sent word that the furs arrived. I owe you more thanks than I know how to give, so I will give you all of it." },
       },
       again = {
@@ -290,7 +290,7 @@ P:NPC {
     },
     xshaman = {
       lines = {
-        { id = "x_xshaman", text = "I know, and I feel it in you, a small warmth like a stone in summer sun. Speak to us with patience and we will answer, slowly, but surely." },
+        { id = "x_xshaman", text = "Yes, we feel it in you, a small warmth like a stone in summer sun. Speak to us with patience and we will answer, slowly, but surely." },
       },
       choices = {
         { text = "I'll be patient.", next = "BACK", reply = "Good. Patience is the earth's only lesson.", fx = { affinity = 1 } },
@@ -875,11 +875,11 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the dreamer returns to the dreamer. I dreamed of you again, young one, and in the dream you were welcome here." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back, dreamer. I saw you in a dream, but it was not a kind one, so speak, and we will see whether it was true." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Dreamer, you return. I saw you in a dream, but it was not a kind one, so speak, and we will see whether it was true." },
     { id = "g_default", text = "Ah, a dreamer comes to the dreamer. Sit, if the wind allows it, and tell me what you have seen." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The new moon of the year has risen over the dunes, dreamer, and it has carried me back among the living. You came a long way through the sand to find an old seer, and I dreamed that you would." },
     { id = "g_back", when = { metBefore = true }, text = "You came back, which I dreamed you might. The dreams are not always wrong." },
-    { id = "g_done", when = { questDone = TODO_QUEST("Dreamseer the Elder") }, text = "You have given your respect, and my coin rests with you. May your sleep be kind tonight." },
+    { id = "g_done", when = { questDone = TODO_QUEST("Dreamseer the Elder") }, text = "Your respect has been paid, and my coin rests with you. May your sleep be kind tonight." },
   },
   notice = {
     { id = "n_race", cat = "race", when = { race = "Tauren" }, text = "The Earth Mother sends you dreams too, child, whether you listen to them or not." },
@@ -1068,7 +1068,7 @@ P:NPC {
     { id = "g_default", text = "The sky is wide tonight, and every star in it is an old friend. Come, look up with me, {class}." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The new moon hangs over the needles tonight, {class}, as bright as I ever saw it from the plains. The festival has brought me back to read one more sky, and I am glad you came to read it with me." },
     { id = "g_back", when = { metBefore = true }, text = "We meet again under the same sky. It changes less than the living, which is a comfort." },
-    { id = "g_done", when = { questDone = TODO_QUEST("Skyseer the Elder") }, text = "You have honoured me already, and my coin is yours. Look up when you are lost." },
+    { id = "g_done", when = { questDone = TODO_QUEST("Skyseer the Elder") }, text = "Already you have honoured me, and my coin is yours. Look up when you are lost." },
   },
   notice = {
     { id = "n_race", cat = "race", when = { race = "NightElf" }, text = "A child of the moon atop the mesas of Freewind Post? The festival makes strange and welcome neighbours." },
@@ -1535,7 +1535,7 @@ P:NPC {
       },
     },
     work = {
-      lines = { { id = "w_default", text = "I keep the peace and lend a strong back where one is needed. When the gnolls come up from the Palemane camps or the wolves get bold, the village knows where to find me, and they know I can stamp hard enough to knock them flat." } },
+      lines = { { id = "w_default", text = "Keeping the peace is my work, that and lending a strong back where one is needed. When the gnolls come up from the Palemane camps or the wolves get bold, the village knows where to find me, and they know I can stamp hard enough to knock them flat." } },
       choices = {
         { text = "The gnolls trouble you often?", next = "quilboar" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -1823,7 +1823,7 @@ P:NPC {
       },
     },
     wisdom = {
-      lines = { { id = "w_default", text = "That the land was here before us, and will be here after. A hunter who takes more than he needs forgets that he too will lie down in the grass one day." } },
+      lines = { { id = "w_default", text = "Remember that the land was here before us, and will be here after. A hunter who takes more than he needs forgets that he too will lie down in the grass one day." } },
       choices = {
         { text = "Then I will take only what I need.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "The strong take what they must to survive.", next = "BACK", fx = { align = { light = -1 } } },

@@ -223,7 +223,7 @@ P:NPC {
     },
     xalliance = {
       lines = {
-        { id = "x_xalliance", text = "Of course, through the cousins in Ironforge and Stormwind. Winter Veil doesn't care whose flag you fly, and neither does a good tin of cookies." },
+        { id = "x_xalliance", text = "Sure thing, through the cousins in Ironforge and Stormwind. Winter Veil doesn't care whose flag you fly, and neither does a good tin of cookies." },
       },
       choices = {
         { text = "Selling to both sides is shameless.", next = "xshame" },
@@ -413,7 +413,7 @@ P:NPC {
       choices = { { text = "Fair enough. Something else.", next = "BACK" } },
     },
     rogue = {
-      lines = { { id = "r_default", text = "You have the walk, so I'll give you this much: the Shattered Hand pays my wages, and the Venture Company only thinks it does. Keep that under your hood." } },
+      lines = { { id = "r_default", text = "You walk like one of us, so I'll give you this much: the Shattered Hand pays my wages, and the Venture Company only thinks it does. Keep that under your hood." } },
       choices = { { text = "It stays with me.", next = "BACK", fx = { affinity = 1 } } },
     },
     ylong = {
@@ -647,7 +647,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hear me, friend! The Warchief knows your name." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hear me, warrior! The Warchief's word reaches even you." },
     { id = "g_default", text = "Hear me, warrior! The Warchief's word reaches even the Barrens." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The Warchief's voice is the same, and so is mine." },
+    { id = "g_back", when = { metBefore = true }, text = "Again you come. The Warchief's voice is the same, and so is mine." },
   },
   start = "hello",
   nodes = {
@@ -1966,7 +1966,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", text = "I am High Mountain, and in this season the people come to honour the elders of their past. I sit here so they have someone to honour, which is a strange duty, but a gentle one." },
-        { id = "h_q", when = { questActive = TODO_QUEST("High Mountain the Elder") }, text = "You have come to pay your respects, and so you have. Take this coin of the ancestors, and carry it with a light heart." },
+        { id = "h_q", when = { questActive = TODO_QUEST("High Mountain the Elder") }, text = "Respects paid, and gladly received. Take this coin of the ancestors, and carry it with a light heart." },
         { id = "h_tauren", when = { race = "Tauren" }, text = "A child of the herds comes to the old bull. The Earth Mother smiles on this, and so do I." },
       },
       again = {
@@ -2044,7 +2044,7 @@ P:NPC {
     },
     yfear = {
       lines = {
-        { id = "yyfear_d", text = "That the young ones will stop coming to the elders, and the old stories will blow away like dry grass. A people who forget their dead forget themselves soon after." },
+        { id = "yyfear_d", text = "I fear the young ones will stop coming to the elders, and the old stories will blow away like dry grass. A people who forget their dead forget themselves soon after." },
       },
       choices = {
         { text = "Then the old ways must be kept, as they are.", next = "BACK", reply = "Yes. Carry them gently, and they will carry you.", fx = { align = { order = 1 } } },
@@ -2097,7 +2097,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", text = "I am Moonwarden, so named because my grandmother said I was born with the moon in my eyes. During the festival the people come to honour their elders, and I am happy to stand for them." },
-        { id = "h_q", when = { questActive = TODO_QUEST("Moonwarden the Elder") }, text = "You have walked a long way to honour an old watcher. Take this coin, and may Elune guide your path home." },
+        { id = "h_q", when = { questActive = TODO_QUEST("Moonwarden the Elder") }, text = "A long way to walk to honour an old watcher. Take this coin, and may Elune guide your path home." },
       },
       again = {
         { id = "h_again", text = "Is there more on your mind beneath this moon?" },
@@ -2448,7 +2448,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, a friend of the kegs. Good. Stand where you like; you know them." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the powder kegs. Don't stand in front of the barrel." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stay clear of the powder kegs. Don't stand in front of the barrel." },
     { id = "g_default", text = "Mind the powder kegs, and don't stand in front of the barrel. We've lost enough good boots that way." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde on the tower! Somebody sound the bell, and somebody else hand me a fuse!" },
   },
@@ -2459,7 +2459,7 @@ P:NPC {
       again = { { id = "h_again", text = "I've a gun to clean, but I can talk while I do it." } },
       choices = {
         { text = "Northwatch must be held.", next = "BACK", reply = "It must. By order.", fx = { align = { order = 1 } } },
-        { text = "Northwatch is a waste of good soldiers.", next = "BACK", reply = "Mind the kegs.", fx = { align = { order = -1 } } },
+        { text = "Northwatch is a waste of good soldiers.", next = "BACK", reply = "Watch your step by the kegs.", fx = { align = { order = -1 } } },
         { text = "What is Northwatch doing here at all?", next = "why" },
         { text = "The Horde wants you dead?", next = "dead" },
         { text = "How long have you served at Northwatch?", next = "xserve" },
@@ -2943,7 +2943,7 @@ P:NPC {
       },
     },
     know = {
-      lines = { { id = "k_default", text = "I know it's important enough to send a hundred dwarves to the far side of the sea. Somebody in Ironforge knows more, and I'm content to let it stay their worry." } },
+      lines = { { id = "k_default", text = "All I know is it's important enough to send a hundred dwarves to the far side of the sea. Somebody in Ironforge knows more, and I'm content to let it stay their worry." } },
       choices = { { text = "Fair enough.", next = "BACK" } },
     },
     horde = {
@@ -3637,7 +3637,7 @@ P:NPC {
     death = { { id = "ytp_death", text = "Death is a door. Some of us stand in it longer than others." } },
     shrine = { { id = "tp_xshrine", text = "The Shrine of the Fallen Warrior. Lay a stone here when you pass, and he will know." } },
     ancestors = { { id = "tp_xancestors", text = "The ancestors are never far. They walk in the wind across the plains." } },
-    _none = { { id = "tp_none", text = "I know only this place, and the quiet. Ask the living." } },
+    _none = { { id = "tp_none", text = "Only this place is known to me, and the quiet. Ask the living." } },
   },
 }
 
@@ -3751,7 +3751,7 @@ P:NPC {
         { id = "yywhy_d", text = "A shipmaster's signature is a promise, storm or no storm, and I sent her out when the sky said wait. The Cartel told me it wasn't my fault, the sea is the sea. I disagree." },
       },
       choices = {
-        { text = "Owning the loss is the right thing.", next = "BACK", reply = "I keep telling my accountant the same. He says I'm a fool.", fx = { align = { honor = 1 } } },
+        { text = "Owning the loss is the right thing.", next = "BACK", reply = "My accountant hears the same from me, and he says I'm a fool.", fx = { align = { honor = 1 } } },
         { text = "The sea was to blame. Stop paying.", next = "BACK", reply = "Easy for you to say, pal. You don't have a ledger with your name on it.", fx = { align = { honor = -1 } } },
       },
     },
@@ -3937,7 +3937,7 @@ P:NPC {
         { id = "x_xclan", text = "My father says we were Frostwolf once, before the camps, but he doesn't like to talk about the camps. He says the Horde is our clan now and that's all a cub needs to know." },
       },
       choices = {
-        { text = "He's right.", next = "BACK", reply = "I know! He's always right, except about vegetables.", fx = { affinity = 1 } },
+        { text = "He's right.", next = "BACK", reply = "Yeah! He's always right, except about vegetables.", fx = { affinity = 1 } },
       },
     },
   },

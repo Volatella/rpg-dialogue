@@ -253,7 +253,7 @@ P:NPC {
     },
     al_ho_pay = {
       lines = {
-        { id = "alhp_default", narr = "Her eyes harden behind her goggles.", text = "I keep a tally for it. Every line is one less ogre on the road. When it's long enough, maybe it'll feel like enough. It hasn't yet." },
+        { id = "alhp_default", narr = "Her eyes harden behind her goggles.", text = "There's a tally for it. Every line is one less ogre on the road. When it's long enough, maybe it'll feel like enough. It hasn't yet." },
       },
       choices = {
         { text = "Maybe it never will.", next = "BACK" },
@@ -1063,8 +1063,8 @@ P:NPC {
     },
     x8_young = {
       lines = {
-        { id = "x8_young_1", text = "That they learn to walk slowly. The young run everywhere, toward the fight and toward the next horizon, and they miss everything the land is trying to tell them. Tell me, child, do you walk or do you run?" },
-        { id = "x8_young_2", when = { race = "Tauren" }, text = "That they learn to walk slowly, as our grandmothers did across the plains. The young run toward the fight and the next horizon and miss what the Earth Mother says. Tell me, child of the herds, do you walk or do you run?" },
+        { id = "x8_young_1", text = "I would ask that they learn to walk slowly. The young run everywhere, toward the fight and toward the next horizon, and they miss everything the land is trying to tell them. Tell me, child, do you walk or do you run?" },
+        { id = "x8_young_2", when = { race = "Tauren" }, text = "Only that they learn to walk slowly, as our grandmothers did across the plains. The young run toward the fight and the next horizon and miss what the Earth Mother says. Tell me, child of the herds, do you walk or do you run?" },
       },
       choices = {
         { text = "I walk. The land has much to say.", next = "BACK", reply = "Walk, then. Already wiser than I was at your age.", fx = { trait = { kind = 1 } } },
@@ -1233,7 +1233,7 @@ P:NPC {
     },
     x8_watch2 = {
       lines = {
-        { id = "x8_watch2_1", text = "That the gates are sealed an' that it cannae open them, an' that it'll relay my judgment tae the Keepers, whoever they are. I asked it what my judgment was worth, an' it said \"insufficient data,\" which my old foreman used tae say about my reports too." },
+        { id = "x8_watch2_1", text = "It told me the gates are sealed an' that it cannae open them, an' that it'll relay my judgment tae the Keepers, whoever they are. I asked it what my judgment was worth, an' it said \"insufficient data,\" which my old foreman used tae say about my reports too." },
       },
       choices = {
         { text = "Insufficient data. Story of a scholar's life.", next = "BACK", reply = "Aye, an' I'll keep collectin' it till the day they bury me in it." },
@@ -1327,7 +1327,7 @@ P:NPC {
     w9_book2 = {
       lines = { { id = "w9_book2_d", text = "One wee thing, an' it's a beauty: the same mark keeps turnin' up, three lines meetin' under a circle, an' I've seen its twin in Uldaman. If I'm right, whoever built that place built this one too, an' the stone's been tryin' to tell us so for longer than there've been dwarves to listen." } },
       choices = {
-        { text = "Brann Bronzebeard would want to see that.", next = "BACK", reply = "Aye, an' he'll get it, when I'm sure. Brann doesnae like guesses." },
+        { text = "Brann Bronzebeard would want to see that.", next = "BACK", reply = "He'll get it, when I'm sure. Brann doesnae like guesses." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1354,7 +1354,7 @@ P:NPC {
       choices = { { text = "May it be soon. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     lonely = {
-      lines = { { id = "lo_default", text = "Aye, an' the sun's cooked half me wits by now. I talk to the statues of an evening, an' I swear one o' them's started listenin'." } },
+      lines = { { id = "lo_default", text = "Ach, the sun's cooked half me wits by now. I talk to the statues of an evening, an' I swear one o' them's started listenin'." } },
       choices = { { text = "That's worrying. Something else.", next = "BACK" } },
     },
   },
@@ -1625,7 +1625,7 @@ P:NPC {
     },
     xknow = {
       narr = "She flicks a grain of sand off her sleeve and smiles without showing her teeth.",
-      lines = { { id = "xxknow_d", text = "I know who owes who, who's cheating at cards and who's sleeping with whose cousin. That's not knowing everyone, that's just paying attention." } },
+      lines = { { id = "xxknow_d", text = "Who owes who, who's cheating at cards, who's sleeping with whose cousin: that's not knowing everyone, that's just paying attention." } },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },
       },

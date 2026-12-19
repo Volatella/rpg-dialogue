@@ -1,5 +1,8 @@
 # RPG Dialogue: Battlegrounds
 
+## 1.18.0 (2026-12-19): Hearthside Manners
+- More stock openers speak in each NPC's own voice.
+
 ## 1.17.0 (2026-12-18): Who Goes There
 - NPC introductions and sizing-ups open in each speaker's own voice.
 

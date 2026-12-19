@@ -29,7 +29,7 @@ P:NPC {
     { id = "g_paladin", when = { class = "PALADIN" }, text = "Duthorian's latest, I suspect, and he speaks well of very few. Welcome." },
     { id = "g_away", when = { away = 14 }, text = "It has been {away}, child, and I wondered now and then where the road had taken you. Come in and rest a while." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown since last we spoke, child, and I can see the road has taken its toll on you. I hope it left you some kindness to bring home." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I hear harsh words passed between you and one of our neighbors. I won't ask what was said, child, but the Light is patient with those who mend things." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "Word has reached me of a quarrel between you and one of our neighbors. I won't ask what was said, child, but the Light is patient with those who mend things." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone in the city has been speaking warmly of you, child, and it did an old man good to hear it." },
   },
 
@@ -176,7 +176,7 @@ P:NPC {
           text = "You've been inside Stratholme, I'm told, and come out again, which is more than the city's own people managed when the plague came. I'll say a prayer tonight for the ones who still walk its streets." },
         { id = "h_default", text = "Benedictus. I tend the Church as Archbishop Faol tended it before me, and where he built it to hold people, I try to keep its doors open." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "There is a darkness on you that the Cathedral's light shows plainly, child. I will not turn you from these doors, but I will not bless what walks with you." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You have returned again, and the shadow with you. I still pray you'll set it down one day, and I am still watching for that day." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Again you return, and the shadow with you. I still pray you'll set it down one day, and I am still watching for that day." },
         { id = "h_priest", when = { class = "PRIEST", minLevel = 20 },
           text = "You've grown since you first knelt here, child. The Light hasn't changed, but you have, and that is how it's meant to work." },
         { id = "h_eye", when = { questActive = TODO_QUEST("Cleansing the Eye") },
@@ -612,7 +612,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, friend. Ye've been a help tae me an' tae Henze both, an' I'm glad tae see ye at the altar." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye again. I've a friend tae worry about an' nae time for ye, so make it quick an' dinnae make me worry about ye too." },
-    { id = "g_prejlock1", when = { prejudiced = true }, text = "I know that stink, an' it's no' incense. Get away from the altar before I drag ye from it by the collar." },
+    { id = "g_prejlock1", when = { prejudiced = true }, text = "That stink's no' incense, an' I'd know it anywhere. Get away from the altar before I drag ye from it by the collar." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Henze nearly went into the dark for good, an' I'll no' have yer kind bringin' more o' it in here. Say what ye want an' be quick." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "Ye've kept yer filth out o' this hall every time ye came. Pray, if ye like, but I'm still watchin'." },
     { id = "g_altar", when = { ["not"] = { questDone = TODO_QUEST("The Symbol of Life") } }, text = "Aye? Make it quick, I've a friend tae worry about." },
@@ -662,7 +662,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Near enough, though no' on any list ye'll find, which is how Shaw likes it. We were tae follow the coin from the Defias tae whoever's payin' them in the city, an' we got close enough tae be stabbed for it." } },
       choices = {
-        { text = "Whoever's paying them should face the King's justice.", next = "BACK", reply = "Aye, an' I'll stand at the trial wi' my own beard trimmed for it.", fx = { align = { order = 1 } } },
+        { text = "Whoever's paying them should face the King's justice.", next = "BACK", reply = "Och, an' I'll stand at the trial wi' my own beard trimmed for it.", fx = { align = { order = 1 } } },
         { text = "Find the payer and settle it quietly, without any courts.", next = "BACK", reply = "Quiet's how Shaw likes it, an' maybe ye're right. Just make sure it's the right man.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -684,7 +684,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Cannae say, an' I've asked meself every night since. The Defias came quiet an' many, an' a good shield would've bought time, but time against that many is only a slower endin'." } },
       choices = {
         { text = "Then I'll be the shield the next one needs.", next = "BACK", reply = "Och, good on ye, friend. Henze would've raised a glass tae ye.", fx = { align = { honor = 1 } } },
-        { text = "Some fights can't be won. Better to know when to run.", next = "BACK", reply = "Aye, an' I ran, an' I've regretted it every night since. Some fights ye stay for.", fx = { align = { honor = -1 } } },
+        { text = "Some fights can't be won. Better to know when to run.", next = "BACK", reply = "I ran once, an' I've regretted it every night since. Some fights ye stay for.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1047,7 +1047,7 @@ P:NPC {
     third = "{name} met Lil Timmy, a boy near the Cathedral who is determined to find his kitten a good home.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! My kitten's grown so much, and she still remembers you, I can tell." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're here again! My kitten's grown so much, and she still remembers you, I can tell." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. My kitten doesn't like you, and neither do I, so there." },
     { id = "g_kitten", text = "Do you want a kitten? Please say yes." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! Did you change your mind? Say you changed your mind." },
@@ -1230,7 +1230,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come, stand where the light falls. You have kept faith with what I taught you, and I see it plainly on your face." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Stand in the light and let me see you, for I am not certain the Light sees you as clearly as it once did." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, you come back to me. Stand in the light and let me see you, for I am not certain the Light sees you as clearly as it once did." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "Come. Stand where the light from the windows falls. I like to see who I'm teaching." },
     { id = "g_other", when = { ["not"] = { class = "PRIEST" } }, text = "Do not turn your back on the Light, friend. It notices who keeps facing it." },
   },
@@ -1458,7 +1458,7 @@ P:NPC {
       },
     },
     warlock2 = {
-      lines = { { id = "warlock2_l", text = "Of course you are; they always are. Bring them, or come yourself, and nobody under this roof will ask which it was." } },
+      lines = { { id = "warlock2_l", text = "Naturally you are; they always are. Bring them, or come yourself, and nobody under this roof will ask which it was." } },
       choices = { { text = "Can we turn to something else, High Priestess?", next = "BACK" } },
     },
     druid = {
@@ -1481,7 +1481,7 @@ P:NPC {
     brotherhood_northshire = { { id = "tp_brotherhood_northshire", text = "I trained some of the Brotherhood's priests at Northshire, and they're the steadiest I've seen. The abbey's a quiet place, and quiet makes for good priests." } },
     stratholme = { { id = "tp_stratholme", text = "I knew priests in Stratholme before the plague, good ones, kind ones. I don't know what happened to them, and I've decided to believe they died before the purge, because I can't think of the alternative." } },
     knows = {
-      { id = "tp_knows", text = "I know the Cathedral and the people who come to its doors, and very little of what happens beyond them. Ask me about any of this, and keep your voice down." },
+      { id = "tp_knows", text = "My knowledge runs to the Cathedral and the people who come to its doors, and very little of what happens beyond them. Ask me about any of this, and keep your voice down." },
       { id = "tp_knows_cold", when = { disposition = { max = 34 } }, text = "I'll answer on these, briefly, and then I've a service to prepare." },
     },
     background = { { id = "tp_bg", text = "A priest who stayed when others went home. That's how most high priestesses happen: stubbornness, mistaken for a calling." } },
@@ -1506,7 +1506,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. Kneel beside me if you wish; the altar is warmer with you here." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The Light will teach anyone who asks, so I shall teach you, but I'll not pretend to be glad of it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, I see. The Light will teach anyone who asks, so I shall teach you, but I'll not pretend to be glad of it." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "Kneel if you like. The altar doesn't mind company." },
     { id = "g_other", when = { ["not"] = { class = "PRIEST" } }, text = "The Light is patient with everyone, friend. Even me." },
   },
@@ -2173,7 +2173,7 @@ P:NPC {
           text = "You move like one of Shaw's knives, and the Crusade has use for knives in Lordaeron, so long as they're pointed at the dead." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "Dalaran's mages have done precious little about the plague except study it, and I hope you mean to do more than that." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You have a soldier's arm. Good. The Crusade has use for strong arms, far more than this soft city does." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "That's a soldier's arm on you. Good. The Crusade has use for strong arms, far more than this soft city does." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "The plaguelands are full of beasts twisted by the Scourge, and the Crusade needs eyes that can tell a sick wolf from a healthy one." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "The Crusade has seen what the plague does to beasts and green things in the north, and I'd know whether your craft can burn it out or only soothe it." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "You reek of the Burning Legion's craft, and you dare to stand in this Cathedral? Speak quickly." },

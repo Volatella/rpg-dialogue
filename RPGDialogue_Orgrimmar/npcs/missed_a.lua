@@ -18,7 +18,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "You may approach, {class}. The Lady has been told good things of you, and so have I." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You may approach, {class}, though I would ask you to keep a respectful distance." },
     { id = "g_default", text = "You may approach, {class}, though I would ask you not to shout. The orcs do quite enough of that for one hall." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned, and in one piece, which is more than I can say for most of the reports that cross my hands." },
+    { id = "g_back", when = { metBefore = true }, text = "Here you are again, and in one piece, which is more than I can say for most of the reports that cross my hands." },
   },
   notice = {
     { id = "n_forsaken", cat = "race", when = { race = "Scourge" },
@@ -30,7 +30,7 @@ P:NPC {
   nodes = {
     x4_rep = {
       lines = {
-        { id = "x4_rep_1", text = "That they are loud, brave, wasteful and loyal, in roughly that order. I try to be fair, since the Dark Lady reads them herself, and she has little patience for flattery or for spite." },
+        { id = "x4_rep_1", text = "I report that they are loud, brave, wasteful and loyal, in roughly that order. I try to be fair, since the Dark Lady reads them herself, and she has little patience for flattery or for spite." },
       },
       choices = {
         { text = "Do you ever soften what you write?", next = "x4_rep2" },
@@ -348,7 +348,7 @@ P:NPC {
     alterac = { { id = "tp_alt", text = "Cold enough to crack a tusk, dey tell me, and the dwarves there fight like they own the mountain." } },
     darkspear = { { id = "tp_x_darkspear", text = "Small tribe, sharp spears. We came to Kalimdor owing Thrall, and we pay what we owe, mon." } },
     warsong = { { id = "tp_x_warsong", text = "The Warsong took Ashenvale's trees, and the elves still be angry about it. They fight good in the gulch." } },
-    _none = { { id = "tp_none", text = "I keep armor, mon, not answers. Ask the advisor, because he got an opinion on everything." } },
+    _none = { { id = "tp_none", text = "Armor be my trade, mon, not answers. Ask the advisor, because he got an opinion on everything." } },
   },
 }
 
@@ -588,7 +588,7 @@ P:NPC {
       },
     },
     front = {
-      lines = { { id = "f_default", text = "Of course I would, and so would any orc with blood in her! But the Warchief's officers need a door kept, and I was told to keep it, so I keep it and I listen to how the wars are going." } },
+      lines = { { id = "f_default", text = "Obviously I would, and so would any orc with blood in her! But the Warchief's officers need a door kept, and I was told to keep it, so I keep it and I listen to how the wars are going." } },
       choices = {
         { text = "And how are they going?", next = "wars" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -792,7 +792,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The quiet side of the valley again, friend. I hoped you would come; the old story is better shared than kept." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I am not one for noise or chatter this Winter Veil, {class}, so speak if you must, but softly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you come. I am not one for noise or chatter this Winter Veil, {class}, so speak if you must, but softly." },
     { id = "g_default", text = "Greetings to you this Winter Veil, {class}. Stand with me a moment, away from the noise of the stalls." },
     { id = "g_back", when = { metBefore = true }, text = "You have come back to the quiet side of the valley. I am glad of it, friend." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Reason for the Season") }, text = "You carry the old story with you now, and I can see it sits well. May it warm you longer than any goblin's cider." },

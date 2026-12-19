@@ -242,7 +242,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Oh, it's you! Did you forget something? You always do, so I set some things aside for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Do you have everything? Then you don't need me. Please, go." },
     { id = "g_default", text = "Do you have everything? Water, bread, a spare bag? People always forget something before Darkshore." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back, thank the Moon. I worry about everyone who leaves here underprepared." },
+    { id = "g_back", when = { metBefore = true }, text = "Thank the Moon, you're safe. I worry about everyone who leaves here underprepared." },
   },
 
   notice = {
@@ -407,7 +407,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I keep the general goods in Auberdine. I've seen a lot of young people come through here, and I try to send them out with a spare bag and dry socks, since their mothers clearly didn't." } },
+    background = { { id = "tp_bg", text = "General goods are my trade in Auberdine. I've seen a lot of young people come through here, and I try to send them out with a spare bag and dry socks, since their mothers clearly didn't." } },
     advice = { { id = "tp_ad", text = "Buy a bigger bag. You'll thank me in a week." } },
     booty_bay = { { id = "tp_booty_bay", text = "Young folk come through on their way to anywhere, and some of them mean to get to Booty Bay. I give them a spare bag and tell them to keep their purses in it." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "When the Darkmoon Faire's been near, everyone comes in with no money and wants credit. I give a little, because I remember being young." } },
@@ -927,7 +927,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Gladly, though I sell supplies and not repairs, mind. A paladin's plate is the only thing standing between some poor soul and an axe, so I'd keep it in good order if I were you." } },
       choices = {
-        { text = "I'll keep it in order, for the sake of others.", next = "BACK", reply = "Aye, an' the folk ye guard will be grateful. Plate's only as good as its upkeep.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll keep it in order, for the sake of others.", next = "BACK", reply = "Good, an' the folk ye guard will be grateful. Plate's only as good as its upkeep.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "My armour keeps me alive. I'll keep it.", next = "BACK", reply = "Aye, an' that's reason enough tae keep it. Come by when the rust starts, an' it will.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

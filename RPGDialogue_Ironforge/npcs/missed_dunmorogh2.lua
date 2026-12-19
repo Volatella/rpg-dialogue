@@ -18,7 +18,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "A fellow tinkerer, back again! Ye've still got all ten fingers, {g:lad|lass}, an' I'm startin' tae think ye're careful after all." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll teach ye how things go bang, {class}, for it's my trade. Just stand on the far side o' the bench while I do it." },
-    { id = "g_default", text = "Mind the oil, {class}! If ye've come tae learn how things go bang on purpose, ye've found the right dwarf." },
+    { id = "g_default", text = "Watch yer boots in the oil, {class}! If ye've come tae learn how things go bang on purpose, ye've found the right dwarf." },
     { id = "g_eng", when = { profession = "Engineering" }, text = "A fellow tinkerer! Show me yer hands, {g:lad|lass}. Aye, ten fingers still, so ye're either careful or new." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the Depot, are ye? Good, hold this spanner a moment while we talk." },
   },
@@ -101,7 +101,7 @@ P:NPC {
         { id = "h_again_x0", when = { race = "Gnome" }, text = "Back at my bench, wee one? Dinnae touch anythin' till I've hidden the good tools." },
       },
       choices = {
-        { text = "A schematic should be credited to the one who drew it.", next = "BACK", reply = "Aye, an' I sign mine in grease, so nobody in Steelgrill's Depot can say otherwise.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A schematic should be credited to the one who drew it.", next = "BACK", reply = "Well said, an' I sign mine in grease, so nobody in Steelgrill's Depot can say otherwise.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Copy a gnome's blueprint and put your own name on it.", next = "BACK", reply = "That's how half the feuds in this Depot started, {class}, an' I'll no' be addin' another.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Dwarven engineering or gnomish?", next = "rival" },
         { text = "What comes through the Depot?", next = "depot" },
@@ -309,7 +309,7 @@ P:NPC {
       },
     },
     lesson = {
-      lines = { { id = "xlesson_default", text = "That the rock always tells ye first, if ye're listenin', an' that greed's louder than the rock. We heard the sigh an' we wanted one more cart, an' that was all it took." } },
+      lines = { { id = "xlesson_default", text = "I learned the rock always tells ye first, if ye're listenin', an' that greed's louder than the rock. We heard the sigh an' we wanted one more cart, an' that was all it took." } },
       choices = {
         { text = "Some miners still dig deeper for richer ore.", next = "deeper" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -392,7 +392,7 @@ P:NPC {
         { id = "h_again_x0", when = { class = "HUNTER" }, text = "Back from the hills, {class}? Show me what ye brought down." },
       },
       choices = {
-        { text = "Good leather should be priced by the work, not the weather.", next = "BACK", reply = "Aye, an' I've kept the same prices in a blizzard as in high summer.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Good leather should be priced by the work, not the weather.", next = "BACK", reply = "I've kept the same prices in a blizzard as in high summer.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "When the cold snaps, double your prices. Folk will pay.", next = "BACK", reply = "They'd pay, aye, an' then they'd never come back, so I'll keep my prices where they are.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Where do your hides come from?", next = "hides" },
         { text = "Is Brewnall a safe place to keep shop?", next = "safe" },
@@ -769,7 +769,7 @@ P:NPC {
       lines = { { id = "xmilitia_default", text = "My father says aye, every letter, that a village should arm its own an' no' wait on the King's mountaineers. The Barleybrews say the King's men are enough, an' they'd rather brew than drill. What do ye say?" } },
       choices = {
         { text = "Arm the village. You can't wait on help.", next = "BACK", reply = "That's my father's thinkin', an' mine, if I'm honest. I'll show the Barleybrews yer answer, though they'll only offer ye a drink.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Leave it to the mountaineers. That's their duty.", next = "BACK", reply = "Aye, an' they do it well, most days. I'll keep watchin' in between, as I always have.", fx = { align = { order = 1 } } },
+        { text = "Leave it to the mountaineers. That's their duty.", next = "BACK", reply = "They do it well, most days. I'll keep watchin' in between, as I always have.", fx = { align = { order = 1 } } },
       },
     },
     night = {
@@ -1025,7 +1025,7 @@ P:NPC {
         { id = "h_again_x0", when = { profession = "Fishing" }, text = "Back on the ice, {g:lad|lass}? Sit an' fish, an' we'll talk between bites." },
       },
       choices = {
-        { text = "A fisher shouldn't brag about fish they never caught.", next = "BACK", reply = "Aye, an' Gretta would clout me if I did, so I keep my stories honest.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A fisher shouldn't brag about fish they never caught.", next = "BACK", reply = "Gretta would clout me if I did, so I keep my stories honest.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Every fish story needs a few extra inches.", next = "BACK", reply = "A few inches, maybe, but no' a whole extra fish, {class}, for that's where I draw the line.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What's the secret to ice fishing?", next = "secret" },
         { text = "Gretta says a beast stole her catch.", next = "beast" },

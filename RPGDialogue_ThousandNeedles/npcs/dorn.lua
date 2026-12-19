@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back to the Nook, friend. Few return, and fewer return with the patience to listen, as you do." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. The Earth Mother's quieter gifts are for those who listen, and I am not sure you do." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So you return. The Earth Mother's quieter gifts are for those who listen, and I am not sure you do." },
     { id = "g_nook", text = "You've found the Nook. Most walk right past it, as most walk past the Earth Mother's quieter gifts, which tells me something about you already." },
     { id = "g_faith", when = { questActive = TODO_QUEST("Test of Faith") }, text = "The planks overlook the Needles. Step off them, if you have faith." },
     { id = "g_endurance", when = { questActive = TODO_QUEST("Test of Endurance") }, text = "The Roguefeather Den, west of Freewind. Take friends, and bring me Grenka's claw." },

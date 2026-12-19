@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Friend is back! Boyle is still holding the flask very level. Boyle would wave, but he must not." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Please do not come close to Boyle. Last time Boyle nearly spilled. Boyle remembers." },
     { id = "g_default", text = "Boyle is holding the flask, and he must not spill it. You can talk, but please do not bump Boyle." },
-    { id = "g_back", when = { metBefore = true }, text = "You came before, and Boyle did not spill it then either." },
+    { id = "g_back", when = { metBefore = true }, text = "Boyle saw you before, and Boyle did not spill it then either." },
   },
   notice = {
     { id = "n_alch", cat = "craft", when = { profession = "Alchemy" },
@@ -311,7 +311,7 @@ P:NPC {
     third = "{name} met Chloe Curthas, a sharp-tongued spectator at the War Quarter's fighting pit.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Good, watch Tyler's feet with me; you're the only one here who listens." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Good, watch Tyler's feet with me; you're the only one here who listens." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Did you learn to watch the feet yet, or are you still staring at the blades?" },
     { id = "g_default", text = "If you've come to watch, watch Tyler's feet. Everyone here stares at the blades, and they miss the whole of it." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the rail? Then you've sense, or at least a taste for blood, and either will do." },
@@ -362,7 +362,7 @@ P:NPC {
     },
     w3_bets = {
       lines = {
-        { id = "w3_bets_1", text = "Of course they do, and Andrew and Marla bet against each other every round and lose to each other in turns. I never wager a copper, because I know who'll win, and knowing takes all the fun out of losing money." },
+        { id = "w3_bets_1", text = "Every night, and Andrew and Marla bet against each other every round and lose to each other in turns. I never wager a copper, because I know who'll win, and knowing takes all the fun out of losing money." },
       },
       choices = {
         { text = "If you know, why not bet and win?", next = "w3_win" },

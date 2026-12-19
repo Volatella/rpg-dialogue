@@ -18,7 +18,7 @@ P:NPC {
 
   greetings = {
     { id = "g_prejlock1", when = { prejudiced = true }, text = "Our ancestors fled Eldre'Thalas so they would never share a hall with your kind again, guest. You'll have my courtesy, and that is all." },
-    { id = "g_prejlock2", when = { prejudiced = true }, text = "I know what you are, and the Council knows it too. Speak plainly, and be gone before the elders hear you are here." },
+    { id = "g_prejlock2", when = { prejudiced = true }, text = "What you are is no secret to me, nor to the Council. Speak plainly, and be gone before the elders hear you are here." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You have kept the Council's peace and kept your creature quiet, and I can't fault you for it. I still remember Tortheldrin, but I no longer see him when I look at you." },
     { id = "g_winds", text = "Winds be with you." },
     { id = "g_stranger", when = { ["not"] = { race = "Skyborne" } }, text = "A guest, and we have few. Winds be with you all the same." },
@@ -26,7 +26,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the Council has argued about nearly everything in that time, though I'll spare you most of it. Winds be with you, and welcome back to Valanaar." },
     { id = "g_away_long", when = { away = 60 }, text = "I had begun to wonder whether the winds had carried you off for good, after {away}. I'm glad they didn't, and I'll say so plainly." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown since we last spoke, and the Council has certainly noticed. They'll want to put you to use, so choose carefully what you agree to." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I hear you left someone on the isle in a fury, and Zephras is small enough that I hear these things by supper. I won't judge it unheard, but I'd like it mended." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "Word reached me that you left someone on the isle in a fury, and Zephras is small enough that I hear these things by supper. I won't judge it unheard, but I'd like it mended." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The isle has been speaking well of you, and I've heard your name from more than one elder this week, which doesn't happen often, so take it as the compliment it is." },
   },
 
@@ -424,7 +424,7 @@ P:NPC {
       },
       choices = {
         { text = "Your people were right to open their doors.", next = "BACK", reply = "I believe so too, though some days the Council makes me doubt it. Thank you, guest.", fx = { opinion = { zep_outsiders = "welcome" }, affinity = 1, align = { order = -1 } } },
-        { text = "Be careful. Not every mainlander means you well.", next = "BACK", reply = "I know it, and I'll keep my eyes open. But I'd rather be careful among friends than safe alone.", fx = { opinion = { zep_outsiders = "wary" }, align = { order = 1 } } },
+        { text = "Be careful. Not every mainlander means you well.", next = "BACK", reply = "Point taken, and I'll keep my eyes open. But I'd rather be careful among friends than safe alone.", fx = { opinion = { zep_outsiders = "wary" }, align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -534,7 +534,7 @@ P:NPC {
       { id = "tr_2", text = "Elaadrin and Ayessa will each tell you the truth as they see it, and each truth will be incomplete. Listen to both, and believe the parts where they agree." },
     },
     watchout = {
-      { id = "wo_1", text = "Mind the drifting islands, for the pylons that hold them are failing, and the ground can drop away beneath you between one breath and the next." },
+      { id = "wo_1", text = "Take care on the drifting islands, for the pylons that hold them are failing, and the ground can drop away beneath you between one breath and the next." },
       { id = "wo_2", text = "Be careful what you say about Lorthuna, and to whom. Some still mourn her and some still follow her, and from the outside they look very much alike." },
     },
     worries = {

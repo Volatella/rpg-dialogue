@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' the boars have been breedin' the whole time ye were away, I'd wager. Welcome back tae the valley." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye were thinning boars fer me no' so long ago, an' now ye've the look o' somebody who hunts bigger game. Good on ye." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Sten Stoutarm says ye've been carryin' letters an' clearin' the hills. The valley could do wi' a few more like ye." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I hear somebody in the valley's sore wi' ye. Out here we settle that sort o' thing over a roast, so think on it." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "The valley's talkin': somebody's sore wi' ye. Out here we settle that sort o' thing over a roast, so think on it." },
   },
 
   notice = {

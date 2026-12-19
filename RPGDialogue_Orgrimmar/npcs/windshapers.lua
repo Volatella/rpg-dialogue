@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The winds brought you back to the Hold, friend, and I find I am truly glad of it. Sit with me, if the Warchief's errands allow." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned to the Hold. Speak plainly and briefly, please; the Warchief's guards are listening, and so, today, am I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in the Hold, I see. Speak plainly and briefly, please; the Warchief's guards are listening, and so, today, am I." },
     { id = "g_default", text = "Winds be with you, friend of the Horde. You may speak freely here, though the Warchief's guards will listen as freely." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned to the Hold, and the winds brought you back unharmed. Sit with me a while, if your errands allow it." },
     { id = "g_sky", when = { race = "Skyborne" }, text = "Winds be with you, child of Zephras. It eases my heart to see one of our own walk into this hall with a straight back." },
@@ -316,7 +316,7 @@ P:NPC {
     },
     orcs = {
       lines = {
-        { id = "or_default", text = "That they shout when they're pleased and shout louder when they're angry, so you have to watch their faces. And that each of them seems to have lost something in the wars, which makes me think we have more in common than either of us expected." },
+        { id = "or_default", text = "I've learned they shout when they're pleased and shout louder when they're angry, so you have to watch their faces. And that each of them seems to have lost something in the wars, which makes me think we have more in common than either of us expected." },
       },
       choices = {
         { text = "What did your people lose?", next = "orcs_lost" },

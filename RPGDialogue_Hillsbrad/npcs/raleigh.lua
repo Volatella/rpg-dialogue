@@ -58,7 +58,7 @@ P:NPC {
       lines = { { id = "prejwhy_default", text = "In the Monastery's yard, with a straw man in a black robe and a torch in every recruit's hand. We practised on the straw man for a month, and then one day it wasn't straw, and nobody ever told us whether he'd been a warlock at all." } },
       choices = {
         { text = "You followed orders. The blame belongs to the men who gave them.", next = "BACK", reply = "That's kind, and I've told myself the same a hundred nights running. It hasn't helped yet, but perhaps it sounds truer coming from someone else.", fx = { align = { order = 1 } } },
-        { text = "You held the torch. Some of that blame is yours to carry.", next = "BACK", reply = "I know it, and I carry it every day. You're the first who's said it to my face, and I think I'm grateful for that.", fx = { align = { order = -1 } } },
+        { text = "You held the torch. Some of that blame is yours to carry.", next = "BACK", reply = "I carry that every day. You're the first who's said it to my face, and I think I'm grateful for that.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Raleigh.", next = "BACK" },
       },
     },
@@ -150,7 +150,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Very likely, and I'd have carried the torch, once. The Crusade calls anything it doesn't understand a corruption, and it understands less every year. I left because I couldn't tell the difference anymore between cleansing a village and burning it." } },
       choices = {
         { text = "You left. That took more courage than staying.", next = "BACK", reply = "Courage, or only a bad stomach, I've never been sure. Thank you all the same; it's a kind thing to say to a man who still dreams of smoke.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A man who carried torches should answer for them.", next = "BACK", reply = "I know it, and I answer for them every night on my knees. If the Light has a sterner court than that, I'll stand before it too.", fx = { align = { honor = 1 } } },
+        { text = "A man who carried torches should answer for them.", next = "BACK", reply = "Every night I answer for them on my knees. If the Light has a sterner court than that, I'll stand before it too.", fx = { align = { honor = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -271,7 +271,7 @@ P:NPC {
         { id = "h_cl_cath", tags = { "news" }, when = { cleared = "Scarlet Cathedral", faction = "Alliance" },
           text = "You've stood in the cathedral and come back down its steps, and I can see it on you. I knelt at that altar for six years, and I never thought I'd be glad to hear it had gone quiet." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "Close the door, and I'll ask you plainly: were you sent by the Crusade? You move like the men they send for those of us who left." },
-        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "I know what you are. The Crusade would have burned you before you finished speaking, and once I'd have lit the pyre myself, which is something I think about more than I'd like." },
+        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "I can see what you are. The Crusade would have burned you before you finished speaking, and once I'd have lit the pyre myself, which is something I think about more than I'd like." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You stand like a soldier, and I used to drill men to stand like that, under a red banner I'd rather not name. Close the door, please, and sit with your back to the wall if it makes you easier." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You came up the stairs quietly, hunter, which I'm grateful for. The Crusade used trackers to find those of us who left, so you'll pardon me if I check the window." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A druid of the kaldorei, here in Southshore. I spent years being told your kind were heathens, and I'm ashamed of how readily I believed it." },

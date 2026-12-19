@@ -217,7 +217,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Everyone's fears, counted out in gold and silver. A shaman's deposit would be interesting, though I'd wager your spirits don't use coin." } },
       choices = {
-        { text = "A careful bank keeps a careful kingdom, Newton.", next = "BACK", reply = "I keep this one very carefully, I assure you. Thank you.", fx = { align = { order = 1 } } },
+        { text = "A careful bank keeps a careful kingdom, Newton.", next = "BACK", reply = "This one I'll guard very carefully, I assure you. Thank you.", fx = { align = { order = 1 } } },
         { text = "Hoarding coin out of fear? That's no way to live, Newton.", next = "BACK", reply = "Perhaps, but fear keeps my vault full. I'll not argue with it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -295,7 +295,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "That the Silver Hand has been everywhere, and lost more than it kept. I've seen boxes left untouched for years, and I keep them, because someone might come back." } },
+      lines = { { id = "xapala_default", text = "I know the Silver Hand has been everywhere, and lost more than it kept. I've seen boxes left untouched for years, and I keep them, because someone might come back." } },
       choices = {
         { text = "Keep them, Newton. Some of us will come home.", next = "BACK", reply = "I will. That's what the vault is for.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If no one comes back, the boxes should go to the living.", next = "BACK", reply = "They will, eventually, but not yet. Someone might still come.", fx = { align = { honor = -1 } } },
@@ -746,7 +746,7 @@ P:NPC {
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Darkmoon Faire's folk put strange things up for auction now and then, and I always sell them. Last month it was a cursed bell, and the buyer's never complained, because he's never been seen again." } },
     gadgetzan = { { id = "tp_gadgetzan", text = "The goblins of Gadgetzan sell everything they can lift and some things they can't. I've learned a few tricks of theatre from them, and I use them every day." } },
     background = { { id = "tp_bg", text = "I started as a clerk in this hall, carrying parcels to the post, and talked my way onto the podium. It's the best job in the city for a man who likes the sound of his own voice." } },
-    _none = { { id = "tp_none", text = "Never heard of it, friend, and if it were worth anything, I would have." } },
+    _none = { { id = "tp_none", text = "Name means nothing to me, friend, and if it were worth anything, I would have." } },
   },
 }
 

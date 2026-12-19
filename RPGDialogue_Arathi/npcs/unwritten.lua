@@ -45,7 +45,7 @@ P:NPC {
       },
     },
     q7_camp2 = {
-      lines = { { id = "q7_camp2_l", text = "That the prisoners didn't run when the gates fell; they stood up straight, every one of them, as if they'd only been waiting to remember how. I've fought orcs ever since, and I've never once forgotten that." } },
+      lines = { { id = "q7_camp2_l", text = "I remember that the prisoners didn't run when the gates fell; they stood up straight, every one of them, as if they'd only been waiting to remember how. I've fought orcs ever since, and I've never once forgotten that." } },
       choices = {
         { text = "That's a strange thing to admire in an enemy.", next = "BACK", reply = "Perhaps. But I'll take an enemy who stands up over one who crawls, every time." },
         { text = "Let's talk of something else.", next = "BACK" },
@@ -341,7 +341,7 @@ P:NPC {
   topics = {
     stromgarde = { { id = "xtp_sg", text = "They ride out of the ruins and steal my sausages. Very unprofessional." } },
     syndicate = { { id = "xtp_sy", text = "Bandits with family crests. They still don't pay for what they take." } },
-    _none = { { id = "tp_none", text = "Never heard of it, but if you find it, I'll sell it." } },
+    _none = { { id = "tp_none", text = "Can't say I've heard of it, but if you find it, I'll sell it." } },
   },
 }
 
@@ -664,7 +664,7 @@ P:NPC {
     q7_road2 = {
       lines = { { id = "q7_road2_l", text = "To cut Ironforge off from the north, the officers say, and it worked well enough. Stromgarde's aid used to come over that bridge, and now it comes by ship or not at all, mostly not at all." } },
       choices = {
-        { text = "The Dark Irons are no kin of mine. I'm sorry for it.", next = "BACK", when = { race = "Dwarf" }, reply = "I know that, friend. Your Ironforge kin have had worse from them than we have." },
+        { text = "The Dark Irons are no kin of mine. I'm sorry for it.", next = "BACK", when = { race = "Dwarf" }, reply = "True enough, friend. Your Ironforge kin have had worse from them than we have." },
         { text = "Then the Pointe really does stand alone.", next = "BACK", reply = "Near enough. We hold on all the tighter for it." },
         { text = "Let's talk of something else.", next = "BACK" },
       },
@@ -798,7 +798,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, friend, and the Earth Mother smiles on you. Sit with me among the hides, for your company is welcome here." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Walk gently among the hides, for they are drying, and I would rather you did not disturb them, or me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you come. Walk gently among the hides, for they are drying, and I would rather you did not disturb them, or me." },
     { id = "g_default", text = "Walk gently, friend. The hides are drying, and so am I." },
     { id = "g_back", when = { metBefore = true }, text = "You return. The Earth Mother smiles on you." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("Elemental Leatherworking") }, text = "Bring me the elements' gifts, and I will teach you to bind them into leather." },
@@ -1076,7 +1076,7 @@ P:NPC {
         { id = "xr1", text = "Refuge Pointe can barely protect itself. Their soldiers ride past now and then, wave, and ride on, and once they helped themselves to a sack of our grain on the way." },
       },
       choices = {
-        { text = "A farm needs its own sword. Good on you.", next = "BACK", reply = "I keep telling the militia that, between their naps.", fx = { align = { order = -1 } } },
+        { text = "A farm needs its own sword. Good on you.", next = "BACK", reply = "That's what I tell the militia, between their naps.", fx = { align = { order = -1 } } },
         { text = "You should stand with Stromgarde, together.", next = "BACK", reply = "Maybe, if Stromgarde ever stands still long enough to be stood with.", fx = { align = { order = 1 } } },
       },
     },
@@ -1085,7 +1085,7 @@ P:NPC {
     sea = { { id = "ycarfardeldabyrie1", text = "I've never seen it. Marcel says it's a big lake. I want to see for myself." } },
     kenata = { { id = "yarfardeldabyrie3", text = "My mother. The hardest woman in Arathi." } },
     stromgarde = { { id = "xtp_sg", text = "Proud lords on a hill. We grow their bread and they forget our names." } },
-    trolls = { { id = "xtp_tr", text = "Witherbark. They come at night with drums, and the dogs know before we do." } }, _none = { { id = "tp_none", text = "Never heard of it, and I'd rather not. Ask Marcel, he knows less than me." } } },
+    trolls = { { id = "xtp_tr", text = "Witherbark. They come at night with drums, and the dogs know before we do." } }, _none = { { id = "tp_none", text = "Means nothing to me, and I'd rather it didn't. Ask Marcel, he knows less than me." } } },
 }
 
 P:NPC {

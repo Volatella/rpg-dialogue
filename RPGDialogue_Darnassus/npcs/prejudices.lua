@@ -18,10 +18,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came in by a different path today. Good; you're learning, and I find I'm glad to see you back in the shade." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came in the same way again. Say what you need and leave by a different path, or I'll stop speaking to you altogether." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "A new path in today. Good; you're learning, and I find I'm glad to see you back in the shade." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The same way in, again. Say what you need and leave by a different path, or I'll stop speaking to you altogether." },
     { id = "g_default", text = "Keep to the shade if you want a word with me; I don't care to be seen talking in the open." },
-    { id = "g_back", when = { metBefore = true }, text = "You came in the same way as last time. Vary your path, or someone will learn it." },
+    { id = "g_back", when = { metBefore = true }, text = "That's the very route you took last time. Vary your path, or someone will learn it." },
     { id = "g_human", when = { race = "Human" }, priority = 5,
       text = "A human in the Enclave. Stand where I can see your hands, and we'll get along well enough." },
     { id = "g_human_back", when = { race = "Human", metBefore = true }, priority = 6,
@@ -292,7 +292,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and your boots are clean. Come in, then, and mind the moss as you did before; you've learned something, at least." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, the visitor returns. Stay on the stones, keep off the moss, and keep your questions short; I've little patience left today." },
-    { id = "g_default", text = "Mind the moss as you come in; it took longer to grow than you've been alive, most likely." },
+    { id = "g_default", text = "Tread lightly on the moss as you come in; it took longer to grow than you've been alive, most likely." },
     { id = "g_back", when = { metBefore = true }, text = "Your boots are cleaner this time, so you may come closer." },
     { id = "g_dwarf", when = { race = "Dwarf" }, priority = 5,
       text = "A dwarf. Wipe your boots, keep your pick on your belt, and don't look at my floor as if you're wondering what's under it." },

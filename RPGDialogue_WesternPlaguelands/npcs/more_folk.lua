@@ -285,7 +285,7 @@ P:NPC {
     scourge_school = {
       big = true,
       lines = {
-        { id = "ss_default", text = "I know. I watch the boats come and go from the island, carrying new students in and nothing out. If you're going in, burn it to the ground, and I'll go with you in spirit." },
+        { id = "ss_default", text = "Believe me, I know. I watch the boats come and go from the island, carrying new students in and nothing out. If you're going in, burn it to the ground, and I'll go with you in spirit." },
       },
       choices = {
         { text = "I'll see it cleansed, Rory.", next = "BACK", reply = "Cleansed. Aye, that'd do. Go on, then, and good luck.", fx = { align = { light = 1 } } },
@@ -753,10 +753,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have returned, and kept your word. A magistrate learns to value that above all else, and I value you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Returned, and your word kept. A magistrate learns to value that above all else, and I value you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. A magistrate learns to distrust those who promise much, and I have learned to distrust you." },
     { id = "g_default", text = "Some were spared the anguish that memories provide. I was not, and so I have had time to think." },
-    { id = "g_back", when = { metBefore = true }, text = "You have returned. Good. A magistrate learns to distrust those who promise and are not seen again." },
+    { id = "g_back", when = { metBefore = true }, text = "Good, you've come back. A magistrate learns to distrust those who promise and are not seen again." },
     { id = "g_keepsake", when = { questActive = TODO_QUEST("The Human, Ras Frostwhisper") }, text = "A keepsake of remembrance is a rare find, {class}. Have you been to Stromgarde?" },
     { id = "g_lich", when = { questActive = TODO_QUEST("The Lich, Ras Frostwhisper") }, text = "You carry the means to make him a man again. Then go below, and finish what this town could not." },
   },
@@ -979,7 +979,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Aye? What else are ye after?" },
         { id = "h_again2", text = "I've nae other custom to mind, so ask." },
-        { id = "h_again3", text = "Mind the bellows, they're loud. Or they were." },
+        { id = "h_again3", text = "Careful of the bellows, they're loud. Or they were." },
       },
       choices = {
         { text = "A smith's plans should work as well as he says they do.", next = "BACK", reply = "Right ye are, that's the forge's own law, an' I've never sold a plan I wouldnae hammer myself.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1359,7 +1359,7 @@ P:NPC {
       lines = { { id = "c2_default", text = "Is that silly? I'd rather lose. If I won, there'd be nothing to do but go home, and it's quiet at home." } },
       choices = {
         { text = "No. Stay with your friend. That matters more.", next = "BACK", reply = "I thought so. I'll tell her I don't mind losing. She won't believe me.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "A bit. Rules matter, even between friends.", next = "BACK", reply = "I know. I'll say it to her again. She'll say guh isn't the same as go.", fx = { align = { honor = 1 } } },
+        { text = "A bit. Rules matter, even between friends.", next = "BACK", reply = "Fine. I'll say it to her again. She'll say guh isn't the same as go.", fx = { align = { honor = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

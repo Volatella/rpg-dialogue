@@ -245,7 +245,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Ye've no mail fer me, I don't suppose? No? Then I've some fer ye." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' I've had naught but green recruits through here the whole time. Good tae see a face that's been about a bit." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye were green as the rest when ye first came tae my post, an' look at ye now. I'll stop complainin' about recruits fer a day, on yer account." },
-    { id = "g_word_helped", when = { word = "helped" }, text = "I hear ye've been helpin' folk about the valley. That's the kind o' sturdy I've been askin' fer all along." },
+    { id = "g_word_helped", when = { word = "helped" }, text = "Word is ye've been helpin' folk about the valley. That's the kind o' sturdy I've been askin' fer all along." },
   },
 
   notice = {
@@ -263,7 +263,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "They trouble everythin' that can be eaten, an' they're no' fussy about what that is. The boars an' wolves have learned tae keep clear o' the trogg caves, which is more sense than half my recruits have." } },
       choices = {
-        { text = "Then the troggs must be driven back, for the beasts' sake too.", next = "BACK", reply = "Aye, an' the boars will thank ye in their own grunty way, so go an' drive the troggs back, an' leave the beasts tae eat in peace.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Then the troggs must be driven back, for the beasts' sake too.", next = "BACK", reply = "Right ye are, an' the boars will thank ye in their own grunty way, so go an' drive the troggs back, an' leave the beasts tae eat in peace.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Troggs are hungry beasts as well. Hunger isn't wickedness.", next = "BACK", reply = "Maybe it isnae, but they're hungry for my recruits an' my crates, an' I'll no' be sharin' either wi' them, druid or no.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -567,8 +567,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Aye, an' so do the Frostmane, for their seers deal in dark things o' their own up in the caves. I'll say this, though: if ye're goin' up against the trolls, I'd sooner yer creature was in front o' ye than behind me." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Aye, an' so do the Frostmane, for their seers deal in dark things o' their own up in the caves. Now I've seen yer demon up close, I'll say this much: I'd sooner it was in front o' ye on the troll path than behind me, an' I'd thank ye tae walk it round the far side o' my fire." },
+        { id = "xlock_default", text = "So do the Frostmane, mind, for their seers deal in dark things o' their own up in the caves. I'll say this, though: if ye're goin' up against the trolls, I'd sooner yer creature was in front o' ye than behind me." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Och, so do the Frostmane, for their seers deal in dark things o' their own up in the caves. Now I've seen yer demon up close, I'll say this much: I'd sooner it was in front o' ye on the troll path than behind me, an' I'd thank ye tae walk it round the far side o' my fire." },
       },
       choices = {
         { text = "I'll fight the trolls fairly, with or without my companion.", next = "BACK", reply = "I'll take ye at yer word. The Frostmane have enough dark things o' their own wi'out us bringin' more tae the hills.", fx = { align = { honor = 1 } } },
@@ -778,7 +778,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Some'll say ye're a credit tae Khaz Modan, listenin' tae the stone the Titans shaped. Others'll say ye've been drinkin' wi' Wildhammers an' come home strange. I'll write ye down as useful, which is the kindest word the Senate understands." } },
       choices = {
         { text = "Write me down as loyal, too. I serve Ironforge.", next = "BACK", reply = "I'll write it down, an' underline it, for loyalty's what the Senate wants tae hear, an' it'll keep the grumblers quiet for a while.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Write what you like. The stone answers to no Senate.", next = "BACK", reply = "Aye, an' I'll write that down too, though I'll leave it out o' the official report, for the Senate's no' ready tae hear it.", fx = { align = { order = -1 } } },
+        { text = "Write what you like. The stone answers to no Senate.", next = "BACK", reply = "Ha! I'll write that down too, though I'll leave it out o' the official report, for the Senate's no' ready tae hear it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1069,7 +1069,7 @@ P:NPC {
     },
     hu_x_fail = {
       lines = {
-        { id = "huxf_default", text = "Aye, an' then ye'll cough an' ask for a jug o' water like the rest. Come back when ye've a dwarven throat on ye." },
+        { id = "huxf_default", text = "Will ye, now? Then ye'll cough an' ask for a jug o' water like the rest. Come back when ye've a dwarven throat on ye." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1459,7 +1459,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, an' ye look like ye've earned a mug twice over. Sit by the fire an' I'll fetch it." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've grown a good deal sturdier since ye first warmed yer hands in here. The Thunderbrews would say it's the ale, an' I'd not argue." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Folk about Kharanos have been sayin' kind things o' ye over their mugs. That's earned ye one on the house, in spirit at least." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I hear ye've got somebody in Kharanos fair riled. Leave it at the door, friend, fer this fire's fer warmin', no' fer feudin'." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "The whole tavern's sayin' ye've got somebody in Kharanos fair riled. Leave it at the door, friend, fer this fire's fer warmin', no' fer feudin'." },
   },
 
   notice = {
@@ -1539,7 +1539,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Too many, an' they come in wi' trogg bites an' frostbite an' worse, an' Maxan Anvol, the priest upstairs, does what he can between lessons. I keep the corner table free fer the worst of them, an' I keep the ale flowin', for that helps more than ye'd think." } },
       choices = {
         { text = "Then I'll take the corner table tonight and see to them.", next = "BACK", reply = "Bless ye. I'll bring ye a bowl o' stew while ye work; the worst o' them need a healer more than my ale.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Ale won't mend a trogg bite. They need a healer, not a mug.", next = "BACK", reply = "Aye, an' the corner table's kept free for that, so a healer can find them, but the ale helps them sit still while ye work.", fx = { align = { light = -1 } } },
+        { text = "Ale won't mend a trogg bite. They need a healer, not a mug.", next = "BACK", reply = "True enough, an' the corner table's kept free for that, so a healer can find them, but the ale helps them sit still while ye work.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Belm.", next = "BACK" },
       },
     },

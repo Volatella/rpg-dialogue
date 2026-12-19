@@ -339,7 +339,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "wsi_default", text = "I have, and it's not mine to give you, because I'm too old and too fond of my students to be honest about them. There's a man called Klannoc Macleod on Fray Island, off the coast of the Barrens, who runs a fighting ring, and he will tell you exactly what you are." },
-        { id = "wsi_done", when = { questDone = TODO_QUEST("The Affray") }, text = "You came back from Fray Island standing in a new way; Klannoc's Affray has taught you the berserker's stance. Now you must learn when not to use it, which he won't have bothered to teach you." },
+        { id = "wsi_done", when = { questDone = TODO_QUEST("The Affray") }, text = "Fray Island has changed how you stand; Klannoc's Affray has taught you the berserker's stance. Now you must learn when not to use it, which he won't have bothered to teach you." },
       },
       choices = {
         { text = "What happens in Klannoc's ring?", next = "ws_affray" },
@@ -967,7 +967,7 @@ P:NPC {
     },
 
     list = {
-      lines = { { id = "li_default", text = "I keep a list of the ones I trained who didn't come back. It's long, and longer since the Blackrock orcs came down into Redridge, and I read it every morning before the recruits arrive." } },
+      lines = { { id = "li_default", text = "There's a list in my desk of the ones I trained who didn't come back. It's long, and longer since the Blackrock orcs came down into Redridge, and I read it every morning before the recruits arrive." } },
       choices = {
         { text = "That's a heavy thing to carry.", next = "list_heavy" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -1024,8 +1024,8 @@ P:NPC {
     },
     ag_dungeon = {
       lines = {
-        { id = "agdn_default", text = "Of course they do, because you're the one in the heavy armour and they're the ones in cloth. Go first, then, and remember that in the Deadmines or the Stockade the walls are close and the pulls are thick, so find your corner before you call them to you." },
-        { id = "agdn_old", when = { minLevel = 40 }, text = "Of course they do, and they'll keep asking all the way to Blackrock Depths, because a good defender is the rarest thing in any party. Find your corner before you call them, and never pull what you can't see the end of." },
+        { id = "agdn_default", text = "They do, and rightly, because you're the one in the heavy armour and they're the ones in cloth. Go first, then, and remember that in the Deadmines or the Stockade the walls are close and the pulls are thick, so find your corner before you call them to you." },
+        { id = "agdn_old", when = { minLevel = 40 }, text = "They always do, and they'll keep asking all the way to Blackrock Depths, because a good defender is the rarest thing in any party. Find your corner before you call them, and never pull what you can't see the end of." },
       },
       choices = { { text = "Find my corner first. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },

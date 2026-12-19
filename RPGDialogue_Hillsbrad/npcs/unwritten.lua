@@ -626,7 +626,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "Smithers, caretaker of this yard. I dig the graves and keep them tidy, and these days I keep an eye on them too." } },
-      again = { { id = "h_again", text = "Mind the spade; I've a grave half dug." } },
+      again = { { id = "h_again", text = "Careful round the spade; I've a grave half dug." } },
       choices = {
         { text = "How many graves have you dug since the plague?", next = "xcount" },
         { text = "Has anything ever risen in your yard?", next = "xrisen" },
@@ -1319,7 +1319,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Throm-ka, friend. You return to the gates of Frostwolf country, and the Frostwolves are glad of a warrior with your honor." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The Frostwolves have judged you, and they find you lacking. Speak your business, and be quick." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You show your face again. The Frostwolves have judged you, and they find you lacking. Speak your business, and be quick." },
     { id = "g_default", text = "Throm-ka, {class}. You come to the gates of Frostwolf country, and the Frostwolves will judge whether you belong." },
     { id = "g_orc", when = { race = "Orc" }, text = "Lok'tar, {g:brother|sister}. Frostwolf blood or not, an orc is welcome at these gates." },
   },
@@ -1993,7 +1993,7 @@ P:NPC {
     third = "{name} met Captain Armando Ossex of the Stormpike Guard at the gates of Alterac Valley.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again. Vanndar needs blades like yours, and I'll tell him so if he asks." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Glad you're back. Vanndar needs blades like yours, and I'll tell him so if he asks." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. State your business and keep it short, because I've no patience for you today." },
     { id = "g_default", text = "Halt and state your business. If it's the valley, Vanndar needs every blade he can get." },
     { id = "g_horde", when = { faction = "Horde" }, text = "You're a long way from the Frostwolves' side, and I'd advise you to keep walking." },

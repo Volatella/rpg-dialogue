@@ -227,7 +227,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I'd be grateful if it did, though I'll admit I'd feel daft thankin' a puddle. The old Ironforge smiths say water an' steel are enemies by nature, an' I've no reason tae doubt them in this swamp. If ye can make peace between them, I'll name a rifle after ye." } },
       choices = {
         { text = "A gunsmith should sell oil with every gun in this swamp.", next = "BACK", reply = "Aye, an' I tell every customer so, for a rusted gun is worse than nae gun at all.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Let them buy oil later. More profit for you that way.", next = "BACK", reply = "Aye, an' they'd come back cursin' my name wi' a seized trigger. No, thank ye.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Let them buy oil later. More profit for you that way.", next = "BACK", reply = "Ha! An' they'd come back cursin' my name wi' a seized trigger. No, thank ye.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Oil your rifles properly. That's the dwarven way.", next = "BACK", reply = "Now that's a dwarf talkin', or near enough. Oil an' rags an' a bit o' stubbornness, an' a rifle will outlast any swamp.", fx = { align = { order = 1 } } },
         { text = "I'll make peace with the water. Old feuds can end.", next = "BACK", reply = "Make peace wi' the water? I'll believe that when I see a barrel that doesnae rust. Ye're welcome tae try, though.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -747,7 +747,7 @@ P:NPC {
 
     garrison = {
       lines = {
-        { id = "ga_default", text = "Of course they know, and they let me be, because half their scouts buy from me. Captain Stoutfist pretends I don't exist, which is the best kind of permission." },
+        { id = "ga_default", text = "Naturally they know, and they let me be, because half their scouts buy from me. Captain Stoutfist pretends I don't exist, which is the best kind of permission." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },

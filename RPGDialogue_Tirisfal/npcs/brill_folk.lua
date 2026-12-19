@@ -21,7 +21,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, {name}, back with Scarlet rings in your pockets, I trust. The Dark Lady's lieutenant would approve of you, and so do I." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "I know your face. Stand straight when you pass the town hall, {class}, because your name is in my book, and not kindly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "I've seen your face before. Stand straight when you pass the town hall, {class}, because your name is in my book, and not kindly." },
     { id = "g_default", text = "Stand straight when you pass the town hall, {class}. The Dark Lady's lieutenant has eyes in Brill, and I am one pair of them." },
     { id = "g_back", when = { metBefore = true }, text = "Your pockets had better clink, because I've an empty box waiting for Scarlet rings." },
     { id = "g_away", when = { away = 14 }, text = "While you were off for {away}, the Crusade spent every day of it marching about in our fields. I trust you've been killing some of them somewhere else." },
@@ -252,7 +252,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Sitting straight in the saddle now, I see. The horses have noticed, and they're glad to see you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in the stables? Mind the hooves, take your lesson, and try not to frighten the beasts this time." },
-    { id = "g_default", text = "Mind the hooves. They don't kick, but they don't look where they step either." },
+    { id = "g_default", text = "Watch the hooves. They don't kick, but they don't look where they step either." },
     { id = "g_mounted", when = { mounted = true, metBefore = true }, text = "Sitting straighter than you did, I see. Your horse has noticed, even if you haven't." },
   },
 
@@ -380,6 +380,6 @@ P:NPC {
   topics = {
     forsaken = { { id = "tp_forsaken", text = "We rose with nothing, and the Dark Lady gave us back a town, a cause and, in time, a horse apiece for those who earned one. That's more than most kings managed." } },
     lordaeron = { { id = "tp_lordaeron", text = "Lordaeron had the finest horses in the north once, and its knights rode them proudly. I teach their bones now, and I like to think the bones remember the roads." } },
-    _none = { { id = "tp_none", text = "I know horses, and very little else. Ask Zachariah Post, or ask Magistrate Sevren." } },
+    _none = { { id = "tp_none", text = "Horses I know, and very little else. Ask Zachariah Post, or ask Magistrate Sevren." } },
   },
 }

@@ -171,7 +171,7 @@ P:NPC {
 
     xhome = {
       lines = {
-        { id = "xh_default", text = "Of course! It goes back to Valanaar whenever it comes in. Though everyone I've seen step off it looks as if they've no intention of going back soon, so you'd be the first." },
+        { id = "xh_default", text = "Oh, yes! It goes back to Valanaar whenever it comes in. Though everyone I've seen step off it looks as if they've no intention of going back soon, so you'd be the first." },
       },
       choices = {
         { text = "There's not much left to go back to.", next = "BACK", fx = { affinity = 1 } },
@@ -201,7 +201,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the landing, the ship and the way to every exit, and a little gossip besides. What would you like?" } },
+    knows = { { id = "tp_knows", text = "I can tell you of the landing, the ship and the way to every exit, and a little gossip besides. What would you like?" } },
     advice = { { id = "tp_ad", text = "Walk, don't run, and always know where the nearest magus is. That's the whole of the procedure, really." } },
     dalaran = { { id = "tp_dalaran", text = "Welcome, welcome, and yes, it's still being rebuilt, and no, that tower isn't supposed to lean like that! We're doing our best, and the dome came down only lately, so mind the scaffolding and smile at the magi." } },
     kirin_tor = { { id = "tp_kirin_tor", text = "The Kirin Tor run Dalaran, and they're very wise and very busy, so please don't interrupt any of them mid-spell. I'm one rung below an archmage, which means I get all the greeting and none of the authority." } },
@@ -618,7 +618,7 @@ P:NPC {
       },
     },
     q7_apprentice2 = {
-      lines = { { id = "q7_apprentice2_l", text = "That the shape is not cast, it is asked for, and the land decides whether to answer. He still comes by on his free days to water the seedlings, and I think he is waiting for the land to notice him, which may be the best lesson this city has to offer." } },
+      lines = { { id = "q7_apprentice2_l", text = "I told him that the shape is not cast, it is asked for, and the land decides whether to answer. He still comes by on his free days to water the seedlings, and I think he is waiting for the land to notice him, which may be the best lesson this city has to offer." } },
       choices = {
         { text = "Maybe it will, one day.", next = "BACK", reply = "Perhaps. The land is patient, and so, I am learning, is he." },
         { text = "Let me ask about something else.", next = "BACK" },

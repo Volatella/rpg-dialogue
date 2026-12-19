@@ -147,7 +147,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Whether a mind that has been touched by something old and hungry can ever be called back, paladin. I ask for a friend, or so I tell myself, and the druids have no remedy, and the silithid do not wait while I search for one." } },
       choices = {
         { text = "The Light can mend what seems lost. Don't give up hope.", next = "BACK", reply = "I will try not to, for her sake, though every week the hope grows a little thinner and harder to hold.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Some things can't be called back. Duty must come first.", next = "BACK", reply = "I know, and that is the answer I give myself each morning, but it is a cold one to hear from someone else's mouth.", fx = { align = { light = -1 } } },
+        { text = "Some things can't be called back. Duty must come first.", next = "BACK", reply = "It is the answer I give myself each morning, but it is a cold one to hear from someone else's mouth.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -213,7 +213,7 @@ P:NPC {
           text = "A rogue. Vish Kozus will have marked you before you reached the gate, so do not take it amiss if he watches you; he watches everyone twice since... since the dig went wrong." },
         { id = "h_magecl", when = { class = "MAGE" },
           text = "The arcane lies thick and strange in this desert, and the crystals out in the sand sing with it; Larksbane will tell you more than I can, if you have the patience for a dwarf." },
-        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I know the scent of the Legion, warlock; my people have remembered it for ten thousand years. Say what you have come to say, and then take that thing out of the Hold." },
+        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "The scent of the Legion is not lost on me, warlock; my people have remembered it for ten thousand years. Say what you have come to say, and then take that thing out of the Hold." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Ishnu-alah, and I find I mean it, which surprises me. Keep your shadow quiet, and we will speak as we have before." },
         { id = "h_lockcl", when = { class = "WARLOCK" },
           text = "You stand on the Circle's ground with something cold in your shadow. You are welcome so long as you fight what threatens the Hold, but the Twilight's Hammer began, I think, with people who were sure they could master what they summoned." },
@@ -572,7 +572,7 @@ P:NPC {
       { id = "rg_priest", when = { class = "PRIEST" }, text = "You remind me of her a little, and I find I do not mind it as much as I thought I would. That may be the kindest thing I can say to anyone just now." },
     },
     confide = {
-      { id = "cf_1", text = "I keep Natalia's field notes in a chest beneath my cot, and I have not been able to read past her first weeks here. Her hand changes after that, and I am afraid of what I will find." },
+      { id = "cf_1", text = "Natalia's field notes lie in a chest beneath my cot, and I have not been able to read past her first weeks here. Her hand changes after that, and I am afraid of what I will find." },
       { id = "cf_2", text = "I am no longer certain I am the right one to command this Hold, but there is no one in Moonglade I would trust to take it from me." },
     },
     trust = {
@@ -589,7 +589,7 @@ P:NPC {
     },
     hopes = {
       { id = "hp_1", text = "Elune willing, I will bring her home, whatever is left of her, and lay her somewhere green beneath the moon. After that I would be content to hold this wall until I fall." },
-      { id = "hp_2", text = "That the Scarab Wall holds for another thousand years, and that no one in this Hold ever has to learn what lies behind it." },
+      { id = "hp_2", text = "I pray the Scarab Wall holds for another thousand years, and that no one in this Hold ever has to learn what lies behind it." },
     },
     favor = {
       { id = "fv_1", text = "If you go near Hive'Regal, look for any sign of her, a scrap of robe or a word scratched in the stone. Bring it to me and to no one else." },
@@ -622,12 +622,12 @@ P:NPC {
   greetings = {
 
     { id = "g_rep1", when = { rep = { faction = "Cenarion Circle", min = "Honored" } }, text = "Back from the sands, and with the Circle's good word behind you. That makes you the only reliable thing in this desert." },
-    { id = "g_default", text = "Mind the crates, friend; half of them are full of rocks, and the other half are full of more interesting rocks." },
+    { id = "g_default", text = "Careful wi' the crates, friend; half of them are full of rocks, and the other half are full of more interesting rocks." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, good, you're here. Come and listen to this sample and tell me I'm imagining things." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "It's quieter at night, so ye can hear it properly. Shh, now." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, an' the hum's grown louder in that time, I'd swear it on my hammer an' my good name both. Come an' listen, an' tell me I'm wrong." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've grown a fair bit since ye last came by my crates, an' I can feel it the way I feel a seam o' good ore. The crystals might take notice o' ye now, so mind yerself near them." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear ye talked someone at the Hold round tae yer view, which is more than I've managed wi' the Circle about my crystals. Mebbe ye could put in a word for a dwarf wi' a feelin'." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Somebody tells me ye talked someone at the Hold round tae yer view, which is more than I've managed wi' the Circle about my crystals. Mebbe ye could put in a word for a dwarf wi' a feelin'." },
   },
 
   notice = {
@@ -725,7 +725,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "I'd like tae know that masel', because they hum for the Twilight's Hammer too, an' I'd hate tae think ye had anythin' in common wi' them. It's somethin' in yer power, Light or shadow, an' the rocks o' Silithus are listenin' for it." } },
       choices = {
-        { text = "Then let them hear the Light, and nothing the cult brings.", next = "BACK", reply = "Aye, an' I'll pray ye're right, because I'd hate tae think the stones have already made their choice.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then let them hear the Light, and nothing the cult brings.", next = "BACK", reply = "Och, I'll pray ye're right, because I'd hate tae think the stones have already made their choice.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Shadow speaks louder here. Perhaps the stones prefer it.", next = "BACK", reply = "That's exactly what worries me, an' I'll thank ye not tae test it anywhere near my samples.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -919,7 +919,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     prism = {
-      lines = { { id = "pz_default", text = "That the crystals are how something talks to the silithid, from a very long way off, and that the key to listening in isn't anything we can lay hands on yet. The one clue on the surface looks grim, and I'll say no more until I'm sure." } },
+      lines = { { id = "pz_default", text = "My guess is that the crystals are how something talks to the silithid, from a very long way off, and that the key to listening in isn't anything we can lay hands on yet. The one clue on the surface looks grim, and I'll say no more until I'm sure." } },
       choices = { { text = "I'll be ready when you are.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     x_mage = {
@@ -1049,7 +1049,7 @@ P:NPC {
       { id = "wo_2", text = "Dinnae sleep wi' yer head on the sand near a hive. I mean that, friend, for the dreams ye get there are no' yer own." },
     },
     worries = {
-      { id = "wy_1", text = "That the hum is countin' down to somethin', an' that I'll work out what it is about a day too late. That's the whole of it, an' it's plenty." },
+      { id = "wy_1", text = "I'm feared the hum is countin' down to somethin', an' that I'll work out what it is about a day too late. That's the whole of it, an' it's plenty." },
       { id = "wy_2", text = "That Natalia heard somethin' in the stones I taught her to listen to. If I started her down that road, I'll carry it to my grave." },
     },
     hopes = {
@@ -1085,11 +1085,11 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The winds carry your name kindly around the Hold, {class}, and I am glad to hear it. Come, sit with me a while." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The winds have told me of you, and I am not sure I like what they say, so speak plainly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you walk into the Hold. The winds have told me of you, and I am not sure I like what they say, so speak plainly." },
 
     { id = "g_rep1", when = { rep = { faction = "Cenarion Circle", min = "Honored" } }, text = "The winds carry your name around the Hold now, and they carry it kindly. Come and sit by me." },
     { id = "g_default", text = "Welcome to Cenarion Hold, {class}. If you've come to lend a hand, I have several needing lent, and the Earth Mother knows I can't spare a single one." },
-    { id = "g_back", when = { metBefore = true }, text = "Good to see you again. The caravans have been safer since your last visit, and I keep a tally, as carefully as my grandmother counted the herd." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back, friend. The caravans have been safer since your last visit, and I keep a tally, as carefully as my grandmother counted the herd." },
     { id = "g_done", when = { questDone = TODO_QUEST("Stepping Up Security") }, text = "The worms have learned to keep their distance from the road, {name}, and I know whom to thank." },
   },
 
@@ -1229,7 +1229,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Provided the supply carts keep reaching us, the healers keep the wounded on their feet and the hives don't learn to dig faster than we do, then yes, I'm quite certain of it. It is a great many provisos, I'll admit, but a war is mostly provisos." } },
       choices = {
-        { text = "Careful planning wins wars. Your provisos are the right ones.", next = "BACK", reply = "I am glad to hear it, because most soldiers think my provisos are only fretting, and they are not.", fx = { align = { order = 1 } } },
+        { text = "Careful planning wins wars. Your provisos are the right ones.", next = "BACK", reply = "Thank you, because most soldiers think my provisos are only fretting, and they are not.", fx = { align = { order = 1 } } },
         { text = "Wars are won by nerve, Windcaller, not by ledgers.", next = "BACK", reply = "Nerve wins battles, perhaps, but ledgers win wars, and I have watched many brave armies starve in the field.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1353,7 +1353,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know what comes up the road and what doesn't make it. Pick something." } },
+    knows = { { id = "tp_knows", text = "The road tells me what comes up it and what doesn't make it. Pick something." } },
     background = { { id = "tp_bg", text = "A windcaller of the Circle, sent here to count the grain, since I count better than most. My mother said the winds taught me patience and the Earth Mother taught me arithmetic." } },
     advice = { { id = "tp_ad", text = "Carry twice the water you think you'll need, then carry a little more. The sand is no gentle plain, and the Earth Mother's rain rarely finds it." } },
     cenarion_circle = { { id = "tp_circle", text = "Tauren and night elves, druids all, and more of us in this fort than anywhere outside Moonglade. We argue about everything but the bugs." } },
@@ -1387,7 +1387,7 @@ P:NPC {
     { id = "g_deathclasp", when = { questDone = TODO_QUEST("Wanted - Deathclasp, Terror of the Sands") }, text = "The southern patrols came back whole this week. I counted twice." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and your footsteps on these stairs haven't changed a bit. Come up and talk, then." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You climb those stairs heavier than you used to, and I don't mean you've been eating Calandrath's cakes, because you've grown stronger and I can hear it in every step." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear somebody down in the Hold caught you lying, and I hear everything from up here sooner or later. Don't try it on a blind man, because we listen too closely." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Somebody down in the Hold caught you lying, and everything reaches me up here sooner or later. Don't try it on a blind man, because we listen too closely." },
     { id = "g_word_threat", when = { word = "intimidated" }, text = "Word climbed the tower that you frightened one of the Hold's people, and fear has a sound I know well, so save yours for the bugs." },
   },
 
@@ -1622,7 +1622,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know who comes and goes, and what they say when they think the tower's empty. Ask." } },
+    knows = { { id = "tp_knows", text = "Nothing comes or goes that I don't hear of, nor what they say when they think the tower's empty. Ask." } },
     background = { { id = "tp_bg", text = "I've captained the guard here, and served the kaldorei long enough to lose my eyes to it. That's all the story you need." } },
     advice = { { id = "tp_ad", text = "Bring proof. Everyone at this fort has heard enough stories to last a thousand years." } },
     natalia = { { id = "tp_natalia", text = "The Commander's wife. Don't bring her up with him unless you've news.", next = "cmd" } },
@@ -1909,7 +1909,7 @@ P:NPC {
     twilights_hammer = { { id = "tp_hammer", text = "Dreadful people, by all accounts. Good cooks, though; don't tell anyone I said so." } },
     silithid_hives = { { id = "tp_silithid_hives", text = "The hunters bring silithid meat back from the hives, and I'm trying to learn to cook it, and it's going very poorly. It tastes like a boot that's been in a pond." } },
     teldrassil = { { id = "tp_teldrassil", text = "I miss Darkshore and the birds in the high branches, and the sound of rain on leaves. Here it's all sand and clicking." } },
-    darkmoon_faire = { { id = "tp_darkmoon_faire", text = "I hear there's a faire that travels about with fortune-tellers and strange foods. If it ever comes to Silithus, I'll be the first in line, just to eat something that isn't a worm." } },
+    darkmoon_faire = { { id = "tp_darkmoon_faire", text = "Travellers talk of a faire that travels about with fortune-tellers and strange foods. If it ever comes to Silithus, I'll be the first in line, just to eat something that isn't a worm." } },
     gadgetzan = { { id = "tp_gadgetzan", text = "The goblins from Gadgetzan come through with spices and charge me for the sand in the jar. I pay it, because the spices hide the taste of everything else." } },
     _none = { { id = "tp_none", text = "I wouldn't know, dear. Ask the Commander, or ask the guards; they hear more than I do, Elune bless them." } },
   },
@@ -2066,7 +2066,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER" },
           text = "A hunter! Bring me venom sacs and stingers, pal, because every bug and scorpid in this desert is a cure for somethin', eventually, and a cure's worth money." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! Perfect, you know poisons from the leaves out, pal, and my cousin Noggle could use whatever trick you've got for silithid venom." },
-        { id = "h_dd_poison", when = { questDone = TODO_QUEST("The Perfect Poison") }, text = "I hear you've been fetching venom sacs for that Ravenholdt fellow down the street, pal, and I won't pretend that doesn't sting a little, professionally speaking. Next time, bring me first refusal and I'll beat his price, probably." },
+        { id = "h_dd_poison", when = { questDone = TODO_QUEST("The Perfect Poison") }, text = "A little bird tells me you've been fetching venom sacs for that Ravenholdt fellow down the street, pal, and I won't pretend that doesn't sting a little, professionally speaking. Next time, bring me first refusal and I'll beat his price, probably." },
       },
       again = {
         { id = "h_again", text = "Make it snappy, pal; I've got a pot about to boil over, and the last one that boiled over took the tent flap with it." },
@@ -2162,6 +2162,6 @@ P:NPC {
     gadgetzan = { { id = "tp_gadgetzan", text = "Gadgetzan's got the best alchemy suppliers in Kalimdor, and I'd be there right now if Noggle hadn't gone and got himself stung. He's an investment, you see, and I protect my investments." } },
     silithid_hives = { { id = "tp_silithid_hives", text = "The hives are full of venoms and ichors that'd make an alchemist rich, pal, if she lived long enough to sell them. I've got the bottles, I just need someone else's arm." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's a fine market, but you can't sell scorpid venom to sailors, not twice anyway. I'm sticking to the desert, where the customers are desperate." } },
-    _none = { { id = "tp_none", text = "Never heard of it, pal, and unless it's poisonous or pays well, I don't much care." } },
+    _none = { { id = "tp_none", text = "Not on my list, pal, and unless it's poisonous or pays well, I don't much care." } },
   },
 }

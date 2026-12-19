@@ -24,7 +24,7 @@ P:NPC {
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Keep your distance and keep your blade up, and we'll get along well enough." },
     { id = "g_default", text = "Keep your blade up and your eyes on the sand. The qiraji don't announce themselves." },
     { id = "g_rajaxx", when = { killed = { name = "General Rajaxx", min = 1 } }, text = "Rajaxx is dead. I've waited a thousand years to say that, and it sounds no less sweet than I hoped." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back into this pit. Good. My elite and I could use soldiers who don't flinch." },
+    { id = "g_back", when = { metBefore = true }, text = "So you return to this pit. Good. My elite and I could use soldiers who don't flinch." },
   },
 
   notice = {

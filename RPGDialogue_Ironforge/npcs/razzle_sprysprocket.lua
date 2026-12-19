@@ -204,7 +204,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we'll save them together.", next = "BACK", reply = "Together, yes, that's exactly the right word, and I'll put your name on the schematic right beside mine, because a cure always works better with two signatures.", fx = { align = { light = 1 }, affinity = 2 } },
-        { text = "Some of them may be past saving. Be ready for that.", next = "BACK", reply = "I know, I know, and I've done the sums, but if I let myself believe it I'd put down my tools, and then where would any of us be?", fx = { align = { light = -1 } } },
+        { text = "Some of them may be past saving. Be ready for that.", next = "BACK", reply = "Oh, I've done the sums, but if I let myself believe it I'd put down my tools, and then where would any of us be?", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

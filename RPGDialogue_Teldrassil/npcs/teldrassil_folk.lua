@@ -610,7 +610,7 @@ P:NPC {
       choices = { { text = "I'll write back. Something else.", next = "BACK", fx = { affinity = 1, learn = { "ashenvale" } } } },
     },
     men = {
-      lines = { { id = "me_default", text = "Of course, though there have always been fewer of you, and the Sisterhood's name has never changed to suit. Elune hears a man's prayer as well as a woman's, whatever some of the old priestesses say." } },
+      lines = { { id = "me_default", text = "Certainly, though there have always been fewer of you, and the Sisterhood's name has never changed to suit. Elune hears a man's prayer as well as a woman's, whatever some of the old priestesses say." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     kettle = {
@@ -688,7 +688,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more, or do you want to hear about her eyes again?" },
-        { id = "h_again2", text = "I am listening, though half of me is still out among the trees." },
+        { id = "h_again2", text = "Go on, though half of me is still out among the trees." },
         { id = "h_again3", text = "Sorry, where was I? Oh, you were asking me something. Go on." },
       },
       choices = {
@@ -785,7 +785,7 @@ P:NPC {
     },
     w_say2 = {
       lines = {
-        { id = "w_say2_default", text = "I know, I know, and still I cannot seem to leave it out. Perhaps I shall send her the list instead and let her draw her own conclusions. A rogue ought to appreciate a careful record. That is what I tell myself at night." },
+        { id = "w_say2_default", text = "Oh, I know, and still I cannot seem to leave it out. Perhaps I shall send her the list instead and let her draw her own conclusions. A rogue ought to appreciate a careful record. That is what I tell myself at night." },
         { id = "w_say2_w1", when = { class = "ROGUE" }, text = "A fellow rogue! So tell me honestly: if a rogue sent you a list of your own best work, would you be flattered or would you move house?" },
       },
       choices = {
@@ -833,7 +833,7 @@ P:NPC {
   nodes = {
     dd_sabers = {
       lines = {
-        { id = "dds_default", text = "I know, and I know why. Some of them are sick and starving, and the Conservator would rather thin them than watch them waste away, but that doesn't mean I have to like it, and I don't." },
+        { id = "dds_default", text = "Believe me, I know why. Some of them are sick and starving, and the Conservator would rather thin them than watch them waste away, but that doesn't mean I have to like it, and I don't." },
       },
       choices = {
         { text = "Next time I'll leave them be, if I can.", next = "BACK", reply = "Would you? Then I'll tell the sabers you said so, and they'll purr at you the next time you come by.", fx = { align = { light = 1 }, affinity = 1 } },

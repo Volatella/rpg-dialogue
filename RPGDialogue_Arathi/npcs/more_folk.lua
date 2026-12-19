@@ -799,11 +799,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again, and the League's heard of what you did in the Basin. I've kept the good kit back for you." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are. The League's heard of what you did in the Basin. I've kept the good kit back for you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Show your marks and take your kit, and spare me the stories." },
     { id = "g_default", text = "League kit for League soldiers. Show me your marks and we'll talk." },
     { id = "g_back", when = { metBefore = true }, text = "Look at the dust on you. The Basin's been busy, by the look of you." },
-    { id = "g_rep", when = { reputation = { faction = "League of Arathor", min = "revered" } }, text = "I keep the best of it back for soldiers like you, and you've earned every piece." },
+    { id = "g_rep", when = { reputation = { faction = "League of Arathor", min = "revered" } }, text = "The best of it goes to soldiers like you, and you've earned every piece." },
   },
 
   notice = {
@@ -1440,7 +1440,7 @@ P:NPC {
   },
   topics = {
     hammerfall = { { id = "tp_hf", text = "Doomhammer fell here, and the Warchief named the fort for him. I cook on that ground, so I do not cook badly." } },
-    _none = { { id = "tp_none", text = "I know meat and fire. Ask Drum Fel about the rest." } },
+    _none = { { id = "tp_none", text = "Meat and fire are what I do. Ask Drum Fel about the rest." } },
   },
 }
 
@@ -2286,7 +2286,7 @@ P:NPC {
   nodes = {
     ds_mishap = {
       lines = {
-        { id = "ds_mishap_l", narr = "He winces and rubs the back of his neck.", text = "Aye, an' I'll no' forget it. A lad from the Pointe drank what he thought was a healin' draught he'd brewed in his helmet, an' it turned out tae be a swiftness potion he'd bought off a gryphon rider. He ran halfway tae Hammerfall afore he could stop, an' the orcs were that surprised they let him run back." },
+        { id = "ds_mishap_l", narr = "He winces and rubs the back of his neck.", text = "I'll no' forget it. A lad from the Pointe drank what he thought was a healin' draught he'd brewed in his helmet, an' it turned out tae be a swiftness potion he'd bought off a gryphon rider. He ran halfway tae Hammerfall afore he could stop, an' the orcs were that surprised they let him run back." },
       },
       choices = {
         { text = "What became of the lad afterwards?", next = "ds_mi_lad" },
@@ -2541,7 +2541,7 @@ P:NPC {
     },
     w2_march = {
       lines = {
-        { id = "w2_march_l", text = "That the wagons win more battles than the warriors will admit. We left the camps with nothing, and Thrall's army ate because old orcs like me knew how to find grain the humans had hidden." },
+        { id = "w2_march_l", text = "It taught me the wagons win more battles than the warriors will admit. We left the camps with nothing, and Thrall's army ate because old orcs like me knew how to find grain the humans had hidden." },
       },
       choices = {
         { text = "You raided the human farms?", next = "w2_march2" },
@@ -2699,7 +2699,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and your bow has held. That pleases me, for it is my work in your hands." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Look, do not touch, and do not insult my bows by haggling." },
     { id = "g_default", text = "Bows and arrows. Every one is strung by my hand and shot by my hand before it is sold." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Has the string held? Show me." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again. Has the string held? Show me." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "Hunter, eh? Let me see how you hold a bow before I sell you one." },
   },
 
@@ -2907,7 +2907,7 @@ P:NPC {
   },
   topics = {
     hammerfall = { { id = "tp_hf", text = "A fort on ground that was a prison. They took our weapons from us here once, and now I make them here. I think of that most mornings." } },
-    _none = { { id = "tp_none", text = "I know wood, horn and string. For the rest, ask Drum Fel." } },
+    _none = { { id = "tp_none", text = "Wood, horn and string are my craft. For the rest, ask Drum Fel." } },
   },
 }
 
@@ -2970,7 +2970,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "I can stitch and talk at once." },
-        { id = "h_again2", text = "I am listening, and the needle knows its own way." },
+        { id = "h_again2", text = "Speak, and I will listen; the needle knows its own way." },
         { id = "h_again3", text = "Yes? Ask before I lose count of this hem." },
       },
       choices = {
@@ -3234,7 +3234,7 @@ P:NPC {
     },
     tk_scraps = {
       lines = {
-        { id = "tk_scraps_1", text = "I keep a barrel by the gate, and any grunt without coin can take a strap or a patch from it. The Horde was poor in the camps, and I remember, so I give what I can and sell the rest." },
+        { id = "tk_scraps_1", text = "There is a barrel by the gate, and any grunt without coin can take a strap or a patch from it. The Horde was poor in the camps, and I remember, so I give what I can and sell the rest." },
       },
       choices = {
         { text = "That's generous of you.", next = "tk_give" },

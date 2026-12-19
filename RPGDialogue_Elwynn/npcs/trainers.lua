@@ -90,7 +90,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "That the Light can mend a scorched hand, but it can't mend a scorched library, and Khelden's students have come close to both. Learn your fire slowly and you'll need me a good deal less." } },
+      lines = { { id = "xmage_default", text = "I tell them the Light can mend a scorched hand, but it can't mend a scorched library, and Khelden's students have come close to both. Learn your fire slowly and you'll need me a good deal less." } },
       choices = {
         { text = "Slow and careful, then. I'll heed you and Khelden both.", next = "BACK", reply = "I'll tell Khelden you said so, which will please him more than he'll show. Mind the library.", fx = { align = { order = 1 } } },
         { text = "Fire's learned by burning. I'll take the risk.", next = "BACK", reply = "You might, and I'll mend the burns, but I'll not mend the books. Ask Khelden how he feels about that.", fx = { align = { order = -1 } } },
@@ -563,7 +563,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "That the fight you see coming is the one you'll win, and the one you don't see is the one that kills you. Watch the hedges and the hayloft as well as the front, and you'll live longer than most of Llane Beshere's recruits." } },
+      lines = { { id = "xwarcl_default", text = "I'd tell any warrior that the fight you see coming is the one you'll win, and the one you don't see is the one that kills you. Watch the hedges and the hayloft as well as the front, and you'll live longer than most of Llane Beshere's recruits." } },
       choices = {
         { text = "I'll watch the hedges as well as the front.", next = "BACK", reply = "That makes you one of the few. The hedges in Northshire are thicker than they look.", fx = { align = { honor = 1 } } },
         { text = "Face me in the open, and I'll win.", next = "BACK", reply = "In the open, maybe, but nobody who wants you dead will ever give you that. Think on it.", fx = { align = { honor = -1 } } },
@@ -990,7 +990,7 @@ P:NPC {
     firstimp = {
       lines = {
         { id = "fi_default", narr = "The corner of her mouth twitches, and she looks down at your imp as if it were a stain.", text = "Of course it sneers; it's an imp, and sneering is the only freedom you've left it. What matters is whether it obeys while it sneers, so give it an order it dislikes and watch which one wins." },
-        { id = "fi_imp", when = { pet = { family = "Imp" } }, text = "Of course it sneers, because sneering is the only freedom you've left it, and yours is doing it at me this very moment. What matters is whether {pet} obeys while it sneers, so give it an order it dislikes and watch which one wins." },
+        { id = "fi_imp", when = { pet = { family = "Imp" } }, text = "It sneers, naturally, because sneering is the only freedom you've left it, and yours is doing it at me this very moment. What matters is whether {pet} obeys while it sneers, so give it an order it dislikes and watch which one wins." },
       },
       choices = {
         { text = "And if the imp wins?", next = "firstimp_wins" },
@@ -1414,7 +1414,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good, you're back. I've been looking forward to hearing how you've grown, and I'm glad you came up." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll teach you, since that's my duty, but I'll ask you not to bring the cellar up these stairs." },
-    { id = "g_prejlock1", when = { prejudiced = true }, text = "I hear what goes on in that cellar through the floorboards every night, and I know you're part of it. Don't bring it up these stairs." },
+    { id = "g_prejlock1", when = { prejudiced = true }, text = "Every night the floorboards carry up what goes on in that cellar, and I know you're part of it. Don't bring it up these stairs." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "One of your fellows called something up last winter, and it scorched the boards beneath my bed. Say what you want and then go back down." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've never once brought that chanting up these stairs with you. I'll talk with you, though I'll keep the candles lit while I do." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "Welcome, friend in the Light. Come in from the noise." },
@@ -1491,7 +1491,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Of course they can, though it's harder, because your trade asks you to keep secrets, and the Light asks you to keep none. I've known rogues who walked closer to the Light than any priest, and I've known priests who walked further from it than any rogue." } },
+      lines = { { id = "xrogue_default", text = "They can, though it's harder, because your trade asks you to keep secrets, and the Light asks you to keep none. I've known rogues who walked closer to the Light than any priest, and I've known priests who walked further from it than any rogue." } },
       choices = {
         { text = "I'll try to walk closer to the Light, Priestess.", next = "BACK", reply = "That's all the Light asks of anyone, and it's more than most manage. Come and talk to me any evening.", fx = { align = { light = 1 } } },
         { text = "My secrets are my own. The Light can mind its business.", next = "BACK", reply = "It might, if you let it, but I'll not press you. I'm up these stairs most evenings, whenever you're ready.", fx = { align = { light = -1 } } },
@@ -1502,7 +1502,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "He doesn't disapprove, exactly, but he thinks the Light is a sort of arcane theory nobody's bothered to write down properly. I've told him that faith isn't a theory, and he's told me that's exactly what a theorist would say." } },
       choices = {
-        { text = "Faith and study can stand side by side. Both have worth.", next = "BACK", reply = "I keep telling him so, and he keeps pretending not to hear. I'll tell him a stranger agreed with me, and watch him sulk.", fx = { align = { order = 1 } } },
+        { text = "Faith and study can stand side by side. Both have worth.", next = "BACK", reply = "I've told him so a dozen times, and he keeps pretending not to hear. I'll tell him a stranger agreed with me, and watch him sulk.", fx = { align = { order = 1 } } },
         { text = "Zaldimar's right. Faith is only theory unwritten.", next = "BACK", reply = "Oh, don't you start, I'll never hear the end of it. Faith that needs writing down isn't faith, whatever he says.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -2049,7 +2049,7 @@ P:NPC {
     defias = {
       big = true,
       lines = {
-        { id = "d_default", text = "Of course they did. Tell me who and where, then forget you told me, and keep saying no politely, because polite noes live longer.",
+        { id = "d_default", text = "Naturally they did. Tell me who and where, then forget you told me, and keep saying no politely, because polite noes live longer.",
           fx = { learn = { "defias" } } },
       },
       choices = {

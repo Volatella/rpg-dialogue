@@ -244,7 +244,7 @@ P:NPC {
         { id = "ri_home", when = { questDone = TODO_QUEST("Saving Sharpbeak") }, text = "Better than they'd like. Doran Steelwing dives too early an' gets away wi' it, the young ones bank left when they're frightened, an' Talonaxe is flyin' again now Sharpbeak's home, an' the whole wing's the better for it." },
       },
       choices = {
-        { text = "A scout should report only what they've truly seen.", next = "BACK", reply = "Aye, an' that's rarer than ye'd think. Half the riders here see trolls in every bush.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A scout should report only what they've truly seen.", next = "BACK", reply = "That's rarer than ye'd think. Half the riders here see trolls in every bush.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Exaggerate the troll numbers, and command sends more riders.", next = "BACK", reply = "An' then the real count comes in short, an' nobody believes ye again. No' clever, that.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Do you tell them what you see?", next = "riders_tell" },
         { text = "I'd like to talk about something else.", next = "BACK" },

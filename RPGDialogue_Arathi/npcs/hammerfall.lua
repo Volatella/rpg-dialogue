@@ -216,7 +216,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Every night, and then I remember the Warchief would have died anyway, and I would only have been somewhere else when it happened. Running saves the one who runs, and I no longer know if that is courage or cowardice." } },
       choices = {
         { text = "Surviving isn't cowardice, Gor'mul. It's how we fight on.", next = "BACK", reply = "Maybe it is. Tor'gan says so, and I am starting to believe him.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Standing your ground is the only honor left to us.", next = "BACK", reply = "I know it, and that is why I sit here. I did not stand when it mattered.", fx = { align = { honor = 1 } } },
+        { text = "Standing your ground is the only honor left to us.", next = "BACK", reply = "It is true, and that is why I sit here. I did not stand when it mattered.", fx = { align = { honor = 1 } } },
         { text = "Let's speak of something else.", next = "BACK" },
       },
     },
@@ -297,7 +297,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know this camp, every stake and every cell. Ask about those, if you must ask." } },
+    knows = { { id = "tp_knows", text = "Every stake and every cell of this camp is known to me. Ask about those, if you must ask." } },
     background = { { id = "tp_bg", text = "A prisoner here, then a wanderer, then a prisoner here again, of a different kind.", next = "night" } },
     advice = { { id = "tp_ad", text = "Never turn your back on a horseman. That is the only lesson the camps taught me worth keeping." } },
     doomhammer = { { id = "tp_doom", text = "He came for us, and he died for it, here.", next = "night" } },
@@ -577,7 +577,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "That the ogres are not the only danger in Stromgarde, and that Drum will not live to see the highlands thrive unless he grows more careful. I have not told him, and I am asking you not to." } },
+      lines = { { id = "dq_default", text = "The bones say the ogres are not the only danger in Stromgarde, and that Drum will not live to see the highlands thrive unless he grows more careful. I have not told him, and I am asking you not to." } },
       choices = {
         { text = "He deserves to hear the truth from you.", next = "BACK", reply = "He does, and he will, when I know what I am telling him.", fx = { align = { honor = 1 } } },
         { text = "Some truths are kinder left unspoken.", next = "BACK", reply = "Kinder, perhaps, but not safer. I will tell him when the bones are clear.", fx = { align = { honor = -1 } } },
@@ -648,8 +648,8 @@ P:NPC {
     },
     xlock = {
       big = true,
-      lines = { { id = "xlock_default", text = "That they keep their bargains to the letter and never to the spirit, and the orcs learned that at a terrible price. Read your own contracts carefully, {class}, for there is always a line written smaller than the rest." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, fx = { learn = { "burning_blade" } }, text = "That they keep their bargains to the letter and never to the spirit, and yours stands there now with the patience of something waiting for a clause to come due. The orcs learned that at a terrible price, so read your own contracts carefully, {class}, for there is always a line written smaller than the rest." },
+      lines = { { id = "xlock_default", text = "Demons keep their bargains to the letter and never to the spirit, and the orcs learned that at a terrible price. Read your own contracts carefully, {class}, for there is always a line written smaller than the rest." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, fx = { learn = { "burning_blade" } }, text = "Remember that demons keep their bargains to the letter and never to the spirit, and yours stands there now with the patience of something waiting for a clause to come due. The orcs learned that at a terrible price, so read your own contracts carefully, {class}, for there is always a line written smaller than the rest." },
       },
       choices = {
         { text = "I read every line. I won't be fooled.", next = "BACK", reply = "Good. Ogres cannot write, so whoever wrote it for them is the one you should be reading.", fx = { affinity = 1, align = { order = 1 } } },
@@ -707,7 +707,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know what the bones tell me, and a little of what Drum doesn't. Ask carefully." } },
+    knows = { { id = "tp_knows", text = "The bones speak to me, and I know a little of what Drum doesn't. Ask carefully." } },
     background = { { id = "tp_bg", text = "Drum's wife, and Hammerfall's augur. The second job is harder, and the first is louder.", next = "secret" } },
     advice = { { id = "tp_ad", text = "Never tell a proud orc where his old enemy sleeps. Tell me instead." } },
     thrall = { { id = "tp_thrall", text = "The Warchief keeps the Horde together with hope, and some days I think that hope is all we have. Drum believes in it, and I pray he's right." } },

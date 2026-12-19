@@ -133,7 +133,7 @@ P:NPC {
     human_r = {
       big = true,
       lines = {
-        { id = "hmr_default", text = "I know, and I've heard Stormwind's soldiers talk about it around our fires. Your people kept the orcs in camps after that war, and their young Warchief broke them out and brought them across the sea, and here are his axes in my trees." },
+        { id = "hmr_default", text = "Believe me, I've heard Stormwind's soldiers talk about it around our fires. Your people kept the orcs in camps after that war, and their young Warchief broke them out and brought them across the sea, and here are his axes in my trees." },
       },
       choices = {
         { text = "Orcs can change. Some of them have.", next = "human_r2", fx = { align = { light = 1 } } },
@@ -280,7 +280,7 @@ P:NPC {
         { id = "al2_default", text = "So every human who crosses my bridge tells me, and perhaps it's even true. I'd still like one human king, just once, to tell Tyrande that our dead count the same as his, and then prove it with something heavier than ink." },
       },
       choices = {
-        { text = "Their soldiers are bleeding in Westfall and Redridge, Raene.", next = "BACK", reply = "I know they are, and I don't wish them dead for it. I only wish their lords would admit that a Sentinel's grave is as deep as a footman's.", fx = { align = { light = 1 } } },
+        { text = "Their soldiers are bleeding in Westfall and Redridge, Raene.", next = "BACK", reply = "They are, Sentinel's word, and I don't wish them dead for it. I only wish their lords would admit that a Sentinel's grave is as deep as a footman's.", fx = { align = { light = 1 } } },
         { text = "Then stop guarding their ships. Let them learn.", next = "BACK", reply = "Don't tempt me, {class}; I've said it aloud in Thenysil's hearing and she wrote it down. Tyrande won't do it, and I'm a soldier.", fx = { align = { light = -1 } } },
         { text = "Then I'll be the help Stormwind didn't send.", tag = "Persuade", next = "raene_soft",
           check = { pass = { any = { { questDone = TODO_QUEST("Raene's Cleansing") }, { questDone = TODO_QUEST("Culling the Threat") }, { disposition = { min = 65 } } } } },
@@ -375,7 +375,7 @@ P:NPC {
       },
     },
     rod = {
-      lines = { { id = "ro_default", text = "I know how it sounds. But Teronis believed the rod could let someone walk among the furbolgs as one of them and learn what poisoned them, and I trust what Teronis believed." } },
+      lines = { { id = "ro_default", text = "It sounds mad, I'll grant you. But Teronis believed the rod could let someone walk among the furbolgs as one of them and learn what poisoned them, and I trust what Teronis believed." } },
       choices = {
         { text = "Then I'll finish what he started.", next = "BACK", reply = "Teronis would be honoured, and I'll be grateful. Find what he was looking for.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "Walking among them in their own skins is a fine trick, and I like tricks.", next = "BACK", reply = "Fine it may be, but it's a dangerous trick too. Use it for the furbolgs, not for sport.", fx = { align = { honor = -1 } } },
@@ -551,7 +551,7 @@ P:NPC {
     },
     _gated = {
       { id = "gt1", text = "That's not something I'll talk about with someone I've barely hunted beside. Do some work for Astranaar, and I may tell you." },
-      { id = "gt2", text = "I know, and I'm keeping it to myself until I'm surer of you. Out here we've learned to be careful about whom we trust." },
+      { id = "gt2", text = "Oh, I've heard, and I'm keeping it to myself until I'm surer of you. Out here we've learned to be careful about whom we trust." },
     },
     knows = {
       { id = "tp_knows", text = "My scouts bring me word of everything that moves in this forest, and Korra brings me the rest. Ask what you need." },
@@ -646,7 +646,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "A little, sometimes, and then the sickness returns. I would try anything, even spirits I do not understand, if it helped her." } },
       choices = {
         { text = "Then I will help however I can, Pelturas. She deserves hope.", next = "BACK", reply = "Bless you for that, truly. Hope is all I've had to give her these last weeks.", fx = { align = { light = 1 } } },
-        { text = "Some sicknesses cannot be cured. Prepare yourself.", next = "BACK", reply = "I know, and I've told myself the same at night. But I'm not ready to stop trying.", fx = { align = { light = -1 } } },
+        { text = "Some sicknesses cannot be cured. Prepare yourself.", next = "BACK", reply = "Every night I tell myself the same. But I'm not ready to stop trying.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -655,7 +655,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "There may be, for the cure I've been promised needs things from places where no healer can go safely. Orendil says Fallen Sky Lake holds part of it and the creatures there are cruel, so a warrior would be more use to me than a whole bag of herbs." } },
       choices = {
         { text = "I'll go to the lake for her.", next = "BACK", reply = "Bless you, bless you. I'll send word to Orendil that you're coming.", fx = { align = { honor = 1 } } },
-        { text = "I'll go, but I'll expect fair pay.", next = "BACK", reply = "Of course, and I'll pay what I can. Anything, for her.", fx = { align = { honor = -1 } } },
+        { text = "I'll go, but I'll expect fair pay.", next = "BACK", reply = "Agreed, and I'll pay what I can. Anything, for her.", fx = { align = { honor = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -825,7 +825,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Papa said you might, and I hoped and hoped, and now you're here. Can I show you how fast I can walk now?" },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! You're really back! Papa said you might, and I hoped and hoped, and now you're here. Can I show you how fast I can walk now?" },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Papa says I have to be polite to everyone, so hello, but I'm tired, and I want to sleep now." },
     { id = "g_sleep", when = { ["not"] = { questDone = TODO_QUEST("Fallen Sky Lake") } }, text = "Is it morning yet? It's always dark when I wake up... is Papa here?" },
     { id = "g_better", when = { questDone = TODO_QUEST("Fallen Sky Lake") }, text = "Hello! I'm better now, and Papa says I mustn't run yet, but I'm going to run anyway, later." },
@@ -1199,7 +1199,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "Keeping track of the roads means hearing about everything on them. Ask, and I'll tell you what my lists say." },
     },
-    background = { { id = "tp_bg", text = "I keep the list of who's out on the roads. It's a small job, until someone doesn't come back." } },
+    background = { { id = "tp_bg", text = "Who's out on the roads, and when they're due, goes on my list. It's a small job, until someone doesn't come back." } },
     advice = { { id = "tp_ad", text = "Tell someone where you're going before you go, and tell me, if there's no one else." } },
     blackfathom = { { id = "tp_blackfathom", text = "Blackfathom's off my list, because once someone goes in there, I stop counting days. I count them again when they come back out, if they do." } },
     warsong = { { id = "tp_warsong", text = "The Warsong hold the east, so I mark every road through it in red. Most of my missing names went east." } },
@@ -1227,7 +1227,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "There you are, after {away} away, and thinner than when you left, I'd wager. Sit down and let me bring you something warm before you tell me anything at all." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You carry yourself differently now, as if the road taught you hard lessons while you were gone. I hope it let you rest now and then, because strength without sleep doesn't last." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone came by tonight still smiling about a talk they'd had with you, and smiles have been scarce in Astranaar lately. Thank you for that." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear things over the broth pot, and what I heard today was that someone caught you in an untruth. I won't scold you, but Astranaar is small, and trust here is hard to win twice." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Things get said over the broth pot, and what I heard today was that someone caught you in an untruth. I won't scold you, but Astranaar is small, and trust here is hard to win twice." },
   },
 
   notice = {
@@ -1419,7 +1419,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "Scouts talk while I bandage them, and I remember more than they think. Ask me what you like." },
     },
-    background = { { id = "tp_bg", text = "I keep the inn on the island. There's not much more to me than a warm bed and a full pot." } },
+    background = { { id = "tp_bg", text = "The inn on the island is mine. There's not much more to me than a warm bed and a full pot." } },
     advice = { { id = "tp_ad", text = "Sleep when you can and eat when you can, because between the Warsong and the satyrs, Ashenvale rarely gives you the chance." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Sentinels on leave sometimes talk about sneaking off to the Darkmoon Faire. I tell them to sleep instead, and they never listen." } },
     theramore = { { id = "tp_theramore", text = "Theramore's soldiers come through on their way to the coast now and then. They eat like bears and sleep like stones, and they always leave a coin for the pot." } },
@@ -1557,7 +1557,7 @@ P:NPC {
     },
     dd_strand = {
       lines = {
-        { id = "dds_default", text = "You have, and I am grateful, but understand what they are. Many were kaldorei once, scholars and seekers who wanted the power the Highborne lost, and they found someone in the dark willing to promise it to them." },
+        { id = "dds_default", text = "That you have, and I am grateful, but understand what they are. Many were kaldorei once, scholars and seekers who wanted the power the Highborne lost, and they found someone in the dark willing to promise it to them." },
       },
       choices = {
         { text = "Then they chose their fate. They get no mercy from me.", next = "BACK", reply = "They chose it, yes, and I have stopped mourning them. Purifying means burning out the rot, not pitying it.", fx = { align = { light = -1 } } },

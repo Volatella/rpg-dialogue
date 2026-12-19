@@ -317,7 +317,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Quickly, if you would; the docket is long and the day is not." },
-        { id = "h_again2", text = "You have the court's attention, which is more than Stormwind gives it." },
+        { id = "h_again2", text = "The court's attention is yours, which is more than Stormwind gives it." },
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask what you like. The letters will keep, as they always do." },
       },
       choices = {
@@ -768,7 +768,7 @@ P:NPC {
       },
     },
     gnome = {
-      lines = { { id = "gn_default", text = "You have my sympathy; I read the reports when they came through. Lakeshire hasn't fallen yet, and I'd be glad of advice from anyone who has seen how a city is lost." } },
+      lines = { { id = "gn_default", text = "My sympathies; I read the reports when they came through. Lakeshire hasn't fallen yet, and I'd be glad of advice from anyone who has seen how a city is lost." } },
       choices = {
         { text = "It starts when help is promised and doesn't come.", next = "BACK", fx = { affinity = 2, trait = { stern = 1 } } },
         { text = "Build your defenses before you need them.", next = "BACK", fx = { affinity = 1 } },

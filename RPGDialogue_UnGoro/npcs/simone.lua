@@ -24,7 +24,7 @@ P:NPC {
     { id = "g_default", text = "What a wonderful day to be alive, don't you think? Come, stand in the sun with me a while." },
     { id = "g_stave", when = { class = "HUNTER", questActive = TODO_QUEST("Stave of the Ancients") },
       text = "Oh, look at you, all grim and purposeful. I wondered which of you the old tree would send this time." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back to see me! Precious, sit up, we have a guest who likes us." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, a visitor, for me! Precious, sit up, we have a guest who likes us." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The springs steam so prettily by moonlight, don't they? Nobody ever thinks to look." },
   },
 

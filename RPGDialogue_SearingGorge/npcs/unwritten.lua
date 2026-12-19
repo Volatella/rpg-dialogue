@@ -209,7 +209,7 @@ P:NPC {
       },
     },
     hello = {
-      lines = { { id = "h_default", text = "I keep watch for the Brotherhood, and from up here I can see the whole Gorge, from the Cauldron to the Blackrock road. Anything that comes this way, I see it first, and I'd prefer it was you rather than a war party." } },
+      lines = { { id = "h_default", text = "The Brotherhood set me on watch, and from up here I can see the whole Gorge, from the Cauldron to the Blackrock road. Anything that comes this way, I see it first, and I'd prefer it was you rather than a war party." } },
       again = { { id = "h_again", text = "Be quick, I'm meant to be watching." } },
       choices = {
         { text = "The Brotherhood's rules keep Thorium Point standing. I'll follow them.", next = "BACK", reply = "Good. Every Dark Iron here broke one law to leave the Emperor, so we hold the rest of ours tight.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -618,6 +618,6 @@ P:NPC {
     binding = { { id = "yt_binding", text = "The circle holds me as a fist holds a coal. One day the fist will tire. Not today."  } },
     nilith = { { id = "tp_xnilith", text = "The mistress. She is small, but her circle is strong." } },
     burning_legion = { { id = "tp_xburning_legion", text = "My first masters. I do not miss them." } },
-    _none = { { id = "tp_none", text = "I know fire and stone and the mistress's voice, and nothing more. Ask her." } },
+    _none = { { id = "tp_none", text = "Fire and stone and the mistress's voice are all I know. Ask her." } },
   },
 }

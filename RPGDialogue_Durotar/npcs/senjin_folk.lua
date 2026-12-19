@@ -218,7 +218,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You be back, mon! Come sit by de racks; you bring good furs and good company, and I be glad of both." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at Vel'rin's table? Bring me furs or bring me nothin', mon, because I be busy and de flies be hungry." },
-    { id = "g_default", text = "Mind the drying racks, mon. The hides be wet and the flies be hungry." },
+    { id = "g_default", text = "Step wide of de drying racks, mon. The hides be wet and the flies be hungry." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome, mon. You bring me furs, or you bring me questions?" },
     { id = "g_prey", when = { questActive = TODO_QUEST("Practical Prey") }, text = "The tigers be on the islands south of here, mon. Bring me four good furs, not shredded ones." },
     { id = "g_away", when = { away = 14 }, text = "You be gone {away}, mon, and the racks fill up and empty again while you be away." },
@@ -363,7 +363,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know hides, beasts, and how many of each the shore can spare, mon." } },
+    knows = { { id = "tp_knows", text = "Hides and beasts I know, mon, and how many of each the shore can spare." } },
     background = { { id = "tp_bg", text = "I be a hunter on the isles before the isles go bad. Now I be the hide-man, and it be a better job than it sound." } },
     advice = { { id = "tp_ad", text = "Salt the hide the same day you take it, mon, or the flies take it from you." } },
     echo_isles = { { id = "tp_echo", text = "The tigers on the Echo Isles be the fattest, mon, and the only ones I never hunt, because Zalazane's people hunt hunters." } },
@@ -492,7 +492,7 @@ P:NPC {
       },
     },
     th_count = {
-      lines = { { id = "thc_default", text = "Of course, mon, I carve a notch for every pair on the post behind the forge. Thun'grim carve his own somewhere, and someday we compare, and whoever lose buy the rum." } },
+      lines = { { id = "thc_default", text = "Ya, mon, I carve a notch for every pair on the post behind the forge. Thun'grim carve his own somewhere, and someday we compare, and whoever lose buy the rum." } },
       choices = {
         { text = "I'll make sure you win.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },

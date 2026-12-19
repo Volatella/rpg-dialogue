@@ -73,7 +73,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_dd_kills", tags = { "news" }, when = { killed = { name = "Jaedenar", min = 30 } }, text = "You have killed a great many of Jaedenar's cultists and beasts, and every one of them stood between me and my friends once. I'm not proud of how glad that makes me, but I am glad." },
+        { id = "h_dd_kills", tags = { "news" }, when = { killed = { name = "Jaedenar", min = 30 } }, text = "Jaedenar's cultists and beasts have fallen to you in great numbers, and every one of them stood between me and my friends once. I'm not proud of how glad that makes me, but I am glad." },
         { id = "h_default", key = true, text = "I am Jessir Moonbow, and I came from Darnassus to meet two friends here, Arko'narin and a paladin named Trey Lightforge. They went into Jaedenar to see whether the Shadow Council has really returned, and they should have been back days ago.", when = { ["not"] = { questDone = TODO_QUEST("Rescue From Jaedenar") } } },
         { id = "h_rescue", tags = { "news" }, when = { questRecent = { TODO_QUEST("Rescue From Jaedenar"), days = 3 } },
           text = "You were the one who got Arko out of Shadow Hold? She ran through here with Trey's sword and wouldn't even stop for the druids to see to her wounds. She told me what you both found in there, and she didn't cry, which frightens me more than if she had." },
@@ -215,7 +215,7 @@ P:NPC {
       },
       choices = {
         { text = "She deserves peace, and Rakaiah deserves justice.", next = "BACK", reply = "She does, and I hope she gets both, one after the other. Thank you for seeing her grief, and not just her anger.", fx = { align = { light = 1 } } },
-        { text = "Grief is for later. Rakaiah dies first.", next = "BACK", reply = "I know you're right about the order, and I know Arko'narin would say the same. Just don't let her forget to grieve when it's done.", fx = { align = { light = -1 } } },
+        { text = "Grief is for later. Rakaiah dies first.", next = "BACK", reply = "You're right about the order, and Arko'narin would say the same. Just don't let her forget to grieve when it's done.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -242,7 +242,7 @@ P:NPC {
           reply = "He is, and I'll say so in the Temple of the Moon if I have to. Thank you; it helps to hear it from someone who isn't grieving him.",
           fx = { affinity = 1, align = { light = 1 }, opinion = { alliance = "trust" } } },
         { text = "Your uncle has buried more Sentinels than you. Hear him out.", next = "BACK",
-          reply = "I know he has, and I know why he's bitter. But he's grieving ships that never came, and I'm grieving a man who did, and I can't make those weigh the same.",
+          reply = "He has, and I understand why he's bitter. But he's grieving ships that never came, and I'm grieving a man who did, and I can't make those weigh the same.",
           fx = { align = { light = -1 }, opinion = { alliance = "mixed" } } },
         { text = "I have another question for you.", next = "BACK" },
       },

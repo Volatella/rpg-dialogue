@@ -497,7 +497,7 @@ P:NPC {
     },
     _gated = {
       { id = "gt1", text = "That one's in my book, and my book's not open to folk I've only just met. Come by a few more nights." },
-      { id = "gt2", text = "I know a thing or two about that, and I'm keeping it behind the bar for now. I only tell what I know to those I've come to trust." },
+      { id = "gt2", text = "There's a thing or two I could say about that, and I'm keeping it behind the bar for now. I only tell what I know to those I've come to trust." },
     },
     knows = {
       { id = "tp_knows", text = "Everyone who comes through Darkshire ends up at my bar sooner or later, and they all have a story. Ask me about any of this." },

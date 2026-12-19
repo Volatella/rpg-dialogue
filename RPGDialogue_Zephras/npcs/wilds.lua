@@ -381,7 +381,7 @@ P:NPC {
     },
     xalaketh = {
       lines = {
-        { id = "xa_default", text = "I know you did; I sewed the seams on yours. You've walked away from it, and I'm still standing here in grey, so tell me, is there anything on the other side worth leaving for?" },
+        { id = "xa_default", text = "You did, I know; I sewed the seams on yours. You've walked away from it, and I'm still standing here in grey, so tell me, is there anything on the other side worth leaving for?" },
       },
       choices = {
         { text = "There is. Take off the robes, Zendraas.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },

@@ -157,7 +157,7 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "A mage at the altar, and welcome. Darkshire could use your fire as much as my prayers, I suspect, because the dead there burn better than they listen." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You carry your burden on the outside, in steel, and I find that's often the lighter kind to carry." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You have the quiet look of someone who's spent a long time alone. Sit, if you like; the altar keeps no hours." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "There's a quiet look about you, like someone who's spent a long time alone. Sit, if you like; the altar keeps no hours." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "I'll ask what weighs on you, as I ask everyone. Duskwood was green once, before the dark crept into it, and I wonder whether your people feel such things more than mine do." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "You keep your own counsel, I see, and the silent ones usually have the most to say once they sit down." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Something weighs on you, I think, before you say a word. A dwarf who hears spirits must hear grief on every wind in these times." },
@@ -602,8 +602,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Of course you are, because the door doesn't ask what you've studied, and neither do I. The Light can sort out the rest, and in my experience it's a good deal kinder about it than people are." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Of course you are, because the door doesn't ask what you've studied, though I'll admit your {pet} gave the doorframe a long look on its way through. The Light can sort out the rest, and in my experience it's a good deal kinder about it than people are, or than that thing is likely to be." },
+        { id = "xlock_default", text = "You are indeed, because the door doesn't ask what you've studied, and neither do I. The Light can sort out the rest, and in my experience it's a good deal kinder about it than people are." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "You are indeed, because the door doesn't ask what you've studied, though I'll admit your {pet} gave the doorframe a long look on its way through. The Light can sort out the rest, and in my experience it's a good deal kinder about it than people are, or than that thing is likely to be." },
       },
       choices = {
         { text = "Then I'll try to earn that welcome, Brother.", next = "BACK", reply = "You needn't earn it, my friend, but I'll be glad if you try.", fx = { align = { light = 1 } } },
@@ -980,7 +980,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "I've got four more candles on this side, so you can ask while I light them." },
-        { id = "h_again2", text = "I know where all the priests are, so you can ask me anything!" },
+        { id = "h_again2", text = "I can find every priest in the whole Cathedral, so you can ask me anything!" },
       },
       choices = {
         { text = "I'd wager the Bishop has some secret, Thomas.", next = "secret", when = { any = { { questActive = TODO_QUEST("The Missing Diplomat") }, { heardLine = "thomas_altar.h_diplomat" } } } },
@@ -1055,7 +1055,7 @@ P:NPC {
     valley_of_heroes = { { id = "tp_valley_of_heroes", text = "I ran messages to the Valley of Heroes once, and I stopped to look up at the statues, and I was very late. Brother Joshua said they'd waited a long time already and could wait a little more." } },
     scourge = { { id = "tp_scourge", text = "The new orphans from Lordaeron sometimes cry at night about the dead walking. I tell them the Light won't let it happen here, and I hope I'm right, because I promised them." } },
     knows = {
-      { id = "tp_knows", text = "I hear lots of things walking up and down, because grown-ups forget I'm there. Ask me, but not about the secret." },
+      { id = "tp_knows", text = "Grown-ups say all sorts when I walk past, because they forget I'm there. Ask me, but not about the secret." },
     },
     background = { { id = "tp_bg", text = "I'm the altar boy. That's it, really, but it's a good thing to be." } },
     advice = { { id = "tp_ad", text = "Don't run in the nave, because Brother Joshua will see you, he always does." } },
@@ -1185,7 +1185,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Whether their parents can see them, mostly, and whether they're angry that the children lived. I tell them no, they aren't angry, and yes, they're watching, but I'd sleep easier if someone wiser than me said it." } },
       choices = {
         { text = "Their parents watch over them. I'll tell them so myself.", next = "BACK", reply = "Please do. They believe it more when it comes from someone who's been out there.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I can't tell them what I don't know, Matron. Better the truth.", next = "BACK", reply = "I know, and I struggle with it too. But a child who can't sleep needs hope more than truth.", fx = { align = { light = -1 } } },
+        { text = "I can't tell them what I don't know, Matron. Better the truth.", next = "BACK", reply = "You're not wrong, and I struggle with it too. But a child who can't sleep needs hope more than truth.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1340,7 +1340,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, dear, and the children will be so pleased! Mind them now, they'll want to climb all over you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. Keep your voice down, please, the little ones are finally settled." },
     { id = "g_children", text = "Now, children, stop that, I mean it! Oh, hello there, dear." },
-    { id = "g_future", text = "Mind the little ones underfoot, they get everywhere." },
+    { id = "g_future", text = "Careful of the little ones underfoot; they get everywhere." },
   },
 
   notice = {

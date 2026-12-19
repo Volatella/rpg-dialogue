@@ -7,7 +7,7 @@ P:Pool {
   barks = {
     { id = "b_h_noble0", when = { holiday = "noblegarden" }, text = "There are Noblegarden eggs hidden all through Goldshire, {class}. The children have been at it since dawn." },
     { id = "b_h_hallo1", when = { holiday = "hallows_end" }, text = "The Lion's Pride has a bucket of Hallow's End sweets by the door, if you knock politely." },
-    { id = "b_goldshire_1", text = "Mind the road past the Lion's Pride, friend; Marshal Dughan says the kobolds have been seen as far as the Fargodeep Mine." },
+    { id = "b_goldshire_1", text = "Keep your eyes open on the road past the Lion's Pride, friend; Marshal Dughan says the kobolds have been seen as far as the Fargodeep Mine." },
     { id = "b_goldshire_2", text = "If you're headed for Stormwind, it's straight up the road and you can't miss the gates." },
     { id = "b_goldshire_3", text = "The Defias have been bold of late, so keep an eye on your purse between here and the Westfall border." },
     { id = "b_goldshire_4", when = { timeOfDay = "night" }, text = "Late for travelling, isn't it? The Lion's Pride still has candles lit, if you need a bed." },
@@ -18,7 +18,7 @@ P:Pool {
     { id = "b_goldshire_9", when = { mounted = true }, text = "Slow that mount down in the square, if you please; the children play right in the road." },
     { id = "b_goldshire_10", when = { class = "PALADIN" }, text = "Light be with you, {class}. It eases the heart to see one of the Church's own passing through." },
     { id = "b_goldshire_11", when = { timesTalked = { min = 5 } }, text = "Hello once more, {name}. You'll be wearing a rut in our road at this rate, though I don't mind it." },
-    { id = "b_goldshire_12", when = { disposition = { min = 65 } }, text = "Good to see you, {name}; you're one of the few strangers I'd trust to watch my cart." },
+    { id = "b_goldshire_12", when = { disposition = { min = 65 } }, text = "Glad you're here, {name}; you're one of the few strangers I'd trust to watch my cart." },
   },
 }
 
@@ -31,7 +31,7 @@ P:Pool {
     { id = "b_goldshire_g4", when = { class = "ROGUE" }, text = "I'll be keeping an eye on you, {class}; we've had enough cutpurses on this road." },
     { id = "b_goldshire_g5", when = { maxLevel = 8 }, text = "You look green, {g:lad|lass}. Mind the wolves past the Eastvale and don't take on more than you can handle." },
     { id = "b_goldshire_g6", when = { ghost = true }, text = "By the Light, you're a ghost! The Spirit Healer can help you; I certainly can't." },
-    { id = "b_goldshire_g7", when = { mounted = true }, text = "Mind the speed through town, rider; there's a stable for that beast behind the inn." },
+    { id = "b_goldshire_g7", when = { mounted = true }, text = "Rein in through town, rider; there's a stable for that beast behind the inn." },
     { id = "b_goldshire_g8", when = { word = "helped" }, text = "You've done good work for the Watch, {name}, and the marshal knows it." },
     { id = "b_goldshire_g9", when = { faction = "Horde" }, text = "Long way from home, aren't you, stranger? Keep your blade sheathed and your business quick." },
     { id = "b_goldshire_g10", text = "Stormwind Guard, Elwynn detachment, keeping the peace whether the peace wants keeping or not." },
@@ -43,7 +43,7 @@ P:Pool {
   barks = {
     { id = "b_northshire_1", text = "Brother Sammuel's been training recruits since dawn, and I've not heard him stop for breath once." },
     { id = "b_northshire_2", text = "The kobolds in the Echo Ridge Mine have been stealing candles again, if you can believe it." },
-    { id = "b_northshire_3", text = "Mind the vineyard on your way out; the Defias have taken it over, and the brothers are furious." },
+    { id = "b_northshire_3", text = "Give the vineyard a wide berth on your way out; the Defias have taken it over, and the brothers are furious." },
     { id = "b_northshire_4", when = { timeOfDay = "dawn" }, text = "The Abbey bells will ring for morning prayer soon, {class}, so walk softly by the chapel." },
     { id = "b_northshire_5", when = { timeOfDay = "night" }, text = "The Abbey grounds are peaceful at night, though I keep hearing the wolves up on the hill." },
     { id = "b_northshire_6", when = { maxLevel = 5 }, text = "You're fresh to the Abbey, aren't you? Speak to Deputy Willem by the doors; he'll set you right." },
@@ -60,7 +60,7 @@ P:Pool {
   barks = {
     { id = "b_h_love_6", when = { holiday = "love_is_in_the_air" }, text = "Love is in the Air in Lakeshire, {class}, which is lovely, because nothing else is." },
     { id = "b_lakeshire_1", text = "The Blackrock orcs burned the bridge again, and Magistrate Solomon's letters to Stormwind go unanswered." },
-    { id = "b_lakeshire_2", text = "Mind the Redridge gnolls along the lake shore; they've been raiding the fishing huts all season." },
+    { id = "b_lakeshire_2", text = "Watch for the Redridge gnolls along the lake shore; they've been raiding the fishing huts all season." },
     { id = "b_lakeshire_3", text = "If you see Bellygrub the boar near the Lakeshire road, give him a wide berth; he's bigger than a cart." },
     { id = "b_lakeshire_4", text = "Stonewatch Keep is full of orcs now, and every night we watch their fires on the hills." },
     { id = "b_lakeshire_5", when = { timeOfDay = "night" }, text = "The lake's beautiful at night, but I don't look at the far shore too long, not with the orcs over there." },
@@ -87,7 +87,7 @@ P:Pool {
     { id = "b_lakeshire_g7", when = { ghost = true }, text = "You've fallen, ghost; don't let the orcs see your body before you get back to it." },
     { id = "b_lakeshire_g8", when = { faction = "Horde" }, text = "Horde in Redridge? Move on before the militia mistakes you for Blackrock." },
     { id = "b_lakeshire_g9", when = { word = "helped" }, text = "The militia remembers what you did for us, {name}." },
-    { id = "b_lakeshire_g10", when = { timesTalked = { min = 5 } }, text = "Good to see you, {name}; you've become a familiar face on the bridge." },
+    { id = "b_lakeshire_g10", when = { timesTalked = { min = 5 } }, text = "There you are, {name}; you've become a familiar face on the bridge." },
   },
 }
 
@@ -123,7 +123,7 @@ P:Pool {
     { id = "b_darkshire_g7", when = { ghost = true }, text = "Spirit, the worgen didn't spare you, I see. The Light guide you back." },
     { id = "b_darkshire_g8", when = { faction = "Horde" }, text = "Horde in Duskwood? You've got a death wish, coming this far into the dark." },
     { id = "b_darkshire_g9", when = { word = "helped" }, text = "The Watch is in your debt, {name}, and we don't say that lightly." },
-    { id = "b_darkshire_g10", when = { disposition = { min = 65 } }, text = "Good to see you safe, {name}; plenty don't come back from the woods." },
+    { id = "b_darkshire_g10", when = { disposition = { min = 65 } }, text = "Glad you made it, {name}; plenty don't come back from the woods." },
   },
 }
 
@@ -152,7 +152,7 @@ P:Pool {
     { id = "b_sentinel_hill_g2", text = "Gryan Stoutmantle wants any word on the Defias passed to him in the tower." },
     { id = "b_sentinel_hill_g3", text = "Keep clear of Moonbrook unless you've friends with you; the Brotherhood guards it closely." },
     { id = "b_sentinel_hill_g4", when = { timeOfDay = "night" }, text = "Night's when the Defias raid; we keep our torches lit and our bows strung." },
-    { id = "b_sentinel_hill_g5", when = { class = "WARRIOR" }, text = "Good to see a proper {class} in Westfall; the militia's mostly farmers with pitchforks." },
+    { id = "b_sentinel_hill_g5", when = { class = "WARRIOR" }, text = "A proper {class} in Westfall is a welcome sight; the militia's mostly farmers with pitchforks." },
     { id = "b_sentinel_hill_g6", when = { maxLevel = 12 }, text = "You're green, {g:lad|lass}, so stick to the near fields until you've some steel behind you." },
     { id = "b_sentinel_hill_g7", when = { ghost = true }, text = "Back to your body, ghost; the militia can't spare the time to carry it." },
     { id = "b_sentinel_hill_g8", when = { faction = "Horde" }, text = "Horde on Sentinel Hill? Keep walking, and keep your hands off the refugees." },
@@ -255,7 +255,7 @@ P:Pool {
     { id = "b_h_midsu3", when = { holiday = "midsummer" }, text = "Even in the snow we light a Midsummer fire. It's a dwarf's duty to defy the weather." },
     { id = "b_kharanos_1", text = "The troggs from Gnomeregan have been poking up all over Dun Morogh since the gnomes lost their city." },
     { id = "b_kharanos_2", text = "The Thunderbrew distillery's ale is the finest in Khaz Modan, an' I'll fight anyone who says otherwise." },
-    { id = "b_kharanos_3", text = "Mind the Frostmane trolls in the hills; they've been raidin' the shepherds again." },
+    { id = "b_kharanos_3", text = "Keep an eye out fer Frostmane trolls in the hills; they've been raidin' the shepherds again." },
     { id = "b_kharanos_4", text = "The snow's comin' down heavy over Dun Morogh, so keep yer cloak tight and yer ale warm." },
     { id = "b_kharanos_5", when = { timeOfDay = "night" }, text = "Cold night, {g:lad|lass}; the Thunderbrew's got a fire goin' if ye want to thaw yer toes." },
     { id = "b_kharanos_6", when = { timeOfDay = "dawn" }, text = "Mornin', {class}! The snow's fresh, an' the yeti tracks up by the ridge are fresher still." },
@@ -280,7 +280,7 @@ P:Pool {
     { id = "b_kharanos_g7", when = { ghost = true }, text = "Spirit, ye'll freeze yer soul out here; get back to yer body." },
     { id = "b_kharanos_g8", when = { faction = "Horde" }, text = "Horde in Dun Morogh? Ye've a nerve, I'll give ye that." },
     { id = "b_kharanos_g9", when = { word = "helped" }, text = "The Mountaineers know what ye did, {name}, an' they're grateful." },
-    { id = "b_kharanos_g10", when = { disposition = { min = 65 } }, text = "Good to see ye safe, {name}; Kharanos is better for it." },
+    { id = "b_kharanos_g10", when = { disposition = { min = 65 } }, text = "Ye're a sight for sore eyes, {name}; Kharanos is better for it." },
   },
 }
 
@@ -360,7 +360,7 @@ P:Pool {
     { id = "b_h_winte18", when = { holiday = "winter_veil" }, text = "Winter Veil in the jungle, {class}! Smokywood Pastures still somehow manages to sell us snow." },
     { id = "b_booty_bay_1", text = "Welcome to Booty Bay, pal! Everything's for sale here, so long as you can pay the markup." },
     { id = "b_booty_bay_2", text = "The Bloodsail Buccaneers have been hitting the shipping lanes hard, and insurance is through the roof." },
-    { id = "b_booty_bay_3", text = "Mind the sharks off the dock, buddy; we lost three deckhands and a crate of rum last week." },
+    { id = "b_booty_bay_3", text = "Don't dangle your feet off the dock, buddy; there's sharks, and we lost three deckhands and a crate of rum last week." },
     { id = "b_booty_bay_4", text = "Baron Revilgaz runs a tight port, so keep your nose clean and your coin flowing." },
     { id = "b_booty_bay_5", when = { timeOfDay = "night" }, text = "Night in Booty Bay's the best time for business, pal; the rum flows and nobody asks questions." },
     { id = "b_booty_bay_6", when = { timeOfDay = "dawn" }, text = "Up early, chum? The fishing boats are back and the fish are fresh, so time is money!" },
@@ -384,7 +384,7 @@ P:Pool {
     { id = "b_booty_bay_g6", when = { maxLevel = 35 }, text = "Watch yourself in Stranglethorn, kid; the trolls don't care how much you're worth." },
     { id = "b_booty_bay_g7", when = { ghost = true }, text = "A ghost? Off the dock, pal; ghosts are bad for business." },
     { id = "b_booty_bay_g9", when = { word = "helped" }, text = "You've been good for business, {name}; the Baron appreciates that." },
-    { id = "b_booty_bay_g10", when = { disposition = { min = 65 } }, text = "Good to see you, {name}; you're one of the few I don't have to watch." },
+    { id = "b_booty_bay_g10", when = { disposition = { min = 65 } }, text = "Well, if it ain't {name}; you're one of the few I don't have to watch." },
   },
 }
 
@@ -393,7 +393,7 @@ P:Pool {
   barks = {
     { id = "b_h_midsu19", when = { holiday = "midsummer" }, text = "A Midsummer fire in Tanaris? As if the sun weren't hot enough already, {class}." },
     { id = "b_gadgetzan_1", text = "Welcome to Gadgetzan, pal! Water's expensive, but everything else is just very expensive." },
-    { id = "b_gadgetzan_2", text = "Mind the Wastewander bandits in the dunes; they've been hitting the water caravans hard." },
+    { id = "b_gadgetzan_2", text = "Steer clear of the Wastewander bandits in the dunes; they've been hitting the water caravans hard." },
     { id = "b_gadgetzan_3", text = "The sandstorms out of the Tanaris desert can strip a goblin's paint in minutes, so stay covered." },
     { id = "b_gadgetzan_4", text = "Zul'Farrak's trolls are restless again, and nobody's selling insurance for that trip." },
     { id = "b_gadgetzan_5", when = { timeOfDay = "night" }, text = "Night in the desert's cold, friend, so you'd better have a blanket or a lot of coin." },
@@ -418,7 +418,7 @@ P:Pool {
     { id = "b_gadgetzan_g6", when = { maxLevel = 40 }, text = "Tanaris isn't for the young, kid; stay near town and away from the dunes." },
     { id = "b_gadgetzan_g7", when = { ghost = true }, text = "A ghost? Go find your body, pal, before the sand swallows it." },
     { id = "b_gadgetzan_g9", when = { word = "helped" }, text = "You've been good for business, {name}, and Gadgetzan appreciates it." },
-    { id = "b_gadgetzan_g10", when = { disposition = { min = 65 } }, text = "Good to see you, {name}; you're one of the few I trust in this town." },
+    { id = "b_gadgetzan_g10", when = { disposition = { min = 65 } }, text = "Look who it is, {name}; you're one of the few I trust in this town." },
   },
 }
 
@@ -514,7 +514,7 @@ P:Pool {
     { id = "b_h_harve10", when = { holiday = "harvest" }, text = "Grom's monument isn't far, {class}. Leave him something for the Harvest Festival." },
     { id = "b_razor_hill_1", text = "The Burning Blade cultists hide in the Dragonmaw Gates, and Gar'Thok wants them rooted out." },
     { id = "b_razor_hill_2", text = "The Kul Tiras marines at Tiragarde Keep keep landing on our shore, and we keep sending them back." },
-    { id = "b_razor_hill_3", text = "Mind the scorpids in the canyons of Durotar; they hide in the sand and strike without warning." },
+    { id = "b_razor_hill_3", text = "Watch your step in the canyons of Durotar; the scorpids hide in the sand and strike without warning." },
     { id = "b_razor_hill_4", text = "The Darkspear at Sen'jin Village are good allies, but Zalazane's witchcraft troubles them." },
     { id = "b_razor_hill_5", when = { timeOfDay = "night" }, text = "The night's cold in Durotar, {class}, but a fire and a good blade keep you warm." },
     { id = "b_razor_hill_6", when = { timeOfDay = "dawn" }, text = "Dawn over Durotar is red as blood, {class}, and it suits us." },
@@ -523,7 +523,7 @@ P:Pool {
     { id = "b_razor_hill_9", when = { maxLevel = 12 }, text = "You're young, grunt, so stay near Razor Hill and learn before you fight." },
     { id = "b_razor_hill_10", when = { ghost = true }, text = "A spirit? Go to the healer, {class}; the Horde needs you back." },
     { id = "b_razor_hill_11", when = { pet = { type = "Beast" } }, text = "That {pet} is strong, {class}; a good companion for the hunt." },
-    { id = "b_razor_hill_12", when = { word = "helped" }, text = "You have helped Razor Hill, {name}, and the Horde honors that." },
+    { id = "b_razor_hill_12", when = { word = "helped" }, text = "Razor Hill remembers your help, {name}, and the Horde honors that." },
   },
 }
 
@@ -575,7 +575,7 @@ P:Pool {
     { id = "b_brill_g7", when = { ghost = true }, text = "A ghost? The healer is near the graveyard; go find your body." },
     { id = "b_brill_g8", when = { faction = "Alliance" }, text = "The living in Tirisfal? You've chosen a poor place to wander." },
     { id = "b_brill_g9", when = { word = "helped" }, text = "The Dark Lady notes your service, {name}." },
-    { id = "b_brill_g10", when = { disposition = { min = 65 } }, text = "Good to see you again, {name}; you're one of the few who doesn't smell of the Light." },
+    { id = "b_brill_g10", when = { disposition = { min = 65 } }, text = "Still walking, {name}? Good; you're one of the few who doesn't smell of the Light." },
   },
 }
 
@@ -610,7 +610,7 @@ P:Pool {
     { id = "b_tarren_mill_g7", when = { ghost = true }, text = "A ghost? Go to the healer and return to the fight." },
     { id = "b_tarren_mill_g8", when = { faction = "Alliance" }, text = "The living in Tarren Mill? You've chosen a poor place to visit." },
     { id = "b_tarren_mill_g9", when = { word = "helped" }, text = "The Dark Lady notes your service, {name}." },
-    { id = "b_tarren_mill_g10", when = { disposition = { min = 65 } }, text = "Good to see you again, {name}; you're welcome in Tarren Mill." },
+    { id = "b_tarren_mill_g10", when = { disposition = { min = 65 } }, text = "Back again, {name}? You're welcome in Tarren Mill." },
   },
 }
 
@@ -678,7 +678,7 @@ P:Pool {
     { id = "b_brackenwall_4", text = "Black dragons nest in the Wyrmbog, and those who wander in rarely come back to boast of it." },
     { id = "b_brackenwall_5", text = "Thrall made peace with the Lady Proudmoore, but there are some at Brackenwall who never wanted it." },
     { id = "b_brackenwall_6", when = { timeOfDay = "night" }, text = "The swamp breathes at night, {class}, and the things that live in it come up from the water." },
-    { id = "b_brackenwall_7", when = { race = "Orc" }, text = "Good to see orcish strength in this marsh; these walls need warriors more than they need peace." },
+    { id = "b_brackenwall_7", when = { race = "Orc" }, text = "Orcish strength in this marsh is a welcome sight; these walls need warriors more than they need peace." },
     { id = "b_brackenwall_8", when = { class = "HUNTER" }, text = "A {class}! The crocolisks of Dustwallow will give your pet a fight worth bragging about." },
     { id = "b_brackenwall_9", when = { ghost = true }, text = "A ghost in the swamp? Walk quickly, for the bog has a way of keeping what it swallows." },
     { id = "b_brackenwall_10", when = { word = "helped" }, text = "The grunts speak of you at the cookfire, {name}, and Brackenwall does not hand out respect cheaply." },

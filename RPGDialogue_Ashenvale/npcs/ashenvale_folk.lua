@@ -20,7 +20,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Oh, I'm glad, even if you've no word of Kerlonian; sit with me a while and help me wait." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you're here! I'm glad, even if you've no word of Kerlonian; sit with me a while and help me wait." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hello, traveller. No sign of him, I suppose, and no point asking, so say what you need and let me get back to waiting." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("The Sleeper Has Awakened") } }, text = "You came up the north road? Did you see a druid asleep under a tree, by any chance?" },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Sleeper Has Awakened") }, metBefore = true }, text = "Good morning, or evening; I've lost track. Any sign of him? No, of course not, why would there be." },
@@ -155,7 +155,7 @@ P:NPC {
     },
 
     auberdine = {
-      lines = { { id = "au_default", text = "Of course he did, because that's where we lived when he went to sleep, and he's forgotten I wrote to him that I'd moved. The Sentinels sent me down to the Post with the supplies, and I left word in Auberdine, and he left the letter unread in his pack, I expect." } },
+      lines = { { id = "au_default", text = "He did, because that's where we lived when he went to sleep, and he's forgotten I wrote to him that I'd moved. The Sentinels sent me down to the Post with the supplies, and I left word in Auberdine, and he left the letter unread in his pack, I expect." } },
       choices = {
         { text = "Should I tell him?", next = "au_tell" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -219,7 +219,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Hehe, I knew you would; come and sit by the moonwell, it's lovely and clean today." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hehe, I knew you'd come back; come and sit by the moonwell, it's lovely and clean today." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh! It's only you. Mind the water, please, and don't touch it; it's the only clean moonwell for miles." },
     { id = "g_hello", text = "Oh, a visitor! Mind the water, it's the only clean moonwell for miles and I like it that way." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! Hehe, I hoped you would." },
@@ -327,7 +327,7 @@ P:NPC {
       lines = { { id = "tg_default", text = "That's kind of you, and a bit silly, because they won't be gentle with you. But thank you anyway, because nobody else has said it." } },
       choices = {
         { text = "They were good once. They deserve mercy.", next = "BACK", reply = "They were, and I'm so glad you remember it. Be gentle, if you can, and safe, if you can't.", fx = { align = { light = 1 } } },
-        { text = "What they were doesn't matter. They're dangerous now.", next = "BACK", reply = "I know, and I won't ask you to stand still for them. Just, please, don't hate them for it.", fx = { align = { light = -1 } } },
+        { text = "What they were doesn't matter. They're dangerous now.", next = "BACK", reply = "They are, and I won't ask you to stand still for them. Just, please, don't hate them for it.", fx = { align = { light = -1 } } },
       },
     },
 
@@ -467,7 +467,7 @@ P:NPC {
       lines = { { id = "he_default", text = "I don't know. But every satyr that falls is one fewer that can do to someone else what was done to her, and that has to count for something, doesn't it?" } },
       choices = {
         { text = "It counts. Every one stopped saves a life.", next = "BACK", reply = "Doesn't it? Thank you, I needed to hear someone say it.", fx = { align = { light = -1 } } },
-        { text = "Revenge won't heal you. Mourn her instead.", next = "BACK", reply = "I know, and I'll mourn her too, I promise. But I can't sit still while the satyrs are out there.", fx = { align = { light = 1 } } },
+        { text = "Revenge won't heal you. Mourn her instead.", next = "BACK", reply = "Maybe not, and I'll mourn her too, I promise. But I can't sit still while the satyrs are out there.", fx = { align = { light = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -818,7 +818,7 @@ P:NPC {
     w_own2 = {
       lines = {
         { id = "w_own2_default", text = "She did, on a stormy night, soaked through, and landed on my shoulder as though she knew me. I suppose she knew the stable. I feed her by hand, and she watches over the young beasts at night, and I think she has decided that is her duty now." },
-        { id = "w_own2_w1", when = { class = "HUNTER" }, text = "You have a companion. Think about what they would do if you did not come home. Then come home, if you can, for their sake." },
+        { id = "w_own2_w1", when = { class = "HUNTER" }, text = "Someone travels with you. Think about what they would do if you did not come home. Then come home, if you can, for their sake." },
       },
       choices = {
         { text = "She found a new duty.", next = "BACK", fx = { trait = { kind = 1 } } },

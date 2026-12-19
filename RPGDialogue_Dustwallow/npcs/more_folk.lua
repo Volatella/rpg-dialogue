@@ -21,7 +21,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My rescuer, you came back! I still count all ten fingers every morning, and I think of you each time." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you're back. I'm sorry, I'm still jumpy, and you're not doing much to settle my nerves, I'm afraid." },
     { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Stinky's Escape") } }, text = "Oh, thank goodness, something that doesn't want to eat me! Stay close, would you? The raptors keep circling." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! I don't suppose you'd stand between me and the reeds again? They've got teeth in them, those reeds." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, thank goodness! I don't suppose you'd stand between me and the reeds again? They've got teeth in them, those reeds." },
     { id = "g_active", when = { questActive = TODO_QUEST("Stinky's Escape") }, text = "Ready when you are, and the sooner the better. Just don't let me out of your sight, and shout if anything moves." },
     { id = "g_done", when = { questDone = TODO_QUEST("Stinky's Escape") }, text = "My rescuer! I still have all my fingers, and I count them every morning, and I think of you every time." },
   },
@@ -1068,7 +1068,7 @@ P:NPC {
       again = {
         { id = "hello_again1", text = "Take your time; I've an hour before the watch changes." },
         { id = "hello_again2", text = "Talk away. It makes the beat go quicker." },
-        { id = "hello_again3", text = "Mind the puddle by your left foot, friend; it's deeper than it looks." },
+        { id = "hello_again3", text = "Watch out for the puddle by your left foot, friend; it's deeper than it looks." },
       },
       choices = {
         { text = "Who is Smiling Jim?", next = "jim" },
@@ -1201,7 +1201,7 @@ P:NPC {
     },
   },
   topics = {
-    knows = { { id = "tp_knows", text = "I know this street, and who walks it, and who's stopped walking it. Ask, and I'll tell you what I can." } },
+    knows = { { id = "tp_knows", text = "I've stood here long enough to know who walks this street, and who's stopped walking it. Ask, and I'll tell you what I can." } },
     background = { { id = "tp_background", text = "I'm one of the Theramore Guard, on the town watch. It's not glorious work, and that suits me well enough." } },
     theramore = { { id = "tp_theramore", text = "It's a hard little town full of folk who've lost everything once already. We look after one another because nobody else is going to." } },
     jaina = { { id = "tp_jaina", text = "The Lady knows every guard by name, mine included. I'd not have believed that of a ruler before I came here." } },
@@ -1756,7 +1756,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Good day, friend. The seedlings are cheerful today. Perhaps they like you." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the pots. They're sulking, and so am I." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Go easy round the pots. They're sulking, and so am I." },
     { id = "g_default", text = "Good day to you. Mind the pots by the door, for they're seedlings, and they're sulking about the salt air." },
     { id = "g_2", when = { metBefore = true }, text = "Mud to the knee, I see. You've been out picking, haven't you?" },
   },

@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "It's been {away}, and I wondered more than once whether the marsh had swallowed you. Welcome back to Theramore, and tell me what you've seen of the world outside it." },
     { id = "g_away_long", when = { away = 60 }, text = "{name}, it's been {away}, and much has happened on this island since you left, little of it restful. I'm glad you've come back to Theramore, because I could use someone I already trust." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown considerably since we last spoke, and I can see it plainly, because Dalaran taught me to recognize power when it walks into a room. I hope it hasn't cost you more than it should." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I hear you had harsh words with one of my people, and Theramore is too small and too fragile for grudges. I'd ask you to mend it, because this city only works when we trust one another." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "Word reached me that you had harsh words with one of my people, and Theramore is too small and too fragile for grudges. I'd ask you to mend it, because this city only works when we trust one another." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Half the city is talking about what you did for Theramore, and I wanted to thank you myself before the stories grew any larger. People like you are what keep this peace standing." },
   },
 
@@ -238,7 +238,7 @@ P:NPC {
           text = "I'm glad you came back. Sit, if you like; Tervosh says I don't sit nearly enough, and he's usually right." },
         { id = "h_druidcl", when = { class = "DRUID" },
           text = "A druid of the Cenarion Circle in Theramore. I stood beside your people on Mount Hyjal, and I haven't forgotten what the forest gave to stop the Legion there." },
-        { id = "h_roguecl", when = { class = "ROGUE" }, text = "You have the light step of someone who prefers not to be noticed, and I won't ask whom you've been reporting to. Theramore has nothing to hide from friends." },
+        { id = "h_roguecl", when = { class = "ROGUE" }, text = "That's the light step of someone who prefers not to be noticed, and I won't ask whom you've been reporting to. Theramore has nothing to hide from friends." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin of the Silver Hand. I knew Uther well, and I knew another of your order better, and if I look at you a little too long, that's why." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman. I studied at Dalaran with dwarves who swore the stone remembered everything, and I'm beginning to think they were right." },
       },
@@ -1295,7 +1295,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back so soon? Tell me you found something." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and the inn case hasn't moved an inch in that time. I'm glad you're back, because I've run out of people who look for evidence instead of culprits." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Someone in the city tells me you were caught in a lie, and I'll tell you plainly what that means to me. I build cases on testimony, so from now on I'll be checking yours twice." },
-    { id = "g_word_threat", when = { word = "intimidated" }, text = "I hear you put the fear into one of our citizens, and I'll remind you that threats are the Guard's business in Theramore, not yours. Keep it outside the walls." },
+    { id = "g_word_threat", when = { word = "intimidated" }, text = "One of our citizens reports you put the fear into them, and I'll remind you that threats are the Guard's business in Theramore, not yours. Keep it outside the walls." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I've looked into enough burnt buildings to know what a summoned thing leaves behind. Be careful what you say to me, stranger." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "The Lady says we judge by deeds, so I'll judge yours, and closely. Don't give me a reason." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "Your deeds have stood up to my scrutiny, and that's not nothing. I'll still be watching, but not as closely as before." },
@@ -1620,7 +1620,7 @@ P:NPC {
       },
     },
     taverns = {
-      lines = { { id = "ta_default", text = "That the orcs did it, that the Lady's too soft, that we should march on Brackenwall tomorrow. Taverns always know everything and never get up off the bench." } },
+      lines = { { id = "ta_default", text = "They say the orcs did it, that the Lady's too soft, that we should march on Brackenwall tomorrow. Taverns always know everything and never get up off the bench." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     orcish = {
@@ -1730,7 +1730,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "That the raptors hunt in threes, the crocolisks lie up in the shallows, and the black whelps come a little further north every season. I file it all, though I sometimes wonder whether anyone reads it but me." },
+        { id = "xhuntcl_default", text = "I can tell you the raptors hunt in threes, the crocolisks lie up in the shallows, and the black whelps come a little further north every season. I file it all, though I sometimes wonder whether anyone reads it but me." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the raptors hunt in threes, the crocolisks lie up in the shallows, and the black whelps come a little further north every season. I file it all, though I sometimes wonder whether anyone reads it but me. I'll note {pet} in your file, if you don't object." },
       },
       choices = {
@@ -1837,7 +1837,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     file = {
-      lines = { { id = "f_default", text = "Of course, a short one, very complimentary. The Captain wrote 'useful' and underlined it, and he doesn't underline things." } },
+      lines = { { id = "f_default", text = "Certainly, a short one, very complimentary. The Captain wrote 'useful' and underlined it, and he doesn't underline things." } },
       choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1 } } },
     },
     daelin = {
@@ -1854,7 +1854,7 @@ P:NPC {
     daelin_grudge = {
       big = true,
       lines = {
-        { id = "dg_default", text = "That the Admiral died fighting orcs while his own daughter stood aside. I don't write opinions in my ledgers, but I'll say this much: a soldier who thinks his commander betrayed him is the hardest soldier in the world to bring back." },
+        { id = "dg_default", text = "They hold that the Admiral died fighting orcs while his own daughter stood aside. I don't write opinions in my ledgers, but I'll say this much: a soldier who thinks his commander betrayed him is the hardest soldier in the world to bring back." },
       },
       choices = {
         { text = "The Lady chose peace. That was right.", next = "BACK", reply = "Right, and I'll say so to anyone who asks. Still, it doesn't make it easier for the sailors.", fx = { affinity = 1, align = { order = 1 } } },
@@ -1891,7 +1891,7 @@ P:NPC {
     theramore = { { id = "tp_theramore", text = "Theramore keeps a record of every soldier, sailor and refugee who has passed through the gates since the Lady founded it. I know, because I keep it." } },
     jaina = { { id = "tp_jaina", text = "Lady Proudmoore signs every death notice in this city herself, every one, though I've offered to do it for her. She says that's not a thing to pass to a clerk." } },
     lordaeron = { { id = "tp_lordaeron", text = "Half of the names in my ledgers came from Lordaeron, with a line through the town they came from. There's nobody left to write to in most of those places." } },
-    onyxia = { { id = "tp_onyxia", text = "I keep a separate ledger for the scouts we've lost in the south of the marsh. It is longer than I'd like, and the dragon is the reason." } },
+    onyxia = { { id = "tp_onyxia", text = "There is a separate ledger for the scouts we've lost in the south of the marsh. It is longer than I'd like, and the dragon is the reason." } },
     scourge = { { id = "tp_scourge", text = "My records from the Lordaeron years end in the same word, page after page, and the word is plague. I've stopped reading them aloud." } },
     _none = { { id = "tp_none", text = "There's no file on that, which is itself worth noting." } },
   },
@@ -1915,7 +1915,7 @@ P:NPC {
     { id = "g_flirt", when = { flirt = true, chance = 0.4 }, text = "Come in out of the damp, love, and let me look at you. My, you clean up nicely for someone who's been wading through Dustwallow all day." },
     { id = "g_flirt_warm", when = { flirt = true, npcFlagBefore = "flirt_warm" }, text = "There you are, love! I kept the stool nearest the fire for you, and I told the soldiers it was saved for someone better looking than the lot of them." },
     { id = "g_flirt_cool", when = { flirt = true, npcFlagBefore = "flirt_declined", chance = 0.5 }, text = "Come in and get dry, love. The soup's on, and I'll keep my compliments for the soup this time." },
-    { id = "o_ther_stifle", when = { gossip = { topic = "theramore", stance = "stifling" } }, text = "I hear you told old Nat that Theramore's all soldiers and rules. Well, there's no rule against seconds in my kitchen, so you might want to rethink that." },
+    { id = "o_ther_stifle", when = { gossip = { topic = "theramore", stance = "stifling" } }, text = "Old Nat says you called Theramore all soldiers and rules. Well, there's no rule against seconds in my kitchen, so you might want to rethink that." },
     { id = "o_orcs_hate", when = { gossip = { topic = "orcs", stance = "hate" } }, text = "The Lady was quiet over her supper, and I gather it was something you said about the orcs. We don't hold with that sort of talk in this kitchen, love, but sit down and eat anyway." },
     { id = "g_inn", text = "Come in out of the damp. Dustwallow gets into your bones; a hot meal gets it out again." },
     { id = "g_home", when = { homeInn = { "Theramore Isle", "Theramore" } }, text = "Back home on the isle! Your room's dry, and in Dustwallow, that's a promise worth making." },
@@ -2119,7 +2119,7 @@ P:NPC {
     },
     x_dwarf = {
       lines = {
-        { id = "xd_default", text = "I keep what the boat brings, love, and the dwarves who've been here since the walls went up tell me every night that it isn't proper. They drink it all the same, so pull up a stool and complain along with them." },
+        { id = "xd_default", text = "I serve what the boat brings, love, and the dwarves who've been here since the walls went up tell me every night that it isn't proper. They drink it all the same, so pull up a stool and complain along with them." },
       },
       choices = {
         { text = "I'll join the complaining, then.", next = "BACK", fx = { affinity = 1 } },

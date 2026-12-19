@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_rep_bb_h", when = { rep = { faction = "Booty Bay", min = "Honored" } }, text = "You're good for business, pal, and Booty Bay remembers its friends. The bay's yours, within reason." },
-    { id = "dp_rep_bs", when = { rep = { faction = "Bloodsail Buccaneers", min = "Friendly" } }, text = "I hear the Bloodsail are fond of you, pal. That's a strange thing to bring into my office, and I'd think hard about it." },
+    { id = "dp_rep_bs", when = { rep = { faction = "Bloodsail Buccaneers", min = "Friendly" } }, text = "So the Bloodsail are fond of you, pal. That's a strange thing to bring into my office, and I'd think hard about it." },
     { id = "g_overheard", when = { overheard = "ex_revilgaz_seahorn" }, text = "You heard about the Bloodsail, then. Every sunk ship's money out of my pocket, friend, so keep your blade sharp and your rates reasonable." },
     { id = "g_hu_human", when = { race = "Human" }, priority = 5,
       text = "A human, is it? Your lords in Stormwind still owe this town for a decade of rum, friend, so you'll forgive me if I ask for coin before conversation." },
@@ -195,7 +195,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "It counts for exactly what it brings in, which is plenty, because a paladin on the pier makes the Bloodsail think twice and the sailors pay their tabs. I don't care whose blessing keeps the peace, only that it holds long enough for the next ship to unload and the next invoice to clear." } },
       choices = {
         { text = "Then I'll keep your peace, Baron, and the Light will do the rest.", next = "BACK", reply = "Splendid, a paladin who keeps the peace is worth three Bruisers on a busy night. The Light can send me the invoice.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I serve the Light, Baron, not your ledger.", next = "BACK", reply = "Of course, friend, and the Light is welcome to dock here too, at the usual fee. The ledger doesn't mind who you serve.", fx = { align = { order = -1 } } },
+        { text = "I serve the Light, Baron, not your ledger.", next = "BACK", reply = "Sure thing, friend, and the Light is welcome to dock here too, at the usual fee. The ledger doesn't mind who you serve.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Baron.", next = "BACK" },
       },
     },
@@ -625,7 +625,7 @@ P:NPC {
       { id = "gv1", text = "Your account's gone bad, friend, and I close bad accounts. It's nothing personal; it's bookkeeping." },
       { id = "gv_wronged", when = { grudge = "wronged" }, text = "You talked down to me on my own balcony, in front of my Bruisers. A goblin can forgive debts, but not that sort." },
       { id = "gv_pers", when = { grudge = "persuade" }, text = "You tried to lean on me, friend, in a port I built out of nothing. I've had sharper men than you try it, and they're feeding the sharks." },
-      { id = "gv_rival", when = { grudge = "rival" }, text = "I hear you've been doing business with the Bloodsail. Anybody who sells to those cutthroats can find another harbor." },
+      { id = "gv_rival", when = { grudge = "rival" }, text = "Word reaches my office that you've been doing business with the Bloodsail. Anybody who sells to those cutthroats can find another harbor." },
     },
     amends = {
       { id = "am1", text = "Settle your accounts, and settle them generously. A goblin's memory is long, but it can be bought down." },
@@ -694,7 +694,7 @@ P:NPC {
     { id = "g_deck", text = "Up the stairs and still breathing! That's a good start, for I've watched orcs come down those stairs headfirst." },
     { id = "g_back", when = { metBefore = true }, text = "The tide's brought you back! I like a sailor who can find the way home, which is more than this old bull ever managed with Mulgore." },
     { id = "g_away", when = { away = 14 }, text = "The tide's brought you back after {away} away! I knew a good sailor would find the way home sooner or later." },
-    { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear you put a scare into somebody down on the docks. Save it for the Bloodsail, because the Bay's on your side." },
+    { id = "g_word_scared", when = { word = "intimidated" }, text = "The dockhands say you put a scare into somebody down on the docks. Save it for the Bloodsail, because the Bay's on your side." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The whole cove's talking about what you did for us. That's the kind of talk a Fleet Master likes to hear." },
   },
 
@@ -1427,10 +1427,10 @@ P:NPC {
     },
     watchout = {
       { id = "wo_1", text = "Watch for red sails, of course, and watch for red sashes on sailors who swear they've never seen one. The Bloodsail don't all wear their colors on the outside." },
-      { id = "wo_2", text = "Mind the sea giants down the coast, friend, because Smotts lost two crews to them and he's no fool, whatever the tavern says. The water's deep there, and the giants are deeper." },
+      { id = "wo_2", text = "Steer clear of the sea giants down the coast, friend, because Smotts lost two crews to them and he's no fool, whatever the tavern says. The water's deep there, and the giants are deeper." },
     },
     worries = {
-      { id = "wy_1", text = "That the Bloodsail will reach the Baron some night when I'm not there, and I'll have to tell the whole cove I was asleep. I sleep less than I let on, friend, and that's the reason." },
+      { id = "wy_1", text = "I'm afraid the Bloodsail will reach the Baron some night when I'm not there, and I'll have to tell the whole cove I was asleep. I sleep less than I let on, friend, and that's the reason." },
       { id = "wy_2", text = "I worry I've been gone from the plains so long the herd has forgotten my name, and that I'll be laid to rest in salt water instead of the grass. I suppose the Earth Mother's daughter will have to take me in." },
     },
     hopes = {
@@ -2438,7 +2438,7 @@ P:NPC {
     },
     k_hunter = {
       lines = {
-        { id = "xhu_default", text = "Keep your voice down, friend, the customers can hear you! A hunter knows the difference, but a merchant in Stormwind doesn't, and as long as he doesn't, the business is very healthy and so are my margins." },
+        { id = "xhu_default", text = "Hush, friend, the customers can hear you! A hunter knows the difference, but a merchant in Stormwind doesn't, and as long as he doesn't, the business is very healthy and so are my margins." },
       },
       choices = {
         { text = "I'll keep quiet, for a cut.", next = "BACK", reply = "Now we're talking, buddy! A cut for your silence, and everybody's happy.", fx = { align = { honor = -1 }, affinity = 1 } },
@@ -2479,7 +2479,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you, pal. Room's upstairs, rent's up front, and the Baron's heard your name, so I'd keep your voice down." },
     { id = "dp_pt_any", when = { party = true }, text = "Rooms for the whole crew? I'll charge per head, pal, but I'll throw in the view of the bay for free." },
     { id = "dp_rep_bb", when = { rep = { faction = "Booty Bay", min = "Honored" } }, text = "The Baron says you're good for it, pal, and that's good enough for me. Best room in the house, nearest the bar." },
-    { id = "dp_rep_bs", when = { rep = { faction = "Bloodsail Buccaneers", min = "Neutral" } }, text = "I hear the Bloodsail think kindly of you these days. That's your business, pal, but keep it quiet in my inn." },
+    { id = "dp_rep_bs", when = { rep = { faction = "Bloodsail Buccaneers", min = "Neutral" } }, text = "Word in the taproom is the Bloodsail think kindly of you these days. That's your business, pal, but keep it quiet in my inn." },
     { id = "g_op_bay", when = { gossip = { topic = "booty_bay", stance = "distrust" } }, text = "Krazek's been selling a story that you called us a den of thieves. Thieves keep the best rum, pal, so sit down anyway and I'll put the stool on your tab." },
     { id = "g_inn", text = "In you come, pal, out of the sun. Stools by the windows get the breeze and cost a copper more, and the sea air covers the smell of the fish for free." },
     { id = "g_home", when = { homeInn = { "Booty Bay", "The Salty Sailor Tavern" } }, text = "Your room's just as you left it, mostly, though the parrots got in again and I've added the feathers to your bill." },
@@ -2958,7 +2958,7 @@ P:NPC {
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's where a captain without a ship ends up, pal, sitting by the water and planning his revenge. It's good for that, the drinks are strong and the view's full of other people's ships." } },
     gurubashi_arena = { { id = "tp_gurubashi_arena", text = "I went to the Arena once to win enough gold for a new ship, and I came away with a broken nose and a good story. I'm still working on the ship." } },
     bloodsail = { { id = "tp_bloodsail", text = "The Bloodsail are as bad as the giants that sank me, except they do it on purpose, and they smile while they're at it. I've got no love for any of them." } },
-    theramore = { { id = "tp_theramore", text = "I hear Theramore's navy keeps their waters clear of giants and pirates both, and I'd take a job on one of their ships in a heartbeat. They won't take me, of course, because I'm too old and too honest." } },
+    theramore = { { id = "tp_theramore", text = "They say Theramore's navy keeps their waters clear of giants and pirates both, and I'd take a job on one of their ships in a heartbeat. They won't take me, of course, because I'm too old and too honest." } },
     second_war = { { id = "tp_second_war", text = "When the orc ships came down the coast in the Second War, I was a boy on a fishing boat. I learned more about seamanship that year than I did in all the years since." } },
     _none = { { id = "tp_none", text = "Is it a sea giant? No? Then it isn't my problem." } },
   },
@@ -3562,7 +3562,7 @@ P:NPC {
     },
     c_troll = {
       lines = {
-        { id = "ctr_default", text = "I know it, and I'd not argue it to your face. The Darkspear are welcome on our docks, and the Gurubashi up the hill would gut me for a toll, so I try to remember which troll is which before I open my mouth." },
+        { id = "ctr_default", text = "True enough, and I'd not argue it to your face. The Darkspear are welcome on our docks, and the Gurubashi up the hill would gut me for a toll, so I try to remember which troll is which before I open my mouth." },
       },
       choices = {
         { text = "Remember it well, then.", next = "BACK", fx = { trait = { stern = 1 } } },
@@ -4709,7 +4709,7 @@ P:NPC {
     },
     f_crazz = {
       lines = {
-        { id = "fcz_default", text = "I know he's right, pal, that's what makes it so annoying! A goblin can stand being wrong, but being told he's wrong by another goblin with soup is a whole new kind of suffering." },
+        { id = "fcz_default", text = "Course he's right, pal, that's what makes it so annoying! A goblin can stand being wrong, but being told he's wrong by another goblin with soup is a whole new kind of suffering." },
       },
       choices = { { text = "Ha! Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
@@ -4865,7 +4865,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "I keep a close eye on anyone who can call lightning down on my docks, which is mostly mages and you. The mages blew up a crate last month and I'm still chasing the invoice, so for now you're ahead." } },
+      lines = { { id = "xhsham_default", text = "I watch anyone who can call lightning down on my docks very closely, which is mostly mages and you. The mages blew up a crate last month and I'm still chasing the invoice, so for now you're ahead." } },
       choices = {
         { text = "I'll keep my lightning to myself on your docks, Wharfmaster.", next = "BACK", reply = "Glad to hear it, friend, the docks thank you. Lightning and gunpowder don't mix.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Watch all you like. I go where the elements take me.", next = "BACK", reply = "Suit yourself, friend. I'll keep watching, and keep a bucket handy. The elements don't pay for damages.", fx = { align = { order = -1 } } },

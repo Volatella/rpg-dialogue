@@ -63,7 +63,7 @@ P:NPC {
     },
     x_shaman = {
       lines = {
-        { id = "xsh_default", text = "Aye, an' the sky answers, which is more than most folk get from it. They read the storms off the peaks an' ask the wind where the trolls are movin', an' I've yet tae see them wrong about the weather." },
+        { id = "xsh_default", text = "They do, an' the sky answers, which is more than most folk get from it. They read the storms off the peaks an' ask the wind where the trolls are movin', an' I've yet tae see them wrong about the weather." },
       },
       choices = {
         { text = "The wind keeps few secrets from those who listen.", next = "BACK", fx = { affinity = 1 } },

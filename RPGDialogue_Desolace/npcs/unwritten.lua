@@ -17,7 +17,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Be welcome, friend. Come and see what I planted; I think it might take this time." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind where you step. I would rather you did not walk among my seedlings at all." },
     { id = "g_default", text = "Be welcome, traveller. Mind where you step, if you would; I planted something there this morning, and I am hoping it lives until tomorrow." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back, and so did the shoot I planted. It is a good day in Desolace when two things return." },
+    { id = "g_back", when = { metBefore = true }, text = "You returned, and so did the shoot I planted. It is a good day in Desolace when two things return." },
     { id = "yg_0", when = { race = "Tauren" }, text = "A child of the Earth Mother. You feel the hurt in this land too, I think, through your hooves." },
   },
   notice = {
@@ -119,7 +119,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more, traveller? Ask, and forgive me if I keep my hands in the soil while you do." },
-        { id = "h_again2", text = "I am listening, though I may be planting while I do it." },
+        { id = "h_again2", text = "Go on, I'm listening, though I may be planting while I do it." },
       },
       choices = {
         { text = "What happened to this land?", next = "land" },

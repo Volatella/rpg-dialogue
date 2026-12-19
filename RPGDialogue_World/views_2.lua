@@ -472,7 +472,7 @@ P:Views { topic = "si7", views = {
 P:Views { topic = "stonemasons", views = {
   { id = "wronged", text = "They rebuilt Stormwind and the nobles wouldn't pay them. Of course they rioted.", fx = { opinion = { stonemasons = "pity" }, trait = { honest = 1 }, align = { order = -1 } }, replies = {
     { id = "a", text = "Plenty agree with you, even in the city, though they only say so quietly.", fx = { affinity = 1 } },
-    { id = "b", text = "Of course they did, and then a riot became the Defias, and now Westfall burns. Wronged men can do great wrong." },
+    { id = "b", text = "They did indeed, and then a riot became the Defias, and now Westfall burns. Wronged men can do great wrong." },
   } },
   { id = "criminals", text = "Unpaid or not, they turned to murder. They're criminals now.", fx = { opinion = { stonemasons = "hate" }, trait = { stern = 1 }, align = { order = 2 } }, replies = {
     { id = "a", text = "The ones who followed VanCleef, aye. The ones who stayed and took honest work are another matter." },

@@ -51,7 +51,7 @@ P:NPC {
       },
       choices = {
         { text = "A bell? How does that work?", next = "x6_hallorans2" },
-        { text = "Children need some mischief.", next = "BACK", reply = "Aye, an' they get plenty. That's why the Hallorans ring a bell tae call them home." },
+        { text = "Children need some mischief.", next = "BACK", reply = "They get plenty. That's why the Hallorans ring a bell tae call them home." },
       },
     },
     x6_hallorans2 = {

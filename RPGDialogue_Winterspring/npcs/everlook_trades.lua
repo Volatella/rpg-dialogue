@@ -512,7 +512,7 @@ P:NPC {
       },
       choices = {
         { text = "Wise. Some things are best left unasked.", next = "BACK", reply = "Exactly, pal, and the pouches don't get any lighter if I ask. I like my customers alive and my questions short.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "You should know what you're selling, and to whom.", next = "BACK", reply = "I know whom, pal, they're the ones with coin and a little red friend. As for what, the Cartel doesn't pay me to wonder.", fx = { align = { order = 1 } } },
+        { text = "You should know what you're selling, and to whom.", next = "BACK", reply = "Whom? Easy, pal, they're the ones with coin and a little red friend. As for what, the Cartel doesn't pay me to wonder.", fx = { align = { order = 1 } } },
         { text = "I'll take a look at the stock.", next = "BACK" },
       },
     },

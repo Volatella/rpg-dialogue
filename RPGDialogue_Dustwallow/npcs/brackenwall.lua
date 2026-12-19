@@ -19,7 +19,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back, good. What did you find, and is there blood on it?" },
     { id = "g_away", when = { away = 14 }, text = "Took you {away} to come back, and the marsh hasn't gotten any quieter. Tell me you found something worth the wait." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You're stronger than when I first sent you out, and that's good, because what I need from you now is harder, and the Horde honors those who carry the hard things." },
-    { id = "g_word_threat", when = { word = "intimidated" }, text = "I hear you scared someone in camp half to death, and I don't care unless it gets back to Theramore. Keep your fists for the people I point you at." },
+    { id = "g_word_threat", when = { word = "intimidated" }, text = "The grunts say you scared someone in camp half to death, and I don't care unless it gets back to Theramore. Keep your fists for the people I point you at." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Word is you talked circles around somebody in the camp and they believed every word, which is a useful skill, so long as you never try it on me." },
   },
 
@@ -293,7 +293,7 @@ P:NPC {
     dd_spies = {
       big = true,
       lines = {
-        { id = "dd_spies_1", text = "Of course they were spying. Theramore watches us and we watch Theramore, and that's how two old enemies keep a peace without trusting each other. But dead spies make angry captains, and an angry captain in Theramore is one step from a war the Warchief doesn't want." },
+        { id = "dd_spies_1", text = "Obviously they were spying. Theramore watches us and we watch Theramore, and that's how two old enemies keep a peace without trusting each other. But dead spies make angry captains, and an angry captain in Theramore is one step from a war the Warchief doesn't want." },
       },
       choices = {
         { text = "They watched us first. They got what they asked for.", next = "BACK", reply = "Could be, and Nazeer would say the same. Just don't brag about it in a Theramore tavern, or you'll be the spark I've spent all year putting out.", fx = { align = { order = -1 } } },
@@ -513,7 +513,7 @@ P:NPC {
     },
     _gated = {
       { id = "gt1", text = "That is not for you to hear yet. Prove your worth to the Horde in this marsh, and then I will speak of it." },
-      { id = "gt2", text = "I know the answer, and I don't give it to those I haven't measured. Come back when you've shown me what you are." },
+      { id = "gt2", text = "I have the answer, but I don't give it to those I haven't measured. Come back when you've shown me what you are." },
     },
     knows = {
       { id = "tp_knows", text = "The scouts bring me word from every corner of this marsh. Ask, and I'll tell you straight." },
@@ -567,7 +567,7 @@ P:NPC {
     { id = "g_watch", text = "The Alliance smiles from its island. I keep count of the smiles, and of the knives behind them, as any orc who remembers the internment camps should." },
     { id = "g_away", when = { away = 14 }, text = "You left {away} ago, and I've counted the Alliance patrols every day since, as I always do. There were more of them than before, which I'm sure is a coincidence." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "I'm told someone here caught you in a lie, and I keep count of liars just as I keep count of smiles. You're on my list now, so give me a reason to take you off it." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone in camp round to your view, and I'd like to know what you told them, because a tongue like that would be useful on the road to Theramore." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Someone in camp got talked round to your view, I'm told, and I'd like to know what you told them, because a tongue like that would be useful on the road to Theramore." },
   },
 
   notice = {
@@ -665,7 +665,7 @@ P:NPC {
           text = "Their infiltrators sit on the islands east of here and count our ogres. Make sure their masters get a different sort of report back." },
         { id = "h_wet", when = { metBefore = true }, text = "Another report from Theramore, soaked through. Everything in this marsh is soaked through, even the secrets." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "A mage of the Horde. Theramore is full of your kind, Kirin Tor refugees with long memories, so I'd like to hear how you think one of them thinks." },
-        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "I hear you keep a little helper. One that could slip under Theramore's walls easier than any of my spies, and I've thought about it more than once, I'll admit." },
+        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "They say you keep a little helper. One that could slip under Theramore's walls easier than any of my spies, and I've thought about it more than once, I'll admit." },
         { id = "h_druidcl", when = { race = "Tauren", class = "DRUID", faction = "Horde" }, text = "A tauren druid in the marsh. Your people know this swamp better than mine, and the Stonemaul trust you more than they trust me." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. Theramore would count you a threat twice over, and for once I think they'd be right." },
         { id = "h_dd_justice", tags = { "news" }, when = { questDone = TODO_QUEST("Justice Dispensed") }, text = "Krog tells me the business of the burned inn is finished, and that you finished it. I'll admit I didn't think the peace would survive that one, so I'm glad to be wrong, for once." },
@@ -724,7 +724,7 @@ P:NPC {
     },
     peace_spies = {
       lines = {
-        { id = "ps_default", text = "Of course they do, from the islands east of the village, and they report our every move back to their citadel. I'd think less of them if they didn't, and I'd think less of myself if I let them." },
+        { id = "ps_default", text = "They do, from the islands east of the village, and they report our every move back to their citadel. I'd think less of them if they didn't, and I'd think less of myself if I let them." },
       },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },

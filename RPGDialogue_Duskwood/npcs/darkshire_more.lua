@@ -24,7 +24,7 @@ P:NPC {
     { id = "g_night", when = { timeOfDay = "night" }, text = "Come in from the dark. The Watch's lamps only reach so far, and the woods know exactly how far." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I kept your name on my list of people to worry about the whole time. I'm glad to cross it off." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone in town has been speaking kindly of you, and kind words are scarcer in Darkshire than lamp oil. The Light walks with folk like that." },
-    { id = "g_word_helped", when = { word = "helped" }, text = "I hear you've been helping people in Darkshire these past days. That's one less name on my list of the forgotten, and I thank you for it." },
+    { id = "g_word_helped", when = { word = "helped" }, text = "Folk say you've been helping people in Darkshire these past days. That's one less name on my list of the forgotten, and I thank you for it." },
   },
 
   notice = {
@@ -86,7 +86,7 @@ P:NPC {
       },
     },
     xlock = {
-      lines = { { id = "xlo_default", text = "I know, and I'll not lecture you, because Jonathan does enough of that for the whole house. But I keep lists of the fed and the missing, and if your walking keeps one name off the second list, I'll be glad of you." } },
+      lines = { { id = "xlo_default", text = "I'll not lecture you, because Jonathan does enough of that for the whole house. But I keep lists of the fed and the missing, and if your walking keeps one name off the second list, I'll be glad of you." } },
       choices = {
         { text = "My path serves the living too.", next = "BACK", reply = "I'm glad of you, and I'll not ask what it costs you. The second list is long enough.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My path is my own, not the town's.", next = "BACK", reply = "I'll not pretend otherwise. But the town is walking the same path, whether you like it or not.", fx = { align = { light = -1 } } },
@@ -165,7 +165,7 @@ P:NPC {
         { id = "rw_default", text = "The Watch can barely hold the lamps in town, and Commander Ebonlocke won't spare a patrol for a light in a window. That's not cowardice, it's arithmetic, but somebody still has to go and look." },
       },
       choices = {
-        { text = "The Commander's right. The town comes first.", next = "BACK", reply = "I know it, and I hate it all the same. I'll go myself if nobody else will.", fx = { align = { order = 1 } } },
+        { text = "The Commander's right. The town comes first.", next = "BACK", reply = "It's true, and I hate it all the same. I'll go myself if nobody else will.", fx = { align = { order = 1 } } },
         { text = "Arithmetic is how Raven Hill was left to rot.", next = "BACK", reply = "I've said so to the Commander, more politely. I'd go and look myself, if the Commander gave me leave.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -265,7 +265,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I keep the household's lists, so I hear a little of everything that moves in Duskwood. Ask, and I'll tell you what's written down." } },
+    knows = { { id = "tp_knows", text = "The household's lists are mine to keep, so a little of everything that moves in Duskwood passes under my pen. Ask, and I'll tell you what's written down." } },
     background = { { id = "tp_bg", text = "I'm a Carevin, and in this town that's answer enough; the rest of me is mostly lists." } },
     advice = { { id = "tp_ad", text = "If you see a light where nobody lives, tell someone before you go and look, and then go and look." } },
     raven_hill = { { id = "tp_raven", text = "Empty houses and a full cemetery, west of here. Nobody goes there who doesn't have to.", next = "raven" } },
@@ -1040,7 +1040,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "We have a few, and good ones, though most of my folk would rather tinker with a problem than pray over it. I've been praying over a cracked bronze tube all week, for what it's worth, and the crack's grown two millimetres." } },
       choices = {
-        { text = "Prayer and tinkering can work together, Herble.", next = "BACK", reply = "I keep hoping so, and the tube keeps disagreeing. Thank you, though.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Prayer and tinkering can work together, Herble.", next = "BACK", reply = "Every day I hope so, and the tube keeps disagreeing. Thank you, though.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Keep tinkering. Prayer won't fix a cracked tube.", next = "BACK", reply = "Sound engineering, that, and I'll keep at it. Prayer and a wrench, maybe.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Herble.", next = "BACK" },
       },
@@ -1159,7 +1159,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know gears, ore and every rumour that comes through a gnome's front door, which is all of them. Which shall it be?" } },
+    knows = { { id = "tp_knows", text = "Gears and ore are my trade, and so is every rumour that comes through a gnome's front door, which is all of them. Which shall it be?" } },
     background = { { id = "tp_bg", text = "Gnomeregan born, Ironforge displaced, Darkshire settled, and none of them asked me first." } },
     advice = { { id = "tp_ad", text = "Never trust a bronze tube that rattles, or a gnome who says something's perfectly safe." } },
     gnomeregan = { { id = "tp_gnomeregan", text = "My city, my workshop, my favourite chair, and all of it under the mountain with that traitor Thermaplugg's mess.", next = "gnomeregan" } },
@@ -1270,7 +1270,7 @@ P:NPC {
       lines = { { id = "xma_default", text = "Would it? The Watch keeps telling me lamps don't scare ghouls, and Stormwind keeps sending no guards at all. If you can do what they won't, then at least somebody in this town will have tried." } },
       choices = {
         { text = "You should petition the watch properly for an escort.", next = "BACK", reply = "I have, again and again, and the Watch has no men. I'll ask again.", fx = { align = { order = 1 } } },
-        { text = "Forget the guards, Farrin. Waiting is killing you.", next = "BACK", reply = "I know it, and I'm still afraid. I'll try.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Forget the guards, Farrin. Waiting is killing you.", next = "BACK", reply = "Aye, and I'm still afraid. I'll try.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Who should be guarding the graves?", next = "guards" },
       },
     },
@@ -1279,7 +1279,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "I'd like it more than I can say, and I'd like to be standing there when you do, though I don't know that my legs would carry me. If you go, tell me after whether it's still tidy, because he was always a tidy man." } },
       choices = {
         { text = "I'll go, and I'll tell you how it looks.", next = "BACK", reply = "Thank you, and tell me everything. He'd like to know someone visited.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The dead don't need prayers, Farrin. You need courage.", next = "BACK", reply = "I know it, and I'm working on it. Your words will help, maybe.", fx = { align = { light = -1 } } },
+        { text = "The dead don't need prayers, Farrin. You need courage.", next = "BACK", reply = "Believe me, I'm working on it. Your words will help, maybe.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, Farrin.", next = "BACK" },
       },
     },
@@ -1360,7 +1360,7 @@ P:NPC {
     guards = {
       big = true,
       lines = {
-        { id = "gu_default", text = "I keep asking it, and nobody answers. We pay our taxes to Stormwind like anyone else, and all we get is the Night Watch, which is our own people with lamps." },
+        { id = "gu_default", text = "Every week I ask it, and nobody answers. We pay our taxes to Stormwind like anyone else, and all we get is the Night Watch, which is our own people with lamps." },
       },
       choices = {
         { text = "Stormwind will come. Keep faith in the crown.", next = "BACK", reply = "I'll try, though it's hard. Thank you for the hope.", fx = { align = { order = 1 } } },
@@ -1586,7 +1586,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know beasts, mostly, and a little of what frightens them, which is most things here. What is it?" } },
+    knows = { { id = "tp_knows", text = "Ask me about beasts, mostly, and a little of what frightens them, which is most things here. What is it?" } },
     background = { { id = "tp_bg", text = "I keep the stables, and the stables keep me; there's not much more to it than that." } },
     advice = { { id = "tp_ad", text = "If your animal won't go down a road, don't make it. They know things." } },
     worgen = { { id = "tp_worgen", text = "The horses smell them before the Watch sees them. I've learned to watch the horses." } },

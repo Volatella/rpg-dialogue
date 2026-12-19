@@ -125,7 +125,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_dd_fall", when = { deathCause = "falling" }, text = "You have fallen from a height at least once, I can tell, for you look at my hippogryphs as though they might drop you. They will not, I promise, so long as you keep your seat and don't try to leap off over Auberdine." },
+        { id = "h_dd_fall", when = { deathCause = "falling" }, text = "At least once you have fallen from a height, I can tell, for you look at my hippogryphs as though they might drop you. They will not, I promise, so long as you keep your seat and don't try to leap off over Auberdine." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "My hippogryphs carry the wounded home more often than I'd like, priest, and they're always calmer when a healer rides with them." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "My hippogryphs have never carried so much armor, {class}, but they're stronger than they look, and they won't let you fall." },
         { id = "h_default", text = "I am Vesprystus, keeper of the hippogryphs. They carry our people from the roots of Teldrassil to Auberdine across the water, and from there to the rest of a world that has grown very large since the Sundering." },
@@ -289,7 +289,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Show me your stance. Good. You've improved, friend." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Show me your stance. No. Again." },
     { id = "g_default", text = "You wish to learn a new weapon? Show me your stance first." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. I trust you have been practicing, for the Sentinels practiced for a thousand years before they called themselves ready." },
+    { id = "g_back", when = { metBefore = true }, text = "Back to the practice yard, I see. I trust you have been practicing, for the Sentinels practiced for a thousand years before they called themselves ready." },
   },
   start = "hello",
   nodes = {
@@ -478,7 +478,7 @@ P:NPC {
     { id = "g_prej", when = { prejudiced = true }, text = "A human, come to learn the bow from me. I'll teach you, {class}, but you'll learn first that a hunter here kills to eat, and not to hang a head over the hearth." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "Ah, you again. You've never once brought a trophy head back from the hunt, and I've stopped expecting one." },
     { id = "g_default", text = "Speak softly. The beasts are listening, and so am I." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Your companion looks well, and so do you." },
+    { id = "g_back", when = { metBefore = true }, text = "Elune brings you back. Your companion looks well, and so do you." },
   },
   start = "hello",
   nodes = {

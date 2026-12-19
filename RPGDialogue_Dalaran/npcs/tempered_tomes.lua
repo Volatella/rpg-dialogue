@@ -232,7 +232,7 @@ P:NPC {
       },
     },
     w8_free2 = {
-      lines = { { id = "w8_free2_a", text = "That the Kirin Tor anchored the stones to each other and not to the ground, which is the opposite of what we tried on Zephras. I've written it down three times in case I forget, and once more for Kae'la, who will lose it." } },
+      lines = { { id = "w8_free2_a", text = "I've learned the Kirin Tor anchored the stones to each other and not to the ground, which is the opposite of what we tried on Zephras. I've written it down three times in case I forget, and once more for Kae'la, who will lose it." } },
       choices = {
         { text = "That sounds like a real find.", next = "BACK" },
         { text = "I have another question for you.", next = "BACK" },
@@ -365,7 +365,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know what's on the list and what isn't, and a fair amount about the isles. Ask quickly." } },
+    knows = { { id = "tp_knows", text = "I can tell you what's on the list and what isn't, and a fair amount about the isles. Ask quickly." } },
     background = { { id = "tp_bg", text = "In Valanaar I apprenticed to a ward-keeper, and I watched the pylon by our house go dark. It brought me here, and there is no more to it than that." } },
     advice = { { id = "tp_ad", text = "Keep a list and cross things off it, because the world falls apart much slower when you do." } },
     two_orders = { { id = "tp_orders", text = "We sought the arcane and they sought the spirits who abandoned us, and now they sit with the Horde in Mulgore. That's the short version, and the long one is worse." } },
@@ -476,7 +476,7 @@ P:NPC {
       },
       choices = {
         { text = "Your ancestors fled a tyrant. Be proud of that.", next = "BACK", reply = "A gentle way to read it, and I'd like to believe it, so perhaps I'll go back to the passage about the ones who left and read it again more slowly.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Highborne blood carries Highborne hunger. Watch for it.", next = "BACK", reply = "I know, and that's the part I'm afraid of finding in the books, but I'd rather know it was there and watch for it than pretend we're different.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "Highborne blood carries Highborne hunger. Watch for it.", next = "BACK", reply = "That's the part I'm afraid of finding in the books, but I'd rather know it was there and watch for it than pretend we're different.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "highborne" } } },
       },
     },
