@@ -17,7 +17,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite customer, back again! I've got somethin' special put by for ya, pal, priced to please." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Everything's still for sale, pal, but the advice is gonna cost ya extra today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Look what the tide washed in. Everything's still for sale, pal, but the advice is gonna cost ya extra today." },
     { id = "g_default", text = "What can I do for ya, pal? Everything's for sale, includin' advice." },
     { id = "g_back", when = { metBefore = true }, text = "My favourite customer's back! Don't tell the others I said that." },
     { id = "g_goblin", when = { race = "Goblin" }, text = "Hey, cousin! Professional courtesy rates, which are the same rates, but friendlier." },

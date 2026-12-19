@@ -302,7 +302,7 @@ P:NPC {
       },
       choices = {
         { text = "It burns. I carry it anyway.", next = "BACK", when = { class = "PALADIN" }, fx = { affinity = 3, trait = { brave = 1 } } },
-        { text = "Mercy is all the dead have left, Tirion.", next = "BACK", reply = "I hope you'll find some of it on your road. I've tried to keep some by this river.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Mercy is all the dead have left, Tirion.", next = "BACK", reply = "Light grant you find some of it on your road. I've tried to keep some by this river.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "I don't need anyone's mercy, old man.", next = "BACK", reply = "No, perhaps not, but you'll have it all the same. I've never found a way to keep it from anyone, and I stopped trying long ago.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -377,7 +377,7 @@ P:NPC {
       { id = "wy_2", text = "I worry that I'll die out here by this river and my son will never know I still love him. That frightens me more than anything the Scourge could do." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Taelan one more time and have him look at me without hatred. I'd give whatever the Light has left me for that." },
+      { id = "hp_1", text = "Just once more, I'd like to see Taelan look at me without hatred. I'd give whatever the Light has left me for that." },
       { id = "hp_2", text = "I hope that one day orcs and men will sit by a river like this one and fish together without anyone being hanged for it. Eitrigg and I did it once, and it was the best day of my life." },
     },
     favor = {
@@ -399,13 +399,13 @@ P:NPC {
     },
     background = { { id = "tp_ba", text = "A lord, a paladin, a traitor and a fisherman. Each of them was true for a while, and only the last one has ever caught anything.", next = "story" } },
     advice = { { id = "tp_ad", text = "Do the right thing, and pay what it costs without complaining. That's the whole of the Light, as far as I can tell." } },
-    scarlet_crusade = { { id = "tp_scarlet", text = "Some of the finest people I knew joined them, to save Lordaeron, and now they burn what's left of it. My son is among them. I try not to think about that, and fail." } },
+    scarlet_crusade = { { id = "tp_scarlet", text = "Many of the finest people I knew joined them, to save Lordaeron, and now they burn what's left of it. My son is among them. I try not to think about that, and fail." } },
     argent_dawn = { { id = "tp_dawn", text = "Good people at the chapel, and they'd have me, I think. I'm not ready, but one day." } },
     holy_light = {
       { id = "tp_holy_light", text = "The Light isn't a banner to march under or a fire to burn your enemies with. It's a quiet thing that asks you to do right, even when right costs you everything." },
       { id = "tp_holy_light2", when = { class = "PALADIN" }, text = "You carry the Light, so I'll tell you what Uther told me once: it doesn't make you righteous, it only asks you to be. Remember that when the Crusade tells you otherwise." },
     },
-    silver_hand = { { id = "tp_silver_hand", text = "I was a knight of the Silver Hand, once, and I lost my title for defending an orc who saved my life. I'd do it again, and I've had a long time to think it over." } },
+    silver_hand = { { id = "tp_silver_hand", text = "Once a knight of the Silver Hand, I lost my title for defending an orc who saved my life. I'd do it again, and I've had a long time to think it over." } },
     internment = { { id = "tp_internment", text = "I saw the camps after the Second War, and the orcs in them were broken things, not monsters. One of them saved my life, and the order stripped me of my lands for saying so." } },
     thrall = {
       { id = "tp_thrall", text = "The young warchief freed his people from the camps, and I'm told he's kept them out of war with the kingdoms since. That's more than I'd have expected, and less than I'd hope." },
@@ -797,7 +797,7 @@ P:NPC {
       { id = "wy_2", text = "That this land is too far gone to save, and I'm taking back a graveyard. I don't permit myself to think it often." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Marris Stead cleansed and my family's fields free of the plague. Then I'll offer the land to my lady, as I've offered her everything else." },
+      { id = "hp_1", text = "Before all else, I want Marris Stead cleansed and my family's fields free of the plague. Then I'll offer the land to my lady, as I've offered her everything else." },
       { id = "hp_2", text = "I hope to stand beside my lady when Arthas falls and watch her take her vengeance. I'd ask for nothing more than to be there." },
     },
     favor = {

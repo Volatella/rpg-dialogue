@@ -61,7 +61,7 @@ P:Rumors {
   lines = {
     { id = "jaina", when = { faction = "Alliance" }, text = "Lady Proudmoore keeps Theramore together with one hand and her father's memory away with the other. The sailors miss the Admiral, some of them, and say so when they've drunk too much." },
     { id = "onyxia", when = { minLevel = 50 }, text = "There's a cave in the south of the marsh where a black dragon sleeps on a pile of gold. Some brave fool goes in every week. None of them come out rich." },
-    { id = "deserters", text = "Some of the Admiral's old men have gone out into the marsh, deserters who never forgave Lady Jaina. They talk of revenge, but mostly they talk." },
+    { id = "deserters", text = "A handful of the Admiral's old men have gone out into the marsh, deserters who never forgave Lady Jaina. They talk of revenge, but mostly they talk." },
     { id = "brackenwall", when = { faction = "Horde" }, text = "Brackenwall's had its own trouble, with ogres in the swamp and a black dragon that hates everyone with legs. We're glad of the rain, though." },
   },
 }

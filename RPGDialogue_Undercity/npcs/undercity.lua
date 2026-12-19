@@ -190,7 +190,7 @@ P:NPC {
           text = "Executor Zygand holds Brill against the Crusade, and good; the zealots should learn that the dead have long memories." },
         { id = "h_hamuul", when = { heardLine = "hamuul.h_default" },
           text = "The tauren Arch Druid spoke for the Forsaken before the Horde, when the orcs would have turned us away. Remember that, when you hear the tauren speak of balance." },
-        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "You are a shaman. Thrall's people speak of spirits and of balance, and I have heard enough of spirits to last me the rest of my long existence." },
+        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Ah, a shaman. Thrall's people speak of spirits and of balance, and I have heard enough of spirits to last me the rest of my long existence." },
         { id = "h_druidcl", when = { race = "Tauren", class = "DRUID" }, text = "A druid of the tauren. Your Arch Druid spoke for my people before the Horde, and I have not forgotten it." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior. The Forsaken need blades that do not break, and I will learn soon enough whether yours is one of them." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "You hunt. I led the rangers of Quel'Thalas once, and I still know an archer by the way they carry their shoulders." },
@@ -377,7 +377,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "I was a spirit myself for a time, bound and wailing at Arthas's heel, and nothing about that time was balanced. Turn your elements on the Scourge and I will call you an ally, but do not speak to me of harmony with the dead, because the dead in this city have had their fill of other people's harmony." } },
+      lines = { { id = "xhsham_default", text = "For a time I was a spirit myself, bound and wailing at Arthas's heel, and nothing about that time was balanced. Turn your elements on the Scourge and I will call you an ally, but do not speak to me of harmony with the dead, because the dead in this city have had their fill of other people's harmony." } },
       choices = {
         { text = "The Scourge, then. My elements will answer for your people.", next = "BACK", reply = "Good. That is all the harmony I ask of anyone.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Balance is the Horde's way, my lady, whether it suits you.", next = "BACK", reply = "The Horde may keep its balance, and I will keep my vengeance. We need not share either.", fx = { align = { order = -1 } } },
@@ -744,7 +744,7 @@ P:NPC {
       { id = "wy_3", text = "My people break, sometimes, when their memories come back too sharply. I cannot make them whole, and I dislike very much the things I cannot do." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to stand over Arthas when he falls and watch him understand what he made of me. Beyond that, hope is a luxury I leave to the living." },
+      { id = "hp_1", text = "My one hope is to stand over Arthas when he falls and watch him understand what he made of me. Beyond that, hope is a luxury I leave to the living." },
       { id = "hp_2", text = "A homeland for my people, where no Crusader's torch reaches and no master's voice can find them. Lordaeron will serve, once it has been cleansed." },
     },
     favor = {
@@ -1165,8 +1165,8 @@ P:NPC {
       { id = "wy_2", text = "Kel'Thuzad still broods in Naxxramas, and liches have long memories for old acquaintances. I would prefer he never found occasion to remember mine." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see my queen's dominion stretch from the Tirisfal Glades to the gates of Stratholme. A loyal servant hopes for nothing else, naturally." },
-      { id = "hp_2", text = "I hope for a world in which the strong rule and the clever advise them. I believe I am rather well suited to such a world." },
+      { id = "hp_1", text = "My dearest wish is to see my queen's dominion stretch from the Tirisfal Glades to the gates of Stratholme. A loyal servant hopes for nothing else, naturally." },
+      { id = "hp_2", text = "I dream of a world in which the strong rule and the clever advise them. I believe I am rather well suited to such a world." },
     },
     favor = {
       { id = "fv_1", text = "Speak well of me to the Dark Lady, should the occasion arise. It costs you nothing, and I do keep a careful record of such kindnesses." },
@@ -1616,7 +1616,7 @@ P:NPC {
       { id = "rg_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "You've still got that Light-touched glow about you, and I can't decide whether to admire it or bottle it. Don't worry, I've decided to admire it, for now." },
     },
     confide = {
-      { id = "cf_1", text = "I was a chemist in Lordaeron before the plague, mixing tonics for gout and bad livers. The work's far more interesting now, and nobody complains about the side effects." },
+      { id = "cf_1", text = "Before the plague, I was a Lordaeron chemist mixing tonics for gout and bad livers. The work's far more interesting now, and nobody complains about the side effects." },
       { id = "cf_2", text = "Half the vats in the Apothecarium are for show, you know, bubbling away to impress visiting orcs. The real work happens in rooms with fewer windows and a great deal more ventilation." },
     },
     trust = {
@@ -1669,7 +1669,7 @@ P:NPC {
     },
     wailing_caverns = { { id = "tp_caverns", text = "A poisoned dream leaking into water? Oh, I'd trade a month of my own research for a sample. Helbrim is being very slow about it." } },
     scourge = { { id = "tp_scourge", text = "The Scourge's plague is a marvel of crude engineering, and I have the deepest admiration for its efficiency! Of course, we mean to do better, purely for use against the Scourge." } },
-    new_plague = { { id = "tp_new_plague", when = { race = "Scourge" }, text = "You're one of us, so I'll tell you that it's coming along splendidly, and that you mustn't breathe near the vats. Our enemies will never know what hit them." } },
+    new_plague = { { id = "tp_new_plague", when = { race = "Scourge" }, text = "One of our own! Then I'll tell you that it's coming along splendidly, and that you mustn't breathe near the vats. Our enemies will never know what hit them." } },
     forsaken = { { id = "tp_forsaken", text = "The Forsaken are the finest scholars in the world, because we've already conquered death and can now focus on more interesting problems. The Royal Apothecary Society is proof of that!" } },
     sylvanas = { { id = "tp_sylvanas", text = "The Dark Lady supports our research with great generosity, and she asks only for results. I intend to give her results she will never forget." } },
     stratholme = { { id = "tp_stratholme", text = "The plague spread through Stratholme in the grain, a very elegant delivery, if you think about it scientifically. Don't look at me like that, I'm only admiring the method." } },
@@ -1793,7 +1793,7 @@ P:NPC {
       },
       choices = {
         { text = "Dalaran betrayed you. Let the Kirin Tor rot behind their shield.", next = "BACK",
-          reply = "That is the easy answer, and on cold nights I find it very comfortable. They taught me everything I know, and I suspect I'll spend my unlife proving them wrong about me.",
+          reply = "Yes, that's the easy answer, and on cold nights I find it very comfortable. They taught me everything I know, and I suspect I'll spend my unlife proving them wrong about me.",
           fx = { align = { order = -1 }, opinion = { humans = "hate" } } },
         { text = "Fear isn't hatred. Perhaps one day they'll open the letter.", next = "BACK",
           reply = "Perhaps, and perhaps Thule will apologise. I'll keep the copy, at least, since it's the only thing of mine Dalaran ever kept for me.",
@@ -2131,7 +2131,7 @@ P:NPC {
       lines = { { id = "xhwar_default", text = "I've had Deathguard sit in that corner for a week without a word, friend, and leave looking a little more like themselves. Even warriors stop eventually, and then they want somewhere that's theirs." } },
       choices = {
         { text = "Rest is part of the discipline. I'll take a chair.", next = "BACK", reply = "There's a warrior with sense. Pick a chair, and it's yours for as long as you like.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll rest when the Scourge is ash, not before.", next = "BACK", reply = "Then I'll keep a chair for you, friend, and it'll be waiting when you're done.", fx = { align = { order = -1 } } },
+        { text = "I'll rest when the Scourge is ash, not before.", next = "BACK", reply = "I'll keep a chair for you, friend, and it'll be waiting when you're done.", fx = { align = { order = -1 } } },
       },
     },
     xhhunt = {

@@ -98,13 +98,13 @@ P:Pool {
     { id = "yl0", text = "I had a farm on the other side of the river, before the Twilight burned it. Now I build walls for the Brotherhood and hope they stand longer than my barn did." },
     { id = "yl1", text = "Bertrand says we'll have the north wall finished by the next full moon. If the cultists don't come back and knock it down first, that is." },
     { id = "yl2", text = "My son wants to join the Brotherhood as a rider. I want him to stay and lay stone with me, where it's safe. He's sixteen, and he doesn't listen." },
-    { id = "yl3", when = { class = "PALADIN" }, text = "You're a paladin! Would you bless this wall for us? Bertrand says it's superstition, but I've seen the Light do stranger things." },
+    { id = "yl3", when = { class = "PALADIN" }, text = "A paladin, at last! Would you bless this wall for us? Bertrand says it's superstition, but I've seen the Light do stranger things." },
     { id = "l_x1", text = "We're rebuilding what the Twilight burned. Every stone I set, I think of the fellow who set it the first time." },
     { id = "l_x2", text = "Lunch is bread and onions again, and Bertrand calls that a feast. I'd like to see his idea of a famine." },
     { id = "l_x3", when = { class = "WARRIOR" }, text = "You've got the shoulders for this work, friend. If you ever tire of fighting, Bertrand's always hiring." },
 
     { id = "l_default", text = "Bertrand, our master mason, wants this wall done by dusk. He wanted the last one done by dusk too, and that one fell on him." },
-    { id = "l_dwarf", when = { race = "Dwarf" }, text = "You're a dwarf, so tell Bertrand these stones are laid straight. He won't believe me, but he'll believe one of his own." },
+    { id = "l_dwarf", when = { race = "Dwarf" }, text = "Being a dwarf, you can tell Bertrand these stones are laid straight. He won't believe me, but he'll believe one of his own." },
   },
   choices = {
     { text = "Keep your son with you. Stone is safer than steel.", next = "END", reply = "I tell him so. He'll hate me for it, but he'll be alive to hate me.", fx = { align = { order = 1 } } },

@@ -174,7 +174,7 @@ P:NPC {
   topics = {
     rumors = { { id = "tp_x_rumors", text = "They say a goblin on the north road sells lamp oil at twice the Stormwind price. I have written to Stormwind about that, too." } },
     worgen = { { id = "tp_x_worgen", text = "The Watch calls them worgen, and nobody on the council can tell me where they came from. I put the question in every third letter." } },
-    background = { { id = "tp_bg", text = "I was a clerk in Stormwind once, and I came here to speak for Darkshire. I've been speaking ever since, and nobody's been listening." } },
+    background = { { id = "tp_bg", text = "Once I was a clerk in Stormwind, and I came here to speak for Darkshire. I've been speaking ever since, and nobody's been listening." } },
     night_watch = { { id = "tp_nw", text = "Brave men and women, and far too few of them. The council pays them in lamp oil and gratitude." } },
     _none = { { id = "tp_none", text = "That's not a matter for the council, I'm afraid." } },
   },
@@ -192,7 +192,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back for more mushrooms! I knew you'd come round, and the pale ones are in the dampest corner, just as they like it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The mushrooms don't mind you, but I do, so take what you want and leave the lamp low." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm. You. The mushrooms don't mind you, but I do, so take what you want and leave the lamp low." },
     { id = "g_x1", when = { timeOfDay = "night" }, text = "Mushrooms by lamplight! They look better in the dark, I always think, and so do most things in Darkshire." },
     { id = "g_default", text = "Mushrooms, fresh from the forest! Well, as fresh as anything is around here." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more? I knew you'd come round to mushrooms. Everyone does, eventually." },
@@ -862,7 +862,7 @@ P:NPC {
         { id = "rites_1", text = "Would you? We bury them in Tranquil Gardens when we can reach it, and say what words we remember, and lately they've not been enough to keep the graves shut. I'd take a proper rite over a medal for any one of them." },
       },
       choices = {
-        { text = "They'll have it. The Light doesn't forget the Watch.", next = "BACK", reply = "Then I'll show you where they lie, when the road's clear. Thank you.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "They'll have it. The Light doesn't forget the Watch.", next = "BACK", reply = "I'll show you where they lie, when the road's clear. Thank you.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Words won't hold them down. Burn the bodies.", next = "BACK", reply = "We've started to, {class}. I only hoped somebody would tell me I was wrong.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -891,7 +891,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, thank the Light, a friendly face! Come in, come in, and stand near me a while if you don't mind." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'd almost rather it were a worgen, {class}, and you can close the gate behind you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, Light, it's you. I'd almost rather it were a worgen, {class}, and you can close the gate behind you." },
     { id = "g_y1", when = { class = { "PRIEST", "PALADIN" } }, text = "Oh, thank the Light, and I mean that as a real thanks, since you'd be the one to pass it on. Come in, come in." },
     { id = "g_x1", when = { timeOfDay = "night" }, text = "Is that a lamp or a pair of eyes? A lamp, good, a lamp, come ahead, and mind you close the gate behind you." },
     { id = "g_default", text = "Who's there? Oh, thank the Light, you're not a worgen. Come in, come in, quickly." },
@@ -1043,7 +1043,7 @@ P:NPC {
     worgen = { { id = "tp_x_worgen", text = "They walk like men and they hunt like wolves, and they come from the orchard south of my gate. I've asked for a second lamp." } },
     night_watch = { { id = "tp_x_night_watch", text = "The Commander put me on the south gate because I notice everything. I do notice everything, and I wish I didn't." } },
     background = { { id = "tp_bg", text = "A Darkshire boy who joined the Watch because there wasn't anything else to do." } },
-    _none = { { id = "tp_none", text = "I don't know, sorry, and was that a worgen in the trees just now? No, it was nothing, good." } },
+    _none = { { id = "tp_none", text = "No idea, sorry, and was that a worgen in the trees just now? No, it was nothing, good." } },
   },
 }
 
@@ -1059,7 +1059,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look who's back, the only visitor Darkshire hasn't scared off yet! Stay a while, {class}; I've run out of fresh jokes for the dead." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'd make a joke about it, {class}, but some things just aren't funny." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, my favourite visitor. I'd make a joke about it, {class}, but some things just aren't funny." },
     { id = "g_y1", when = { race = "Human", origin = "human_city_guard" }, text = "A Stormwind guardsman! Welcome to the posting they threaten you with when you've been caught asleep at the gate." },
     { id = "g_x1", when = { timeOfDay = "night" }, text = "Evening! Or it might be morning, since nobody's been able to tell the two apart here in years." },
     { id = "g_default", text = "Welcome to Darkshire, where the nights are long and the days are longer! Mind the dead; they're grumpy." },
@@ -2081,7 +2081,7 @@ P:NPC {
     background = { { id = "tp_background", text = "My husband was a soldier in the old garrison and left me his sword when he marched. I've kept it sharper than he ever did." } },
     night_watch = { { id = "tp_night_watch", text = "Twelve of us and thirty-odd weapons, and I know the faults of every one of both." } },
     advice = { { id = "tp_advice", text = "Oil your blade every night here. The damp's as much an enemy as anything in the trees." } },
-    _none = { { id = "tp_none", text = "I don't know. Is it sharp? Then it's not my trouble." } },
+    _none = { { id = "tp_none", text = "Couldn't tell you. Is it sharp? Then it's not my trouble." } },
   },
 }
 
@@ -2264,7 +2264,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, friend! Smitts said you'd been in, and I told him you're the only stranger I'd vouch for in that taproom." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The Raven's that way, friend, and I'd just as soon you went in and stayed there." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you again. The Raven's that way, friend, and I'd just as soon you went in and stayed there." },
     { id = "g_y1", when = { drunk = true }, text = "Steady there, friend! The Raven's ale is stronger than it tastes, and Smitts never warns anybody." },
     { id = "g_default", text = "Evening, friend! You'll want the Scarlet Raven, just there. It's the only door in town that opens for strangers after the lamps are lit." },
     { id = "g_2", when = { metBefore = true }, text = "There you are. Smitts said you'd been in, and I said you'd be back out this way before long." },

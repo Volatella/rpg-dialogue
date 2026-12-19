@@ -345,7 +345,7 @@ P:NPC {
     fire = {
       lines = { { id = "fi_default", text = "Once or twice, and never anything that mattered. Imps are spiteful rather than ambitious, and a singed tablecloth is about the limit of their imagination." } },
       choices = {
-        { text = "That's reassuring, in a way.", next = "BACK", reply = "It is the only reassurance I offer, so make the most of it." },
+        { text = "That's reassuring, in a way.", next = "BACK", reply = "That's the only reassurance I offer, so make the most of it." },
         { text = "Can we turn to something else, Ageron?", next = "BACK" },
       },
     },
@@ -448,7 +448,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I am the caretaker here, and this crypt is in my care. You were the Lich King's once, as every corpse in these Glades was, but His grip on you is broken, and whatever the living think of you, you can choose your road, which no ghoul ever will." },
+        { id = "h_default", key = true, text = "This crypt is in my care. You were the Lich King's once, as every corpse in these Glades was, but His grip on you is broken, and whatever the living think of you, you can choose your road, which no ghoul ever will." },
         { id = "h_living", when = { race = { "Orc", "Troll", "Tauren" } },
           text = "One of the living, walking among our graves. I'll not ask whose dead you've come to see; I'd rather not know." },
       },
@@ -1809,7 +1809,7 @@ P:NPC {
       lines = { { id = "m2_default", text = "His hands, mostly, and the way he swore at a bad temper. I can't remember his face at all. Do you think that's a mercy, {class}, or a theft?" } },
       choices = {
         { text = "A mercy. Faces only haunt you.", next = "BACK", reply = "Most days I tell myself the same. The hands are enough to work by.", fx = { align = { light = -1 } } },
-        { text = "A theft. Hold on to whatever you can.", next = "BACK", reply = "Then I'll keep trying. Maybe it'll come back while I'm at the anvil; things do, sometimes.", fx = { align = { light = 1 } } },
+        { text = "A theft. Hold on to whatever you can.", next = "BACK", reply = "I'll keep trying, then. Maybe it'll come back while I'm at the anvil; things do, sometimes.", fx = { align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1912,7 +1912,7 @@ P:NPC {
     },
     w3_purple = {
       lines = {
-        { id = "w3_purple_1", text = "I'm not entirely sure, which is why I don't sell them to anybody but the apothecaries. One of the orcs from the zeppelin ate one for a wager and sang to the Brill windmill for an hour, and he seemed to enjoy it." },
+        { id = "w3_purple_1", text = "Honestly, I couldn't say, which is why I don't sell them to anybody but the apothecaries. One of the orcs from the zeppelin ate one for a wager and sang to the Brill windmill for an hour, and he seemed to enjoy it." },
       },
       choices = {
         { text = "I'll stick to the brown. Something else.", next = "BACK" },
@@ -2331,7 +2331,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "I've armour to polish and a stew to look forward to, so ask away." },
-        { id = "h_again2", text = "I'm only polishing, so talk away." },
+        { id = "h_again2", text = "Polishing never needs my ears, so talk away." },
         { id = "h_again3", text = "Rust will wait, so tell me what you need." },
         { id = "h_again4", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, text = "Anything more? I can't sell you much, but talk costs nothing." },
       },
@@ -2545,7 +2545,7 @@ P:NPC {
     scarlet_crusade = { { id = "tp_scarlet", text = "Their steel is better than mine, and I'm not too proud to say so. What the Deathguard bring back from their camp, I study before I melt it." } },
     forsaken = { { id = "tp_forsaken", text = "Everyone who comes to my rack was somebody else a little while ago. I try to sell them something that suits who they are now." } },
     advice = { { id = "tp_ad", text = "Wipe it, oil it, and don't use it to pry open coffins. You'd be amazed how many I get back bent from that." } },
-    lordaeron = { { id = "tp_lord", text = "I was a cooper in the old kingdom, I think, because my hands know hoops and staves better than they know blades. Barrels aren't wanted now, so I learned swords." } },
+    lordaeron = { { id = "tp_lord", text = "In the old kingdom I made barrels, I think, because my hands know hoops and staves better than they know blades. Barrels aren't wanted now, so I learned swords." } },
     scourge = { { id = "tp_scourge", text = "The mindless ones in the graveyard are what every customer of mine nearly was. I think of that each time I hand somebody a sword to use on them." } },
     _none = { { id = "tp_none", text = "Couldn't tell you. Ask Executor Arren, or anyone who's been above ground longer than I have." } },
   },
@@ -2719,7 +2719,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Give an order once, in words that can only mean one thing. If you find yourself explaining what you meant, you have already lost the argument." } },
     sylvanas = { { id = "tp_syl", text = "The Dark Lady keeps a dreadlord at her right hand, on a leash of her own making. Every warlock in Lordaeron should study how she manages it, and hope she goes on managing." } },
     kirin_tor = { { id = "tp_kirin", text = "They knew all of this and locked it away, and their city fell regardless. I do not find that an argument for locks." } },
-    _none = { { id = "tp_none", text = "That is not in any book of mine, and I have read them all, some more than once." } },
+    _none = { { id = "tp_none", text = "You'll find that in no book of mine, and I have read them all, some more than once." } },
   },
 }
 
@@ -2739,7 +2739,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Careful, now. Don't lean on the table, because the rack is balanced, and I'll not rebalance it for you." },
     { id = "g_default", text = "Vials, herbs and clean glass. Please don't lean on the table, because the rack is balanced and I've only just got it level." },
     { id = "g_alch", when = { profession = "Alchemy" }, text = "An alchemist. Good, then I needn't explain why you want the leaded vials and not the cheap ones." },
-    { id = "g_back", when = { metBefore = true }, text = "I hope you rinsed the last lot before you corked them, though I know better than to ask." },
+    { id = "g_back", when = { metBefore = true }, text = "You rinsed the last lot before you corked them, I trust, though I know better than to ask." },
   },
 
   notice = {
@@ -3273,7 +3273,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Now there's my favourite customer! Let me see that line of yours, because I'll wager you've kept it better than Clyde keeps his." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Need tackle? Rods, line and bait are on the table, and you know the prices, so I'll leave you to it." },
     { id = "g_default", text = "Rods, line, bait and lures! You'll catch nothing with your hands, whatever Clyde tells you about the old days." },
-    { id = "g_fisher", when = { profession = "Fishing" }, text = "Now there's a customer who knows what they want. Let me see that line of yours, because I'll wager it's frayed." },
+    { id = "g_fisher", when = { profession = "Fishing" }, text = "Ah, a customer who knows what they want. Let me see that line of yours, because I'll wager it's frayed." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more bait? I told you one tin wouldn't see you through." },
   },
 
@@ -3364,7 +3364,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Don't mind Clyde, he can't hear us when the float's moving." },
-        { id = "h_again2", text = "I'm only sorting hooks. Talk all you like." },
+        { id = "h_again2", text = "Hooks don't sort themselves, but my ears are free. Talk all you like." },
         { id = "h_again3", text = "Shout it, if you've more; it annoys him." },
       },
       choices = {
@@ -4082,7 +4082,7 @@ P:NPC {
     gromgol2 = {
       lines = { { id = "gg2_default", text = "Easy. You walk south, a long way, and you come to Booty Bay, where my people run things and everybody's welcome so long as they're spendin'. Tell 'em Hin sent ya. It won't get you a thing, friend, but I like 'em to know I'm still alive up here." } },
       choices = {
-        { text = "I'll pass on your regards.", next = "BACK", reply = "You're a pal. And hey, if anybody down there asks, the Princess runs on time, every time, got it?", fx = { affinity = 1, learn = { "booty_bay" } } },
+        { text = "I'll pass on your regards.", next = "BACK", reply = "You're a real pal. And hey, if anybody down there asks, the Princess runs on time, every time, got it?", fx = { affinity = 1, learn = { "booty_bay" } } },
         { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "booty_bay" } } },
       },
     },

@@ -346,7 +346,7 @@ P:NPC {
     },
     dw_owed_own = {
       lines = {
-        { id = "dwoo_default", text = "Now there's a dwarf talkin' sense, an' I wish ye'd say it in the Senate where the King's men could hear it. I'll no' close the gates on anybody, mind, but I'd see every bar o' Ironforge silver weighed twice before it goes out them." },
+        { id = "dwoo_default", text = "Spoken like a dwarf wi' sense, an' I wish ye'd say it in the Senate where the King's men could hear it. I'll no' close the gates on anybody, mind, but I'd see every bar o' Ironforge silver weighed twice before it goes out them." },
       },
       choices = {
         { text = "Let's speak of something else, Senator.", next = "BACK" },
@@ -446,7 +446,7 @@ P:NPC {
       { id = "wy_3", text = "I worry I've grown so used tae grumblin' that nobody hears me when I'm right. That's a Senator's worst fear, an' I've been livin' it a while now." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope tae see the Dark Iron brought tae heel in my lifetime, an' Thaurissan's folk answer for the war they started. My great-grandfather's stone deserves that much." },
+      { id = "hp_1", text = "I'd give a great deal tae see the Dark Iron brought tae heel in my lifetime, an' Thaurissan's folk answer for the war they started. My great-grandfather's stone deserves that much." },
       { id = "hp_2", text = "I hope tae see the dwarves under one roof an' one law again, {name}, though I'll likely be dust before it happens. A Senator's allowed his dreams." },
       { id = "hp_3", text = "I'd like the Senate's records tae show, one day, that Barin Redstone was right about somethin' important. I've a few candidates in mind." },
     },

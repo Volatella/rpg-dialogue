@@ -180,7 +180,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I was a mountaineer till the King's office found I'd good legs and a loud voice. I've walked this ring more times than I can count." } },
+    background = { { id = "tp_bg", text = "Mountaineerin' was my trade till the King's office found I'd good legs and a loud voice. I've walked this ring more times than I can count." } },
     plaguelands = { { id = "tp_pl", text = "The Alliance holds Chillwind Camp, at the southern edge of the Western Plaguelands, and little else up there." } },
     _none = { { id = "tp_none", text = "That's nae in my satchel, {class}. I only know what's written in the letters." } },
   },
@@ -329,7 +329,7 @@ P:NPC {
         { id = "xdg_default", text = "There's two schools of it in this Hall. One says a soldier does as he's told and nae more. The other says a soldier thinks, and sometimes that means thinkin' past his orders. I've buried dwarves from both schools." },
       },
       choices = {
-        { text = "Discipline wins wars. A soldier follows orders.", next = "BACK", reply = "Aye, that's the Hall's teachin', and it's kept the line many a time.", fx = { align = { order = 1 } } },
+        { text = "Discipline wins wars. A soldier follows orders.", next = "BACK", reply = "That's the Hall's teachin', true, and it's kept the line many a time.", fx = { align = { order = 1 } } },
         { text = "A soldier who can't think dies with his orders.", next = "BACK", reply = "Hmph. I've seen that too, more than I'd like. Ye may have the right of it.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

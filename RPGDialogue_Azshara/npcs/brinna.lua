@@ -34,7 +34,7 @@ P:NPC {
   nodes = {
     op_orcs = {
       lines = {
-        { id = "opo_default", text = "Some of the younger Sentinels say so, when they think I can't hear them. I've seen what orc axes do to a forest, but I've also seen that camp bury its dead with care. What do you make of the orcs?" },
+        { id = "opo_default", text = "The younger Sentinels say so, when they think I can't hear them. I've seen what orc axes do to a forest, but I've also seen that camp bury its dead with care. What do you make of the orcs?" },
       },
       choices = {
         { text = "They've their own honor. Peace with them might be possible.", next = "op_orc_peace", fx = { align = { honor = 1 }, opinion = { orcs = "respect", peace = "for" } } },
@@ -152,7 +152,7 @@ P:NPC {
     w_came2 = {
       lines = {
         { id = "w_came2_default", text = "I'm too busy, most days. But the nights here are long and very quiet, and the old Highborne terraces glow in the moonlight, and I find myself thinking of her anyway. I make a bow every night until the grief goes quiet. I have a great many bows." },
-        { id = "w_came2_w1", when = { class = "HUNTER" }, text = "You're a hunter. Take one of the night bows, if you'd like. They're the best I've made, and I'd rather they went to someone who'll use them." },
+        { id = "w_came2_w1", when = { class = "HUNTER" }, text = "Hunter, aren't you? Take one of the night bows, if you'd like. They're the best I've made, and I'd rather they went to someone who'll use them." },
       },
       choices = {
         { text = "Grief makes good bows.", next = "BACK", fx = { trait = { kind = 1 } } },

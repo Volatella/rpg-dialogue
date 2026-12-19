@@ -22,7 +22,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's the one who saved my contract! Come in, friend, for every time ye walk through that door, Hegnar's notes get a little kinder." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Buyin' powder, or come tae waste my time like that fool courier o' mine? Make it quick, either way." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Buyin' powder, or come tae waste my time like that fool courier o' mine? Make it quick, either way." },
     { id = "g_done", when = { questDone = TODO_QUEST("Ammo for Rumbleshot") }, text = "There's the one who saved my contract! Hegnar's stopped sendin' me rude notes, an' I've ye tae thank for it." },
     { id = "g_active", when = { questActive = TODO_QUEST("Ammo for Rumbleshot") }, text = "Have ye found that crate yet? It's by the Grizzled Den, where my fool courier dropped it an' ran." },
     { id = "g_hi", text = "Powder, bolts an' fuses. An' if ye've a strong back an' nae fear o' wendigo, I've a job besides.", when = { ["not"] = { questDone = TODO_QUEST("Ammo for Rumbleshot") } } },
@@ -673,7 +673,7 @@ P:NPC {
       big = true,
       lines = { { id = "tf_default", text = "Aye, they beat it down till it obeys, an' it works, an' quick. Ye get a beast that'll fight for ye till the day ye're weak, an' then ye find out what it thought o' ye all along." } },
       choices = {
-        { text = "Then they deserve what they get.", next = "BACK", reply = "Then I'll no' train them, an' I tell them why.", fx = { align = { light = 1 } } },
+        { text = "Then they deserve what they get.", next = "BACK", reply = "Then they get nae trainin' from me, an' I tell them why.", fx = { align = { light = 1 } } },
         { text = "A beast is a weapon. Use what's quickest.", next = "BACK", reply = "Then ye've nae business on my hill, so think on it before ye come back.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -737,7 +737,7 @@ P:NPC {
       },
       choices = {
         { text = "Isn't mercy for troggs too much to ask?", next = "w2_turned_trogg" },
-        { text = "You were right to refuse him.", next = "BACK", reply = "I hope so. I pray for him still, that he'll come back changed.", fx = { align = { light = 1 } } },
+        { text = "You were right to refuse him.", next = "BACK", reply = "Light grant I was. I pray for him still, that he'll come back changed.", fx = { align = { light = 1 } } },
         { text = "You were too hard on him. Troggs are beasts.", next = "BACK", reply = "Perhaps they are. But a priest who chooses who deserves the Light isnae servin' it.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1160,7 +1160,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, splendid! You always have the best stories about things you've blown up on purpose, and I've been saving the bucket for you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Careful of the bucket, and careful of me, because I'm not in the mood for stories today." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you. Careful of the bucket, and careful of me, because I'm not in the mood for stories today." },
     { id = "g_hi", text = "Hello! Careful of the bucket, it's there for a reason, and the reason is mostly Tuesdays." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, splendid! Have you blown anything up, on purpose, I mean?" },
     { id = "g_mage", when = { class = "MAGE" }, text = "Oh, a mage, wonderful! Light this candle for me, would you, and only the candle, please, because the beam above it is load-bearing." },
@@ -1292,7 +1292,7 @@ P:NPC {
     belm = { { id = "tp_belm", text = "Innkeeper Belm is very patient with me. I've replaced two of his curtains, and he only mentions it when I'm in earshot." } },
     gnomeregan = { { id = "tp_gnomer", text = "It's just over the hills to the west, and on a still day you can see the vents, so I try not to look." } },
     bink = { { id = "tp_bink", text = "Bink, in Ironforge, taught me my theory at the Academy. I send her my best students and hope they don't mention the fires." } },
-    background = { { id = "tp_bg", text = "I was a lamp-enchanter for the tram tunnels, so teaching's a promotion, I think." } },
+    background = { { id = "tp_bg", text = "I enchanted lamps for the tram tunnels before this, so teaching's a promotion, I think." } },
     _none = { { id = "tp_none", text = "No idea! I could look it up, if I still had my books." } },
   },
 }
@@ -1707,7 +1707,7 @@ P:NPC {
     },
     customers_send = {
       lines = { { id = "customers_send_default", text = "Aye, an' I send mine tae them. A lad comes in for a needle an' cannae thread it, I point him tae Ironforge an' Jormund Stonebrow. It costs me nothin', an' he comes back in a year buyin' silk thread instead o' coarse." } },
-      choices = { { text = "That's a long way to look ahead.", next = "BACK", reply = "I'm a dwarf an' a tradesman. I've nothin' but time an' stock.", fx = { trait = { practical = 1 } } }, { text = "Let me ask you about something else.", next = "BACK" } },
+      choices = { { text = "That's a long way to look ahead.", next = "BACK", reply = "A dwarf in trade has nothin' but time an' stock.", fx = { trait = { practical = 1 } } }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     thrift = {
       lines = { { id = "thrift_default", text = "I do. My father kept this stall, an' he lost a winter's profit tae a clerk who couldnae add. I count it in, I count it out, an' I count the till at night wi' the door barred. Belm says I'd count the snowflakes if I could charge for them." } },
@@ -2029,7 +2029,7 @@ P:NPC {
     tognus = { { id = "tp_tognus", text = "Tognus Flintfire. A master at the anvil an' a bairn everywhere else." } },
     golorn = { { id = "tp_golorn", text = "Golorn Frostbeard sells the flux an' the wee things. I sell the tools. We shook on it years back." } },
     grawn = { { id = "tp_grawn", text = "Grawn Thromwyn sells the finished weapons. He's proud o' them, an' they're fair work." } },
-    background = { { id = "tp_bg", text = "I was a striker at the Great Forge till my shoulder went. Now I hand the hammers tae them that can still swing." } },
+    background = { { id = "tp_bg", text = "I swung a striker's hammer at the Great Forge till my shoulder went. Now I hand the hammers tae them that can still swing." } },
     _none = { { id = "tp_none", text = "I dinnae ken. I ken what things weigh." } },
   },
 }
@@ -2325,7 +2325,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, hello. Nothing's followed you in, has it? Good, then let's be quick, because I'm not in the mood for company." },
     { id = "g_hi", text = "Hello! Don't mind the smell, it's only brimstone, and you stop noticing after about a fortnight." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, hello again! Nothing's followed you in, has it? No, good, though one does have to ask." },
-    { id = "g_lock", when = { class = "WARLOCK" }, text = "You're a warlock! Lovely. Bring it out, then, and let's see whether it fears you yet." },
+    { id = "g_lock", when = { class = "WARLOCK" }, text = "Oh, a warlock! Lovely. Bring it out, then, and let's see whether it fears you yet." },
     { id = "g_void", when = { class = "WARLOCK", pet = { family = "Voidwalker" } }, text = "Oh, a voidwalker, and a big gloomy one too! Mind the beam, dear, it's only six feet up and they never look." },
   },
   notice = {
@@ -2879,7 +2879,7 @@ P:NPC {
     maxan = { { id = "tp_maxan", text = "Maxan Anvol is a hard priest an' a true one. We argue over every patient, an' between us they get better." } },
     belm = { { id = "tp_belm", text = "Belm gives me the table, the kettle an' the fire, an' sits up wi' the bad ones himself. He'd deny all of it." } },
     gremlock = { { id = "tp_gremlock", text = "Gremlock Pilsnor feeds my patients. He shouts at them tae eat, an' they do." } },
-    background = { { id = "tp_bg", text = "I was a company surgeon wi' the mountaineers. I've set more bones than I've had hot dinners." } },
+    background = { { id = "tp_bg", text = "Company surgeon wi' the mountaineers, that was me. I've set more bones than I've had hot dinners." } },
     _none = { { id = "tp_none", text = "That's outside my trade. If it's no' broken or bleedin', I've nae opinion." } },
   },
 }
@@ -2983,7 +2983,7 @@ P:NPC {
       lines = { { id = "alamar_default", text = "Politely, mostly. He says something bitter and I say good morning, because he's a frightened man who got most of his crew out and can only remember the ones he didn't, and I'd be sour too." } },
       choices = {
         { text = "You're kinder to him than he deserves.", next = "BACK", reply = "I don't think kindness goes by deserving, or there'd be very little of it about.", fx = { trait = { kind = 1 } } },
-        { text = "Does he know you see that?", next = "BACK", reply = "I hope not, because he'd be mortified.", fx = { trait = { discreet = 1 } } },
+        { text = "Does he know you see that?", next = "BACK", reply = "Not if I can help it, because he'd be mortified.", fx = { trait = { discreet = 1 } } },
       },
     },
     dwarves = {
@@ -2998,7 +2998,7 @@ P:NPC {
       choices = { { text = "You might have had a student.", next = "BACK", reply = "I might have had a very unhappy one, in a clan that wouldn't speak his name. Some doors are better left shut." } },
     },
     why = {
-      lines = { { id = "why_default", text = "I was a nurse on the residential levels. When the fog came there was a locked door with children behind it, and nothing I knew how to do would open it, and a warlock opened it, so I asked him afterwards to teach me, and I've never asked myself whether I should have." } },
+      lines = { { id = "why_default", text = "Before all this I nursed on the residential levels. When the fog came there was a locked door with children behind it, and nothing I knew how to do would open it, and a warlock opened it, so I asked him afterwards to teach me, and I've never asked myself whether I should have." } },
       choices = { { text = "Then you chose well.", next = "BACK", fx = { affinity = 1 } }, { text = "That's a heavy reason to carry.", next = "BACK", reply = "It's lighter than the door was.", fx = { trait = { kind = 1 } } } },
     },
     lose = {
@@ -3476,7 +3476,7 @@ P:NPC {
     kazan = { { id = "tp_kazan", text = "Kazan Mogosh has the stores. He's feedin' half the crew on a slate he'll never see paid, an' he kens it." } },
     stonebrow = { { id = "tp_stonebrow", text = "The Foreman eats standin' at the edge o' the pit. I send it out covered, or it'd be cold before he's finished shoutin'." } },
     gremlock = { { id = "tp_gremlock", text = "Gremlock Pilsnor at Kharanos taught me my trade, at the top o' his voice. I still hear him when I burn somethin'." } },
-    background = { { id = "tp_bg", text = "I was a quarryman till a block took two toes. They gave me the kettle, an' I found I liked it better." } },
+    background = { { id = "tp_bg", text = "Quarryin' was my trade till a block took two toes. They gave me the kettle, an' I found I liked it better." } },
     _none = { { id = "tp_none", text = "I dinnae ken! If ye can eat it, ask me again." } },
   },
 }
@@ -3784,7 +3784,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, my favourite! Fluffy likes you best of everyone, and she even let you hold her, which she never does with Da." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Fluffy's hiding, and I think she's hiding from you, so you'd better not try to catch her." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Shoo, shoo! Fluffy's hiding, and I think she's hiding from you, so you'd better not try to catch her." },
     { id = "g_hi", text = "Did you see a rabbit? A white one? She went that way, or maybe that way, and I've got to catch her before Da sees she's been in the forge again!" },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you! Fluffy got out again, she always gets out, and have you got a carrot?" },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "You're a hunter! You're not allowed to hunt Fluffy. Or any of the white ones by the pen, they're mine, I counted them." },

@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! I've kept your spot by the fire warm, and the kettle's on, so come and tell me where the road's taken you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The fire's free to anyone with cold hands, I suppose, so warm them and be on your way." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Well, the fire's free to anyone with cold hands, I suppose, so warm them and be on your way." },
     { id = "g_fire", text = "Ho there! Come and warm your hands; it's cold enough up here to freeze a greeting halfway out." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the fire! Sit yourself down, because snow's coming, and good company's better than a second blanket." },
   },
@@ -80,7 +80,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Nothing fancy, just a word for the folk who walked through the snow and didn't make it to a fire, because there are more of them than Kharanos likes to say. I'm not a praying man myself, but I'll sit quiet while you do it, and I'll mean it." } },
       choices = {
-        { text = "Then I'll say them here, for every traveller this snow took.", next = "BACK", reply = "Then I'll bow my head with you, because the snow's taken more good folk than anyone writes down, and they deserve the words.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll say them here, for every traveller this snow took.", next = "BACK", reply = "I'll bow my head with you, then, because the snow's taken more good folk than anyone writes down, and they deserve the words.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The cold isn't evil. Better to teach people how to survive it.", next = "BACK", reply = "True enough, and I teach whoever will listen, but there's room for both, and the ones who didn't learn in time still deserve a word.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something warmer.", next = "BACK" },
       },
@@ -240,7 +240,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Here ye are, an' this time I'm glad of it, for ye're the one recruit I've never had tae send home green." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Ye're still green round the edges, if ye ask me, but I'll take what help I'm given, I suppose." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. Back again, are ye? Ye're still green round the edges, if ye ask me, but I'll take what help I'm given, I suppose." },
     { id = "g_post", text = "Ye look sturdy enough, which is good, for I need sturdy, an' all I ever get is green." },
     { id = "g_back", when = { metBefore = true }, text = "Ye've no mail fer me, I don't suppose? No? Then I've some fer ye." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' I've had naught but green recruits through here the whole time. Good tae see a face that's been about a bit." },
@@ -735,7 +735,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "I've been watchin' the Frostmane from this camp long enough tae know most o' what goes on in these valleys. Ask me about any o' this." },
     },
-    background = { { id = "tp_bg", text = "I'm the Senate's special envoy, an' brother to Senir, who'll tell ye he's the clever one." } },
+    background = { { id = "tp_bg", text = "The Senate sent me out here as its special envoy. Senir's my brother, an' he'll tell ye he's the clever one." } },
     advice = { { id = "tp_ad", text = "Never leave yer camp unattended. I did once, an' came back tae find a Frostmane troll wearin' my good boots." } },
     frostmane = { { id = "tp_frostmane", text = "They're up to somethin'. I can feel it in my beard, an' my beard's rarely wrong.", next = "trolls" } },
     magni = { { id = "tp_magni", text = "I serve the King's envoy office an' I'm loyal tae him down tae the bone, so dinnae ask me tae gossip about him. He's a good king, an' that's the whole o' my report." } },
@@ -807,7 +807,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Aye, the wolves an' the boars an' the bears, an' they leave the bones in heaps outside Frostmane Hold. Keep yer {pet} close, for the trolls would eat it too, an' they'd no' be fussy about the recipe." },
       },
       choices = {
-        { text = "I'll count their bones and report every one.", next = "BACK", reply = "Now there's a report the Senate can use. I'll tell my brother, who's never once counted a bone honestly.", fx = { align = { honor = 1 } } },
+        { text = "I'll count their bones and report every one.", next = "BACK", reply = "Good. That's a report the Senate can use. I'll tell my brother, who's never once counted a bone honestly.", fx = { align = { honor = 1 } } },
         { text = "I'll poach their prey and starve them out.", next = "BACK", reply = "Clever, an' cruel, an' I'll no' say I like it, but I'll write it down an' let the Senate decide.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -827,7 +827,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Both of ye bargain wi' things that ought tae be left alone, but the troll seers at least dinnae bring theirs tae my door an' stand it on the step watchin' me like that. I'll grant ye're on our side, an' I'll judge ye on what ye do in the Hold, an' I'll judge that thing on it too." },
       },
       choices = {
-        { text = "Judge me on my deeds, Envoy. I'll give you good ones.", next = "BACK", reply = "Then I'll watch them, an' if they're good, I'll write them down, for deeds are what the Senate reads, no' bargains.", fx = { align = { light = 1 } } },
+        { text = "Judge me on my deeds, Envoy. I'll give you good ones.", next = "BACK", reply = "Fair enough. I'll watch them, an' if they're good, I'll write them down, for deeds are what the Senate reads, no' bargains.", fx = { align = { light = 1 } } },
         { text = "I've the better of my bargain. The trolls don't.", next = "BACK", reply = "Maybe ye have, an' I'll hope so, but I've seen the bargains the Frostmane make, an' they all thought they'd the better o' them too.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -968,7 +968,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm an envoy o' the Senate, Grelin's brother, an' the one who got the warm posting, though it's still cold." } },
+    background = { { id = "tp_bg", text = "The Senate made envoys o' both Grelin an' me, but I'm the brother who got the warm posting, though it's still cold." } },
     advice = { { id = "tp_ad", text = "Follow the directions ye're given, an' ye'll do fine. Mine are excellent." } },
     frostmane = { { id = "tp_frostmane", text = "There's too many in that hold to count from outside, but I counted anyway.", next = "hold" } },
     troggs = { { id = "tp_troggs", text = "Troggs everywhere, up from the deep places, an' the quarry's full o' them. Ask anybody in Kharanos an' they'll tell ye the same, wi' more swearin'." } },
@@ -1489,7 +1489,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "A few have tried, an' a few have needed carryin' up the stairs after, so I pour yer people half a mug now. It's no' an insult, mind, it's the voice o' bitter experience." } },
       choices = {
         { text = "Half is wise. A druid should keep a clear head.", next = "BACK", reply = "Ye'll thank me in the mornin'. My stairs are steep, an' the floor at the bottom is very hard.", fx = { align = { order = 1 } } },
-        { text = "Pour it full. Rules are for sober folk.", next = "BACK", reply = "Then I'll pour it, but I'll no' carry ye up the stairs, so mind yer feet an' yer head, for the beams are low in here.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Pour it full. Rules are for sober folk.", next = "BACK", reply = "Full it is, but I'll no' carry ye up the stairs, so mind yer feet an' yer head, for the beams are low in here.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1510,7 +1510,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll wipe my boots and keep the beast quiet.", next = "BACK", reply = "Thank ye kindly, for a quiet beast an' clean boots are the two things an innkeeper prizes most in a hunter.", fx = { align = { order = 1 } } },
-        { text = "Snow comes in with hunters. That's the trade.", next = "BACK", reply = "Aye, that's the trade. I'll still point ye tae the bucket, mind, for my floor's been mopped once today already.", fx = { align = { order = -1 } } },
+        { text = "Snow comes in with hunters. That's the trade.", next = "BACK", reply = "It's the trade, right enough. I'll still point ye tae the bucket, mind, for my floor's been mopped once today already.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1558,7 +1558,7 @@ P:NPC {
         { id = "xrogue_default", text = "Not a bit, for an innkeeper who asks questions soon has an empty hall. Drink up, an' if anybody comes askin' after a quiet sort wi' a hood, I'll tell them I've been too busy pourin' tae notice." },
       },
       choices = {
-        { text = "Thank you. I'll keep trouble out of your hall.", next = "BACK", reply = "Then I'll keep yer mug full an' my ears shut. That's the kind o' bargain that keeps an inn runnin' smooth.", fx = { align = { honor = 1 } } },
+        { text = "Thank you. I'll keep trouble out of your hall.", next = "BACK", reply = "Do that, an' I'll keep yer mug full an' my ears shut. That's the kind o' bargain that keeps an inn runnin' smooth.", fx = { align = { honor = 1 } } },
         { text = "Good. Keep pouring and stay busy.", next = "BACK", reply = "Aye, I will, an' I'll keep my head down too, for an innkeeper who stays busy sees a great deal less than he might.", fx = { align = { honor = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },

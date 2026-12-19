@@ -489,7 +489,7 @@ P:NPC {
       choices = {
         { text = "Then let me try.", next = "light_try" },
         { text = "Faith and readings can work together.", next = "BACK", reply = "They can, and I'd like them to, so I'll keep taking my readings and let the priests keep praying, and perhaps we'll meet in the middle.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Your readings will cure the plague long before prayers do.", next = "BACK", reply = "I hope so, I truly do, but I'd still rather have both, because when you're desperate you don't turn away any kind of help.", fx = { align = { light = -1 } } },
+        { text = "Your readings will cure the plague long before prayers do.", next = "BACK", reply = "Gears willing, they will, but I'd still rather have both, because when you're desperate you don't turn away any kind of help.", fx = { align = { light = -1 } } },
       },
     },
     light_try = {
@@ -675,7 +675,7 @@ P:NPC {
   },
   confides = {
     { id = "cnf_1", text = "A handful of gnomes still hold a scrubbed little corner just inside Gnomeregan, the Clean Zone, and they'll trade news with anyone who gets that far alive. Tell them you come from me; it lowers the odds of being shot at by roughly half." },
-    { id = "cnf_2", text = "Some of the refugees in Tinker Town still carry the radiation, and it shows as a faint green glow on their skin at night. High Priest Rohan treats them quietly, and if you see one, please don't make a fuss." },
+    { id = "cnf_2", text = "A few refugees in Tinker Town still carry the radiation, and it shows as a faint green glow on their skin at night. High Priest Rohan treats them quietly, and if you see one, please don't make a fuss." },
     { id = "cnf_3", text = "The Deeprun Tram has a rat problem that's been reported to the proper authorities, three times. If you hear squeaking in the dark between the platforms, it's not the machinery, and it's best not to stop and look." },
   },
   topics = {
@@ -707,7 +707,7 @@ P:NPC {
       { id = "wy_3", text = "I worry about the ones I left behind, {name}, the ones who didn't make it to the tram. I read the survivors' list every night looking for a name I missed, and I never find one." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to retake Gnomeregan and clean every last bit of radiation from its halls, and then I'd like to throw the biggest party in gnomish history. There'd be fireworks, and very few of them would explode in the wrong place." },
+      { id = "hp_1", text = "Someday I mean to retake Gnomeregan and clean every last bit of radiation from its halls, and then I'd like to throw the biggest party in gnomish history. There'd be fireworks, and very few of them would explode in the wrong place." },
       { id = "hp_2", text = "I hope to build something that helps people instead of hurting them, something truly brilliant. The tram was a start, but I've plans for a great deal more, once we have our workshops back." },
       { id = "hp_3", text = "I'd like to see Thermaplugg face justice, though I'm not sure I'd want to be there for it. Some things are better done by someone who doesn't still remember him laughing." },
     },
@@ -1031,7 +1031,7 @@ P:NPC {
       },
       choices = {
         { text = "Knowing a curse is how you break one.", next = "BACK", reply = "It is. I wrote that book tae break curses, no' tae make them, an' I'd like it used that way.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "A primer was exactly what I needed.", next = "BACK", reply = "Then I'll be keepin' an ear on ye, for a book I wrote tae warn folk is no' meant tae be a primer for anybody.", fx = { align = { light = -1 }, affinity = -2 } },
+        { text = "A primer was exactly what I needed.", next = "BACK", reply = "Was it, now? I'll be keepin' an ear on ye, for a book I wrote tae warn folk is no' meant tae be a primer for anybody.", fx = { align = { light = -1 }, affinity = -2 } },
         { text = "I had something else on my mind, historian.", next = "BACK" },
       },
     },
@@ -1681,7 +1681,7 @@ P:NPC {
       },
       choices = {
         { text = "Eagerness is how the Highborne ruined us. Mind it.", next = "BACK", reply = "I'll mind it, and I'd be glad to hear more of that warning some evening, because the League hasn't one good account of the Highborne between all of us.", fx = { align = { order = 1 } } },
-        { text = "Dig, then. Some of our history deserves remembering.", next = "BACK", reply = "Then I'll take that as a blessing, which is more than your Sentinels usually give my diggers in Darkshore.", fx = { align = { order = -1 } } },
+        { text = "Dig, then. Some of our history deserves remembering.", next = "BACK", reply = "That I'll take as a blessing, which is more than your Sentinels usually give my diggers in Darkshore.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, High Explorer.", next = "BACK" },
       },
     },
@@ -2364,7 +2364,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the Senate should search every forge.", next = "BACK", reply = "An' frighten half the honest smiths in the city intae thinkin' their neighbours are traitors? I've thought it, an' I've decided against it, though some nights I'm no' sure I was right.", fx = { align = { order = 1 } } },
-        { text = "Suspicion would do the Dark Irons' work for them.", next = "BACK", reply = "Aye, that's the trap, so I only say it in the Senate an' no' in the taverns. A city that turns on itself has saved the enemy the walk.", fx = { align = { order = -1 } } },
+        { text = "Suspicion would do the Dark Irons' work for them.", next = "BACK", reply = "That's the very trap, so I only say it in the Senate an' no' in the taverns. A city that turns on itself has saved the enemy the walk.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Senator.", next = "BACK" },
       },
     },
@@ -2411,10 +2411,10 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "The Senate concerns itself wi' every matter that touches Khaz Modan, an' I make it my business tae know them all. Ask me about any o' these." },
     },
-    background = { { id = "tp_bg", text = "I'm a senator an' a League member, an' the only one o' either with boots this muddy." } },
+    background = { { id = "tp_bg", text = "I sit in the Senate an' dig wi' the League, an' nobody else in either has boots this muddy." } },
     advice = { { id = "tp_ad", text = "If a job's worth a speech, do the job first, for the speech goes better after." } },
     gnomeregan = { { id = "tp_gnomeregan", text = "The troggs came up through the gnomes first, an' now they're comin' up through us. Draw yer own conclusions." } },
-    explorers_league = { { id = "tp_league", text = "I'm a member. I pay my dues an' dig my own holes, some o' them in quarries." } },
+    explorers_league = { { id = "tp_league", text = "A member in good standin', aye. I pay my dues an' dig my own holes, some o' them in quarries." } },
     troggs = { { id = "tp_troggs", text = "Here they're Rockjaw: stupid, strong, an' bad for business.", next = "troggs" } },
     magni = { { id = "tp_magni", text = "The King sits the throne an' the Senate sits around it, an' we each think the other's slow. That's how ye know it's workin'." } },
     thandol_span = { { id = "tp_thandol_span", text = "The Senate's argued about the Span's repair more times than I can count, an' it's still broken. The Dark Irons blew it, an' we'll mend it, an' then we'll argue about who pays." } },

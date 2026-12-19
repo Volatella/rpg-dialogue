@@ -18,7 +18,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you. Fine, fine, I'll admit you're the only one who never asks who I was. Want a roach? I'll pick you a lively one." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. Fine, fine, I'll admit you're the only one who never asks who I was. Want a roach? I'll pick you a lively one." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my cages? Want a roach or not? I'm not in the mood for chatter, and I'm certainly not in the mood for questions." },
     { id = "g_default", text = "What? You want a roach or not? I haven't got all night, and neither have they." },
     { id = "g_back", when = { metBefore = true }, text = "Back already? Did the last roach die? They don't, usually; they're tougher than you." },
@@ -410,7 +410,7 @@ P:NPC {
   },
 
   topics = {
-    _none = { { id = "tp_none", text = "I don't know, my friend, but I'll wager there's a blue version of it somewhere, and that it's nicer than the original." } },
+    _none = { { id = "tp_none", text = "Who can say, my friend, but I'll wager there's a blue version of it somewhere, and that it's nicer than the original." } },
   },
 }
 
@@ -488,7 +488,7 @@ P:NPC {
         { id = "omhw_default", text = "You've never been mistaken for dead, I take it. You'd change your mind quickly enough if you came back from Andorhal and found your pipe in somebody else's mouth." },
       },
       choices = {
-        { text = "That's a fair point, Ophelia.", next = "BACK", reply = "I'm a banker, darling. All my points are fair, and most of them are sharp." },
+        { text = "That's a fair point, Ophelia.", next = "BACK", reply = "Banking's my trade, darling. All my points are fair, and most of them are sharp." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -697,7 +697,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Graham Van Talen, engineer. I teach anyone who isn't afraid of a loud noise how to make one, and the Forsaken make excellent students, since we can't go deaf twice." },
-        { id = "h_notengineer", when = { ["not"] = { profession = "Engineering" } }, text = "You're not an engineer, are you? Pity. Still, mind the bench, it's just been varnished, and the varnish is flammable." },
+        { id = "h_notengineer", when = { ["not"] = { profession = "Engineering" } }, text = "Not an engineer, then? Pity. Still, mind the bench, it's just been varnished, and the varnish is flammable." },
       },
       again = {
         { id = "h_again", text = "I've got a fuse burning, but it's a long one. What else?" },

@@ -1732,7 +1732,7 @@ P:NPC {
     alterac = { { id = "tp_alterac", text = "My clan's home, and they hold it still under Drek'Thar. The dwarves of Stormpike would dig it out from under us. They will find the Frostwolves harder than the rock." } },
     internment = { { id = "tp_internment", text = "The Frostwolves were never caged. I saw the camps when we broke them open, and I have never forgotten the look of orcs who would not lift their heads." } },
     burning_legion = { { id = "tp_legion", text = "They were thrown back at Hyjal, at a price. Anyone who serves them in this city will answer to me before he answers to the Warchief, and I am the less patient." } },
-    _none = { { id = "tp_none", text = "That is not a matter for this hall, and so it is not a matter for me." } },
+    _none = { { id = "tp_none", text = "This hall does not concern itself with that, and so neither do I." } },
     _gated = { { id = "tp_gated", text = "I do not discuss that with those I have not yet measured. Serve the Horde a while longer, and ask again." } },
   },
 }
@@ -2209,7 +2209,7 @@ P:NPC {
       },
     },
     swing = {
-      lines = { { id = "sw_default", text = "I was a grunt before I was a smith, and I carried a bad axe through a long war. It pulled left, and I learned to pull right, and I was tired an hour before the orc beside me. Nobody who buys from me will ever have to learn around my mistakes." } },
+      lines = { { id = "sw_default", text = "Before I was a smith, I was a grunt, and I carried a bad axe through a long war. It pulled left, and I learned to pull right, and I was tired an hour before the orc beside me. Nobody who buys from me will ever have to learn around my mistakes." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     krathok = {
@@ -2810,7 +2810,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "The Bank of Orgrimmar. Your goods are safe here, more or less." },
     { id = "g_default", text = "The Bank of Orgrimmar. Your goods are as safe here as behind the line at Hyjal, and I should know, I stood in that line." },
     { id = "g_back", when = { metBefore = true }, text = "Back to the vault. Did I tell you about the infernal that came down beside me? No? Remind me after." },
-    { id = "g_rich", when = { money = { min = 1000000 } }, text = "Now there's a purse with some weight to it. Step up, step up, the vault's got room for a hero's earnings." },
+    { id = "g_rich", when = { money = { min = 1000000 } }, text = "Ho! A purse with some weight to it. Step up, step up, the vault's got room for a hero's earnings." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone a while. Everything's where you left it; I walked past your vault every day and glared at it." },
   },
   notice = {
@@ -2925,7 +2925,7 @@ P:NPC {
       lines = { { id = "va_default", text = "Less gold than you'd think and more trophies. Tusks, banners, a human general's boot, somebody's first axe. Orcs have only had things of their own for a few years, and they keep what reminds them of how they got them. I treat a cracked tusk as carefully as a bag of gold." } },
       choices = {
         { text = "Memory is worth more than gold. Guard it so.", next = "BACK", reply = "We see it so at this counter. Half of what's back there you couldn't sell, and none of it's for sale.", fx = { align = { honor = 1 } } },
-        { text = "Sentiment takes up space that coin could fill.", next = "BACK", reply = "You sound like a goblin, and they've their own bank. This one's for orcs and whoever stands with them.", fx = { align = { honor = -1 } } },
+        { text = "Sentiment takes up space that coin could fill.", next = "BACK", reply = "That's goblin talk, and they've their own bank. This one's for orcs and whoever stands with them.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -4250,7 +4250,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Sit if you must. Most who come down here are in a hurry. I hope you are." },
     { id = "g_default", text = "Sit, if you like. Most people who come down here are in a hurry, and I've found that it passes." },
     { id = "g_back", when = { metBefore = true }, text = "I thought you might come back. I had no reason to; I only waited, and here you are." },
-    { id = "g_rogue", when = { class = "ROGUE" }, text = "You're one of the Hand's. Take the stool by the wall, it has the best view of the door." },
+    { id = "g_rogue", when = { class = "ROGUE" }, text = "I see you're one of the Hand's. Take the stool by the wall, it has the best view of the door." },
   },
   notice = {
     { id = "n_rogue", cat = "class", when = { class = "ROGUE" },
@@ -5280,7 +5280,7 @@ P:NPC {
     },
     goblins = {
       lines = {
-        { id = "goblins_default", text = "I was a peon on the wall crews when the city was built. A goblin team came through to blast the back of the Drag out of the rock, and they did in one morning what we'd have dug in a season. I put down my pick and asked the nearest one how. He said, \"For a fee.\"" },
+        { id = "goblins_default", text = "When the city went up, I was a peon on the wall crews. A goblin team came through to blast the back of the Drag out of the rock, and they did in one morning what we'd have dug in a season. I put down my pick and asked the nearest one how. He said, \"For a fee.\"" },
       },
       choices = {
         { text = "Did you pay it?", next = "goblins2" },
@@ -5431,7 +5431,7 @@ P:NPC {
         { id = "h_campdone", when = { questDone = TODO_QUEST("Camping 101: Tailoring") }, text = "Did the canvas hold? Tell me truthfully, because if a seam went, I want to know which one, so I can teach it better." },
       },
       again = {
-        { id = "h_again", text = "I'm only pinning, so ask whatever you like." },
+        { id = "h_again", text = "Nothing here but pinning, so ask whatever you like." },
         { id = "h_again2", text = "Needle and ears both work at once, I promise. Out with it." },
         { id = "h_again3", text = "Yes? Mind the pins on the bench." },
       },
@@ -5687,7 +5687,7 @@ P:NPC {
     internment = { { id = "tp_internment", text = "They gave us nothing to do with our hands, and my hands haven't sat idle since." } },
     thrall = { { id = "tp_thrall", text = "He lets a huntress teach and a peon learn. I'd follow him for that alone." } },
     advice = { { id = "tp_advice", text = "Salt the hide before you sleep. Tomorrow is too late." } },
-    _none = { { id = "tp_none", text = "I don't know it. If it has a hide, bring me the hide and I'll tell you something." } },
+    _none = { { id = "tp_none", text = "Never heard of it. If it has a hide, bring me the hide and I'll tell you something." } },
   },
 }
 

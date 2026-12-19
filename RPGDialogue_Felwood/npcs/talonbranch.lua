@@ -66,7 +66,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr_ghb_default", text = "They were bears once, and some of them still are, under the rot, and that's the worst of it. A druid who wears the bear in Felwood has to decide whether the thing in front of them is an enemy or kin who can't be reached any more, and decide it quickly, because they won't wait." } },
       choices = {
-        { text = "The Cenarion Circle should open its doors to all who would heal.", next = "BACK", reply = "You sound like the Emerald Circle. They are not wrong, though Darnassus would not like it.", fx = { align = { order = 1 } } },
+        { text = "The Cenarion Circle should open its doors to all who would heal.", next = "BACK", reply = "Spoken like the Emerald Circle. They are not wrong, though Darnassus would not like it.", fx = { align = { order = 1 } } },
         { text = "Only the Circle's elders should decide who learns these ways.", next = "BACK", reply = "You will wait a long time for Felwood to be healed. They are slow, those elders.", fx = { align = { order = -1 } } },
         { text = "I'll face them as kin, cleanly, and end it quickly.", next = "d_road", reply = "That's the only mercy left to most of them, and it's no small one. Say something to them when you do; I always have.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "They're beasts now. I'll do whatever keeps me alive.", next = "d_road", reply = "That will keep you alive, I don't doubt. Only don't let Felwood teach you to stop seeing what they were.", fx = { align = { honor = -1 } } },
@@ -88,7 +88,7 @@ P:NPC {
       },
     },
     d_old = {
-      lines = { { id = "dr_gho_default", text = "I was a young druid when this was all one forest from the sea to Hyjal, and I fought here when the demons came, and I've stayed since. I don't speak of the fighting, but I'll tell you the river ran clean the morning before, and I have been waiting ever since to see it run clean again." } },
+      lines = { { id = "dr_gho_default", text = "When this was all one forest from the sea to Hyjal, I was a young druid, and I fought here when the demons came, and I've stayed since. I don't speak of the fighting, but I'll tell you the river ran clean the morning before, and I have been waiting ever since to see it run clean again." } },
       choices = {
         { text = "I hope you see it.", next = "d_road", fx = { affinity = 2 } },
         { text = "Back to your questions.", next = "d_road" },
@@ -396,7 +396,7 @@ P:NPC {
 
   topics = {
     druids = { { id = "tp_dr_druids", text = "The ones who come this far north are the ones I'd trust with a forest. The rest stay in Moonglade, and I don't blame them, but I don't send for them either." } },
-    background = { { id = "tp_ba", text = "I'm a teacher of druids, and the rest is under the hood, where it stays." } },
+    background = { { id = "tp_ba", text = "I teach druids, and the rest is under the hood, where it stays." } },
     advice = { { id = "tp_ad", text = "Learn the sick places as well as the healthy ones. A healer who only knows health is no healer." } },
     cenarion_circle = { { id = "tp_circle", text = "The Emerald Circle heals the south of the forest and we hold the north, but the middle belongs to the demons, for now." } },
     emerald_dream = {

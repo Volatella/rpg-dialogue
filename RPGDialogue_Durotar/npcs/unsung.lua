@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "On your feet! Ah, you. Good bruises. Show me more." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "On your feet! Show me your bruises, or go away." },
     { id = "g_war", when = { class = "WARRIOR" }, text = "On your feet, recruit! If you are here, you have bruises to show me, and I want to see them." },
-    { id = "g_other", when = { ["not"] = { class = "WARRIOR" } }, text = "You are not one of mine, but stand up straight anyway; the Den does not like a slouch." },
+    { id = "g_other", when = { ["not"] = { class = "WARRIOR" } }, text = "You do not train with me, but stand up straight anyway; the Den does not like a slouch." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I've buried two recruits this season because of the Burning Blade's imps. You'll forgive me if I don't turn my back on you." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Stand over there, away from my recruits. I'll not have them thinking a demon's master is someone to copy." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've trained with the others and never once called that thing to finish a fight for you. Fine; you can stand closer, but not too close." },

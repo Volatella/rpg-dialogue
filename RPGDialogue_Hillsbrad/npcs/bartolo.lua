@@ -61,7 +61,7 @@ P:NPC {
     x7_buyers2 = {
       lines = {
         { id = "x7_buyers2_l", text = "A Bartolo cloak should fit one man perfectly, not ten men badly! But they stand out there for Southshore, so every spring Bartolo mends it for nothing and tells no one. It would be very bad for business." },
-        { id = "x7_buyers2_t", when = { profession = "Tailoring" }, text = "You are a tailor, so you feel it too: a cloak should fit one man, not ten! But they stand out there for Southshore, so Bartolo mends it for nothing every spring, and you will tell no one, as one tailor to another." },
+        { id = "x7_buyers2_t", when = { profession = "Tailoring" }, text = "Ah, a tailor! Then you feel it too: a cloak should fit one man, not ten! But they stand out there for Southshore, so Bartolo mends it for nothing every spring, and you will tell no one, as one tailor to another." },
       },
       choices = {
         { text = "Bartolo is kinder than he lets on.", next = "BACK", reply = "Bartolo is exactly as kind as he lets on, which is very kind indeed, as Bartolo always says.", fx = { affinity = 1 } },

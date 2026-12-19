@@ -72,7 +72,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "I trust a warrior exactly as far as the Bruisers can throw one, and they're very strong. It's nothing personal, but a sword is a key that fits every lock, and I've spent my life, and a good deal of the Cartel's money, keeping keys away from the vault." } },
       choices = {
         { text = "Laws and walls keep gold safe. I respect the Bruisers.", next = "BACK", reply = "A customer who respects the Bruisers is a customer I'll sleep soundly beside, friend, and I'll note it in your file, favourably.", fx = { align = { order = 1 } } },
-        { text = "Gold belongs to whoever's strong enough to hold it.", next = "BACK", reply = "Then I'll make sure nobody's ever strong enough, friend, and add the cost of making sure to your next statement.", fx = { align = { order = -1 } } },
+        { text = "Gold belongs to whoever's strong enough to hold it.", next = "BACK", reply = "Swell. I'll make sure nobody's ever strong enough, friend, and add the cost of making sure to your next statement.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -358,7 +358,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Not raiding, sniffing, because they know a crate by a gryphon post usually means something worth stealing. My birds can outfly any bandit, but they can't outfly the one waiting by the roost when they land, and that's what I need a warrior for." } },
       choices = {
-        { text = "Guard the roost and hold it. That keeps the birds safe.", next = "BACK", reply = "Aye, that's the dwarven way, hold the line and let them break on it, and my birds will thank ye in their own noisy fashion.", fx = { align = { order = 1 } } },
+        { text = "Guard the roost and hold it. That keeps the birds safe.", next = "BACK", reply = "Now that's the dwarven way, hold the line and let them break on it, and my birds will thank ye in their own noisy fashion.", fx = { align = { order = 1 } } },
         { text = "Hunt the bandits down in their own camps. That ends it.", next = "BACK", reply = "That would end it right enough, and I'd like to see it done, though I'll stay here with my birds while ye do the hunting.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -761,7 +761,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, my favourite tenderloin supplier! Sit down, buddy, the pan's hot and I'll fry you up somethin' special." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Got tenderloins? No? Then get out of my kitchen, pal, because I've got cookin' to do." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Got tenderloins? No? Then get out of my kitchen, pal, because I've got cookin' to do." },
     { id = "g_default", text = "Hungry? Course you're hungry, pal; everyone who smells my kitchen is hungry, even the Bruisers, and they pay with bruises, which I've stopped accepting." },
     { id = "g_chops", when = { questActive = TODO_QUEST("Dirge's Kickin' Chimaerok Chops") }, text = "Tenderloins! Tell me you brought tenderloins, buddy, because the pan's hot and my patience isn't, and I pay top copper for good ones." },
   },
@@ -819,7 +819,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "It's food without a soul, friend, bread that nobody kneaded and water that never fell from the sky! Eat it if you must on the road, but in Gadgetzan you'll eat my chops like a civilised person, and you'll thank me for it." } },
       choices = {
         { text = "Conjured food feeds the hungry. Nobody cares how it tastes.", next = "BACK", reply = "I care, friend, and so does every tongue in Gadgetzan, and my tables are full while the mages eat alone.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "You're right. Real food deserves real effort.", next = "BACK", reply = "Now there's a customer with a palate, friend, so sit down and I'll show you exactly what effort tastes like.", fx = { align = { order = -1 } } },
+        { text = "You're right. Real food deserves real effort.", next = "BACK", reply = "Finally, a customer with a palate, friend, so sit down and I'll show you exactly what effort tastes like.", fx = { align = { order = -1 } } },
         { text = "Let's change the subject.", next = "BACK" },
       },
     },
@@ -1189,7 +1189,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's good to see you again, friend. Mind the sparks and pull up a stool; I've a new blade cooling." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the sparks, and please don't touch the work; I've lost enough to the desert as it is." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. Mind the sparks, and please don't touch the work; I've lost enough to the desert as it is." },
     { id = "g_default", text = "Mind the sparks, friend. The desert dries everything, even fire, and I've lost two aprons and an eyebrow this month." },
     { id = "g_temper", when = { questActive = TODO_QUEST("Troll Temper") }, text = "Have the Sandfury given up their temper yet, or are they still guarding it with their lives?" },
   },

@@ -95,7 +95,7 @@ P:NPC {
     lockpick = {
       lines = { { id = "lockpick_d", text = "Sure you could, and the moment that door squeaks, every hoofed moron in this camp comes runnin'. No, no, we do it the honest way, out the front with you swingin' at anything that moves, because I want 'em to see who they're losin' a ransom to." } },
       choices = {
-        { text = "Your way, then, but I'll keep the picks handy.", next = "BACK", reply = "Now there's a professional. I like you more every minute." },
+        { text = "Your way, then, but I'll keep the picks handy.", next = "BACK", reply = "A professional! I like you more every minute." },
         { text = "Fine. Something else.", next = "BACK" },
       },
     },
@@ -282,7 +282,7 @@ P:NPC {
       },
     },
     strand = {
-      lines = { { id = "s_default", text = "It is the only place in Desolace where I can hear water, and I cannot bear to be far from it here. The trolls of the village let us be, for they know the centaur are no friends of theirs, and we ask nothing of them but the shore." } },
+      lines = { { id = "s_default", text = "Nowhere else in Desolace can I hear water, and I cannot bear to be far from it here. The trolls of the village let us be, for they know the centaur are no friends of theirs, and we ask nothing of them but the shore." } },
       choices = {
         { text = "The naga don't trouble you?", next = "strand_naga" },
         { text = "I have another question for you.", next = "BACK" },
@@ -316,7 +316,7 @@ P:NPC {
   },
   topics = {
     background = { { id = "tp_bg", text = "I am a daughter of the forest, of Cenarius's line, and Stonetalon was my home until this errand called us south." } },
-    maraudon = { { id = "tp_ma", text = "It is the great cavern where the centaur bury their dead, and where Theradras keeps Zaetar's body in the crystal dark." } },
+    maraudon = { { id = "tp_ma", text = "Maraudon is the great cavern where the centaur bury their dead, and where Theradras keeps Zaetar's body in the crystal dark." } },
     cenarion_circle = { { id = "tp_cc", text = "The Circle tends the wild places of the world, and it does not ask whether a helping hand belongs to Horde or Alliance." } },
     centaur = { { id = "tp_ce", text = "They are my kin, in a way I do not like to think on, and they have never forgiven the world for their own making." } },
     _none = { { id = "tp_none", text = "Oh, I do not know that! I know trees and rivers, and there are so few of either here." } },

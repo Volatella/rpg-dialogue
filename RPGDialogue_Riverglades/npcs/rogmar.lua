@@ -292,7 +292,7 @@ P:NPC {
       },
       choices = {
         { text = "Any who lay down their arms should be brought home.", next = "BACK", reply = "They should, and I would welcome them. Every orc we bring back is one the Hammer loses.", fx = { align = { light = 1 } } },
-        { text = "They chose the Hammer. Let them die with it.", next = "BACK", reply = "That is the harder road, and maybe the truer one. I will not stop you.", fx = { align = { light = -1 }, affinity = 1 } },
+        { text = "They chose the Hammer. Let them die with it.", next = "BACK", reply = "Yours is the harder road, and maybe the truer one. I will not stop you.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -392,7 +392,7 @@ P:NPC {
   },
   topics = {
     grievance = {
-      { id = "gv1", text = "You are not someone I would send into Krol'dok, and that is the worst thing I say of anyone in Rog'mar. Ask me again when that has changed." },
+      { id = "gv1", text = "I would not send you into Krol'dok, and that is the worst thing I say of anyone in Rog'mar. Ask me again when that has changed." },
       { id = "gv_prej", when = { grudge = "prejudice" }, text = "Gul'dan's warlocks sold my people to the demons, and the Hammer's orcs grew from the same poison. You carry it on your hands, and I smell it." },
       { id = "gv_values", when = { grudge = "values" }, text = "You fight for yourself and call it serving the Horde. The camps taught me what that kind of orc is worth when the blades come out." },
       { id = "gv_enemy", when = { grudge = "enemy" }, text = "You wear the Alliance's colours in a Horde camp, and I fought your kind for too many years to forget it now." },
@@ -429,7 +429,7 @@ P:NPC {
     },
     _none = { { id = "tp_none", text = "That's no concern of mine. Ask Neza, who listens to everything." } },
     regard = {
-      { id = "rg_1", text = "You are a warrior who finishes what you begin, and in Rog'mar that is the only praise worth having. I would send you into Krol'dok at my side." },
+      { id = "rg_1", text = "You finish what you begin, warrior, and in Rog'mar that is the only praise worth having. I would send you into Krol'dok at my side." },
       { id = "rg_2", text = "You spend your strength on the enemy and not on boasting. I have known chieftains who could not manage that, and I respect you more than some of them." },
       { id = "rg_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "You fight with honor, the way the Warchief teaches, the way we forgot under the demons. When I see that in a young one, the camps feel very far behind me." },
       { id = "rg_orc", when = { race = "Orc" }, text = "You are of my blood, and you carry it well. Our people have known too much shame, and you are no part of it." },

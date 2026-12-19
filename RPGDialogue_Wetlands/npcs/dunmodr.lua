@@ -244,7 +244,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "I've stood on this wall long enough tae hear everythin' worth knowin' between here an' the Span. Ask." } },
-    background = { { id = "tp_bg", text = "I'm a soldier o' Ironforge under Longbraid, an' I've been one since I was old enough tae lift a shield." } },
+    background = { { id = "tp_bg", text = "I've soldiered for Ironforge since I was old enough tae lift a shield, an' now I serve under Longbraid." } },
     advice = { { id = "tp_ad", text = "Keep off the skyline near Dun Modr, for the Dark Irons have good archers an' little else tae do." } },
     thandol_span = { { id = "tp_span", text = "Broken on the near side an' hangin' by a thread on the far. I pray it holds.", next = "span" } },
     dark_iron = { { id = "tp_di", text = "They took Dun Modr an' broke the Span, an' they'll want more. They always do." } },

@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I've just found that companion document! Come in, come in, I've so many brilliant things to tell you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the bookshelves, please; I've only just put them in order, and you're standing far too close." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh dear, it's you. Mind the bookshelves, please; I've only just put them in order, and you're standing far too close." },
     { id = "g_default", text = "Now where did I put that companion document? Oh, hello!" },
     { id = "g_shelves", text = "So many bookshelves, and so little time. Can I help you, or can you help me?" },
     { id = "g_chitin", when = { questActive = TODO_QUEST("Uncovering Past Secrets") }, text = "The chitin's coming along, slowly. Go and see Rabine, and come back to me later." },
@@ -293,7 +293,7 @@ P:NPC {
         { id = "om_default", text = "I have asked myself that every year since I was a boy. I've come to believe that each time we quiet him we give him a little peace, but I would not argue long with someone who thought otherwise." },
       },
       choices = {
-        { text = "It's mercy. Every year, a little more peace.", next = "BACK", reply = "I hope you're right, and it's a comfort to hear it from someone who isn't my sister. Each year I'll try to think of it that way.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "It's mercy. Every year, a little more peace.", next = "BACK", reply = "You may be right, and it's a comfort to hear it from someone who isn't my sister. Each year I'll try to think of it that way.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "It's cruelty. He should be allowed to die.", next = "BACK", reply = "It keeps me awake too, friend, and I won't pretend you're wrong. But it isn't ours to decide, I think, only to carry gently.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -531,7 +531,7 @@ P:NPC {
         { id = "xhs_default", text = "Here it's easy, because the Keeper makes it easy. In Ashenvale I'd have put an arrow in him and he'd have put an axe in me, and I don't know which of those two is the truer version of us. Do you?" },
       },
       choices = {
-        { text = "This one is. The war is what's false.", next = "BACK", reply = "I hope so, and on good days I believe it. The birds have never once asked which side the wind riders fly for.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "This one is. The war is what's false.", next = "BACK", reply = "Elune willing, it is, and on good days I believe it. The birds have never once asked which side the wind riders fly for.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Ashenvale is the truth. This glade is a pause.", next = "BACK", reply = "You may be right, and it saddens me to think so. Still, a pause is better than nothing, and I'll take what I can get.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

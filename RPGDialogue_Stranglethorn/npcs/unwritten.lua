@@ -170,7 +170,7 @@ P:NPC {
     hakkar = { { id = "yaltabi_tp_hakkar", text = "Hakkar de Soulflayer. Say his name softly, mon, for his priests be listenin' in every shadow." } },
     zandalar = { { id = "yaltabi_tp_zandalar", text = "Zandalar is de first home of all trolls. Every tribe came from dere, whether dey remember or not." } },
 
-    background = { { id = "tp_bg", text = "I am a seer of de Zandalar, come to Yojamba to watch de Soulflayer and warn de world." } },
+    background = { { id = "tp_bg", text = "My eyes belong to de Zandalar, and dey brought me to Yojamba to watch de Soulflayer and warn de world." } },
     _none = { { id = "tp_none", text = "Dat, I do not see, stranger. Even de All-Seeing has his blind spots." } },
   },
 }
@@ -663,7 +663,7 @@ P:NPC {
   topics = {
     hakkar = { { id = "tp_xhakkar", text = "De blood god. My spear has drunk de blood of his servants many times." } },
     zandalar = { { id = "tp_xzandalar", text = "De first and oldest of de troll peoples. Our island is far, but our reach is long." } },
-    background = { { id = "tp_bg", text = "I am an enforcer of de Zandalar, sworn to guard dis camp." } },
+    background = { { id = "tp_bg", text = "De Zandalar put me here to guard dis camp, and I swore I would." } },
     _none = { { id = "tp_none", text = "I guard, I do not gossip. Ask Molthor, mon." } },
   },
 }
@@ -761,7 +761,7 @@ P:NPC {
     },
 
     hello = {
-      lines = { { id = "h_default", text = "I am a headshrinker of de Zandalar, and I guard dis camp with de old magic, de kind dat makes a Gurubashi spy think twice. De heads on my belt are all Hakkar's servants, and dey do not complain anymore." } },
+      lines = { { id = "h_default", text = "I guard dis camp with de old magic of de Zandalar, de kind dat makes a Gurubashi spy think twice. De heads on my belt are all Hakkar's servants, and dey do not complain anymore." } },
       again = { { id = "h_again", text = "Yes? Speak up, de heads are listenin'." } },
       choices = {
         { text = "Old magic needs discipline, or it eats the one who uses it.", next = "BACK", reply = "Heh, now dere's a head with sense in it. Every witch doctor of Hakkar's who forgot dat is hangin' on my belt.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -833,7 +833,7 @@ P:NPC {
   topics = {
     voodoo = { { id = "tp_xvoodoo", text = "De oldest magic of de trolls, and de most misunderstood." } },
     hakkar = { { id = "tp_xhakkar", text = "His priests are clever, but deir heads shrink de same as anybody else's." } },
-    background = { { id = "tp_bg", text = "I am a headshrinker of de Zandalar, keeper of de old voodoo." } },
+    background = { { id = "tp_bg", text = "De old voodoo is mine to keep, mon, as it was for every headshrinker of de Zandalar before me." } },
     _none = { { id = "tp_none", text = "Even de heads do not know dat one, stranger." } },
   },
 }
@@ -962,7 +962,7 @@ P:NPC {
     },
     xhistory = {
       lines = {
-        { id = "xxhistory_0", text = "I was a pirate for years until I realised it was more fun to watch other people fight over treasure than to fight myself. Safer too, and the crowd loves it." },
+        { id = "xxhistory_0", text = "I sailed as a pirate for years until I realised it was more fun to watch other people fight over treasure than to fight myself. Safer too, and the crowd loves it." },
       },
       choices = {
         { text = "Why not just sell it?", next = "xsell" },
@@ -1158,7 +1158,7 @@ P:NPC {
   topics = {
     shaky_phillipe = { { id = "tp_xshaky_phillipe", text = "A coward and a debtor, but I'll admit he's a fine sailor when he's sober and calm." } },
     booty_bay = { { id = "tp_xbooty_bay", text = "A goblin port that floats on other people's debts. Suits me fine." } },
-    background = { { id = "tp_bg", text = "I'm an old sailor and gambler of Booty Bay, retired from the sea but not from collectin'." } },
+    background = { { id = "tp_bg", text = "Sailed and gambled out o' Booty Bay all my life, and now I'm retired from the sea but not from collectin'." } },
     _none = { { id = "tp_none", text = "Never heard of it, matey. Ask at the Salty Sailor." } },
   },
 }
@@ -1296,7 +1296,7 @@ P:NPC {
     sea_wolf_mackinley = { { id = "tp_xsea_wolf_mackinley", text = "He means well, I think, in a frightening sort of way. Please don't tell him where I am." } },
     bloodsail = { { id = "tp_xbloodsail", text = "Don't say that name too loud. They have friends in town." } },
     background = { { id = "tp_bg", text = "I was a sailor once, a brave one, believe it or not. Now I just try to get through each day." } },
-    _none = { { id = "tp_none", text = "I don't know anything about that, honest! Please don't tell anyone I said so." } },
+    _none = { { id = "tp_none", text = "Nothin'! I know nothin' about that, honest! Please don't tell anyone I said so." } },
   },
 }
 
@@ -1648,7 +1648,7 @@ P:NPC {
         { id = "whrr_default", text = "Not for a moment. I saw whales, little one, bigger than kodo, singing to each other under the moon. A tauren who dies on the plains sees grass. I saw whales. I would drown again for that." },
       },
       choices = {
-        { text = "That's a wonderful way to see it.", next = "BACK", reply = "It is the only way an old spirit can see it, and still smile.", fx = { affinity = 1 } },
+        { text = "That's a wonderful way to see it.", next = "BACK", reply = "An old spirit can see it no other way, and still smile.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2070,7 +2070,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back to visit old Gremnik again? You're my favourite mourner, pal, and frankly my only one, but I'm touched all the same." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'd haunt you, pal, but I'm saving my strength for the Baron." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ugh, the living one again. I'd haunt you, pal, but I'm saving my strength for the Baron." },
     { id = "g_default", text = "Oh, you can see me? Wonderful. Nobody's looked me in the eye in ages, and I've got so much to complain about." },
     { id = "g_back", when = { metBefore = true }, text = "Back to visit old Gremnik? I'm touched. Well, I'd be touched if I had anything to touch with." },
   },
@@ -2219,7 +2219,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite client! Boys, step aside, because this one gets the good chair, so to speak." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The boys will be watchin' you closely, friend, and so will I." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well, look who's back. The boys will be watchin' you closely, friend, and so will I." },
     { id = "g_default", text = "Friend! Come in close, the boys won't bite. Landro Longshot, and I deal in the rare and the remarkable." },
     { id = "g_back", when = { metBefore = true }, text = "A returning customer! You see, boys? Quality attracts quality." },
   },
@@ -2535,7 +2535,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back for more boom, pal, my best customer of the festival! Stand right there; nothing's gone off early since you showed up, so you're my lucky charm." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Stand back from the cart, pal, further, further, and keep your torch to yourself." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Whoa, whoa, you again? Stand back from the cart, pal, further, further, and keep your torch to yourself." },
     { id = "g_default", text = "Step right up! Rockets, crackers, sparklers, and nothing in my stock has exploded early in, oh, days!" },
     { id = "g_back", when = { metBefore = true }, text = "Back for more boom? Nice! Mind the cart, it's a little warm." },
   },

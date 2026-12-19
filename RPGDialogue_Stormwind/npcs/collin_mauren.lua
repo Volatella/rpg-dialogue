@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend! Come in; Gaxim wrote again, and only one page was singed this time." },
-    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm very busy with my spells today." },
+    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, hello. I'm very busy with my spells today." },
     { id = "g_op_gnomes", when = { opinion = { topic = "gnomes", stance = "reckless" } }, text = "Ah, the one who thinks gnomes reckless! Gaxim wrote last month, and only two pages of the letter were singed, so I'm counting it as progress." },
     { id = "g_study", text = "Good day. Mind the scale dust on the table; a pinch of it costs more than your boots." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, hello again. Have you come back from somewhere interesting? People usually have." },

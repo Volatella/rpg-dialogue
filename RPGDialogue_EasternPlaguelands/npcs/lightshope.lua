@@ -352,7 +352,7 @@ P:NPC {
       },
     },
     squire = {
-      lines = { { id = "sq_default", text = "You're one of hundreds who were halfway to something when the ground fell away, so finish it here. The Dawn knights people; we just don't make a fuss about it." } },
+      lines = { { id = "sq_default", text = "Hundreds came here halfway to something when the ground fell away, and you're one of them, so finish it here. The Dawn knights people; we just don't make a fuss about it." } },
       choices = {
         { text = "I'd like that, my lord.", next = "BACK", reply = "Then kneel, when you're ready, and we'll see it done properly.", fx = { affinity = 3, align = { light = 1 } } },
         { text = "I'll fight beside the Dawn, but I don't need a title.", next = "BACK", reply = "Nor do any of us, truly. Fight beside us, and you'll be one of ours regardless.", fx = { align = { order = -1 } } },
@@ -469,7 +469,7 @@ P:NPC {
       { id = "wy_2", text = "That I'll make the wrong choice about Stratholme and spend my people's lives on a gate that won't fall. I think about it every morning on my walk." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see the Dawn grow strong enough to do more than watch Naxxramas. One day, I want us to bring it down." },
+      { id = "hp_1", text = "If the Dawn ever grows strong enough to do more than watch Naxxramas, I want us to bring it down." },
       { id = "hp_2", text = "I hope the Silver Hand can be reborn one day, as Uther meant it, with mercy at its heart. I've stopped expecting it, but I haven't stopped hoping." },
     },
     favor = {
@@ -499,7 +499,7 @@ P:NPC {
       { id = "tp_holy_light", text = "The Light belongs to anyone who stands against the dark, whatever banner they march under. The Crusade forgot that, and I left the Silver Hand rather than forget it with them." },
       { id = "tp_holy_light2", when = { class = "PALADIN" }, text = "You carry the Light, so carry it well, and don't let anyone tell you it belongs to them alone. The Crusade has made that mistake already." },
     },
-    silver_hand = { { id = "tp_silver_hand", text = "I was a knight of the Silver Hand, and I left when it turned Scarlet. The order is broken now, and I've stopped hoping it'll mend." } },
+    silver_hand = { { id = "tp_silver_hand", text = "The Silver Hand knighted me, and I left when it turned Scarlet. The order is broken now, and I've stopped hoping it'll mend." } },
     forsaken = { { id = "tp_forsaken", text = "The Forsaken fight the Scourge as hard as anyone, and some of them stand with the Dawn. I judge them by their deeds, which is all I can do." } },
     thrall = { { id = "tp_thrall", text = "The Warchief's people send good fighters to the Dawn, and they've never once given me cause to doubt them. I don't care whose crown they serve, only whether they'll stand." } },
     stratholme = { { id = "tp_stratholme", text = "Stratholme is the Scourge's great fortress in the east, and the Crusade wastes its soldiers on the gates. The Dawn will take it one day, but not yet." } },
@@ -725,7 +725,7 @@ P:NPC {
       },
       choices = {
         { text = "I know who I am. The darkness doesn't change that.", next = "BACK", reply = "Good. Hold on to that, and the darkness will stay a tool and never become a master.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Maybe the weapon is who I am now.", next = "BACK", reply = "Then I'll pray it's a weapon pointed the right way. Be careful.", fx = { align = { light = -1 } } },
+        { text = "Maybe the weapon is who I am now.", next = "BACK", reply = "I'll pray it stays a weapon pointed the right way. Be careful.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Leonid.", next = "BACK" },
       },
     },
@@ -782,9 +782,9 @@ P:NPC {
     argent_dawn = { { id = "tp_dawn", text = "They took me in when no one else would have. I'll serve them until there's nothing left to serve with." } },
     scourge = { { id = "tp_scourge", text = "The Scourge made me what I am, and I've decided to use it against them. My face frightens the living, but it doesn't frighten the dead, and that's useful." } },
     holy_light = { { id = "tp_holy_light", text = "The Light still warms my hands, even now, and I don't understand why. I've stopped asking and started using it." } },
-    forsaken = { { id = "tp_forsaken", text = "I'm not Forsaken, though I'm dead as they are. I serve the Dawn, and the Dawn doesn't ask what I am, only what I'll do." } },
+    forsaken = { { id = "tp_forsaken", text = "Dead as the Forsaken I may be, but I'm not one of them. I serve the Dawn, and the Dawn doesn't ask what I am, only what I'll do." } },
     kelthuzad = { { id = "tp_kelthuzad", text = "Kel'Thuzad made me a servant of the Scourge, for a time. I'd like to return the favor, if I ever get close enough." } },
     stratholme = { { id = "tp_stratholme", text = "The Scourge marched me through Stratholme's streets more than once, though I remember little of it. I would rather not remember more." } },
-    _none = { { id = "tp_none", text = "I don't know, friend. I know the Scourge, and that's knowledge enough for one unlife." } },
+    _none = { { id = "tp_none", text = "That's beyond me, friend. I know the Scourge, and that's knowledge enough for one unlife." } },
   },
 }

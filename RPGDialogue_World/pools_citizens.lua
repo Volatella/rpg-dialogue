@@ -29,7 +29,7 @@ P:Pool {
     { id = "g_word_caughtlying", when = { word = "caughtLying" }, text = "I've heard someone caught you out in a lie. I'll mind what you tell me, then, if it's all the same." },
   },
   lines = {
-    { id = "l1", text = "I'm only going about my day, the same as everyone. Nothing much to tell, I'm afraid." },
+    { id = "l1", text = "My day's the same as everyone's, really. Nothing much to tell, I'm afraid." },
     { id = "l2", text = "If you're looking for someone important, I'm not them, but I'm happy to point the way." },
     { id = "l3", text = "Folk like me don't make the news; we just hear it last and pay for it first. Still, it's a living." },
     { id = "l4", text = "Everybody's got an opinion about the roads these days, and nobody's got a solution. I keep to the ones I know." },
@@ -41,7 +41,7 @@ P:Pool {
   choices = { { text = "Sorry to bother you.", next = "END" } },
   topics = {
     knows = {
-      { id = "t_kn1", text = "I'm no scholar, but people talk and I've got ears. Here's what's been going round." },
+      { id = "t_kn1", text = "People talk, and I've got ears, scholar or not. Here's what's been going round." },
       { id = "t_kn_warm", when = { disposition = { min = 65 } }, text = "You've been decent to me, so I'll tell you all of it, even the parts I'm not sure about." },
     },
     _none = { { id = "t_none", text = "Couldn't tell you, friend. I've enough trouble keeping track of my own business." } },
@@ -293,7 +293,7 @@ P:Pool {
     { id = "g_h_hall", when = { holiday = "hallows_end" }, text = "Hallow's End, friend! The day the Forsaken broke free of the Lich King, and an excuse for sweets for the rest of us." },
     { id = "g_h_wv", when = { holiday = "winter_veil" }, text = "Winter Veil cheer to you! Greatfather Winter has set up in Orgrimmar, and even the grunts are queuing for gifts." },
     { id = "g_h_mid", when = { holiday = "midsummer" }, text = "The Midsummer fires burn tonight. Go and honor the flame, and may the summer be kind to you." },
-    { id = "g_h_harv", when = { holiday = "harvest" }, text = "It is the Harvest Festival, and we honor the fallen. Grom Hellscream's monument has fresh offerings at its feet." },
+    { id = "g_h_harv", when = { holiday = "harvest" }, text = "The Harvest Festival is upon us, and we honor the fallen. Grom Hellscream's monument has fresh offerings at its feet." },
     { id = "g_h_love", when = { holiday = "love_is_in_the_air" }, text = "Love is in the Air, they say. In Orgrimmar it mostly smells of cheap cologne and wolf, but the young ones seem happy." },
     { id = "g_h_noble", when = { holiday = "noblegarden" }, text = "Noblegarden comes again, and there are painted eggs hidden all over the village. Don't step on any, or the children will never forgive you." },
     { id = "g_h_kids", when = { holiday = "childrens_week" }, text = "It is Children's Week, and the orphans of the Horde need someone to walk with. Ask the matron in Orgrimmar, if you have the time." },
@@ -385,7 +385,7 @@ P:Pool {
     { id = "l_nr_ta1", when = { npcRace = "Tauren" }, text = "Before the orcs came, the centaur hunted us across the plains. Cairne made us a people again, and Thunder Bluff is the proof of it." },
     { id = "l_nr_ta2", when = { npcRace = "Tauren" }, text = "The kodo do not run as they once did, and the quilboar dig where they should not. The land is sick in places, and we must be patient healers." },
     { id = "l_nr_ta3", when = { npcRace = "Tauren" }, text = "An Sha, my mother used to say, the Earth Mother remembers every step you take. I try to walk so that she remembers me kindly." },
-    { id = "l_nr_ta4", when = { npcRace = "Tauren" }, text = "Some of the young bulls want to join the druids in Moonglade. The night elves teach them well, though I cannot say they trust us." },
+    { id = "l_nr_ta4", when = { npcRace = "Tauren" }, text = "A few young bulls want to join the druids in Moonglade. The night elves teach them well, though I cannot say they trust us." },
     { id = "l_nr_fs1", when = { npcRace = "Scourge" }, text = "I had a name in Lordaeron, and a house, and a husband who drew breath. I keep the name; the rest the Scourge took, and I'll not get it back." },
     { id = "l_nr_fs2", when = { npcRace = "Scourge" }, text = "The Dark Lady freed our minds from the Lich King, and for that I'll follow her into whatever comes. Gratitude is one of the few feelings that survived." },
     { id = "l_nr_fs3", when = { npcRace = "Scourge" }, text = "The orcs look at us as if we might fall to pieces at any moment. They're not wrong, but it's rude to stare." },
@@ -487,7 +487,7 @@ P:Pool {
       { id = "w_humans", text = "They built the camps and called it mercy, and some of them would build them again tomorrow. The Warchief keeps his truce with the woman at Theramore, and I keep my axe sharp all the same." },
       { id = "w_humans_ud", when = { race = "Scourge" }, text = "You'd know them better than any orc, since you were one of them. Do the living still burn your kind on sight up north, or have they found something crueller?" },
     },
-    _none = { { id = "t_none", text = "I don't know that. Ask a shaman; they know things the rest of us don't." } },
+    _none = { { id = "t_none", text = "That's past my knowing. Ask a shaman; they know things the rest of us don't." } },
   },
 }
 
@@ -524,11 +524,11 @@ P:Pool {
     { id = "g_hu_kin", when = { ["not"] = { npcRace = { "Dwarf", "Gnome", "NightElf" } }, race = "Human" }, text = "One of our own, home from the road! It's good to hear a plain human voice after a morning of dwarves haggling and elves sighing at the canals." },
     { id = "g_nx_ne", when = { ["not"] = { npcRace = "NightElf" }, race = "NightElf" }, text = "One of the elves, all the way from your tree. The guards say to make you welcome, so welcome, and do try not to look at the canals like they've offended you." },
     { id = "g_xcathpupil", when = { origin = "gnome_cathedral_pupil" }, text = "Oh, you're the little gnome who came to the Cathedral with burned hands and stayed to study! The brothers say you once asked for the Light in diagram form, and I believe one of them is still trying to draw it." },
-    { id = "g_xdalstray", when = { origin = "human_dalaran_stray" }, text = "You're one of the young ones from Dalaran, aren't you, who came south after the city fell? I'll never understand why the Kirin Tor shut their gates on their own students, but Stormwind's glad of you." },
+    { id = "g_xdalstray", when = { origin = "human_dalaran_stray" }, text = "Weren't you one of the young ones who came south from Dalaran after the city fell? I'll never understand why the Kirin Tor shut their gates on their own students, but Stormwind's glad of you." },
     { id = "g_xnoble", when = { origin = "human_minor_noble" }, text = "You'll be from one of the old houses up by the Keep; you hold your chin the way they teach you to. Don't worry, I won't ask which, because half of them owe my uncle money." },
-    { id = "g_xmason", when = { origin = "human_stonemason_child" }, text = "You're a mason's child, aren't you? I'd know that scowl anywhere, because my father wore it the whole time they were rebuilding the walls and waiting on wages that never came." },
+    { id = "g_xmason", when = { origin = "human_stonemason_child" }, text = "A mason's child, unless I miss my guess. I'd know that scowl anywhere, because my father wore it the whole time they were rebuilding the walls and waiting on wages that never came." },
     { id = "g_xguard", when = { origin = "human_city_guard" }, text = "I know you! You walked the Trade District at night with a halberd and a lantern, not so long ago. It's been quieter since you left, or else the trouble's just got better at hiding." },
-    { id = "g_xquarter", when = { origin = "human_mage_quarter" }, text = "You're one of the apprentices from the Mage Quarter; I've seen you running after those old Dalaran masters with your arms full of books. Did they ever once say thank you?" },
+    { id = "g_xquarter", when = { origin = "human_mage_quarter" }, text = "Mage Quarter apprentice, aren't you? I've seen you running after those old Dalaran masters with your arms full of books. Did they ever once say thank you?" },
     { id = "g_again", when = { timesTalked = { min = 2 } }, text = "Back again? You'll have me thinking I'm good company, which my neighbors will tell you I'm not." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "You're out late. The lamplighters have been round already, so mind the dark corners along the water." },
     { id = "g_dawn", when = { timeOfDay = "dawn" }, text = "Up with the bakers, are you? The best bread in the city sells before the bells and is gone by the first service." },
@@ -642,7 +642,7 @@ P:Pool {
     { id = "l_hallows", when = { holiday = "hallowsend" }, text = "The children are carving faces into gourds for Hallow's End again. The Forsaken started this feast, people say, and I try not to think about it while I'm handing out sweets." },
     -- How others see the kaldorei (0.94.0).
     { id = "l_nx_elves", text = "The night elves sat in their forests for ten thousand years while we bled through two wars with the Horde. Now they've joined the Alliance, and the first thing they asked for was help in Ashenvale." },
-    { id = "l_nx_elves_ne", when = { race = "NightElf" }, text = "You're one of the tree-folk, aren't you? No offence meant, but your people look at our city like it's a wound on the ground, and it's hard to warm to that." },
+    { id = "l_nx_elves_ne", when = { race = "NightElf" }, text = "One of the tree-folk, eh? No offence meant, but your people look at our city like it's a wound on the ground, and it's hard to warm to that." },
     { id = "l_nx_moon", when = { race = "NightElf" }, text = "My priest says your moon goddess and our Light might be the same thing seen from two sides. My mother says that's heresy, and she's louder than he is." },
     { id = "l_nx_defend", text = "I hear people grumble about the night elves, but my brother served on the Auberdine run, and he says the Sentinels pulled his whole crew out of the surf one winter. I'll not hear them called cold in my shop." },
     -- Human patch: the city talks about its own, and about what the others say of it.
@@ -1031,11 +1031,11 @@ P:Pool {
   },
   greetings = {
     { id = "g_xfish", when = { origin = "troll_coast_fisher" }, text = "You smell of the sea, friend, and of the nets below Sen'jin, which is better than most smells on the Drag. Did you bring any of the catch up the road with you?" },
-    { id = "g_xhex", when = { origin = "troll_hex_breaker" }, text = "You're the Darkspear who goes down into the Cleft to learn the warlocks' craft. They say it's to fight Zalazane, the mad witch doctor who took the Echo Isles, and I'd like to believe it, so don't give me cause not to." },
+    { id = "g_xhex", when = { origin = "troll_hex_breaker" }, text = "I've heard of a Darkspear who goes down into the Cleft to learn the warlocks' craft, and I think I'm looking at you. They say it's to fight Zalazane, the mad witch doctor who took the Echo Isles, and I'd like to believe it, so don't give me cause not to." },
     { id = "g_xvmage", when = { origin = "troll_valley_of_spirits_mage" }, text = "Back from the Valley of Spirits, are you? I've walked past the trolls' fires often enough to know that smell of scorched cloth, so somebody's been practicing hard." },
     { id = "g_xtsham", when = { ["not"] = { npcRace = { "Troll", "Tauren", "Scourge", "Goblin" } }, origin = "troll_orgrimmar_shaman" }, text = "You're the troll who sits at the orc shamans' fires in the Valley of Wisdom. My grandmother didn't think a Darkspear could learn our way with the earth, and you're proving her wrong a little at a time." },
     { id = "g_xrevan", when = { origin = "troll_revantusk_envoy" }, text = "Revantusk, from the Hinterlands? You're a long way from your own coast, and the Darkspear in the Valley of Spirits will want to hear how your people fare against the Witherbark." },
-    { id = "g_xvstud", when = { origin = "orc_valley_of_spirits_student" }, text = "You're the orc who studies with the troll mages in the Valley of Spirits, aren't you? My cousin swears your eyes glowed once, but my cousin also swears he wrestled a kodo." },
+    { id = "g_xvstud", when = { origin = "orc_valley_of_spirits_student" }, text = "Don't you study with the troll mages in the Valley of Spirits? My cousin swears your eyes glowed once, but my cousin also swears he wrestled a kodo." },
     { id = "g_xdrag", when = { origin = "orc_drag_runner" }, text = "I know you from the Drag, running knives between the stalls when you were half this size. Keep your hands where I can see them, for old times' sake." },
     { id = "g_xdoom", when = { origin = "orc_doomhammer_veteran" }, text = "Throm-ka, old one. You fought under Doomhammer before most of us were born, then sat through the camps, and here you are with your axe again, so the city's better for it." },
     -- Opinion pass: answers to an opinion the player just gave (choices below); each clears its own flag.
@@ -1056,7 +1056,7 @@ P:Pool {
       text = "I hear you'd keep the peace with the humans. The Warchief would thank you for it, and half of Orgrimmar would call you soft behind your back." },
     { id = "g_day", text = "Lok'tar, friend. You walk in the Warchief's city, so walk it proudly." },
     { id = "g_xfrostwolf", when = { origin = "orc_frostwolf" }, text = "A Frostwolf! You came south from the Alterac snows when the Warchief called, didn't you? Your clan never drank the blood, and there isn't an orc in this city who forgets it." },
-    { id = "g_xshaman", when = { origin = "orc_thrall_shaman" }, text = "You're one of the young ones learning at the shamans' fires; I've seen you in the Valley of Wisdom with smoke in your eyes. The elements forgive slowly, so keep listening." },
+    { id = "g_xshaman", when = { origin = "orc_thrall_shaman" }, text = "Smoke in your eyes again; I've seen you learning at the shamans' fires in the Valley of Wisdom. The elements forgive slowly, so keep listening." },
     { id = "g_again", when = { ["not"] = { npcRace = { "Troll", "Tauren", "Scourge", "Goblin" } }, timesTalked = { min = 2 } }, text = "Ah, a friend! Sit, then, if you've a moment; the rock's warm, and an orc who has known the camps learns to savour a free afternoon." },
     { id = "g_hero", when = { townStanding = { town = "orgrimmar", min = 55 } }, text = "I know that face! Your deeds have been told in every tavern from the Drag to the gate, and I've heard most of them twice." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The fires are low, and the city sleeps with one eye open. What brings you through the valleys at this hour?" },
@@ -1170,7 +1170,7 @@ P:Pool {
     },
     burning_blade = { { id = "t_blade", text = "Fools who want the demons back, as if we didn't drink enough of that poison the first time. They hide in the canyons and under the city, and we hunt them wherever they hide." } },
     humans = { { id = "w_humans", text = "They penned us like cattle and called it mercy, and some of them would do it again tomorrow. The Warchief keeps his truce with the woman at Theramore, and I'll keep it too, but I'll never turn my back on one." } },
-    _none = { { id = "t_none", text = "I don't know it. Ask in the Valley of Wisdom; the shaman there know more than is good for anyone." } },
+    _none = { { id = "t_none", text = "Never heard of it. Ask in the Valley of Wisdom; the shaman there know more than is good for anyone." } },
   },
 }
 
@@ -1198,7 +1198,7 @@ P:Pool {
       text = "I hear you've spoken well of the High Chieftain. The bluffs remember a kind word, and so do I." },
     { id = "g_day", text = "Walk with the Earth Mother, friend. The wind is kind on the bluffs today." },
     { id = "g_xmagatha", when = { origin = "tauren_magatha_acolyte" }, text = "You studied under the Elder Crone once, I heard, and then one day you stopped climbing to her tent. People on the bluffs noticed both, so be careful which of them you talk about, and where." },
-    { id = "g_xregrow", when = { origin = "tauren_stonetalon_regrower" }, text = "You're the druid from Sun Rock who plants saplings in the Venture Company's stump fields, aren't you? The elders on the Elder Rise speak of you, and they don't speak of many." },
+    { id = "g_xregrow", when = { origin = "tauren_stonetalon_regrower" }, text = "Sun Rock's druid, the one who plants saplings in the Venture Company's stump fields? I thought so. The elders on the Elder Rise speak of you, and they don't speak of many." },
     { id = "g_xgrimtotem", when = { origin = "tauren_grimtotem_born" }, text = "You left the Grimtotem to walk with Cairne; the bluffs know it, friend. Some of your kin still pass through here with hard eyes, so you'll find more welcome in my company than in theirs." },
     { id = "g_xhamuul", when = { ["not"] = { npcRace = { "Orc", "Troll", "Scourge", "Goblin" } }, origin = "tauren_hamuul_pupil" }, text = "You are one of Hamuul's pupils from the Elder Rise. Our people waited a very long time for druids again, so every one of you is watched with hope, and you should walk gently under it." },
     { id = "g_xspirit", when = { origin = "tauren_spirit_rise" }, text = "You carried water for the seers on the Spirit Rise; I remember you on the steps with the incense. Now the elements speak to you, and still you walk as though you're bringing the water." },
@@ -1246,7 +1246,7 @@ P:Pool {
     -- Druid patch: what people make of druids and shapeshifters.
     { id = "l_dr_hamuul", text = "Hamuul Runetotem went north to the night elves and came home a druid, the first our people had seen in longer than anyone could say. Now the young ones on the Elder Rise turn into bears at sunrise, and the elders pretend not to smile." },
     { id = "l_dr_stag", text = "My granddaughter learned the stag's shape this spring, and she runs to the Red Rocks and back before breakfast. I tell her the plains will still be there tomorrow, and she tells me she wants to see them today." },
-    { id = "l_dr_moonglade", text = "Some of the elders worry that our druids pray to the night elves' moon now instead of the Earth Mother. Hamuul says the moon is only Mu'sha by another name, and I think that settled it for most of us." },
+    { id = "l_dr_moonglade", text = "There are elders who worry that our druids pray to the night elves' moon now instead of the Earth Mother. Hamuul says the moon is only Mu'sha by another name, and I think that settled it for most of us." },
     -- Mage patch: what people make of mages and the arcane.
     { id = "l_mg_rise", text = "Ursyn Ghull teaches the arcane on Spirit Rise, and the elders allow it because the Horde has asked them to. The Earth Mother gives freely to those who ask, and I have never understood why anyone would rather take." },
     { id = "l_mg_wind", text = "The winds go strange around the mages on the Rise, like a herd that smells a storm coming. My grandfather says the arcane is a fire with no wood beneath it, and that such a fire must be fed with something." },
@@ -1254,7 +1254,7 @@ P:Pool {
     { id = "l_cairne", text = "High Chieftain Cairne brought the tribes together and led us to these bluffs. Before him, we wandered the plains with the centaur at our backs, and now we have a home." },
     { id = "l_lifts", text = "The lifts are the only way up, and the only way down that doesn't end at the bottom in pieces. My father built the counterweights, so trust them." },
     { id = "l_venture", text = "The goblins of the Venture Company cut our trees and drill our earth, and they call it business. We call it something else, and Cairne has sent braves to tell them so." },
-    { id = "l_grimtotem", when = { subzone = "Elder Rise" }, text = "Some of the Grimtotem keep their tents on the Elder Rise. They're polite enough to Cairne's face, but they've never liked the orcs, and they don't hide it well." },
+    { id = "l_grimtotem", when = { subzone = "Elder Rise" }, text = "The Grimtotem keep a few tents on the Elder Rise. They're polite enough to Cairne's face, but they've never liked the orcs, and they don't hide it well." },
     { id = "l_hunter", when = { subzone = "Hunter Rise" }, text = "On the Hunter Rise they teach the young to track and to wait, and the waiting is harder. I never had the patience myself; I weave baskets instead." },
     { id = "l_nx_elves", text = "The night elf druids taught Hamuul Runetotem, and we are grateful for it. Still, some of them speak to us as if the Earth Mother had not spoken to the tauren long before they came down from their trees." },
     { id = "l_nx_sentinels", text = "My cousin walks the roads in Ashenvale with the Horde's caravans. The Sentinels shoot at any tauren there now, because of the company we keep, and that grieves me more than it angers me." },
@@ -1330,11 +1330,11 @@ P:Pool {
     { id = "g_o_lady", once = true, priority = 40, when = { gossip = { topic = "sylvanas", stance = { "respect", "loyal", "trust" } } },
       text = "Someone said you spoke well of the Dark Lady. Good; she has enough enemies among the living without her guests adding to them." },
     { id = "g_day", text = "Another visitor. Do try not to stare; we were all something else once." },
-    { id = "g_xsquire", when = { origin = "forsaken_unsworn_squire" }, text = "You're the squire who swears a knight's oath every morning and smokes a little afterwards. The Trade Quarter thinks you're mad, though a few of the old Lordaeron faithful quietly hope the Light keeps answering you." },
-    { id = "g_xshadow", when = { origin = "forsaken_shadow_acolyte" }, text = "You're one of the shadow's acolytes from the War Quarter. I hear you lot praying in the dark sometimes, and I can never tell whether anything is answering." },
+    { id = "g_xsquire", when = { origin = "forsaken_unsworn_squire" }, text = "Ah, the squire who swears a knight's oath every morning and smokes a little afterwards. The Trade Quarter thinks you're mad, though a few of the old Lordaeron faithful quietly hope the Light keeps answering you." },
+    { id = "g_xshadow", when = { origin = "forsaken_shadow_acolyte" }, text = "The War Quarter's shadow acolytes keep odd hours, and you're one of them. I hear you lot praying in the dark sometimes, and I can never tell whether anything is answering." },
     { id = "g_xcutpurse", when = { origin = "forsaken_capital_cutpurse" }, text = "I know that walk. You worked the market under the palace once, same as half the Rogues' Quarter, and I'll thank you to keep your hands where I can see them." },
     { id = "g_xsoldier", when = { origin = "forsaken_lordaeron_soldier" }, text = "You wore Terenas's colors once; I can see it in how you stand by a door, as if you're still holding it. Plenty of us down here did the same, and we've stopped asking what it was for." },
-    { id = "g_xdalaran", when = { origin = "forsaken_dalaran_apprentice" }, text = "You're one of the Dalaran ones; the Magic Quarter's full of you, and you all look up at the ceiling as if you expect it to be violet. It isn't, I'm afraid, though the green has its charms." },
+    { id = "g_xdalaran", when = { origin = "forsaken_dalaran_apprentice" }, text = "Another of the Dalaran ones; the Magic Quarter's full of you, and you all look up at the ceiling as if you expect it to be violet. It isn't, I'm afraid, though the green has its charms." },
     { id = "g_again", when = { timesTalked = { min = 2 } }, text = "You've come back to talk to me. I had forgotten what that feels like, and I'm not sure I like remembering." },
     { id = "g_hero", when = { townStanding = { town = "undercity", min = 55 } }, text = "Ah, the one the Deathguard keep mentioning. You've been useful to the Dark Lady, and in this city that's the warmest welcome there is." },
     { id = "g_apoth", when = { subzone = "The Apothecarium" }, text = "Breathe through your mouth in the Apothecarium, if you still breathe. The smell is the least dangerous thing in here." },
@@ -1399,7 +1399,7 @@ P:Pool {
     { id = "l_nx_elves", text = "The night elves mourn their lost immortality as if it were a dead child. I'd trade them my eternity for their mortality, and I'd throw in the rot for free." },
     { id = "l_nx_lordaeron", text = "Where were the kaldorei while Lordaeron burned? In their forests, keeping their balance, and they'll keep it right up until it's their turn." },
     -- How others see humans (Human patch).
-    { id = "l_hu_baker", text = "I was a baker in Brill when I was alive, and I'd have spat on anything that looked like me now. The living haven't changed, you understand; I'm only on the other side of the bonfire." },
+    { id = "l_hu_baker", text = "When I was alive I baked in Brill, and I'd have spat on anything that looked like me now. The living haven't changed, you understand; I'm only on the other side of the bonfire." },
     { id = "l_hu_brother", text = "My brother lives in Southshore, still breathing and still praying. I went to his door once, and he called for the guard before I'd finished saying his name." },
     { id = "l_hu_stormwind", text = "Stormwind took in Lordaeron's refugees, and it will tell you so at length. It didn't send an army north when Arthas came home, mind, and it hasn't sent one since." },
   },
@@ -1446,7 +1446,7 @@ P:Pool {
     },
     scarlet_crusade = { { id = "t_scarlet", text = "Living zealots in red, who once prayed with us at the same altars. Now they hunt us through Tirisfal with torches, and they sing while they do it." } },
     humans = { { id = "w_humans", text = "I was one for thirty years, and I miss the bread more than the people. The living look at us and see their own graves walking about, and they can't forgive us for it, so they burn us instead." } },
-    _none = { { id = "t_none", text = "I don't know, and I find that I don't care. Ask an Apothecary; they care about everything, unhealthily." } },
+    _none = { { id = "t_none", text = "No idea, and I find that I don't care. Ask an Apothecary; they care about everything, unhealthily." } },
   },
 }
 
@@ -1456,10 +1456,10 @@ P:Pool {
 P:Pool {
   id = "citizen_goldshire", role = "citizen", community = "goldshire",
   greetings = {
-    { id = "g_dd_hogger", tags = { "news" }, when = { killed = { name = "Hogger" } }, text = "You're the one who brought down Hogger! The whole Lion's Pride drank to it, and Marshal Dughan's men haven't stopped telling the story, though Hogger gets taller every time they do." },
+    { id = "g_dd_hogger", tags = { "news" }, when = { killed = { name = "Hogger" } }, text = "Hogger's dead, and it was you who did it! The whole Lion's Pride drank to it, and Marshal Dughan's men haven't stopped telling the story, though Hogger gets taller every time they do." },
     { id = "g_day", text = "Afternoon! If you're looking for a bed, the Lion's Pride is the yellow one with the noise coming out of it." },
     { id = "g_xbeater", when = { origin = "human_elwynn_beater" }, text = "You used to beat the brush for the lords' hunts out past the Stonefield farm, didn't you? I've not forgotten the autumn the finest boar in Elwynn went missing, and neither has the gamekeeper, so keep your hood up." },
-    { id = "g_xwestfall", when = { origin = "human_westfall_farmhand" }, text = "You're one of the Westfall families who came east, aren't you? There's a fair few of you round the Lion's Pride now, and every one of you says the same about the Defias, so I'll spare you saying it again." },
+    { id = "g_xwestfall", when = { origin = "human_westfall_farmhand" }, text = "Westfall folk, by the look of you, come east like so many others. There's a fair few of you round the Lion's Pride now, and every one of you says the same about the Defias, so I'll spare you saying it again." },
     { id = "g_xeastvale", when = { origin = "human_eastvale_woodsman" }, text = "You're from the logging camp out east, by the pine sap on your boots. If you're going home, tell the woodsmen at Eastvale the wolves have been bold this way too." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "You're out late. Folk round here lock their doors after dark now, which my father would never have believed." },
     { id = "g_away", when = { away = { min = 7, max = 44 } }, text = "Where've you been off to for {away}? The Lion's Pride hasn't changed, though there are more kobolds in the Fargodeep than ever." },
@@ -1641,7 +1641,7 @@ P:Pool {
 P:Pool {
   id = "citizen_darkshire", role = "citizen", community = "darkshire",
   greetings = {
-    { id = "g_dd_stitches", tags = { "news" }, when = { killed = { name = "Stitches" } }, text = "You're the one who put down Stitches on the road, aren't you? We barred the doors when that thing came lurching toward town, and I prayed I'd never hear it moaning again. Thank you." },
+    { id = "g_dd_stitches", tags = { "news" }, when = { killed = { name = "Stitches" } }, text = "Was it you who put down Stitches on the road? We barred the doors when that thing came lurching toward town, and I prayed I'd never hear it moaning again. Thank you." },
     { id = "g_day", text = "A living face! Come into the lamplight where I can see you properly, and forgive me for asking." },
     { id = "g_xgravedigger", when = { origin = "human_raven_hill_gravedigger" }, text = "You dug the graves out at Raven Hill, didn't you? Folk here still say you talked to the dead while you worked, and I'd thank you not to stand so close to my door." },
     { id = "g_xnightwatch", when = { origin = "human_darkshire_watch" }, text = "You stood the wall with the Night Watch, didn't you, before the Cathedral took you? My brother still talks about the night you held the gate with a torch in one hand and a hammer in the other." },
@@ -1699,7 +1699,7 @@ P:Pool {
     },
     worgen = { { id = "t_worgen", text = "Big as a bear and clever as a man, and they hunt in the trees after dark. Don't chase the howling, whatever you do, because that's what it wants." } },
     night_watch = { { id = "t_watch", text = "They're all volunteers, farmers and smiths standing between this town and the dark. If you've a spare hour, they'd take your help before they'd take your sympathy." } },
-    _none = { { id = "t_none", text = "I don't know about that. Ask the Watch; they hear more at night than I'd care to." } },
+    _none = { { id = "t_none", text = "Can't help you there. Ask the Watch; they hear more at night than I'd care to." } },
   },
 }
 
@@ -1830,7 +1830,7 @@ P:Pool {
   greetings = {
     { id = "g_dd_syndicate", when = { killed = { name = "Syndicate", min = 30 } }, text = "Somebody's been cutting down Syndicate thugs in the hills, and the Magistrate's men say it's you. They were Alterac's noble houses once, and they've not been worth the name since." },
     { id = "g_day", text = "Welcome to Southshore, friend. It's a quiet town, or it would be, if not for the neighbors." },
-    { id = "g_xstormpike", when = { origin = "dwarf_stormpike" }, text = "You're one of Vanndar's dwarves, aren't you? The Stormpike wagons come through here on the way north, and I'll say this for them: they always pay their bills." },
+    { id = "g_xstormpike", when = { origin = "dwarf_stormpike" }, text = "Stormpike colours, if I'm not mistaken. The Stormpike wagons come through here on the way north, and I'll say this for them: they always pay their bills." },
     { id = "g_xsyndicate", when = { origin = "human_syndicate_runner" }, text = "I know your face from the Alterac road, carrying letters for men nobody in Southshore will name aloud. Whatever you've become since, I'd keep clear of the foothills, because the Syndicate has a long memory." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Late to be wandering. Folk here keep their shutters closed at night, on account of what lives up the road in Tarren Mill." },
     { id = "g_away", when = { away = { min = 7, max = 44 } }, text = "Not much changes in Southshore in {away}, except the arguments with Tarren Mill." },
@@ -2094,7 +2094,7 @@ P:Pool {
 P:Pool {
   id = "citizen_astranaar", role = "citizen", community = "astranaar",
   greetings = {
-    { id = "g_xsatyr", when = { origin = "nightelf_satyr_hunter" }, text = "You are the one who hunts the satyrs up in Felwood, they tell me. The ones on our shore laugh the same way in the dark, so I would be glad to know how you learned to stand it." },
+    { id = "g_xsatyr", when = { origin = "nightelf_satyr_hunter" }, text = "They tell me you hunt the satyrs up in Felwood. The ones on our shore laugh the same way in the dark, so I would be glad to know how you learned to stand it." },
     { id = "g_xwell", when = { origin = "nightelf_astranaar_moonwell" }, text = "You kept the moonwells round the island, didn't you? My sister was carried to your well after the Warsong took her arm, and she still speaks of your gentle hands." },
     { id = "g_day", text = "Ishnu-alah, traveler, and welcome to Astranaar. We are an island in the lake and an island in the war, and Elune has kept us above the water in both." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Stay on the island tonight. The satyrs walk the shore after dark, and they laugh while they hunt." },
@@ -2208,7 +2208,7 @@ P:Pool {
       { id = "t_kn_cold", when = { disposition = { max = 34 } }, text = "I will tell you, though a stranger hears only the short version from me." },
     },
     furbolgs = { { id = "t_furbolgs", text = "They were wise and gentle, and they shared our forest gladly. Now they don't recognize anyone, even the druids who taught them." } },
-    _none = { { id = "t_none", text = "I don't know. Perhaps the druids at the Enclave in Darnassus could tell you." } },
+    _none = { { id = "t_none", text = "That is beyond me. Perhaps the druids at the Enclave in Darnassus could tell you." } },
   },
 }
 
@@ -2256,7 +2256,7 @@ P:Pool {
     { id = "l_nx_elves_ne", when = { race = "NightElf" }, text = "Your Sentinels fought beside us at Hyjal, the old soldiers say. I'd like to think the Lady's peace with the orcs could hold for your forests too, if your people would give it half a chance." },
     -- Human patch: home talk.
     { id = "l_hu_andorhal", text = "My mother still sets a place at supper for my father, who stayed behind to hold the gate at Andorhal. It's been years now, and none of us has the heart to tell her to stop." },
-    { id = "l_hu_kin", when = { race = "Human" }, text = "You're one of ours, and that's worth something this far from home. The orcs at the gate are polite, the elves are cold and the dwarves are drunk, but at least a human knows what a proper loaf looks like." },
+    { id = "l_hu_kin", when = { race = "Human" }, text = "A human face, and that's worth something this far from home. The orcs at the gate are polite, the elves are cold and the dwarves are drunk, but at least a human knows what a proper loaf looks like." },
   },
   topics = {
     mages = { { id = "w_mages", text = "In Theramore the magi are our neighbours, and Lady Jaina herself is the greatest of them. They're odd company at times and the tower hums all night, but they held at Hyjal when it mattered, and I'll hear nothing against them." } },
@@ -2270,7 +2270,7 @@ P:Pool {
       { id = "t_kn1", text = "Every ship brings news from Stormwind or Menethil, and the marsh brings the rest. Here's what I've heard." },
       { id = "t_kn_warm", when = { disposition = { min = 65 } }, text = "You've been a friend to Theramore, so I'll tell you everything." },
     },
-    _none = { { id = "t_none", text = "I don't know about that. Ask in the citadel; the Lady's people know everything." } },
+    _none = { { id = "t_none", text = "Not my business, that. Ask in the citadel; the Lady's people know everything." } },
   },
 }
 
@@ -2329,7 +2329,7 @@ P:Pool {
 P:Pool {
   id = "citizen_feathermoon", role = "citizen", community = "feathermoon",
   greetings = {
-    { id = "g_xtrack", when = { origin = "nightelf_feralas_tracker" }, text = "You are the tracker who brought in all those hippogryph sightings from the Twin Colossals, aren't you? The Sentinels still argue over whether you invented half of them, so come and settle it." },
+    { id = "g_xtrack", when = { origin = "nightelf_feralas_tracker" }, text = "The tracker with all those hippogryph sightings from the Twin Colossals, if I am not mistaken. The Sentinels still argue over whether you invented half of them, so come and settle it." },
     { id = "g_xfmoon", when = { origin = "nightelf_feathermoon_raised" }, text = "You grew up on this isle, didn't you? I remember a child who ran down to the pier every time a boat came in from Auberdine, and I see you still look to the sea before you look at anyone." },
     { id = "g_day", text = "Ishnu-alah, and welcome to Feathermoon. You came by boat, I hope, for the swimming is not something I would recommend, even to one with centuries to spare." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The stars are bright over the sea tonight. The Sentinels call it a good omen, though they say that about most clear nights." },
@@ -2429,7 +2429,7 @@ P:Pool {
       { id = "t_kn_cold", when = { disposition = { max = 34 } }, text = "Since Stromgarde fell, I don't hand out more than I must to people I don't know; here's that much." },
     },
     syndicate = { { id = "t_syndicate", text = "Alterac's old nobility, gone to banditry once their kingdom fell. They hide in the hills and the ruins, and they kill for coin or for spite, whichever's closer." } },
-    _none = { { id = "t_none", text = "I don't know that one. The Captain keeps track of what's happening in the highlands; ask her." } },
+    _none = { { id = "t_none", text = "Haven't heard. The Captain keeps track of what's happening in the highlands; ask her." } },
   },
 }
 
@@ -2535,7 +2535,7 @@ P:Pool {
       { id = "t_kn_warm", when = { disposition = { min = 65 } }, text = "You've fought beside us, so I'll tell you everything, even the parts that keep me awake at night." },
     },
     plague_cauldrons = { { id = "t_cauldrons", text = "Great iron pots bubbling with plague, set up all over the countryside like a farmer sets out scarecrows. The Argent Dawn wants them all smashed and the plague poured out where it can't spread." } },
-    _none = { { id = "t_none", text = "I don't know. Ask the commander, or one of the Argent Dawn's people; they'll have heard." } },
+    _none = { { id = "t_none", text = "Not a word's reached me. Ask the commander, or one of the Argent Dawn's people; they'll have heard." } },
   },
 }
 
@@ -2585,7 +2585,7 @@ P:Pool {
       { id = "t_kn_cold", when = { disposition = { max = 34 } }, text = "Ask quickly, if you must; the archers on the Spire don't wait for anyone to finish a sentence." },
     },
     windsor = { { id = "t_windsor", text = "A brave man who went into the mountain to learn what the Dark Irons were planning. He didn't come back, and the soldiers here still raise a cup to him every night." } },
-    _none = { { id = "t_none", text = "I don't know. Marshal Maxwell knows the Steppes better than any of us, so ask him." } },
+    _none = { { id = "t_none", text = "Couldn't tell you. Marshal Maxwell knows the Steppes better than any of us, so ask him." } },
   },
 }
 
@@ -2825,7 +2825,7 @@ P:Pool {
       { id = "t_kn_warm", when = { disposition = { min = 65 } }, text = "You've fought beside the Dawn, so I'll hold nothing back from you." },
     },
     argent_dawn = { { id = "t_dawn", text = "We stand against the Scourge wherever it walks, and we don't care about Alliance or Horde. If you'll fight the dead, you're one of us." } },
-    _none = { { id = "t_none", text = "I don't know. Ask inside the chapel; the commanders hear more than I do." } },
+    _none = { { id = "t_none", text = "Above my rank, that. Ask inside the chapel; the commanders hear more than I do." } },
   },
 }
 
@@ -2927,7 +2927,7 @@ P:Pool {
 P:Pool {
   id = "citizen_nighthaven", role = "citizen", community = "nighthaven",
   greetings = {
-    { id = "g_xcircle", when = { origin = "skyborne_circle_student" }, text = "You are the Skyborne who studied with the Circle, aren't you? The druids still speak of the student who listened for the wind and the stone through every prayer to Elune, and was too polite to say so." },
+    { id = "g_xcircle", when = { origin = "skyborne_circle_student" }, text = "Did you not study with the Circle once? The druids still speak of the student who listened for the wind and the stone through every prayer to Elune, and was too polite to say so." },
     { id = "g_xgrove", when = { origin = "nightelf_moonglade_keeper" }, text = "You tended the paths here under the Keeper; I remember you raking the moss off the bridge stones every spring. Has the Circle sent you back from Felwood, or have you only come home to rest?" },
     { id = "g_day", text = "Welcome to Nighthaven. Weapons stay sheathed and voices stay soft here, for the Circle keeps the peace in the glade." },
     { id = "g_night", when = { timeOfDay = { "dusk", "night" } }, text = "The moon is on the lake tonight. Walk softly, please; the village sleeps lightly, and the druids sleep more lightly still." },
@@ -2985,7 +2985,7 @@ P:Pool {
       { id = "t_kn_warm", when = { disposition = { min = 65 } }, text = "You've kept the peace of the glade, so I'll tell you everything." },
     },
     cenarion_circle = { { id = "t_circle", text = "Druids of every people, sworn to keep the balance of the wild. They gather here in the glade, and they don't care about Alliance or Horde one bit." } },
-    _none = { { id = "t_none", text = "I don't know. Ask the druids; they know the land better than any of us." } },
+    _none = { { id = "t_none", text = "The wind hasn't said. Ask the druids; they know the land better than any of us." } },
   },
 }
 
@@ -3056,7 +3056,7 @@ P:Pool {
   id = "citizen_razor_hill", role = "citizen", community = "razor_hill",
   greetings = {
     { id = "g_dd_blade", when = { killed = { name = "Burning Blade", min = 20 } }, text = "The grunts say you've been killing Burning Blade cultists in the Skull Rock caves. Gar'Thok would never say thank you, so I'll say it for him, and I'll mean it." },
-    { id = "g_xtrack", when = { origin = "orc_durotar_tracker" }, text = "You're the tracker who brings in hides from the scrub, aren't you? The tanner talks about you as if you were the only one in Durotar who knows how to skin a scorpid properly." },
+    { id = "g_xtrack", when = { origin = "orc_durotar_tracker" }, text = "I know you: you bring in hides from the scrub. The tanner talks about you as if you were the only one in Durotar who knows how to skin a scorpid properly." },
     { id = "g_day", text = "Throm-ka. You'll be heading for the capital, or away from it; everyone in Razor Hill is doing one or the other." },
     { id = "g_xgrunt", when = { origin = "orc_razor_hill_grunt" }, text = "Gar'Thok put you on the coast watch, didn't he? I remember you coming back up from the beach the week the Kul Tiran boats landed, and you didn't look young after that." },
     { id = "g_xcamp", when = { origin = "orc_camp_born" }, text = "You came out of the camps and up through the Valley of Trials, same as half this town. Every orc who walks free here was behind a fence once, or their parents were, so you're among your own." },
@@ -3112,7 +3112,7 @@ P:Pool {
     { id = "l_quilboar", text = "The quilboar come out of the west to raid the farms and steal the pigs, which feels personal, if you think about it." },
     -- How others see humans (Human patch).
     { id = "l_hu_amani", text = "The Darkspear say the humans' ancestors fought beside the high elves against the Amani, and they've been killing trolls ever since. The Darkspear aren't Amani, but a human with a sword never stops to ask which tribe you are." },
-    { id = "l_hu_pits", text = "Some of the older grunts here were made to fight in pits for human coin before the camps fell. They never speak of humans at all, and that tells you more than shouting would." },
+    { id = "l_hu_pits", text = "More than one of the older grunts here was made to fight in pits for human coin before the camps fell. They never speak of humans at all, and that tells you more than shouting would." },
   },
   topics = {
     thrall = { { id = "w_thrall", text = "The Warchief named this land Durotar after his father, and he built his city just north of here. Razor Hill was the first place we settled, and the Warchief remembers it." } },
@@ -3187,7 +3187,7 @@ P:Pool {
       { id = "t_kn_cold", when = { disposition = { max = 34 } }, text = "I'll tell you the common talk, and then you can leave me to my brooding." },
     },
     scarlet_crusade = { { id = "t_scarlet", text = "Zealots in red who think the Light wants them to burn us. Some of them were my neighbors, and they'd burn me twice over now, once for each life." } },
-    _none = { { id = "t_none", text = "I don't know. Ask at the tavern, where someone always has nothing but time, and the dead have more of it than most." } },
+    _none = { { id = "t_none", text = "Haven't a clue. Ask at the tavern, where someone always has nothing but time, and the dead have more of it than most." } },
   },
 }
 
@@ -3243,7 +3243,7 @@ P:Pool {
       { id = "t_kn_cold", when = { disposition = { max = 34 } }, text = "I'll share what the whole Mill knows, nothing more, until the Deathstalkers tell me you can be trusted." },
     },
     syndicate = { { id = "t_syndicate", text = "Thieves and cutthroats led by the old lords of Alterac, who want their kingdom back. They'll take it a coin at a time, and a throat at a time, if they must." } },
-    _none = { { id = "t_none", text = "I don't know. The Deathstalkers might, if you can find one who'll admit to being there." } },
+    _none = { { id = "t_none", text = "Who can say? The Deathstalkers might, if you can find one who'll admit to being there." } },
   },
 }
 
@@ -3306,7 +3306,7 @@ P:Pool {
       { id = "t_kn_warm", when = { disposition = { min = 65 } }, text = "You've walked these plains as a friend, so I'll tell you everything I know." },
     },
     venture_company = { { id = "t_venture", text = "Goblins with saws and drills, cutting down our trees and fouling our water for money. They call it business, and we call it something less polite." } },
-    _none = { { id = "t_none", text = "I don't know that. The elders might; they've had longer to listen than I have." } },
+    _none = { { id = "t_none", text = "That I can't say. The elders might; they've had longer to listen than I have." } },
   },
 }
 
@@ -3407,7 +3407,7 @@ P:Pool {
     centaur = { { id = "w_centaur", text = "The Kolkar raid the west and the Galak the south, and Camp Taurajo sits right between them. It's a hard place to keep a camp, but we keep it." } },
     knows = {
       { id = "t_kn1", text = "News comes to the camp from the south and the east, usually with somebody bleeding. Here's what I've heard." },
-      { id = "t_kn_cold", when = { disposition = { max = 34 } }, text = "You are a stranger to this camp, so I will give you only what every hunter here already knows." },
+      { id = "t_kn_cold", when = { disposition = { max = 34 } }, text = "Strangers to this camp get only what every hunter here already knows." },
     },
     _none = { { id = "t_none", text = "I do not know. Ask the camp's leader; he has walked the southern Barrens longer than anyone, and the land has told him much." } },
   },
@@ -3456,7 +3456,7 @@ P:Pool {
       { id = "t_kn1", text = "News reaches Stonard slowly through the mud, but it does reach us. Here's what I've heard." },
       { id = "t_kn_cold", when = { disposition = { max = 34 } }, text = "I'll tell you the common talk, and then you can find your own way through the swamp." },
     },
-    _none = { { id = "t_none", text = "I don't know. Try the big hall; the officers keep the maps, such as they are." } },
+    _none = { { id = "t_none", text = "Search me. Try the big hall; the officers keep the maps, such as they are." } },
   },
 }
 
@@ -3508,7 +3508,7 @@ P:Pool {
       { id = "t_kn_cold", when = { disposition = { max = 34 } }, text = "Dust in my throat and work on my hands, so you get the short version, stranger." },
     },
     uldaman = { { id = "t_uldaman", text = "A great vault in the cliffs, built by somebody long before the dwarves. The dwarves want what's inside, and the troggs that live there want the dwarves." } },
-    _none = { { id = "t_none", text = "I don't know. Ask up the tower; the officers know more than a water-carrier." } },
+    _none = { { id = "t_none", text = "Not my place to know. Ask up the tower; the officers know more than a water-carrier." } },
   },
 }
 
@@ -3566,7 +3566,7 @@ P:Pool {
       { id = "t_kn_cold", when = { disposition = { max = 34 } }, text = "Grunts who talk too freely end up with an elf's arrow in them, so I'll keep my answers small." },
     },
     warsong = { { id = "t_warsong", text = "Hellscream's old clan, cutting the forest for the Horde. The elves hate us for every stump, and they've made us pay for most of them." } },
-    _none = { { id = "t_none", text = "I don't know. Try the commander's tent; they get the reports." } },
+    _none = { { id = "t_none", text = "Your guess beats mine. Try the commander's tent; they get the reports." } },
   },
 }
 
@@ -3619,7 +3619,7 @@ P:Pool {
       { id = "t_kn1", text = "Every scout in Silverpine reports to the Sepulcher, and the dead have long ears. Here's what I've heard." },
       { id = "t_kn_cold", when = { disposition = { max = 34 } }, text = "The dead are patient, but I'm not in the mood to be, so here's only what's common in the graveyard." },
     },
-    _none = { { id = "t_none", text = "I don't know. The High Executor reads every report; ask him." } },
+    _none = { { id = "t_none", text = "Above my head, that. The High Executor reads every report; ask him." } },
   },
 }
 
@@ -3668,7 +3668,7 @@ P:Pool {
       { id = "t_kn1", text = "News comes in with every zeppelin and every scout back from the jungle. Here's what I've heard." },
       { id = "t_kn_cold", when = { disposition = { max = 34 } }, text = "Zeppelin's due any minute and those crates won't load themselves, so here's the quick of it." },
     },
-    _none = { { id = "t_none", text = "I don't know. Ask the camp's commander; he's bled in this jungle longer than any of us." } },
+    _none = { { id = "t_none", text = "Nobody's told me. Ask the camp's commander; he's bled in this jungle longer than any of us." } },
   },
 }
 
@@ -3763,7 +3763,7 @@ P:Pool {
       { id = "t_kn1", text = "News comes to Hammerfall from all across the highlands. Here's what I've heard." },
       { id = "t_kn_cold", when = { disposition = { max = 34 } }, text = "These walls taught my father not to trust strangers, and he taught me, so you'll get the plain talk only." },
     },
-    _none = { { id = "t_none", text = "I don't know. Ask the one who leads here; he hears everything, and he forgets nothing the humans ever did to us." } },
+    _none = { { id = "t_none", text = "That's not for me to say. Ask the one who leads here; he hears everything, and he forgets nothing the humans ever did to us." } },
   },
 }
 
@@ -3813,7 +3813,7 @@ P:Pool {
       { id = "t_kn_cold", when = { disposition = { max = 34 } }, text = "The marsh makes everyone suspicious, and you're no exception, so I'll keep it to what the whole village says." },
     },
     black_dragonflight = { { id = "t_dragons", text = "Black dragons, in the southern marsh. They're big and clever, and they're plotting something, because black dragons always are." } },
-    _none = { { id = "t_none", text = "I don't know. The chieftain knows the marsh better than I do." } },
+    _none = { { id = "t_none", text = "Beats me. The chieftain knows the marsh better than I do." } },
   },
 }
 
@@ -3865,6 +3865,6 @@ P:Pool {
       { id = "t_kn_cold", when = { disposition = { max = 34 } }, text = "Felwood makes a body wary of anything that walks in from the trees, so I'll tell you only the safe parts." },
     },
     furbolgs = { { id = "t_furbolgs", text = "The Deadwood tribes have gone mad from the poison, every one. The Timbermaw to the north are still sane, and they hate what's happened to their cousins." } },
-    _none = { { id = "t_none", text = "I don't know. Ask the one who sends people into the trees; he'll know." } },
+    _none = { { id = "t_none", text = "No notion. Ask the one who sends people into the trees; he'll know." } },
   },
 }

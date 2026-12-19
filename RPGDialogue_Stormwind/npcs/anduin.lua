@@ -17,7 +17,7 @@ P:NPC {
     { id = "hum_g1", when = { race = "Human" }, priority = 5,
       text = "Oh, you're from Stormwind! Lord Bolvar says I should know my subjects, so I'm trying to learn everyone's face, but there are rather a lot of you." },
     { id = "g_op_bolvar", when = { gossip = { topic = "bolvar", stance = "trusted" } }, text = "Somebody told me you said you'd follow Bolvar anywhere. So would I, only he never lets me go anywhere at all." },
-    { id = "g_op_orcs", when = { opinion = { topic = "orcs", stance = "wary" } }, text = "You're the one who said to judge every orc by what he does! I said it at council, and one of the dukes dropped his spoon." },
+    { id = "g_op_orcs", when = { opinion = { topic = "orcs", stance = "wary" } }, text = "You said to judge every orc by what he does! I said it at council, and one of the dukes dropped his spoon." },
     { id = "g_formal", text = "Welcome to Stormwind Keep! Um, I mean, be welcome; I think that's how you're supposed to say it." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! I mean, the crown recognizes you, and it's very glad you're here." },
   },
@@ -126,7 +126,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Yes, please, only a small one, so the guards don't come running! Bolvar says magic is like a sword, because it's only as good as the person holding it, and I've decided that's true of kings as well." } },
       choices = {
         { text = "Power is only good when it serves others, Your Majesty.", next = "BACK", reply = "That's just what Bolvar says! He'll be pleased someone agrees with him, because I usually argue with him for fun.", fx = { align = { light = 1 } } },
-        { text = "Power is its own reward, Your Majesty, so use it freely.", next = "BACK", reply = "I'm not sure that's right, because then what's it for? Bolvar says power used for nothing but itself is how the old warlocks started.", fx = { align = { light = -1 } } },
+        { text = "Power is its own reward, Your Majesty, so use it freely.", next = "BACK", reply = "That doesn't sound right to me, because then what's it for? Bolvar says power used for nothing but itself is how the old warlocks started.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -389,7 +389,7 @@ P:NPC {
     prestor_proper = {
       lines = {
         { id = "pp_default", text = "Lady Prestor is a valued advisor to the crown, and the crown is very grateful for her counsel. That's what I'm meant to say, and I'm saying it." },
-        { id = "pp_default2", text = "I'm not supposed to talk about my advisors with people. Bolvar says it's the first rule of being king, and I've already broken lots of the others today." },
+        { id = "pp_default2", text = "Talking about my advisors isn't allowed, not with anyone. Bolvar says it's the first rule of being king, and I've already broken lots of the others today." },
       },
       choices = {
         { text = "As you say, Your Majesty.", next = "BACK" },
@@ -496,7 +496,7 @@ P:NPC {
       },
       fail = {
         { id = "f1", text = "That wasn't very kind, and I don't think it was meant to be. My father would have known what to say back, but I'm only going to ask you not to do it again." },
-        { id = "f2", text = "I'm the king, even if the crown slips down over my ears, and you shouldn't talk to me like that in my own hall. Bolvar's looking at you now, and I'd stop if I were you." },
+        { id = "f2", text = "The crown may slip down over my ears, but it's still mine, and you shouldn't talk to me like that in my own hall. Bolvar's looking at you now, and I'd stop if I were you." },
       },
     },
     intimidate = {
@@ -511,7 +511,7 @@ P:NPC {
     },
   },
   blurts = {
-    { id = "bl1", text = "I'm not supposed to know, but Lord Lescovar meets a man in a black cloak in the Keep's garden after dark. I saw them from my window." },
+    { id = "bl1", text = "Nobody's meant to know, but Lord Lescovar meets a man in a black cloak in the Keep's garden after dark. I saw them from my window." },
     { id = "bl2", text = "Bolvar still sends ships out to look for my father, even though the council says it costs too much. He thinks I don't know, so please don't tell him." },
     { id = "bl3", text = "I don't like the way Lady Prestor watches Bolvar when he isn't looking at her. I've never told anyone that, because I can't explain why." },
   },
@@ -550,8 +550,8 @@ P:NPC {
       { id = "wy_3", text = "Sometimes I dream the ship comes back empty, and I wake up and can't tell anyone, because a king isn't supposed to be frightened. I'm telling you, though." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope my father comes home and takes the crown back, and then I can go to the Darkmoon Faire like a normal boy. I'd watch the fire juggler all day." },
-      { id = "hp_2", text = "I hope that when I'm grown, nobody in Westfall has to be a Defias just to eat. I don't know how to do that yet, but I'm writing ideas down in a book." },
+      { id = "hp_1", text = "More than anything, I want my father to come home and take the crown back, and then I can go to the Darkmoon Faire like a normal boy. I'd watch the fire juggler all day." },
+      { id = "hp_2", text = "When I'm grown, I'd like it if nobody in Westfall had to be a Defias just to eat. I don't know how to do that yet, but I'm writing ideas down in a book." },
       { id = "hp_3", text = "I'd like to meet Thrall one day and ask him how his people changed. If orcs can change, then anybody can, and that seems important to know." },
     },
     favor = {

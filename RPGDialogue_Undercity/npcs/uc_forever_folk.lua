@@ -1069,7 +1069,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Carry what you're given and don't open it. It's kept me whole so far." } },
     sylvanas = { { id = "tp_syl", text = "I've seen her eleven times, from the wall. She has never once looked at the satchel, and I think she already knows what's in it." } },
     new_plague = { { id = "tp_np", text = "I carry papers. If there's a word for what's in them, I haven't learned it, and I'm not going to." } },
-    _none = { { id = "tp_none", text = "I don't know, and I'm late, so you'll have to ask someone who isn't." } },
+    _none = { { id = "tp_none", text = "No idea, and I'm late, so you'll have to ask someone who isn't." } },
   },
 }
 
@@ -1183,7 +1183,7 @@ P:NPC {
       },
     },
     kit2 = {
-      lines = { { id = "kt2_default", text = "It is the only campaign I'm fit for. I cannot hold a line, but I can see that those who do are not let down by a rotten strap, and I've known a rotten strap lose a man his shield at precisely the wrong moment." } },
+      lines = { { id = "kt2_default", text = "It's the only campaign left that I'm fit for. I cannot hold a line, but I can see that those who do are not let down by a rotten strap, and I've known a rotten strap lose a man his shield at precisely the wrong moment." } },
       choices = {
         { text = "Then you've saved lives with a tin of wax.", next = "BACK", reply = "One would never say so oneself. But I shan't contradict you.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1243,7 +1243,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you. I don't mind you, actually, which is unusual. You've never once doubted my greatness, and I've noticed." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my admirer. I don't mind you, actually, which is unusual. You've never once doubted my greatness, and I've noticed." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Don't step in the chalk, and don't think I've forgotten your face, because it's on the list." },
     { id = "g_default", text = "Don't step in the chalk. If you scuff that circle I'll have to draw it again, and I'll remember your face while I do it." },
     { id = "g_back", when = { metBefore = true }, text = "Back to check on my progress? The imps have been fed, the circles drawn, and I'm still not a master, in case you were wondering." },
@@ -1382,7 +1382,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Never let an imp near your sleeves, your notes or your hair, if you've any left." } },
     burning_legion = { { id = "tp_legion", text = "They've an army of demons and no end of power, and look where it got them at Hyjal. I mean to borrow the demons and skip the losing." } },
     forsaken = { { id = "tp_fs", text = "We've been servants once already, to something far worse than a warlock trainer. I remind myself of that when I'm on my knees with the chalk." } },
-    _none = { { id = "tp_none", text = "I don't know, and I've no time to find out. Ask a master; they've time for everything except teaching me." } },
+    _none = { { id = "tp_none", text = "How should I know? I've no time to find out. Ask a master; they've time for everything except teaching me." } },
   },
 }
 
@@ -1531,7 +1531,7 @@ P:NPC {
   topics = {
     garithos = { { id = "tp_garithos", text = "The finest commander Lordaeron ever produced, and he'll return any moment now." } },
     sylvanas = { { id = "tp_sylvanas", text = "An ally. A temporary one, mark my words." } },
-    _none = { { id = "tp_none", text = "I don't know and I don't care, because my only concern is the Grand Marshal's return." } },
+    _none = { { id = "tp_none", text = "I neither know nor care, because my only concern is the Grand Marshal's return." } },
   },
 }
 

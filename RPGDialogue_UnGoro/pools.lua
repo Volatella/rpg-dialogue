@@ -22,7 +22,7 @@ P:Pool {
     { id = "l_xdevilsaur", text = "If the ground starts shaking and the birds go quiet, that's a devilsaur, and you get behind the rocks and stay there. I've seen one carry off a whole kodo, and it didn't even look hungry." },
     { id = "l_default", text = "The expedition hired us to keep the crater out of the camp, and the whole crater wants in, so we keep busy. Last night it was a raptor in the latrine trench, and nobody's volunteered to fetch it out." },
     { id = "yl_williden", text = "Williden Marshal's a decent sort. Pays late, but pays. Takes notes on everything that bites us." },
-    { id = "yl_goblin", when = { race = "Goblin" }, text = "You're a goblin, so you'll know the Cartel's rates. Ask for hazard pay up front." },
+    { id = "yl_goblin", when = { race = "Goblin" }, text = "Goblin, huh? Then you'll know the Cartel's rates. Ask for hazard pay up front." },
     { id = "yl_druid", when = { class = "DRUID" }, text = "Druids keep asking us to spare the raptors. The raptors don't return the favour." },
   },
   choices = {

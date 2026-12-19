@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My dear friend, back in Shadowglen! The cubs have grown since you left, and I've been longing to show you how big they are." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the saplings and mind the cubs, please, and try not to disturb the balance of the glade this time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Mind the saplings and mind the cubs, please, and try not to disturb the balance of the glade this time." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human, in Shadowglen! How marvellous, and how strange; do mind the saplings, they've never seen anyone so quick." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "ilthalaine_human_soft" }, priority = 10,
@@ -523,7 +523,7 @@ P:NPC {
       choices = { { text = "I'll look into it.", next = "BACK", fx = { affinity = 1, trait = { curious = 1 } } } },
     },
     druid_m = {
-      lines = { { id = "dm_default", text = "I'm no trainer; Mardant upstairs is. But I will tell you something he won't: the bear is easy to learn, and patience is not." } },
+      lines = { { id = "dm_default", text = "Mardant upstairs does the training, not I. But I will tell you something he won't: the bear is easy to learn, and patience is not." } },
       choices = { { text = "I'll work on patience.", next = "BACK", fx = { affinity = 1, trait = { patient = 1 } } } },
     },
     ne_remember = {
@@ -1019,7 +1019,7 @@ P:NPC {
       { id = "wy_2", text = "I worry that Teldrassil does not want us here as much as we want to be here. Trees have their own minds, young one, and this one was never asked." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope the Gnarlpine will come back to themselves one day and walk up to the glade's edge to sing with me again. I have kept the old songs, in case they do." },
+      { id = "hp_1", text = "Some day the Gnarlpine may come back to themselves and walk up to the glade's edge to sing with me again. I have kept the old songs, in case they do." },
       { id = "hp_2", text = "I hope to watch the young ones of Shadowglen go out into the whole wide world and come back now and then to tell me of it. You are one of them, if you will allow me." },
     },
     favor = {
@@ -1049,7 +1049,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and the glade feels a little more like home with you in it. Iverron sends his thanks, as always." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I've Iverron to worry about, so please be brief; I've no time for anyone else's troubles." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "I've Iverron to worry about, so please be brief; I've no time for anyone else's troubles." },
     { id = "g_home", text = "All isn't well in the glade, I know, but coming back here always feels like coming home, the way the moonlight always finds its way back to the same leaves." },
   },
 
@@ -1264,7 +1264,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, hello again! Come and sit on the steps with me; Aldrassil doesn't mind, and I've missed the company." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm only sitting, as you see, and I'd rather sit alone today, if it's all the same to you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. I'm only sitting, as you see, and I'd rather sit alone today, if it's all the same to you." },
     { id = "g_steps", text = "Oh, hello. I was only sitting, for the steps are good for sitting, and Aldrassil doesn't mind being leaned on." },
   },
 
@@ -1358,7 +1358,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Afraid is a strong word, though I'll admit it's the one I'd use with your {pet} standing so near my notes. The spiders at least are honest about wanting to eat me, and that creature has done nothing but watch me write, which is worse in a scholar's book." },
       },
       choices = {
-        { text = "It wants what I tell it to want. Nothing more.", next = "BACK", reply = "I hope so, for both our sakes. The spiders at least are honest about it.", fx = { align = { order = 1 } } },
+        { text = "It wants what I tell it to want. Nothing more.", next = "BACK", reply = "For both our sakes, I hope so. The spiders at least are honest about it.", fx = { align = { order = 1 } } },
         { text = "You're wise to fear it, scholar.", next = "BACK", reply = "I will go on fearing it, from a respectful distance. The spiders are quite enough.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, then.", next = "BACK" },
       },
@@ -1386,7 +1386,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "I study the Webwood spiders, mostly from a respectful distance, shaman, and I suspect your spirits could study them a good deal more closely than I'd care to." },
       },
       again = {
-        { id = "h_again", text = "I'm only sitting, after all. Stay as long as you like." },
+        { id = "h_again", text = "Sitting is all I'm doing, after all. Stay as long as you like." },
         { id = "h_again2", text = "Those spiders aren't going anywhere, which is rather the problem." },
       },
       choices = {

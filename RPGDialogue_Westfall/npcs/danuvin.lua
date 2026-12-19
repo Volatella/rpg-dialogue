@@ -24,7 +24,7 @@ P:NPC {
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The orcs' warlocks burned Stormwind with my father inside it, and you carry the same stink. Stand away from my recruits." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I know a demon-caller when one walks up my hill. Say what you want and keep that thing on a short leash." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've done the work, and my recruits have stopped staring at you. I haven't stopped watching you, but I'll take your help." },
-    { id = "g_op_defias_mercy", when = { opinion = { topic = "defias", stance = "mercy" } }, text = "You're the soft-hearted one who'd send thieves home with a warning. Well, we let one go last week, on your account, and we'll see what comes of it." },
+    { id = "g_op_defias_mercy", when = { opinion = { topic = "defias", stance = "mercy" } }, text = "Ah, the soft heart who'd send thieves home with a warning. Well, we let one go last week, on your account, and we'll see what comes of it." },
     { id = "g_line", text = "Fall in or move along." },
     { id = "g_paws", when = { questActive = TODO_QUEST("Patrolling Westfall") }, text = "Paws, is it? Count them out on the table, and if it isn't eight, back out you go." },
     { id = "g_after", when = { questDone = TODO_QUEST("Patrolling Westfall") }, text = "You patrol like you mean it, and on this hill that's rarer than rain." },
@@ -363,7 +363,7 @@ P:NPC {
     stonemasons = { { id = "tp_stonemasons", text = "The Defias started as masons the nobles wouldn't pay, and I'll grant them the grievance. What I won't grant them is my neighbours' farms, which is what they took for it." } },
     bolvar = { { id = "tp_bolvar", text = "The Highlord sends us his sympathy and not a single sword, and I'm tired of reading sympathy by lamplight. Gryan says he's a good man, so I'll leave it there." } },
     varian = { { id = "tp_varian", text = "King Varian would have marched an army down the coast road by now, I'd wager, but the King's gone and the council sends letters. We hold Westfall with what we have, which is farmers." } },
-    second_war = { { id = "tp_second_war", text = "I was a pikeman in the Second War, and I came home to a farm that was still standing, which made me luckier than most. The Defias did what the orcs didn't, and I've not forgiven the city for letting them." } },
+    second_war = { { id = "tp_second_war", text = "In the Second War I carried a pike, and I came home to a farm that was still standing, which made me luckier than most. The Defias did what the orcs didn't, and I've not forgiven the city for letting them." } },
     the_stockade = {
       { id = "tp_the_stockade", text = "Half the Defias who get taken alive end up in the Stockade, and half of those seem to walk back out. I'd like to know who's holding the keys in that place, because it isn't anyone on our side." },
       { id = "tp_the_stockade2", when = { disposition = { min = 65 } }, text = "Between us, the Stockade's in the prisoners' hands, and I've heard Defias names among the ringleaders. That's a knife pointed at Stormwind's belly, and nobody in the Keep seems to feel it." },

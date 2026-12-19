@@ -195,7 +195,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "Short? I'd trade three grunts for one good healer, and the grunts would thank me for it, because every raid on the Dark Irons sends half of them back with burns that won't close. Shul'kar's stew can only do so much, and Vivian says her shadows don't mend anyone." } },
       choices = {
-        { text = "Put me where I'm needed, Warlord. I'll hold the post.", next = "BACK", reply = "Then I'll put you in the healers' tent, and the grunts will sing your name. Hold it well.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Put me where I'm needed, Warlord. I'll hold the post.", next = "BACK", reply = "Good. I'll put you in the healers' tent, and the grunts will sing your name. Hold it well.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I heal where I choose, Warlord, not where I'm posted.", next = "BACK", reply = "You choose, do you? Then choose the healers' tent, because that's where the grunts are bleeding.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Warlord.", next = "BACK" },
       },
@@ -501,7 +501,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Darling, you've come back! Sit by the fire and tell me something dreadful, because you always have the very best dreadful stories." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Do sit, darling, if you must, but I warn you, I'm not in the mood for anyone's company tonight." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "How tiresome. Do sit, darling, if you must, but I warn you, I'm not in the mood for anyone's company tonight." },
     { id = "g_op_necro", when = { gossip = { topic = "necromancy", stance = "hate" } }, text = "Vivian says you'd burn every necromancer in Lordaeron, darling. She's been reading by candlelight ever since, purely out of spite." },
     { id = "g_fire", text = "Oh, a new face at the fire! Sit, sit, darling, and you simply must tell me something dreadful, because it's been a dull week in the dust, and the dead do get so bored." },
     { id = "g_away", when = { away = 14 }, text = "Darling, you've been gone {away}, and it's been simply the dullest stretch of dust imaginable. Sit down and tell me everything dreadful." },
@@ -1611,7 +1611,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_ba", text = "I'm an innkeeper who followed the Expeditionary Force out here because soldiers need feeding, and I've fed orcs since we ate gruel behind the camp fences. That's all there is to me, and it's enough." } },
+    background = { { id = "tp_ba", text = "Soldiers need feeding, so I followed the Expeditionary Force out here, and I've fed orcs since we ate gruel behind the camp fences. That's all there is to me, and it's enough." } },
     advice = { { id = "tp_ad", text = "Drink water before you drink grog, and drink both before you go near the Searing Gorge. The heat up there will have you seeing things." } },
     thrall = { { id = "tp_thrall", text = "The Warchief eats with his grunts, and I'd feed him the same stew I feed them. He'd like it, I'm sure." } },
     second_war = { { id = "tp_second_war", text = "I cooked for the Horde in the Second War, and the food was worse then. That's the only thing I'll say for the old days." } },

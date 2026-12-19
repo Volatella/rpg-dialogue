@@ -113,7 +113,7 @@ P:NPC {
     },
     who_start = {
       lines = {
-        { id = "wst_default", text = "I was a fisherman's daughter from the Westfall coast, and when the Defias came and the farms went bad, there wasn't much to stay for. I followed the fish south, then the coin, and the coin led straight to Booty Bay, as it does for everyone." },
+        { id = "wst_default", text = "A fisherman's daughter from the Westfall coast, that's what I was, and when the Defias came and the farms went bad, there wasn't much to stay for. I followed the fish south, then the coin, and the coin led straight to Booty Bay, as it does for everyone." },
         { id = "wst_human", when = { race = "Human" }, text = "Same as you, by the look of ye: Stormwind stock, from a fishing village on the Westfall coast. When the Defias came and the farms went bad there wasn't much to stay for, so I followed the coin south, and it led straight to Booty Bay." },
       },
       choices = {
@@ -425,7 +425,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpriest_default", text = "To anything that'll listen, and most loudly when the clouds turn green. My crew pray to the Light, the tides and a carved fish Tamsin keeps in her pocket, and I've stopped asking which of them does the work." } },
       choices = {
-        { text = "The Light hears every sailor's prayer, Captain.", next = "BACK", reply = "I hope so, {class}, because we've given it plenty to listen to. If ye've a spare prayer, say one for the Gull's Wager.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The Light hears every sailor's prayer, Captain.", next = "BACK", reply = "Let's hope it does, {class}, because we've given it plenty to listen to. If ye've a spare prayer, say one for the Gull's Wager.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Keep the fish. Prayer won't patch a hull.", next = "BACK", reply = "No, but neither will the fish, and my crew love it anyway. Prayer patches their nerves, and the carpenter patches the hull.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Captain.", next = "BACK" },
       },
@@ -437,7 +437,7 @@ P:NPC {
         { id = "xhunt_pet", when = { pet = { type = "Beast" } }, text = "When we can, for a crew grows sick of salt pork faster than ye'd think. Keep {pet} away from Bilge, mind, because that parrot has opinions about beasts and isn't shy about them." },
       },
       choices = {
-        { text = "I'd hunt for the pot and waste nothing.", next = "BACK", reply = "Now there's a hunter I want aboard. Wendel will turn whatever ye bring into something the crew will fight over.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'd hunt for the pot and waste nothing.", next = "BACK", reply = "Har! That's a hunter I want aboard. Wendel will turn whatever ye bring into something the crew will fight over.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I hunt for the sport, Captain. The pot's an afterthought.", next = "BACK", reply = "Sport's fine, but the crew still have to eat. Bring the meat aboard after, and Wendel will make something of it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Captain.", next = "BACK" },
       },

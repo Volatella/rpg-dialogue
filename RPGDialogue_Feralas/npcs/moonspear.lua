@@ -328,7 +328,7 @@ P:NPC {
     op_arcane = {
       lines = {
         { id = "opa_q", text = "That's the question I ask myself every time Latronicus brings me another relic, and I'd like an outsider's answer for once. What do you think of arcane magic?" },
-        { id = "opa_q_mage", when = { class = "MAGE" }, text = "You're a mage, so you'll have weighed this longer than I have. I would hear what you think of the arcane, now that you've seen what it did to the Highborne." },
+        { id = "opa_q_mage", when = { class = "MAGE" }, text = "A mage will have weighed this longer than I have. I would hear what you think of the arcane, now that you've seen what it did to the Highborne." },
       },
       choices = {
         { text = "It's a tool, Vestia. In careful hands it does great good.", next = "op_arcane_r1", fx = { align = { order = 1 }, opinion = { arcane_magic = "useful" } } },

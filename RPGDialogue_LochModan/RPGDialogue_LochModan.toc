@@ -1,8 +1,8 @@
 ## Interface: 16001, 16002
-## Title: RPG Dialogue: Loch Modan |cff8a8a8a1.43.0|r
+## Title: RPG Dialogue: Loch Modan |cff8a8a8a1.44.0|r
 ## Notes: Thelsamar and the Stonewrought Dam: mountaineers, troggs, a dig that's going slowly, and blood sausages.
 ## Author: RPG Dialogue
-## Version: 1.43.0
+## Version: 1.44.0
 ## Dependencies: RPGDialogue
 ## LoadOnDemand: 1
 ## X-RPGD-Pack: rpgd.lochmodan

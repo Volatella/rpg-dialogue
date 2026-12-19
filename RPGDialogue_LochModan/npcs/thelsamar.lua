@@ -167,7 +167,7 @@ P:NPC {
     },
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "Now there's a thought! He's a Dark Iron, an' they've their own dealings wi' the fire under the mountains, so maybe the stone would know him. I'll take any help I can get, so long as ye bring him tae me an' dinnae leave it tae the earth tae swallow him." } },
+      lines = { { id = "xdsham_default", text = "Aye, there's a thought! He's a Dark Iron, an' they've their own dealings wi' the fire under the mountains, so maybe the stone would know him. I'll take any help I can get, so long as ye bring him tae me an' dinnae leave it tae the earth tae swallow him." } },
       choices = {
         { text = "I'll bring him in alive, Kadrell, for Ironforge's justice.", next = "BACK", reply = "Alive, aye, that's the way o' it, an' the King will thank ye for the questions he answers. Bring him in, an' I'll stand ye a pint.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If the earth swallows him, that's justice enough.", next = "BACK", reply = "Justice enough for some, maybe, but Ironforge wants tae know who sent him. The earth cannae tell us that.", fx = { align = { order = -1 } } },
@@ -438,7 +438,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "I stand on this road all day, an' every traveller tells me somethin' on their way past. Ask me about any o' this!" },
     },
-    background = { { id = "tp_bg", text = "I'm a Mountaineer o' Ironforge, posted tae Thelsamar. It's the best post in Khaz Modan, an' I'll argue wi' anyone who says otherwise." } },
+    background = { { id = "tp_bg", text = "Ironforge posted me tae Thelsamar. It's the best post in Khaz Modan, an' I'll argue wi' anyone who says otherwise." } },
     advice = { { id = "tp_ad", text = "Read the poster, then read faces. A Dark Iron can wash his beard, but no' the soot under his nails.", next = "spy" } },
     dark_iron = { { id = "tp_dark_iron", text = "The Dark Irons are sneakin' about where they've no business. I'd like tae know what they want wi' a dam." } },
     troggs = { { id = "tp_troggs", text = "They're Stonesplinter troggs, out o' the hills. Captain Rugelfuss counts 'em down in the Valley o' Kings, an' he's run out o' fingers." } },
@@ -941,7 +941,7 @@ P:NPC {
       },
       choices = {
         { text = "It's study, nothing more. No harm will come of it.", next = "BACK", reply = "Study, is it? Then study quiet, an' dinnae set the curtains alight. That's all I ask.", fx = { align = { light = 1 } } },
-        { text = "It's best you don't ask who I'll be talking to up there.", next = "BACK", reply = "Then I'll no' ask, but I'll be listenin'. Keep it behind the door, an' keep the door shut.", fx = { align = { light = -1 } } },
+        { text = "It's best you don't ask who I'll be talking to up there.", next = "BACK", reply = "I'll no' ask, but I'll be listenin'. Keep it behind the door, an' keep the door shut.", fx = { align = { light = -1 } } },
         { text = "Who's the cook, then?", next = "vidra_ref" },
       },
     },
@@ -1546,7 +1546,7 @@ P:NPC {
           text = "A druid, is it? I've a district full o' bears, boars an' angry wolves, an' I'll take any help that can speak tae them." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior? Good; I've been holding this valley with tired soldiers and blunt axes, and a fresh arm is the best news I've had all week." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Hunter, I could use one; the troggs come out of holes I didn't know were there, and I'd like them found before they find us." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "You're a priest. I have soldiers who have fought the troggs too long, and it's not only their bodies that need mending." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "I see the Light on you, priest. I have soldiers who have fought the troggs too long, and it's not only their bodies that need mending." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Paladin, the King's statues have seen your order before, and they'd be glad to see it again." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Mage, ye're welcome! The troggs come up from under the hills faster than we can put them down, an' I'd take a hundred o' yer kind if Ironforge would send them." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Stonesplinter", min = 40 } }, text = "My mountaineers say the Stonesplinter packs in the valley are thinner than they've been all year, an' they say yer name when they say it. Ironforge should hear o' that, an' I'll see it does." },
@@ -1688,7 +1688,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "The regiment's book records most of what happens in these hills, and I've read every page. Ask me about any of this." },
     },
-    background = { { id = "tp_bg", text = "I'm the King's captain in the Valley of Kings. My history is the regiment's history, an' the regiment keeps a book, bound in ram's hide and older than my beard." } },
+    background = { { id = "tp_bg", text = "The King gave me command in the Valley of Kings. My history is the regiment's history, an' the regiment keeps a book, bound in ram's hide and older than my beard." } },
     advice = { { id = "tp_ad", text = "Bring proof, always. Nobody argues with a sack of teeth." } },
     gnomeregan = { { id = "tp_gnomeregan", text = "The troggs here are the same as Gnomeregan's, or their cousins. They came up under the gnomes, and now they're coming up under us." } },
     troggs = { { id = "tp_troggs", text = "They're Stonesplinter, tunneling up from every crevice in the loch's hills.", next = "leader" } },
@@ -1713,7 +1713,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, thank the stone! Come an' walk the dam wi' me, friend, for ye're the only one who's ever held the rail without bein' told." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Hold the rail, please, an' dinnae lean, an' dinnae jump, an' perhaps dinnae come out on my walkway at all." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Steady, there! Hold the rail, please, an' dinnae lean, an' dinnae jump, an' perhaps dinnae come out on my walkway at all." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human! Ye're no' here tae take another o' my men for the Front, are ye? Because I've none left tae take, an' I'm countin' the bolts myself." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "hinderweir_human_soft" }, priority = 10,

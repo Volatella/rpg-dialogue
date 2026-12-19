@@ -202,7 +202,7 @@ P:NPC {
   topics = {
     two_orders = { { id = "tp_orders", text = "Two orders from one people, and the quarrel between them is older than our coming down. I'll speak of it carefully, if you'll forgive me, because there are deaths on both sides." } },
     al_aketh = { { id = "tp_aketh", text = "Grey robes and shaved heads, and a hunger to give our people to Al'Akir. If you ever see them on Azeroth, friend, send word to Grommash Hold." } },
-    background = { { id = "tp_bg", text = "I was a Windshaper long before we came down from the sky, and now I'm one in a hall of orcs, which is not a life I expected. That's all the story I'll give in a room this full of ears." } },
+    background = { { id = "tp_bg", text = "Long before we came down from the sky I was a Windshaper, and now I'm one in a hall of orcs, which is not a life I expected. That's all the story I'll give in a room this full of ears." } },
     advice = { { id = "tp_ad", text = "Listen before you speak, and listen again before you act. The wind rewards patience, and so, I've found, does the Warchief." } },
     _none = { { id = "tp_none", text = "I can't speak to that, friend. Ask one of the Warchief's advisors; they know this land far better than I do." } },
   },
@@ -354,7 +354,7 @@ P:NPC {
       },
       choices = {
         { text = "Build here. The Horde is your home now.", next = "BACK", reply = "Corswyn will be pleased to hear it, and perhaps I should be too. The Horde has been kind to us.", fx = { align = { order = 1 } } },
-        { text = "Keep searching. A people shouldn't forget the sky.", next = "BACK", reply = "I hope you're right, though Corswyn would disagree. The sky is still ours, wherever the spirits went.", fx = { align = { order = -1 } } },
+        { text = "Keep searching. A people shouldn't forget the sky.", next = "BACK", reply = "Perhaps you're right, though Corswyn would disagree. The sky is still ours, wherever the spirits went.", fx = { align = { order = -1 } } },
         { text = "I think you'll have to decide that yourself.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
     },
@@ -529,9 +529,9 @@ P:NPC {
 
   topics = {
     burning_blade = { { id = "tp_bb", text = "I've heard the Burning Blade whispered of in the Cleft, and seen people go quiet when it was said aloud. That tells me more than any answer would." } },
-    background = { { id = "tp_bg", text = "I'm a Windshaper who came down with the rest, and I've chosen to keep my own company since. That's as much as I share in the Cleft." } },
+    background = { { id = "tp_bg", text = "I came down with the rest of the Windshapers, and I've chosen to keep my own company since. That's as much as I share in the Cleft." } },
     advice = { { id = "tp_ad", text = "Anyone who tells you a secret for free has already sold it to someone else. Remember that down here." } },
     al_aketh = { { id = "tp_alaketh", next = "cult", text = "Grey robes and shaved heads, and prayers to the Windlord. I walked past them for a year before I understood what they were." }, { id = "tp_alaketh2", text = "Lorthuna's beacon is out, and I check the Cleft's shadows anyway. Old habits." } },
-    _none = { { id = "tp_none", text = "I don't know, and in the Cleft it's wiser not to guess." } },
+    _none = { { id = "tp_none", text = "Nobody knows, and in the Cleft it's wiser not to guess." } },
   },
 }

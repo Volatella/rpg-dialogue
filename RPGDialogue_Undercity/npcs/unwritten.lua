@@ -464,7 +464,7 @@ P:NPC {
         { text = "Send me to Alterac.", next = "BUSINESS" },
         { text = "How did you lose half your mane?", next = "gh_mane" },
         { text = "What is Drek'Thar like?", next = "gh_drek" },
-        { text = "The Earth Mother watches over the Frostwolves.", next = "BACK", when = { race = "Tauren" }, reply = "Then I'll thank her, through you. The valley needs every blessing." },
+        { text = "The Earth Mother watches over the Frostwolves.", next = "BACK", when = { race = "Tauren" }, reply = "Good. I'll thank her, through you. The valley needs every blessing." },
         { text = "Do you miss the snows?", next = "ysnows" },
         { text = "What do you think of the Forsaken?", next = "yforsaken" },
         { text = "Tell me of the Frostwolf clan's history.", next = "yhistory" },
@@ -661,7 +661,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's my favourite customer! I saved you a box of the good candles, sweetheart. Don't tell Nardstrum." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Full price today, sweetheart, and keep your mitts off the ribbons." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well, well, look who crawled back. Full price today, sweetheart, and keep your mitts off the ribbons." },
     { id = "g_default", text = "Happy Winter Veil, sweetheart! Smokywood Pastures, finest holiday goods this side of the Great Sea, and no, I don't give samples." },
   },
   start = "hello",
@@ -1124,7 +1124,7 @@ P:NPC {
       },
     },
     ak_why = {
-      lines = { { id = "ak_w_default", text = "I was a perfumer's apprentice in life, in a shop off the palace square. The Society took me on because I can tell one compound from another by smell. I think they'd rather I forgot the perfume part." } },
+      lines = { { id = "ak_w_default", text = "In life I apprenticed to a perfumer, in a shop off the palace square. The Society took me on because I can tell one compound from another by smell. I think they'd rather I forgot the perfume part." } },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1323,7 +1323,7 @@ P:NPC {
       lines = { { id = "ylife_x", text = "A candlemaker in Brill, of all the trades for a Forsaken to remember. I made the festival tapers every summer. My wife wove the garlands, and our daughter sold them by the bridge." } },
       choices = {
         { text = "The festival should honour the dead of Brill, not only the living.", next = "BACK", reply = "I keep the stall for them, and I light a taper for Brill every evening.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Midsummer is for the living. The dead should keep away from it.", next = "BACK", reply = "Then I'll keep away from you, and the fire can keep us both company.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Midsummer is for the living. The dead should keep away from it.", next = "BACK", reply = "Suit yourself. I'll keep away from you, and the fire can keep us both company.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What happened to them?", next = "yfamily" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1502,7 +1502,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     light = {
-      lines = { { id = "l_default", text = "It is the bane of my profession. Everything under these lamps looks the colour of pond water, so I take my samples up to the ruins to see them in daylight, and the Deathguard think I'm mad." } },
+      lines = { { id = "l_default", text = "Lamplight is the bane of my profession. Everything under these lamps looks the colour of pond water, so I take my samples up to the ruins to see them in daylight, and the Deathguard think I'm mad." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     er_life = {
@@ -1513,7 +1513,7 @@ P:NPC {
       },
     },
     er_stance = {
-      lines = { { id = "er_s_default", text = "Some of the guilds ask for the old blue and gold. I stitch it, of course, but it sits strangely on a corpse. The Dark Lady's people wear purple and black now, and some say we should forget the old banner entirely." } },
+      lines = { { id = "er_s_default", text = "Now and then a guild asks for the old blue and gold. I stitch it, of course, but it sits strangely on a corpse. The Dark Lady's people wear purple and black now, and some say we should forget the old banner entirely." } },
       choices = {
         { text = "Lordaeron's colours are ours by right. Wear them proudly.", next = "BACK", reply = "A traditionalist! I'll give you the gold thread at cost.", fx = { align = { order = 1 } } },
         { text = "Burn the old banners. We're something new now.", next = "BACK", reply = "Bold, if a bit dramatic. Purple suits you, I think.", fx = { align = { order = -1 } } },

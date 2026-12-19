@@ -563,7 +563,7 @@ P:NPC {
       big = true,
       lines = { { id = "pm_default", text = "Not one copper of it, though I still count my students' fish faster than they can. My cousins think I've gone soft, sweetheart, but I eat every day and sleep every night, and I don't know a single one of them who can say that." } },
       choices = {
-        { text = "You chose a good life. Gold isn't everything.", next = "BACK", reply = "You sound like my mother, and she was right about most things, sweetheart. I eat, I sleep and I fish, and that's a better deal than most goblins ever get.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "You chose a good life. Gold isn't everything.", next = "BACK", reply = "My mother used to say the same, and she was right about most things, sweetheart. I eat, I sleep and I fish, and that's a better deal than most goblins ever get.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Your cousins have a point. Gold buys good sleep too.", next = "BACK", reply = "Ha! My cousins buy good sleep and then lie awake countin' it, sweetheart. I'll keep my hammock and my fishin' line, thanks.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Myizz.", next = "BACK" },
       },

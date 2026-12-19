@@ -386,7 +386,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "I'm no shaman, but I've watched the river run green and the earth crawl with things that used to be stone, and I write all of it down for Orgrimmar. Whatever the demons did here, the land remembers it, and the Horde must understand what that means before the Alliance does." } },
+      lines = { { id = "xhsham_default", text = "The spirits don't talk to me, but I've watched the river run green and the earth crawl with things that used to be stone, and I write all of it down for Orgrimmar. Whatever the demons did here, the land remembers it, and the Horde must understand what that means before the Alliance does." } },
       choices = {
         { text = "Then I'll report what I sense to Orgrimmar, properly.", next = "BACK", reply = "Properly is how it should be, and I'll make sure it gets to the right ears. My scouts can count satyrs, but they can't hear the earth.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Some things the spirits show me aren't Orgrimmar's business.", next = "BACK", reply = "Keep them, shaman, and I'll not pry. Just tell me if they show you something that'll get us killed.", fx = { align = { order = -1 } } },

@@ -173,7 +173,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, my favourite customer! I saved ya a wheel of cheese before the orcs got to it, and that took some doing, pal." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Full price, pal, and don't let the orcs see you haggle." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Tch. Full price, pal, and don't let the orcs see you haggle." },
     { id = "g_default", text = "Hungry, friend? I got bread, I got cheese, I got prices that'll make ya weep with joy." },
     { id = "g_back", when = { metBefore = true }, text = "Hey, pal, shop's open! The orcs eat like wolves, so get it while it's here." },
   },
@@ -356,7 +356,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favorite customer, pal! You're the only one who hasn't burned the place down, and I appreciate that." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Buy what you want, pal, and don't stick around." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Make it quick. Buy what you want, pal, and don't stick around." },
     { id = "g_default", text = "Food, drink, and a roof, mostly! What'll it be, friend?" },
     { id = "g_back", when = { metBefore = true }, text = "Hey, a customer! Good, I need the custom after the last raid." },
   },
@@ -783,7 +783,7 @@ P:NPC {
     galen = { { id = "yarrefugepointedefender3", text = "Lord Galen leads us from a tent. He'll lead us from the throne one day." } },
     trollbane = { { id = "xtp_tb", text = "The Trollbanes have held Stromgarde since Thoradin. A tent doesn't change that." } },
     syndicate = { { id = "xtp_sy", text = "Alterac's traitors, squatting in our keep. We'll root them out." } },
-    _none = { { id = "tp_none", text = "I don't know about that, friend. Ask the Commander." } },
+    _none = { { id = "tp_none", text = "That's above my post, friend. Ask the Commander." } },
   },
 }
 
@@ -899,7 +899,7 @@ P:NPC {
       },
     },
     elemental = {
-      lines = { { id = "elemental_default", text = "It is the art of binding the spirits of the elements into leather, so that the armour sings with their strength. Fire makes it fierce, earth makes it steady, and the wind makes it swift." } },
+      lines = { { id = "elemental_default", text = "Elemental leatherworking is the art of binding the spirits of the elements into leather, so that the armour sings with their strength. Fire makes it fierce, earth makes it steady, and the wind makes it swift." } },
       choices = {
         { text = "Is it dangerous?", next = "danger" },
         { text = "Let me ask about something else.", next = "BACK" },

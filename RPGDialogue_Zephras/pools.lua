@@ -11,7 +11,7 @@ P:Pool {
     { id = "b_ruins", text = "Keep clear of Ban'aethal and Shadowgale Forest, by order of the Peacekeepers!" },
   },
   greetings = {
-    { id = "g_xrider", when = { origin = "skyborne_banaethal_rider" }, text = "You're the one who rode a Galestrider through the Ban'aethal ruins while the rest of us were ordered to stay out. I never did decide whether to arrest you or thank you." },
+    { id = "g_xrider", when = { origin = "skyborne_banaethal_rider" }, text = "I remember you: you rode a Galestrider through the Ban'aethal ruins while the rest of us were ordered to stay out. I never did decide whether to arrest you or thank you." },
     { id = "g_xcliff", when = { origin = "skyborne_siroccas_cliff_hunter" }, text = "You hunted the cliffs below Siroccas, didn't you? I've watched your arrows go farther than anyone's, though I always suspected the wind was doing half the work." },
     { id = "g_xpylon", when = { origin = "skyborne_anvilas_pylon_guard" }, text = "You stood the watch at Anvilas while the pylons went, didn't you? We heard in Valanaar how the guard there held their posts until there was nothing left to guard, and I hope I'd have done the same." },
     { id = "g_winds", text = "Keep to the paths, traveller, for the edges crumble." },
@@ -145,7 +145,7 @@ P:Pool {
   },
   greetings = {
     { id = "g_xaketh", when = { origin = "skyborne_former_alaketh" }, text = "I know you. You wore the grey robes once, and I'd know that face under a shaved scalp or a full head of hair. If you've truly left them, I'm glad, but I'll be watching how you go." },
-    { id = "g_xbetween", when = { origin = "skyborne_go_between" }, text = "You're the one who carried messages between the orders, aren't you? I always wondered how you could stand there while the Windshapers and the High Order shouted past you, and now you look as if you've stopped wondering yourself." },
+    { id = "g_xbetween", when = { origin = "skyborne_go_between" }, text = "Didn't you carry messages between the orders? I always wondered how you could stand there while the Windshapers and the High Order shouted past you, and now you look as if you've stopped wondering yourself." },
     { id = "g_xheir", when = { origin = "skyborne_heirloom_bearer" }, text = "That ring on your hand was your grandmother's, wasn't it? I was on the cliffs when her ashes went to the wind over Shen'dramar, and she'd be glad to see it worn instead of kept in a box." },
     { id = "g_xcloth", when = { origin = "skyborne_valanaar_clothcrafter" }, text = "You're the weaver from Valanaar! Half the feathers in my daughter's hair are your braiding, and she won't let anyone else near it, so I hope you're not leaving us for long." },
     { id = "g_winds", text = "Gale's greetings. Mind the wind; it's gusty today, as it is every day." },

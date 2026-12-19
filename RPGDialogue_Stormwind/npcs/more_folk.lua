@@ -16,7 +16,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome, friend. Let me see your hands, for I'd wager they've done good work since you left my forge." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the sparks, and if you've come to talk instead of work, you'll find I've little time for it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back, are you? Mind the sparks, and if you've come to talk instead of work, you'll find I've little time for it." },
     { id = "g_default", text = "Mind the sparks, friend. If you've come to look at the steel, look, and if you've come to talk about making it, pull up a stool." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Let me see your hands; a smith's hands tell me more than a smith's mouth ever does." },
     { id = "g_bracers", when = { questActive = TODO_QUEST("The Origins of Smithing") }, text = "Six golden scale bracers, I said, and I'll be checking every rivet. Galvan checked mine twice." },
@@ -144,7 +144,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I was a blacksmith's boy in this city until a dwarf saw something in me. Everything since has been hammering." } },
+    background = { { id = "tp_bg", text = "Before a dwarf saw something in me, I was a blacksmith's boy in this city. Everything since has been hammering." } },
     trade = { { id = "tp_trade", text = "Armour, mostly, and judging other people's. Ask me about steel and I'll talk till the fire dies." } },
     booty_bay = { { id = "tp_bb", text = "Galvan went there and never came back, and some of the Order still wait for him there. I've never been, and I'm told the heat would ruin my temper." } },
     dark_iron = { { id = "tp_di", text = "Their smiths are the best in the world, curse them, and the worst men to own a forge. Galvan never would say their name." } },
@@ -336,7 +336,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look who's come back! The squirrel is delighted, and so am I, which is two of us, statistically a majority! Come in, mind the mixtures." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Not now, the mixture's at a critical temperature, and the squirrel has advised me to be careful with you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Not you again! The mixture's at a critical temperature, and the squirrel has advised me to be careful with you." },
     { id = "g_default", text = "Not now, not now, the mixture's at a critical temperature! Oh, it's a person. Come in, then, and don't touch the green one." },
     { id = "g_back", when = { metBefore = true }, text = "Aha, the visitor! The squirrel said you'd be back, and the squirrel is right roughly sixty-two percent of the time." },
     { id = "g_zanzil", when = { questActive = TODO_QUEST("The Touch of Zanzil") }, text = "Osborne sent you down, did he? Then it's Zanzil's touch you're carrying, and we've work to do before it spreads." },
@@ -502,7 +502,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, my generous friend! The stockpile's healthier for your visits, and the barracks are warmer, and I'm in a far better mood." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you've brought cloth, I'll count it, and if you've brought only good wishes, I'm afraid they don't keep a soldier warm." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hello again. If you've brought cloth, I'll count it, and if you've brought only good wishes, I'm afraid they don't keep a soldier warm." },
     { id = "g_default", text = "Friend, Stormwind needs your assistance and your generosity! Our stockpile of textiles has run critically low, and every bolt helps." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back, friend! Have you brought cloth, or just good wishes? I'll take both, but the cloth spends better." },
     { id = "g_wool", when = { questActive = TODO_QUEST("A Donation of Wool") }, text = "Wool, wool, wool. The barracks wear through it faster than the sheep can grow it, so bring it in whenever you have it." },
@@ -970,7 +970,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite contributor, back again! Your table's free and the lamp's trimmed, and I'm hoping you've a book under your arm." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you've brought a book, I'll look at it, and if you haven't, please keep your voice down in the reading room." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Shh. Hello. If you've brought a book, I'll look at it, and if you haven't, please keep your voice down in the reading room." },
     { id = "g_x1", when = { class = "MAGE" }, text = "Ah, one of the Sanctum's own. Have you brought me a book, or have you come to ask for one?" },
     { id = "g_x2", when = { questDone = TODO_QUEST("Reading Room") }, text = "Welcome back to the reading room. Your table's free, and I've kept the lamp trimmed." },
     { id = "g_default", text = "Welcome to the Sanctum's library. Do you have a book for me? Everyone always seems to have a book for me, except when I ask." },

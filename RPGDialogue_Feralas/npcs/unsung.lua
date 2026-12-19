@@ -249,7 +249,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I hope not, because everything I sell has been through the ground or the sea before it reaches my shelves. If the spirits have objections, they've kept them from me so far." } },
+      lines = { { id = "xdsham_default", text = "Elune forbid, because everything I sell has been through the ground or the sea before it reaches my shelves. If the spirits have objections, they've kept them from me so far." } },
       choices = {
         { text = "Use what the land gives, but count it and waste nothing.", next = "BACK", reply = "I have always worked so. My mother kept the stores at Auberdine the same way, and she never once ran short of thread.", fx = { align = { order = 1 } } },
         { text = "The land's gifts are free. Take what you need.", next = "BACK", reply = "Free from the land, perhaps, but never free from the boatmen who bring them, so I will keep counting.", fx = { align = { order = -1 } } },
@@ -272,7 +272,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Bear and wolf for the cloaks, and anything thick enough to turn an ogre's club, brought in dry. And keep {pet} away from the stacked hides, please, because a beast that smells fresh leather tends to want to taste it." },
       },
       choices = {
-        { text = "Take only what the land can spare.", next = "BACK", reply = "That is the old way, and the right one. My shelves will be emptier for it, but I would rather explain an empty shelf than an empty forest.", fx = { align = { honor = 1 } } },
+        { text = "Take only what the land can spare.", next = "BACK", reply = "You speak the old way, and the right one. My shelves will be emptier for it, but I would rather explain an empty shelf than an empty forest.", fx = { align = { honor = 1 } } },
         { text = "The woods are full of beasts. Take all you can carry.", next = "BACK", reply = "Then carry them back dry, at least, because a wet hide is no use to anyone on this isle.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -513,7 +513,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Patience, first, because nothing grows faster for being shouted at. Then that the land has its own magic, older than any spell, and it gives freely to those who ask it with respect." } },
       choices = {
         { text = "The land's magic should be studied and understood.", next = "BACK", reply = "Studied, perhaps, but with respect, and never by tearing it apart to see how it works.", fx = { align = { order = -1 } } },
-        { text = "Some magic is meant to be respected, not studied.", next = "BACK", reply = "That is the wiser answer, and the Earth Mother would smile at it, as I do.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Some magic is meant to be respected, not studied.", next = "BACK", reply = "Wisely answered, and the Earth Mother would smile at it, as I do.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Can we turn to something else, Ruw?", next = "BACK" },
       },
     },
@@ -807,7 +807,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Not with lightning, if that's what you're asking, but a hunter who wastes the beast finds the next one harder to track. The Woodpaw gnolls waste everything they kill, and you'll notice how the forest treats them." } },
       choices = {
-        { text = "Honour the hunt, and take everything the beast can give.", next = "BACK", reply = "That is the old way, and the spirits honour it, and so do I, for whatever an old skinner's honour is worth.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Honour the hunt, and take everything the beast can give.", next = "BACK", reply = "Such is the old way, and the spirits honour it, and so do I, for whatever an old skinner's honour is worth.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The spirits don't count skins. Take what's useful and move on.", next = "BACK", reply = "Perhaps they don't, but I do, and I have seen the wolves leave a valley where hunters left the carcasses to rot. You will see it too, if you hunt here long enough.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -821,7 +821,7 @@ P:NPC {
     cairne = { { id = "tp_cairne", text = "Cairne taught our people to hunt with respect and to waste nothing, and I teach what he taught me. I have been at it forty summers, and I still learn something from every hide." } },
     grimtotem = { { id = "tp_grimtotem", text = "The Grimtotem skin for sport and leave the meat to rot, and it shames every tauren who sees it. They are no kin of mine." } },
     dire_maul = { { id = "tp_dire_maul", text = "The beasts that roam near Dire Maul are fat on the ogres' scraps, and their hides are thick. Go carefully, and come back with something worth the walk." } },
-    _none = { { id = "tp_none", text = "I don't know. I know knives and hides, and the thanks owed to the beast, not that." } },
+    _none = { { id = "tp_none", text = "Not mine to say. I know knives and hides, and the thanks owed to the beast, not that." } },
   },
 }
 
@@ -866,7 +866,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Grimtotem in the Needles, centaur on the edge of the Barrens, and ogres once we're back under the trees, all of them wanting kodo and cloth. A warrior who stays by the wagons is worth more to me than ten who chase off after every raider." } },
       choices = {
-        { text = "A guard stays with the wagons. Chasing raiders is foolish.", next = "BACK", reply = "That is the kind of guard I want, and you will find my wagons a good place to stand.", fx = { align = { order = 1 } } },
+        { text = "A guard stays with the wagons. Chasing raiders is foolish.", next = "BACK", reply = "Now there's the kind of guard I want, and you will find my wagons a good place to stand.", fx = { align = { order = 1 } } },
         { text = "Kill the raiders before they ever reach the wagons.", next = "BACK", reply = "Kill them if you can, but if you do not come back, my wagons will be the ones without a guard.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -930,7 +930,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Long are the Earth Mother's roads, friend, so I'm in no hurry." },
-        { id = "h_again2", text = "I'm only counting, and a tauren can count and listen at once." },
+        { id = "h_again2", text = "A tauren can count and listen at once, so go on." },
       },
       choices = {
         { text = "The caravan through the Needles is brave work.", next = "BACK", reply = "It is. Every bolt of thread is hard-won.", fx = { align = { honor = 1 } } },

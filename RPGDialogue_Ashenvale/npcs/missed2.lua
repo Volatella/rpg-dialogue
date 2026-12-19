@@ -153,7 +153,7 @@ P:NPC {
     w_battle2 = {
       lines = {
         { id = "w_battle2_default", text = "Then my name goes on the runner's list, and some young grunt hears it and wants to be me. That is not the worst way to be remembered. But I would rather come back. I have not yet eaten Kaylisk's good stew, the one she makes for victories." },
-        { id = "w_battle2_w1", when = { class = "WARRIOR" }, text = "You are a warrior. Have you ever charged a line? Tell me what it feels like, the moment before. Nobody here will." },
+        { id = "w_battle2_w1", when = { class = "WARRIOR" }, text = "Warrior, yes? Have you ever charged a line? Tell me what it feels like, the moment before. Nobody here will." },
       },
       choices = {
         { text = "Glory is earned, not sought.", next = "BACK", fx = { align = { honor = 1 } }, reply = "Hm. I will earn it, and stop seeking. Ertog would say the same." },
@@ -1017,7 +1017,7 @@ P:NPC {
     w_enjoy2 = {
       lines = {
         { id = "w_enjoy2_default", text = "Then I have learned something, which is more valuable still, and the elves' sacred weeds are somewhat less sacred. The Society does not reward failure, but it reads it carefully. So do I. It is the only honest part of the work." },
-        { id = "w_enjoy2_w1", when = { profession = "Alchemy" }, text = "You are an alchemist yourself. Tell me: have you ever made something that should not have worked, and did? Write it down. I would like to read it." },
+        { id = "w_enjoy2_w1", when = { profession = "Alchemy" }, text = "Ah, a fellow alchemist. Tell me: have you ever made something that should not have worked, and did? Write it down. I would like to read it." },
       },
       choices = {
         { text = "Knowledge has a price.", next = "BACK", fx = { align = { order = 1 } }, reply = "Everything has a price. I simply keep better records than most." },
@@ -1027,7 +1027,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I was a physician's assistant in Lordaeron before the Plague. Death has improved my focus considerably." } },
+    background = { { id = "tp_bg", text = "Before the Plague, I assisted a physician in Lordaeron. Death has improved my focus considerably." } },
     cenarion_circle = { { id = "tp_cc", text = "Druids, who believe plants have feelings. I have dissected a great many plants and found none." } },
     _none = { { id = "tp_none", text = "That is not my field, and I do not guess outside it. Ask at Splintertree." } },
   },
@@ -1130,7 +1130,7 @@ P:NPC {
       choices = { { text = "Mad druids. I will go carefully. Something else.", next = "BACK" } },
     },
     title = {
-      lines = { { id = "t_default", text = "I was a soldier of Lordaeron, and the Scourge made me kill for it until the Dark Lady broke its hold. I have been repaying the Lich King ever since, one of his creatures at a time, and the title keeps the count." } },
+      lines = { { id = "t_default", text = "Lordaeron made me a soldier, and the Scourge made me kill for it until the Dark Lady broke its hold. I have been repaying the Lich King ever since, one of his creatures at a time, and the title keeps the count." } },
       choices = {
         { text = "May the count grow long.", next = "BACK", reply = "It will. I have nothing else to do with eternity." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },

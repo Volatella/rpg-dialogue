@@ -437,7 +437,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back for more salt? Good, there's a fresh sack in, for ye must be skinnin' half the Hinterlands." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Salt's salt an' the price is the price, so there'll be no hagglin' from ye today." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph, it's you. Salt's salt an' the price is the price, so there'll be no hagglin' from ye today." },
     { id = "g_default", text = "Salt, thread, dye an' the odd hide. If ye're makin' somethin', I've got what ye need." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more salt? Ye must be skinnin' every beast between here an' the Overlook Cliffs." },
     { id = "g_lw", when = { profession = "Leatherworking" }, text = "A leatherworker. Good, I've salt an' thread an' dye, an' ye'll know what tae do wi' all three." },
@@ -587,7 +587,7 @@ P:NPC {
       lines = { { id = "dk_default", key = true, text = "He makes the wonders, an' I make sure he's got the salt tae make them, an' I get none o' the stories told about me. He's a fine craftsman an' a terrible man for payin' on time." } },
       choices = {
         { text = "Charge him interest. Business is business.", next = "BACK", reply = "Interest, is it? He'd faint. Still, it's a thought, an' I'll keep it in my back pocket.", fx = { align = { honor = -1 } } },
-        { text = "Friends shouldn't count every copper between them.", next = "BACK", reply = "Aye, that's the way o' it, an' I'd no' change it. He'd do the same for me, eventually.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Friends shouldn't count every copper between them.", next = "BACK", reply = "That's how it goes wi' us, an' I'd no' change it. He'd do the same for me, eventually.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

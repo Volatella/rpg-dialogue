@@ -126,7 +126,7 @@ P:NPC {
       },
     },
     edana_heart = {
-      lines = { { id = "eh_default", text = "That is the story, and if it is true, I would like to hold it in my hand. Only then will I know she is dead and not waiting in some other tree." } },
+      lines = { { id = "eh_default", text = "So the story goes, and if it is true, I would like to hold it in my hand. Only then will I know she is dead and not waiting in some other tree." } },
       choices = { { text = "I'll bring it to you.", next = "BACK", fx = { affinity = 1 } } },
     },
     hunting = {

@@ -178,7 +178,7 @@ P:NPC {
         { id = "xs_default", text = "A smith! Then look here: you grind the claw from the inside, never the outside, or the edge splits along the grain. Stonard's smiths laughed at me for using claws until they saw what they could do." },
       },
       choices = {
-        { text = "Good craft is good craft, whatever it's made from.", next = "BACK", reply = "You're the first smith who's said so without laughing. Come back and I'll show you the grinding.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Good craft is good craft, whatever it's made from.", next = "BACK", reply = "No other smith has said so without laughing. Come back and I'll show you the grinding.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I'll stick to proper steel, thanks.", next = "BACK", reply = "Suit yourself, but steel rusts on this beach before supper. Come back when your blade's orange.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -192,7 +192,7 @@ P:NPC {
     grievance = {
       { id = "dp_gv", text = "You've been rude, and the stew doesn't forgive rudeness." },
     },
-    background = { { id = "tp_ba", text = "I'm a cook who learned smithing because nobody else on this beach would. My father beat iron for the Horde before the camps, so it was in the blood, mostly." } },
+    background = { { id = "tp_ba", text = "Cooking was my trade, and I learned smithing because nobody else on this beach would. My father beat iron for the Horde before the camps, so it was in the blood, mostly." } },
     advice = { { id = "tp_ad", text = "Never eat anything that comes out of the sea with a face like a murloc's." } },
     thrall = { { id = "tp_thrall", text = "The Warchief would like my stew, I'm sure of it. Nobody's ever told him about it, which is a crime." } },
     second_war = { { id = "tp_second_war", text = "I cooked for the Horde in the Second War, and I learned smithing then because the smiths kept getting killed. It's worked out, mostly." } },

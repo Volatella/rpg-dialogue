@@ -16,7 +16,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I've been practising the parry you watched me botch, and I'd like a fair witness to my improvement." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I've written your name in my little book, I'm afraid, and not on the page you'd like." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, yes, you. I've written your name in my little book, I'm afraid, and not on the page you'd like." },
     { id = "g_default", text = "Good day. I can talk for as long as the sergeant is shouting at Travist, which is usually a fair while." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again. I've improved since you saw me last, though the sergeant hasn't noticed and the dummy hasn't either." },
     { id = "g_mage", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, text = "You've a scholar's hands, as I had once. Tell me, does it ever stop feeling absurd to be sent to war?" },
@@ -158,7 +158,7 @@ P:NPC {
     brill = { { id = "ytp_brill", text = "I could tell you who owed what to whom in Brill, if any of them were still alive to collect." } },
     sergeant_houser = { { id = "ytp_houser", text = "The sergeant is loud, correct and impossible to argue with, which is a dreadful combination." } },
     background = { { id = "tp_bg", text = "A parish clerk, and now a recruit. I've simply moved from recording the dead to joining them, and then to adding to them." } },
-    _none = { { id = "tp_none", text = "I don't know, and I'd rather not guess, because I'd only end up arguing both sides of it." } },
+    _none = { { id = "tp_none", text = "I honestly can't tell you, and I'd rather not guess, because I'd only end up arguing both sides of it." } },
   },
 }
 
@@ -760,7 +760,7 @@ P:NPC {
     nicholas_atwood = { { id = "ytp_nick", text = "Nicholas sells guns in the War Quarter. He's my uncle's cousin, and the only family I've got left." } },
     scarlet_monastery = { { id = "ytp_sm", text = "The Monastery walls make good targets. The men on them make better ones." } },
     background = { { id = "tp_bg", text = "An Atwood of Lordaeron, and we were gunsmiths to the gentry. I was meant to marry well and never touch the stock, and look how that turned out." } },
-    _none = { { id = "tp_none", text = "I don't know. If it can't be shot at, I've not studied it." } },
+    _none = { { id = "tp_none", text = "Not my field. If it can't be shot at, I've not studied it." } },
   },
 }
 
@@ -779,7 +779,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Walk on someone else's left today. My right hand's in a mood, and it remembers you." },
     { id = "g_default", text = "Walk on my left if you're going to walk with me, because the right hand likes its room." },
     { id = "g_back", when = { metBefore = true }, text = "Creeping up on me again, are you? You've a nerve, coming up from behind a second time, and I rather like it." },
-    { id = "g_rogue", when = { class = "ROGUE" }, text = "You're one of Carkad's, or you'd like to be. Keep your hands out of your sleeves while we talk, and we'll get along." },
+    { id = "g_rogue", when = { class = "ROGUE" }, text = "Carkad's, are you, or one who'd like to be? Keep your hands out of your sleeves while we talk, and we'll get along." },
   },
   notice = {
     { id = "n_stealth", cat = "stealth", when = { class = "ROGUE" },
@@ -811,7 +811,7 @@ P:NPC {
       },
       choices = {
         { text = "On the day, every time.", next = "BACK", reply = "Ha. We'll never meet on business, you and I, which is the best kind of friendship I have.", fx = { trait = { honest = 1 } } },
-        { text = "They can come and find me.", next = "BACK", reply = "Then I'll hope they don't send me, because I'm very good at finding, and you're very easy to describe.", fx = { trait = { proud = 1 } } },
+        { text = "They can come and find me.", next = "BACK", reply = "Let's hope they don't send me, then, because I'm very good at finding, and you're very easy to describe.", fx = { trait = { proud = 1 } } },
         { text = "Why should my habits interest you?", next = "x3_debts2" },
       },
     },

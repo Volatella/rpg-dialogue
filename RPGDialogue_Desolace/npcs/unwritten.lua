@@ -483,7 +483,7 @@ P:NPC {
   nodes = {
     y_hist = {
       lines = {
-        { id = "y_y_hist", text = "I was a fisherman on de Echo Isles before de sea witch came. Thrall saved us, and Vol'jin brought us to Kalimdor. When he asked for guards for dis village, I came. De fish here be different, but de sea be de same." },
+        { id = "y_y_hist", text = "Before de sea witch came, I fished off de Echo Isles. Thrall saved us, and Vol'jin brought us to Kalimdor. When he asked for guards for dis village, I came. De fish here be different, but de sea be de same." },
       },
       choices = {
         { text = "Vol'jin chose well, bringing the Darkspear here.", next = "BACK", reply = "He did, mon. Shadowprey be home now, thanks to him and Thrall.", fx = { align = { order = 1 } } },

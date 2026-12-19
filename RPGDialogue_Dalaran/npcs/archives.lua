@@ -220,7 +220,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "I know what's in these cases and a good deal about the man who owned them. Ask, and I'll answer what an archivist may." } },
-    background = { { id = "tp_bg", text = "I was a clerk in the Violet Citadel before the fall and an archivist after it, because someone had to know what all the broken things had been." } },
+    background = { { id = "tp_bg", text = "Before the fall I kept records in the Violet Citadel, and after it I became their archivist, because someone had to know what all the broken things had been." } },
     advice = { { id = "tp_ad", text = "Write things down, {class}, and date them. You'd be amazed how much of history is lost to people who were sure they'd remember." } },
     _none = { { id = "tp_none", text = "That isn't in my catalogue, I'm afraid. Try Anvilhand at the Exhibit; he collects odder things than I do." } },
   },
@@ -305,7 +305,7 @@ P:NPC {
         { id = "le_default", text = "A leash, a shield, a club for keepin' secrets, it's been all three dependin' on the century. I've seen the letters from both sides, and I still can't tell ye whether the city's better for it." },
       },
       choices = {
-        { text = "Magic that strong needs a council watching it.", next = "BACK", reply = "Aye, that's the Kirin Tor's own answer, and I'd not argue with ye in front of them, though I've read a few letters that'd make ye wonder who watches the watchers.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Magic that strong needs a council watching it.", next = "BACK", reply = "That's the Kirin Tor's own answer, word for word, and I'd not argue with ye in front of them, though I've read a few letters that'd make ye wonder who watches the watchers.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "No council should tell a mage what to study.", next = "BACK", reply = "Ha! Ye'd have got on famously with half the magi in my letters, and every one of them came to a bad end. Mind which half ye're joinin', {g:lad|lass}.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

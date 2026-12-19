@@ -99,7 +99,7 @@ P:NPC {
       choices = { { text = "Bold of you. Something else.", next = "BACK" } },
     },
     goblins = {
-      lines = { { id = "gb_default", text = "It is the oldest trade we have, friend. Every cartel watches every other cartel, and the only shame in it is getting caught." } },
+      lines = { { id = "gb_default", text = "Spying's the oldest trade we've got, friend. Every cartel watches every other cartel, and the only shame in it is getting caught." } },
       choices = { { text = "Then don't get caught.", next = "BACK" } },
     },
     ylong = {
@@ -312,7 +312,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", text = "I'm the taskmaster here, as far as the goblins know. They pay me to crack a whip over their miners, and I am very good at it, so nobody asks where I came from." },
+        { id = "h_default", text = "As far as the goblins know, I'm the taskmaster here. They pay me to crack a whip over their miners, and I am very good at it, so nobody asks where I came from." },
         { id = "h_q", when = { questActive = TODO_QUEST("Deep Cover") }, text = "So Orgrimmar sent you. Good, for I have been wearing this harness long enough to forget whose side I am on." },
       },
       again = {
@@ -372,7 +372,7 @@ P:NPC {
     },
     fz_li_cost = {
       lines = {
-        { id = "fzlc_default", text = "You sound like my grandmother. She'd have liked you. I'll remember that, the next time I catch myself enjoying the foreman's jokes." },
+        { id = "fzlc_default", text = "My grandmother used to say that. She'd have liked you. I'll remember that, the next time I catch myself enjoying the foreman's jokes." },
       },
       choices = {
         { text = "Good.", next = "BACK", fx = { affinity = 1 } },
@@ -449,7 +449,7 @@ P:NPC {
       },
       choices = {
         { text = "Then you're doing honourable work.", next = "BACK", reply = "Honourable? No. Useful. I'll settle for that.", fx = { align = { honor = 1 } } },
-        { text = "Spies don't earn redemption, only pay.", next = "BACK", reply = "Then I'll take the pay and keep the guilt. Get back to work.", fx = { align = { honor = -1 } } },
+        { text = "Spies don't earn redemption, only pay.", next = "BACK", reply = "Fine by me. I'll take the pay and keep the guilt. Get back to work.", fx = { align = { honor = -1 } } },
       },
     },
     yexile = {
@@ -1737,7 +1737,7 @@ P:NPC {
       },
       choices = {
         { text = "Rules keep people alive. Move your crate outside.", next = "BACK", reply = "Outside, where the sun can cook it? You don't know powder, pal.", fx = { align = { order = 1 } } },
-        { text = "A town should be free to have its fun.", next = "BACK", reply = "Now that's a customer talkin'! Freedom and fireworks, chum.", fx = { align = { order = -1 } } },
+        { text = "A town should be free to have its fun.", next = "BACK", reply = "Hoo! There's a customer talkin'! Freedom and fireworks, chum.", fx = { align = { order = -1 } } },
       },
     },
     xpowder = {
@@ -2707,7 +2707,7 @@ P:NPC {
         { id = "yyorcs_d", text = "Sometimes, on the slow nights. Lady Proudmoore says the orcs of Durotar aren't the ones who burned Lordaeron, and I believe her, mostly. But a cannon doesn't ask who it's aiming at." },
       },
       choices = {
-        { text = "Lady Proudmoore's right. Peace is worth the risk.", next = "BACK", reply = "I hope so. I'd like to visit Ratchet one day without a gun.", fx = { align = { order = -1 } } },
+        { text = "Lady Proudmoore's right. Peace is worth the risk.", next = "BACK", reply = "Here's hoping. I'd like to visit Ratchet one day without a gun.", fx = { align = { order = -1 } } },
         { text = "Trust your orders and your gun, not your hopes.", next = "BACK", reply = "Smythe would kiss you for that. Well, he'd nod, which is the same thing.", fx = { align = { order = 1 } } },
       },
     },
@@ -2769,7 +2769,7 @@ P:NPC {
     },
     x4_horde = {
       lines = {
-        { id = "x4_horde_1", text = "I'm a digger, {g:lad|lass}, not a rifleman, and you've no' drawn on me yet. If the Horde wanted me dead, there's easier ways than a chat by a trench, so I'll talk till you show me otherwise." },
+        { id = "x4_horde_1", text = "I dig, {g:lad|lass}, I dinnae shoot, and you've no' drawn on me yet. If the Horde wanted me dead, there's easier ways than a chat by a trench, so I'll talk till you show me otherwise." },
       },
       choices = {
         { text = "Not all dwarves think like you.", next = "x4_horde2" },
@@ -2881,7 +2881,7 @@ P:NPC {
         { id = "x_xrelic", text = "Aye, or a troll's, or somethin' older than both. I'm a digger, not a scholar, so I'll leave the guessin' to the Explorers' League and keep my head down." },
       },
       choices = {
-        { text = "Whatever you find belongs to Ironforge. Keep digging.", next = "BACK", reply = "You sound like the foreman's own conscience. Aye, I'll keep at it.", fx = { align = { order = 1 } } },
+        { text = "Whatever you find belongs to Ironforge. Keep digging.", next = "BACK", reply = "That's the foreman's own conscience talkin'. Aye, I'll keep at it.", fx = { align = { order = 1 } } },
         { text = "Whatever you find belongs to this land.", next = "BACK", reply = "The tauren would thank ye for that. I'm nae sure I can afford to.", fx = { align = { order = -1 } } },
       },
     },
@@ -3020,7 +3020,7 @@ P:NPC {
       },
       choices = {
         { text = "Then close the deep shafts until they're safe.", next = "BACK", reply = "Ye sound like my own mother. Aye, perhaps I should, and hang what Ironforge says.", fx = { align = { order = -1 } } },
-        { text = "Keep digging. Ironforge needs what's down there.", next = "BACK", reply = "Aye, that's the order, and I'll keep followin' it till it buries me.", fx = { align = { order = 1 } } },
+        { text = "Keep digging. Ironforge needs what's down there.", next = "BACK", reply = "Right ye are, that's the order, and I'll keep followin' it till it buries me.", fx = { align = { order = 1 } } },
       },
     },
     ypay = {
@@ -3044,7 +3044,7 @@ P:NPC {
     ystone = {
       narr = "He lowers his voice, and his eyes go to the dark mouth of the shaft.",
       lines = {
-        { id = "yystone_d", text = "I'm a foreman, nae a scholar, so ye'll get my own guess and nae more. The cuttings are old, older than the keep, and the diggers have started callin' the deep shaft the cold hole. None of them will work it alone." },
+        { id = "yystone_d", text = "Ye'll get a foreman's guess, nae a scholar's, and nae more. The cuttings are old, older than the keep, and the diggers have started callin' the deep shaft the cold hole. None of them will work it alone." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -3559,7 +3559,7 @@ P:NPC {
       choices = { { text = "I will.", next = "BACK", fx = { affinity = 1 } } },
     },
     stay = {
-      lines = { { id = "s_default", text = "I am not yet ready to leave, and I have watched this land too long to stop now. The winds of the Barrens are lonely, but they are kind to those who wait." } },
+      lines = { { id = "s_default", text = "My time to leave has not yet come, and I have watched this land too long to stop now. The winds of the Barrens are lonely, but they are kind to those who wait." } },
       choices = { { text = "Thank you for keeping watch.", next = "BACK" } },
     },
     xonce = {
@@ -4030,7 +4030,7 @@ P:NPC {
     },
     xcross = {
       lines = {
-        { id = "x_xcross", text = "It is the heart of the Barrens, where every road meets and every caravan stops. Lose the Crossroads and the Horde is cut in half, so we guard it like our own blood." },
+        { id = "x_xcross", text = "The Crossroads is the heart of the Barrens, where every road meets and every caravan stops. Lose the Crossroads and the Horde is cut in half, so we guard it like our own blood." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },

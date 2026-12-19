@@ -253,7 +253,7 @@ P:NPC {
       },
     },
     xcl_gnome2 = {
-      lines = { { id = "xcl_gnome2_default", text = "I don't know for certain, and that's what keeps me at my blueprints all night. He was still in the city when the troggs came and the radiation went up, and something got into his logic that shouldn't have, so now he goes on being helpful in all the wrong ways." } },
+      lines = { { id = "xcl_gnome2_default", text = "Nobody knows for certain, and that's what keeps me at my blueprints all night. He was still in the city when the troggs came and the radiation went up, and something got into his logic that shouldn't have, so now he goes on being helpful in all the wrong ways." } },
       choices = {
         { text = "I'm sorry about Techbot, Tinkmaster.", next = "BACK" },
       },
@@ -515,7 +515,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "Engineers talk, endlessly and about everything. Here's what's stuck in my head." } },
-    background = { { id = "tp_bg", text = "I'm the Tinkmaster, which means I'm in charge of gnomish engineering and the pledge that keeps it ours. Before the fall I had a workshop; now I have a corner." } },
+    background = { { id = "tp_bg", text = "As Tinkmaster, I'm in charge of gnomish engineering and the pledge that keeps it ours. Before the fall I had a workshop; now I have a corner." } },
     advice = { { id = "tp_ad", text = "Test it on a dummy first. Ideally a dummy that isn't you.", next = "discipline" } },
     gnomeregan = { { id = "tp_gnomeregan", text = "Our city, poisoned and full of troggs, and Techbot still down there somewhere.", next = "techbot" } },
     dalaran = { { id = "tp_dalaran", text = "Dalaran's mages build arcane constructs that walk and guard and never tire, and I'd love to compare one with Techbot's old schematics. They'd never let a gnome near one with a screwdriver, of course, and they'd be quite right." } },
@@ -805,7 +805,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite visitor! Come in, come in, I've made a tiny improvement to the crucible, and you're the only one patient enough to admire it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Please don't touch the crucible, or the anvil, or that, and especially not that, and then we'll get on fine." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah! You're back. Please don't touch the crucible, or the anvil, or that, and especially not that, and then we'll get on fine." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human! Don't touch the crucible, please, and no, it isn't a toy, though thank you for asking before you didn't ask, if you see what I mean." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "klockmort_human_soft" }, priority = 10,
@@ -1174,7 +1174,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, comrade! The movement's stronger every time you come back, and I can feel it, right here where my hair used to be." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you've come to join the cause, welcome, and if you've come to stare at my head, the door's behind you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. If you've come to join the cause, welcome, and if you've come to stare at my head, the door's behind you." },
     { id = "g_home", text = "Where troggs and leper gnomes roam stands our home, Gnomeregan! We must make our stand, friend!" },
     { id = "g_back", when = { metBefore = true }, text = "Back for orders? Good, because the movement needs everyone!" },
     { id = "g_gnomeregan_resolved", when = { thread = { id = "gnomeregan_lost", state = "resolved" } }, text = "The High Tinker stood up at the assembly and said the order was his too, and you could have heard a cog drop! The arguing's stopped, mostly, and the planning's started, which is much louder." },

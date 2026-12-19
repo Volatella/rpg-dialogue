@@ -201,7 +201,7 @@ P:NPC {
         { id = "h_again", text = "Say it plain, and mind the pick." },
       },
       choices = {
-        { text = "A miner should leave a vein alone if someone's already working it.", next = "BACK", reply = "Aye, that's the old rule, and it's kept more miners alive than any pick ever has.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A miner should leave a vein alone if someone's already working it.", next = "BACK", reply = "That's the old rule, and it's kept more miners alive than any pick ever has.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "If they're not at the vein right now, the ore is mine.", next = "BACK", reply = "Try that near Ambermill and the mages will settle the claim for you, and they aren't gentle about it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me mining.", next = "BUSINESS" },
         { text = "Where's the good ore around here?", next = "ore" },

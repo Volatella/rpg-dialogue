@@ -60,7 +60,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "The work keeps, for a little while. What else did you want?" },
-        { id = "h_again2", text = "I'm only counting buckles. What is it?" },
+        { id = "h_again2", text = "Buckles can be counted later. What is it?" },
         { id = "h_again3", text = "Anything more? I'll keep one eye on the window while we talk." },
       },
       choices = {
@@ -181,7 +181,7 @@ P:NPC {
     work_horde = {
       big = true,
       lines = {
-        { id = "wh_default", text = "Some of the young ones on the Drag say an orc who doesn't fight is half an orc, and they say it loudly near my window. I think they've never seen what the fighting cost. Which of us is right, do you think?" },
+        { id = "wh_default", text = "The young ones on the Drag like to say an orc who doesn't fight is half an orc, and they say it loudly near my window. I think they've never seen what the fighting cost. Which of us is right, do you think?" },
       },
       choices = {
         { text = "You've served. Let the loud ones earn their scars first.", next = "BACK", reply = "It's good to hear it from someone else, for I've said it to myself often enough. Let them earn their scars, and then we'll talk.", fx = { align = { honor = 1 }, affinity = 1 } },

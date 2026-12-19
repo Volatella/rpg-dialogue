@@ -29,7 +29,7 @@ P:NPC {
     op_dwarves = {
       lines = {
         { id = "opd_q", text = "You've seen them, I think, or you've seen their kin in other lands. Before I decide anything about Bael'dun, I'd hear what you think of the dwarves." },
-        { id = "opd_q_dw", when = { race = "Dwarf" }, text = "You're one of them, and you came to me openly, so I'll ask you openly. What do you think of your own people's digging in Mulgore?" },
+        { id = "opd_q_dw", when = { race = "Dwarf" }, text = "You came to me openly, dwarf, so I'll ask you openly. What do you think of your own people's digging in Mulgore?" },
       },
       choices = {
         { text = "Most dwarves are honest folk. Bael'dun is the exception, not the rule.", next = "op_dwarves_r1", fx = { affinity = 1, align = { light = 1 }, opinion = { dwarves = "respect" } } },
@@ -76,7 +76,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Not as much as the dwarves digging to the north. They carry the Light too, I'm told, and they tear the earth open without asking. You I'll watch, but if you help us guard the road, I'll count you as a friend of the braves." } },
       choices = {
         { text = "I'll guard the road with you, Morin.", next = "BACK", reply = "You are welcome on my road, Light or no Light. The braves will be glad of another spear, or hammer, or whatever it is you carry.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll guard what I choose, not your road.", next = "BACK", reply = "Then I'll watch you and the dwarves both, and trust neither. The road needs guarding, whoever chooses to do it.", fx = { align = { order = -1 } } },
+        { text = "I'll guard what I choose, not your road.", next = "BACK", reply = "I'll watch you and the dwarves both, then, and trust neither. The road needs guarding, whoever chooses to do it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -162,7 +162,7 @@ P:NPC {
           text = "The caravan lies broken by the road to the north. Search it, and tell me what you find, because the dead deserve to be known." },
         { id = "h_dig", when = { questActive = TODO_QUEST("Dwarven Digging") },
           text = "The dwarves at Bael'dun dig without asking the land's leave. Bring me proof of what they seek, so the elders can judge it." },
-        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "You are a shaman, so you must feel what the strangers to the north are doing to the earth, as surely as I see it." },
+        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "The earth speaks to you as well, shaman, so you must feel what the strangers to the north are doing to the earth, as surely as I see it." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "The braves of Bloodhoof could use a warrior's arm on the road, because the dwarves at Bael'dun do not leave their camp unguarded." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "Your eyes are what I need on this road, hunter, because the tracks around the ravaged caravan don't match any beast I know." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "The braves who survived the ravaged caravan could have used a priest, and so could the ones who didn't." },
@@ -271,7 +271,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "Not quite, I think, because a druid asks the land to mend itself and a priest asks something greater to mend it for them. Both are still asking, though, and I have never thought the land minded who did the asking, so long as it was asked kindly." } },
       choices = {
         { text = "Then we're kin in the asking, Gennia.", next = "BACK", reply = "We are, and it's good to find kin in strange places. Ask kindly, and the land will answer us both.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "My prayers don't ask. They command.", next = "BACK", reply = "I hope whatever you command is a kind master. The land does not like being commanded, and I suspect your Light doesn't either.", fx = { align = { light = -1 } } },
+        { text = "My prayers don't ask. They command.", next = "BACK", reply = "Let us hope whatever you command is a kind master. The land does not like being commanded, and I suspect your Light doesn't either.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Gennia.", next = "BACK" },
       },
     },
@@ -442,7 +442,7 @@ P:NPC {
     },
   },
   topics = {
-    _none = { { id = "tp_none", text = "That is not something the land has told me, little one. Sit with the Earth Mother a while; she may." } },
+    _none = { { id = "tp_none", text = "The land hasn't told me that, little one. Sit with the Earth Mother a while; she may." } },
     emerald_dream = { { id = "tp_emerald_dream", text = "The Emerald Dream is a green world beneath this one, and a druid learns to walk it in sleep. The night elves taught us the way, and I teach it to the young." } },
     elune = { { id = "tp_elune", text = "The night elves pray to Elune, the moon, and the tauren call her Mu'sha, the Earth Mother's eye. I find it comforting that our faiths agree on something so beautiful." } },
     cairne = { { id = "tp_cairne", text = "Cairne is a great friend to the druids, and he gave Hamuul a place on the bluff to teach us. Without him, the tauren would have no druids at all." } },
@@ -513,7 +513,7 @@ P:NPC {
         { id = "xrogue_default", text = "Does he, now? I'd like to believe that, but I've met more than one rogue on the bluffs who took all he could carry and thanked nobody, so if you mean it, show me by how you walk the plains." },
       },
       choices = {
-        { text = "I mean it. I take only what I need.", next = "BACK", reply = "Then I'll watch you walk the plains, rogue, and I hope to be proven wrong about your kind.", fx = { align = { light = 1 } } },
+        { text = "I mean it. I take only what I need.", next = "BACK", reply = "Walk the plains, then, rogue, and I'll watch, and I hope to be proven wrong about your kind.", fx = { align = { light = 1 } } },
         { text = "I take what I can. The plains won't miss it.", next = "BACK", reply = "The plains miss everything, rogue, they just don't say so. Take only what you need, or find somewhere else to hunt.", fx = { align = { light = -1 } } },
         { text = "What makes a good hunter?", next = "good" },
         { text = "Where does the hunter's road lead from Bloodhoof?", next = "y_road", when = { class = "HUNTER" } },
@@ -542,8 +542,8 @@ P:NPC {
     xwarlock = {
       big = true,
       lines = {
-        { id = "xwarlock_default", text = "I'm a hunter, so I can only tell you what I know of companions, which is that a beast trusts you as far as you've earned it. I don't think your sort of creature trusts at all, so I'd keep it bound tightly and never forget what it is." },
-        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "I'm a hunter, so I watch companions, and yours has never once looked to you since you sat down, only at everything else. A beast trusts you as far as you've earned it, but I don't think demons trust at all, so keep that one bound tightly." },
+        { id = "xwarlock_default", text = "Companions are what I know, so I can only tell you that a beast trusts you as far as you've earned it. I don't think your sort of creature trusts at all, so I'd keep it bound tightly and never forget what it is." },
+        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "I watch companions for a living, and yours has never once looked to you since you sat down, only at everything else. A beast trusts you as far as you've earned it, but I don't think demons trust at all, so keep that one bound tightly." },
       },
       choices = {
         { text = "I'll keep it bound tightly, Yaw.", next = "BACK", reply = "Good, that's wise, and the beasts will be glad of it. My hawk won't come down while it's near.", fx = { align = { order = 1 } } },
@@ -666,7 +666,7 @@ P:NPC {
       big = true,
       lines = { { id = "yc2_default", text = "He took what the Earth Mother put in his path, as we do. He is not wicked, young one, only hungry and bold, and a hunter who cannot honor a bold wolf will one day fail to honor something greater." } },
       choices = {
-        { text = "Then I'll honor him even as I hunt him.", next = "y_road", reply = "That is the whole of the hunter's way, in one sentence. Go well.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll honor him even as I hunt him.", next = "y_road", reply = "You've said the whole of the hunter's way in one sentence. Go well.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The herd comes first. I'll not mourn a thief.", next = "y_road", reply = "The herd comes first, yes, and he must be stopped. Mourn him a little anyway, for your own sake.", fx = { align = { honor = -1 } } },
         { text = "Back to the road.", next = "y_road" },
       },

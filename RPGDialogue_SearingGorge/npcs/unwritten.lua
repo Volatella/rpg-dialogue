@@ -150,7 +150,7 @@ P:NPC {
     thorium = { { id = "yt_thor", text = "Thorium's the metal o' the Gorge, an' the Brotherhood works it better than any smith in Ironforge. Don't tell them I said so." } },
     lokhtos = { { id = "yt_lokhtos", text = "Lokhtos Darkbargainer runs the Brotherhood's trade. He smiles like a lender an' bargains like one too." } },
     ironforge = { { id = "yt_if", text = "Ironforge has the finest forges in the world, an' the worst lenders. I miss the first an' flee the second." } },
-    background = { { id = "tp_bg", text = "I'm an Ironforge smith who came south for the trade, an' I've stayed longer than I meant to." } },
+    background = { { id = "tp_bg", text = "Ironforge made me a smith, an' the trade brought me south, an' I've stayed longer than I meant to." } },
     _none = { { id = "tp_none", text = "Cannae say, {g:lad|lass}. Ask one o' the Brotherhood, if ye can get a straight word out o' them." } },
   },
 }
@@ -290,7 +290,7 @@ P:NPC {
     yleave = {
       narr = "He keeps his eyes on the Gorge as he answers, never once looking at you.",
       lines = {
-        { id = "yle_default", text = "I was a forge-hand in Shadowforge, and one day the priests came for my apprentice to feed the fire lord's altar. He was fourteen. I went up the stairs that night with a hammer and a lantern and never looked back. I still dream of the stairs." },
+        { id = "yle_default", text = "I worked a forge in Shadowforge, and one day the priests came for my apprentice to feed the fire lord's altar. He was fourteen. I went up the stairs that night with a hammer and a lantern and never looked back. I still dream of the stairs." },
         { id = "yle_dwarf", when = { race = "Dwarf" }, text = "The priests came for my apprentice, a lad of fourteen, for the fire lord's altar. I went up the stairs that night with a hammer. You Bronzebeards think we all chose this. Some of us chose the stairs." },
       },
       choices = { { text = "You did right. Something else.", next = "BACK" } },
@@ -361,7 +361,7 @@ P:NPC {
         { id = "q4_league2_h", when = { faction = "Horde" }, text = "Horde, aye, I see it now, an' still ye stopped tae talk tae a chained dwarf. If ye ever cross paths wi' a League digger, tell them the Slag Pit, an' how many are left, for I'll take help from anyone." },
       },
       choices = {
-        { text = "I'll carry the message.", next = "BACK", reply = "Then I'll keep diggin' an' keep breathin' until it gets there." },
+        { text = "I'll carry the message.", next = "BACK", reply = "So I'll keep diggin' an' keep breathin' until it gets there." },
         { text = "Keep your strength up. I have another question.", next = "BACK" },
       },
     },

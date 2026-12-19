@@ -417,7 +417,7 @@ P:NPC {
         { id = "h_again", text = "Something else, pal? The interest on this conversation is zero, so make it quick." },
       },
       choices = {
-        { text = "A safe vault is worth the fee.", next = "BACK", reply = "Now that's a customer talking. Fees are what keep the door locked, pal.", fx = { align = { honor = 1 } } },
+        { text = "A safe vault is worth the fee.", next = "BACK", reply = "Spoken like a proper customer. Fees are what keep the door locked, pal.", fx = { align = { honor = 1 } } },
         { text = "Banks just take your money.", next = "BACK", reply = "Then keep it under your bed.", fx = { align = { honor = -1 } } },
         { text = "Is the vault really that safe?", next = "vault" },
         { text = "Horde and Alliance gold in the same vault, then.", next = "both" },
@@ -460,7 +460,7 @@ P:NPC {
       lines = { { id = "bo_default", text = "Same vault, same ledger, same fee, pal, and I'll give you the secret of neutrality for free, which is that everybody's gold weighs the same. The orcs call that cynical and the humans call it disloyal, and they both keep making deposits." } },
       choices = {
         { text = "Gold without loyalty is how wars get paid for.", next = "BACK", reply = "And how do you think wars get stopped, pal? Somebody runs out of gold, and when they do, I'm the fella holding the note.", fx = { align = { honor = 1 } } },
-        { text = "Smart business. Loyalty doesn't pay interest.", next = "BACK", reply = "Now there's a customer after my own heart, and I mean that sincerely. Deposit early, pal, and let the interest do the loyal part.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Smart business. Loyalty doesn't pay interest.", next = "BACK", reply = "Ahh, music to a banker's ears, and I mean that sincerely. Deposit early, pal, and let the interest do the loyal part.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

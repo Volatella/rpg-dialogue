@@ -274,7 +274,7 @@ P:NPC {
       },
       choices = {
         { text = "I've looked, Keeper. I use it anyway, carefully and without regret.", next = "BACK", reply = "Honest, at least, and honesty is a beginning. Use it carefully, and remember what it did to my father's forest.", fx = { align = { light = -1 } } },
-        { text = "I'll look, Keeper. Maybe it will change me.", next = "BACK", reply = "I hope it does, little one, and that the change is gentle. Felwood would welcome one less hand that harms it.", fx = { align = { light = 1 }, affinity = 2 } },
+        { text = "I'll look, Keeper. Maybe it will change me.", next = "BACK", reply = "May it do so, little one, and gently. Felwood would welcome one less hand that harms it.", fx = { align = { light = 1 }, affinity = 2 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -558,7 +558,7 @@ P:NPC {
     },
     glade = {
       lines = {
-        { id = "gl_default", text = "It is the sacred centre of every druid's study, and it belongs to no kingdom and no warchief. Alliance and Horde druids sleep under the same trees here, and my wardens stop any quarrel before it is a fight." },
+        { id = "gl_default", text = "Moonglade is the sacred centre of every druid's study, and it belongs to no kingdom and no warchief. Alliance and Horde druids sleep under the same trees here, and my wardens stop any quarrel before it is a fight." },
       },
       choices = {
         { text = "Who are your wardens?", next = "shrine" },
@@ -725,7 +725,7 @@ P:NPC {
       { id = "tp_knows_warm", when = { disposition = { min = 75 } },
         text = "You have always walked gently here, so ask what you will. I will keep little from you." },
     },
-    background = { { id = "tp_bg", text = "I am a son of Cenarius, and Moonglade has been mine to keep since before your kingdoms had names.", next = "family" } },
+    background = { { id = "tp_bg", text = "Cenarius is my father, and Moonglade has been mine to keep since before your kingdoms had names.", next = "family" } },
     advice = { { id = "tp_ad", text = "Sleep lightly, little one, and do not go looking for the Dream. If it wants you, it will find you soon enough." } },
     cenarion_circle = { { id = "tp_circle", text = "My father's children, in a way, and not all of them agree with one another. That is how I know it lives." } },
     malfurion = { { id = "tp_malf", text = "He walks the Dream while his body sleeps, and I keep the glade for him until he wakes." } },
@@ -783,7 +783,7 @@ P:NPC {
       { id = "wy_2", text = "Felwood was once the green heart of Ashenvale's north, and now its sickness creeps toward the glade a few trees every season. The Timbermaw hold the passes, but no furbolg can hold back a poison." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Felwood green again, as it was when my father walked it. I have time enough to wait for it, little one, if only the world allows me." },
+      { id = "hp_1", text = "I long to see Felwood green again, as it was when my father walked it. I have time enough to wait for it, little one, if only the world allows me." },
       { id = "hp_2", text = "I hope Malfurion wakes in a season of peace, so that he and Tyrande may have a few quiet years before the world asks anything more of them." },
     },
     favor = {
@@ -888,7 +888,7 @@ P:NPC {
       },
     },
     op_r1 = {
-      lines = { { id = "op_r1_default", text = "I hope so. I've seen madmen end a great many blades, though, when they had enough of them." } },
+      lines = { { id = "op_r1_default", text = "May it be so. I've seen madmen end a great many blades, though, when they had enough of them." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     op_r2 = {
@@ -970,7 +970,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Perhaps to rest, or to be reminded that faith grows in more soil than one. The Circle has kept the balance in this glade since long before your people's grandmothers were born, and those who come asking questions usually leave carrying an answer they didn't expect." } },
       choices = {
         { text = "Then I'll listen, and see what the glade intends.", next = "BACK", reply = "That's all the glade asks, and you may find it intends kindness. It often does.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Nothing sent me, Rabine. I came because I chose to.", next = "BACK", reply = "Then I'll write it down just as you said it. In a season or two, we'll both see whether it was true.", fx = { align = { order = -1 } } },
+        { text = "Nothing sent me, Rabine. I came because I chose to.", next = "BACK", reply = "I'll write that down just as you said it. In a season or two, we'll both see whether it was true.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1551,7 +1551,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "I've guided many young druids through their trials, and they ask me a great many things. Ask what you need." },
     },
-    background = { { id = "tp_bg", text = "I'm the Circle's guide for young druids in Nighthaven, and I've watched more bears take their first clumsy steps than I can count." } },
+    background = { { id = "tp_bg", text = "I guide the Circle's young druids in Nighthaven, and I've watched more bears take their first clumsy steps than I can count." } },
     advice = { { id = "tp_ad", text = "Learn the lesson before you learn the spell. I once had a student turn into a bear before he knew why, and he spent a week in the Keeper's honey." } },
     cenarion_circle = { { id = "tp_circle", text = "Our order and our duty, and Nighthaven is its hearth." } },
     emerald_dream = {

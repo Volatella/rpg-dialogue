@@ -90,7 +90,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Keryn Sylvius's students practice in the common room when they think nobody's watching, and I watch everything that happens in here. I don't mind you learning your trade, but I do mind boot marks on clean wood." } },
       choices = {
         { text = "I'll practice elsewhere and leave your benches clean.", next = "BACK", reply = "I'll keep quiet about what I've seen, then. That's how we get along, you and I.", fx = { align = { order = 1 } } },
-        { text = "Your benches are perfect cover. I'll keep using them.", next = "BACK", reply = "Then I'll keep a rag handy and a close eye on you. You'll find I'm better at watching than most.", fx = { align = { order = -1 } } },
+        { text = "Your benches are perfect cover. I'll keep using them.", next = "BACK", reply = "In that case I'll keep a rag handy and a close eye on you. You'll find I'm better at watching than most.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -279,7 +279,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You're one of the good ones, and in a busy inn that counts for a lot. Tip or no tip." },
+      { id = "dp_rg", text = "In a busy inn the good ones count for a lot, and you're one of them. Tip or no tip." },
     },
     grievance = {
       { id = "dp_gv", text = "You've made a mess of my inn's peace, and I'll not have it. Mind your manners." },

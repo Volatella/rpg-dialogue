@@ -125,7 +125,7 @@ P:NPC {
         { id = "xlock_default", text = "I trust results, and I keep a close eye on how they're got. Thunder Axe Fortress is full of cultists who thought they had their masters on a leash, so if you go down there, mind that whatever you keep doesn't slip while you're watching theirs." },
       },
       choices = {
-        { text = "What I keep answers to me. Judge me by what I bring back.", next = "BACK", reply = "Then I'll judge you by it, and if what you bring back is worth having, I'll not ask how you carried it.", fx = { align = { order = -1 } } },
+        { text = "What I keep answers to me. Judge me by what I bring back.", next = "BACK", reply = "Fair enough. I'll judge you by it, and if what you bring back is worth having, I'll not ask how you carried it.", fx = { align = { order = -1 } } },
         { text = "I'll keep it leashed and follow your orders, Captain.", next = "BACK", reply = "That's all I ask, and you'll find I'm a fair captain to those who keep their leash short.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -410,7 +410,7 @@ P:NPC {
       { id = "wy_2", text = "Whatever is poisoning the valley around Maraudon is spreading slowly, the way a thing does when it means to stay. I worry I'll be ordered to hold this post long after it's sensible." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see a full company march up from Feralas one day with orders to relieve me. I'd hand over the post with a smile and a list of every centaur grudge worth knowing." },
+      { id = "hp_1", text = "What I want is a full company marching up from Feralas one day with orders to relieve me. I'd hand over the post with a smile and a list of every centaur grudge worth knowing." },
       { id = "hp_2", text = "I hope to retire to a farm in Elwynn and never see sand again. I won't, but a soldier is allowed one foolish hope." },
     },
     favor = {
@@ -631,7 +631,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "The Circle's business is mine to know, and some of it I may share. Ask, and I will answer as I am able." },
     },
-    background = { { id = "tp_ba", text = "I am a keeper of the grove, sworn to the Circle. What I was before that does not matter to the work." } },
+    background = { { id = "tp_ba", text = "The Circle has my oath as a keeper of the grove. What I was before that does not matter to the work." } },
     advice = { { id = "tp_ad", text = "Watch where the grass will not grow. The land is telling you where not to sleep." } },
     cenarion_circle = { { id = "tp_circle", text = "The Circle sees further than any one keeper. I see as far as Desolace, and it is far enough to worry." } },
     maraudon = { { id = "tp_maraudon", text = "Maraudon is where Zaetar, son of Cenarius, lies buried, with Theradras the earth princess watching over him, and something foul has grown in the tomb. The Circle watches it with great concern and very little help." } },
@@ -686,7 +686,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Help? It could make us rich! But I've a feelin' the spirits would take it badly if we went diggin' up whatever they told us about, so I'll keep tae honest salvage." } },
       choices = {
-        { text = "Honest salvage only. The earth isn't a treasure map.", next = "BACK", reply = "Aye, that's the Reclaimers' creed, near enough, an' I'll drink tae it, even if the ledgers would rather I didnae.", fx = { align = { honor = 1 } } },
+        { text = "Honest salvage only. The earth isn't a treasure map.", next = "BACK", reply = "Och, that's the Reclaimers' creed, near enough, an' I'll drink tae it, even if the ledgers would rather I didnae.", fx = { align = { honor = 1 } } },
         { text = "If the earth tells me where treasure lies, I'll dig.", next = "BACK", reply = "Ye're after my own heart, friend, but mind the spirits don't take it out on yer shovel.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -718,7 +718,7 @@ P:NPC {
       },
       choices = {
         { text = "History belongs in a hall, not a market.", next = "BACK", reply = "The League would agree wi' ye, an' they'd send me a very long letter about it, which I'd use tae light the fire.", fx = { align = { order = 1 } } },
-        { text = "A hungry dwarf makes a fair point. Salvage feeds people.", next = "BACK", reply = "Aye, that's the Reclaimers' whole argument, an' I'm glad tae hear it from someone who isnae a Reclaimer.", fx = { align = { order = -1 }, affinity = 2 } },
+        { text = "A hungry dwarf makes a fair point. Salvage feeds people.", next = "BACK", reply = "That's the Reclaimers' whole argument right there, an' I'm glad tae hear it from someone who isnae a Reclaimer.", fx = { align = { order = -1 }, affinity = 2 } },
       },
     },
     xrogue = {
@@ -849,7 +849,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "We Reclaimers poke our noses intae everythin', so I know a bit o' all of it. Ask away." },
     },
-    background = { { id = "tp_ba", text = "I'm an Ironforge lad, a Reclaimer by trade an' a salvager by nature, an' I never met a broken thing I didnae want tae look inside." } },
+    background = { { id = "tp_ba", text = "Born in Ironforge, a Reclaimer by trade an' a salvager by nature, I've never met a broken thing I didnae want tae look inside." } },
     advice = { { id = "tp_ad", text = "Never throw anythin' away in Desolace. Ye'll need it a week later, an' there's no shop for a hundred miles." } },
     explorers_league = { { id = "tp_league", text = "The League digs fer history, an' we dig fer things that still work. Friendly rivals, ye might say." } },
     magni = { { id = "tp_magni", text = "Magni Bronzebeard is a good king and a better drinker, and he backs the League an' the Reclaimers both when he remembers we exist. A dwarf in the field learns to manage on remembered support." } },
@@ -1103,7 +1103,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "The Light has shown me a good deal out here, friend, and I'm glad to share it. Ask." },
     },
-    background = { { id = "tp_ba", text = "I'm a brother of the Light who took up the Crusade's cause. I came west to hold back the dead where I'm sent.", next = "troubling" } },
+    background = { { id = "tp_ba", text = "I took my vows to the Light, then took up the Crusade's cause. I came west to hold back the dead where I'm sent.", next = "troubling" } },
     advice = { { id = "tp_ad", text = "Bless your blade before the Valley of Bones. The dead there don't stay down for steel alone." } },
     scarlet_crusade = { { id = "tp_crusade", text = "The Crusade is brave men and women, fighting the plague where no one else will. Whatever you've heard, that's the heart of it." } },
     scourge = {
@@ -1163,7 +1163,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Some nights I think I hear them in the wind off the bone fields, but I'm no shaman. If they speak to you, I hope they say something kinder than they say to me." } },
       choices = {
-        { text = "They grieve, but with care they can heal.", next = "BACK", reply = "I hope you are right, and I will listen more kindly to the wind tonight because of it.", fx = { align = { light = 1 } } },
+        { text = "They grieve, but with care they can heal.", next = "BACK", reply = "May Elune make it so, and I will listen more kindly to the wind tonight because of it.", fx = { align = { light = 1 } } },
         { text = "They're bitter, and they'll stay that way.", next = "BACK", reply = "Perhaps they will. I think I would be too, if I had died out there among the bones and nobody came to bury me.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1736,7 +1736,7 @@ P:NPC {
       { id = "tp_knows", text = "I know what my hunt has taught me. Ask, and I'll answer if it serves the Horde." },
     },
     burning_blade = { { id = "tp_blade", text = "The Blade are orcs who still kneel to the old fire. In Durotar they hide in caves and here they hide behind satyrs, but I find them either way.", next = "blade" } },
-    background = { { id = "tp_ba", text = "I'm a soldier sent by Keldran to clear demons out of Desolace. I'll tell you more about myself when the job is done, which means not soon." } },
+    background = { { id = "tp_ba", text = "Keldran sent me to clear demons out of Desolace. I'll tell you more about myself when the job is done, which means not soon." } },
     advice = { { id = "tp_ad", text = "Hit a satyr before it speaks. Whatever it says, you'll wish you hadn't heard it." } },
     burning_legion = { { id = "tp_burning_legion", text = "The Burning Blade still sell themselves to demons, after everything the Legion did to our people. Their shame is ours too, and I will not wear it quietly, so I hunt them." } },
     thrall = { { id = "tp_thrall", text = "The Warchief broke the demon blood's hold on us and gave us back our souls. Every Burning Blade warlock spits on that gift, and every one I kill spits a little less." } },
@@ -1767,7 +1767,7 @@ P:NPC {
       { id = "wy_2", text = "Some nights I wonder whether there'll be enough of me left over from this hunt to be anything else. I don't like the answer." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to walk through Thunder Axe Fortress one day and find it empty. Then I'll sit on its steps and drink something stronger than water for once." },
+      { id = "hp_1", text = "One day I will walk through Thunder Axe Fortress and find it empty. Then I'll sit on its steps and drink something stronger than water for once." },
       { id = "hp_2", text = "I hope the next generation of orcs hears the word warlock and never once thinks of their own people. That's all I want out of this war." },
     },
     favor = {
@@ -2062,7 +2062,7 @@ P:NPC {
       { id = "tp_knows", text = "I've spent a long time in this dusty land, and I've learned more than I expected to. Ask, and I'll tell you." },
     },
     grimtotem = { { id = "tp_grimtotem", text = "My brother writes about the Grimtotem, when he writes. He worries; he always worried more than me." } },
-    background = { { id = "tp_ba", text = "I'm a tauren of Thunder Bluff, posted to Desolace, and the brother of a tauren who worries too much. That's about all of it.", next = "brother" } },
+    background = { { id = "tp_ba", text = "Thunder Bluff posted me to Desolace, and my brother worries too much about it. That's about all of it.", next = "brother" } },
     advice = { { id = "tp_ad", text = "Travel the roads in the daytime here. The centaur ride at night, and a lone traveler on a dark road is the easiest prey there is." } },
     cairne = { { id = "tp_cairne", text = "Cairne Bloodhoof is the oldest and wisest of us, and I hope he lives another hundred years. He would tell you to fish more and worry less, and I listen to him." } },
     earth_mother = { { id = "tp_earth_mother", text = "Desolace looks dead to most eyes, but the Earth Mother is still here, sleeping under the dust. If you are quiet at dawn you can feel her breathing." } },

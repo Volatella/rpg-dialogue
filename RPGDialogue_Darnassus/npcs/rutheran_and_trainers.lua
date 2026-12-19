@@ -457,7 +457,7 @@ P:NPC {
     centaur = { { id = "tp_centaur", text = "I fought centaur once in the Barrens, when our patrols ran farther south. They hit like a falling oak, and they are smarter than they let you see." } },
     warsong = { { id = "tp_warsong", text = "I've fought the Warsong in Ashenvale, and I'll fight them again if they ask. Strong arms, poor patience, which is what I teach my students to use against them." } },
     blackfathom = { { id = "tp_blackfathom", text = "The deeps swallowed a temple and more than one patrol. Fight with your back to stone and your feet out of the water." } },
-    _none = { { id = "tp_none", text = "That is not something a blade can answer, and I have asked my blades a great many things." } },
+    _none = { { id = "tp_none", text = "No blade can answer that, and I have asked my blades a great many things." } },
   },
 }
 

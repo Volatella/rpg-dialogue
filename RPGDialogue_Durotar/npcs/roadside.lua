@@ -97,7 +97,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Gornek of the Den says the ancestors keep the ones who die well, and Kron died with his axe in his hand, so perhaps they have him. I don't want a ghost, shaman. I only want to know that he isn't lost out in those hills alone." } },
       choices = {
         { text = "He died fighting, Misha, so the ancestors will have kept him.", next = "BACK", reply = "I hope so, with all my heart. Thank you, shaman, for saying it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The dead are gone, and the spirits won't change that.", next = "BACK", reply = "Then I'll keep hoping anyway, because hope is all I have. Go, shaman, and leave me to my quiet.", fx = { align = { light = -1 } } },
+        { text = "The dead are gone, and the spirits won't change that.", next = "BACK", reply = "I'll keep hoping anyway, because hope is all I have. Go, shaman, and leave me to my quiet.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -130,7 +130,7 @@ P:NPC {
           text = "The beasts that killed my Kron roam the hills nearby. Bring me back his amulet, so that I have something of him to bury." },
         { id = "h_done", when = { questDone = TODO_QUEST("Lost But Not Forgotten") },
           text = "His amulet hangs by my door now, and I touch it every morning. You did a kindness for an old woman, and I have not forgotten it." },
-        { id = "h_druidcl", when = { class = "DRUID" }, text = "You're a druid, then. Kron used to say the tauren could speak with beasts, and I laughed at him, but now I'd give anything to know whether it's true." },
+        { id = "h_druidcl", when = { class = "DRUID" }, text = "So you're a druid. Kron used to say the tauren could speak with beasts, and I laughed at him, but now I'd give anything to know whether it's true." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "You speak with the spirits, shaman. Then tell me true, do the dead walk among them, and would my Kron still know his mother's voice?" },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "You walk like Kron did, all quiet steps and quick eyes. He'd have liked you, I think." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "I can smell it on you, sulphur and old ash. I remember that smell from before the camps, when the Shadow Council's lot still walked among us." },
@@ -277,7 +277,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "More every week, and I stopped counting at forty, because counting doesn't kill them. They've got apprentices and fanatics and the imps they call up between them, so go in with your shield first and your axe second, and back out the way you came if they swarm." } },
       choices = {
-        { text = "I'll hold the cave mouth while the others get clear.", next = "BACK", reply = "You're the grunt I'd want beside me, and the one I'd follow out. Hold it well.", fx = { align = { honor = 1 } } },
+        { text = "I'll hold the cave mouth while the others get clear.", next = "BACK", reply = "That's the grunt I'd want beside me, and the one I'd follow out. Hold it well.", fx = { align = { honor = 1 } } },
         { text = "I'll go in alone and take all the glory.", next = "BACK", reply = "Alone? You'll be the forty-first I count, and the first I bury. Go with someone, or don't go.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -330,7 +330,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Nothing grows within a stone's throw of the cave mouth now, and even the scorpids out there have turned mean and strange. I count cultists because that's my job, but I'd count it a kindness if someone mended the ground once they're gone." } },
       choices = {
         { text = "The cultists come first. The land can wait until they're dead.", next = "BACK", reply = "Orgnil sees it the same way, and he's usually right. Kill them first, and we'll see what's left.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The land comes first. Let the grunts worry about the cultists.", next = "BACK", reply = "You sound like a tauren, but maybe you're right. The grunts can worry about the cultists, and you can worry about the ground.", fx = { align = { order = -1 } } },
+        { text = "The land comes first. Let the grunts worry about the cultists.", next = "BACK", reply = "Spoken like a tauren, but maybe you're right. The grunts can worry about the cultists, and you can worry about the ground.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -374,7 +374,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More questions? Fine, but keep one eye on the rock while you ask them." },
-        { id = "h_again2", text = "I'm not going anywhere, and neither are they." },
+        { id = "h_again2", text = "They aren't going anywhere, and neither am I." },
       },
     },
     blade = {
@@ -434,7 +434,7 @@ P:NPC {
       lines = { { id = "wl_default", text = "So they all say, right up until the day they don't. Prove it in that cave, and maybe I'll stop watching your hands." } },
       choices = {
         { text = "I'll prove it on their skulls, one at a time.", next = "BACK", reply = "Then prove it, and I'll be counting the skulls. I hope I'm wrong about you.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I owe you no proof, old man.", next = "BACK", reply = "Then I'll keep watching, and you'll keep being watched. I've sat on this rock long enough to see worse than you go by.", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "I owe you no proof, old man.", next = "BACK", reply = "I'll keep watching, and you'll keep being watched. I've sat on this rock long enough to see worse than you go by.", fx = { affinity = -1, align = { honor = -1 } } },
       },
     },
   },
@@ -677,7 +677,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll be there when you need me. You have my word.", next = "BACK", reply = "I'll hold you to that. Stand by me, and we both get home.", fx = { align = { honor = 1 } } },
-        { text = "I'll be there if the fight's worth winning.", next = "BACK", reply = "Then I'll make every fight worth winning, rogue. Just be there.", fx = { align = { honor = -1 } } },
+        { text = "I'll be there if the fight's worth winning.", next = "BACK", reply = "Every fight with me will be worth winning, rogue. Just be there.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

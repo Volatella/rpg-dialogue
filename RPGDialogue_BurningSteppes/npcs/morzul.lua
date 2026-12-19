@@ -261,7 +261,7 @@ P:NPC {
     grievance = {
       { id = "dp_gv", text = "You've been tiresome, and the tiresome have a way of becoming sacrifices. Mend your manner." },
     },
-    background = { { id = "tp_ba", text = "I am a scholar of the nether, a teacher of warlocks, and a connoisseur of blood, and I was all three when the Shadow Council still met. The rest is no concern of yours." } },
+    background = { { id = "tp_ba", text = "Scholar of the nether, teacher of warlocks, connoisseur of blood: I was all three when the Shadow Council still met. The rest is no concern of yours." } },
     advice = { { id = "tp_ad", text = "Never step into a circle you didn't draw yourself." } },
     burning_legion = { { id = "tp_burning_legion", text = "The Legion is the source of all true power, and the warlocks who serve it wisely grow strong. The ones who serve it foolishly end up as a smell in my summoning circle." } },
     blackrock_depths = { { id = "tp_blackrock_depths", text = "The Dark Irons under the mountain have a fire lord, and the fire lord has power. I'd like to study it, very carefully." } },

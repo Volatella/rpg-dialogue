@@ -96,7 +96,7 @@ P:Pool {
       text = "Would you say a word for my brother, priest? He was a magus, and he fell when the city did, and nobody here prays much." },
   },
   choices = {
-    { text = "The Kirin Tor know best. Trust their rebuilding.", next = "END", reply = "I hope you're right. They've rebuilt the walls, at least, and walls are a start.", fx = { align = { order = 1 } } },
+    { text = "The Kirin Tor know best. Trust their rebuilding.", next = "END", reply = "Perhaps they do. They've rebuilt the walls, at least, and walls are a start.", fx = { align = { order = 1 } } },
     { text = "Don't wait on the magi. Rebuild your own street.", next = "END", reply = "Bless you. My husband's been laying cobbles on our corner every night, and nobody asked him to.", fx = { align = { order = -1 } } },
     { text = "Take care.", next = "END" },
     { text = "The Light keep you and yours.", next = "END", when = { class = "PRIEST" }, fx = { trait = { kind = 1 } } },

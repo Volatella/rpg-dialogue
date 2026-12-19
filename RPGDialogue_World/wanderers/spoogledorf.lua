@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back to visit an old gnome again! Sit down, sit down, and mind the stairs, I've had them levelled for you, nearly." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the stairs, and please don't touch anything; I've only just put it all back in order." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. Back again, I see. Mind the stairs, and please don't touch anything; I've only just put it all back in order." },
     { id = "g_default", text = "Spoogledorf, at your service! Yes, that's my real name, and no, I don't mind you smiling. In Gnomeregan it was a perfectly respectable name, I'll have you know." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it's you again! Come in, come in. Mind the stairs, they were built for long legs, and I've been cursing them for years." },
     { id = "g_often", when = { timesTalked = { min = 5 } }, text = "You visit an old gnome more often than his own company does, and they're supposed to report to me. Sit down, I'll pretend you're one of them." },

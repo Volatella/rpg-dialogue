@@ -250,7 +250,7 @@ P:NPC {
         { id = "kn_default", text = "So you know the oath, and you know the people we swore it to are the Forsaken now, whatever they think of us. Leonid of the Argent Dawn calls our state a condition to be cured, but I call it who we are, and I'd sooner serve Lordaeron as I am than wait for a cure." },
       },
       choices = {
-        { text = "The oath still holds. I'll keep it.", next = "BACK", reply = "You're one of us, whatever the Undercity thinks of it. Keep it as I do, for the people we have, and not the ones we lost.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "The oath still holds. I'll keep it.", next = "BACK", reply = "Whatever the Undercity thinks of it, you're one of us. Keep it as I do, for the people we have, and not the ones we lost.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "The oath died with Lordaeron, Danitha.", next = "BACK", reply = "Lordaeron died, but its people walk the Glades still, and I swore to them, not to a crown. You're free to think otherwise, but you'll not change my mind.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -322,7 +322,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "You're a good soul, {name}, whatever else the plague did to you, and I've learned not to say that lightly. Most who climb these stairs want something from us, and you've given more than you've taken." },
+      { id = "rg_1", text = "Whatever else the plague did to you, {name}, it left you a good soul, and I've learned not to say that lightly. Most who climb these stairs want something from us, and you've given more than you've taken." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've done right by this keep when nobody was watching and nobody would have thanked you. That's divinity, whether or not you'd call it that." },
       { id = "rg_paladin", when = { class = "PALADIN" }, text = "You carry the Light in hands that it burns, and you haven't put it down. I know what that costs, {g:brother|sister}, better than anyone in Tirisfal." },
       { id = "rg_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "There's Light in you, and you haven't turned it into a torch to burn people with. After the Crusade, that's the thing I most hoped to see again." },
@@ -348,7 +348,7 @@ P:NPC {
       { id = "wy_3", text = "I worry about the first Tarnished I tried to save. I lost two brothers bringing him in, and he turned on us anyway, and I still don't know if I was wrong to try." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope that one day a Forsaken in Brill watches a paladin walk by and thinks nothing strange of it. That would be enough for me." },
+      { id = "hp_1", text = "One day, perhaps, a Forsaken in Brill will watch a paladin walk by and think nothing strange of it. That would be enough for me." },
       { id = "hp_2", text = "I hope Bareth comes home, and that he still believes the Light is worth it when he does. He's young, and the Crusade will try very hard to teach him otherwise." },
     },
     favor = {
@@ -675,7 +675,7 @@ P:NPC {
       },
     },
     jl_na_burn = {
-      lines = { { id = "jl_na_burn_l", text = "You sound like half the Undercity, who'd sooner forget every name they ever answered to. I understand it, truly. But a keep that can't account for its own people is just a ruin with a garrison, and I've no wish to run one of those." } },
+      lines = { { id = "jl_na_burn_l", text = "Half the Undercity talks that way, and they'd sooner forget every name they ever answered to. I understand it, truly. But a keep that can't account for its own people is just a ruin with a garrison, and I've no wish to run one of those." } },
       choices = {
         { text = "Perhaps you're right.", next = "BACK", reply = "I usually am, about stores. People are harder to tally." },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1090,7 +1090,7 @@ P:NPC {
       },
     },
     bd_gu_reach = {
-      lines = { { id = "bd_gu_reach_d", text = "You sound like my old knight, who said there was no heart so hard the Light couldn't find a crack in it. I'll try again tonight, if I'm still here, though I'll keep my hopes as small as I can manage." } },
+      lines = { { id = "bd_gu_reach_d", text = "My old knight used to say there was no heart so hard the Light couldn't find a crack in it. I'll try again tonight, if I'm still here, though I'll keep my hopes as small as I can manage." } },
       choices = {
         { text = "Small hopes still count.", next = "BACK", reply = "They do. Thank you for reminding a prisoner of it.", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
@@ -1196,7 +1196,7 @@ P:NPC {
 
     self = {
       lines = {
-        { id = "se_default", text = "I'm a paladin now, though the Light hurts to hold. My pain is my strength, or so I tell myself when the Crusaders are listening, and most days it's even true." },
+        { id = "se_default", text = "The Light answers me now, though it hurts to hold. My pain is my strength, or so I tell myself when the Crusaders are listening, and most days it's even true." },
       },
       choices = {
         { text = "What were you before you died?", next = "self_before" },
@@ -1240,7 +1240,7 @@ P:NPC {
 
   topics = {
     scarlet_crusade = { { id = "tp_crusade", text = "They call themselves the Light's chosen, and they torture prisoners in its name. I've decided the Light will judge them, and I only hope I'm there to see it." } },
-    _none = { { id = "tp_none", text = "I don't know, friend, and I'm in no position to find out. Ask me again when I'm not tied to a post." } },
+    _none = { { id = "tp_none", text = "Your guess beats mine, friend, since I'm in no position to find out. Ask me again when I'm not tied to a post." } },
   },
 }
 
@@ -1696,7 +1696,7 @@ P:NPC {
     },
     keepfolk = {
       lines = {
-        { id = "kf_default", text = "I'm no paladin, only a farmer's son with good legs and a reason to watch these fields. Breton Samuels takes my reports at the gate, and if it's serious he walks me in to Danitha Morr, who has never once made me feel like the hired hand." },
+        { id = "kf_default", text = "Paladins train in the Keep; I'm only a farmer's son with good legs and a reason to watch these fields. Breton Samuels takes my reports at the gate, and if it's serious he walks me in to Danitha Morr, who has never once made me feel like the hired hand." },
       },
       choices = {
         { text = "And the rest of them?", next = "keepfolk2" },
@@ -1855,7 +1855,7 @@ P:NPC {
   nodes = {
     bm_life = {
       lines = {
-        { id = "bm_life_d", narr = "He looks down at his hands as though they belonged to somebody else.", text = "I was a candlemaker's boy in Brill, would you believe it. I dipped tallow from dawn till supper and smelled of mutton fat for years. When I woke up dead, the first thing I noticed was that I couldn't smell it any more, and I've never decided whether I miss it." },
+        { id = "bm_life_d", narr = "He looks down at his hands as though they belonged to somebody else.", text = "Would you believe it, I was a candlemaker's boy in Brill. I dipped tallow from dawn till supper and smelled of mutton fat for years. When I woke up dead, the first thing I noticed was that I couldn't smell it any more, and I've never decided whether I miss it." },
       },
       choices = {
         { text = "Is the candle shop still standing?", next = "bm_li_shop" },
@@ -2198,7 +2198,7 @@ P:NPC {
   topics = {
     argent_dawn = { { id = "tp_dawn", text = "They held this keep before us and left it tidy, I'll say that. I still find their candle stubs in the wall niches, and I leave them where they are." } },
     lordaeron = { { id = "tp_lord", text = "The army built this place to last, and it nearly has. You can tell which walls are theirs, because those are the ones still standing straight." } },
-    background = { { id = "tp_bg", text = "I was a groundskeeper in life, and I'm a groundskeeper now with a larger set of keys. It's the only promotion I ever had, and I had to die for it." } },
+    background = { { id = "tp_bg", text = "In life I kept the grounds, and I'm a groundskeeper now with a larger set of keys. It's the only promotion I ever had, and I had to die for it." } },
     advice = { { id = "tp_ad", text = "Keep off the west battlements and the north stairs, and always shut the cistern door behind you. That's all the wisdom this keep has taught me." } },
     _none = { { id = "tp_none", text = "Couldn't say. If it isn't a door, a stair or a leaking roof in this keep, it's beyond me." } },
   },
@@ -2333,7 +2333,7 @@ P:NPC {
       big = true,
       lines = { { id = "lv_default", text = "They would, and some of them did, right before they lit the pyre under me. Tell me honestly, {g:brother|sister}, when you look at me, what do you see?" } },
       choices = {
-        { text = "A paladin. The Light answers you, and that settles it.", next = "BACK", reply = "You're a rarer sort than the ones I met in life. Go carefully past the Deathguard; they won't be so generous with you.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "A paladin. The Light answers you, and that settles it.", next = "BACK", reply = "I met few like you in life. Go carefully past the Deathguard; they won't be so generous with you.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "A corpse that the Light hasn't finished with yet.", next = "BACK", reply = "Honest, at least, and I've heard worse said with a torch behind it. Keep your hammer close, then, and I'll keep mine.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -2369,7 +2369,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you again! Hilda's looking the other way, so I can talk for a whole minute, maybe two." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Sorry, I really can't stop, and I'd rather Hilda didn't see me talking to you anyway." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, um, hello. Sorry, I really can't stop, and I'd rather Hilda didn't see me talking to you anyway." },
     { id = "g_default", text = "Sorry, I can't stop long, or Hilda will notice and I'll be on dummy duty till midnight." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, you again! I've only been knocked down twice today, which is a record for me." },
   },
@@ -2494,7 +2494,7 @@ P:NPC {
   topics = {
     hilda = { { id = "tp_hilda", text = "She's frightening and she's fair, and I'm still deciding which one matters more." } },
     scarlet_crusade = { { id = "tp_crusade", text = "My old knight might be one of them now. I try not to think about it during drills." } },
-    _none = { { id = "tp_none", text = "I'm only a trainee, so I don't know much yet. Ask Hilda, if you're brave." } },
+    _none = { { id = "tp_none", text = "They've barely taught me to hold a sword yet, so I don't know much. Ask Hilda, if you're brave." } },
   },
 }
 

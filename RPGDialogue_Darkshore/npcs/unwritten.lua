@@ -57,7 +57,7 @@ P:NPC {
       },
       choices = {
         { text = "Burn them. Stop the sickness spreading.", next = "BACK", reply = "Hm. It's a hard thing, but you might be right.", fx = { align = { light = 1 } } },
-        { text = "Leave them. The sea will heal in time.", next = "BACK", reply = "I hope so. I'll go on throwing them back.", fx = { align = { light = -1 } } },
+        { text = "Leave them. The sea will heal in time.", next = "BACK", reply = "Maybe. I'll go on throwing them back.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -169,7 +169,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, look who's back! You've still got salt in your hair, and I'm glad to see you, friend; tell me where Kalimdor's taken you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Another new face off the boat would be more interesting, I think, so say your piece and move along." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "I remember you, sadly. Another new face off the boat would be more interesting, I think, so say your piece and move along." },
     { id = "g_default", text = "Another new face off the boat! Welcome to Kalimdor, or at least the damp edge of it." },
     { id = "g_flint", when = { questActive = TODO_QUEST("Fiora Longears") }, text = "Red Jack sent you, didn't he? I can always tell. He picks the ones with salt still in their hair." },
     { id = "g_astra", when = { questActive = TODO_QUEST("Journey to Astranaar") }, text = "Still here, {name}? Astranaar is south, through the forest, and it won't come to you." },
@@ -382,7 +382,7 @@ P:NPC {
     },
     y_stance = {
       lines = {
-        { id = "y_y_stance", text = "Some of the druids want to wake more of the ancients and send them to fight the corruption. Onu says the ancients should rest. Who is right?" },
+        { id = "y_y_stance", text = "Certain druids want to wake more of the ancients and send them to fight the corruption. Onu says the ancients should rest. Who is right?" },
       },
       choices = {
         { text = "Let the ancients rest. They've earned it.", next = "BACK", reply = "Onu would agree. I think I do too.", fx = { align = { order = 1 } } },

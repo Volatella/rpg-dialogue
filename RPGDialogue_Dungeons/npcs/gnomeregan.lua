@@ -161,7 +161,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, thank goodness, it's you! I know exactly how many people I trust with the workshop, and you're one of them." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Quick, if you're going to help, then help, and if not, please stay out of the way." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You! Quick, if you're going to help, then help, and if not, please stay out of the way." },
     { id = "g_default", text = "Oh, thank goodness, people who aren't troggs! Quick, I need help, and I need it now." },
   },
 
@@ -291,7 +291,7 @@ P:NPC {
   notices = { "craft" },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite customer, back again! I've been keeping the shiny unirradiated sprockets aside for you, which is roughly four of them." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll still sell to you, business being what it is down here, but I've moved the good wrenches out of reach." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mm, you again. I'll still sell to you, business being what it is down here, but I've moved the good wrenches out of reach." },
     { id = "g_default", text = "A customer! An actual, living, non-trogg customer! Come in, come in, mind the decontamination puddle." },
   },
   notice = {
@@ -595,7 +595,7 @@ P:NPC {
     mekkatorque = { { id = "yt_mekka", text = "The High Tinker visits Tinker Town's wounded every week. He listens, which is more than most leaders do." } },
     gnomeregan = { { id = "xtp_gnomer", text = "Our city, still, whatever Thermaplugg thinks. I'd like to see it with the lights back on one day." } },
     thermaplugg = { { id = "xtp_therma", text = "He gave the advice that poisoned us all, and now he hides in the heart of the city. I'm a medic, but I'd make an exception." } },
-    _none = { { id = "tp_none", text = "I'm a medic, not a mechanic. Ask a technician, or better yet, ask Tink." } } },
+    _none = { { id = "tp_none", text = "Bandages are my business, not gears. Ask a technician, or better yet, ask Tink." } } },
 }
 
 ---------------------------------------------------------------------------
@@ -606,7 +606,7 @@ P:NPC {
   temper = { "busy", "precise" }, values = { "craft", "duty" },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and very welcome! You stepped over the cable last time, which puts you in the top two percent of visitors." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Careful where you step, and please don't touch anything with a cable coming out of it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again? Careful where you step, and please don't touch anything with a cable coming out of it." },
     { id = "g_default", text = "Careful where you step, that cable carries enough current to curl your eyebrows permanently." } },
   start = "hello",
   nodes = {
@@ -706,7 +706,7 @@ P:NPC {
       lines = { { id = "xfa_default", text = "Then the Clean Zone stops being clean, and we fall back to the surface and Gnomeregan belongs to the troggs and the lepers. So they won't fail, because I won't let them." } },
       choices = {
         { text = "Then you'll need to cut corners to keep them going.", next = "BACK", reply = "Corners, spare parts, sleep, whatever it takes. Safety codes are for cities that aren't on fire.", fx = { align = { order = -1 } } },
-        { text = "Do it by the book, or it'll fail worse.", next = "BACK", reply = "You sound like my old foreman, and you're probably right, which is irritating.", fx = { align = { order = 1 } } },
+        { text = "Do it by the book, or it'll fail worse.", next = "BACK", reply = "My old foreman said exactly that, and you're probably right, which is irritating.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

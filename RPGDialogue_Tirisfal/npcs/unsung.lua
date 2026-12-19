@@ -23,7 +23,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Your sword's still in your hand, which I always look for first. Come here and show me what you've learned." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here for your drills? Stand where I can see you, and keep your blade sheathed until I tell you otherwise." },
     { id = "g_war", when = { class = "WARRIOR" }, text = "You came back with your sword still in your hand, and most fresh ones drop theirs in the first ditch. Come here and let me see how you hold it." },
-    { id = "g_other", when = { ["not"] = { class = "WARRIOR" } }, text = "You are not one of my students, but stand where I can see you all the same. The mindless ones wander in sometimes." },
+    { id = "g_other", when = { ["not"] = { class = "WARRIOR" } }, text = "Not a warrior, then, but stand where I can see you all the same. The mindless ones wander in sometimes." },
   },
   notice = {
     { id = "n_weary", cat = "weary", when = { durability = { max = 0.3 } },
@@ -70,7 +70,7 @@ P:NPC {
     xwarlock = {
       big = true,
       lines = {
-        { id = "xwarlock_default", text = "I was a soldier once, and I watched what happened to the ones who trusted their magic alone. Your demon will die sooner or later and you'll be left holding whatever's in your hand, so humour me and hold the blade properly." },
+        { id = "xwarlock_default", text = "In my soldiering days I watched what happened to the ones who trusted their magic alone. Your demon will die sooner or later and you'll be left holding whatever's in your hand, so humour me and hold the blade properly." },
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "That demon will die sooner or later, however sturdy it looks standing there, and you'll be left holding whatever's in your hand. I was a soldier once and saw what happened to the ones who trusted their magic alone, so send it back a few paces and hold the blade properly." },
       },
       choices = {
@@ -230,7 +230,7 @@ P:NPC {
     { id = "dp_svw", when = { class = "PRIEST", metBefore = true, disposition = { min = 60 } }, text = "Another of the faithful, come back stronger. Your will has grown since I saw you last, and the Forgotten Shadow is pleased." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, you return. Your will is weak, and your manners weaker, so speak your business quickly and leave me to my prayers." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "Another of the faithful, come back from the fields. Tell me, does your will grow stronger, or only your spells?" },
-    { id = "g_other", when = { ["not"] = { class = "PRIEST" } }, text = "You are not a priest, but the Forgotten Shadow will take anyone stubborn enough to keep walking after they've died." },
+    { id = "g_other", when = { ["not"] = { class = "PRIEST" } }, text = "No priest, then. The Forgotten Shadow will take anyone stubborn enough to keep walking after they've died." },
     { id = "g_xchapel", when = { origin = "forsaken_chapel_priest" }, text = "You preached in Lordaeron's chapels once; you still stand at the front of a room as if there's a pulpit behind you. The Forgotten Shadow asks less of you than the Light did, and it does not hurt to listen to." },
   },
   notice = {
@@ -753,7 +753,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "You shouldn't, and that's the first sensible thing anyone's said in here today. Your people were bought cheaply by the demons and paid dearly for it, whereas I read the contract, so I think we've both learned something, only not the same thing." } },
       choices = {
         { text = "There's no safe bargain with demons, Boch.", next = "BACK", reply = "There isn't, but there are profitable ones, and I've made a career of them. I'd not recommend it to a shaman.", fx = { align = { light = 1 } } },
-        { text = "Then teach me to read the contract. Power is power.", next = "BACK", reply = "Now there's a student I could teach. Sit down, and mind the imp, because he bites.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Then teach me to read the contract. Power is power.", next = "BACK", reply = "Here's a student I could teach. Sit down, and mind the imp, because he bites.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -925,7 +925,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "The healing draughts do, and so do most of the rest, since a wound is a wound whether it bleeds or not. Your spirits mend the living by asking, and I mend the dead with peacebloom and patience, and I think mine is the more reliable." } },
       choices = {
-        { text = "Reliable suits me. I'll carry your draughts.", next = "BACK", reply = "Then I'll stock an extra one for you. A wound is a wound, and a draught is a draught.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Reliable suits me. I'll carry your draughts.", next = "BACK", reply = "Sensible. I'll stock an extra one for you. A wound is a wound, and a draught is a draught.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The spirits haven't failed me yet. I'll trust them.", next = "BACK", reply = "May they keep that record, shaman. If they ever falter, my shelves will be here.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1320,7 +1320,7 @@ P:NPC {
       },
       choices = {
         { text = "A beast in the stable is wise, I'll admit.", next = "BACK", reply = "You'll thank me on the road to the Bulwark. I'll keep one saddled.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll trust my own summoning, Zachariah. It burns brighter.", next = "BACK", reply = "Then I'll wish you a long road and a reliable demon. I'll be here when it fails you.", fx = { align = { order = -1 } } },
+        { text = "I'll trust my own summoning, Zachariah. It burns brighter.", next = "BACK", reply = "Suit yourself. I'll wish you a long road and a reliable demon. I'll be here when it fails you.", fx = { align = { order = -1 } } },
         { text = "Where do the horses come from?", next = "where" },
       },
     },

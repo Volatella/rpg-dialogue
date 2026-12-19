@@ -100,7 +100,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "I'd not say no, though I can't pay a paladin's worth for it. It's plain work, keeping bread on the shelves, but a village under siege lives or dies by it." } },
       choices = {
-        { text = "I'll ride escort. Plain work is still good work.", next = "BACK", reply = "You're the first to offer. Thank you, paladin.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll ride escort. Plain work is still good work.", next = "BACK", reply = "Nobody else has offered. Thank you, paladin.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I didn't come here to guard bread carts.", next = "BACK", reply = "Few do, but someone has to, and the bread doesn't care who guards it. I'll find someone.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -276,7 +276,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I hate the Warsong, and you are not Warsong, but your lightning looks the same as theirs, so prove you're different." } },
       choices = {
-        { text = "I'll prove it, Xai'ander. I fight for Astranaar.", next = "BACK", reply = "Then I'll watch you prove it, shaman. Astranaar remembers its friends.", fx = { align = { honor = 1 } } },
+        { text = "I'll prove it, Xai'ander. I fight for Astranaar.", next = "BACK", reply = "Prove it, then, shaman, and I'll watch. Astranaar remembers its friends.", fx = { align = { honor = 1 } } },
         { text = "Hatred clouds your judgement.", next = "BACK", reply = "Perhaps it does, but it keeps me alive. I'll trust my eyes over my judgment.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -295,7 +295,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Something long, because an orc axe is short and brutal, and a warrior with reach can keep it off you. Strike at the hands that hold the axe, and they'll stop cutting trees soon enough." } },
       choices = {
         { text = "I'll drive them out, not slaughter them all.", next = "BACK", reply = "Driving them out would be enough, I suppose. But they'll not go easily.", fx = { align = { honor = 1 } } },
-        { text = "Every orc in this forest dies. No exceptions.", next = "BACK", reply = "Then I'll forge you something long and sharp. Astranaar won't mourn them.", fx = { align = { honor = -1 } } },
+        { text = "Every orc in this forest dies. No exceptions.", next = "BACK", reply = "Hard words. I'll forge you something long and sharp. Astranaar won't mourn them.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
@@ -451,7 +451,7 @@ P:NPC {
       },
       choices = {
         { text = "Lordaeron paid for those camps. The Scourge took it.", next = "BACK", reply = "It did, and I'm not so bitter that I'd wish the Scourge on anyone. But the bill for the camps came to Ashenvale too, and no one in Stormwind has paid it.", fx = { align = { honor = 1 } } },
-        { text = "Fair. My people left you this mess.", next = "BACK", reply = "You're the first human who's said so in my shop. I'll sell you the good steel, then, and not the second-best.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Fair. My people left you this mess.", next = "BACK", reply = "No human's said so in my shop before. I'll sell you the good steel, then, and not the second-best.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Then let me fight the debt off beside you.", tag = "Persuade", next = "xhuman_soft",
           check = { pass = { any = { { disposition = { min = 65 } }, { honorKills = { min = 25 } }, { class = "PALADIN" } } } },
           fail = { next = "xhuman_fail", fx = { affinity = -1 } } },
@@ -492,7 +492,7 @@ P:NPC {
     thrall = { { id = "tp_thrall", text = "Thrall's orcs killed my brother at the lumber camps. I've nothing more to say about the warchief than that." } },
     blackfathom = { { id = "tp_blackfathom", text = "If you're going into Blackfathom, buy a short blade. Long ones catch on the walls, and the naga are faster than they look." } },
     gurubashi_arena = { { id = "tp_gurubashi_arena", text = "There's an arena in Stranglethorn for people who like to fight for coin. I prefer to sell to people who fight for a reason." } },
-    _none = { { id = "tp_none", text = "I don't know, and I've more urgent things to think about, with the Warsong camped on our eastern edge." } },
+    _none = { { id = "tp_none", text = "Who can say? I've more urgent things to think about, with the Warsong camped on our eastern edge." } },
   },
 }
 
@@ -545,7 +545,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Not as it does now, because the forest was quiet and the Sentinels kept it so with very little steel. I remember when Astranaar's Sentinels wore silk under their armor for the beauty of it, and nobody needed to tell me what a Warsong axe looked like." } },
       choices = {
-        { text = "I'll fight so the forest can be quiet again.", next = "BACK", reply = "Then I'll stitch you something soft for under your armour. A small kindness, for a large one.", fx = { align = { light = 1 } } },
+        { text = "I'll fight so the forest can be quiet again.", next = "BACK", reply = "For that, I'll stitch you something soft for under your armour. A small kindness, for a large one.", fx = { align = { light = 1 } } },
         { text = "The forest was never safe. You just didn't see it.", next = "BACK", reply = "Perhaps I didn't, and perhaps the Sentinels kept it from me. But I'd like to see it that way again.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },

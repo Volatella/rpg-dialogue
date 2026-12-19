@@ -544,7 +544,7 @@ P:NPC {
   topics = {
     grievance = {
       { id = "gv1", text = "You've been tiresome, my dear, and I have very little patience for the tiresome. Ask my apprentices, the ones who are left." },
-      { id = "gv_prejud", when = { grudge = { worst = "prejudice" } }, text = "You're a druid, and your Circle would let the greatest library in history rot beneath the sea out of sheer squeamishness. I'm not inclined to forgive the robes." },
+      { id = "gv_prejud", when = { grudge = { worst = "prejudice" } }, text = "A druid, of course, and your Circle would let the greatest library in history rot beneath the sea out of sheer squeamishness. I'm not inclined to forgive the robes." },
       { id = "gv_tone", when = { grudge = "tone" }, text = "You speak to an archmage of Dalaran as if he poled a barge for a living. Manners are free, my dear, and you've been miserly with them." },
       { id = "gv_wronge", when = { grudge = "wronged" }, text = "I gave you my time, which is worth a great deal more than your sword, and you squandered it." },
     },
@@ -601,8 +601,8 @@ P:NPC {
       { id = "wy_2", text = "The night elves keep threatening to come and tidy up my tower, as they put it. I worry that one day they will do it while I am out, and burn ten thousand years of learning because it frightened them." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to finish my translation of the Eldarath archives and send a copy to Dalaran with a very short covering letter. \"You were wrong\" ought to do it." },
-      { id = "hp_2", text = "I hope to find another apprentice with half the wit of my last and twice the caution. I am not optimistic, but I do keep the spare room aired." },
+      { id = "hp_1", text = "I intend to finish my translation of the Eldarath archives and send a copy to Dalaran with a very short covering letter. \"You were wrong\" ought to do it." },
+      { id = "hp_2", text = "Some day I should like to find another apprentice with half the wit of my last and twice the caution. I am not optimistic, but I do keep the spare room aired." },
     },
     favor = {
       { id = "fv_1", text = "If you come across a Highborne tablet with writing on it, copy the runes down for me before anyone else touches it. Copy them, mind you, and do not read them aloud." },

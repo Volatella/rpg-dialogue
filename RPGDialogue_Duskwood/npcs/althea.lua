@@ -31,7 +31,7 @@ P:NPC {
     { id = "g_prej_over", when = { class = "ROGUE", prejudiced = "overcome" }, text = "Back, and in the lamplight, as I asked. I don't care much for your trade, but I've come to trust the one practising it." },
     { id = "g_op_dead_fel", when = { opinion = { topic = "duskwood_dead", stance = "kill_fel" } }, text = "There's the one who wants Fel dead before we argue about funerals. Have you been up Forlorn Rowe yet, or are you still sharpening?" },
     { id = "g_watch", text = "Night Watch. State your business, {class}, and then make yourself useful." },
-    { id = "g_recruit", when = { questDone = TODO_QUEST("The Night Watch") }, text = "You're one of mine now, or near enough, so report." },
+    { id = "g_recruit", when = { questDone = TODO_QUEST("The Night Watch") }, text = "The Watch counts you as one of its own now, or near enough, so report." },
     { id = "g_hero", when = { townStanding = { town = "darkshire", min = 55 } }, text = "There's the reason half my watchers are still alive. Sit down, if only for a moment." },
     { id = "g_ladim", when = { questActive = TODO_QUEST("Mor'Ladim") }, text = "If you're going after Mor'Ladim, take friends with you, and I mean that." },
     { id = "g_away", when = { away = 14 }, text = "Welcome in off the road. You've been out there {away}, and the woods haven't got any quieter. Report, then, and tell me what you saw on the road." },
@@ -92,7 +92,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else, Commander.", next = "BACK" } },
     },
     op_dead_3 = {
-      lines = { { id = "op_dead_r3", text = "Now that's an answer I can act on. Sven Yorgen, out at his camp in the western woods, has been saying the same for years; go and find him, and then go up Forlorn Rowe with a good blade." } },
+      lines = { { id = "op_dead_r3", text = "Finally, an answer I can act on. Sven Yorgen, out at his camp in the western woods, has been saying the same for years; go and find him, and then go up Forlorn Rowe with a good blade." } },
       choices = { { text = "Let me ask you about something else, Commander.", next = "BACK" } },
     },
     op_dead_4 = {
@@ -672,7 +672,7 @@ P:NPC {
       { id = "wy_3", text = "I worry I've grown too hard. The watchers call me the Commander and never my name, and I can't recall when I last laughed at anything that wasn't grim." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Darkshire through one winter without a funeral. Just one, {name}, and I'll stand the whole Watch a round at the Scarlet Raven." },
+      { id = "hp_1", text = "Give me one winter in Darkshire without a funeral. Just one, {name}, and I'll stand the whole Watch a round at the Scarlet Raven." },
       { id = "hp_2", text = "I hope the Army comes, someday, with enough soldiers to clear Raven Hill and burn what needs burning. Then my watchers could go home to their families at night." },
       { id = "hp_3", text = "I'd like to walk through these woods in daylight without my hand on my sword. I'm told Elwynn's like that, and I've almost forgotten what it feels like." },
     },

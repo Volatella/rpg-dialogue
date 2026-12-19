@@ -256,7 +256,7 @@ P:NPC {
       },
     },
     rt_po_coward = {
-      lines = { { id = "rt_po_coward_d", text = "Some of the old warriors in the hall say the same, and they say it loudly. But the Horde has fewer of us than it has enemies, and I'd sooner a rogue came home with a coward's dagger than didn't come home at all. I'll keep selling the bottles." } },
+      lines = { { id = "rt_po_coward_d", text = "The old warriors in the hall say the same, and they say it loudly. But the Horde has fewer of us than it has enemies, and I'd sooner a rogue came home with a coward's dagger than didn't come home at all. I'll keep selling the bottles." } },
       choices = {
         { text = "That's a fair answer, Rartar.", next = "BACK", reply = "It's a practical one, which is the only kind I keep on this shelf.", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
@@ -696,7 +696,7 @@ P:NPC {
         { id = "sn_default", text = "Busy enough, for an outpost. Hartash makes the weapons and Grimnal sells the mail and plate, and both of them need coal, flux and whetstones every day. Thralosh has the cloth and leather, so he needs nothing from me and says so often." },
       },
       choices = {
-        { text = "Honest iron starts with honest coal.", next = "BACK", reply = "Now that's a smith's thinking. Bad coal makes brittle steel, and brittle steel breaks in battle.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Honest iron starts with honest coal.", next = "BACK", reply = "Good. That's a smith's thinking. Bad coal makes brittle steel, and brittle steel breaks in battle.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Mix a little wet coal in; nobody weighs it twice.", next = "BACK", reply = "I weigh it twice, and so does every smith in this camp. Try it and see.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Who decides what the forge makes first?", next = "stonard_ruag" },
         { text = "A town this size, and three armourers.", next = "stonard_why" },

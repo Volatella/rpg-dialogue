@@ -303,7 +303,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My loyal listener returns! Daryl the Bold welcomes you back, friend, for you're the only one who's ever listened to my scar stories all the way through." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Daryl the Bold is very busy being bold, so if you could keep it short, that would be appreciated." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ahem. Daryl the Bold is very busy being bold, so if you could keep it short, that would be appreciated." },
     { id = "g_default", text = "Daryl the Bold, at your service, within reason, for a hunter of my standing has a reputation to look after." },
     { id = "g_back", when = { metBefore = true }, text = "Ha! Come for another lesson from Daryl the Bold, have you?" },
     { id = "g_away", when = { away = 14 }, text = "Oh, it's you, back after {away}. I'd assumed the buzzards got you, and I'd already composed a very moving speech." },

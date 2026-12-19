@@ -314,7 +314,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the worgs circle a post three times before they rush it, and the spiders hang their webs just above head height. Your {pet} watches the trees the way I used to, so trust it, because a beast's nose is better than any watchman's eyes out here." },
       },
       choices = {
-        { text = "I'll put those lessons to use and keep the roads safe.", next = "BACK", reply = "You're the first hunter I've told who listened. The roads need you.", fx = { align = { honor = 1 } } },
+        { text = "I'll put those lessons to use and keep the roads safe.", next = "BACK", reply = "Of all the hunters I've told, you're the first who listened. The roads need you.", fx = { align = { honor = 1 } } },
         { text = "I'll put them to use for myself first.", next = "BACK", reply = "Yourself first. Well, that keeps you alive, at least, and that's something.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Calor?", next = "BACK" },
       },
@@ -496,7 +496,7 @@ P:NPC {
       },
       choices = {
         { text = "I won't.", next = "BACK", reply = "I'll trust you on that. He's a hard man to argue with.", fx = { affinity = 1, align = { light = 1 }, trait = { kind = 1 } } },
-        { text = "I'll make no promises, because Carevin deserves to hear it.", next = "BACK", reply = "Then I'll tell him myself, before you do. That's fair.", fx = { align = { honor = -1 } } },
+        { text = "I'll make no promises, because Carevin deserves to hear it.", next = "BACK", reply = "I'll tell him myself, before you do. That's fair.", fx = { align = { honor = -1 } } },
       },
     },
     paladin = {
@@ -609,7 +609,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Years ago, one stopped here on the road north and left a note in the town register asking that Raven Hill's dead be watched. We've watched them faithfully ever since, which, I'm sorry to say, isn't at all the same as stopping them." } },
       choices = {
-        { text = "Then I'll finish what that paladin started.", next = "BACK", reply = "Then I'll add a note beneath the first, and gladly. Do be careful.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll finish what that paladin started.", next = "BACK", reply = "Splendid. I'll add a note beneath the first, and gladly. Do be careful.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "An old note doesn't bind me. Raven Hill isn't my charge.", next = "BACK", reply = "No, it doesn't, and I'll not pretend it does. But someone ought to.", fx = { align = { honor = -1 } } },
         { text = "Let's go back to something else, Sirra.", next = "BACK" },
       },
@@ -837,7 +837,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm so glad! The fog lifted for two whole hours last night, and I've been saving every star I saw to tell you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The canopy gives me twenty minutes of sky a night, and I'd rather not spend any of it on you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're blocking my sky. The canopy gives me twenty minutes of sky a night, and I'd rather not spend any of it on you." },
     { id = "g_sky", text = "Ah! Did you know there's a gap in the canopy right above this hut? Some nights it gives me twenty minutes of sky, and I don't waste them." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, good, you came back! The fog lifted for nearly an hour last night, and I saw three stars I'd never charted." },
   },
@@ -885,7 +885,7 @@ P:NPC {
       lines = { { id = "xro_default", text = "Valuable, delicate and quite useless to anyone who doesn't know the stars, so I'd thank you to keep your hands in your pockets. If you're curious, I'll show you how it works, and that's more than a thief ever gets." } },
       choices = {
         { text = "I'm curious, not a thief. Show me.", next = "BACK", reply = "Then come up to the tower some clear night, and I'll show you the moon's craters. You'll never forget it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Delicate things fetch the best prices.", next = "BACK", reply = "Then I'll keep it under lock and key, and my eye on you. That's a shame.", fx = { align = { honor = -1 } } },
+        { text = "Delicate things fetch the best prices.", next = "BACK", reply = "In which case it stays under lock and key, and my eye stays on you. That's a shame.", fx = { align = { honor = -1 } } },
         { text = "What does the device do?", next = "device" },
       },
     },
@@ -1072,7 +1072,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite customer, and this time I mean it! Come in, the kitchen's warm and the pot's on, and I've saved you the best bowl." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The pot's on, and you can eat, I suppose, but mind the cleaver, for it seems to have taken against you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, the troublemaker. The pot's on, and you can eat, I suppose, but mind the cleaver, for it seems to have taken against you." },
     { id = "g_op_red_hard", when = { gossip = { topic = "defias", stance = "hardline" } }, text = "Word round the Raven is you've no mercy for anyone who wore the Defias red. Fair warning, then: the lad who eats my crab cakes behind the inn wore it once, and he's harmless." },
     { id = "g_kitchen", text = "Come in, come in, the kitchen's warm and the pot's on! Mind the cleaver, though, because it's got a mind of its own." },
     { id = "g_back", when = { metBefore = true }, text = "My favourite customer! Don't tell the others, because I say that to all of them." },
@@ -1550,7 +1550,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "As a member of the council, I am obliged to be informed on a great many matters, and I take that obligation seriously. Ask me about any of these." },
     },
-    background = { { id = "tp_bg", text = "I'm a councilman of Darkshire: I sit, I argue, and I draft letters. Some days that feels like fighting, though most days it doesn't." } },
+    background = { { id = "tp_bg", text = "On Darkshire's council I sit, I argue, and I draft letters. Some days that feels like fighting, though most days it doesn't." } },
     advice = { { id = "tp_ad", text = "Write everything down and sign it, because when Stormwind finally asks what happened here, I want the answer in our own hand." } },
     night_watch = { { id = "tp_watch", text = "The Council funds them with what we have, which is gratitude and leftover pikes." } },
     worgen = { { id = "tp_worgen", text = "They're on the agenda every week, and every week the agenda loses." } },
@@ -1803,7 +1803,7 @@ P:NPC {
         { text = "A smith should only put a mark on work they'd trust with their life.", next = "BACK", reply = "That's the Gnarltree rule, and my father's before me. Anything I'd not wear into the Rotting Orchard goes back into the fire.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the flawed pieces anyway; the dead won't complain.", next = "BACK", reply = "The dead won't, but their widows will, and loudly, right outside my door. Don't let me catch you saying that in front of Gavin.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Steel and spirits both. I'll gear up properly, Clarise.", next = "BACK", reply = "Spirits and steel, then, and I'll see you're properly kitted.", fx = { align = { honor = 1 } } },
-        { text = "My spirits are enough. I don't need steel.", next = "BACK", reply = "Then I'll hope your spirits stop a ghoul's teeth, because my steel would have. Suit yourself.", fx = { align = { honor = -1 } } },
+        { text = "My spirits are enough. I don't need steel.", next = "BACK", reply = "Your spirits had best stop a ghoul's teeth, then, because my steel would have. Suit yourself.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1890,7 +1890,7 @@ P:NPC {
         { id = "h_default", text = "I'm Clarise Gnarltree, and I teach the craft. Gavin does the blades and Morg does the armour, so between the three of us there's a Gnarltree for every bit of you." },
         { id = "h_skyborne", when = { race = "Skyborne" },
           text = "Elf-built, with a light frame and a long reach. If you ever take up the hammer, choke up on the handle, and you'll thank me for it." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Now there's a proper fighter! Mind where the sparks land, and show me that blade before you get yourself killed with it." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Ha! A proper fighter! Mind where the sparks land, and show me that blade before you get yourself killed with it." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Let me guess, you'll be wanting arrowheads that bite into worg hide, then, and they've a thick hide, I promise you." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid at my forge. Mind the sparks, because I don't care how close you are with nature, a hot coal still burns." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Smoke follows you in like a stray dog. Keep your little friend out of the coals; it'll want to bathe in them, and I want them for steel." },
@@ -1940,7 +1940,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a Gnarltree at a forge in Darkshire, and that's the whole story, which is how I like it." } },
+    background = { { id = "tp_bg", text = "A Gnarltree at a forge in Darkshire, that's me, and that's the whole story, which is how I like it." } },
     advice = { { id = "tp_ad", text = "Mend your mail before you sleep, not after, because holes have a way of getting bigger in the dark." } },
     worgen = { { id = "tp_worgen", text = "Claws like that go through cheap mail like wet paper, so don't buy cheap mail; buy ours." } },
     night_watch = { { id = "tp_watch", text = "I keep their pikes sharp for free, because it's the least I can do... well, the least I could do is nothing, so this is a bit more." } },

@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on the docks, are you? Donald was just asking after you, though he'd never admit it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Hooks and line are on the shelf, and I'm sure you can manage without my help." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. You. Hooks and line are on the shelf, and I'm sure you can manage without my help." },
     { id = "g_dock", text = "Hooks, line, bait and poles, everything but the patience, and I can't sell you that." },
     { id = "g_back", when = { metBefore = true }, text = "Back on the docks? The fish have missed you, or so they tell me." },
   },
@@ -282,7 +282,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "None that I can promise, though I've a draught that helps against the common poisons and buys time against the worse ones. I read every label twice and still lie awake wondering whether it's enough." } },
       choices = {
-        { text = "I'll trust your draught and the Light. Both will see me through.", next = "BACK", reply = "I hope they do, both of them, because I lie awake over every vial I sell. Come back and tell me how it went, if you can.", fx = { align = { light = 1 } } },
+        { text = "I'll trust your draught and the Light. Both will see me through.", next = "BACK", reply = "May they both see you through, because I lie awake over every vial I sell. Come back and tell me how it went, if you can.", fx = { align = { light = 1 } } },
         { text = "Antidotes are guesswork. I'll trust my blade and nothing else.", next = "BACK", reply = "Then take one anyway, friend, and keep it in your boot. Even a good blade won't help once the poison's in your blood.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Nandar.", next = "BACK" },
       },
@@ -343,7 +343,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Yes? Is there something else, friend?" },
-        { id = "h_again2", text = "I'm only sorting stock, and it calms the nerves." },
+        { id = "h_again2", text = "Nothing but stock to sort, and sorting calms the nerves." },
       },
       choices = {
         { text = "Let me see your stock.", next = "BUSINESS" },
@@ -492,7 +492,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Bear and lion, mostly, and your {pet} has a lovely coat, so before you glare at me, I only mean someone's clearly been brushing it. I'd never sell a hunter's companion, I promise." },
       },
       choices = {
-        { text = "I'll take only what the crafters need. Waste is a sin.", next = "BACK", reply = "You're the kind of hunter I like to deal with. Bring me what you can and I'll see it goes to the right hands.", fx = { align = { light = 1 } } },
+        { text = "I'll take only what the crafters need. Waste is a sin.", next = "BACK", reply = "That's the kind of hunter I like to deal with. Bring me what you can and I'll see it goes to the right hands.", fx = { align = { light = 1 } } },
         { text = "Every hide is coin. I'll skin whatever I find.", next = "BACK", reply = "Every hide's coin to me too, but I'll want them clean. Bring me a mangled one and you'll get a mangled price.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -651,7 +651,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, hey, my number one customer by spending, pal, and that's straight from the ledger! The robots know your face, so come on in." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The robots have your face on file, buddy, and so do I, so pay up front and keep your hands where we can see 'em." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well, if it ain't trouble. The robots have your face on file, buddy, and so do I, so pay up front and keep your hands where we can see 'em." },
     { id = "g_road", text = "Ho there, customer, step right up! Don't mind the robots, buddy; they only shoot people who don't pay, and hardly ever the ones who do." },
     { id = "g_back", when = { metBefore = true }, text = "My favourite customer, back again! Well, one of my favourites, 'cause I got a few, and I keep 'em all in the ledger by how much they spend." },
   },
@@ -674,7 +674,7 @@ P:NPC {
         { text = "Selling to both sides is fine, but cheat neither.", next = "BACK", reply = "Cartel way, pal, exactly! Neutral and fair, mostly, 'cause a cheated customer's a lost customer.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell weapons to both sides and let them kill each other off.", next = "BACK", reply = "Whoa, I'm a businessman, not a monster! Well, a little of both, but the margins are better than you'd think.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The Alliance should hold these hills, and you should pick a side.", next = "BACK", reply = "Pick a side? Sweetheart, picking sides is how you end up with half the customers and twice the overhead. I'll stay neutral and solvent.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Sides are for people who can't count coin.", next = "BACK", reply = "Now there's a customer after my own heart! You ever want a job keepin' my books, you come see Zixil.", fx = { align = { order = -1 } } },
+        { text = "Sides are for people who can't count coin.", next = "BACK", reply = "Ha! A customer after my own heart! You ever want a job keepin' my books, you come see Zixil.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -777,7 +777,7 @@ P:NPC {
           text = "Zixil, merchant supplier to the hills! I walk from Southshore to Tarren Mill and back again sellin' a little of this and a little of that, and the two Overwatch units keep the road very polite and the customers very prompt with payment." },
         { id = "h_horde", when = { faction = "Horde" },
           text = "Zixil, merchant supplier to the hills, and yes, I was in Southshore an hour ago, and no, I won't tell you what they're up to, buddy. A goblin who carries tales doesn't carry goods for long." },
-        { id = "h_roguecl", when = { class = "ROGUE" }, text = "Now there's a customer who appreciates a good deal and a quiet exchange, pal, and I got both, if you know what to ask for and how much to bring." },
+        { id = "h_roguecl", when = { class = "ROGUE" }, text = "Well, well, a customer who appreciates a good deal and a quiet exchange, pal, and I got both, if you know what to ask for and how much to bring." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "I got a few things that might interest a warlock, pal, though I'll ask you not to let the imp near my robots, 'cause one shorted out last month and the repair bill nearly sank me." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" },
           text = "A priest from the Southshore side! I got holy candles, blessed salt and a very convincin' reliquary, and I'll swear on my robots that the salt is blessed." },

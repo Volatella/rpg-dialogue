@@ -20,7 +20,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are! I've a crate o' tools that needs fetchin' an' nobody I'd trust with it but you. Come in an' mind the gears." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the gear train, an' dinnae touch my tools, for they're worn thin enough wi'out yer help." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. Mind the gear train, an' dinnae touch my tools, for they're worn thin enough wi'out yer help." },
     { id = "g_hi", text = "Mind yer feet, there's a gear train on the ground there an' it cost more than yer boots. What can I do for ye?" },
     { id = "g_back", when = { metBefore = true }, text = "Back at the Depot, are ye? Good, for I've always somethin' that needs carryin' or fetchin'." },
     { id = "g_tools", when = { questActive = TODO_QUEST("Tools for Steelgrill") }, text = "Is that Tharek's crate under yer arm? Bless the man, I've been tightenin' bolts wi' my teeth since Tuesday." },
@@ -141,7 +141,7 @@ P:NPC {
       big = true,
       lines = { { id = "gn_default", text = "Best hands I've ever had, though they talk the whole time an' half o' it's numbers. Tell me true, do ye think your people will ever go back tae Gnomeregan?" } },
       choices = {
-        { text = "We will. Mekkatorque swears it, and so do I.", next = "BACK", reply = "Then I'll build ye the engines tae do it, an' gladly. Ye'll need a bigger Trollplow.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "We will. Mekkatorque swears it, and so do I.", next = "BACK", reply = "Swear it, do ye? I'll build ye the engines tae do it, an' gladly. Ye'll need a bigger Trollplow.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "No. That city is dead, and we should move on.", next = "BACK", reply = "Hard words about home, an' I'll no' argue wi' ye. Ye're welcome here as long as ye like.", fx = { align = { light = -1 } } },
       },
     },
@@ -468,7 +468,7 @@ P:NPC {
     mechanostriders = { { id = "tp_strider", text = "Two legs, one boiler and a gyroscope that does all the hard thinking. They're faster than they look and friendlier than a ram, though I would say that." } },
     steelgrill = { { id = "tp_steel", text = "Beldin is gruff and fair, and he's never once charged me for the pen. I mend his kettle in return, which breaks more often than you'd think." } },
     gnomeregan = { { id = "tp_gnomer", text = "Home, and we'll have it back one day. Until then, I build striders." } },
-    background = { { id = "tp_bg", text = "I'm a gnome who builds mechanostriders, and I'm very good at it." } },
+    background = { { id = "tp_bg", text = "I build mechanostriders, and I'm very good at it." } },
     _none = { { id = "tp_none", text = "Haven't the foggiest, unless it's about gears." } },
   },
 }
@@ -631,7 +631,7 @@ P:NPC {
     anvilmar = { { id = "tp_anvil", text = "Where the young ones start, up in Coldridge. Thran sends them down tae me wi' the basics an' a few bad habits." } },
     thunderbrew = { { id = "tp_thunder", text = "Best distillery in Dun Morogh, whatever the Barleybrews tell ye. Ragnar runs it, an' he lets me drill in the back." } },
     frostmane = { { id = "tp_frost", text = "Ice trolls, an' older in these hills than we are. They'll no' leave, so we keep them back." } },
-    background = { { id = "tp_bg", text = "I'm a warrior an' a trainer, an' I like my ale, which makes the Thunderbrew Distillery the finest posting in Khaz Modan." } },
+    background = { { id = "tp_bg", text = "I fight, I train, an' I like my ale, which makes the Thunderbrew Distillery the finest posting in Khaz Modan." } },
     _none = { { id = "tp_none", text = "I've no idea about that, friend, but point me at it an' I'll fight it if ye like." } },
   },
 }
@@ -791,7 +791,7 @@ P:NPC {
     kharanos = { { id = "tp_khar", text = "Through the pass, when the pass is open. Granis Swiftaxe takes my recruits on from there, an' he's a sound teacher for all his ale." } },
     troggs = { { id = "tp_troggs", text = "They're stupid an' strong an' never alone, so count them before ye swing, for there's always one more than ye thought." } },
     grelin = { { id = "tp_grelin", text = "Grelin Whitebeard watches the Frostmane from his camp tae the south-west. If he asks ye for somethin', he needs it." } },
-    background = { { id = "tp_bg", text = "I'm a warrior trainer, an' I've been one for longer than ye've been alive, so mind yer manners." } },
+    background = { { id = "tp_bg", text = "I've trained warriors for longer than ye've been alive, so mind yer manners." } },
     _none = { { id = "tp_none", text = "I've nae idea about that, recruit, an' I cannae say I care much either, so ask me about trolls." } },
   },
 }
@@ -837,7 +837,7 @@ P:NPC {
         { id = "h_again2", text = "Louder, if ye please." },
       },
       choices = {
-        { text = "A hunter should leave the young beasts to grow, for next season.", next = "BACK", reply = "Aye, that's the auld way, an' it's kept the valley fu' o' game since afore my grandda's time.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A hunter should leave the young beasts to grow, for next season.", next = "BACK", reply = "The auld way, that is, an' it's kept the valley fu' o' game since afore my grandda's time.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Take the young ones too. There's always more game in the hills.", next = "BACK", reply = "That's wot the Frostmane think, an' look how thin the boar's got up on their side o' the ridge.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "Is there no learning this from books?", next = "field" },
@@ -1084,7 +1084,7 @@ P:NPC {
       big = true,
       lines = { { id = "hu_default", text = "We mourn him, an' we carry on, for the Light didnae die wi' him. Do ye think the Hand can be what it was?" } },
       choices = {
-        { text = "It can. We just need to keep faith.", next = "BACK", reply = "Aye, that's the spirit! The Light never abandons the faithful.", fx = { align = { light = 1 } } },
+        { text = "It can. We just need to keep faith.", next = "BACK", reply = "That's the spirit! The Light never abandons the faithful.", fx = { align = { light = 1 } } },
         { text = "No. Its time has passed.", next = "BACK", reply = "Ye may be right, an' it grieves me tae hear it, but I'll no' stop believin'.", fx = { align = { light = -1 } } },
       },
     },
@@ -1123,7 +1123,7 @@ P:NPC {
     light = { { id = "tp_light", text = "It asks three things o' ye, respect, tenacity an' compassion, an' it asks them every day. Nane o' them get easier, but ye get stronger." } },
     uther = { { id = "tp_uther", text = "Uther the Lightbringer, first o' the order. We'll no' see his like again, but we can try tae be worth his memory." } },
     anvilmar = { { id = "tp_anvil", text = "A cold hall wi' a warm fire, an' the place where every dwarven paladin takes the first step. I'm proud tae stand in it." } },
-    background = { { id = "tp_bg", text = "I'm a paladin o' the Silver Hand, an' I train the young ones." } },
+    background = { { id = "tp_bg", text = "The young ones o' the Silver Hand come tae me for their trainin'." } },
     _none = { { id = "tp_none", text = "Ah, now, that's a matter I couldnae speak to, an' I'd sooner say so than make a speech o' guesses." } },
   },
 }
@@ -1286,7 +1286,7 @@ P:NPC {
     ironforge = { { id = "tp_if", text = "A city wi' one great gate an' a hundred small doors. I've walked most o' them, an' I'll no' tell ye where they go." } },
     dark_iron = { { id = "tp_dark", text = "Clever, patient, an' better at my trade than I like tae admit. If ye ever think ye've spotted all o' them, ye havenae." } },
     anvilmar = { { id = "tp_anvil", text = "Stone walls, one main door an' two ways out that the others dinnae know about. I'll no' say which." } },
-    background = { { id = "tp_bg", text = "I'm a rogue trainer. That's all ye need tae know." } },
+    background = { { id = "tp_bg", text = "I train rogues. Anythin' more, ye'll have tae steal." } },
     _none = { { id = "tp_none", text = "No' my business, an' no' yours either." } },
   },
 }
@@ -1447,7 +1447,7 @@ P:NPC {
     venture_company = { { id = "tp_venture", text = "Goblins who strip a forest to the stumps and call it industry. I'd blow up every shredder they own for free, and I never do anything for free." } },
     gnomeregan = { { id = "tp_gnomer", text = "I had a proper laboratory there, with ventilation. Thermaplugg can keep the furniture, but I do miss the ventilation." } },
     tinker_town = { { id = "tp_tinker", text = "Crowded, noisy and full of people who borrow tools. On the other hand, nobody here complains about the bangs." } },
-    background = { { id = "tp_bg", text = "I'm a chemist, and I've been one for longer than most of my workshops have lasted." } },
+    background = { { id = "tp_bg", text = "Chemistry's my trade, and I've practised it longer than most of my workshops have lasted." } },
     _none = { { id = "tp_none", text = "Why do you want to know that? No, never mind, I don't know anyway, and I wouldn't say if I did." } },
   },
 }
@@ -1466,7 +1466,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, thank goodness, it's you! You're the only one who's ever braved that pass for me, and my toes are very grateful too." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm still stuck here with a crate and numb toes, so unless you're helping, I'd rather keep stamping in peace." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Brr. You again. I'm still stuck here with a crate and numb toes, so unless you're helping, I'd rather keep stamping in peace." },
     { id = "g_hi", text = "Hey! You look like a hearty sort. You wouldn't be planning on braving the pass, would you?" },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you again! Still no mountaineer escort, in case you were wondering, and my toes have gone quite numb." },
     { id = "g_active", when = { questActive = TODO_QUEST("Supplies to Tannok") }, text = "You've still got the crate? Tannok Frosthammer, at the inn in Kharanos, and do keep it the right way up." },
@@ -1614,7 +1614,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend, welcome back! Yer seat by the fire's been waitin', an' so has a flagon wi' yer name on it, near enough." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. There's a bed upstairs if ye pay for it, an' the fire's for everyone, so take yer share an' leave the rest." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Aye, I remember ye. There's a bed upstairs if ye pay for it, an' the fire's for everyone, so take yer share an' leave the rest." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "It's late tae be out in the snow. Come in, there's a bed upstairs an' the fire's banked for the night." },
     { id = "g_hi", text = "Hello there! Come in, take a seat by the fire an' warm yerself wi' a flagon o' ale." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome. Yer seat's still warm, near enough." },
@@ -1652,7 +1652,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "There's time, an' there's ale. What can I do for ye?" },
-        { id = "h_again2", text = "I'm only countin' candles, friend." },
+        { id = "h_again2", text = "Nothin' on but countin' candles, friend." },
         { id = "h_again3", text = "Pull yer chair nearer the fire while ye talk." },
       },
       choices = {
@@ -1743,7 +1743,7 @@ P:NPC {
     hands = { { id = "tp_hands", text = "Hands Springsprocket, a wee gnome wi' a big conscience. He supplies us from the Coldridge side, when the troggs let him." } },
     belm = { { id = "tp_belm", text = "Innkeeper Belm's the face o' the place an' the laugh o' it. I'm the ledger, an' we both ken which the customers prefer." } },
     troggs = { { id = "tp_troggs", text = "They've the pass, an' I wish they hadnae. That's the whole o' my opinion on troggs." } },
-    background = { { id = "tp_bg", text = "I'm a Frosthammer, an' I keep the stores at the Kharanos inn. It's steady work, an' warm." } },
+    background = { { id = "tp_bg", text = "The name's Frosthammer, an' I keep the stores at the Kharanos inn. It's steady work, an' warm." } },
     _none = { { id = "tp_none", text = "I couldnae say, friend. Ask Belm, for he hears everythin' that's said at the bar." } },
   },
 }
@@ -1861,7 +1861,7 @@ P:NPC {
     },
     stout_rival = {
       big = true,
-      lines = { { id = "sr_default", text = "Now there's a question that's started fights from here tae Ironforge. The Thunderbrews have the name an' the king's table, an' my family's had tae brew twice as well for half the notice. What d'ye say, should a brewer be judged by the name or by the mug?" } },
+      lines = { { id = "sr_default", text = "Ha! That question's started fights from here tae Ironforge. The Thunderbrews have the name an' the king's table, an' my family's had tae brew twice as well for half the notice. What d'ye say, should a brewer be judged by the name or by the mug?" } },
       choices = {
         { text = "By the mug. A name is only paint on a barrel.", next = "BACK", reply = "Ha! I'll tell Rejold that, word for word, an' he'll hang it over the vats.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A name is earned over generations. It counts.", next = "BACK", reply = "Hmph. That's fair, I suppose, an' it's what the Thunderbrews would say. We'll earn ours, then, one cask at a time.", fx = { align = { order = 1 } } },
@@ -2062,7 +2062,7 @@ P:NPC {
     hall_of_arms = { { id = "tp_hall", text = "Across the ward. They train there all day an' drink here all evenin', an' I can tell how the drill went by how fast the first mug goes down." } },
     military_ward = { { id = "tp_ward", text = "Barracks, the Hall o' Arms, an' my corner. It's the one part o' Ironforge where folk go tae bed on time." } },
     stonefire = { { id = "tp_stone", text = "Firebrew's place in the Commons. It's a fine tavern if ye want noise an' tall tales, an' I send him the ones who do." } },
-    background = { { id = "tp_bg", text = "I was a soldier, an' now I pour for soldiers. It's the better half o' the same job." } },
+    background = { { id = "tp_bg", text = "Soldierin' was my trade, an' now I pour for soldiers. It's the better half o' the same job." } },
     _none = { { id = "tp_none", text = "I couldnae say. If nobody's said it at this bar, I've no' heard it." } },
   },
 }
@@ -2213,7 +2213,7 @@ P:NPC {
     commons = { { id = "tp_commons", text = "Every coin in Ironforge passes through it. I can hear the auction house from my counter, an' I ken what steel's fetchin' before the smiths do." } },
     great_forge = { { id = "tp_forge", text = "The heart o' the city an' the source o' my stock. If ye've never stood at the rail an' watched the pour, go an' do it." } },
     grenil = { { id = "tp_grenil", text = "My kinsman, an' the better salesman. He'd sell an axe tae a gnome an' a stool tae stand on while swingin' it." } },
-    background = { { id = "tp_bg", text = "I'm a Steelfury, an' we've sold arms in the Commons since my grandfather's day." } },
+    background = { { id = "tp_bg", text = "Steelfurys have sold arms in the Commons since my grandfather's day." } },
     _none = { { id = "tp_none", text = "I couldnae tell ye. If it doesnae have an edge or a haft, it's outside my trade." } },
   },
 }
@@ -2513,7 +2513,7 @@ P:NPC {
     stonefire = { { id = "tp_stone", text = "Firebrew's tavern, an' my best customer. Half the bread on those tables is mine, whatever he tells ye." } },
     commons = { { id = "tp_commons", text = "The busiest floor in Ironforge, an' the hungriest. Ye can find anythin' here, so long as ye can hear yerself ask for it." } },
     sraaz = { { id = "tp_sraaz", text = "The wee pie-seller by the Great Forge. He's a sweet soul, an' his pies are better than he thinks they are." } },
-    background = { { id = "tp_bg", text = "I'm a baker, an' my mother was a baker. I sell what I make before it's had time tae cool." } },
+    background = { { id = "tp_bg", text = "My mother baked, an' so do I. I sell what I make before it's had time tae cool." } },
     _none = { { id = "tp_none", text = "I couldnae tell ye, dear. I only ken what folk say while they're chewin'." } },
   },
 }
@@ -2532,7 +2532,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you're back! I've two by the forge with your name on them, figuratively, and they're the meat ones, as you like." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The pies are hot, {g:sir|madam}, but I'm afraid I'm not feeling very warm about it today." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Good day, I suppose. The pies are hot, {g:sir|madam}, but I'm afraid I'm not feeling very warm about it today." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "Pies! Hot pies! And they're the meat ones today, {g:sir|madam}, I know you'll ask." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Oh! You're up late. I've two left, and they've been by the forge all evening, so they're warmer than I am." },
     { id = "g_hi", text = "Pies! Hot pies! Well, warm pies, I've been walking a while, but they were very hot when I started!" },
@@ -2667,7 +2667,7 @@ P:NPC {
     tinker_town = { { id = "tp_tinker", text = "I sleep there, but I don't sell there. Everyone in Tinker Town wants to improve the pie, and one of them tried to add a wick." } },
     great_forge = { { id = "tp_forge", text = "The hottest, loudest, hungriest place in the city. I'm very fond of it, though I can't hear a thing for an hour afterwards." } },
     myra = { { id = "tp_myra", text = "Myra Tyrngaarde sells bread in the Commons, and she gave me her old proving cloths when I arrived with nothing. I save her a pie every week." } },
-    background = { { id = "tp_bg", text = "I'm a cook from Gnomeregan. I got out with a rolling pin and a recipe book, which turned out to be enough." } },
+    background = { { id = "tp_bg", text = "I cooked in Gnomeregan. I got out with a rolling pin and a recipe book, which turned out to be enough." } },
     _none = { { id = "tp_none", text = "Oh, I'm sorry, I don't know. I mostly know about pastry." } },
   },
 }
@@ -2838,7 +2838,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you again, my best audience! You always clap at the green ones, and nobody else ever claps at the green ones." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Take your rockets and point them at the stars, please, and preferably from a long way off." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, bother, it's you. Take your rockets and point them at the stars, please, and preferably from a long way off." },
     { id = "g_gnome", when = { race = "Gnome" }, text = "Fireworks! Oh, a fellow gnome, come in, come in, and tell me honestly whether this one looks green to you." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Night's the proper time for them! Take a few up to the gates and aim at the stars, not the guards." },
     { id = "g_hi", text = "Fireworks! Rockets in red, blue and green, and every one tested by me personally, which is why I look like this!" },
@@ -3637,7 +3637,7 @@ P:NPC {
     d0_buyers_elves = {
       lines = { { id = "d0be_default", text = "One did. She drew my best yew, sighted down it a long while an' said it would do, which I'm told is high praise from a Sentinel. Then she bought arrows from Thalgus an' complained about the fletchin'." } },
       choices = {
-        { text = "Among my people, 'it will do' means fine work.", next = "BACK", when = { race = "NightElf" }, reply = "Then I'll sleep easier tonight, an' I'll tell Bretta, an' she'll no' believe a word of it.", fx = { affinity = 1 } },
+        { text = "Among my people, 'it will do' means fine work.", next = "BACK", when = { race = "NightElf" }, reply = "Is that so? I'll sleep easier tonight, an' I'll tell Bretta, an' she'll no' believe a word of it.", fx = { affinity = 1 } },
         { text = "Night elves are hard to please.", next = "BACK" },
         { text = "I have another question for you, Skolmin.", next = "BACK" },
       },
@@ -4428,7 +4428,7 @@ P:NPC {
     pithwick = { { id = "tp_pithwick", text = "My tenant in the corner. He sells excellent bags and has a new idea for my shop every week, and I've grown fond of saying no to them." } },
     commons = { { id = "tp_commons", text = "It's the heart of the city's trade, and noisier than I'd like. I close the shutters at the ninth bell and enjoy the quiet." } },
     gnomeregan = { { id = "tp_gnomer", text = "I had a very good store there. I try not to think about what the troggs have done to the filing." } },
-    background = { { id = "tp_bg", text = "I'm a storekeeper, as I was at home. It's quiet work, and I like knowing where things are." } },
+    background = { { id = "tp_bg", text = "I kept a store at home, and I keep one here. It's quiet work, and I like knowing where things are." } },
     _none = { { id = "tp_none", text = "Hmm, no, I don't stock an answer to that. I'd only be guessing, and I dislike guessing." } },
   },
 }
@@ -4720,7 +4720,7 @@ P:NPC {
     forlorn_cavern = { { id = "tp_cavern", text = "Dark, damp and discreet. Nobody comes here by accident twice, which keeps my custom to the serious sort." } },
     hidden_circle = { { id = "tp_circle", text = "I couldn't possibly say. If there were such a body, I expect it would pay its accounts promptly, and in small coin." } },
     hulfdan = { { id = "tp_hulfdan", text = "Master Blackbeard is a careful customer and a careful teacher. He has never asked me for anything he couldn't justify to the king." } },
-    background = { { id = "tp_bg", text = "I was a pest controller in Gnomeregan. The work has changed less than you might suppose." } },
+    background = { { id = "tp_bg", text = "Pest control was my trade in Gnomeregan. The work has changed less than you might suppose." } },
     _none = { { id = "tp_none", text = "I know nothing about that, and I find it's usually safest to stay that way." } },
   },
 }
@@ -5469,7 +5469,7 @@ P:NPC {
     tinker_town = { { id = "tp_tinker", text = "It's home until home is clean again. It's noisy and it smells of oil, and the neighbours wave." } },
     gnomeregan = { { id = "tp_gnomer", text = "The radiation's the trouble. Tally thinks there's a draught that might help the afflicted, and we test a new one every month." } },
     background = { { id = "tp_bg", text = "I ran the glassware for a laboratory at home. It's the same work here, only now I have to explain what a pipette is." } },
-    _none = { { id = "tp_none", text = "I don't know, I'm sorry! I could tell you what sort of vial to keep it in." } },
+    _none = { { id = "tp_none", text = "No idea, I'm sorry! I could tell you what sort of vial to keep it in." } },
   },
 }
 
@@ -6078,7 +6078,7 @@ P:NPC {
     fimble = { { id = "tp_fimble", text = "Fimble Finespindle is the best leatherworker in Ironforge, an' he talks enough for the both of us." } },
     dun_morogh = { { id = "tp_dm", text = "Boar, bear, wolf an' leopard. Good hides, all o' them, an' thick, for the cold." } },
     bombus = { { id = "tp_bombus", text = "Bombus keeps tryin' tae bribe me at stocktakin'. It was a good belt, mind. I gave it back." } },
-    background = { { id = "tp_bg", text = "I'm a Stoneflayer, an' we've been trappers in these hills since before the city had gates." } },
+    background = { { id = "tp_bg", text = "My family's trapped these hills since before the city had gates. Stoneflayers, the lot o' us, an' proud o' it." } },
     camping = { { id = "tp_camp", text = "A good hide, stretched an' dried, is the difference between a camp an' a cold night on bare stone." } },
     _none = { { id = "tp_none", text = "I dinnae ken, an' I'll no' guess. Ask someone who talks more than I do." } },
   },
@@ -7033,7 +7033,7 @@ P:NPC {
         { id = "h_again2", text = "Steel waits well, and so do I." },
       },
       choices = {
-        { text = "A weaponsmith should never sell a blade he wouldn't carry himself.", next = "BACK", reply = "That is the only rule I teach that matters, and you would do well to remember it.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A weaponsmith should never sell a blade he wouldn't carry himself.", next = "BACK", reply = "No rule I teach matters more, and you would do well to remember it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the flawed blades to strangers. They'll be gone before it breaks.", next = "BACK", reply = "And when the blade breaks in a stranger's hand, your name goes with it, wherever they fell.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me what you can.", next = "BUSINESS" },
         { text = "You don't speak like the other smiths.", next = "speech" },
@@ -7850,7 +7850,7 @@ P:NPC {
     },
     wrong_power = {
       big = true,
-      lines = { { id = "wp_default", text = "That is the question that sank Dalaran, some would say, because the Kirin Tor believed any knowledge was worth having. I teach restraint, and the young ones tell me restraint did not save Gnomeregan either." } },
+      lines = { { id = "wp_default", text = "Some would say that question sank Dalaran, because the Kirin Tor believed any knowledge was worth having. I teach restraint, and the young ones tell me restraint did not save Gnomeregan either." } },
       choices = {
         { text = "Teach restraint. Power without it is a disaster.", next = "BACK", reply = "Quite so. I shall quote you in the next lecture, without attribution.", fx = { align = { order = 1 } } },
         { text = "They've a point. We'll need every spell we can get.", next = "BACK", reply = "Hm, yes, and I lie awake over that on occasion, I'll admit.", fx = { align = { order = -1 } } },
@@ -8032,8 +8032,8 @@ P:NPC {
     hall_of_mysteries = { { id = "tp_hall", text = "Stone walls, one door and priests on hand make it the most defensible classroom I've ever had, and I checked." } },
     gnomeregan = { { id = "tp_gnomer", text = "We'll go back. When we do, I want every mage I've trained walking in front, and walking out again after." } },
     dink = { { id = "tp_dink", text = "Dink builds things that make magic behave, and if he ever opens a shop, I'll be first in the queue." } },
-    background = { { id = "tp_bg", text = "I was a junior instructor at the Academy, and I'm a senior one now, by subtraction." } },
-    _none = { { id = "tp_none", text = "I don't know, and I only teach what I've tested." } },
+    background = { { id = "tp_bg", text = "When I started at the Academy I was a junior instructor, and I'm a senior one now, by subtraction." } },
+    _none = { { id = "tp_none", text = "Couldn't say. I only teach what I've tested." } },
   },
 }
 
@@ -8051,7 +8051,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "{name}! Good, take this end, the proper end this time, because you've a steady hand and I've come to rely on it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Don't touch the brass one, or the copper one, or frankly anything, until I've finished this lesson." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmm? You. Don't touch the brass one, or the copper one, or frankly anything, until I've finished this lesson." },
     { id = "g_hi", text = "Hello! Don't touch the brass one, because it's holding a charge, and actually, please don't touch any of them." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, perfect timing! Hold this for a moment, no, the other end, and thank you." },
     { id = "g_mage", when = { class = "MAGE" }, text = "Robes and a wand, excellent! Cast something small at this dial, would you, because I want to see how far the needle goes." },
@@ -8314,7 +8314,7 @@ P:NPC {
       lines = { { id = "bn2_default", text = "Without asking first, and I'd expect the same courtesy back. Some of my colleagues call that a breach of manners between practitioners, so tell me which side of it you stand on." } },
       choices = {
         { text = "A loose demon is everyone's business. Banish it.", next = "BACK", reply = "Agreed, and if it's ever mine, don't hesitate.", fx = { align = { order = 1 } } },
-        { text = "A warlock's servants are his own affair.", next = "BACK", reply = "I hope you never have to watch one eat somebody while you wait to be asked.", fx = { align = { order = -1 } } },
+        { text = "A warlock's servants are his own affair.", next = "BACK", reply = "Pray you never have to watch one eat somebody while you wait to be asked.", fx = { align = { order = -1 } } },
       },
     },
     doom = {
@@ -8358,7 +8358,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hello again. I'll still ask how you've been sleeping, but I'm afraid I'll be asking from a little further away." },
     { id = "g_hi", text = "Hello there, come in, and don't mind the smell of sulphur, because it's only chalk and nerves." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! How have you been sleeping? I ask everyone, and it isn't an idle question." },
-    { id = "g_lock", when = { class = "WARLOCK" }, text = "You're one of ours, so sit down a moment before we start. Has there been any whispering when you're alone? You can be honest with me." },
+    { id = "g_lock", when = { class = "WARLOCK" }, text = "One of ours! Then sit down a moment before we start. Has there been any whispering when you're alone? You can be honest with me." },
     { id = "g_taint", when = { class = "WARLOCK", taint = { min = 50 } }, text = "Oh, my dear, come and sit by the lamp. You've the look of someone who's been listening to the wrong voice for a while, and we'd best talk before we train." },
   },
   notice = {
@@ -8509,7 +8509,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your hands where the imp can see them, and keep the visit short, because neither of us likes the company." },
     { id = "g_hi", text = "Well, a visitor. Keep your voice down and your hands where the imp can see them, he startles." },
     { id = "g_back", when = { metBefore = true }, text = "Back already? Either you like the company or you need a grimoire, and nobody likes the company." },
-    { id = "g_lock", when = { class = "WARLOCK" }, text = "You're a warlock, good. Which of your servants is testing its chains? It's always one of them." },
+    { id = "g_lock", when = { class = "WARLOCK" }, text = "Ah, a warlock. Good. Which of your servants is testing its chains? It's always one of them." },
     { id = "g_succ", when = { class = "WARLOCK", pet = { family = "Succubus" } }, text = "Ah, you've brought her along. Tell her to stop smiling at me, would you, because I've watched better men than me fall for that look." },
   },
   notice = {
@@ -8637,7 +8637,7 @@ P:NPC {
     gnomes = { { id = "tp_gnomes", text = "They treat demonology like plumbing, which is the sanest approach I've met, and I've met a few." } },
     stormwind = { { id = "tp_stormwind", text = "It's a fine city. I miss the sun and the bread, and not much else." } },
     morzul = { { id = "tp_morzul", text = "Mor'zul Bloodbringer is in the Burning Steppes, chasing the Dreadsteed. He's brilliant and a little cracked, which is how most of us end up if we live long enough." } },
-    background = { { id = "tp_bg", text = "I'm a warlock from a long line of gravediggers. We've always worked near the dead, one way or another." } },
+    background = { { id = "tp_bg", text = "My family dug graves for generations, and I took up warlockry instead. We've always worked near the dead, one way or another." } },
     _none = { { id = "tp_none", text = "Couldn't tell you, because I keep my nose out of anything that doesn't have horns." } },
   },
 }

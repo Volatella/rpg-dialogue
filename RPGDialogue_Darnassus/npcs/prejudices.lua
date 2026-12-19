@@ -244,7 +244,7 @@ P:NPC {
 
     xrogue = {
       lines = {
-        { id = "xr_default", text = "It is the training, so you hear it anyway. Trust the coin you can see, the door you've checked yourself, and the friend you've watched for a year, in that order, and humans most of all." },
+        { id = "xr_default", text = "That's the training talking, so you hear it anyway. Trust the coin you can see, the door you've checked yourself, and the friend you've watched for a year, in that order, and humans most of all." },
       },
       choices = {
         { text = "Even a rogue needs friends he can't watch.", next = "BACK", reply = "He does, and that's the hardest lesson of all for us. Find one or two, and guard them more closely than your purse.", fx = { align = { honor = 1 } } },

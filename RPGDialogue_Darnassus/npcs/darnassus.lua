@@ -878,7 +878,7 @@ P:NPC {
       { id = "sp_prejud", when = { grudge = "prejudice" }, text = "I think that if the Legion returns, you will be standing at its gate and holding it open." },
     },
     _gated = {
-      { id = "gt1", text = "That is not something I will speak of to one I scarcely know. Earn the trust of my people, and perhaps you will earn mine." },
+      { id = "gt1", text = "I will not speak of that to one I scarcely know. Earn the trust of my people, and perhaps you will earn mine." },
       { id = "gt2", text = "I know the answer, and I choose to keep it. There are matters the High Priestess shares only with those who have proven themselves to the kaldorei." },
     },
     knows = {
@@ -902,7 +902,7 @@ P:NPC {
     worgen = { { id = "tp_worgen", text = "I have heard of the beasts in the human woods. Ask the druids about them, and watch their faces when you do." } },
     elune = {
       { id = "tp_elune", text = "Elune is the light that finds you in the dark, and she asks nothing of you but that you keep walking toward it. I have served her for ten thousand years, and she has never once been late." },
-      { id = "tp_elune2", when = { class = "PRIEST" }, text = "You are one of hers, so you know already. Pray when you are afraid, and pray when you are not, because she listens to both." },
+      { id = "tp_elune2", when = { class = "PRIEST" }, text = "Her priests know this already, and so do you. Pray when you are afraid, and pray when you are not, because she listens to both." },
     },
     nordrassil = { { id = "tp_nordrassil", text = "Nordrassil bound the Well's last waters and gave us our long years, and the demons scarred it at Hyjal. We planted Teldrassil without its blessing, and I have never been easy about that." } },
     thrall = {
@@ -920,7 +920,7 @@ P:NPC {
     magni = { { id = "tp_magni", text = "King Magni sends his diggers to our shores with his compliments and his questions. He is a good ally, and I would like him better if his people dug less." } },
     blackfathom = { { id = "tp_blackfathom", text = "That was a temple of Elune once, on the shore of Ashenvale, and the sea took it when the world broke. I am told the Twilight's Hammer pray there now, and it angers me more than I can say." } },
     bolvar = { { id = "tp_bolvar", text = "The lord regent holds Stormwind together while its king is missing and the boy on the throne is still a child. I have sent him my respect, and I hope he has time to read it." } },
-    _none = { { id = "tp_none", text = "That is not a matter for the Temple of the Moon, though the Sentinels may know, for they hear what the city whispers." } },
+    _none = { { id = "tp_none", text = "The Temple of the Moon has no say in that matter, though the Sentinels may know, for they hear what the city whispers." } },
     regard = {
       { id = "rg_1", text = "You came to the Temple a stranger, and you have stood by my people since without asking what it would earn you. I do not forget those who do that, {name}." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You have bled for the Sentinels in places I could not send them myself. That is how anyone earns my regard, and you have earned it fairly." },
@@ -929,7 +929,7 @@ P:NPC {
     },
     confide = {
       { id = "cf_1", text = "There are nights I stand in the moonwell's light and feel nothing of Elune at all, only the silence. I have never said so to my priestesses, because they need me to be certain." },
-      { id = "cf_2", text = "I was a novice in the temple at Zin-Azshari when I first knew the brothers Stormrage, and I made my choice between them long before the war. I have lived with that choice for ten thousand years, and with what it cost the one I did not choose." },
+      { id = "cf_2", text = "When I first knew the brothers Stormrage, I was only a novice in the temple at Zin-Azshari, and I made my choice between them long before the war. I have lived with that choice for ten thousand years, and with what it cost the one I did not choose." },
     },
     trust = {
       { id = "tr_1", text = "Trust Shandris Feathermoon as you would trust me, for I raised her and she has never once lied to me. She holds Feralas for the Sentinels, and she holds it well." },
@@ -944,8 +944,8 @@ P:NPC {
       { id = "wy_2", text = "Teldrassil grows too fast and too proud, and my priestesses tell me its roots feel wrong. If I am right about that tree, Fandral will never forgive me, and if I am wrong, I will never forgive myself." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to stand in the glade at Moonglade when Malfurion opens his eyes, and to have nothing urgent to tell him for once." },
-      { id = "hp_2", text = "I hope my Sentinels will one day hang their bows in the Temple and leave them there. I am old enough to know it is a foolish hope, and stubborn enough to keep it." },
+      { id = "hp_1", text = "Elune willing, I will stand in the glade at Moonglade when Malfurion opens his eyes, and have nothing urgent to tell him for once." },
+      { id = "hp_2", text = "One day my Sentinels will hang their bows in the Temple and leave them there. I am old enough to know it is a foolish hope, and stubborn enough to keep it." },
     },
     favor = {
       { id = "fv_1", text = "If you pass through Astranaar, lend Raene Wolfrunner your strength for a day. She will not ask for it, and she needs it more than she lets me know." },
@@ -1248,7 +1248,7 @@ P:NPC {
           text = "A human in the Enclave; Malfurion always held the doors too wide. Well, you are in now, so be useful." },
         { id = "h_cold", when = { disposition = { max = 34 } },
           text = "You return, and no more welcome than the last time. Say what you came to say and let me return to work that matters." },
-        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "I hope you came to listen, rogue, because there's nothing on these branches worth stealing." },
+        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "You had better have come to listen, rogue, because there's nothing on these branches worth stealing." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Steel has its uses, warrior, I suppose, though Teldrassil was not grown to be defended with it." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf, playing at what the druids have mastered for ten thousand years. Speak briefly, for your spirits are only a crude echo of the Emerald Dream." },
       },
@@ -1361,7 +1361,7 @@ P:NPC {
       },
     },
     malf2 = {
-      lines = { { id = "ma2_default", text = "That is the Dream's business. Mine is the waking world, and it waits for no one." } },
+      lines = { { id = "ma2_default", text = "The Dream can mind its own business. Mine is the waking world, and it waits for no one." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     priest_f = {
@@ -1400,7 +1400,7 @@ P:NPC {
       lines = { { id = "dr_malf", text = "Shan'do Stormrage sleeps in the barrow dens of Moonglade and walks the Dream on business older than this tree, so do not imagine it is my place to wake him. While he sleeps, the decisions for our people are mine; the Circle chose me, whatever the Temple whispers." } },
       choices = {
         { text = "The Circle chose well. Someone must lead while he dreams.", next = "BACK", reply = "At last, someone on these terraces who says it plainly. Say it in the Temple, too, if you have the nerve.", fx = { affinity = 2, align = { order = 1 }, opinion = { druids = "balance" } } },
-        { text = "He should be woken. The Circle needs its true teacher.", next = "BACK", reply = "You sound like the High Priestess, and as foolish. Do you think Malfurion sleeps for his own comfort?", fx = { affinity = -2, align = { order = -1 }, opinion = { druids = "wary" } } },
+        { text = "He should be woken. The Circle needs its true teacher.", next = "BACK", reply = "You echo the High Priestess, and her folly with her. Do you think Malfurion sleeps for his own comfort?", fx = { affinity = -2, align = { order = -1 }, opinion = { druids = "wary" } } },
         { text = "Do you miss him, Arch Druid?", next = "d_malf2" },
       },
     },
@@ -1539,12 +1539,12 @@ P:NPC {
     hunt_bond = {
       big = true,
       lines = {
-        { id = "hb_default", text = "Some of the Circle do, and say so too loudly. I think a beast that follows you of its own will is no more a slave than a student is, though a druid becomes the bear and a hunter only asks one to walk with him, and the difference matters." },
-        { id = "hb_ne", when = { race = "NightElf" }, text = "Some of the Circle do, though our people have hunted beside nightsabers since before there were druids at all. A beast that follows you of its own will is no slave, but a druid becomes the bear and a hunter only asks one to walk with him, and the difference matters." },
+        { id = "hb_default", text = "There are those in the Circle who do, and they say so too loudly. I think a beast that follows you of its own will is no more a slave than a student is, though a druid becomes the bear and a hunter only asks one to walk with him, and the difference matters." },
+        { id = "hb_ne", when = { race = "NightElf" }, text = "A few in the Circle do, though our people have hunted beside nightsabers since before there were druids at all. A beast that follows you of its own will is no slave, but a druid becomes the bear and a hunter only asks one to walk with him, and the difference matters." },
       },
       choices = {
         { text = "My companion chose me. I'd never hold it against its will.", next = "BACK", reply = "You keep the old covenant, then, and I will defend you to the Circle if they ask.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "A beast follows the strongest. That's the forest's way.", next = "BACK", reply = "That is the orcs' way with their wolves, and I would not boast of it in the Enclave.", fx = { align = { light = -1 } } },
+        { text = "A beast follows the strongest. That's the forest's way.", next = "BACK", reply = "The orcs say the same of their wolves, and I would not boast of it in the Enclave.", fx = { align = { light = -1 } } },
         { text = "What is the difference, then?", next = "hunt_bond2" },
       },
     },
@@ -1614,7 +1614,7 @@ P:NPC {
       { id = "sp_prejud", when = { grudge = "prejudice" }, text = "I think you are the Highborne all over again, and I only hope I am not here to watch your folly ruin another world." },
     },
     _gated = {
-      { id = "gt1", text = "That is the Circle's business, and you have given me no reason to make it yours. Prove you are worth my time, and then ask again." },
+      { id = "gt1", text = "The Circle's business stays the Circle's, and you have given me no reason to make it yours. Prove you are worth my time, and then ask again." },
       { id = "gt2", text = "I do not discuss such things with every wanderer who climbs to the Enclave. You will have to stand a good deal higher in my regard first." },
     },
     knows = {
@@ -1642,7 +1642,7 @@ P:NPC {
     dalaran = { { id = "tp_dalaran", text = "The human wizards' city of Dalaran is closing its gates and rebuilding behind them, which is the first sensible thing I have heard of it. Magic like theirs is what broke the world." } },
     elune = { { id = "tp_elune", text = "Elune is the Temple's, and Tyrande keeps her well. The druids keep the forest, and both of us keep this tree standing." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw kept their minds when the other furbolgs lost theirs, and they guard the passes to Winterspring jealously. I respect a people who keep to their own ground." } },
-    _none = { { id = "tp_none", text = "That is not the Circle's concern, so ask a Sentinel. They enjoy being asked things, and they have the patience of the Temple besides." } },
+    _none = { { id = "tp_none", text = "The Circle does not concern itself with that, so ask a Sentinel. They enjoy being asked things, and they have the patience of the Temple besides." } },
     regard = {
       { id = "rg_1", text = "You do the Circle's work and do not waste my time with questions about it afterward. That is rarer in this city than you would think, and I value it." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You have served the Enclave well, {name}, and I keep a careful account of who serves it. Your name sits higher on that account than most." },
@@ -1666,8 +1666,8 @@ P:NPC {
       { id = "wy_2", text = "Our people are mortal now, and they have not yet understood what that means. They argue in the Temple about moonwells while their years run out, and I seem to be the only one thinking further ahead than the next prayer." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Teldrassil crowned as Nordrassil once was, and our people undying again beneath its branches. They will thank me for it then, even those who curse me now." },
-      { id = "hp_2", text = "I hope to stand at the qiraji wall one day and see every last one of them buried behind it for good, so that Valstann's grave is finally quiet." },
+      { id = "hp_1", text = "I mean to see Teldrassil crowned as Nordrassil once was, and our people undying again beneath its branches. They will thank me for it then, even those who curse me now." },
+      { id = "hp_2", text = "Before I am done, I want to stand at the qiraji wall and see every last one of them buried behind it for good, so that Valstann's grave is finally quiet." },
     },
     favor = {
       { id = "fv_1", text = "Carry no tales of my tree to the Temple, {name}. That is the only favour I ask, and you would be surprised how few can grant it." },
@@ -1751,7 +1751,7 @@ P:NPC {
       },
       choices = {
         { text = "Humans must learn restraint with magic before it ruins them.", next = "BACK",
-          reply = "I hope so, though my people learned it far too late, and paid with a continent.",
+          reply = "May they learn it sooner than we did. My people learned it far too late, and paid with a continent.",
           fx = { align = { light = 1 }, opinion = { humans = "distrust" } } },
         { text = "Humans also stood with you at Hyjal. That matters more.", next = "BACK",
           reply = "It matters, and I will not forget it. I only wish their courage were matched by their patience.",
@@ -2251,7 +2251,7 @@ P:NPC {
         { text = "Old shapes kept your people whole for ten thousand years.", next = "BACK",
           reply = "They did, and I'm in no hurry to break one that held. But a shape that holds can also bind, and I've seen both.", fx = { align = { order = 1 } } },
         { text = "A shape that chafes should be let out.", next = "BACK",
-          reply = "You sound like half my students, and like a few of the Sisterhood too, though they'd never say so where Tyrande could hear.", fx = { align = { order = -1 } } },
+          reply = "I hear that from half my students, and from a few of the Sisterhood too, though they'd never say so where Tyrande could hear.", fx = { align = { order = -1 } } },
         { text = "Who chafes at it?", next = "roles2" },
       },
     },
@@ -2374,7 +2374,7 @@ P:NPC {
         { id = "ntr_default", text = "No, and it would be strange if it did. Nordrassil was planted with the blessing of the Aspects and it gave us our long years, while Teldrassil was planted with our own hands and our own hope, and the forest on its branches has not yet decided what it thinks of us." },
       },
       choices = {
-        { text = "It will be ours in time. Every tree is young once.", next = "BACK", reply = "That is the Archdruid's answer, and it may be the right one. I pray it is.", fx = { align = { order = -1 } } },
+        { text = "It will be ours in time. Every tree is young once.", next = "BACK", reply = "Spoken like the Archdruid himself, and he may be right. I pray he is.", fx = { align = { order = -1 } } },
         { text = "We should have waited for the Aspects' blessing.", next = "BACK", reply = "Say that softly in the Enclave, but say it. Someone should.", fx = { align = { order = 1 }, opinion = { teldrassil_tree = "wrong" } } },
         { text = "What do you hear in it, when you listen?", next = "ne_trees2" },
       },
@@ -2700,13 +2700,13 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "Sit by the pool a moment, little star, and ask whatever you need. I will tell you what the Sisterhood has taught me." },
     },
-    background = { { id = "tp_bg", text = "I am a priestess of the Sisterhood, and I tend the pool and whoever comes to it. That is all the story there is, little star." } },
+    background = { { id = "tp_bg", text = "I tend the pool for the Sisterhood, and whoever comes to it. That is all the story there is, little star." } },
     advice = { { id = "tp_ad", text = "Rest when the road lets you. The moon will still be there; you might not be, if you never stop." } },
     sisterhood_of_elune = { { id = "tp_sister", text = "We heal, we pray, and we train with the bow. Visitors are always surprised by the third." } },
     cenarion_circle = { { id = "tp_circle", text = "They are our brothers and sisters of the wild. The Temple and the Enclave love each other, mostly, if loudly at times." } },
     elune = {
       { id = "tp_elune", text = "Elune is the moon's light on the water, little star, and she shines on everyone, even those who never look up. You looked up, so she's pleased with you already." },
-      { id = "tp_elune2", when = { class = "PRIEST" }, text = "You're one of hers, little star, so you know she never leaves. Come and sit by the pool when your heart is heavy, and let her lighten it." },
+      { id = "tp_elune2", when = { class = "PRIEST" }, text = "She has you already, little star, so you know she never leaves. Come and sit by the pool when your heart is heavy, and let her lighten it." },
     },
     holy_light = { { id = "tp_holy_light", text = "The humans call their faith the Light, and I've met their priests and found them kind. Whatever they pray to, it heals the same wounds, and that's enough for me." } },
     nordrassil = { { id = "tp_nordrassil", text = "The first tree is on Mount Hyjal, little star, far north of here. It gave us our long lives, and I say a little thank-you to it every evening." } },
@@ -2813,7 +2813,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Some of them do, because the Circle keeps a hold in Silithus, and their letters frighten me more than my specimens do. The Archdruid calls it their concern rather than ours, and I wish he would read those letters himself." } },
       choices = {
-        { text = "The Archdruid has his reasons, and I'll trust the Circle's watchers.", next = "BACK", reply = "I hope so, though his reasons are not always the Circle's reasons. Thank you for trusting them.", fx = { align = { order = 1 } } },
+        { text = "The Archdruid has his reasons, and I'll trust the Circle's watchers.", next = "BACK", reply = "May you be right, though his reasons are not always the Circle's reasons. Thank you for trusting them.", fx = { align = { order = 1 } } },
         { text = "Then someone should take your letters past him, and I'll do it.", next = "BACK", reply = "You would, wouldn't you? Thank you, friend, though be careful how you do it, because the Archdruid has long ears.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -3139,7 +3139,7 @@ P:NPC {
         { id = "ddt2_default", text = "Of course, because it's a city. Someone always says a newcomer is too loud or too quick with a blade, but I pour their juice and let it pass, and I'd advise you to do the same." },
       },
       choices = {
-        { text = "Let them talk. Deeds outlast gossip.", next = "BACK", reply = "Now there's a guest I would be glad to keep. Off you go, then, and give them more deeds than they can keep up with.", fx = { affinity = 1 } },
+        { text = "Let them talk. Deeds outlast gossip.", next = "BACK", reply = "Well answered; there speaks a guest I would be glad to keep. Off you go, then, and give them more deeds than they can keep up with.", fx = { affinity = 1 } },
         { text = "Let's speak of something else, Saelienne.", next = "BACK" },
       },
     },

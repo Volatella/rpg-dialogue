@@ -85,7 +85,7 @@ P:NPC {
     },
     op_pirates_r3 = {
       lines = {
-        { id = "op_pirates_r3", text = "Now that's a line item I can get behind, pal! I'll put it in the report and take the credit, if it's all the same to you." },
+        { id = "op_pirates_r3", text = "Ha! A line item I can get behind, pal! I'll put it in the report and take the credit, if it's all the same to you." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },

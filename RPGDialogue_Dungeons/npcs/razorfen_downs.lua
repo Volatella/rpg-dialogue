@@ -184,7 +184,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, thank the Light! You've rescued me more times than I care to count, and I'm grateful for every one." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Please, just cut the ropes quickly; I'm not in the mood for talk down here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Of all people. Please, just cut the ropes quickly; I'm not in the mood for talk down here." },
     { id = "g_default", text = "Oh, thank the Light, a living face! Please tell me you've got a knife for these ropes and not for me." },
   },
 

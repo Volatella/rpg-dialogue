@@ -328,7 +328,7 @@ P:NPC {
     stratholme = { { id = "tp_b_stratholme", text = "I sold swords in its market once. Now the only smith in the city is a dead man working for the Baron, and I want his plans." } },
     lordaeron = { { id = "tp_b_lordaeron", text = "It's gone. I'll not mourn it in front of a stranger." } },
     everlook = { { id = "tp_b_everlook", text = "It's cold, it's far from the plague, and goblins don't ask a man's business if he pays his rent. Suits me fine." } },
-    _none = { { id = "tp_none", text = "I don't know, and I don't care." } },
+    _none = { { id = "tp_none", text = "Don't know, don't care." } },
   },
 }
 
@@ -348,7 +348,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! Come a little closer than last time, {name}; I like you, and I'm only half as likely to fumble." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Stand back, {name}; I've measured the distance again, and you're well inside the swing of my hammer." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stand back, {name}; I've measured the distance again, and you're well inside the swing of my hammer." },
     { id = "g_default", text = "Don't get too close, {name}. I'm liable to fumble and bash your brains open with the face of my hammer." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you again. Same distance as before, please; I've measured it." },
     { id = "g_seren", when = { questActive = TODO_QUEST("Sweet Serenity") }, text = "The Crimson Hammersmith still has his apron, I take it. Off to the Bastion with you." },
@@ -427,7 +427,7 @@ P:NPC {
       big = true,
       lines = { { id = "sr_default", text = "Revenge, craft, spite, a little of each. The Crusade say we're abominations, and they kill us on sight, and they'd kill you too if you stood next to me long enough. Some of my people would have me forgive them, and I think those people are idiots." } },
       choices = {
-        { text = "Take their hammer. They've earned it.", next = "BACK", reply = "Now there's a living one with sense. Every blow I put into that hammer is one more Crusader who learns what it is to be hunted for what he is.", fx = { align = { light = -1 } } },
+        { text = "Take their hammer. They've earned it.", next = "BACK", reply = "A living one with sense, at last. Every blow I put into that hammer is one more Crusader who learns what it is to be hunted for what he is.", fx = { align = { light = -1 } } },
         { text = "Hate eats the hater. Make the hammer for its own sake.", next = "BACK", reply = "How very wise of you, and how very easy to say with a pulse. Still, a hammer made with care strikes truer than one made in a rage, so perhaps I'll take half your advice.", fx = { align = { light = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

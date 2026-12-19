@@ -109,7 +109,7 @@ P:NPC {
       },
       choices = {
         { text = "They're fighting for what's theirs. That's honourable.", next = "BACK", reply = "Honourable, yes, and Ryan believes it with his whole heart. I only wish honour came with reinforcements.", fx = { align = { order = -1 } } },
-        { text = "The crown called the land lost. They should obey.", next = "BACK", reply = "You sound like the court, and the court has never once had to watch a man ride east. Obey whom, exactly?", fx = { align = { order = 1 } } },
+        { text = "The crown called the land lost. They should obey.", next = "BACK", reply = "That's the court talking, and the court has never once had to watch a man ride east. Obey whom, exactly?", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -393,7 +393,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Shh, don't stamp on the boards. The fish can hear you, and frankly, they don't like you any more than I do." },
     { id = "g_default", text = "Shh, don't stamp on the boards. They can hear you through the water, you know." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Pull up a crate. The fish aren't biting, but the company's good." },
-    { id = "g_fisher", when = { profession = "Fishing" }, text = "Now there's a fisherman, I can see it in the way you look at the water." },
+    { id = "g_fisher", when = { profession = "Fishing" }, text = "Ah, a fisherman! I can see it in the way you look at the water." },
     { id = "g_active", when = { questActive = TODO_QUEST("Fishin' Time") }, text = "How's it going with that little job of mine? No rush; fish don't hurry, and neither do I." },
   },
 
@@ -575,7 +575,7 @@ P:NPC {
         { id = "an_default", text = "Oh, I think plenty of him; he's a fine teacher and a terrible fisherman, and we've been arguing about bait for longer than I'd care to count. He says I'm a stubborn old fool, which is true, and I say he talks the fish to sleep, which is also true." },
       },
       choices = {
-        { text = "A proper teacher beats learning by luck.", next = "BACK", reply = "You sound like Arnold, and he'd be very pleased to hear it. Don't tell him I said so.", fx = { align = { order = 1 } } },
+        { text = "A proper teacher beats learning by luck.", next = "BACK", reply = "Arnold said the same to me once, and he'd be very pleased to hear it. Don't tell him I said so.", fx = { align = { order = 1 } } },
         { text = "Nobody can teach patience. You learn it or you don't.", next = "BACK", reply = "Tell that to my nephew, because he keeps not listening to me, which is a sort of proof.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1157,7 +1157,7 @@ P:NPC {
 
     work = {
       lines = {
-        { id = "wk_default", text = "I'm a clerk for a grain merchant in the Trade District, copying out bills of sale, which is reading of a sort, though nobody's ever wept over a bill of sale. Well, the merchant has, once or twice, around tax time." },
+        { id = "wk_default", text = "By day I copy out bills of sale for a grain merchant in the Trade District, which is reading of a sort, though nobody's ever wept over a bill of sale. Well, the merchant has, once or twice, around tax time." },
       },
       choices = {
         { text = "Do you like the work?", next = "work_like" },
@@ -1381,7 +1381,7 @@ P:NPC {
       choices = {
         { text = "Your teachers slept in the Dream?", next = "dream" },
         { text = "Hope keeps the living going. Keep hoping.", next = "BACK", reply = "I will, though it is hard, even for one of my people. Thank you for the kindness.", fx = { align = { light = 1 } } },
-        { text = "Better to mourn them and move on.", next = "BACK", reply = "That is the human way, and perhaps a wise one. I am not yet ready to do it.", fx = { align = { light = -1 } } },
+        { text = "Better to mourn them and move on.", next = "BACK", reply = "So humans do, and perhaps wisely. I am not yet ready to do it.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1865,6 +1865,6 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I learned my craft in Darnassus, and then came here, where the work is." } },
     advice = { { id = "tp_ad", text = "Wear what keeps you alive. Let me worry about how it looks." } },
-    _none = { { id = "tp_none", text = "That is not my concern. Ask me about how you look, and I will have plenty to say." } },
+    _none = { { id = "tp_none", text = "I couldn't care less about that. Ask me about how you look, and I will have plenty to say." } },
   },
 }

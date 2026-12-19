@@ -45,7 +45,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Water, every time, because they think a strong arm makes up for a dry throat, and Desolace teaches them otherwise by noon. The ones who come back buy twice as much the second trip, which is good for business and better for them." } },
       choices = {
-        { text = "Preparation wins more fights than strength. I'll stock up.", next = "BACK", reply = "Now there's a customer after my own heart, and I'll throw in a word of advice for free: twice the water you think.", fx = { align = { order = 1 } } },
+        { text = "Preparation wins more fights than strength. I'll stock up.", next = "BACK", reply = "Good, a customer who plans ahead, and I'll throw in a word of advice for free: twice the water you think.", fx = { align = { order = 1 } } },
         { text = "I'll travel light and take what the land gives.", next = "BACK", reply = "Tomorrow you'll be back buying twice as much, like all the rest, and I'll be glad to see you.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -93,7 +93,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Water, bandages and patience, in that order, and I can only sell them the first two. The caravan's late more often than it's on time, so I keep a little back for the soldiers when supplies run thin, and I don't put that on anyone's tab." } },
       choices = {
-        { text = "That's a kindness the Point won't forget.", next = "BACK", reply = "I hope not, because I'd hate to think it's the only kindness the Point has to remember.", fx = { align = { light = 1 } } },
+        { text = "That's a kindness the Point won't forget.", next = "BACK", reply = "It'd better not, because I'd hate to think it's the only kindness the Point has to remember.", fx = { align = { light = 1 } } },
         { text = "You should charge them. They're paid soldiers.", next = "BACK", reply = "Paid late, and the caravan's later, and a thirsty soldier is a poor guard.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -133,7 +133,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman! You can ask the dust where it all comes from, because I've been sweeping it for three years and it just keeps coming." },
       },
       again = {
-        { id = "h_again", text = "I'm not going anywhere, and neither is the dust." },
+        { id = "h_again", text = "The dust stays, and so do I." },
         { id = "h_again2", text = "I've nothing but time up here on the ridge." },
       },
       choices = {
@@ -292,7 +292,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my little friend in hand. Your bread is safe.", next = "BACK", reply = "Good of you, dear. I'll unlock the bread for you, though I'll keep one eye on the little fellow.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "It goes where it pleases. Lock the bread away.", next = "BACK", reply = "Then I'll lock it away twice, dear, and you can have yours with a side of my suspicion.", fx = { align = { order = -1 } } },
+        { text = "It goes where it pleases. Lock the bread away.", next = "BACK", reply = "I'll lock it away twice, dear, and you can have yours with a side of my suspicion.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -318,7 +318,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Only when the caravan's late, and then it's soldiers, and I can't hold it against them. I leave a loaf on the windowsill most nights now, and it's always gone by morning, though I've never once caught who takes it." } },
       choices = {
-        { text = "That's generous. I'll pay for my bread, Janet.", next = "BACK", reply = "You're a dear, and I'll take your coin gladly, but the windowsill loaf stays where it is.", fx = { align = { order = 1 } } },
+        { text = "That's generous. I'll pay for my bread, Janet.", next = "BACK", reply = "That's dear of you, and I'll take your coin gladly, but the windowsill loaf stays where it is.", fx = { align = { order = 1 } } },
         { text = "A hungry soldier takes what he needs. That's fair.", next = "BACK", reply = "That's how I see it too, dear, and the loaf goes on the windowsill every night regardless.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Janet.", next = "BACK" },
       },

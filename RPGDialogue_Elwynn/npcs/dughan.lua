@@ -427,7 +427,7 @@ P:NPC {
           text = "You'll be from the cellar under the Lion's Pride, I expect, which I've been told isn't there and which I'm told to leave alone. Keep your voice down in my square." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "A warlock in my square, out in the daylight. Say your business plainly, and then go back down to that cellar where I don't have to look at you." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Back in Goldshire, I see. I've stopped reaching for my sword when you walk in, which is more than I can say for the rest of that cellar's lot." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "You're a shaman. Light's sake, the last shamans I saw were burning farms for the Horde, but I need hands, and yours look steady." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, in Goldshire. Light's sake, the last shamans I saw were burning farms for the Horde, but I need hands, and yours look steady." },
       },
       again = {
         { id = "h_again", text = "Out with it; the desk isn't getting any emptier." },
@@ -719,7 +719,7 @@ P:NPC {
         { id = "fs_default", text = "Some of it is, though not the part sitting at this desk. Say it in the city if you like, and say it louder than I'm allowed to." },
       },
       choices = {
-        { text = "Then I'll say it, loud enough for the nobles to hear.", next = "BACK", reply = "Then I'll be glad to hear it echo back to me. I've been whispering it for years.", fx = { align = { order = -1 }, opinion = { defias = "sympathetic" } } },
+        { text = "Then I'll say it, loud enough for the nobles to hear.", next = "BACK", reply = "Good. I'll be glad to hear it echo back to me. I've been whispering it for years.", fx = { align = { order = -1 }, opinion = { defias = "sympathetic" } } },
         { text = "Shouting won't feed Westfall, so I'll leave it to the city.", next = "BACK", reply = "It won't, you're right, but neither will silence. Do what you think best.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -855,7 +855,7 @@ P:NPC {
 
     dg_past = {
       lines = {
-        { id = "dxp_default", text = "I was a sergeant in the Second War, and when the army went abroad and somebody had to stay and mind Elwynn, they gave the job to the man with the neatest reports. I've regretted keeping neat reports ever since." },
+        { id = "dxp_default", text = "Back in the Second War I made sergeant, and when the army went abroad and somebody had to stay and mind Elwynn, they gave the job to the man with the neatest reports. I've regretted keeping neat reports ever since." },
       },
       choices = {
         { text = "And before the war?", next = "dg_past2" },
@@ -1097,7 +1097,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "You're one of the few who come through Goldshire and leave it better than you found it. That goes in my report, and my reports are not generous." },
+      { id = "rg_1", text = "Few who come through Goldshire leave it better than they found it, and you're one of them. That goes in my report, and my reports are not generous." },
       { id = "rg_2", text = "You do the work and don't make a song about it, which is all I ask of anyone. You'd be surprised how few manage both halves of that." },
       { id = "rg_town", when = { fondness = "town" }, text = "Half of Goldshire has stopped by my desk to tell me you helped them, {name}. I'd complain about the interruptions, but it's the first good news I've had all season." },
       { id = "rg_order", when = { alignment = { axis = "order", min = 30 } }, text = "You respect the law and the chain of command, and you don't need a guard standing over you to do it. If I had six like you, I could sleep through the night." },
@@ -1124,8 +1124,8 @@ P:NPC {
       { id = "wy_3", text = "I worry I've become a clerk with a sword, {name}. I joined the Army to hold a line, and I spend my days stamping complaints about kobolds." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Hogger's head on a pike outside the Lion's Pride, and then I'd like a week of nothing. Not peace, mind, just nothing." },
-      { id = "hp_2", text = "I hope Stormwind remembers Goldshire is the door to the capital, and sends soldiers before somebody kicks it in. I'm not holding my breath." },
+      { id = "hp_1", text = "What I want is Hogger's head on a pike outside the Lion's Pride, and then I'd like a week of nothing. Not peace, mind, just nothing." },
+      { id = "hp_2", text = "Maybe one day Stormwind will remember Goldshire is the door to the capital, and send soldiers before somebody kicks it in. I'm not holding my breath." },
       { id = "hp_3", text = "I'd like to retire to a farm by Crystal Lake, if I ever reach retirement. I'd keep pigs, because a pig has never once filed a complaint." },
     },
     favor = {
@@ -1134,7 +1134,7 @@ P:NPC {
     },
     friendship = {
       { id = "fr_1", text = "I'll say it once, because I'm not a man who says such things twice. You're a friend to me and to this town, and that's the same thing as far as I'm concerned." },
-      { id = "fr_2", text = "You're a friend, {name}, and if anyone in Goldshire gives you trouble, they'll be giving it to me. Take a number, as I'd tell anyone else, but you go to the front." },
+      { id = "fr_2", text = "If anyone in Goldshire gives you trouble, {name}, they'll be giving it to me. Take a number, as I'd tell anyone else, but you go to the front." },
       { id = "fr_order", when = { alignment = { axis = "order", min = 40 } }, text = "A friend, and the closest thing to a reliable officer I've had in years. I'd give you a commission tomorrow if Stormwind would pay for it." },
     },
     never_told = {
@@ -1167,7 +1167,7 @@ P:NPC {
     bolvar = { { id = "tp_bolvar", text = "Highlord Bolvar holds the kingdom together for the boy king, and he does it without lining his own pockets. I've served under worse men and been paid more for it." } },
     prestor = { { id = "tp_prestor", text = "Lady Prestor has the Highlord's ear and the House of Nobles in her pocket, and she's done more for the nobles than she's ever done for Goldshire. That's all a marshal ought to say about a lady of the court." } },
     scourge = { { id = "tp_scourge", text = "Refugees came south after Lordaeron fell, and they told stories I didn't believe until the second hundred told the same ones. Pray it stays north of the Thandol Span." } },
-    second_war = { { id = "tp_second_war", text = "I was a young footman under Lord Lothar's banner in the Second War, and I've been holding lines ever since. The orcs were the worst thing I ever faced, until the paperwork." } },
+    second_war = { { id = "tp_second_war", text = "I marched as a young footman under Lord Lothar's banner in the Second War, and I've been holding lines ever since. The orcs were the worst thing I ever faced, until the paperwork." } },
     the_stockade = { { id = "tp_the_stockade", text = "Every Defias I catch goes to the Stockade in the city, and the warden writes to me complaining that it's full. I send him more Defias by way of reply." } },
     stonemasons = { { id = "tp_stonemasons", text = "Westfall's thieves started as the city's stonemasons, unpaid for raising the walls, and I'll grant they had a grievance. A grievance doesn't give a man the right to burn a farm, though." } },
     heroes_vigil = { { id = "tp_heroes_vigil", text = "The stone on the island in Stone Cairn Lake remembers Goldshire's dead from the First War, and now rogue wizards squat on it. It shames me every time I ride past, and I haven't the men to fix it." } },

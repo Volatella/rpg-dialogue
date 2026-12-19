@@ -458,7 +458,7 @@ P:NPC {
     night_watch = { { id = "tp_watch", text = "They're brave, and Brave is a card too, though it comes up face-down in most of my spreads." } },
     morbent_fel = { { id = "tp_morbent", text = "He is the Spider, in my deck. He sits on his hill pulling threads, and the dead dance, and Sven Yorgen wants to cut each thread with his own axe." } },
     ladimore = { { id = "tp_ladimore", text = "The Knight, reversed: a good man turned upside down by grief. He walks Raven Hill because he cannot forgive himself." } },
-    embalmer = { { id = "tp_embalmer", text = "That is the Needle, and I see it more often than I'd like. Don't ask me whose hand holds it." } },
+    embalmer = { { id = "tp_embalmer", text = "That would be the Needle, and I see it more often than I'd like. Don't ask me whose hand holds it." } },
     _none = { { id = "tp_none", text = "The cards are silent on that, and they are rarely silent, so make of it what you will." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Faire's fortune teller offered me a tent once, child, and I told him the cards had already shown me how badly that would end. He didn't ask what they showed, which proved my point." } },
     raven_hill = { { id = "tp_raven_hill", text = "The spirits at Raven Hill are the loudest in Duskwood, child, and most of them only want to go home. Some of them are home, and that's the trouble." } },

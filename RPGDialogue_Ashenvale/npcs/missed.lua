@@ -108,7 +108,7 @@ P:NPC {
     others2 = {
       lines = { { id = "ot2_default", text = "Krolg could try, but the way is through the green weeping forest, where the demons walk. And Krolg would not leave the frightened ones of the Foulweald alone with Bloodtooth. When the badness is broken here, maybe, Krolg will go north and sing with the Timbermaw." } },
       choices = {
-        { text = "I'm a night elf. My people wronged yours, I think.", next = "BACK", reply = "Some of the tall folk, maybe. But the elf woman sent you, and you came. Krolg remembers kindness longer than wrongs.", when = { race = "NightElf" } },
+        { text = "I'm a night elf. My people wronged yours, I think.", next = "BACK", reply = "Tall folk did, maybe. But the elf woman sent you, and you came. Krolg remembers kindness longer than wrongs.", when = { race = "NightElf" } },
         { text = "I have another question for you, Krolg.", next = "BACK" },
       },
     },

@@ -11,7 +11,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "By my beard, it's you, an' I'm glad o' it! Shake the sand off an' come sit, friend, for I've a tale tae tell ye." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Shake the sand off yer boots, an' keep yer hands off my maps while ye're at it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Och. Yerself, is it? Shake the sand off yer boots, an' keep yer hands off my maps while ye're at it." },
     { id = "g_main", text = "Well met, friend! Shake the sand off yer boots before ye come any closer." },
     { id = "g_back", when = { metBefore = true }, text = "The desert didn't swallow ye, then? I'm glad of it, truly." },
   },
@@ -26,7 +26,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Bones, mostly, an' old troll stonework. But I'll say this tae a fellow dwarf: the ground here shifts like it's dreamin', an' I'd sooner ye asked it what it dreams than me." } },
       choices = {
-        { text = "Then I'll ask it, and respect what it tells me.", next = "BACK", reply = "Aye, that's the stone-speaker in ye, and I'm glad of it, because a dwarf who listens to the ground lives long enough to {g:grow a proper beard|go proper grey}.", fx = { align = { light = 1 } } },
+        { text = "Then I'll ask it, and respect what it tells me.", next = "BACK", reply = "Och, that's the stone-speaker in ye, and I'm glad of it, because a dwarf who listens to the ground lives long enough to {g:grow a proper beard|go proper grey}.", fx = { align = { light = 1 } } },
         { text = "Dig deeper, Ironboot. The earth's dreams aren't our problem.", next = "BACK", reply = "Easy said by a shaman with clean hands, but I've felt the sand roll over in its sleep, and I'll not be the fool who kicks it awake.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -556,7 +556,7 @@ P:NPC {
     bronze_dragonflight = { { id = "tp_bronze_dragonflight", text = "There's talk of a great bronze dragon somewhere in these dunes, guarding a cave where time itself is tangled, and I'd give anything to measure it. Imagine the readings, just imagine them!" } },
     zul_farrak = { { id = "tp_zul_farrak", text = "Zul'Farrak's architecture is remarkable, older than it looks and stranger than it ought to be, and the trolls inside are rather less remarkable and far more dangerous. I study it through a spyglass." } },
     silithid = { { id = "tp_silithid", text = "The silithid build hives like an engineer builds a tower, layer on layer, and it fascinates me and horrifies me in equal measure. Mostly horrifies, if I'm honest about it." } },
-    _none = { { id = "tp_none", text = "I don't know, but I'd love to find out!" } },
+    _none = { { id = "tp_none", text = "Haven't the foggiest, but I'd love to find out!" } },
   },
 }
 
@@ -569,7 +569,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Hey, pal! My favorite customer! For you, Jabbey's got the good stuff in back, the stuff that's mostly not stolen." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh, it's you. Prices just went up, pal. Don't ask me why. It's a goblin thing." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Look who's back. Prices just went up, pal. Don't ask me why. It's a goblin thing." },
     { id = "g_main", text = "Step right up, step right up, pal! Jabbey's got what you need, even if you don't know you need it, and Jabbey's got it at a price you'll only regret a little." },
     { id = "g_back", when = { metBefore = true }, text = "My favorite customer, back again! What can Jabbey sell you today, buddy, and how much have you got?" },
   },
@@ -843,7 +843,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "It can, dearie, because it's what's under the plate that matters in this heat. A good linen padding, washed every few days, and you'll stop smelling like a forge, which the Road Warrior would appreciate, and I'll sell you three so you can rotate." } },
       choices = {
-        { text = "Comfort keeps a fighter going. I'll take your advice.", next = "BACK", reply = "Now that's a customer who listens, and listening customers come back, so three linings it is, and wash them in the cool of the evening.", fx = { align = { order = 1 } } },
+        { text = "Comfort keeps a fighter going. I'll take your advice.", next = "BACK", reply = "Finally, a customer who listens, and listening customers come back, so three linings it is, and wash them in the cool of the evening.", fx = { align = { order = 1 } } },
         { text = "Plate is meant to be endured, not made comfortable.", next = "BACK", reply = "Endured, sweetie? You'll endure it right into a heat faint, and then the Road Warrior will have to drag you somewhere nobody wants to smell.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

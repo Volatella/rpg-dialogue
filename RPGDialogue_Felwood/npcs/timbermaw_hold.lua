@@ -153,7 +153,7 @@ P:NPC {
     tunnels_power = {
       big = true,
       lines = {
-        { id = "tp_default", text = "It is the only power we have, outsider, and it is why we are still alive. The goblins at Everlook pay us no toll, and the Cenarion druids pass freely, because the Timbermaw choose friends over coin." },
+        { id = "tp_default", text = "The road is the only power we have, outsider, and it is why we are still alive. The goblins at Everlook pay us no toll, and the Cenarion druids pass freely, because the Timbermaw choose friends over coin." },
         { id = "tp_hated", when = { reputation = { faction = "Timbermaw Hold", max = "unfriendly" } }, text = "You know that power well, Gorn thinks, since our guards would sooner gut you than let you pass. Change that, and the road opens again." },
       },
       choices = {
@@ -401,11 +401,11 @@ P:NPC {
     destroy = {
       big = true,
       lines = {
-        { id = "d_default", text = "Some of the elders say I'm sentimental, and they may be right. Each one was a furbolg's prayer before it was a demon's, and burning it feels like burning the last thing that furbolg made with a sane heart." },
+        { id = "d_default", text = "A few of the elders say I'm sentimental, and they may be right. Each one was a furbolg's prayer before it was a demon's, and burning it feels like burning the last thing that furbolg made with a sane heart." },
       },
       choices = {
         { text = "You're right to keep them. Their makers deserve that much.", next = "BACK", reply = "I'll keep that in mind when the elders shout. Someone's grandmother carved these with her own hands.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Sentiment is how sickness spreads. Destroy them all.", next = "BACK", reply = "You sound like the elders, and they're not wrong, which is the worst part. I'll destroy the worst of them, at least.", fx = { align = { light = -1 } } },
+        { text = "Sentiment is how sickness spreads. Destroy them all.", next = "BACK", reply = "The elders say the same, and they're not wrong, which is the worst part. I'll destroy the worst of them, at least.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

@@ -140,7 +140,7 @@ P:NPC {
       },
       choices = {
         { text = "Turn them back. A life is worth the inconvenience.", next = "BACK", reply = "Commander won't allow it, but I'll whisper the warning louder next time.", fx = { align = { order = 1 } } },
-        { text = "Folk have the right to choose their own road.", next = "BACK", reply = "Aye, that's the law. I just wish they chose better.", fx = { align = { order = -1 } } },
+        { text = "Folk have the right to choose their own road.", next = "BACK", reply = "It's the law, true enough. I just wish they chose better.", fx = { align = { order = -1 } } },
       },
     },
   },
@@ -164,7 +164,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Twice now you've chosen our cheerful little forest, {class}, and I'm starting to take it personally, in a good way." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I keep the spirits up around here, {class}, but even I've got my limits." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well, if it isn't you. I keep the spirits up around here, {class}, but even I've got my limits." },
     { id = "g_default", text = "Evening, {class}, though it's always evening in Duskwood, so that's an easy guess. What brings you to our cheerful little forest?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again! You must like it here, which makes you either brave or a bit cracked." },
   },
@@ -620,7 +620,7 @@ P:NPC {
       lines = { { id = "y_family_d", text = "A wife who wants me to leave the Watch, and a daughter who wants to join it. I don't know which one scares me more. My daughter's been sneaking toward the grove at night." } },
       choices = {
         { text = "Stop her. The grove is dangerous.", next = "BACK", reply = "Aye. I'll lock the door if I must.", fx = { align = { order = 1 } } },
-        { text = "Let her see it. She'll learn.", next = "BACK", reply = "You sound like her. Light help me, maybe you're right.", fx = { align = { order = -1 } } },
+        { text = "Let her see it. She'll learn.", next = "BACK", reply = "That's her talking, near enough. Light help me, maybe you're right.", fx = { align = { order = -1 } } },
       },
     },
     e3_leaves = {
@@ -665,7 +665,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! I put down another ghoul since you left, {class}, and I was hoping you'd come by so I could tell somebody." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I don't need help with the south road, {class}, and I don't need yours especially." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I don't need help with the south road, {class}, and I don't need yours especially." },
     { id = "g_default", text = "Well met, {class}! You look like you can handle yourself, and that's a rare sight on this road." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! Seen anything worth fighting out there?" },
   },
@@ -981,7 +981,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a friendly face! Come to keep me company on the worst post in the Watch? Bless you, {class}, I mean that." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The short straw was bad enough, {class}, without you on top of it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Wonderful. You. The short straw was bad enough, {class}, without you on top of it." },
     { id = "g_default", text = "Evening, {class}. Welcome to the worst post in the Watch, which I won fair and square by drawing the short straw." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! Come to keep me company? I'd welcome it." },
   },
@@ -1077,7 +1077,7 @@ P:NPC {
         { id = "xxinstead_0", text = "Stand guard in Goldshire, where the worst thing is a drunk at the Lion's Pride. Some say a soldier goes where he's posted and keeps his mouth shut. Do you agree?" },
       },
       choices = {
-        { text = "Aye. A watchman goes where he's sent.", next = "BACK", reply = "You sound like the commander. Fine, fine, I'm going nowhere.", fx = { align = { order = 1 } } },
+        { text = "Aye. A watchman goes where he's sent.", next = "BACK", reply = "Spoken like the commander. Fine, fine, I'm going nowhere.", fx = { align = { order = 1 } } },
         { text = "Ask for a transfer. You've earned it.", next = "BACK", reply = "I've asked three times, friend. They lost the letters, apparently.", fx = { align = { order = -1 } } },
       },
     },
@@ -1177,7 +1177,7 @@ P:NPC {
       lines = { { id = "h2_default", text = "The priests say yes and the farmers say no, and I've stopped waiting for either to prove it. I'd settle for keeping what's in it from getting out." } },
       choices = {
         { text = "Burn it to the ground, then. Start again.", next = "BACK", reply = "It's been suggested. The Ebonlockes won't hear of it, not yet.", fx = { align = { light = -1 } } },
-        { text = "The Light can cleanse even this.", next = "BACK", reply = "I hope you're right. I've seen little sign of it, though.", fx = { align = { light = 1 } } },
+        { text = "The Light can cleanse even this.", next = "BACK", reply = "Maybe so. I've seen little sign of it, though.", fx = { align = { light = 1 } } },
       },
     },
     lasted = {
@@ -1860,6 +1860,6 @@ P:NPC {
   },
   topics = {
     background = { { id = "tp_bg", text = "I served the Dark Lady since the day she freed us. I'll serve her until there's nothing left of me to serve." } },
-    _none = { { id = "tp_none", text = "I don't know, and I don't care to. Ask Faustin; he enjoys talking." } },
+    _none = { { id = "tp_none", text = "Not my concern, and I don't care to learn. Ask Faustin; he enjoys talking." } },
   },
 }

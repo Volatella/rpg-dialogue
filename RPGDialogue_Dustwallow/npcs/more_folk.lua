@@ -192,9 +192,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back in the marsh, and I'm not even sorry to see you. Don't tell Vimes, mind; he'll think I've gone soft." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I've cooperated, haven't I? So whatever Vimes wants now, he can come and ask me himself." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've cooperated, haven't I? So whatever Vimes wants now, he can come and ask me himself." },
     { id = "g_default", text = "Put that away, will you? I said we'd cooperate, and I meant it, more or less." },
-    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. Vimes must have run out of errands for the rest of his lackeys." },
+    { id = "g_back", when = { metBefore = true }, text = "Well, well. Vimes must have run out of errands for the rest of his lackeys." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Deserters") }, text = "Did Vimes send you? Couldn't do his dirty work himself, could he?" },
   },
   notice = {
@@ -802,7 +802,7 @@ P:NPC {
       lines = { { id = "fo_default", text = "A beast never lies about how it feels, and it doesn't leave without paying. Some owners treat their companions like baggage, though, and those I could do without." } },
       choices = {
         { text = "A companion deserves the same care as a friend.", next = "BACK", reply = "You'd be welcome at my stables any day, with a heart like that.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "A beast is a tool. Feed it and use it.", next = "BACK", reply = "Then I'll feed it for you, and use a bit more care than you would. That's my job, I suppose.", fx = { align = { light = -1 } } },
+        { text = "A beast is a tool. Feed it and use it.", next = "BACK", reply = "Very well, I'll feed it for you, and use a bit more care than you would. That's my job, I suppose.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1192,7 +1192,7 @@ P:NPC {
     },
     before = {
       lines = {
-        { id = "before_default", text = "I was a farmhand outside Andorhal, and after that I was a footman, for a short and ugly time. I came over on the Lady's ships with nothing but a borrowed sword, and Theramore gave me a wage and a dry bunk, more or less dry." },
+        { id = "before_default", text = "I worked a farm outside Andorhal, and after that I was a footman, for a short and ugly time. I came over on the Lady's ships with nothing but a borrowed sword, and Theramore gave me a wage and a dry bunk, more or less dry." },
       },
       choices = {
         { text = "You've done well by it.", next = "BACK" },
@@ -1553,7 +1553,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_background", text = "I was a brother of the Silver Hand in Lordaeron, and I'm one still. I followed the Lady because she was saving people while others argued." } },
+    background = { { id = "tp_background", text = "Lordaeron's Silver Hand made me a brother, and I'm one still. I followed the Lady because she was saving people while others argued." } },
     advice = { { id = "tp_advice", text = "Rest when you're wounded. The Light can mend flesh, but it doesn't mend foolishness." } },
     silver_hand = { { id = "tp_silver_hand", text = "It's scattered, and not ended. Wherever one of us keeps the oath, there it is." } },
     holy_light = { { id = "tp_holy_light", text = "I've stopped trying to explain it. I only try to be of use, and I find that the Light is there when I do." } },
@@ -2617,7 +2617,7 @@ P:NPC {
     background = { { id = "tp_background", text = "I carried a bow for the Horde before I ever sold them. An old wound keeps me from the front, and so I arm those who can still go." } },
     advice = { { id = "tp_advice", text = "Check your string before every hunt. It will break only on the day that you did not." } },
     thrall = { { id = "tp_thrall", text = "He has given the Horde a home worth guarding, and I would stand in a worse swamp than this one to guard it." } },
-    internment = { { id = "tp_internment", text = "I was a child in the camps. I remember that the grown orcs did not look up at anything, and I have looked up ever since." } },
+    internment = { { id = "tp_internment", text = "The camps were where I grew up. I remember that the grown orcs did not look up at anything, and I have looked up ever since." } },
     onyxia = { { id = "tp_b_onyxia", text = "The ogres speak of a black dragon brood in the south that took their old home. I would like to see what one of my arrows does to a whelp." } },
     rumors = { { id = "tp_b_rumors", text = "A scout swears that he saw Grimtotem tauren near the burned inn, well before the humans found it. I told him to tell Krog, and not to tell anyone else." } },
     _none = { { id = "tp_none", text = "That is not my concern. Ask Krog, for he is paid to know such things." } },
@@ -2800,7 +2800,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite repeat customer, back again! Pal, the outpost's practically a city with you on the books." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the stakes and don't step on the future waterworks, pal, because I'm in no mood today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Watch it! Mind the stakes and don't step on the future waterworks, pal, because I'm in no mood today." },
     { id = "g_default", text = "A customer, out here! Come in, pal, come in, and mind the stake with the red rag, because that's the future warehouse." },
     { id = "g_back", when = { metBefore = true }, text = "Hey, friend, hey! Good, good, repeat business is the backbone of any outpost, even one that's mostly tents." },
     { id = "g_goreclaw", when = { questActive = TODO_QUEST("WANTED: Goreclaw the Ravenous") }, text = "Is that raptor dead yet? No? Then go and make it dead, pal, because every day it lives costs me another engineer's worth of worry." },
@@ -2966,7 +2966,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey hey, still in one piece, pal! That's the best news I've had all week, and it didn't cost me a bandage." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Unless you're bleedin' or bringin' supplies, pal, I've got patients waiting." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Unless you're bleedin' or bringin' supplies, pal, I've got patients waiting." },
     { id = "g_default", text = "Unless you're bleeding, pal, give me a second, and if you are bleeding, give me two, because I'm out of the good bandages." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you, still in one piece! That's the best news I've had all day, and it didn't cost me a single stitch." },
     { id = "g_active", when = { questActive = TODO_QUEST("Catch a Dragon by the Tail") }, text = "Any wyrmtail yet? I've got a fella here with a bite the size of my hat, so hurry it up, friend." },

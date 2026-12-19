@@ -154,7 +154,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh good, it's you, my favourite test-day visitor! You've never once flinched when something went off, and I've noted that in my logbook." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Stand well back, please, and I mean further back than usual, for reasons I'd rather not explain." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh! Um. You. Stand well back, please, and I mean further back than usual, for reasons I'd rather not explain." },
     { id = "g_default", text = "Hello! Stand a little to the left, would you, because I'm about sixty percent sure which way this one goes off." },
     { id = "g_back", when = { metBefore = true }, text = "Oh good, it's you, and you've still got both eyebrows, so you can't have been standing here yesterday." },
   },
@@ -232,7 +232,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "The fuse is a long one, so we've time." },
-        { id = "h_again2", text = "I'm only waiting for this to cool, so talk away." },
+        { id = "h_again2", text = "This needs to cool anyway, so talk away." },
         { id = "h_again_x0", when = { profession = "Engineering" }, text = "Oh good, it's you! I've a new prototype, and it hasn't exploded yet." },
       },
       choices = {
@@ -831,7 +831,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I was a boiler inspector in Gnomeregan, which is better training for this work than you'd suppose." } },
+    background = { { id = "tp_bg", text = "Gnomeregan employed me as a boiler inspector, which is better training for this work than you'd suppose." } },
     slaughtered_lamb = { { id = "tp_lamb", text = "A tavern in Stormwind's Mage Quarter with a cellar full of warlocks. Ask for Gakin the Darkbinder." } },
     tome_of_the_cabal = { { id = "tp_tome", text = "The book that teaches the felhunter, torn up and scattered by people who didn't trust their heirs. Krom Stoutarm knows something about one piece." } },
     _none = { { id = "tp_none", text = "I've no data on that, and I don't speculate without data." } },
@@ -850,7 +850,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back! I'd know your measurements in the dark by now, and I've been thinking about which leathers would suit you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Your measurements are on file, so you needn't stay long while I fetch something." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, the returning customer. Your measurements are on file, so you needn't stay long while I fetch something." },
     { id = "g_default", text = "Hello! You're a thirty-eight in the chest, or near enough, and I've leather and cloth to fit it if you don't mind something that bends." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back! You've lost a little off the waist since last time, which is what marching does." },
   },
@@ -989,7 +989,7 @@ P:NPC {
   },
   topics = {
     gnomeregan = { { id = "tp_xgnomeregan", text = "I carried my whole workshop out of Gnomeregan on my back. It's why I sell light armour now." } },
-    military_ward = { { id = "tp_xmilitary_ward", text = "I'm the only shop in the Military Ward that isn't selling a hundredweight of steel, and I like it that way." } },
+    military_ward = { { id = "tp_xmilitary_ward", text = "Mine's the only shop in the Military Ward that isn't selling a hundredweight of steel, and I like it that way." } },
     background = { { id = "tp_bg", text = "I made safety aprons for the workshops back home. Armour is the same idea, only the accidents are on purpose." } },
     _none = { { id = "tp_none", text = "I couldn't tell you, I'm afraid. If it doesn't have a seam, I haven't studied it." } },
   },
@@ -1144,7 +1144,7 @@ P:NPC {
     magni = { { id = "tp_xmagni", text = "King Magni listens tae the Senate when it suits him, an' tae his own gut the rest o' the time. It's served us well enough." } },
     uldaman = { { id = "tp_xuldaman", text = "The League's titan vault in the Badlands. I've read every report on it, an' I'll never set foot there." } },
     explorers_league = { { id = "tp_xexplorers_league", text = "The League keeps me in books, an' I keep them in criticism. It's a fair trade." } },
-    background = { { id = "tp_bg", text = "I was a clerk tae the Senate for forty years, an' when I retired I came here tae read what the minutes left out." } },
+    background = { { id = "tp_bg", text = "Forty years I clerked for the Senate, an' when I retired I came here tae read what the minutes left out." } },
     three_hammers = { { id = "tp_th", text = "Bronzebeard, Wildhammer an' Dark Iron fought for this mountain after old King Anvilmar died. We won, an' we've been payin' for it since." } },
     _none = { { id = "tp_none", text = "I've no' come tae that chapter yet, I fear. Ask the librarian, for she's read further than I have." } },
   },
@@ -1234,7 +1234,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Can I do anything more for ye, dear?" },
-        { id = "h_again2", text = "I'm only pinnin' a hem, so ask away." },
+        { id = "h_again2", text = "It's only a hem I'm pinnin', so ask away." },
         { id = "h_again_x0", when = { class = { "MAGE", "PRIEST" } }, text = "Back again, dear? Let me see how the sleeves are holdin' up." },
       },
       choices = {
@@ -1301,7 +1301,7 @@ P:NPC {
   },
   topics = {
     hall_of_mysteries = { { id = "tp_xhall_of_mysteries", text = "The priests in the Hall of Mysteries are my best customers. They're forever kneelin', so the knees wear first." } },
-    holy_light = { { id = "tp_xholy_light", text = "I'm no' devout, dear, but I've dressed enough priests tae know the Light makes folk kinder." } },
+    holy_light = { { id = "tp_xholy_light", text = "Devout? No' me, dear, but I've dressed enough priests tae know the Light makes folk kinder." } },
     background = { { id = "tp_bg", text = "I learned tae sew mendin' my brothers' minin' shirts, an' robes are a good deal more pleasant tae handle." } },
     _none = { { id = "tp_none", text = "I couldnae say, dear. Ask one o' the priests in the Hall, for they know more than a seamstress does." } },
   },

@@ -392,7 +392,7 @@ P:NPC {
     },
     hopes = {
       { id = "hp_1", text = "I hope to see Andorhal burned clean and the west handed back to the Dark Lady field by field. After that, I'd like one quiet night on this wall." },
-      { id = "hp_2", text = "I hope to outlast every courtier who ever sneered at the Bulwark, and then to send them a polite letter about it." },
+      { id = "hp_2", text = "I intend to outlast every courtier who ever sneered at the Bulwark, and then to send them a polite letter about it." },
     },
     favor = {
       { id = "fv_1", text = "Burn whatever you kill out there, and tell me what you saw before you burn it. Every scrap of news from past the wall is worth more than a dead ghoul." },
@@ -404,7 +404,7 @@ P:NPC {
       { id = "fr_al_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "You think like a tactician and you don't waste time on glory. If I'm to call anyone friend, it ought to be someone who'd win the war rather than die gloriously in it." },
     },
     never_told = {
-      { id = "nt_1", text = "I was a minor lord of Lordaeron before the plague, and I'd only ever held a sword for show. Everything I know about war, I learned on this wall after I died." },
+      { id = "nt_1", text = "Before the plague I was a minor lord of Lordaeron, and I'd only ever held a sword for show. Everything I know about war, I learned on this wall after I died." },
       { id = "nt_2", text = "The survivors who held the Bulwark before us were still alive when I first came here, and I couldn't save them. I keep their names in a drawer in my desk, and I read them on the bad nights." },
     },
     grievance = {
@@ -618,7 +618,7 @@ P:NPC {
       },
       choices = {
         { text = "Small bargains are wise. I won't be another Kel'Thuzad.", next = "BACK", reply = "Good. Kel'Thuzad started small too, but he never knew when to stop.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Power comes from large bargains. I'll take what I need.", next = "BACK", reply = "Then I'll be watching what you take, warlock, because so did the Cult of the Damned.", fx = { align = { light = -1 } } },
+        { text = "Power comes from large bargains. I'll take what I need.", next = "BACK", reply = "I'll be watching what you take, warlock, because so did the Cult of the Damned.", fx = { align = { light = -1 } } },
         { text = "I'll keep that in mind. Something else.", next = "BACK" },
       },
     },
@@ -793,7 +793,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "It makes your heart beat as though it were trying to escape, which in my case it would have to restart first. Bring me the reagents and I'll brew you a bottle, though I'd recommend you drink it only once the ghouls are already close." } },
       choices = {
         { text = "I'll fight on my own strength and keep the potion for emergencies.", next = "BACK", reply = "Very sensible, very sensible indeed. Your heart will thank you, assuming it still beats.", fx = { align = { order = 1 } } },
-        { text = "I'll drink it at the gate and charge whatever's waiting.", next = "BACK", reply = "Then I'll take notes from a safe distance, and do try to come back with all your limbs.", fx = { align = { order = -1 } } },
+        { text = "I'll drink it at the gate and charge whatever's waiting.", next = "BACK", reply = "Splendid! I'll take notes from a safe distance, and do try to come back with all your limbs.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, apothecary.", next = "BACK" },
       },
     },
@@ -987,7 +987,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "Oh, I know all sorts of things, most of them rather alarming, and my knee knows the rest. Ask me about any of these!" },
     },
-    background = { { id = "tp_ba", text = "I'm an apothecary of the Royal Society, and I was something else before I died, but I find this suits me far better." } },
+    background = { { id = "tp_ba", text = "The Royal Society made me an apothecary, though I was something else before I died, but I find this suits me far better." } },
     advice = { { id = "tp_ad", text = "Label everything you carry out there, or you'll forget which bottle was which, and the ghouls certainly won't remind you." } },
     scholomance = { { id = "tp_scholomance", text = "It's a school of necromancy, and just imagine the library! Actually, don't, since I've imagined it, and I didn't sleep, though of course I don't sleep anyway.", fx = { learn = { "scholomance" } } } },
     plague_cauldrons = { { id = "tp_cauldrons", text = "They're my life's work, this month at least. Next month it'll be something else that wants to kill everyone." } },
@@ -1531,7 +1531,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "I've walked these fields long enough to learn a few things worth telling. Ask about any of these, friend." },
     },
-    background = { { id = "tp_ba", text = "I'm an orc who fought the Horde's wars, sat in the camps, and came out wanting a better fight. I found one here.", next = "why" } },
+    background = { { id = "tp_ba", text = "I fought the Horde's wars, sat in the camps, and came out wanting a better fight. I found one here.", next = "why" } },
     advice = { { id = "tp_ad", text = "Keep moving out there. The dead are slow, but they never stop, and they never tire of following." } },
     argent_dawn = { { id = "tp_dawn", text = "There are no kings and no warchiefs in the Dawn, only the dead and the people who won't let them win." } },
     scourge = { { id = "tp_scourge", text = "The Scourge is the one enemy that every people in this world can hate together. I spent my life killing for the Horde, and now I kill for something bigger, and it sits better on my shoulders." } },
@@ -1542,6 +1542,6 @@ P:NPC {
     internment = { { id = "tp_internment", text = "I spent years in the human camps after the Second War, and I came out of them a slave without a cause. Thrall gave me one, and the Dawn gave me another." } },
     forsaken = { { id = "tp_forsaken", text = "The Forsaken are strange allies, but they hold this wall, and they hold it well. I don't ask what they eat, and they don't ask what I think of them." } },
     second_war = { { id = "tp_second_war", text = "I fought the humans in the Second War, and I lost. Now I fight beside some of them, and I haven't decided yet whether that's a victory." } },
-    _none = { { id = "tp_none", text = "I don't know, friend, so ask Derrington, who knows everything and tells you half. An orc would tell you all of it or nothing." } },
+    _none = { { id = "tp_none", text = "I cannot say, friend, so ask Derrington, who knows everything and tells you half. An orc would tell you all of it or nothing." } },
   },
 }

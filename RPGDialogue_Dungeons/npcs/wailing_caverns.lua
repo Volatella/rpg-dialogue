@@ -88,7 +88,7 @@ P:NPC {
     },
     nx_why_pride = {
       lines = {
-        { id = "nxwp_default", text = "You are not the first to tell me so, and you are right. I wanted to be the one who healed the land. A druid who wants to be remembered for his healing has already forgotten what healing is for." },
+        { id = "nxwp_default", text = "Many have told me so, and they were right, as you are. I wanted to be the one who healed the land. A druid who wants to be remembered for his healing has already forgotten what healing is for." },
       },
       choices = {
         { text = "At least you know it now.", next = "BACK", fx = { affinity = 1 } },

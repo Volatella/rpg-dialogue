@@ -19,7 +19,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, pal, my favourite troublemaker! You came back, and I've got a whole new list of rivals that need embarrassin'." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. No loyalties, no refunds, and no favours for you, pal, so what's it gonna be?" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "What now? No loyalties, no refunds, and no favours for you, pal, so what's it gonna be?" },
     { id = "g_hello", text = "Step right up, pal, independent goblin, no team colors, no loyalties, and no refunds!" },
     { id = "g_pace", when = { questActive = TODO_QUEST("Keeping Pace") }, text = "Pozzik sent you, didn't he? You've got his garage grease on your boots. Say the word and I'll make a scene." },
     { id = "g_done", when = { questDone = TODO_QUEST("Zamek's Distraction") }, text = "Rizzle still doesn't know what hit him, and I've been dining out on it all week, pal." },
@@ -326,7 +326,7 @@ P:NPC {
     centaur = { { id = "tp_ce", text = "The Galak hold the canyon floor. They don't climb well, and I thank the Earth Mother for it daily." } },
     earth_mother = { { id = "tp_em", text = "She keeps the rope from fraying, I like to think, though I check it myself all the same." } },
     advice = { { id = "tp_ad", text = "Never stand under the lift when it's loaded. Never." } },
-    _none = { { id = "tp_none", text = "I don't know. I only know what comes up the lifts." } },
+    _none = { { id = "tp_none", text = "Not that I've heard. I only know what comes up the lifts." } },
   },
 }
 

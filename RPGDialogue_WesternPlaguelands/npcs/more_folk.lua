@@ -914,7 +914,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there ye are, {g:lad|lass}, back on the rock again! I've a set o' plans put by that I've shown no one, an' they're yours to see." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll sell ye plans, since a smith must eat, but I'll nae be pourin' ye an ale while I do it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Och, it's you. I'll sell ye plans, since a smith must eat, but I'll nae be pourin' ye an ale while I do it." },
     { id = "g_default", text = "Aye, come in out of the wind. I've plans and recipes, good ones, and not a customer since I can't say when." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "By my beard, a dwarf! Sit ye down, {g:lad|lass}. I've not heard a proper voice on this rock in an age." },
     { id = "g_back", when = { metBefore = true }, text = "Here again, are ye? Good. You're the only trade I've had all week, and I've stopped counting the weeks." },
@@ -982,7 +982,7 @@ P:NPC {
         { id = "h_again3", text = "Mind the bellows, they're loud. Or they were." },
       },
       choices = {
-        { text = "A smith's plans should work as well as he says they do.", next = "BACK", reply = "Aye, that's the forge's own law, an' I've never sold a plan I wouldnae hammer myself.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A smith's plans should work as well as he says they do.", next = "BACK", reply = "Right ye are, that's the forge's own law, an' I've never sold a plan I wouldnae hammer myself.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell flawed plans. They'll never come back here to complain.", next = "BACK", reply = "Ach, a smith's name outlives the smith, {g:lad|lass}, an' I'll nae sell mine for a few coppers.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your plans.", next = "BUSINESS" },
         { text = "What brought a dwarf to Caer Darrow?", next = "why" },

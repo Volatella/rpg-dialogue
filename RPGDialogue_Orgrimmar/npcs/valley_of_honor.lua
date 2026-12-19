@@ -1165,7 +1165,7 @@ P:NPC {
     },
     dwarves = {
       big = true,
-      lines = { { id = "dw_default", text = "I am a daughter of Mulgore and I sell to the Horde, friend. But a gun does not care who holds it, and the Steamwheedle goblins who sell to me sell to the dwarves as well, so the same rifle may end up on both sides of a fight." } },
+      lines = { { id = "dw_default", text = "Mulgore raised me, and I sell to the Horde, friend. But a gun does not care who holds it, and the Steamwheedle goblins who sell to me sell to the dwarves as well, so the same rifle may end up on both sides of a fight." } },
       choices = {
         { text = "Selling to both sides is smart business.", next = "BACK", reply = "The goblins would agree with you, friend, but I will not. My guns stay in Horde hands.", fx = { align = { honor = -1 } } },
         { text = "A guest of the Horde should choose a side.", next = "BACK", reply = "I did choose, friend, when I followed Cairne to this land. My guns stay with the Horde.", fx = { align = { honor = 1 } } },
@@ -1174,7 +1174,7 @@ P:NPC {
     },
     xhunt = {
       lines = {
-        { id = "xhunt_default", text = "Some of the old hunters say so, friend, and they say it loudly at every fire. They say a hunter should be close enough to hear the beast breathe, but a gun reaches the wolf that is already running at your kodo." },
+        { id = "xhunt_default", text = "The old hunters say so, friend, and they say it loudly at every fire. They say a hunter should be close enough to hear the beast breathe, but a gun reaches the wolf that is already running at your kodo." },
       },
       choices = {
         { text = "A hunt is honoured by the hunter's skill, not the weapon.", next = "BACK", reply = "So I tell them, friend, and they grumble, and then they buy powder anyway.", fx = { align = { order = -1 } } },
@@ -1384,6 +1384,6 @@ P:NPC {
     },
   },
   topics = {
-    _none = { { id = "tp_none", text = "I don't know that, mon, and I can't hear myself think over Kaja's banging. Ask me about bows instead." } },
+    _none = { { id = "tp_none", text = "No idea, mon, and I can't hear myself think over Kaja's banging. Ask me about bows instead." } },
   },
 }

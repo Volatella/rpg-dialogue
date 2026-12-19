@@ -372,7 +372,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my attentive student, back again. Sit, sit, and I promise the lecture will be short, though we both know I'm lying." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "In my classroom again? Sit, pay attention, and don't interrupt, because I've less patience for you than for the Kirin Tor." },
     { id = "g_mage", when = { class = "MAGE" }, text = "A student. Sit, and pay attention, and I'll try to keep the lecture short, though I've never once managed it." },
-    { id = "g_other", when = { ["not"] = { class = "MAGE" } }, text = "You're not a mage, but I suppose you can listen. Most of my students don't, so it would make a pleasant change." },
+    { id = "g_other", when = { ["not"] = { class = "MAGE" } }, text = "No mage, I see. Well, I suppose you can listen. Most of my students don't, so it would make a pleasant change." },
   },
   notice = {
     { id = "n_arcane", cat = "arcane", when = { class = "MAGE", race = "Scourge" },
@@ -392,7 +392,7 @@ P:NPC {
       },
       choices = {
         { text = "A mage should share what he learns, not hoard it like Dalaran.", next = "BACK", reply = "Yes, exactly that. The Kirin Tor hoarded their secrets, and Lordaeron died for want of them.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Knowledge is power, and power should be kept from the weak.", next = "BACK", reply = "You sound like an archmage of the Violet Citadel, and I'd hoped never to hear that voice again.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Knowledge is power, and power should be kept from the weak.", next = "BACK", reply = "There speaks an archmage of the Violet Citadel, and I'd hoped never to hear that voice again.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { class = "MAGE" } },
         { text = "Did you study in Dalaran?", next = "dalaran" },
         { text = "What's the first spell you teach?", next = "first" },

@@ -134,7 +134,7 @@ P:NPC {
           reply = "It has to be, for now, and I'm proud of every farmer on this hill. But I'd still trade a royal speech for one company of footmen, and I'll keep asking for it.",
           fx = { align = { order = -1 }, opinion = { stormwind = "abandoned_its_own" } } },
         { text = "The crown will come back to Westfall. Keep faith.", next = "BACK",
-          reply = "I hope you're right, and I've not stopped writing. Keep faith if you can, friend, because some of my farmers have lost theirs, and someone on this hill ought to hold it for them.",
+          reply = "Light grant you're right, and I've not stopped writing. Keep faith if you can, friend, because some of my farmers have lost theirs, and someone on this hill ought to hold it for them.",
           fx = { align = { order = 1 }, opinion = { stormwind = "patience" } } },
         { text = "I'll be on my way, Stoutmantle.", next = "END" },
       },
@@ -1030,7 +1030,7 @@ P:NPC {
       { id = "wy_3", text = "I worry that Stormwind has simply decided Westfall is lost, {name}, and is waiting for us to stop writing. I'll not stop, but I've begun to wonder who reads the letters." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see the Moonbrook mine sealed and the Defias scattered, and then I'd like to see every farm in this valley under a plough again. That's all I've ever wanted, truly." },
+      { id = "hp_1", text = "I want to see the Moonbrook mine sealed and the Defias scattered, and then I'd like to see every farm in this valley under a plough again. That's all I've ever wanted, truly." },
       { id = "hp_2", text = "I hope the masons are paid one day, the honest ones who never took up a mask. It wouldn't undo what VanCleef's done, but it'd be justice of a sort." },
       { id = "hp_3", text = "I'd like to lay stone again, {name}, a wall or a chapel or a farmhouse, something that stands for a hundred years. I've done enough breaking for one life." },
     },
@@ -1087,7 +1087,7 @@ P:NPC {
     },
     background = {
       { id = "tp_bg", text = "I was born here, trained in Lordaeron and came home again. The middle part I don't discuss.", next = "back" },
-      { id = "tp_bg2", text = "I'm a farm boy from these parts who went north to learn the Light and came back to find his home stolen. That's all of it that matters." },
+      { id = "tp_bg2", text = "I grew up a farm boy in these parts, went north to learn the Light and came back to find my home stolen. That's all of it that matters." },
     },
     advice = { { id = "tp_ad", text = "Travel the road by day and never alone past the Molsen farm. And if a scarecrow turns its head, don't wait to see what it does next." } },
     defias = {

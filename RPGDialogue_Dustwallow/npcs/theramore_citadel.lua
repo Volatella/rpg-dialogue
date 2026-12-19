@@ -205,7 +205,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, you're back! Come here, I've got three new gadgets and nobody to show them to but the guards." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm in the middle of something delicate, so please don't touch anything that sparks." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Not now, not now. I'm in the middle of something delicate, so please don't touch anything that sparks." },
     { id = "g_hello", text = "Hello, hello! You're not an engineer, are you? Please say you're an engineer." },
     { id = "g_shield", when = { questActive = TODO_QUEST("The Black Shield") }, text = "Is that the shield? Bring it here, bring it here, I've been dying for something interesting." },
   },

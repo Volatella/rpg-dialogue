@@ -767,7 +767,7 @@ P:Pool { id = "pass_cit_thunder_bluff_more", role = "citizen", community = "thun
 
 P:Pool { id = "pass_cit_undercity_more", role = "citizen", community = "undercity",
   barks = {
-    { id = "b_m_memory", text = "I was a baker once, in Lordaeron. I can still smell the bread when I close my eyes." },
+    { id = "b_m_memory", text = "Once I baked bread in Lordaeron. I can still smell the bread when I close my eyes." },
     { id = "b_m_lady", text = "The Dark Lady freed us. Whatever she asks, I will give it, and gladly." },
     { id = "b_m_flesh", text = "My left hand fell off yesterday. The apothecaries stitched it back, mostly." },
     { id = "b_m_rain", text = "It rains above, I'm told. I haven't seen the sky in months, and I don't miss it." },
@@ -805,7 +805,7 @@ P:Pool { id = "pass_cit_alliance", role = "citizen", faction = "Alliance",
     { id = "b_m_dura", when = { durability = { max = 0.2 } }, text = "Your gear's in a sorry state, friend. Did you lose a fight with a wolf pack?" },
     { id = "b_m_drunk", when = { drunk = true }, text = "Someone's been enjoying the tavern, I see! Sleep it off before you fall in a ditch." },
     { id = "b_m_helped", when = { word = "helped" }, text = "Folk say you've been a help around here, {name}. That's more than most bother with." },
-    { id = "b_m_dislike", when = { disposition = { max = 34 } }, text = "Oh, it's you. I'll just be on my way, then." },
+    { id = "b_m_dislike", when = { disposition = { max = 34 } }, text = "You. I'll just be on my way, then." },
   } }
 
 P:Pool { id = "pass_cit_horde", role = "citizen", faction = "Horde",

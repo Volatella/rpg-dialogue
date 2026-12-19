@@ -459,7 +459,7 @@ P:NPC {
       { id = "rg_2", text = "You're rather more than the usual sort who wanders into the Keep with mud on their boots. I've been watching you, little one, and I so rarely trouble to watch anyone." },
       { id = "rg_power", when = { minLevel = 50 }, text = "You've grown remarkably formidable, haven't you? Most heroes are spent by now, and you seem to be only beginning, which I find quite fascinating." },
       { id = "rg_honor", when = { alignment = { axis = "honor", max = -30 } }, text = "You know that the truth is merely the first draft of a story, darling, to be improved upon. We understand one another, I think, better than either of us would say at council." },
-      { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "You're one of the Light's earnest little lanterns, aren't you? It's terribly sweet, and I find I can forgive it in you, which surprises me more than it should you." },
+      { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "Such an earnest little lantern of the Light, aren't you? It's terribly sweet, and I find I can forgive it in you, which surprises me more than it should you." },
     },
     confide = {
       { id = "cf_1", text = "The court believes I came to Stormwind from Alterac with a title and very little else. The title, at least, is quite real, and the rest is no one's business." },
@@ -483,8 +483,8 @@ P:NPC {
     },
     hopes = {
       { id = "hp_1", text = "I hope to see this kingdom bend its knee to the right sort of ruler, little one, someone with vision and appetite. It has had quite enough of gentle men." },
-      { id = "hp_2", text = "I hope to see my house restored to the standing it deserves, little one; there was talk of a throne in Alterac once. We have waited a very long time, and we are not a patient house." },
-      { id = "hp_3", text = "I hope you grow stronger still, darling, strong enough to be truly worth my attention. I do so hate to waste an investment." },
+      { id = "hp_2", text = "I mean to see my house restored to the standing it deserves, little one; there was talk of a throne in Alterac once. We have waited a very long time, and we are not a patient house." },
+      { id = "hp_3", text = "Do grow stronger still, darling, strong enough to be truly worth my attention. I do so hate to waste an investment." },
     },
     favor = {
       { id = "fv_1", text = "Stay out of the Stockade's affairs, darling, and the Westfall business, and let those of us at court manage what we understand. That would please me very much." },

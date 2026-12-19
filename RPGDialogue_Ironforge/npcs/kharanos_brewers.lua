@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite accomplice, back at last! Sit down quick, for I've a fresh plan for those Thunderbrews an' it needs a clever pair o' hands." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Keep yer voice low an' yer boots quiet, for I've no' forgotten how loud ye were the last time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well, well. Keep yer voice low an' yer boots quiet, for I've no' forgotten how loud ye were the last time." },
     { id = "g_default", text = "Well now, ye've an honest face an' quiet boots, an' that's exactly what I need. Come here, come here, I've a wee job for ye.", when = { ["not"] = { questDone = TODO_QUEST("Return to Marleth") } } },
     { id = "g_back", when = { metBefore = true }, text = "There's my accomplice! Sit down an' have a mug, for ye've earned one, or ye will have soon enough." },
     { id = "g_fl_eye", when = { flirt = true, chance = 0.4 },
@@ -362,7 +362,7 @@ P:NPC {
     },
     jv_vo_old = {
       lines = {
-        { id = "jvvo_default", narr = "He slaps the nearest barrel proudly.", text = "Now that's a sensible head on yer shoulders! Four hundred years an' never a bad batch. Barleybrew can chase his shimmerweed an' troll spices. We'll keep winnin'." },
+        { id = "jvvo_default", narr = "He slaps the nearest barrel proudly.", text = "Finally, a sensible head on yer shoulders! Four hundred years an' never a bad batch. Barleybrew can chase his shimmerweed an' troll spices. We'll keep winnin'." },
       },
       choices = {
         { text = "To the Thunderbrews!", next = "BACK", fx = { affinity = 1 } },
@@ -453,7 +453,7 @@ P:NPC {
   topics = {
     thunderbrew = { { id = "tp_thunder", text = "My family's name an' my family's ale, an' the best in Khaz Modan. I'd tell ye how it tastes this year, but I'm no' permitted tae know." } },
     ragnar = { { id = "tp_ragnar", text = "Ragnar runs the distillery an' he runs me. He's fair, I'll say that through my teeth." } },
-    _none = { { id = "tp_none", text = "I don't know, an' I'm not allowed upstairs to find out." } },
+    _none = { { id = "tp_none", text = "Couldnae say, an' I'm not allowed upstairs to find out." } },
   },
 }
 
@@ -473,7 +473,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite taster! Come here, come here, I've a new batch that's almost good enough tae make ye weep, an' I want ye first." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'd offer ye a taste, but ye pulled a face at the last one, an' I've no' forgotten it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. You. I'd offer ye a taste, but ye pulled a face at the last one, an' I've no' forgotten it." },
     { id = "g_default", text = "Ah, a visitor! Have ye ever tasted a stout so good it made ye weep? No? Neither have I, but I mean to brew one." },
     { id = "g_back", when = { metBefore = true }, text = "There ye are! I'm closer, I swear it. Taste this. No, wait, don't, it's not ready." },
   },
@@ -760,7 +760,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll help with the cure, then, not just the killing.", next = "BACK", reply = "Oh, wonderful! Every helper raises our odds by at least four percent, and I've done the sums.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "They're past saving. Mercy is a quick blade.", next = "BACK", reply = "I hope you're wrong. I'll keep working as if you are, if that's all right with you.", fx = { align = { light = -1 } } },
+        { text = "They're past saving. Mercy is a quick blade.", next = "BACK", reply = "Gosh, I'd really rather you were wrong. I'll keep working as if you are, if that's all right with you.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Ozzie?", next = "BACK" },
       },
     },

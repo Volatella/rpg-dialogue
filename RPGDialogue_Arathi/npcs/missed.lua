@@ -142,7 +142,7 @@ P:NPC {
   topics = {
     stratholme = { { id = "yarapothecaryjorell5", text = "I practised medicine there. The grain killed my patients first." } },
     lydon = { { id = "yarapothecaryjorell6", text = "Apothecary Lydon, in Tarren Mill. He receives my notes and thinks himself my superior." } },
-    background = { { id = "tp_bg", text = "I was a physician in Lordaeron, once. The work is much the same, with the purpose reversed." } },
+    background = { { id = "tp_bg", text = "In Lordaeron, I practised as a physician. The work is much the same, with the purpose reversed." } },
     new_plague = { { id = "tp_np", text = "The Society's work, and not a subject for idle talk. You will know it when it is ready." } },
     _none = { { id = "tp_none", text = "That is outside my field, and so it is of no interest to me. Good day." } },
   },
@@ -429,9 +429,9 @@ P:NPC {
   topics = {
     alaric = { { id = "yarcaretakernevlin4", text = "He prays, I watch. We get along." } },
     weston = { { id = "yarcaretakernevlin5", text = "The boy. He sweeps, and he's kinder than either of us." } },
-    background = { { id = "tp_bg", text = "I was a soldier of Stromgarde before I was a caretaker. It's the same duty in a quieter room." } },
+    background = { { id = "tp_bg", text = "Before I was a caretaker, I served Stromgarde as a soldier. It's the same duty in a quieter room." } },
     syndicate = { { id = "tp_sy", text = "Alterac's leavings, robbing a city they couldn't have taken in a fair fight." } },
-    _none = { { id = "tp_none", text = "I don't know, and I'd not tell a stranger if I did." } },
+    _none = { { id = "tp_none", text = "Couldn't say, and I'd not tell a stranger if I could." } },
   },
 }
 
@@ -735,7 +735,7 @@ P:NPC {
   topics = {
     booty_bay = { { id = "yardeckhandmoishe4", text = "Home. The finest den o' thieves an' merchants in the world." } },
     nilzlix = { { id = "yardeckhandmoishe5", text = "First mate. Says the pay's comin'. It ain't." } },
-    background = { { id = "tp_bg", text = "I'm a Blackwater deckhand outta Booty Bay, and I'm owed back pay. That's my whole life story, pal." } },
+    background = { { id = "tp_bg", text = "I swab decks for Blackwater outta Booty Bay, an' I'm owed back pay. That's my whole life story, pal." } },
     bloodsail = { { id = "tp_bs", text = "Red-sashed scum. We sink 'em on sight, and that part of the job I'd do for free." } },
     _none = { { id = "tp_none", text = "Don't know, don't care, ain't paid to. Ask the first mate." } },
   },
@@ -836,7 +836,7 @@ P:NPC {
         { id = "yardenebwalker2", text = "I have to, or the men on the wall go without bandages. But every time I send one, I wonder if I'm buying a soldier's life with a child's. Should I stop?" },
       },
       choices = {
-        { text = "Stop. No child should die for a bandage.", next = "BACK", reply = "Then I'll carry it myself, at night, if I must.", fx = { align = { light = 1 } } },
+        { text = "Stop. No child should die for a bandage.", next = "BACK", reply = "I'll carry it myself at night, if I must.", fx = { align = { light = 1 } } },
         { text = "Keep sending them. The soldiers need it.", next = "BACK", reply = "I know. I know. It doesn't make it easier to watch them go.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -957,7 +957,7 @@ P:NPC {
         { id = "yarlieutenantvalorcall3", text = "In spirit, yes. Uther is dead, and the capital is fallen, and the Order has no grand master. Some knights say we should rebuild it as it was, and some say the Light needs no order at all, only knights who keep their vows." },
       },
       choices = {
-        { text = "Rebuild it. The Light needs a strong order.", next = "BACK", reply = "I hope to see it, before I am too old to ride.", fx = { align = { order = 1 } } },
+        { text = "Rebuild it. The Light needs a strong order.", next = "BACK", reply = "I would like to see it, before I am too old to ride.", fx = { align = { order = 1 } } },
         { text = "The Light needs no order, only true knights.", next = "BACK", reply = "Perhaps. Many of us live that way already.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1048,7 +1048,7 @@ P:NPC {
   topics = {
     uther = { { id = "yarlieutenantvalorcall5", text = "Uther the Lightbringer. I met him once. He was kinder than the stories say." } },
     trollbane = { { id = "yarlieutenantvalorcall6", text = "My lord, and my king. I rode in his guard." } },
-    background = { { id = "tp_bg", text = "I am a knight of Stromgarde and a paladin of the Light, and I lead its cavalry, such as remains." } },
+    background = { { id = "tp_bg", text = "Stromgarde knighted me and the Light answers me, and I lead the kingdom's cavalry, such as remains." } },
     syndicate = { { id = "tp_sy", text = "Brigands who hold Northfold Manor and half our city. They flee from a charge, and I oblige them often." } },
     silver_hand = { { id = "tp_sh", text = "The Order that trained me. It is broken now, though its knights are not." } },
     _none = { { id = "tp_none", text = "I cannot say, {class}. My knowledge ends where this road does." } },

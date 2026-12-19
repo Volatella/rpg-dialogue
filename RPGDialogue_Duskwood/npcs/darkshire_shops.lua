@@ -18,7 +18,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my dear, safe in out of the fog again! Sit by the stove a moment; I worry about you out there, you know." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Candles on the left and bread on the right, and you can find them yourself today." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Evening. Candles on the left and bread on the right, and you can find them yourself today." },
     { id = "g_default", text = "Come in out of the fog, dear. Candles are on the left, bread on the right." },
     { id = "g_back", when = { metBefore = true }, text = "There you are again, and still in one piece. Sit a moment before you go back out." },
   },
@@ -238,7 +238,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll pay what's marked and keep your counting simple.", next = "BACK", reply = "That's appreciated, and I'll count it quick. It's nice to have an easy customer.", fx = { align = { order = 1 } } },
-        { text = "I'll take what I need and you can count it after.", next = "BACK", reply = "Then I'll count it twice, and you'll wait. That's how it works here.", fx = { align = { order = -1 } } },
+        { text = "I'll take what I need and you can count it after.", next = "BACK", reply = "And I'll count it twice while you wait. That's how it works here.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Gunder.", next = "BACK" },
       },
     },
@@ -266,7 +266,7 @@ P:NPC {
     xrogue = {
       lines = { { id = "xro_default", text = "Afraid? I know they are, because I'm short three vials since the new moon and I've no idea where they went. You've got quiet hands yourself, so if you see who it is, I'd be grateful for a name." } },
       choices = {
-        { text = "I'll bring you a name, Gunder.", next = "BACK", reply = "Then I'll count you as a friend. Three vials, remember.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll bring you a name, Gunder.", next = "BACK", reply = "Do that and I'll count you a friend. Three vials, remember.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Maybe they need the vials more than you.", next = "BACK", reply = "Maybe they do, and I've thought of that. But a name would still help.", fx = { align = { honor = -1 } } },
         { text = "Who buys from you?", next = "buyers" },
       },
@@ -431,7 +431,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take the plate, Morg, and be glad of it.", next = "BACK", reply = "That's sense, and you'll thank me some night. I'll fit it snug.", fx = { align = { honor = 1 } } },
-        { text = "The plate will slow me. I'll trust my speed.", next = "BACK", reply = "Then I'll see you in a coffin, or not at all. Suit yourself.", fx = { align = { honor = -1 } } },
+        { text = "The plate will slow me. I'll trust my speed.", next = "BACK", reply = "Next time I see you, it'll be in a coffin, if I see you at all. Suit yourself.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Morg.", next = "BACK" },
       },
     },
@@ -604,7 +604,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll go down with a lamp, Matt, like your crew did.", next = "BACK", reply = "Aye, a lamp, and you'll come back. Light the lamp twice.", fx = { align = { light = 1 } } },
-        { text = "Then I'll take what likes the fire and make it mine.", next = "BACK", reply = "Then I'll not be teaching you, friend. Some things stay down there.", fx = { align = { light = -1 } } },
+        { text = "Then I'll take what likes the fire and make it mine.", next = "BACK", reply = "You'll not learn it from me, friend. Some things stay down there.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Matt.", next = "BACK" },
       },
     },
@@ -658,7 +658,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "The worgen, first, and then the dead walked in after them and made themselves at home. We left the carts full and the picks in the wall, and I still dream about the sound." } },
       choices = {
-        { text = "Then I'll clear that mine for your crew's sake.", next = "BACK", reply = "Then I'll owe you the rest of my life. Mind the worgen.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll clear that mine for your crew's sake.", next = "BACK", reply = "Do that, and I'll owe you the rest of my life. Mind the worgen.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Mines are cheap, Matt. Dig somewhere safer.", next = "BACK", reply = "Mines aren't cheap, friend, they're lives. I'll dig where I can.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Matt.", next = "BACK" },
       },
@@ -715,7 +715,7 @@ P:NPC {
     },
     stopped_why = {
       big = true,
-      lines = { { id = "sw_default", text = "I don't know, and I've stopped wanting to. Some in town say it's the same curse that darkened the wood, and some say the beasts are guarding something down there, and the Watch says to stay away either way." } },
+      lines = { { id = "sw_default", text = "Never found out, and I've stopped wanting to. Some in town say it's the same curse that darkened the wood, and some say the beasts are guarding something down there, and the Watch says to stay away either way." } },
       choices = {
         { text = "Someone should go down and find out.", next = "BACK", reply = "Someone should, and I hope it isn't me. Go careful, if it's you.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "The Watch is right. Stay out of it.", next = "BACK", reply = "Sensible, aye, and I tell myself the same. Still, I wonder.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
@@ -760,7 +760,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and up the stairs without tripping on the cat! Come in, I've been saving the best gossip for you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The thread's on the shelf, and the gossip's not for sale, not to you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well, look who it is. The thread's on the shelf, and the gossip's not for sale, not to you." },
     { id = "g_default", text = "Up the stairs already! Mind the cat, who'll steal your lunch, and mind the thread on the floor, which the cat also steals." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more thread, or more gossip? I've plenty of both." },
   },
@@ -921,7 +921,7 @@ P:NPC {
       lines = { { id = "fr_default", text = "I don't, mostly, only to Sheri and the cat. Though if it would help someone, like knowing the Watch is short of men, I think I ought to tell, don't you?" } },
       choices = {
         { text = "Secrets told in trust should stay secret.", next = "BACK", reply = "Mostly I agree, dear. I'll keep them, then.", fx = { align = { honor = 1 } } },
-        { text = "If it helps the town, tell.", next = "BACK", reply = "Then I'll tell, dear, and I'll feel better for it. Thank you.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "If it helps the town, tell.", next = "BACK", reply = "All right, I'll tell, dear, and I'll feel better for it. Thank you.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1027,7 +1027,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring you silk at a fair price.", next = "BACK", reply = "I'll pay fairly, I promise. No haggling.", fx = { align = { honor = 1 } } },
-        { text = "I'll bring silk, but I'll name the price.", next = "BACK", reply = "Then I'll probably lose, as I said. Name it gently.", fx = { align = { honor = -1 } } },
+        { text = "I'll bring silk, but I'll name the price.", next = "BACK", reply = "I'll probably lose, as I said. Name it gently.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Sheri.", next = "BACK" },
       },
     },
@@ -1126,7 +1126,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I've sewn in this house since I was a girl, and I've never once slept well in it." } },
     advice = { { id = "tp_ad", text = "Keep the shutters closed and the candles lit, and don't open the door to anyone who won't say their name." } },
-    _none = { { id = "tp_none", text = "I don't know, and I'd rather not find out, if it's all the same to you." } },
+    _none = { { id = "tp_none", text = "Not a clue, and I'd rather not find out, if it's all the same to you." } },
     raven_hill = { { id = "tp_raven_hill", text = "I can see the road to Raven Hill from my window, and I keep the shutters closed on that side. Danielle says I'm being silly, and maybe I am." } },
     dark_riders = { { id = "tp_dark_riders", text = "They went past the house one night, the black horses, and I didn't breathe until they were gone. I'd rather not talk about it, if it's all the same to you." } },
     holy_light = { { id = "tp_holy_light", text = "I say the old prayers every night with the candles lit, because my mother did and her mother did. I'd be too frightened to sleep if I stopped." } },
@@ -1434,7 +1434,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Here and there, pal, you know how it is: refugees from Lordaeron sellin' what they carried south, and a sailor who owed me money and paid in candlesticks. No questions asked, which is how I get the good stuff." } },
       choices = {
         { text = "Holy things shouldn't be sold off a cart, Kzixx.", next = "BACK", reply = "Holy things gotta eat too, pal, and so does Kzixx. It's a fair trade.", fx = { align = { light = 1 } } },
-        { text = "If it's blessed, it's blessed. Let me take a look.", next = "BACK", reply = "Now there's a customer who knows a blessing when one's sittin' right in front of 'em! Take a look, and mind the candlesticks, they bruise.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "If it's blessed, it's blessed. Let me take a look.", next = "BACK", reply = "Heh! A customer who knows a blessing when one's sittin' right in front of 'em! Take a look, and mind the candlesticks, they bruise.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Can we turn to something else, Kzixx?", next = "BACK" },
       },
     },

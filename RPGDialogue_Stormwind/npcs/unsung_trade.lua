@@ -371,7 +371,7 @@ P:NPC {
   topics = {
     booty_bay = { { id = "tp_booty_bay", text = "Merchants from Booty Bay keep accounts here, and they deposit more than any noble. That tells you where the money is in this world, if you've the eyes to see it." } },
     scourge = { { id = "tp_scourge", text = "The Lordaeron refugees come in with whatever they managed to carry, and some of them deposit everything they have left. I keep their accounts very carefully, because some of those accounts are all that's left of whole families." } },
-    the_stockade = { { id = "tp_the_stockade", text = "Some of the Stockade's prisoners have accounts here, and they've not been touched since the riot. I'm curious what they'll do with them when they get out, and I keep a careful note." } },
+    the_stockade = { { id = "tp_the_stockade", text = "A few of the Stockade's prisoners have accounts here, and they've not been touched since the riot. I'm curious what they'll do with them when they get out, and I keep a careful note." } },
     background = { { id = "tp_bg", text = "A Burnside, like the others behind these windows. We've counted Stormwind's coin for generations, and I expect we'll go on counting it." } },
     _none = { { id = "tp_none", text = "No ledger of mine records that, and a banker who guesses soon loses his post." } },
   },
@@ -389,7 +389,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are again! First window on the right, as always, and I've been hoping you'd come in with a story." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm free, I suppose, so step up and let's be quick about it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Next. I'm free, I suppose, so step up and let's be quick about it." },
     { id = "g_default", text = "Good day, and welcome in! First window on the right, which is me, and I'm free." },
     { id = "g_back", when = { metBefore = true }, text = "There you are again! Where's the road taken you since I last saw you?" },
   },
@@ -456,7 +456,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Most of the Barracks, because a soldier's wages are safer here than in a barracks chest. I see them every payday, and I can always tell which ones are about to march, because they leave everything with me." } },
       choices = {
         { text = "I'll leave my coin here and march light.", next = "BACK", reply = "A wise soldier. Your coin will be here when you come home.", fx = { align = { order = 1 } } },
-        { text = "I'll take my coin with me. You never know.", next = "BACK", reply = "Then I'll worry for you, a little. Do come back.", fx = { align = { order = -1 } } },
+        { text = "I'll take my coin with me. You never know.", next = "BACK", reply = "As you like. I'll worry for you, a little. Do come back.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1038,7 +1038,7 @@ P:NPC {
       },
     },
     xguard = {
-      lines = { { id = "xg_default", text = "Some of the names I've sent to the barracks may well have passed through your hands. It's a comfort to meet someone else who believes a list can keep the peace." } },
+      lines = { { id = "xg_default", text = "More than one name I've sent to the barracks may well have passed through your hands. It's a comfort to meet someone else who believes a list can keep the peace." } },
       choices = {
         { text = "A list and a truncheon, in my experience.", next = "BACK" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -1065,7 +1065,7 @@ P:NPC {
   topics = {
     booty_bay = { { id = "tp_booty_bay", text = "The goblins of Booty Bay keep their books in a code I've never been able to break. I keep mine in plain Common, because fraud is the greatest sin in this trade, and I'll not commit it." } },
     steamwheedle = { { id = "tp_steamwheedle", text = "The Steamwheedle Cartel runs auction houses in every goblin port, and they're very good at it, I admit. But they'll sell to anyone, and I like to know where my goods are going." } },
-    the_stockade = { { id = "tp_the_stockade", text = "Some of the goods that come up for auction have very suspicious origins, and I note every one. I've sent a few names to the Stockade, back when the Stockade held anyone." } },
+    the_stockade = { { id = "tp_the_stockade", text = "Plenty of goods come up for auction with very suspicious origins, and I note every one. I've sent a few names to the Stockade, back when the Stockade held anyone." } },
     stonemasons = { { id = "tp_stonemasons", text = "I copied the debts owed to the stonemasons, once, and I watched the lines grow smaller on the page. I'll say no more than that in a public hall." } },
     background = { { id = "tp_bg", text = "I was a scribe in the House of Nobles once, copying deeds, and I left because I preferred honest bidding to what I saw written there." } },
     _none = { { id = "tp_none", text = "I have nothing written on that, I'm afraid, and I don't repeat what isn't written." } },
@@ -1344,7 +1344,7 @@ P:NPC {
       },
       choices = {
         { text = "A crest should honour the beasts we hunt.", next = "BACK", reply = "The old man in Elwynn agreed with you. I'll draw you a stag.", fx = { align = { honor = 1 } } },
-        { text = "A crest should frighten anyone who sees it.", next = "BACK", reply = "Then I'll give it a very fierce wolf. Teeth and all.", fx = { align = { honor = -1 } } },
+        { text = "A crest should frighten anyone who sees it.", next = "BACK", reply = "It shall have a very fierce wolf, then. Teeth and all.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1433,7 +1433,7 @@ P:NPC {
     valley_of_heroes = { { id = "tp_valley_of_heroes", text = "The heroes in the Valley were a fellowship as much as an army, and every guild charter I write is meant to honour that. A guild is a promise made in front of the crown, and I treat it as such." } },
     silver_hand = { { id = "tp_silver_hand", text = "The Silver Hand was the finest fellowship in the world, and its crest is still the one I most admire. I've designed a hundred crests, and not one of them is as fine as that hand." } },
     argent_dawn = { { id = "tp_argent_dawn", text = "The Argent Dawn has a crest that's simple and fine, and I'd have designed it myself if they'd asked. They're a good fellowship, by every account, and I'd charter them in a heartbeat." } },
-    background = { { id = "tp_bg", text = "I was a herald's clerk before the city's guilds needed a registry, so I've spent my whole life drawing other people's banners." } },
+    background = { { id = "tp_bg", text = "Before the city's guilds needed a registry, I clerked for a herald, so I've spent my whole life drawing other people's banners." } },
     _none = { { id = "tp_none", text = "That's not in the registry, friend, and I don't put guesses on parchment." } },
   },
 }
@@ -1608,7 +1608,7 @@ P:NPC {
     second_war = { { id = "tp_second_war", text = "I was a boy in the Second War, and I watched soldiers who stood badly die for it. I teach stance before steel now, because I've learned which matters more." } },
     dark_iron = { { id = "tp_dark_iron", text = "The Dark Irons fight with a stance I've never seen anywhere else, low and heavy, like the mountain itself. I'd like to study it, though I'd not like to be on the end of it." } },
     background = { { id = "tp_bg", text = "I have taught here for many years, and before that I trained the city's recruits. It is better work to teach a hand than to command a thousand of them." } },
-    _none = { { id = "tp_none", text = "I don't know that. Ask me how to hold a blade, and I'll answer properly." } },
+    _none = { { id = "tp_none", text = "That's outside my art. Ask me how to hold a blade, and I'll answer properly." } },
   },
 }
 
@@ -1624,7 +1624,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good timing, because your blade will want an edge by now, and I'll see it's done properly." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Buy what you need, and I'll write it in the ledger and be done with you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yes, what is it? Buy what you need, and I'll write it in the ledger and be done with you." },
     { id = "g_default", text = "Weller's Arsenal. If Gunther's busy talking about balance, I can sell you a sword much faster." },
     { id = "g_back", when = { metBefore = true }, text = "That blade you bought should be needing an edge by now." },
   },
@@ -1681,7 +1681,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Some of the old Dalaran masters do, because they think a mage holding a sword is a mage who's given up on thinking. The young ones disagree, mostly because they've been to Westfall and seen what the Defias do to anyone who runs out of mana." } },
+      lines = { { id = "xmage_default", text = "Certain of the old Dalaran masters do, because they think a mage holding a sword is a mage who's given up on thinking. The young ones disagree, mostly because they've been to Westfall and seen what the Defias do to anyone who runs out of mana." } },
       choices = {
         { text = "The old masters are right. A mage should trust their art.", next = "BACK", reply = "They might be, but the young ones keep coming back alive. I'll sell to both.", fx = { align = { order = 1 } } },
         { text = "The young ones have it right. Survive first, theory later.", next = "BACK", reply = "The young ones say so, and they keep buying. Good for business.", fx = { align = { order = -1 } } },
@@ -1831,7 +1831,7 @@ P:NPC {
       choices = {
         { text = "An apothecary should sell only pure reagents, properly labelled.", next = "BACK", reply = "Naturally, which is why Pestle's has a reputation, and the Bazaar does not.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Mix a little chalk into the powder; nobody checks.", next = "BACK", reply = "The Sanctum checks, my friend, and they've very long memories.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Knowledge shared is knowledge doubled, Keldric.", next = "BACK", reply = "Then I'll teach you the volatile ones, carefully, and from behind a screen.", fx = { align = { order = 1 } } },
+        { text = "Knowledge shared is knowledge doubled, Keldric.", next = "BACK", reply = "Very well, I'll teach you the volatile ones, carefully, and from behind a screen.", fx = { align = { order = 1 } } },
         { text = "Keep your powders. I don't need them.", next = "BACK", reply = "Suit yourself, but they're very interesting powders.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1999,7 +1999,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello, you! I've already got your usual set aside by the door, so you needn't even ask." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Everything's here by the door, so take what you need and keep moving." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Everything's here by the door, so take what you need and keep moving." },
     { id = "g_default", text = "Welcome! Let me know if you need help finding anything; I keep it all right here by the door." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Let me guess what you've run out of." },
   },

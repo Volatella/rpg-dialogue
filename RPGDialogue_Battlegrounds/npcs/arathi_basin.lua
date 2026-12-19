@@ -24,7 +24,7 @@ P:NPC {
     { id = "dp_rep_la", when = { rep = { faction = "League of Arathor", min = "Honored" } }, text = "The League honours you, and Arathor remembers its friends. Stand with us." },
     { id = "g_default", text = "Keep your blade up near the hall, {class}. The Defilers like to test the road from the Stables when they think we're all out at the flags." },
     { id = "g_back", when = { metBefore = true }, text = "Still standing, and on your own feet, which is more than I can say for half the lads who rode out with you last time." },
-    { id = "g_horde", when = { faction = "Horde" }, text = "You're a long way from the Den, and you'll find no welcome at Trollbane Hall. Say your piece quickly, Horde." },
+    { id = "g_horde", when = { faction = "Horde" }, text = "The Den's a long way off, Horde, and you'll find no welcome at Trollbane Hall. Say your piece quickly." },
     { id = "g_honored", when = { reputation = { faction = "League of Arathor", min = "honored" } }, text = "The Hall knows your name, friend, and so do the Defilers, I'd wager. Come in out of the wind a moment." },
   },
 
@@ -394,7 +394,7 @@ P:NPC {
     },
     w2_join = {
       lines = {
-        { id = "w2_join_l", text = "I was a sergeant in Stromgarde's army when the old king still sat in the keep. When the Syndicate took it, I took my ledger and walked to Refuge Pointe. The League found me there, counting other people's horses already." },
+        { id = "w2_join_l", text = "I held a sergeant's stripes in Stromgarde's army when the old king still sat in the keep. When the Syndicate took it, I took my ledger and walked to Refuge Pointe. The League found me there, counting other people's horses already." },
       },
       choices = {
         { text = "Do you miss the old army?", next = "w2_join2" },
@@ -919,7 +919,7 @@ P:NPC {
       },
     },
     hello = {
-      lines = { { id = "h_default", key = true, text = "I was a smith in Lordaeron before the Plague, and I am a smith in Arathi now, for the Dark Lady and the Defilers. The fire doesn't care whether my hands are warm, and neither does the iron." } },
+      lines = { { id = "h_default", key = true, text = "Lordaeron had me at its anvils before the Plague, and now Arathi does, for the Dark Lady and the Defilers. The fire doesn't care whether my hands are warm, and neither does the iron." } },
       again = {
         { id = "h_again", text = "Talk while I work. I've blades to finish, and the Den's orcs don't wait politely for them." },
         { id = "xh_again2", text = "You return, still warm. The forge doesn't mind company, and neither do I, much." },
@@ -984,7 +984,7 @@ P:NPC {
     smithing = { { id = "tp_ysmithing", text = "Smithing is all I had in life, and all I have now. It is enough." } },
     andorhal = { { id = "xtp_andorhal", text = "My old home, rotting under the Scourge now. I don't go back, and I don't want to." } },
     league_of_arathor = { { id = "xtp_league", text = "Living men in a dead kingdom. They'll learn, one way or another." } },
-    _none = { { id = "tp_none", text = "I don't know and I don't care. Ask an apothecary." } } },
+    _none = { { id = "tp_none", text = "I neither know nor care. Ask an apothecary." } } },
 }
 
 -- Forsaken Stablehand: Defiler groom keeping the skeletal horses at the Stables.

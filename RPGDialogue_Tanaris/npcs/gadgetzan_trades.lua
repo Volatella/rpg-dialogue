@@ -36,7 +36,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Sell well? They sell twice, friend, once when a warrior buys a new blade and again when he outgrows it and lists the old one. The Horde bids on Alliance steel and the Alliance bids on Horde axes, and I take a cut every time, smiling." } },
       choices = {
         { text = "I'd sooner earn my blade in battle than buy it.", next = "BACK", reply = "Admirable, pal, truly, and when you've earned it and outgrown it, you know exactly who'll list it for you at a very modest fifteen percent.", fx = { align = { honor = 1 } } },
-        { text = "Gold buys victories as surely as steel does.", next = "BACK", reply = "Now there's a customer who understands the modern battlefield, and I've three swords up for bidding this hour that'll prove your point nicely.", fx = { align = { honor = -1 } } },
+        { text = "Gold buys victories as surely as steel does.", next = "BACK", reply = "Ah, a customer who understands the modern battlefield, and I've three swords up for bidding this hour that'll prove your point nicely.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -731,7 +731,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Every warlock who's tried tells me the same, so I'd guess so. Yours is standing over my ore cart like it's thinking about it, but I've yet to see a demon swing a pick, so go ahead and prove me wrong or let it keep staring at the rock." },
       },
       choices = {
-        { text = "A pick and honest sweat, then. I'll learn it properly.", next = "BACK", reply = "Now there's a smart one, friend, and I'll teach you the swing that saves your back, because the ore won't come out by itself.", fx = { align = { order = 1 } } },
+        { text = "A pick and honest sweat, then. I'll learn it properly.", next = "BACK", reply = "Smart choice, friend, and I'll teach you the swing that saves your back, because the ore won't come out by itself.", fx = { align = { order = 1 } } },
         { text = "Mine could learn. It only needs the right punishment.", next = "BACK", reply = "I'll believe it when I see an imp dig without setting the hill on fire, pal, and I'll sell tickets to the show.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -800,7 +800,7 @@ P:NPC {
       lines = { { id = "d_default", text = "The rock won't hurt you, but the bandits will, because the Wastewanders like a miner who's already done the digging for them. Bring a friend, pal, or dig fast, or both, and split the profits after." } },
       choices = {
         { text = "I'll dig where I please and fight who comes.", next = "BACK", reply = "A warrior's answer, friend, so dig quick between fights, because the bandits won't wait for a rest.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'd sooner sneak in, grab the ore and run.", next = "BACK", reply = "Now there's a plan I can respect, pal, and it's half of how I got rich, though I'll never admit which half.", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "I'd sooner sneak in, grab the ore and run.", next = "BACK", reply = "Heh. A plan I can respect, pal, and it's half of how I got rich, though I'll never admit which half.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

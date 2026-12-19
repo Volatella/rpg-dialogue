@@ -120,7 +120,7 @@ P:NPC {
         { id = "rf_default", text = "Especially from them. There are relics lying in the ruins of Ban'aethal right now, I'd wager, and in places the Al'Aketh hold, and each of them is a story that stopped in the middle." },
       },
       choices = {
-        { text = "Then I'll bring back any I find, whatever the danger.", next = "BACK", reply = "Now that's a child of Zephras talking, and I'll hold you to it. Bring them home to us.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "Then I'll bring back any I find, whatever the danger.", next = "BACK", reply = "There speaks a child of Zephras, and I'll hold you to it. Bring them home to us.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "The dead don't need them. The living should keep what they find.", next = "BACK", reply = "They're not trophies, child, they're memory. I'd thought you'd learned better in this grove.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -456,7 +456,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     ta_ask_slow = {
-      lines = { { id = "tqs_default", text = "You sound like half the young Peacekeepers, and like me on my worse days. Be careful, though; a quick decision is how our people came to be living in the sky." } },
+      lines = { { id = "tqs_default", text = "Half the young Peacekeepers say that, and so do I on my worse days. Be careful, though; a quick decision is how our people came to be living in the sky." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     ta_ask_shalnan = {
@@ -627,7 +627,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Oh, good, I've thought up a whole new way to fall with style, and you're just the one to try it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm busy keeping watch, so if you've come to complain again, do it quickly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again? I'm busy keeping watch, so if you've come to complain again, do it quickly." },
     { id = "g_hi", text = "Well hello there! You look like someone who needs a bit of fun." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! Either you liked the game or you've come to complain, and I'm happy either way." },
   },

@@ -108,7 +108,7 @@ P:NPC {
     bwb_spare = {
       lines = { { id = "bwb_spare_l", text = "For a while, yes, but not forever. A child who believes his father was spotless grows into an orc who will drink the same poison, if a warlock smiles at him kindly enough. I give them their heroes for now, and the rest when they are strong enough to bear it." } },
       choices = {
-        { text = "That sounds like the wiser path.", next = "BACK", reply = "It is the only path I know. Tosamina thinks I am too soft with them, and some days she is right.", fx = { affinity = 1 } },
+        { text = "That sounds like the wiser path.", next = "BACK", reply = "No other path has ever made sense to me. Tosamina thinks I am too soft with them, and some days she is right.", fx = { affinity = 1 } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -619,7 +619,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I was a bloodguard of the Warchief's own guard, once. Now I am a cook, and I am still guarding the Horde, after a fashion." } },
+    background = { { id = "tp_bg", text = "Once I stood bloodguard in the Warchief's own guard. Now I am a cook, and I am still guarding the Horde, after a fashion." } },
     _none = { { id = "tp_none", text = "I know steaks and battle, {class}. That is neither." } },
   },
 }
@@ -797,7 +797,7 @@ P:NPC {
       },
     },
     doctor = {
-      lines = { { id = "d_default", text = "I was a surgeon in Lordaeron, back when I had a pulse. Now I patch soldiers living and dead alike, and I have found that leather makes a better stretcher than most things." } },
+      lines = { { id = "d_default", text = "Back when I had a pulse, I was a surgeon in Lordaeron. Now I patch soldiers living and dead alike, and I have found that leather makes a better stretcher than most things." } },
       choices = {
         { text = "Do you miss being alive?", next = "alive" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1083,7 +1083,7 @@ P:NPC {
       lines = { { id = "af_default", text = "And then they bring me flowers, crushed in their great fists, as thanks. I keep every one of them pressed in a book, even the ones that are mostly weeds." } },
       choices = {
         { text = "Every warrior owes the healers a debt.", next = "BACK", reply = "Kindly said, though I would settle for them watching where they step.", fx = { align = { order = -1 } } },
-        { text = "Gratitude matters less than discipline.", next = "BACK", reply = "You sound like an orc, friend, but I will keep my pressed flowers all the same.", fx = { align = { order = 1 } } },
+        { text = "Gratitude matters less than discipline.", next = "BACK", reply = "That is an orc's answer, friend, but I will keep my pressed flowers all the same.", fx = { align = { order = 1 } } },
       },
     },
     herbs = {
@@ -1118,7 +1118,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I grew up gathering herbs on the slopes below Thunder Bluff. I would like to go back to them one day." } },
     mulgore = { { id = "y_tp_mulgore", text = "Mulgore's grass sings at dusk. Orgrimmar only crackles." } },
     peacebloom = { { id = "y_tp_peace", text = "A humble flower, but it grows everywhere, and that is its strength." } },
-    _none = { { id = "tp_none", text = "I am only an herbalist, friend, and that is a question for someone wiser than me." } },
+    _none = { { id = "tp_none", text = "My knowledge stops at roots and leaves, friend, and that is a question for someone wiser than me." } },
   },
 }
 
@@ -1487,7 +1487,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I was a sergeant in the Second War and I am a sergeant now. I will be one until I die, most likely." } },
+    background = { { id = "tp_bg", text = "The Second War made me a sergeant, and a sergeant I remain. I will be one until I die, most likely." } },
     blackrock = { { id = "y_tp_br", text = "Blackrock was a proud clan once. Now it is Rend's, and I spit on it." } },
     ahnqiraj = { { id = "y_tp_aq", text = "Ahn'Qiraj will need thick armor and thicker skin. I am supplying the first." } },
     _none = { { id = "tp_none", text = "Not my concern, {class}. Ask someone who has time to wonder." } },
@@ -1696,7 +1696,7 @@ P:NPC {
     },
     xshort = {
       lines = {
-        { id = "xshort_default", text = "Then I'll write it down, plain and fair, and I'll do the same when Ironforge falls short. A count's no good if ye cook it for yer friends." },
+        { id = "xshort_default", text = "Right, I'll write it down, plain and fair, and I'll do the same when Ironforge falls short. A count's no good if ye cook it for yer friends." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -1736,7 +1736,7 @@ P:NPC {
       lines = { { id = "y_threat_d", text = "There's a note under my bedroll most mornings, unsigned and badly spelled. I've nae told the Warchief's people, because I'll not be the dwarf who whined. What would ye do?" } },
       choices = {
         { text = "Report it. The truce needs protecting.", next = "BACK", reply = "Aye, maybe so. I'll think on it over a bad ale.", fx = { align = { order = 1 } } },
-        { text = "Handle it yourself, like a dwarf.", next = "BACK", reply = "Now that's advice I like the sound of.", fx = { align = { order = -1 } } },
+        { text = "Handle it yourself, like a dwarf.", next = "BACK", reply = "Aye, that's advice I like the sound of.", fx = { align = { order = -1 } } },
       },
     },
     y_dwarf = {
@@ -1892,7 +1892,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! I told the Faire's folk about you, {class}, and they say you'll have the best seat at the ring toss when it comes." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The Faire is coming, and it does not care whether you like me, so read the flier and move along." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, my least favourite listener! The Faire is coming, and it does not care whether you like me, so read the flier and move along." },
     { id = "g_default", text = "Hear me, Orgrimmar! The Darkmoon Faire is coming, and you do not want to miss it, {class}!" },
   },
   start = "hello",
@@ -2000,7 +2000,7 @@ P:NPC {
     darkmoon_faire = { { id = "y_tp_dmf", text = "The Darkmoon Faire is the only place in Azeroth where an orc and a human can lose to a gnome at the same game." } },
     sayge = { { id = "y_tp_sayge", text = "Sayge reads fortunes, and they come true more often than I like. I do not let him read mine." } },
     internment = { { id = "y_tp_camps", text = "The camps taught me to be grateful for a laugh. The Faire taught me to sell one." } },
-    _none = { { id = "tp_none", text = "I don't know that one, friend, but ask me about the Faire." } },
+    _none = { { id = "tp_none", text = "Not a clue, friend, but ask me about the Faire." } },
   },
 }
 
@@ -2219,7 +2219,7 @@ P:NPC {
     },
     y_how = {
       lines = {
-        { id = "y_how_d", text = "I was a scout for Sen'jin, mon, watchin' de Kul Tiran ships off de coast. When Thrall came, he needed eyes in de dark, and I had de best eyes in de tribe. So he gave me de Cleft." },
+        { id = "y_how_d", text = "Me, I scouted for Sen'jin, mon, watchin' de Kul Tiran ships off de coast. When Thrall came, he needed eyes in de dark, and I had de best eyes in de tribe. So he gave me de Cleft." },
         { id = "y_how_tr", when = { race = "Troll" }, text = "Same as you, cousin, I came from Sen'jin with sharp eyes and quiet feet. Thrall needed somebody in de dark, and de Cleft needed a troll who wasn't afraid of it." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
@@ -2248,7 +2248,7 @@ P:NPC {
     burning_blade = { { id = "y_tp_bb", text = "Burning Blade be de cultists in de Cleft, mon. I know their faces, and they be knowin' mine." } },
     cleft_of_shadow = { { id = "y_tp_cos", text = "De Cleft be where de Horde keeps its sharp and dark things, mon. Includin' me." } },
     zalazane = { { id = "y_tp_zal", text = "Zalazane be a dead man walkin', mon. He just don't know it yet." } },
-    _none = { { id = "tp_none", text = "I don't know dat, and if I did, I wouldn't tell ya for free." } },
+    _none = { { id = "tp_none", text = "Dat I couldn't tell ya, and if I could, I wouldn't do it for free." } },
   },
 }
 
@@ -2310,7 +2310,7 @@ P:NPC {
     ghost = {
       lines = { { id = "g2_default", text = "He was human, and an ally of no one, and he has nothing left to lose. That makes him more trustworthy than most living men I know." } },
       choices = {
-        { text = "I'll take the risk. Power is power.", next = "BACK", reply = "That is the right answer, and the hard road starts there.", fx = { align = { light = -1 } } },
+        { text = "I'll take the risk. Power is power.", next = "BACK", reply = "You've answered rightly, and the hard road starts there.", fx = { align = { light = -1 } } },
         { text = "Dealing with the dead feels wrong.", next = "BACK", reply = "We are allied with the Forsaken, {class}. The line has already been crossed.", fx = { align = { light = 1 } } },
       },
     },
@@ -2340,7 +2340,7 @@ P:NPC {
     },
     y_how = {
       lines = {
-        { id = "y_how_d", text = "I was a quartermaster in the camps, keeping count of the scraps the humans gave us. When Thrall broke the camps, I kept counting, and now I count the deeds of heroes instead of crusts of bread." },
+        { id = "y_how_d", text = "In the camps I kept count of the scraps the humans gave us. When Thrall broke the camps, I kept counting, and now I count the deeds of heroes instead of crusts of bread." },
         { id = "y_how_orc", when = { race = "Orc" }, text = "You know the camps. I was the orc who counted the crusts the guards threw us. When Thrall freed us, I kept counting, only now I count the deeds of heroes." },
       },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
@@ -2504,7 +2504,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite customer, back for the season! For you, friend, I've set aside the good wrapping paper, and the prices are merry as ever." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look if you like, pal, but every minute you browse without buying is a minute of stall rent I'm not getting back." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, huh? Look if you like, pal, but every minute you browse without buying is a minute of stall rent I'm not getting back." },
     { id = "g_default", text = "Happy Winter Veil, friend! Smokywood Pastures has the finest goods for the season, and I have the finest prices." },
   },
   start = "hello",
@@ -2792,7 +2792,7 @@ P:NPC {
       },
     },
     hallow = {
-      lines = { { id = "h2_default", text = "It is the day the Forsaken broke free of the Scourge, and we celebrate it with masks, sweets and the burning of a wicker man. The living find it a little unsettling, which is half the fun." } },
+      lines = { { id = "h2_default", text = "Hallow's End marks the day the Forsaken broke free of the Scourge, and we celebrate it with masks, sweets and the burning of a wicker man. The living find it a little unsettling, which is half the fun." } },
       choices = {
         { text = "Freedom is worth celebrating.", next = "BACK", reply = "I celebrate it every day I wake.", fx = { align = { order = -1 } } },
         { text = "Burning effigies sounds dangerous.", next = "BACK", reply = "Only for the wicker man, dear.", fx = { align = { order = 1 } } },
@@ -3420,7 +3420,7 @@ P:NPC {
     zalazane = { { id = "y_tp_zal", text = "Zalazane be a witch doctor who went bad, mon. One day de Darkspear will take him down." } },
     echo_isles = { { id = "y_tp_ei", text = "De Echo Isles be home, mon. Just not right now." } },
     valley_of_honor = { { id = "y_tp_voh", text = "De Valley of Honor be where de orcs sweat, mon. Best show in de city, and it be free." } },
-    _none = { { id = "tp_none", text = "I don't know dat one, mon. Ask a shaman." } },
+    _none = { { id = "tp_none", text = "Ask a shaman, mon; dat one be past me." } },
   },
 }
 
@@ -3549,7 +3549,7 @@ P:NPC {
     echo_isles = { { id = "tp_x_echo_isles", text = "De Echo Isles be home, mon, but Zalazane be making trouble dere now. Maybe I go back when he gone." } },
     darkspear = { { id = "y_tp_ds", text = "Darkspear be my tribe, mon. Small, stubborn, and still here, which be more than de Gurubashi can say." } },
     voljin = { { id = "y_tp_vj", text = "Vol'jin be a good leader, mon. He let me rest, which make him de best leader I ever had." } },
-    _none = { { id = "tp_none", text = "I don't know, mon, and I be too comfortable to find out." } },
+    _none = { { id = "tp_none", text = "Who knows, mon? I be too comfortable to find out." } },
   },
 }
 
@@ -4224,7 +4224,7 @@ P:NPC {
       },
     },
     festival = {
-      lines = { { id = "f_default", text = "It is the turning of the year, when the living remember the dead and the dead bless the living. Druids gather in Moonglade, and elders like me wander the world for any who seek us." } },
+      lines = { { id = "f_default", text = "The Lunar Festival marks the turning of the year, when the living remember the dead and the dead bless the living. Druids gather in Moonglade, and elders like me wander the world for any who seek us." } },
       choices = {
         { text = "How do I reach Moonglade?", next = "moonglade" },
         { text = "I would rather hear about something else.", next = "BACK" },

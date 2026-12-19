@@ -200,7 +200,7 @@ P:NPC {
     },
     background = { { id = "tp_ba", text = "I was a Darkspear scout of the Horde and a wife, and now I be a ghost on a rock in the Burning Steppes, waiting for the loa to come and fetch me." } },
     advice = { { id = "tp_ad", text = "Never get close enough to hear the chanting, mon, because by then they've already seen you, and no voodoo of mine could hide me." } },
-    _none = { { id = "tp_none", text = "I don't know dat one. De dead don't know near as much as folk think, mon." } },
+    _none = { { id = "tp_none", text = "Dat one, I can't say. De dead don't know near as much as folk think, mon." } },
     voljin = { { id = "tp_voljin", text = "Vol'jin be our chief, mon, and he be wise. Tell him a Darkspear scout died well, if you ever see him." } },
     darkspear = { { id = "tp_darkspear", text = "The Darkspear be my people and my husband's, mon, but my mother and father live in the Hinterlands now. We was going to live there with them, after." } },
     firegut = { { id = "tp_firegut", text = "The Firegut chained me to this altar for their ritual. Krom'Grul be the one who did it, mon, and I hope you make him pay." } },

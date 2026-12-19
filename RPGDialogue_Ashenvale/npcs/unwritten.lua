@@ -188,7 +188,7 @@ P:NPC {
       },
     },
     hd_sent = {
-      lines = { { id = "hdsent_default", text = "That is the trouble. They wanted it for their scouts, and when I refused, they found a tanner in Astranaar who promised them the same colour. It came out brown, and they blame me for that too." } },
+      lines = { { id = "hdsent_default", text = "There's the trouble. They wanted it for their scouts, and when I refused, they found a tanner in Astranaar who promised them the same colour. It came out brown, and they blame me for that too." } },
       choices = {
         { text = "Brown is a poor colour for a forest at night.", next = "BACK", reply = "It is. Some good came of it, though: they stopped asking.", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -202,7 +202,7 @@ P:NPC {
       },
     },
     hd_share = {
-      lines = { { id = "hdshare_default", text = "You sound like Bolyun, who tells me the same at least once a moon. Perhaps one day I'll teach it to someone who wants to make something, and not someone who wants to make war. I haven't met them yet." } },
+      lines = { { id = "hdshare_default", text = "Bolyun tells me the same at least once a moon. Perhaps one day I'll teach it to someone who wants to make something, and not someone who wants to make war. I haven't met them yet." } },
       choices = {
         { text = "I hope you meet them soon, Harlown.", next = "BACK", reply = "So do I. I'm not as patient as I used to be.", fx = { affinity = 1 } },
         { text = "Let me change the subject.", next = "BACK" },
@@ -1206,7 +1206,7 @@ P:NPC {
     falfarren_river = { { id = "tp_yfalfarren_river", text = "The river I was named for. It carries sawdust now." } },
     moonglade = { { id = "tp_ymoonglade", text = "The druids' sacred place. I went there once, when I was young." } },
   },
-  topics = { _none = { { id = "tp_none", text = "That is not a song I know. Ask the druids of Moonglade, for they know far more than an old elf by a river." } } },
+  topics = { _none = { { id = "tp_none", text = "I know no such song. Ask the druids of Moonglade, for they know far more than an old elf by a river." } } },
 }
 
 ---------------------------------------------------------------------------
@@ -1676,7 +1676,7 @@ P:NPC {
       },
     },
     fh_na_new = {
-      lines = { { id = "fhnw_default", text = "Now there's a practical sort. The Dark Lady gave us our freedom, and I don't see why I shouldn't take a new name to go with it. Nightshade, perhaps, though that's rather grand for a man in an apron." } },
+      lines = { { id = "fhnw_default", text = "Finally, a practical sort. The Dark Lady gave us our freedom, and I don't see why I shouldn't take a new name to go with it. Nightshade, perhaps, though that's rather grand for a man in an apron." } },
       choices = {
         { text = "Nightshade suits you well.", next = "BACK", reply = "It's a poison, so I'll take that as a compliment.", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1781,7 +1781,7 @@ P:NPC {
   topics = {
     apothecarium = { { id = "tp_xapoth", text = "Our masters in the Undercity. They are brilliant and they are not kind, and the two seem to go together." } },
     undercity = { { id = "tp_xundercity", text = "Home, such as it is. Damp, and full of people who used to be my neighbours." } },
- _none = { { id = "tp_none", text = "I don't know and I don't care. Ask someone with a heartbeat." } } },
+ _none = { { id = "tp_none", text = "The dead have better things to do than wonder. Ask someone with a heartbeat." } } },
 }
 
 P:NPC {
@@ -2041,7 +2041,7 @@ P:NPC {
         { id = "yywru_lists_d", text = "I try not to, but my eyes find the names. Some runners say we should know every name, to honour them, and some say it makes the legs slow. I have not decided which is true." },
       },
       choices = {
-        { text = "Read them. The dead deserve remembering.", next = "BACK", reply = "You sound like Grutha. I will read them, and run anyway.", fx = { align = { honor = 1 } } },
+        { text = "Read them. The dead deserve remembering.", next = "BACK", reply = "Grutha says that too. I will read them, and run anyway.", fx = { align = { honor = 1 } } },
         { text = "Don't read them. Keep your legs fast.", next = "BACK", reply = "Aye. That is what the chieftain says. I will try.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -2191,7 +2191,7 @@ P:NPC {
     },
     ywsc_elf = {
       lines = {
-        { id = "yywsc_elf_d", text = "You are not Sentinel, by your gear, and you walk with the Horde's leave, so I will not draw on you. But your kin in the trees may not be so careful, and neither may mine. Walk quietly, and keep to the paths." },
+        { id = "yywsc_elf_d", text = "Your gear is not a Sentinel's, and you walk with the Horde's leave, so I will not draw on you. But your kin in the trees may not be so careful, and neither may mine. Walk quietly, and keep to the paths." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -2286,7 +2286,7 @@ P:NPC {
     },
     xally = {
       lines = { { id = "xally_default", text = "Trust is a long word for my people. You fought beside us at Hyjal, and that buys you the bridge, the inn and my courtesy. The rest you will earn on the roads." } },
-      choices = { { text = "That seems fair.", next = "BACK", reply = "It is the best I can offer, and better than many would." } },
+      choices = { { text = "That seems fair.", next = "BACK", reply = "I can offer nothing better, and it is more than many would." } },
     },
 
     hello = {
@@ -2349,7 +2349,7 @@ P:NPC {
     },
     yast_horde = {
       lines = {
-        { id = "yyast_horde_v0", when = { race = "Tauren" }, text = "You are a child of the Earth Mother, and your people honour the forest, I am told. That does not open my bridge, but it softens my glaive a little. Go back south, and tell your Warsong friends to cut less." },
+        { id = "yyast_horde_v0", when = { race = "Tauren" }, text = "The Earth Mother's children honour the forest, I am told. That does not open my bridge, but it softens my glaive a little. Go back south, and tell your Warsong friends to cut less." },
         { id = "yyast_horde_d", text = "You will not, and you know it. Turn back toward Splintertree before my sisters on the wall notice you, and tell your commanders that Astranaar does not sleep. There will be no second warning." },
       },
       choices = {

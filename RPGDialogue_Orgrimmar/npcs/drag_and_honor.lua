@@ -133,7 +133,7 @@ P:NPC {
       big = true,
       lines = { { id = "co_default", text = "The Warchief himself might act if the facts were laid before him, but he's beset on every side by advisers who'd have us chase the Alliance out of Ashenvale first. Meanwhile the ground under Silithus gets hollower every season, and the fools call dat patience." } },
       choices = {
-        { text = "The Alliance is the threat we can see. Deal with it first.", next = "BACK", reply = "You sound like the Warchief's advisers, and they've never seen a silithid hive. The Alliance can wait; what be under Silithus won't.", fx = { align = { honor = -1 } } },
+        { text = "The Alliance is the threat we can see. Deal with it first.", next = "BACK", reply = "The Warchief's advisers say the same, and they've never seen a silithid hive. The Alliance can wait; what be under Silithus won't.", fx = { align = { honor = -1 } } },
         { text = "Then I'll carry your reports wherever they need to go.", next = "BACK", reply = "Would you? Oh, friend, dat be more help than I've had in a year. Take these, and get them to someone who'll read them.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

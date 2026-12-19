@@ -98,7 +98,7 @@ P:NPC {
     m_towers = {
       lines = { { id = "mt_default", text = "Fire and frost and the polite parts of the arcane, I expect, with a lecture on why the rest is wicked. Did your teachers ever once mention that the line between life and death is only a line, and that somebody drew it?" } },
       choices = {
-        { text = "A line drawn for good reason. I'll respect it.", next = "BACK", reply = "You sound like Bethor, and he's the better man of us, so I'll not argue with you both.", fx = { align = { light = 1 } } },
+        { text = "A line drawn for good reason. I'll respect it.", next = "BACK", reply = "Bethor would say the same, and he's the better man of us, so I'll not argue with you both.", fx = { align = { light = 1 } } },
         { text = "Lines can be redrawn. I'd like to learn how.", next = "BACK", reply = "Careful. That's very nearly the sentence I said in a cellar, forty years ago, and look at my island.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -113,7 +113,7 @@ P:NPC {
       },
     },
     m_living = {
-      lines = { { id = "ml_default", text = "You're the first breathing mage to set foot on this beach without a torch in years, and the Horde's alliance with the dead is still very new news to me. Tell me, does the Horde truly let the dead sit at its councils?" } },
+      lines = { { id = "ml_default", text = "No breathing mage has set foot on this beach without a torch in years, until you, and the Horde's alliance with the dead is still very new news to me. Tell me, does the Horde truly let the dead sit at its councils?" } },
       choices = {
         { text = "It does, though not everyone likes it.", next = "BACK", reply = "So the world's grown stranger and kinder while I sulked on an island. I'd not have guessed either.", fx = { affinity = 1 } },
         { text = "It needs your mages. Liking doesn't enter into it.", next = "BACK", reply = "Need is honest, at least. Dalaran never needed anyone, and look where that got them." },
@@ -169,7 +169,7 @@ P:NPC {
     },
 
     dalaran = {
-      lines = { { id = "da_default", text = "I was a student of the Kirin Tor, and a better one than my tutors liked to admit. My field was the boundary between life and death, which Dalaran pretended was not a field at all." } },
+      lines = { { id = "da_default", text = "The Kirin Tor taught me, and I was a better student than my tutors liked to admit. My field was the boundary between life and death, which Dalaran pretended was not a field at all." } },
       choices = {
         { text = "Necromancy is forbidden in Dalaran.", next = "necro" },
         { text = "Let me ask you about something else.", next = "BACK" },

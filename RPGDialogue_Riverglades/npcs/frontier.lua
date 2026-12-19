@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm glad! Mind the stumps and come sit; I've no word of Curly, but I've missed the company." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the stumps, and please don't make me more nervous than I already am." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. Um. You. Mind the stumps, and please don't make me more nervous than I already am." },
     { id = "g_default", text = "Mind the stumps." },
     { id = "g_curly", text = "You haven't seen Curly, have you? No, of course you haven't." },
   },
@@ -146,7 +146,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll catch them alive, for the Brotherhood to question.", next = "BACK", reply = "Alive's better, aye. The Brotherhood will have questions, and so will Turner.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "If they come, they won't be leaving.", next = "BACK", reply = "Then I'll sleep easier, and I'll not ask what happened. Stew's on the fire.", fx = { align = { light = -1 } } },
+        { text = "If they come, they won't be leaving.", next = "BACK", reply = "Good. I'll sleep easier, and I'll not ask what happened. Stew's on the fire.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -186,7 +186,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a logger, with an axe in my hands since I was twelve, and a worrier since I met Curly." } },
+    background = { { id = "tp_bg", text = "I've had a logger's axe in my hands since I was twelve, and a worrier's frown since I met Curly." } },
     advice = { { id = "tp_ad", text = "If you hear singing in the woods and it isn't us, run." } },
     twilights_hammer = { { id = "tp_twilights_hammer", text = "The cult takes people from the glades, and they never come back. I worry about Curly every day he goes into the woods, and every day he comes back, I worry about tomorrow." } },
     thrall = { { id = "tp_thrall", text = "The Horde raids our woodpiles, and Turner says they're just stealing timber, but I don't sleep well knowing they're out there. I'd sleep better if they were somewhere else." } },
@@ -423,7 +423,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back! Come on in, and mind the fence, but don't mind me, I'm just glad of the company." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Careful by the fence, and careful with my patience while you're at it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. You. Careful by the fence, and careful with my patience while you're at it." },
     { id = "g_default", text = "Careful by the fence. Those reapers don't stay in the field." },
   },
 
@@ -451,7 +451,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Whatever that is beside you, keep it off the rows. I've enough things walking in them already." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "You've the look of the wild about you. The soil's still good, you know; it's only the things walking on it that have gone wrong." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Reaper", min = 20 } }, text = "The clicking's quieter at night, and I've counted fewer reapers in the near rows this week. Somebody's been breaking them, and I've a fair idea who." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "You're one who listens to the earth, aren't you? Can you hear the reapers in the rows? The ground has to feel that clicking too." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "You listen to the earth, don't you? Can you hear the reapers in the rows? The ground has to feel that clicking too." },
       },
       again = { { id = "h_again", text = "That fence won't mend itself, but it can wait a breath." } },
       choices = {
@@ -564,7 +564,7 @@ P:NPC {
       },
       choices = {
         { text = "Careful. Fire in a field spreads fast.", next = "BACK", reply = "Careful, aye, the weeds are dry. Burn them on the road, if you can.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Then I'll burn them, row by row.", next = "BACK", reply = "Then I'll stand back and watch, and pray the barn doesn't go with them.", fx = { align = { light = -1 } } },
+        { text = "Then I'll burn them, row by row.", next = "BACK", reply = "I'll stand well back and watch, and pray the barn doesn't go with them.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -598,7 +598,7 @@ P:NPC {
     holy_light = { { id = "tp_holy_light", text = "I used to pray for a good harvest, and now I pray the reapers stop clicking. Neither prayer seems to get answered." } },
     bolvar = { { id = "tp_bolvar", text = "Stormwind doesn't care about the fields out here, and it never has. We grow what we can, and we keep our heads down." } },
     gnomeregan = { { id = "tp_gnomeregan", text = "Somebody said a gnome could fix the reapers, but no gnome's come this far east. I'd pay well for one, if I had anything to pay with." } },
-    _none = { { id = "tp_none", text = "I'm a farmer, so ask me about weather, or about reapers even, but not that." } },
+    _none = { { id = "tp_none", text = "Ask a farmer about weather, or about reapers even, but not that." } },
   },
 }
 
@@ -729,7 +729,7 @@ P:NPC {
     },
     coast_pirates = {
       lines = {
-        { id = "cp_default", text = "I'm a smuggler, friend, and there's a difference, though I'll grant you it's a thin one on a dark night. A pirate takes your cargo, and a smuggler carries it for you and takes only his fee." },
+        { id = "cp_default", text = "Call me a smuggler, friend, for there's a difference, though I'll grant you it's a thin one on a dark night. A pirate takes your cargo, and a smuggler carries it for you and takes only his fee." },
       },
       choices = {
         { text = "Pirates or smugglers, the law should hang the lot.", next = "BACK", reply = "Then I'm glad the law's busy dying at Farholde. No offence meant, friend, but I like my neck the length it is.", fx = { align = { order = 1 } } },
@@ -759,7 +759,7 @@ P:NPC {
       },
       choices = {
         { text = "Selling to both sides keeps the war going.", next = "BACK", reply = "The war was going long before I got here, friend, and it'll keep going long after. I just see it doesn't go hungry.", fx = { align = { honor = 1 } } },
-        { text = "Both sides need feeding. That's only business.", next = "BACK", reply = "Now there's a merchant's head! You'd do well on the water, friend, if you can stand the smell of fish.", fx = { align = { honor = -1 } } },
+        { text = "Both sides need feeding. That's only business.", next = "BACK", reply = "Ha! Spoken like a merchant! You'd do well on the water, friend, if you can stand the smell of fish.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

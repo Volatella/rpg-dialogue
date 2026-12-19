@@ -447,7 +447,7 @@ P:NPC {
       { id = "wy_2", text = "I worry I have become what I fought, {name}. I look at my braves and see only spears, and I remember a time I saw their faces first." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Stonetalon green again, with the saws silent and the Charred Vale grown over. Then I could go home to Mulgore with my work done." },
+      { id = "hp_1", text = "I would see Stonetalon green again, with the saws silent and the Charred Vale grown over. Then I could go home to Mulgore with my work done." },
       { id = "hp_2", text = "I hope to find my gentleness again before I am too old to use it. Cairne believes I will, and I would not like to prove him wrong." },
     },
     favor = {
@@ -737,7 +737,7 @@ P:NPC {
       },
     },
     gb_mixed = {
-      lines = { { id = "gbm_default", text = "I hope so. I'll keep trading with the Ratchet ones, then, and I'll try not to flinch when I hear an engine." } },
+      lines = { { id = "gbm_default", text = "Earth Mother willing. I'll keep trading with the Ratchet ones, then, and I'll try not to flinch when I hear an engine." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     gb_all = {
@@ -833,7 +833,7 @@ P:NPC {
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother is patient, and so am I. Five shoots living and two dead is a good night, and the next night will be better." } },
     cairne = { { id = "tp_cairne", text = "Cairne trusts us to heal Stonetalon, and I mean to prove him right. Every shoot I raise is a promise to him." } },
     emerald_dream = { { id = "tp_emerald_dream", text = "The druids say the Dream is greener than the waking world, and I believe them. I would like Stonetalon to look like the Dream one day, and I mean to help it." } },
-    _none = { { id = "tp_none", text = "I don't know, I'm afraid; I mostly know seeds, and what the Earth Mother is willing to grow in burned ground." } },
+    _none = { { id = "tp_none", text = "That's past me, I'm afraid; I mostly know seeds, and what the Earth Mother is willing to grow in burned ground." } },
   },
 }
 
@@ -1091,7 +1091,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a mage, and I'm here on business that isn't yours. That's all the story you'll get." } },
+    background = { { id = "tp_bg", text = "I study magic, and I'm here on business that isn't yours. That's all the story you'll get." } },
     advice = { { id = "tp_ad", text = "Never let anyone tell you which magic you're allowed to love." } },
     cenarion_circle = { { id = "tp_circle", text = "Gardeners with claws, so don't let their smiles fool you." } },
     dalaran = { { id = "tp_dalaran", text = "Dalaran was the greatest city of magic in the world, and the Legion burned it to ash. The Kirin Tor are rebuilding, but they will never be what they were, and they do not deserve to be." } },
@@ -1420,7 +1420,7 @@ P:NPC {
       },
       choices = {
         { text = "They do. Maggran should root out whoever's talking.", next = "BACK", reply = "He's doing it, and he's not gentle about it. I'll keep my ears open at the bar, because people talk when they drink.", fx = { align = { order = 1 } } },
-        { text = "Maybe it was only bad luck. Don't turn on your own.", next = "BACK", reply = "I hope you're right, because suspicion on a small rock like this spreads faster than fire. I'll tell Maggran you said so.", fx = { align = { order = -1 } } },
+        { text = "Maybe it was only bad luck. Don't turn on your own.", next = "BACK", reply = "Earth Mother grant you're right, because suspicion on a small rock like this spreads faster than fire. I'll tell Maggran you said so.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Jayka.", next = "BACK" },
       },
     },
@@ -1545,7 +1545,7 @@ P:NPC {
       },
     },
     story_true = {
-      lines = { { id = "st_default", text = "Now that's a story worth hearing, because it's true. The braves will be telling it wrong by tomorrow, but you and I will know." } },
+      lines = { { id = "st_default", text = "That's a story worth hearing, because it's true. The braves will be telling it wrong by tomorrow, but you and I will know." } },
       choices = { { text = "I have another question for you.", next = "BACK", fx = { affinity = 2, standing = { sun_rock = 1 } } } },
     },
     story_tall = {
@@ -1635,7 +1635,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "The same as I ask of everyone: to judge each deed by itself. You walk under the Horde's banner, whose raiders come up the ridges with fire, and you call on the Light that once hunted your kind. Banners tell me nothing, so I would see what your hands do." } },
       choices = {
-        { text = "Judge me by my deeds, Keeper. They'll be just.", next = "BACK", reply = "Then I'll watch your deeds with hope, little one, though the trees will tell me of them before you do.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Judge me by my deeds, Keeper. They'll be just.", next = "BACK", reply = "I will watch your deeds with hope, then, little one, though the trees will tell me of them before you do.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I owe the trees no answers, Keeper.", next = "BACK", reply = "You owe them nothing, little one, but they will judge you anyway. Trees have long memories and no need of answers.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1914,7 +1914,7 @@ P:NPC {
       { id = "tp_knows", text = "The grove remembers ages, little one, and I remember some of what it tells me. Ask about any of these." },
       { id = "tp_knows_warm", when = { disposition = { min = 70 } }, text = "You've been a friend to this peak, so the grove has no secrets from you that it's mine to share. Ask, little one." },
     },
-    background = { { id = "tp_bg", text = "I am a keeper of the grove, as my brothers are, and this peak is the place I keep." } },
+    background = { { id = "tp_bg", text = "Like my brothers, I keep a grove, and this peak is the place I keep." } },
     advice = { { id = "tp_ad", text = "Go around the Charred Vale if you can, little one, and if you can't, go quickly and look up. The harpies come from above." } },
     venture_company = { { id = "tp_venture", text = "They brought fire and machines to a sacred mountain and called it business. The mountain will outlast them, but not without help." } },
     cenarion_circle = { { id = "tp_circle", text = "My father's children and their students. We keep the old places, and not everyone thanks us for it." } },

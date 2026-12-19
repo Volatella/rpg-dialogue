@@ -187,7 +187,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm an elder of Thunder Bluff, sent to watch the coast. I've watched it long enough to hate demons properly." } },
+    background = { { id = "tp_bg", text = "I sit among Thunder Bluff's elders, and they sent me to watch the coast. I've watched it long enough to hate demons properly." } },
     advice = { { id = "tp_ad", text = "If the air smells of sulphur, turn back. If it tastes of it, run." } },
     burning_blade = { { id = "tp_bb", text = "They'd open the whole world to their masters for a little power. We must not let them." } },
     _none = { { id = "tp_none", text = "I don't know, {class}, and I'm too old to pretend I do." } },
@@ -428,7 +428,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I spent twenty years fighting centaur on the Barrens' edge, and a Kolkar spear gave me my name." } },
     advice = { { id = "tp_ad", text = "Don't drink from the pools in Maraudon. Not even the clear ones." } },
-    _none = { { id = "tp_none", text = "I don't know. Ask someone who didn't spend twenty years with a spear in his hand." } },
+    _none = { { id = "tp_none", text = "Couldn't say. Ask someone who didn't spend twenty years with a spear in his hand." } },
   },
 }
 
@@ -642,7 +642,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a Wildmane hunter, born in Thunder Bluff, and I've hunted every corner of Desolace and half of Feralas." } },
+    background = { { id = "tp_bg", text = "Born a Wildmane in Thunder Bluff, I took up the bow young, and I've hunted every corner of Desolace and half of Feralas." } },
     advice = { { id = "tp_ad", text = "Read a trail backwards: start with where the beast is going." } },
     _none = { { id = "tp_none", text = "Ha! I don't know, friend, and I've never let that stop me telling a story." } },
   },

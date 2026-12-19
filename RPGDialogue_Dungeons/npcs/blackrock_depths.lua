@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are, friend o' the Brotherhood! Pull up a stool, an' I'll show ye a few things I keep for my best customers." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Keep yer voice down, an' tell me plainly what ye're buyin', for I've no time for idle talk." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. You again. Keep yer voice down, an' tell me plainly what ye're buyin', for I've no time for idle talk." },
     { id = "dp_rep_tb_h", when = { rep = { faction = "Thorium Brotherhood", min = "Honored" } }, text = "Honoured by the Brotherhood, are you? Then perhaps we can do some real business, friend." },
     { id = "dp_rep_tb_e", when = { rep = { faction = "Thorium Brotherhood", min = "Exalted" } }, text = "Exalted among the Brotherhood! I've a few things in my pack that I don't show just anyone." },
     { id = "g_default", text = "Keep yer voice down, outsider. The Brotherhood does its trading here because the Emperor's guards are too busy drinking to notice." },
@@ -346,7 +346,7 @@ P:NPC {
     bewitched = {
       lines = { { id = "bw_default", text = "I keep telling myself so, and the king will tell himself the same. Thaurissan has sorcery enough, and the fire lord's priests have more, so it may well be true." } },
       choices = {
-        { text = "Then she must be rescued, whatever she says.", next = "BACK", reply = "Aye, that's the king's heart talking, and mine too. I only pray the rescue doesn't break what's left of her.", fx = { align = { order = 1 } } },
+        { text = "Then she must be rescued, whatever she says.", next = "BACK", reply = "There speaks the king's heart, and mine too. I only pray the rescue doesn't break what's left of her.", fx = { align = { order = 1 } } },
         { text = "If she's free in her mind, let her choose.", next = "BACK", reply = "Ye'd say that in a tavern, but say it to a father and see where it gets ye. Still, I've wondered it myself in the dark.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -972,7 +972,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite matchmaker! Sit down, sweetling, an' let me pour ye somethin' from the good barrel." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Have ye got my ingredients, love? No? Then don't block the bar." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well, look who it is. Have ye got my ingredients, love? No? Then don't block the bar." },
     { id = "g_default", text = "Well now, a new face in the Guzzler, and not one of the Emperor's sour-mouthed guards. Sit a while, sweetling, I don't bite unless I'm asked." },
     { id = "g_potion", when = { questActive = TODO_QUEST("The Love Potion") }, text = "Have ye got my ingredients, love? Rocknot isn't getting any sweeter on his own, and neither am I getting any younger." },
     { id = "g_back", when = { questDone = TODO_QUEST("The Love Potion") }, text = "There's my favourite matchmaker! Rocknot and I have been getting on famously, thanks to you." },
@@ -1154,7 +1154,7 @@ P:NPC {
   notices = { "race" },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's my rescuer, back again! By Kurdran's beard, I'll be tellin' Aerie Peak about ye till the gryphons are sick of hearin' it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Ye've let me rot in here before, so I'll keep my cheerin' for someone who stays." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, it's you. Ye've let me rot in here before, so I'll keep my cheerin' for someone who stays." },
     { id = "g_default", text = "Ye've a key, or ye've an axe, and either one will do. Get me out of this cage before the jailers come back round!" },
   },
   start = "hello",
@@ -1261,7 +1261,7 @@ P:NPC {
       lines = { { id = "xsp_default", text = "The War of the Three Hammers, long ago, when Bronzebeard, Wildhammer and Dark Iron tore the old kingdom in three. We took to the high places and the open air, and we've no wish to go back under a mountain, as ye can tell." } },
       choices = {
         { text = "The clans should stand together again.", next = "BACK", reply = "Maybe, so long as nobody asks us to trim our beards and live in a hole.", fx = { align = { order = 1 } } },
-        { text = "Every clan has the right to its own road.", next = "BACK", reply = "Aye, that's the Wildhammer creed, near enough. Ye'd fit in at the Peak.", fx = { align = { order = -1 } } },
+        { text = "Every clan has the right to its own road.", next = "BACK", reply = "Ye've the Wildhammer creed there, near enough. Ye'd fit in at the Peak.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1296,7 +1296,7 @@ P:NPC {
     },
     yreturn = {
       narr = "He flexes hands rubbed raw by the chains.",
-      lines = { { id = "yre_default", text = "Some of the lads will want a raid on the mountain the day I tell them about Grimbald. I'd sooner bring the Bronzebeards in too and do it properly, but that'd mean asking Ironforge for help. What would ye do?" } },
+      lines = { { id = "yre_default", text = "Half the lads will want a raid on the mountain the day I tell them about Grimbald. I'd sooner bring the Bronzebeards in too and do it properly, but that'd mean asking Ironforge for help. What would ye do?" } },
       choices = {
         { text = "Strike now, with the Wildhammers alone.", next = "BACK", reply = "Fast and angry, the Wildhammer way. Aye, it's tempting.", fx = { align = { order = -1 } } },
         { text = "Swallow your pride and ask Ironforge.", next = "BACK", reply = "It'll stick in my throat, but ye may be right.", fx = { align = { order = 1 } } },

@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My careful friend, back again! Come, come, I've a new fragment from Ameth'Aran that I've been itching to show someone with sense." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Well, mind the notes on the table, and please don't touch the rubbings; I've only just got them in order." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh dear, it's you. Well, mind the notes on the table, and please don't touch the rubbings; I've only just got them in order." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human, in Darnassus! You'll want a guide, I expect, and a map, and someone to hold onto your notes for you." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "greywhisker_human_soft" }, priority = 10,
@@ -280,7 +280,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Write down where you found a thing before you pick it up. You'll thank me in ten years." } },
     explorers_league = { { id = "tp_league", text = "The finest minds in Ironforge, and a few of the dustiest. We're not treasure hunters, whatever the gossips in Menethil say.", next = "warning" } },
     uldaman = { { id = "tp_uldaman", text = "There's a vault in the Badlands that's had the League up all night arguing. I'll say no more in a city of elves." } },
-    ahn_qiraj = { { id = "tp_ahn_qiraj", text = "Now there's a name to make an archaeologist's hands shake, {g:lad|lass}. Old walls in Silithus with carvings nobody can read, and the night elves won't talk about them, which is the best sign of all." } },
+    ahn_qiraj = { { id = "tp_ahn_qiraj", text = "Ahh, that's a name to make an archaeologist's hands shake, {g:lad|lass}. Old walls in Silithus with carvings nobody can read, and the night elves won't talk about them, which is the best sign of all." } },
     dalaran = { { id = "tp_dalaran", text = "Dalaran's got the finest library in the human kingdoms and a lock on every door. I've written to the Kirin Tor four times, and they've answered once, to say no." } },
     magni = { { id = "tp_magni", text = "Good King Magni signs my grants himself, so you'll hear nothing but praise from me. He's a fine one for history, too, he'd come dig with us if they let him off his throne." } },
     dire_maul = {

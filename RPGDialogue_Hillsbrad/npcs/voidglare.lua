@@ -192,7 +192,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "I know a library's worth about magic and somewhat less about people, which suits me, so ask." } },
-    background = { { id = "tp_bg", text = "I'm a magus of the Undercity, sent to Tarren Mill to study, and I study, among other things." } },
+    background = { { id = "tp_bg", text = "The Undercity sent me to Tarren Mill to study, and I study, among other things." } },
     advice = { { id = "tp_ad", text = "Never trust a wizard's door that's left unlocked. It's either a trap or a joke, and both are at your expense." } },
     alterac = { { id = "tp_alterac", text = "There are ogres in the ruins, Syndicate in the hills and wizards in the crater, and Alterac has always been a crowded place to die." } },
     dalaran = { { id = "tp_dalaran", text = "Dalaran shut its gates on me, and I'll find a way in, and when I do, I'll show them what a real mage can do. I'm brilliant, and they know it, and they fear me for it." } },

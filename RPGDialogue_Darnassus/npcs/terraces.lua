@@ -305,7 +305,7 @@ P:NPC {
         { id = "te_default", text = "I already have, at moonrise, with the other reports, because she would rather hear it from me than from the market. She said nothing for a long while, and then she asked for the next report." },
       },
       choices = {
-        { text = "That was the right thing to do.", next = "BACK", reply = "I hope it was, though it did not feel right at the time. Tyrande deserves the truth before anyone else.", fx = { align = { honor = 1 }, affinity = 2 } },
+        { text = "That was the right thing to do.", next = "BACK", reply = "Perhaps it was, though it did not feel right at the time. Tyrande deserves the truth before anyone else.", fx = { align = { honor = 1 }, affinity = 2 } },
         { text = "Some news is kinder left unsaid.", next = "BACK", reply = "Perhaps, but the High Priestess has never wanted kindness from me, only truth. I will not start keeping things from her now.", fx = { align = { honor = -1 }, trait = { kind = 1 } } },
       },
     },
@@ -502,7 +502,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "I'd sooner see warriors on this Terrace than a priest, but a good healer has saved more battles than a good blade, and I've seen it." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Now there's a fighter I can respect, {class}, though I'd want to see how you swing before I said so twice." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "That is a fighter I can respect, {class}, though I'd want to see how you swing before I said so twice." },
         { id = "h_default", text = "I am Elanaria, and I help shape the warriors of Darnassus. There is more to the profession than swinging a blade, and I find out quickly who knows it." },
         { id = "h_elanaria", tags = { "news" }, when = { questActive = TODO_QUEST("Elanaria") },
           text = "Your name rings loudly in Darnassus, for you show promise. We shall soon see whether you have the will to follow the warrior's path, though." },
@@ -892,7 +892,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Some of the older druids frown at the forge smoke, because they say the tree feels the heat in its branches. I work elunite as Elune's gift and I waste none of it, but I'd be glad to hear a druid tell me whether they're right." } },
+      lines = { { id = "xdruid_default", text = "The older druids frown at the forge smoke, because they say the tree feels the heat in its branches. I work elunite as Elune's gift and I waste none of it, but I'd be glad to hear a druid tell me whether they're right." } },
       choices = {
         { text = "The elders are right, and the forge should move off the tree.", next = "BACK", reply = "Perhaps they are, and I have thought of moving it. But the work is easier here, and the tree has not complained yet.", fx = { align = { order = 1 } } },
         { text = "Your forge honours Elune's gift, and the tree can bear it.", next = "BACK", reply = "Kind words from a druid, and I hope you are right. I am careful with the fire, and I always have been.", fx = { affinity = 1, align = { order = -1 } } },
@@ -1076,7 +1076,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "A smith hears all sorts while the iron heats. Ask, and I'll tell you what came through the forge." } },
-    background = { { id = "tp_bg", text = "I'm a smith. I mend, I make, and I write long letters to dwarves about folding steel." } },
+    background = { { id = "tp_bg", text = "I mend, I make, and I write long letters to dwarves about folding steel." } },
     advice = { { id = "tp_ad", text = "Have your gear seen to before it breaks, not after. It's cheaper, and you'll still be alive." } },
     gnomeregan = { { id = "tp_gnomeregan", text = "Klockmort's old home, overrun now. He writes about it as if it were a friend who'd fallen ill." } },
     magni = {
@@ -1244,7 +1244,7 @@ P:NPC {
       narr = "She closes her eyes as if listening to something only she can hear.",
       lines = { { id = "ars_default", text = "For some time now, though you were too busy to listen. A blade sings when the arm that swings it has stopped arguing with itself, and yours stopped arguing somewhere between here and the Plaguelands, I think." } },
       choices = {
-        { text = "Then I'll teach others to hear it, as you taught me.", next = "BACK", reply = "It is the only way a song lasts. Thank you.", fx = { align = { honor = 1 }, affinity = 2 } },
+        { text = "Then I'll teach others to hear it, as you taught me.", next = "BACK", reply = "No song lasts any other way. Thank you.", fx = { align = { honor = 1 }, affinity = 2 } },
         { text = "The song is mine. Let others find their own.", next = "BACK", reply = "That is also true, and also lonely. Keep it well, then.", fx = { align = { honor = -1 } } },
         { text = "I'll listen more carefully from now on.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
@@ -1739,7 +1739,7 @@ P:NPC {
         { id = "he_default", text = "Who can say which of you it will be? Some who buy bread from me come back with stories the whole Terrace repeats, and I can't tell which by looking, so I treat you all the same." },
       },
       choices = {
-        { text = "That's a generous way to see people.", next = "BACK", reply = "It is the only way I know how to see them. Most of them surprise me, in the end.", fx = { align = { order = -1 }, affinity = 2 } },
+        { text = "That's a generous way to see people.", next = "BACK", reply = "I know no other way to see them. Most of them surprise me, in the end.", fx = { align = { order = -1 }, affinity = 2 } },
         { text = "Heroes are made by deeds, not hope.", next = "BACK", reply = "Most of the heroes I know started out hoping. I simply sell them bread while they work out the rest.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
       },
     },
@@ -2210,7 +2210,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "I hear everything on the Terrace, because I'm the one sweeping it. Ask me!" } },
-    background = { { id = "tp_bg", text = "I'm an apprentice leatherworker. I'm good at cutting and terrible at sitting still." } },
+    background = { { id = "tp_bg", text = "They took me on as a leatherworker's apprentice, and I'm good at cutting and terrible at sitting still." } },
     advice = { { id = "tp_ad", text = "Measure twice! Faldron makes me say it every morning." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "Oh, the Darkmoon Faire! I'd go tomorrow if the master would let me off, but he says I'd come back with a monkey and no leather." } },
     booty_bay = { { id = "tp_booty_bay", text = "I'd love to see Booty Bay, with all those pirates and jungle beasts. I could make armor from tiger hide, and nobody here would ever stop talking about it." } },

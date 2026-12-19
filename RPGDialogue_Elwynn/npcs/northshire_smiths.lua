@@ -70,7 +70,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I can, and I do, with the rings set loose under the arm, because a hunter who can't draw is just a target wearing my work. That {pet} of yours takes the knocks in your place, I see, so bring it round, and I'll check it for thorns." },
       },
       choices = {
-        { text = "I'll trade a little protection for a clean draw.", next = "BACK", reply = "Now there's a hunter who's thought about it, and I'll set the rings for you myself. Keep the arm moving and the rest of you behind the shot.", fx = { align = { order = 1 } } },
+        { text = "I'll trade a little protection for a clean draw.", next = "BACK", reply = "Ah, you've thought about it, and I'll set the rings for you myself. Keep the arm moving and the rest of you behind the shot.", fx = { align = { order = 1 } } },
         { text = "Make it heavy. I'll learn to draw around it.", next = "BACK", reply = "Stubborn, and you'll be sore for it, but I'll not argue with a customer who wants more iron. Practise the draw till your shoulder stops complaining.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -119,7 +119,7 @@ P:NPC {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "So you're a priest. You'll be in robes, I suppose, but come back when you've learned that robes don't stop a kobold's pick." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Paladin, now that's a sight, because I made half the plate Brother Sammuel's students wear, and I like to see it come back with honest dents." },
         { id = "h_default", text = "Godric Rothgar, armorer to the Abbey. Every recruit who walks out of Northshire walks out in something I've hammered, so mind you bring it back unbroken." },
-        { id = "h_warrior", when = { class = "WARRIOR" }, text = "You're a fresh warrior, by the look of you. Llane Beshere will teach you to swing, but I'll teach you to love a shield, because a kobold's pick goes through a sword arm far easier than oak." },
+        { id = "h_warrior", when = { class = "WARRIOR" }, text = "That's a fresh warrior's stance if ever I saw one. Llane Beshere will teach you to swing, but I'll teach you to love a shield, because a kobold's pick goes through a sword arm far easier than oak." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "Cloth and a staff, so you'll not be wanting my plate, I expect, though you'll be glad of whoever's wearing it." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
@@ -389,9 +389,9 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I miss it every day, the halls and the ale and stone with some backbone. Some of the old clans might grumble about a shaman, but I'd not, not this far from home." } },
       choices = {
-        { text = "A blade forged honest is worth its price twice over.", next = "BACK", reply = "Aye, that's the truth o' the forge! Cheap steel breaks just when ye need it most.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A blade forged honest is worth its price twice over.", next = "BACK", reply = "Och, that's the truth o' the forge! Cheap steel breaks just when ye need it most.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A bit of polish hides a bad weld well enough.", next = "BACK", reply = "Ach, polish hides nothin' from a kobold's pick. Ye'd not last one fight wi' that blade.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Folk far from home should stand together, Janos.", next = "BACK", reply = "Aye, that's the spirit, an' it warms an old smith's heart tae hear it this far from the mountain. Come back an' share a drink when ye've a spare evening.", fx = { align = { honor = 1 } } },
+        { text = "Folk far from home should stand together, Janos.", next = "BACK", reply = "Now there's the spirit, an' it warms an old smith's heart tae hear it this far from the mountain. Come back an' share a drink when ye've a spare evening.", fx = { align = { honor = 1 } } },
         { text = "The old clans are right. Shamans are strange to us.", next = "BACK", reply = "Maybe they are, maybe they aren't, but I'll no' turn away a dwarf for talkin' tae the wind. Ye're stranger to yerself than ye are tae me, {g:lad|lass}.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -451,7 +451,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "The smart ones carry one for when the spell fizzles an' the kobold's still comin', because kobolds don't wait for ye tae finish castin'. I've sold a few tae Khelden Bremen's students, an' every one o' them held it like a quill." } },
       choices = {
-        { text = "A sensible precaution. I'll carry one and learn to use it.", next = "BACK", reply = "Now there's a mage with sense, which isnae as common as ye'd think. Hold it by the grip, mind, an' no' like a quill.", fx = { align = { order = 1 } } },
+        { text = "A sensible precaution. I'll carry one and learn to use it.", next = "BACK", reply = "Hah, a mage wi' sense, which isnae as common as ye'd think. Hold it by the grip, mind, an' no' like a quill.", fx = { align = { order = 1 } } },
         { text = "If my spell fizzles, a dagger won't save me anyway.", next = "BACK", reply = "Maybe no', but it'll buy ye a breath, an' a breath's enough tae run. I've seen a dagger save more lives than ye'd credit.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -632,8 +632,8 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I don't think the Light rejects anyone, but it doesn't always reach them, and I can feel it draw back from the creature standing at your side. I'll still mend you if you come to me hurt, though I'll ask you to send that thing away before I lay hands on you." },
       },
       choices = {
-        { text = "I'm grateful for your mercy, Brother. I'll remember it.", next = "BACK", reply = "I hope you will, and I hope you'll come to me before you need to. I walk past the graveyard gate every evening, whatever you've been doing.", fx = { align = { light = 1 } } },
-        { text = "I don't need the Light. My power answers to me.", next = "BACK", reply = "Then I'll pray for you all the same, and you needn't thank me for it. Come back if your power ever fails you.", fx = { align = { light = -1 } } },
+        { text = "I'm grateful for your mercy, Brother. I'll remember it.", next = "BACK", reply = "See that you do, and come to me before you need to. I walk past the graveyard gate every evening, whatever you've been doing.", fx = { align = { light = 1 } } },
+        { text = "I don't need the Light. My power answers to me.", next = "BACK", reply = "I'll pray for you all the same, and you needn't thank me for it. Come back if your power ever fails you.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -669,7 +669,7 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Ah, a warrior. You'll be the reason I walk the long way round to the barracks, I expect, with linen in both hands." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Hunter, I mend your beasts too, you know, if they'll let me close enough." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid, here at the Abbey! If you can mend a wolf bite, I'll gladly share the work, because the recruits bring me more than I can carry." },
-        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "You're a rogue, I think. I mend whatever the kobolds leave of the recruits, and I'll mend you too, whatever you were doing when they caught you." },
+        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "A rogue, unless I miss my guess. I mend whatever the kobolds leave of the recruits, and I'll mend you too, whatever you were doing when they caught you." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Welcome, shaman. I'm Brother Paxton, and if you're bruised, I'll heal you, spirits or no. The Light doesn't ask what you believe." },
       },
       again = {

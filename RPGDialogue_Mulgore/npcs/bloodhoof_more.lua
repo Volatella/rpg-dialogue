@@ -283,7 +283,7 @@ P:NPC {
     },
     ah_why = {
       big = true,
-      lines = { { id = "ahw_default", text = "I am a fair stitcher and a good seller, and Ahanu is the reverse. Some say a tauren should make everything with his own hands. I say the hide deserves to become the best thing it can, whoever's hands that takes." } },
+      lines = { { id = "ahw_default", text = "I stitch fairly and sell well, and Ahanu is the reverse. Some say a tauren should make everything with his own hands. I say the hide deserves to become the best thing it can, whoever's hands that takes." } },
       choices = {
         { text = "Every tauren should work with their own hands.", next = "BACK", reply = "There is truth in that, and Ahanu would agree with you. Still, the hides are honoured either way, and I'd rather they were honoured well.", fx = { align = { order = 1 } } },
         { text = "Do what you're good at. Let others do the rest.", next = "BACK", reply = "So says Ahanu too, most days. He stitches the best seams in Mulgore, and I sell them, and nobody goes hungry.", fx = { align = { order = -1 } } },
@@ -706,7 +706,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Oh, it's you. Come in, they won't mind. They've grown used to your step, and so have I." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, it's you. Come in, they won't mind. They've grown used to your step, and so have I." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hush, please, and stay by the door. They've only just settled, and I'd rather you didn't unsettle them." },
     { id = "g_default", text = "Hush, hush, they've only just settled. Come in quietly, friend." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you! I remember you, of course, though I remember the beasts better." },

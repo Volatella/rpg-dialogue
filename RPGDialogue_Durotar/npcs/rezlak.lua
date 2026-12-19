@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's my favourite harpy-killer, back again! Listen, pal, you've saved me more caravans than I can count, and I can count real high." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look, pal, standing still on this road costs me money, so if you're not helping, keep walking." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Aw, not you again. Look, pal, standing still on this road costs me money, so if you're not helping, keep walking." },
     { id = "g_road", text = "Keep moving, pal, keep moving, because standing still on this road is how you get carried off by a harpy, and I can't afford to lose another customer." },
     { id = "g_sacks", when = { questActive = TODO_QUEST("Winds in the Desert") }, text = "It's five sacks in Razorwind Canyon with harpies sitting right on top of 'em, buddy, and every hour they sit there I'm paying interest. You remember the deal, right?" },
     { id = "g_harpies", when = { questActive = TODO_QUEST("Securing the Lines") }, text = "Every harpy you drop is a caravan I don't have to explain to the boss, and that's worth more than gold to me, almost. Keep counting, pal!" },

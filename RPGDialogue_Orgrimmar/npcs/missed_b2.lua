@@ -70,7 +70,7 @@ P:NPC {
       lines = { { id = "w2pr_default", text = "A breastplate I made for a Warsong outrider four winters past. She has worn it through every season in Ashenvale since, and it came back to me last month with eleven arrowheads in it and not one of them through." } },
       choices = {
         { text = "What did she say when she brought it back?", next = "w2proud2" },
-        { text = "Eleven arrows. The elves must hate that plate.", next = "BACK", reply = "I hope they do. Every arrow that stopped there was one that did not find her." },
+        { text = "Eleven arrows. The elves must hate that plate.", next = "BACK", reply = "Good, let them hate it. Every arrow that stopped there was one that did not find her." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -186,7 +186,7 @@ P:NPC {
     w2forge = {
       lines = {
         { id = "w2fg_tauren", when = { race = "Tauren" }, text = "You have heard the elders say that the forge wounds the land, I think. I believe the Earth Mother gave us the stone and the ore as she gave us the grass, and asks only that we take what we need and waste none of it." },
-        { id = "w2fg_default", text = "Some of the elders in Thunder Bluff say the forge wounds the land. I believe the Earth Mother gave us the ore as she gave us the grass, and asks only that we take what we need and waste none of it." },
+        { id = "w2fg_default", text = "There are elders in Thunder Bluff who say the forge wounds the land. I believe the Earth Mother gave us the ore as she gave us the grass, and asks only that we take what we need and waste none of it." },
       },
       choices = {
         { text = "And do the orcs here waste much?", next = "w2forge2" },
@@ -348,7 +348,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Talk while I work, friend. I like the company, and this plate won't finish itself." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Talk if you must, {class}. I'll keep hammering, and I won't be listening very closely." },
     { id = "g_default", text = "Talk while I work, {class}, because this plate will not wait and neither will the grunt who ordered it." },
-    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. Hand me those tongs if you mean to stand there." },
+    { id = "g_back", when = { metBefore = true }, text = "You. Hand me those tongs if you mean to stand there." },
   },
   notice = {
     { id = "n_smith", cat = "profession", when = { profession = "Blacksmithing" },
@@ -503,7 +503,7 @@ P:NPC {
     third = "{name} met Snarl, an apprentice blacksmith at Saru Steelfury's forge.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Oh, it's you. I'll fetch the master, or I'll help you myself. You're all right." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Hrm. It's you, then. I'll fetch the master, or I'll help you myself. You're all right." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Master's at the big anvil. If you want me, you'll have to wait, because I'm busy." },
     { id = "g_default", text = "If you want the master, he is at the big anvil. If you want me, be quick, because the fire dies when I stop." },
     { id = "g_back", when = { metBefore = true }, text = "You again. I am still on the bellows, in case you wondered." },
@@ -518,7 +518,7 @@ P:NPC {
       lines = { { id = "w2pl_default", text = "Nothing, which is how you know. When the work is bad he shouts and when it is good he says nothing at all and walks away, and once, only once, he tapped my hinge with his hammer and grunted." } },
       choices = {
         { text = "What did the grunt mean?", next = "w2pleased2" },
-        { text = "That sounds like a hard way to learn.", next = "BACK", reply = "It is the only way the master teaches, so I have stopped wishing for another." },
+        { text = "That sounds like a hard way to learn.", next = "BACK", reply = "The master teaches no other way, so I have stopped wishing for one." },
         { text = "Let's speak of something else, Snarl.", next = "BACK" },
       },
     },
@@ -610,7 +610,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I was raised in Orgrimmar, and I am apprenticed to Saru Steelfury. It is not glory yet, but it will be." } },
     saru_steelfury = { { id = "y_tp_saru", text = "Saru Steelfury is the best smith in Orgrimmar, and he knows it, and he makes sure I know it." } },
     the_drag = { { id = "y_tp_drag", text = "I grew up in the Drag. It smells of tanning and it is never quiet, and I love it." } },
-    _none = { { id = "tp_none", text = "I am an apprentice. Nobody tells me anything except to pump harder." } },
+    _none = { { id = "tp_none", text = "Nobody tells an apprentice anything except to pump harder." } },
   },
 }
 

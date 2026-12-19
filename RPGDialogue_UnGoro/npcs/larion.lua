@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are, an' no' a word from Muigin about ye, which is the best compliment I can give. Sit doon." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If Muigin sent ye, ye can turn right round, an' if he didn't, ye still can." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Och. You. If Muigin sent ye, ye can turn right round, an' if he didn't, ye still can." },
     { id = "g_default", text = "If Muigin sent you, ye can turn right round. If he didn't, welcome." },
     { id = "g_hunt", when = { questActive = TODO_QUEST("Larion and Muigin") }, text = "Lashers, threshers, flayers and trappers, five of each. Cut his supply and the pests'll dry up." },
     { id = "g_zapper", when = { questDone = TODO_QUEST("Bloodpetal Zapper") }, text = "Zapped any pests lately? I zapped three before breakfast, and I felt grand all morning." },

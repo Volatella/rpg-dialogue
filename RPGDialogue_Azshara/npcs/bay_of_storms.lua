@@ -508,8 +508,8 @@ P:NPC {
       { id = "wy_2", text = "The naga grow bolder in these waters every season, and they serve something beneath the sea that is older than my court. I do not fear them, mortal, but I do not understand them, and I dislike that more." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see the Firelord's servants hissing and drowned in their own mountain, and the Dark Iron forges cold for good. That is the only hope a Waterlord needs." },
-      { id = "hp_2", text = "I hope one day to be summoned before Neptulon and told that the shore I held was held well. A duke may wait a very long time for such words, mortal, but water is patient." },
+      { id = "hp_1", text = "Let the Firelord's servants hiss and drown in their own mountain, and let the Dark Iron forges go cold for good. That is the only hope a Waterlord needs." },
+      { id = "hp_2", text = "One day I shall be summoned before Neptulon, I trust, and told that the shore I held was held well. A duke may wait a very long time for such words, mortal, but water is patient." },
     },
     favor = {
       { id = "fv_1", text = "Bring me word of any fire elemental you see outside Blackrock, mortal, wherever in the world it may be. Fire wanders, and I would know where it has wandered." },
@@ -559,7 +559,7 @@ P:NPC {
   nodes = {
     op_demons = {
       lines = {
-        { id = "opd_default", text = "That is the question my own people answered for me, by sending me away. They decided the price was too high. I would hear what a mortal decides, since you will live with the consequences longer than they will." },
+        { id = "opd_default", text = "My own people answered that question for me, by sending me away. They decided the price was too high. I would hear what a mortal decides, since you will live with the consequences longer than they will." },
       },
       choices = {
         { text = "To beat a demon, you must know one. You chose rightly.", next = "op_dem_right", fx = { affinity = 1, align = { light = -1 }, opinion = { demons = "necessary" } } },
@@ -576,7 +576,7 @@ P:NPC {
     },
     op_dem_wrong = {
       lines = {
-        { id = "opdw_default", text = "You sound like the priestesses, and they at least had the courage to say it to my face. Keep your clean hands, mortal, while there are still people like me to dirty theirs for you." },
+        { id = "opdw_default", text = "So spoke the priestesses, and they at least had the courage to say it to my face. Keep your clean hands, mortal, while there are still people like me to dirty theirs for you." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
@@ -674,7 +674,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Touch them, yes, and feed them too, if you're careless. The Highborne who sank under these waves thought they could hold the dark at arm's length, priest, and I have spent a very long time cleaning up after that mistake." } },
       choices = {
         { text = "Then I'll hold to healing and leave demons to you.", next = "BACK", reply = "Good, priest, and you'll sleep better for it. I've had my fill of priests who thought otherwise.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Shadow is my weapon, and I'll use it as I see fit.", next = "BACK", reply = "Then I'll watch your shadow as closely as I watch theirs. The Highborne said the same.", fx = { align = { light = -1 } } },
+        { text = "Shadow is my weapon, and I'll use it as I see fit.", next = "BACK", reply = "I will watch your shadow as closely as I watch theirs. The Highborne said the same.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -768,7 +768,7 @@ P:NPC {
       },
     },
     price_fail = {
-      lines = { { id = "pf_default", text = "That is not a question you have earned. Hunt something first; then perhaps I will tell you what hunting costs." } },
+      lines = { { id = "pf_default", text = "You have not earned that question. Hunt something first; then perhaps I will tell you what hunting costs." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     who_alone = {
@@ -974,8 +974,8 @@ P:NPC {
       { id = "wy_2", text = "Your kingdoms sleep while Kazzak gathers what is left of the old armies, and I worry that I will be too old to hunt him by the time they wake." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Razelikh's name struck from the world before my own is, mortal. I have few hopes left, and that one keeps me sharp." },
-      { id = "hp_2", text = "I hope to die cleanly, by a demon's hand and not by my own blood turning on me. It is a small hope, but it is mine." },
+      { id = "hp_1", text = "Razelikh's name will be struck from the world before my own is, mortal, if I have any say. I have few hopes left, and that one keeps me sharp." },
+      { id = "hp_2", text = "Let me die cleanly, by a demon's hand and not by my own blood turning on me. It is a small hope, but it is mine." },
     },
     favor = {
       { id = "fv_1", text = "If you take a satyr's horn in your travels, burn it on a shore where the sea can see. It is an old custom of my people, and I am too tired to keep it alone." },

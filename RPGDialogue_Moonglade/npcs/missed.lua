@@ -220,7 +220,7 @@ P:NPC {
         { id = "dr_mr_elf", when = { race = "NightElf" }, text = "Then you are one of those who kept the old ways, and I am one of those who came late to them. Some of your elders still look at my people sideways on the benches, and I have never once held it against them, for ten thousand years is a long time to be alone." },
       },
       choices = {
-        { text = "The Circle is stronger with tauren in it. I'm sure of it.", next = "BACK", reply = "I hope so, and I try each day to make it true. The Keeper believed it first, and I would not like to prove him wrong.", fx = { affinity = 1, align = { order = -1 }, opinion = { druids = "balance" } } },
+        { text = "The Circle is stronger with tauren in it. I'm sure of it.", next = "BACK", reply = "Earth Mother willing, it is, and I try each day to make it true. The Keeper believed it first, and I would not like to prove him wrong.", fx = { affinity = 1, align = { order = -1 }, opinion = { druids = "balance" } } },
         { text = "Each people learns best among its own kind.", next = "BACK", reply = "Perhaps, as calves learn best from their own herd. But a herd that never meets another forgets there is more than one way to cross a river.", fx = { align = { order = 1 }, opinion = { druids = "wary" } } },
         { text = "Let us speak of something else.", next = "BACK" },
       },

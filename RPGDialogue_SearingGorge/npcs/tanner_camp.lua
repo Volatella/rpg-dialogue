@@ -49,7 +49,7 @@ P:NPC {
           text = "You carry the smell of the Gorge's fire spirits on you; you've broken a good many of them. Their heat leaves a mark on a hunter the same way it does on a hide, and yours is plain to me." },
       },
       again = {
-        { id = "h_again", text = "I'm only scraping, and scraping can wait." },
+        { id = "h_again", text = "Scraping can wait. It always does." },
         { id = "h_again2", text = "Company's rare enough out here that I'm not about to waste it." },
         { id = "h_again3", text = "Mind the vent behind you; it breathes every few minutes." },
       },
@@ -207,7 +207,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You're a good soul, and the elementals like you, which is saying something in the Gorge." },
+      { id = "dp_rg", text = "Even the elementals like you, and that's saying something in the Gorge." },
     },
     grievance = {
       { id = "dp_gv", text = "You've been careless here, and the Gorge doesn't forgive carelessness." },

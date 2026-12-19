@@ -63,7 +63,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "I'd like to think so, after what the Scourge made of Darrowshire. If the Light can find you after death, then perhaps it can find him too, and I'd sleep better believing that than believing he's lost for good." } },
       choices = {
-        { text = "It found me. It can find him too.", next = "BACK", reply = "Then I'll believe it too, and sleep a little better tonight. Joseph always said I worried for the both of us.", fx = { align = { light = 1 } } },
+        { text = "It found me. It can find him too.", next = "BACK", reply = "If you believe it, I'll believe it too, and sleep a little better tonight. Joseph always said I worried for the both of us.", fx = { align = { light = 1 } } },
         { text = "The Light doesn't always come back. Don't count on it.", next = "BACK", reply = "I know, and I've tried not to. But I'd rather hope than not, {class}.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -110,7 +110,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "I hope so, though I'm not sure I'd want to eat it. Joseph used to say the soil there was the best in the east, and it's hard to think of it full of ghosts and bones instead of barley." } },
       choices = {
-        { text = "Lay its dead to rest, and it will grow again.", next = "BACK", reply = "I hope so. I'd like to see barley in those fields again before I'm old, the way it grew when Joseph and I were boys.", fx = { align = { light = 1 } } },
+        { text = "Lay its dead to rest, and it will grow again.", next = "BACK", reply = "Maybe it will. I'd like to see barley in those fields again before I'm old, the way it grew when Joseph and I were boys.", fx = { align = { light = 1 } } },
         { text = "Burn it to the ground and start over.", next = "BACK", reply = "Burn it? I couldn't watch, but I'd not stop you if it came to that.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -519,7 +519,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Turns 'em, same as folk, an' the plaguehounds are what's left when it's done. I've seen beasts out by the Plaguewood wi' their hides hangin' off an' still walkin', an' ye'd rather I didnae describe it further." } },
       choices = {
         { text = "If there's a cure for them, it's worth the hunt.", next = "BACK", reply = "Mebbe so, an' if ye find one, I'll be first in line tae brew it.", fx = { align = { light = 1 } } },
-        { text = "Kill every turned beast and burn what's left.", next = "BACK", reply = "Aye, that's the safe road, an' I'll no' argue. Burn 'em well, an' stand upwind while ye do it.", fx = { align = { light = -1 } } },
+        { text = "Kill every turned beast and burn what's left.", next = "BACK", reply = "Safe road, that, an' I'll no' argue. Burn 'em well, an' stand upwind while ye do it.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

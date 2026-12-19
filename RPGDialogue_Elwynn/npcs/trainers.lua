@@ -63,7 +63,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Every day, and they never say thank you until they're older and wiser. The Light heals what you break, but it cannot heal pride, so learn to retreat when you should, and come to me less." } },
       choices = {
         { text = "I'll know when to fall back.", next = "BACK", reply = "Wiser than most who come through here, already. Retreat isn't shame, it's how you live to fight tomorrow.", fx = { align = { order = 1 } } },
-        { text = "I'll never retreat, Priestess.", next = "BACK", reply = "Then I'll see you on my cot by the end of the week, and I'll mend you without a lecture. The lecture will come later.", fx = { align = { order = -1 } } },
+        { text = "I'll never retreat, Priestess.", next = "BACK", reply = "You'll be on my cot by the end of the week, then, and I'll mend you without a lecture. The lecture will come later.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -202,7 +202,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_ba", text = "I'm a priestess of Northshire. I came to the Abbey to read and stayed to bandage, and the reading still waits." } },
+    background = { { id = "tp_ba", text = "I came to Northshire Abbey to read and stayed to bandage, and the reading still waits." } },
     advice = { { id = "tp_ad", text = "Kobolds bite low, so watch your ankles, and keep a prayer ready for whoever forgot to." } },
     northshire_abbey = { { id = "tp_abbey", text = "Mind the library steps, because recruits read while they walk and fall straight down them." } },
     kobolds = { { id = "tp_kobolds", text = "I see what the kobolds leave behind, mostly in the infirmary." } },
@@ -962,7 +962,7 @@ P:NPC {
       },
     },
     priest_day = {
-      lines = { { id = "pd_default", text = "Then I'll have been weak, and the arcane devours the weak. I've said so to every student I've had, and I'd be a poor teacher to exempt myself." } },
+      lines = { { id = "pd_default", text = "If so, I'll have been weak, and the arcane devours the weak. I've said so to every student I've had, and I'd be a poor teacher to exempt myself." } },
       choices = { { text = "Let's talk about something else.", next = "BACK" } },
     },
     priest_turn = {
@@ -1387,7 +1387,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a warrior of Stormwind who trains others behind a smithy. The smithy was here first, and I've made my peace with it." } },
+    background = { { id = "tp_bg", text = "Stormwind taught me to fight, and now I teach others behind a smithy. The smithy was here first, and I've made my peace with it." } },
     advice = { { id = "tp_ad", text = "Keep your shield up and your boots laced. More recruits die of a loose boot than a gnoll." } },
     hogger = { { id = "tp_hogger", text = "Every warrior I train goes after Hogger too early, every last one of them, so go after him late, and bring a friend who can heal." } },
     _none = { { id = "tp_none", text = "That's not my business, recruit, because my business is the practice yard and whoever's standing in it." } },
@@ -1557,11 +1557,11 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "You're from the cellar downstairs. I can hear them chanting some nights, right through the floorboards, and it makes the candles gutter." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "You've come up from the cellar, haven't you? I know the smell now, and I know what you call down there, so please don't pretend otherwise with me." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Oh, it's you. You're the quiet one from downstairs, and I've mostly stopped jumping when you knock." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Ah. You're the quiet one from downstairs, and I've mostly stopped jumping when you knock." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior up here, among the candles. You've come a long way from the common room, and you'll want something more than ale, I hope." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "All those stairs, hunter. I hope your companion didn't take them too fast; Farley's carpet is older than he is." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf, all the way from across the sea! I've always meant to see Teldrassil and always stayed right here, so you'll have to tell me what it's like." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "You're a well-travelled shaman, by the look of your boots. I always meant to go far, so tell me where the spirits have taken you." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Those boots have carried a shaman a long way, I'd say. I always meant to go far, so tell me where the spirits have taken you." },
       },
       again = { { id = "h_again", text = "Softly, child, and mind the floorboard; it squeaks to Farley." } },
       choices = {
@@ -1685,7 +1685,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Very practical people, and that's meant kindly. A warrior solves a problem with what's in front of him, while a mage solves it with what's in a book, and both are useful, though I prefer mine." } },
       choices = {
         { text = "Both have their place. I'm glad of the book.", next = "BACK", reply = "That's generous, and I'll return the courtesy by saying I'm glad of the sword too. Occasionally.", fx = { align = { order = 1 } } },
-        { text = "The book's too slow. I'll take the sword.", next = "BACK", reply = "Then I'll stand behind you and read, and we'll both be useful. Mind you don't charge into my fireball.", fx = { align = { order = -1 } } },
+        { text = "The book's too slow. I'll take the sword.", next = "BACK", reply = "Fine by me. I'll stand behind you and read, and we'll both be useful. Mind you don't charge into my fireball.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1912,7 +1912,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "A bestiary from the Sanctum, which is mostly wrong, so I read it for the mistakes. It says your kind sleep in the branches and eat bark, and I've half a mind to correct it in the margin." } },
       choices = {
-        { text = "Correct it. Lies about my people shouldn't stand.", next = "BACK", reply = "Then I'll correct it, and I'll credit you in the margin. Somebody should.", fx = { align = { honor = 1 } } },
+        { text = "Correct it. Lies about my people shouldn't stand.", next = "BACK", reply = "Consider it corrected, and I'll credit you in the margin. Somebody should.", fx = { align = { honor = 1 } } },
         { text = "Leave it wrong. Folk who misjudge us are easier to fool.", next = "BACK", reply = "Clever, and I'll leave it wrong for you. You'd make a decent student.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1963,7 +1963,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "You're very kind and very persistent, and no, there isn't, though I'll admit chapter nine has a death in it I wasn't ready for. If you must pray for someone, pray for the author, because his prose needs it more than my soul does." } },
       choices = {
-        { text = "I'll pray for you both, whether you like it or not.", next = "BACK", reply = "You're a stubborn sort, and I'll not stop you. Mind the author's prose, though; it's in a worse state than mine.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll pray for you both, whether you like it or not.", next = "BACK", reply = "Stubborn, aren't you? I'll not stop you. Mind the author's prose, though; it's in a worse state than mine.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fine. Your soul's your own business, Sylvius.", next = "BACK", reply = "Glad we agree. I'll get back to chapter nine; the death was very well done.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -2358,7 +2358,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm the one who runs messages for the coven, and teaches when Crowe's busy. It's honest work, by cellar standards." } },
+    background = { { id = "tp_bg", text = "I run messages for the coven, and teach when Crowe's busy. It's honest work, by cellar standards." } },
     advice = { { id = "tp_ad", text = "If someone's looking for you all day, stand still, and they'll find you the moment they stop. It's a law of nature." } },
     lions_pride = { { id = "tp_inn", text = "It's the best cellar in Elwynn: dry, quiet, and nobody asks questions." } },
     _none = { { id = "tp_none", text = "Ask upstairs about that; they like questions upstairs." } },

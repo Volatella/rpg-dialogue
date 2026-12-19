@@ -838,7 +838,7 @@ P:NPC {
     },
     confide = {
       { id = "cf_1", text = "I didn't sleep for a week after Hyjal, {name}. We won, but I saw what the Legion could do, and I still see it every time I close my eyes." },
-      { id = "cf_2", text = "Some of the nobles in Stormwind think I'm a traitor for making peace with Thrall. They don't say it to my face, but I hear what they say in their letters." },
+      { id = "cf_2", text = "Plenty of nobles in Stormwind think I'm a traitor for making peace with Thrall. They don't say it to my face, but I hear what they say in their letters." },
     },
     trust = {
       { id = "tr_1", text = "Trust Captain Vimes and the soldiers of Theramore, who've stood by me through everything. Trust Archmage Tervosh, who's been my friend since Dalaran." },
@@ -853,7 +853,7 @@ P:NPC {
       { id = "wy_2", text = "I worry the peace with the Horde won't outlast Thrall and me. Too many people on both sides remember the wars and want another one." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Theramore become a place where humans and orcs trade and talk without fear. That's what I built it for." },
+      { id = "hp_1", text = "I want Theramore to become a place where humans and orcs trade and talk without fear. That's what I built it for." },
       { id = "hp_2", text = "I hope to find the king, and bring him home to Stormwind. Whatever happened to him, I'd like to know the truth." },
     },
     favor = {
@@ -905,7 +905,7 @@ P:NPC {
       { id = "tp_theramore", when = { disposition = { min = 70 } }, text = "I built Theramore so the refugees of Lordaeron would have somewhere to stop running. Some days I think it's the best thing I've done, and some days I think it's the only thing." },
       { id = "tp_theramore2", text = "Theramore is a home for people who had no home left after the Third War. We're small and damp and far from everyone, but we're still here." },
     },
-    _none = { { id = "tp_none", text = "I don't know, but Tervosh might, and if he doesn't, he'll find out." } },
+    _none = { { id = "tp_none", text = "That's beyond me, but Tervosh might, and if he doesn't, he'll find out." } },
     grievance = {
       { id = "gv_1", text = "I've tried to be fair with you, and you've made that harder than it needs to be. I'd rather say so plainly than pretend." },
       { id = "gv_val", when = { grudge = "values" }, text = "I've watched how you treat the people of this island, and it isn't how Theramore was built. We came here to stop doing that." },

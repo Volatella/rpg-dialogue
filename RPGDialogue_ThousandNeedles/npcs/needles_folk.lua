@@ -188,7 +188,7 @@ P:NPC {
     cairne = { { id = "tp_cairne", text = "Cairne flew from here once, and he said the drop made his stomach turn. I've never heard a chieftain admit that before, and I liked him better for it." } },
     centaur = { { id = "tp_centaur", text = "The Galak shoot at my riders when they fly low, but they never hit. A wind rider climbs faster than any centaur can aim." } },
     gadgetzan = { { id = "tp_gadgetzan", text = "The flight to Gadgetzan is long and hot, and my riders hate it. I send them anyway, because the goblins pay well." } },
-    _none = { { id = "tp_none", text = "I don't know, friend. The wind carries many things past this mesa, but not that, and the Earth Mother keeps what the wind doesn't." } },
+    _none = { { id = "tp_none", text = "The spirits haven't said, friend. The wind carries many things past this mesa, but not that, and the Earth Mother keeps what the wind doesn't." } },
   },
 }
 

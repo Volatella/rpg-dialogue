@@ -329,7 +329,7 @@ P:NPC {
       lines = { { id = "xr_default", text = "Not nervous, exactly, but watchful, because his students practice on whoever happens to be passing, and I happen to pass all day long. I've witnessed the return of three purses that walked off this landing, and I'd swear one of them came back heavier." } },
       choices = {
         { text = "I take from those who can spare it, never from neighbors.", next = "BACK", reply = "I'll take your word on it, since my word's my trade. Just know that half the landing counts itself your neighbor, so mind whose pocket you call spare.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A purse on a landing is anybody's, neighbor or not.", next = "BACK", reply = "Then I'll keep my purse in my boot while you're here, friend. And if you ever need a witness, I'd rather it wasn't over a theft from me.", fx = { align = { honor = -1 } } },
+        { text = "A purse on a landing is anybody's, neighbor or not.", next = "BACK", reply = "My purse goes in my boot while you're here, friend. And if you ever need a witness, I'd rather it wasn't over a theft from me.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Markel.", next = "BACK" },
       },
     },
@@ -424,7 +424,7 @@ P:NPC {
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay is where every sailor in the South Seas spends his money, and I keep track of how much. The Baron would rather I didn't, but the Baron would rather a lot of things." } },
     theramore = { { id = "tp_theramore", text = "Theramore's navy is the only one in the South Seas that takes the Bloodsail seriously. I've sent them reports, and they've actually read them." } },
     bolvar = { { id = "tp_bolvar", text = "Highlord Fordragon is too busy with the court to worry about pirates, which is how the Bloodsail grew so bold. I've written letters, and I'll keep writing them." } },
-    second_war = { { id = "tp_second_war", text = "I was a boy in Stormwind during the Second War, and I watched the fleet sail out to meet the orcs. I wanted to be on those ships more than anything, and I got my wish, eventually." } },
+    second_war = { { id = "tp_second_war", text = "During the Second War I was a boy in Stormwind, and I watched the fleet sail out to meet the orcs. I wanted to be on those ships more than anything, and I got my wish, eventually." } },
     gurubashi_arena = { { id = "tp_gurubashi_arena", text = "The Bloodsail send a few men to the Arena now and then, to keep their blades sharp. I keep a list of who comes back." } },
     _none = { { id = "tp_none", text = "That's not in my book, friend, and I only swear to what I've seen with my own eyes." } },
   },

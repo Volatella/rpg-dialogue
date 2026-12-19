@@ -415,7 +415,7 @@ P:NPC {
   persuade = {
     admire = {
       success = {
-        { id = "s1", text = "I'm not complimented often, and never accurately, so that's a first. I'll file it, and I file very little under pleasant." },
+        { id = "s1", text = "Compliments come my way rarely, and never accurately, so that's a first. I'll file it, and I file very little under pleasant." },
         { id = "s2", text = "Most people who walk into this building are too busy watching their backs to notice how it's run. You noticed, and I notice who notices." },
       },
       fail = {
@@ -483,7 +483,7 @@ P:NPC {
       { id = "wy_3", text = "I worry the King's disappearance was planned in this city, by people I shake hands with. I've no proof, and the absence of proof is starting to look like proof itself." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to find the King, {name}, or at least to find out who lost him. Either one would let me sleep a full night." },
+      { id = "hp_1", text = "I mean to find the King, {name}, or at least to find out who lost him. Either one would let me sleep a full night." },
       { id = "hp_2", text = "I hope to close the Defias file for good one day, and then file it somewhere dusty. A spymaster's dream is to be bored." },
       { id = "hp_3", text = "I'd like SI:7 to be what it was meant to be, the crown's quiet eyes and not some noble's private errand boys. That's a long way off." },
     },
@@ -951,7 +951,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Envy, mostly. We take openly what they only study from a safe distance, and they'd rather not admit the two paths share a door. Every mage who's read too far into a forbidden book knows exactly what waits at the bottom of the stairs." } },
       choices = {
         { text = "Some doors should stay shut, Darkbinder.", next = "BACK", reply = "Then keep them shut, mage, and wonder for the rest of your life what was behind them.", fx = { align = { light = 1 } } },
-        { text = "Any door worth having is worth opening, Darkbinder.", next = "BACK", reply = "Now there's a mage I could teach something. Come down whenever you tire of the Sanctum's politeness.", fx = { align = { light = -1 } } },
+        { text = "Any door worth having is worth opening, Darkbinder.", next = "BACK", reply = "Ah. A mage I could teach something. Come down whenever you tire of the Sanctum's politeness.", fx = { align = { light = -1 } } },
         { text = "Never mind the Sanctum.", next = "BACK" },
       },
     },
@@ -1457,7 +1457,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I would and I have, love, and the cook does a venison pie with Elwynn mushrooms that's half the reason anyone stays here. And who's this handsome thing? Keep {pet} by the hearth and out of the kitchen, and I'll find it a bone or two." },
       },
       choices = {
-        { text = "I'll bring you good meat, cleanly hunted.", next = "BACK", reply = "Then I'll pay you fair and the cook'll be in raptures. Mind it's fresh, love.", fx = { align = { honor = 1 } } },
+        { text = "I'll bring you good meat, cleanly hunted.", next = "BACK", reply = "Bring it, and I'll pay you fair and the cook'll be in raptures. Mind it's fresh, love.", fx = { align = { honor = 1 } } },
         { text = "I'll bring whatever I catch. Don't ask where.", next = "BACK", reply = "I never do, love, though if it's still wearing a noble's collar I'll want a word.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

@@ -363,7 +363,7 @@ P:NPC {
       },
       choices = {
         { text = "Who's listening. Always.", next = "BACK", when = { class = "ROGUE" }, reply = "Then we're in the same trade, more or less, and I'll mind my tongue around you.", fx = { trait = { cautious = 1 } } },
-        { text = "What's said. I take people at their word.", next = "BACK", reply = "I hope the people you meet deserve it, because in Brill that's a short list.", fx = { trait = { honest = 1 } } },
+        { text = "What's said. I take people at their word.", next = "BACK", reply = "Then the people you meet had better deserve it, because in Brill that's a short list.", fx = { trait = { honest = 1 } } },
         { text = "Does it matter which?", next = "x3_method2" },
       },
     },
@@ -793,7 +793,7 @@ P:NPC {
     ypupils = {
       lines = { { id = "ypupils_x", text = "Some of them rose. One works for the apothecaries now, and he doesn't remember a single letter I taught him. Should I teach him again, or let him be what he's become?" } },
       choices = {
-        { text = "Teach him. Learning is never wasted.", next = "BACK", reply = "Then I'll find him a slate. He'll grumble, but he always did.", fx = { align = { light = 1 } } },
+        { text = "Teach him. Learning is never wasted.", next = "BACK", reply = "He'll have a slate by supper. He'll grumble, but he always did.", fx = { align = { light = 1 } } },
         { text = "Let him be. The past is dead with him.", next = "BACK", reply = "Perhaps. Though I've never been good at leaving a lesson unfinished.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

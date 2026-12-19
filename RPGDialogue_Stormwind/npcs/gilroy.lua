@@ -412,7 +412,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "You're a careful reader, {name}, which is the highest compliment I know how to pay. You take things in properly instead of skimming for the exciting bits." },
+      { id = "rg_1", text = "A careful reader, that's you, {name}, which is the highest compliment I know how to pay. You take things in properly instead of skimming for the exciting bits." },
       { id = "rg_2", text = "You're good company, the sort I'd invite to supper with Milton if I were brave enough to subject you to him. He'd like you, and he'd lecture you for three hours." },
       { id = "rg_tone", when = { fondness = "tone", tone = "polite" }, text = "You're gentle with old men and old paper, and you'd be amazed how rare that is. I've had customers handle my scrolls like dishrags." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "There's a steadiness in you that I associate with the Cathedral's better priests. I find I can write more neatly when you're in the shop, which is absurd, but true." },
@@ -439,7 +439,7 @@ P:NPC {
       { id = "wy_3", text = "I worry I've sold scrolls of Strength to men who went off to die in Westfall feeling brave for an hour. A scroll can't make anyone clever, and I wish it could." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Dalaran open its gates again and let an old scribe walk the Violet Citadel's stacks one more time. I'd only want an afternoon." },
+      { id = "hp_1", text = "If only Dalaran would open its gates again and let an old scribe walk the Violet Citadel's stacks one more time. I'd only want an afternoon." },
       { id = "hp_2", text = "I hope Wenna takes over the shop one day and does it better than I did. She will, too, once she learns to write in a straight line." },
       { id = "hp_3", text = "I'd like to write a book of my own, one that doesn't crumble when it's read. I've started it four times, and I keep getting distracted by orders." },
     },

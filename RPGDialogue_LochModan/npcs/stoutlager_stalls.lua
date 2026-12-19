@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are! I've tucked the bits ye always forget under the counter, for I knew ye'd be back." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Buy what ye need an' dinnae dawdle, for there's folk waitin'." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quick, now. Buy what ye need an' dinnae dawdle, for there's folk waitin'." },
     { id = "g_default", text = "I'm Yanni Stoutheart, an' I sell general supplies, so if ye need it on the road, I've likely got it under this counter somewhere." },
     { id = "g_back", when = { metBefore = true }, text = "Let me guess: ye ran out o' somethin' ye swore ye had plenty of." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, were ye? Then yer pack's half empty, an' I'm glad tae see ye." },
@@ -789,7 +789,7 @@ P:NPC {
   topics = {
     dyes = { { id = "tp_dyes", text = "Red from root, blue from a flower that grows by the loch, an' black from oak gall an' iron. The black's the easiest an' the red's the dearest, an' folk always want the red." } },
     thelsamar = { { id = "tp_thel", text = "Loud, friendly an' full o' sausage smoke. It's a good town for a quiet dwarf, for nobody notices ye sayin' nothin'." } },
-    background = { { id = "tp_bg", text = "I'm the son o' a dyer from Ironforge. I came tae the loch for the quiet an' stayed for the sausages." } },
+    background = { { id = "tp_bg", text = "I grew up among a dyer's vats in Ironforge. I came tae the loch for the quiet an' stayed for the sausages." } },
     advice = { { id = "tp_ad", text = "Double the thread at the shoulder. That's where everything tears first." } },
     _none = { { id = "tp_none", text = "I couldnae tell ye, friend. Thread's my business, an' it keeps me busy enough." } },
   },

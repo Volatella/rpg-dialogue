@@ -21,7 +21,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Gale's greetings, {name}, and welcome back! You're a regular face in Thendal now, and a very welcome one." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Gale's greetings, I suppose; I've a lot of young ones to see to, so please be brief." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Gale's greetings, I suppose; I've a lot of young ones to see to, so please be brief." },
     { id = "g_default", text = "Hello there, {class}! Gale's greetings, and welcome to Thendal Village." },
     { id = "g_again", when = { metBefore = true }, text = "Back again! You're getting to be a regular face in the village, {name}." },
     { id = "g_active", tags = { "news" }, when = { questActive = TODO_QUEST("Coming of Age") }, text = "Rorian's waiting at the greatfather tree, just west of here. Go on, don't keep him!" },
@@ -1040,7 +1040,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Gale's greetings, {name}! Come in out of the wind and show me how my stitching's held up." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look if you must, but keep your hands off the jerkins." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Look if you must, but keep your hands off the jerkins." },
     { id = "g_default", text = "Gale's greetings! Come in out of the wind and let me look at what you're wearing." },
     { id = "g_again", when = { metBefore = true }, text = "{name}! Don't tell me you've torn it already." },
   },
@@ -1091,7 +1091,7 @@ P:NPC {
       big = true,
       lines = { { id = "st_default", text = "Everyone wants them for everything, from lamps to the pylons, and nobody's finding new ones fast enough. Some say we should save every stone for the pylons and trade in coin instead, and some say that's the elders' worry and not a tailor's." } },
       choices = {
-        { text = "Save the stones for the pylons. The isle comes first.", next = "BACK", reply = "You sound like an elder already. You may be right, though my purse doesn't like it.", fx = { align = { order = 1 } } },
+        { text = "Save the stones for the pylons. The isle comes first.", next = "BACK", reply = "Listen to you, an elder already. You may be right, though my purse doesn't like it.", fx = { align = { order = 1 } } },
         { text = "Folk need to trade. Let them spend what they find.", next = "BACK", reply = "Over supper I say the same, and my sister says I'll sink us all. Maybe we're both right.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

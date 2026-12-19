@@ -166,7 +166,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'll train yer beast, for it's no' the beast's fault who holds its lead." },
     { id = "g_default", text = "Mind where ye step, for there's usually somethin' asleep under the bench. What can I do for ye?" },
     { id = "g_back", when = { metBefore = true }, text = "I remember the face, though I'd have remembered a beast's sooner." },
-    { id = "g_pet", when = { pet = { type = "Beast" } }, text = "Now there's a fine animal. Let {pet} come an' have a sniff o' me, an' we'll talk after." },
+    { id = "g_pet", when = { pet = { type = "Beast" } }, text = "Well, that's a fine animal. Let {pet} come an' have a sniff o' me, an' we'll talk after." },
   },
   notice = {
     { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
@@ -426,7 +426,7 @@ P:NPC {
     },
     ykelt_unreal = {
       lines = {
-        { id = "yykelt_unreal_d", text = "Then I'll have spent my last good seasons watching water, and Daryl will have a story about me to tell at the lodge fire. I've made my peace with that, mostly, though I'd not say so to him." },
+        { id = "yykelt_unreal_d", text = "If so, I'll have spent my last good seasons watching water, and Daryl will have a story about me to tell at the lodge fire. I've made my peace with that, mostly, though I'd not say so to him." },
       },
       choices = {
         { text = "What will you do if you find it?", next = "ykelt_find" },

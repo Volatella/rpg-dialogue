@@ -1138,7 +1138,7 @@ P:NPC {
       },
     },
     young_more = {
-      lines = { { id = "young_more_d", text = "It is the only one I have, child, and I give it to everyone who asks. Ruul Eagletalon gives them the harpies and the elders give them the stories, but the truth about fear falls to me, and I tell it plainly." } },
+      lines = { { id = "young_more_d", text = "I have only the one, child, and I give it to everyone who asks. Ruul Eagletalon gives them the harpies and the elders give them the stories, but the truth about fear falls to me, and I tell it plainly." } },
       choices = {
         { text = "Then I'm glad it's you.", next = "BACK", reply = "So am I, most days. Go well, and stay afraid enough to stay alive." },
         { text = "I have another question for you.", next = "BACK" },
@@ -1235,7 +1235,7 @@ P:NPC {
     x7_east2 = {
       lines = { { id = "x7_east2_l", text = "Twice, a pair of goblins with lanterns and maps, looking for something in the ground. I walked them back to the road without a word, and Baine thanked me in the morning and told me to do it again if they came a third time." } },
       choices = {
-        { text = "A quiet answer is still an answer.", next = "BACK", reply = "It is the answer Baine prefers, for now." },
+        { text = "A quiet answer is still an answer.", next = "BACK", reply = "Baine prefers that answer, for now." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -1300,7 +1300,7 @@ P:NPC {
     },
     w7_promise3 = {
       lines = {
-        { id = "w7_promise3_l1", text = "It is the start of it. The ones who fall forty times learn forty ways not to fall." },
+        { id = "w7_promise3_l1", text = "That's only the start. The ones who fall forty times learn forty ways not to fall." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -1372,7 +1372,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I have been a brave of Bloodhoof for many seasons, and I have never once been late to a watch." } },
     advice = { { id = "tp_adv", text = "Look after your weapon before you look after your supper, for only one of them will save your life." } },
     cairne = { { id = "tp_ca", text = "The chieftain fights at the front of the line even now, and that is the only kind of chief worth following." } },
-    _none = { { id = "tp_none", text = "That is not a matter for my post, so ask one of the elders." } },
+    _none = { { id = "tp_none", text = "My post doesn't cover that, so ask one of the elders." } },
   },
 }
 
@@ -1411,7 +1411,7 @@ P:NPC {
     x7_washed2 = {
       lines = { { id = "x7_washed2_l", text = "I buried it on the far shore and said the words, because even a goblin had a mother once. The happier find was a carved flute of bone, old as the tribes, and I gave it to Lorekeeper Raintotem, who nearly wept." } },
       choices = {
-        { text = "You did right by both of them.", next = "BACK", reply = "I hope so. The lake gives what it gives, and I take care of what it gives.", fx = { affinity = 1 } },
+        { text = "You did right by both of them.", next = "BACK", reply = "Perhaps. The lake gives what it gives, and I take care of what it gives.", fx = { affinity = 1 } },
         { text = "Let's speak of something else, Leaping Deer.", next = "BACK" },
       },
     },
@@ -1601,7 +1601,7 @@ P:NPC {
     x7_test = {
       lines = {
         { id = "x7_test_l", text = "Look at this one, by the water trough: four toes, a deep heel, and the claw marks dragged at the front. What made it, do you think?" },
-        { id = "x7_test_h", when = { class = "HUNTER" }, text = "You are a hunter, so you will not need much help. Look at this one by the water trough: four toes, a deep heel, the claws dragged at the front. Tell me what made it." },
+        { id = "x7_test_h", when = { class = "HUNTER" }, text = "A hunter will not need much help with this. Look at this one by the water trough: four toes, a deep heel, the claws dragged at the front. Tell me what made it." },
       },
       choices = {
         { text = "A gnoll, walking upright and tired.", next = "x7_test2", fx = { trait = { curious = 1 } } },
@@ -1734,7 +1734,7 @@ P:NPC {
     palemane = { { id = "yrainch_tp_palemane", text = "The Palemane gnolls are clever in small ways. They are learning our patrols, and I am learning theirs." } },
     tracks = { { id = "yrainch_tp_tracks", text = "Every creature writes its story in the mud. The trick is to read it before the rain washes it away." } },
 
-    background = { { id = "tp_bg", text = "I was a tracker for the hunt before I took a brave's spear, and I find the two are much the same work." } },
+    background = { { id = "tp_bg", text = "Before I took a brave's spear, I tracked for the hunt, and I find the two are much the same work." } },
     earth_mother = { { id = "tp_em", text = "She writes everything that happens on her skin, for those who trouble to read it." } },
     advice = { { id = "tp_adv", text = "Look at the ground before you make camp, because whatever slept there last night may come back tonight." } },
     _none = { { id = "tp_none", text = "There are no tracks leading to that answer, I am afraid." } },
@@ -1775,7 +1775,7 @@ P:NPC {
         { id = "h_again2", text = "There is no hurry, so say what you wish." },
       },
       choices = {
-        { text = "Seeing the young ones home safely is good work.", next = "BACK", reply = "It is the best work I know, and I thank you for seeing it.", fx = { align = { honor = 1 } } },
+        { text = "Seeing the young ones home safely is good work.", next = "BACK", reply = "There is no better work, and I thank you for seeing it.", fx = { align = { honor = 1 } } },
         { text = "The young ones should learn to find their own way.", next = "BACK", reply = "They will, in time. Until then, I walk the road.", fx = { align = { honor = -1 } } },
         { text = "What lies south of here?", next = "south" },
         { text = "Where should a newcomer go first?", next = "first" },
@@ -2196,7 +2196,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     run = {
-      lines = { { id = "r_default", text = "I am the one who runs to Thunder Bluff when the village needs the chieftain to know something before nightfall. I have done it in less than half the time the walk should take, and I am prouder of that than of anything I have done with a spear." } },
+      lines = { { id = "r_default", text = "When the village needs the chieftain to know something before nightfall, I run to Thunder Bluff. I have done it in less than half the time the walk should take, and I am prouder of that than of anything I have done with a spear." } },
       choices = {
         { text = "Travel form would beat you there.", next = "BACK", when = { class = "DRUID" }, reply = "It would, and I have raced a druid to the lifts to prove it. I lost, but not by as much as he expected.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -2243,7 +2243,7 @@ P:NPC {
     taurajo = { { id = "yswiftw_tp_taurajo", text = "Camp Taurajo in the Barrens keeps a fire for our people. It is the first stop for anyone running east." } },
     caravans = { { id = "yswiftw_tp_caravans", text = "The caravans bring salt, iron and news. Without them, Mulgore would be very quiet indeed." } },
 
-    background = { { id = "tp_bg", text = "I was a herd runner before I was a brave, and the village has made use of my legs ever since." } },
+    background = { { id = "tp_bg", text = "I ran with the herds before I was a brave, and the village has made use of my legs ever since." } },
     advice = { { id = "tp_adv", text = "When you pass something wrong on the road, tell the next guard you meet, even if it seems small." } },
     venture_company = { { id = "tp_vc", text = "Their wagons use my road too, and I count every one, in and out." } },
     _none = { { id = "tp_none", text = "No word of that has come along my road yet, but I will listen for it." } },

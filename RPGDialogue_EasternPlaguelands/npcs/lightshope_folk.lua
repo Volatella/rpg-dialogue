@@ -435,7 +435,7 @@ P:NPC {
   nodes = {
     xcl_strat = {
       big = true,
-      lines = { { id = "xcl_strat_default", text = "Then I'll be making more soup than usual, because the Dawn will want to march in while the dead are still confused, and nobody fights well hungry. Most of the people who sat where you're sitting went in to find someone, a brother or a sweetheart, and most of them came back with only a ring or a buckle." } },
+      lines = { { id = "xcl_strat_default", text = "I'd best make more soup than usual, then, because the Dawn will want to march in while the dead are still confused, and nobody fights well hungry. Most of the people who sat where you're sitting went in to find someone, a brother or a sweetheart, and most of them came back with only a ring or a buckle." } },
       choices = {
         { text = "Then I'll go back and bring out what I can.", next = "BACK", reply = "Bless you, {class}. Whatever you bring out, I'll find someone who needs it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I went in for its masters, not for keepsakes.", next = "BACK", reply = "Well done, and fair enough. I'll put a bowl aside for you either way.", fx = { align = { honor = -1 } } },

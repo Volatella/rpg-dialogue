@@ -69,7 +69,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     op_r3 = {
-      lines = { { id = "op_r3_default", text = "You sound like the Sentinels who stood beside orcs at Hyjal. I stood there too, and I watched how quickly that friendship rotted." } },
+      lines = { { id = "op_r3_default", text = "So said the Sentinels who stood beside orcs at Hyjal. I stood there too, and I watched how quickly that friendship rotted." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     op_r4 = {
@@ -162,7 +162,7 @@ P:NPC {
       },
       choices = {
         { text = "Let them crow. The deed matters more than the credit.", next = "BACK", reply = "Good. You understand Sentinels better than most. I'll remember whose boots came back wet.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Tell everyone, Raene. I want my name known in Astranaar.", next = "BACK", reply = "Then I'll tell them, and gladly. Astranaar will know who went into the Deeps.", fx = { align = { honor = -1 } } },
+        { text = "Tell everyone, Raene. I want my name known in Astranaar.", next = "BACK", reply = "As you wish. I'll tell them, and gladly. Astranaar will know who went into the Deeps.", fx = { align = { honor = -1 } } },
         { text = "The Horde at Zoram'gar must have fought down there too.", next = "xcl_bfd2" },
       },
     },
@@ -558,7 +558,7 @@ P:NPC {
       { id = "tp_knows_cold", when = { disposition = { max = 34 } },
         text = "I'll answer, because the forest needs every pair of hands, even yours. Be quick about it." },
     },
-    background = { { id = "tp_bg", text = "I'm a hunter of the Sentinels, and Ashenvale is the only home I care about. Korra and Dagri are all the family I need." } },
+    background = { { id = "tp_bg", text = "I hunt for the Sentinels, and Ashenvale is the only home I care about. Korra and Dagri are all the family I need." } },
     advice = { { id = "tp_ad", text = "Learn the forest as if it were part of you, and remember there is always more danger hidden in it than you can see." } },
     furbolgs = { { id = "tp_furbolgs", text = "They were peaceful once, even wise. Something poisoned them, and I mean to find out what.", next = "furbolgs" } },
     warsong = { { id = "tp_warsong", text = "Their axes are the sound I hate most in this whole forest." } },
@@ -566,11 +566,11 @@ P:NPC {
     thrall = { { id = "tp_thrall", text = "Thrall's a better warchief than the ones who burned this forest before him, and I've heard he means well. Meaning well doesn't stop the Warsong saws, so I'll judge him by his axes." } },
     blackfathom = {
       { id = "tp_blackfathom", text = "Blackfathom Deeps is on the coast west of here, an old temple of Elune full of naga and Twilight's Hammer cultists. Korra won't go near the place, and Korra isn't afraid of anything." },
-      { id = "tp_blackfathom2", when = { class = "HUNTER" }, text = "You're a hunter, so take my advice and leave your cat outside Blackfathom if it hates water. Korra does, and I've never heard the end of it." },
+      { id = "tp_blackfathom2", when = { class = "HUNTER" }, text = "Hunter, are you? Then take my advice and leave your cat outside Blackfathom if it hates water. Korra does, and I've never heard the end of it." },
     },
     green_dragons = { { id = "tp_green_dragons", text = "There's a dragon's grove in the south of Ashenvale, under great trees where the mist never lifts. Lately the beasts there have gone strange, and I keep Korra and Dagri well away." } },
     centaur = { { id = "tp_centaur", text = "The centaur come up from the Barrens now and then and test our southern edge. They hunt well, and they don't care whose land it is, which I suppose is something we have in common." } },
-    elune = { { id = "tp_elune", text = "I'm a hunter, not a priestess, but I pray to Elune before every long patrol. Korra sits with me, and I like to think she's praying too." } },
+    elune = { { id = "tp_elune", text = "Priestess I am not, but I pray to Elune before every long patrol. Korra sits with me, and I like to think she's praying too." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw up in Felwood are what the Thistlefur used to be, before the madness. I'd like our furbolgs back, but I'll settle for keeping them out of Astranaar." } },
     _none = { { id = "tp_none", text = "That's not mine to know. Ask a Sentinel, or ask the trees, if you know how; they remember more than any of us." } },
     regard = {
@@ -596,8 +596,8 @@ P:NPC {
       { id = "wy_2", text = "Korra's getting older, and she still runs the long patrols with me. I don't know how to leave her behind, and I don't know how I'd watch her fall either." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see that lumber camp burned to ash and green shoots coming up through it. I'd sit there with Korra for a whole day and just watch them grow." },
-      { id = "hp_2", text = "I hope the Thistlefur come back to themselves. They used to bring honey to the edge of town at midsummer, and I'd like that back more than I'd admit to anyone else." },
+      { id = "hp_1", text = "I want to see that lumber camp burned to ash and green shoots coming up through it. I'd sit there with Korra for a whole day and just watch them grow." },
+      { id = "hp_2", text = "If the Thistlefur ever come back to themselves, I'll be glad of it. They used to bring honey to the edge of town at midsummer, and I'd like that back more than I'd admit to anyone else." },
     },
     favor = {
       { id = "fv_1", text = "Next time you're near the Warsong camp, count their saws for me and come tell me the number. I'd rather know than guess." },
@@ -698,7 +698,7 @@ P:NPC {
       },
       choices = {
         { text = "No. It can't, and I won't lie to you. I'm sorry.", next = "BACK", reply = "Thank you for telling me honestly. It's a kindness, even if it hurts.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "It might. I'd try anything, as you have.", next = "BACK", reply = "Then I'll hope, and I'll keep looking for herbs. Thank you.", fx = { align = { honor = -1 } } },
+        { text = "It might. I'd try anything, as you have.", next = "BACK", reply = "I'll keep hoping, then, and keep looking for herbs. Thank you.", fx = { align = { honor = -1 } } },
       },
     },
     xapriest = {
@@ -1054,7 +1054,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Druids most of all, though they are the hardest to keep, because they leave in one shape and come back in another. Two of the Circle went toward the Foulweald a month ago, and I have not crossed their names off yet." } },
       choices = {
         { text = "Understood. I'll tell you each time before I leave.", next = "BACK", reply = "That's a kindness, druid. That's one name I'll worry about a little less.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Druids go where the forest calls. Don't count on my word.", next = "BACK", reply = "Then I'll worry, as I do for the others. It's what the book is for.", fx = { align = { order = -1 } } },
+        { text = "Druids go where the forest calls. Don't count on my word.", next = "BACK", reply = "So I'll worry, as I do for the others. It's what the book is for.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1062,7 +1062,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "More of them than scholars, but fewer than I'd like, because warriors go looking for the Warsong instead of hiding from them. I cross off every name that comes back, and I'd very much like to cross off yours." } },
       choices = {
-        { text = "Put my name in the book. I'll come back to cross it off.", next = "BACK", reply = "Then I'll write it in my best hand, and I'll look forward to the crossing. Come back.", fx = { align = { order = 1 } } },
+        { text = "Put my name in the book. I'll come back to cross it off.", next = "BACK", reply = "Gladly. I'll write it in my best hand, and I'll look forward to the crossing. Come back.", fx = { align = { order = 1 } } },
         { text = "No names. I come and go as I please.", next = "BACK", reply = "As you like. Only remember that a blank line on my list is all the Sentinels will get from me. Be careful.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -1281,7 +1281,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Some of the older Sentinels were alive to watch the satyrs out east become what they are; they were kaldorei once, before they bargained with demons. Your little friend may be harmless. To them it looks like the first step down the same sad road." },
+        { id = "xlock_default", text = "The older Sentinels were alive to watch the satyrs out east become what they are; they were kaldorei once, before they bargained with demons. Your little friend may be harmless. To them it looks like the first step down the same sad road." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The satyrs out east were kaldorei once, before they bargained with demons, and some of the older Sentinels were alive to watch it happen. When they see that thing at your feet by my hearth, they see the same sad road beginning. Send it away before supper, please." },
       },
       choices = {
@@ -1660,7 +1660,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "A paladin in a strange land learns to listen, friend, and I've learned a fair bit here. Ask, and I'll share it." },
     },
-    background = { { id = "tp_bg", text = "I'm a paladin a long way from home, with a company that came to help our allies. That's all there is that matters." } },
+    background = { { id = "tp_bg", text = "I serve the Light a long way from home, with a company that came to help our allies. That's all there is that matters." } },
     advice = { { id = "tp_ad", text = "If you meet a warlock in these woods, assume he isn't alone." } },
     dark_strand = {
       { id = "tp_strandnext", text = "They're the cult at the Tower of Althalaxx. Ask, and I'll tell you what I know.", next = "strand" },
@@ -1678,6 +1678,6 @@ P:NPC {
     },
     stratholme = { { id = "tp_stratholme", text = "The paladins who were at Stratholme don't speak of it, and the dead hold the city still. I'd rather not say more, if it's all the same to you." } },
     bolvar = { { id = "tp_bolvar", text = "Lord Bolvar commands Stormwind's armies while the king is missing. He's a good paladin and a better man, and I'm proud to answer to him." } },
-    _none = { { id = "tp_none", text = "I don't know, friend, but I'll pray on it, and that's a start." } },
+    _none = { { id = "tp_none", text = "The Light hasn't shown me that, friend, but I'll pray on it, and that's a start." } },
   },
 }

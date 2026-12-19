@@ -992,7 +992,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "I know beasts, and wolves best of all." } },
-    _none = { { id = "tp_none", text = "I don't know that. Ask the wolves; they know as much as I do." } },
+    _none = { { id = "tp_none", text = "No answer from me on that. Ask the wolves; they know as much as I do." } },
   },
 }
 

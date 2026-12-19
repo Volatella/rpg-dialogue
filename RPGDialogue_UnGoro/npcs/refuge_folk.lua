@@ -51,7 +51,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Ask the guard whose belly met crater meat. Everything down there's either tryin' tae eat ye or glowin' wi' somethin'. A warrior needs bread an' salt pork an' a steady stomach when the devilsaurs come, no' a gutful o' who knows what." } },
       choices = {
-        { text = "Plain rations and a steady stomach. That's how soldiers march.", next = "BACK", reply = "Now there's a soldier wi' sense, and I'll stock extra hardtack in yer honour. Marching on a glowing stomach never ended well.", fx = { align = { order = 1 } } },
+        { text = "Plain rations and a steady stomach. That's how soldiers march.", next = "BACK", reply = "Hah, aye, a soldier wi' sense, and I'll stock extra hardtack in yer honour. Marching on a glowing stomach never ended well.", fx = { align = { order = 1 } } },
         { text = "I live off the land wherever I fight. It's served me fine.", next = "BACK", reply = "It's served ye fine elsewhere, aye, but this crater's no' elsewhere. Eat a glowing berry and ye'll see what I mean, from the inside.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -99,7 +99,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "It hurts my pride more than my purse, because I paid a goblin to haul every barrel up that cliff. Still, a mage who can feed their own belly is one less mouth on my stores, and the Refuge needs every crumb it can keep." } },
       choices = {
         { text = "Conjured food spares your stores. That's good for everyone.", next = "BACK", reply = "Spares my stores, aye, and my pride's the only thing it costs. I'll grumble, but I'll no' turn ye away.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Honest food should be paid for, magic or no.", next = "BACK", reply = "Now that's a mage after my own heart! Honest food for honest coin, and the goblin who hauled it up gets paid too.", fx = { align = { order = -1 } } },
+        { text = "Honest food should be paid for, magic or no.", next = "BACK", reply = "Aye! A mage after my own heart! Honest food for honest coin, and the goblin who hauled it up gets paid too.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
@@ -272,7 +272,7 @@ P:NPC {
     },
     op_peace_r3 = {
       lines = {
-        { id = "op_peace_r3", text = "Now that's a customer after my own heart! The birds fly for everybody, so long as the coin's good." },
+        { id = "op_peace_r3", text = "Heh, a customer after my own heart! The birds fly for everybody, so long as the coin's good." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },

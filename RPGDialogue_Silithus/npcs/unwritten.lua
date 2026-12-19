@@ -17,7 +17,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you again! I've filled in a form to note your return, and I've marked it as most welcome." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm authorized to be polite to you, and I'll do so, but only within the regulations." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Acknowledged. I'm authorized to be polite to you, and I'll do so, but only within the regulations." },
     { id = "g_default", text = "Chief Expeditionary Requisitioner Enkles, at your service! That's the full title, and yes, I had to fill in a form to get it." },
     { id = "g_horde", when = { faction = "Horde" }, text = "You're with the other lot! I'm not authorized to trade with you, but I'm authorized to be polite, so: good day." },
   },
@@ -164,7 +164,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     y_trouble = {
-      lines = { { id = "y_trouble_d", text = "Some of the silithyst brought in never reaches the Circle. The numbers don't match, and I'm fairly certain one of the footmen sells a pinch to the Horde for ale. Reporting it means a court-martial." } },
+      lines = { { id = "y_trouble_d", text = "Not all the silithyst brought in reaches the Circle. The numbers don't match, and I'm fairly certain one of the footmen sells a pinch to the Horde for ale. Reporting it means a court-martial." } },
       choices = {
         { text = "Report it. The numbers must be right.", next = "BACK", reply = "Quite right! Form twenty-two, in triplicate.", fx = { align = { order = 1 } } },
         { text = "Let it go. A pinch of dust is nothing.", next = "BACK", reply = "Nothing! Oh dear. I'll note your view, reluctantly.", fx = { align = { order = -1 } } },
@@ -372,7 +372,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Good, you. I'll take one of you over three of the new recruits. At ease, and tell me what you need." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You're here, I see. If you're not here to work, you're in the way, so be quick about it." },
     { id = "g_default", text = "At ease, unless you're here to work. The Brigade's always short of hands." },
-    { id = "g_bars", when = { questDone = TODO_QUEST("The Alliance Needs Iron Bars!") }, text = "You're one of the ones who brought iron bars back in Ironforge! They're out here now as blades and bolts, if you were wondering." },
+    { id = "g_bars", when = { questDone = TODO_QUEST("The Alliance Needs Iron Bars!") }, text = "Iron bars! You brought them in back in Ironforge, didn't you? They're out here now as blades and bolts, if you were wondering." },
   },
   start = "hello",
   nodes = {
@@ -584,7 +584,7 @@ P:NPC {
     },
     y_home = {
       lines = {
-        { id = "y_home_d", text = "I was a junior archivist at the Royal Library in Stormwind, cataloguing explorers' journals. One of them described the colossi. I read it eleven times, asked for leave, and never went back." },
+        { id = "y_home_d", text = "Back in Stormwind I was a junior archivist at the Royal Library, cataloguing explorers' journals. One of them described the colossi. I read it eleven times, asked for leave, and never went back." },
         { id = "y_home_hu", when = { race = "Human" }, text = "The Royal Library in Stormwind. You may have walked past it a hundred times. I catalogued explorers' journals there, until one described the colossi, and then I simply had to come." },
         { id = "y_home_dw", when = { race = "Dwarf" }, text = "Stormwind's Royal Library, though I read your Explorers' League journals more than our own. One described the colossi, and I came. Your people's tales of titans helped." },
       },
@@ -975,7 +975,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xhow = {
-      lines = { { id = "xxhow_d", text = "I was a smith in Thunder Bluff, making spear heads for the hunters, and when the Circle called for help in Silithus, I came. The qiraji make good metal, and it would be a sin to let it go to waste." } },
+      lines = { { id = "xxhow_d", text = "In Thunder Bluff I forged spear heads for the hunters, and when the Circle called for help in Silithus, I came. The qiraji make good metal, and it would be a sin to let it go to waste." } },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1647,7 +1647,7 @@ P:NPC {
     y_seal = {
       lines = { { id = "y_seal_d", text = "Seal it and lose a few hundred men, or fight on and maybe lose thousands. I've done the arithmetic. I've never had to sign it. What would you sign?" } },
       choices = {
-        { text = "Seal it. Fewer dead is the duty.", next = "BACK", reply = "You sound like a general. I hate that you're right.", fx = { align = { light = -1 } } },
+        { text = "Seal it. Fewer dead is the duty.", next = "BACK", reply = "That's a general's answer. I hate that you're right.", fx = { align = { light = -1 } } },
         { text = "Fight on. Don't spend men like coin.", next = "BACK", reply = "Then I'll argue for it, and pray.", fx = { align = { light = 1 } } },
       },
     },
@@ -1769,7 +1769,7 @@ P:NPC {
       lines = { { id = "y_knacker_d", text = "A slow horse gets her rider killed. A man who sells his oldest friend to a goblin doesn't deserve one. Which am I meant to be?" } },
       choices = {
         { text = "Keep her. Loyalty is earned both ways.", next = "BACK", reply = "Aye. Then she rides with me to the end.", fx = { align = { honor = 1 } } },
-        { text = "Take the young mount. Duty first.", next = "BACK", reply = "You sound like the quartermaster. You're probably right.", fx = { align = { honor = -1 } } },
+        { text = "Take the young mount. Duty first.", next = "BACK", reply = "My quartermaster says the same. You're probably right.", fx = { align = { honor = -1 } } },
       },
     },
   },
@@ -1869,7 +1869,7 @@ P:NPC {
       lines = { { id = "xxtribes_d", text = "Cairne sent us, and the Bloodhoof and Runetotem answered. The Grimtotem stayed away, as they always do, and some say they are wise, and some say they are cowards." } },
       choices = {
         { text = "The Grimtotem shame their people by staying away.", next = "BACK", reply = "Strong words, but true ones. Cairne would nod at them, though sadly.", fx = { align = { light = 1 } } },
-        { text = "Every tribe chooses its own path. Let them be.", next = "BACK", reply = "That is the old tauren way. Perhaps you are right, young one.", fx = { align = { light = -1 } } },
+        { text = "Every tribe chooses its own path. Let them be.", next = "BACK", reply = "You speak the old tauren way. Perhaps you are right, young one.", fx = { align = { light = -1 } } },
       },
     },
     xstill = {
@@ -2461,7 +2461,7 @@ P:NPC {
       choices = { { text = "I'll tell them both.", next = "BACK" } },
     },
     xhow = {
-      lines = { { id = "xxhow_d", text = "I was a Sentinel in Ashenvale, and when the Circle needed eyes in Silithus, I asked to come. My mother died here a thousand years ago in the War of the Shifting Sands, and I wanted to see it for myself." } },
+      lines = { { id = "xxhow_d", text = "I served as a Sentinel in Ashenvale, and when the Circle needed eyes in Silithus, I asked to come. My mother died here a thousand years ago in the War of the Shifting Sands, and I wanted to see it for myself." } },
       choices = {
         { text = "Your mother fought here?", next = "xmother" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -2528,7 +2528,7 @@ P:NPC {
     hive_zora = { { id = "y_tp_hz", text = "Azenel watches Hive'Zora. I hope she's still counting." } },
     valstann = { { id = "y_tp_val", text = "Valstann Staghelm fell here, a thousand years ago. His father never forgave the sands." } },
    
-    _none = { { id = "tp_none", text = "I don't know. Ask at Cenarion Hold." } },
+    _none = { { id = "tp_none", text = "I have not seen it. Ask at Cenarion Hold." } },
   },
 }
 

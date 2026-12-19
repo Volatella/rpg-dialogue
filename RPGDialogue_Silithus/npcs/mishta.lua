@@ -38,7 +38,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Ask quickly, before I remember another thing I've run out of." },
-        { id = "h_again2", text = "I'm only counting thread." },
+        { id = "h_again2", text = "Thread doesn't count itself, but go on." },
       },
       choices = {
         { text = "I'll be patient with your shortages. You're doing your best.", next = "BACK", reply = "Oh, thank you! That's the kindest thing anyone's said all week.", fx = { align = { honor = 1 } } },

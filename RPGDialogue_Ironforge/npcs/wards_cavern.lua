@@ -193,7 +193,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I was a hunter once, till a wendigo in the Grizzled Den taught me I'd rather tend beasts than chase them." } },
+    background = { { id = "tp_bg", text = "Huntin' was my life once, till a wendigo in the Grizzled Den taught me I'd rather tend beasts than chase them." } },
     advice = { { id = "tp_ad", text = "Feed yer companion before ye sit down tae yer own supper, for a beast remembers who fed it first." } },
     wildhammer = { { id = "tp_wildhammer", text = "The Wildhammer's gryphons are fine beasts, but they're spoiled rotten, an' I'll no' take one in my stable. They'd eat the rams." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw keep bears an' wolves in their tunnels, I'm told, an' treat them like kin. I'd like tae see their stables, if they have such a thing." } },

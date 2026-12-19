@@ -359,7 +359,7 @@ P:Pool {
         { id = "tf_female", when = { gender = "female" }, text = "You could try, mistress, and I'd scream for you very prettily, and you still wouldn't get it, because pain only makes me hold on harder. A warlock who has to torture her demon for a name has already admitted she can't win it." },
       },
       choices = {
-        { text = "Then I'll win it. One day.", next = "past", reply = "Now that's a vow worth hearing. I'll be waiting, and I'll enjoy watching you try.", fx = { affinity = 1, trait = { brave = 1 } } },
+        { text = "Then I'll win it. One day.", next = "past", reply = "Mmm, a vow worth hearing. I'll be waiting, and I'll enjoy watching you try.", fx = { affinity = 1, trait = { brave = 1 } } },
         { text = "Fine. Back to your past.", next = "past" },
       },
     },
@@ -547,7 +547,7 @@ P:Pool {
       },
       again = {
         { id = "mea_1", text = "Shall I keep reading you? There's so much more, and the best parts are near the end." },
-        { id = "mea_2", text = "You're an open book, master, and I'm a very fast reader." },
+        { id = "mea_2", text = "Such an open book, master, and I'm a very fast reader." },
       },
       choices = {
         { text = "Tell me what I want.", next = "me_want" },
@@ -918,6 +918,6 @@ P:Pool {
     thrall = { { id = "t_th", text = "The orc who led his people out of the Legion's shadow. Brave, and I suspect a little lonely, which is always where I'd start." } },
     background = { { id = "t_bg", text = "I'm your succubus, master. Before that I was someone else's, and before that I was the Legion's, and before that you wouldn't believe me." } },
     advice = { { id = "t_ad", text = "Never let a demon see you hesitate, master, and never, ever let one of us talk you into loosening the chain. Especially me." } },
-    _none = { { id = "t_none", text = "I don't know, and I've decided not to care. Ask me about something wicked instead, master." } },
+    _none = { { id = "t_none", text = "Who knows? I've decided not to care. Ask me about something wicked instead, master." } },
   },
 }

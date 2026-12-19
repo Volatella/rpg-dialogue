@@ -307,7 +307,7 @@ P:NPC {
     w_out2 = {
       lines = {
         { id = "w_out2_default", text = "There's little else to do down here. Holding a ward is mostly boredom with moments of sheer terror, and the boredom wants filling. I've got three chapters and a very rude footnote about the naga. Tinker Town will love it, if I live to deliver it." },
-        { id = "w_out2_w1", when = { race = "Gnome" }, text = "You're a gnome! You'll read it, then? Promise you'll read it. Nobody else in Tinker Town ever reads past the first diagram." },
+        { id = "w_out2_w1", when = { race = "Gnome" }, text = "Oh, a gnome! You'll read it, then? Promise you'll read it. Nobody else in Tinker Town ever reads past the first diagram." },
       },
       choices = {
         { text = "I'll read it.", next = "BACK", fx = { trait = { kind = 1 } } },

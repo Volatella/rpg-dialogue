@@ -368,7 +368,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you came back. I'm so sorry, I'm glad, I mean. Come and hold the rod; gently, please." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. I'm sorry, but would you mind not touching anything at all today?" },
     { id = "g_1", text = "Oh! Forgive me, I was counting dust, and I've lost the number now, though that's no fault of yours." },
-    { id = "g_2", when = { profession = "Enchanting" }, text = "You're an enchanter. I can always tell, because you looked at my rod before you looked at me, and I'm not offended in the least." },
+    { id = "g_2", when = { profession = "Enchanting" }, text = "I'd wager you're an enchanter. I can always tell, because you looked at my rod before you looked at me, and I'm not offended in the least." },
     { id = "g_3", when = { metBefore = true }, text = "Hello again. I've kept your place, in a manner of speaking, though of course nobody else wanted it." },
   },
 
@@ -387,7 +387,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever wonder?", next = "d2_apoth2" },
-        { text = "That sounds wise.", next = "BACK", reply = "I hope so. Wisdom and caution look very alike from the outside." },
+        { text = "That sounds wise.", next = "BACK", reply = "Let's hope so. Wisdom and caution look very alike from the outside." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -508,7 +508,7 @@ P:NPC {
   topics = {
     forsaken = { { id = "tp_forsaken", text = "I was shy when I was alive as well, so death hasn't changed me as much as it has some. I think that's a mercy." } },
     advice = { { id = "tp_advice", text = "Save your dust, even the plain sort. There is always a week when nobody has any, and then you're everybody's friend." } },
-    lordaeron = { { id = "tp_lordaeron", text = "I was a jeweller's apprentice. I never finished the apprenticeship, and I suppose this is the other half of it." } },
+    lordaeron = { { id = "tp_lordaeron", text = "A jeweller took me on as an apprentice. I never finished the apprenticeship, and I suppose this is the other half of it." } },
     sylvanas = { { id = "tp_sylvanas", text = "I saw her once, crossing the Royal Quarter. I looked at the floor, and I think that was the correct thing to do." } },
     dalaran = { { id = "tp_dalaran", text = "They were the great enchanters. I'd have liked to see their workshops before the walls came down around them." } },
     _none = { { id = "tp_none", text = "I'm sorry, I don't know. I really only know dust." } },
@@ -1022,7 +1022,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, you came back! Come look, I've finished a belt with only one strap in an odd place this time." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Arthur says I'm to be polite, so I'm being polite, but only just." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. Arthur says I'm to be polite, so I'm being polite, but only just." },
     { id = "g_1", text = "Hello! Careful where you sit, since most of these stools have got something drying on them." },
     { id = "g_2", when = { profession = "Leatherworking" }, text = "You work leather! I thought so. Here, feel this hide and tell me whether it's too stiff, because Arthur says it is and I can't tell any more." },
     { id = "g_3", when = { metBefore = true }, text = "Oh, it's you again. Good! I've finished a quiver since you came, and it's nearly the right way up." },
@@ -1373,7 +1373,7 @@ P:NPC {
     advice = { { id = "tp_advice", text = "Check the circle, and then check it again from the other side. Chalk looks whole from wherever you happen to be standing." } },
     sylvanas = { { id = "tp_sylvanas", text = "The Dark Lady tolerates our art because it is useful. I should not wish to be the warlock who made it inconvenient." } },
     burning_legion = { { id = "tp_burning_legion", text = "The source of everything I teach, and the reason I teach caution first. I have no wish to meet the owners of my servants." } },
-    _none = { { id = "tp_none", text = "That is not on the syllabus, and I do not speculate before students." } },
+    _none = { { id = "tp_none", text = "That falls outside the syllabus, and I do not speculate before students." } },
   },
 }
 
@@ -2105,7 +2105,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you. Come in, you're one of the few who doesn't tread on my grave moss." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are. Come in, you're one of the few who doesn't tread on my grave moss." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my stall? Mind my window boxes, and mind your manners, and I might sell you something." },
     { id = "g_1", text = "Good day. Don't touch the hanging bunches, because they're drying and they sulk if they're handled." },
     { id = "g_2", when = { profession = "Herbalism" }, text = "An herbalist. You've green under your nails, which is the only honest reference there is in this trade." },
@@ -2510,7 +2510,7 @@ P:NPC {
       },
       choices = {
         { text = "Knowledge should be paid for fairly, by whoever wants it.", next = "BACK", reply = "Fairly, and in coin. Exactly my policy, and the Dark Lady's no exception.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Steal the books you want. Knowledge should belong to nobody.", next = "BACK", reply = "Then I'll know your face, and the books won't have you back.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Steal the books you want. Knowledge should belong to nobody.", next = "BACK", reply = "I'll know your face, then, and the books won't have you back.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see what you have.", next = "BUSINESS" },
         { text = "You won't lend books at all?", next = "lend" },
         { text = "Where do your books come from?", next = "stock" },
@@ -2542,7 +2542,7 @@ P:NPC {
       lines = { { id = "lend3_1", text = "So every borrower has told me. A book on my shelf is safe, and whole, and here a hundred years from now, when we shall all still be about to want it. A book lent is a book hoped for. I'll hear you argue it, though. Go on." } },
       choices = {
         { text = "Knowledge kept from use is knowledge wasted.", next = "BACK", reply = "Prettily said. It will cost you four silver to act on it.", fx = { align = { order = -1 } } },
-        { text = "You're right. What's kept is what survives.", next = "BACK", reply = "You're the first to say so in a year. I may give you a bookmark.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "You're right. What's kept is what survives.", next = "BACK", reply = "Nobody's said so in a year. I may give you a bookmark.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -3264,7 +3264,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you. Good. Hold this bucket of sand while I find you some decent powder." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You! Good. Hold this bucket of sand while I find you some decent powder." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Keep away from the powder, and keep away from Graham. He's having a day." },
     { id = "g_1", text = "Good day. If you hear a whistling noise, step behind the pillar, and don't stop to ask me why." },
     { id = "g_2", when = { profession = "Engineering" }, text = "An engineer. Wonderful, another one. Show me your hands. All ten, good, so you've been careful or lucky." },
@@ -3410,7 +3410,7 @@ P:NPC {
     lordaeron = { { id = "tp_lordaeron", text = "Our clock shop faced the fountain in the capital. I'd hear forty clocks strike noon together. I'd like to hear that once more." } },
     gnomes = { { id = "tp_gnomes", text = "Brilliant, and mad, and I hear their whole city went up in its own fumes. I've used that as a lesson more than once." } },
     sylvanas = { { id = "tp_sylvanas", text = "She's never visited the workshop. I think she's got more sense." } },
-    _none = { { id = "tp_none", text = "I don't know, and I've learned not to guess about things that might be flammable." } },
+    _none = { { id = "tp_none", text = "Couldn't tell you, and I've learned not to guess about things that might be flammable." } },
   },
 }
 

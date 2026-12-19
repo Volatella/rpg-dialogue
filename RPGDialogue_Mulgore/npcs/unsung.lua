@@ -532,7 +532,7 @@ P:NPC {
         { id = "xrogue_default", text = "Every creature in Mulgore knows how to hide, from the prairie dogs to the cougars in the hills, and none of them hides without a reason. Watch a cougar stalk the plainstriders some evening, and you'll learn more than any trainer could teach you." },
       },
       choices = {
-        { text = "I'll hunt like the cougar, only when I must.", next = "BACK", reply = "That is the cougar's way, and a good one. Watch her in the hills sometime; she can lie still for half a day.", fx = { align = { light = 1 } } },
+        { text = "I'll hunt like the cougar, only when I must.", next = "BACK", reply = "The cougar does the same, and it's a good way. Watch her in the hills sometime; she can lie still for half a day.", fx = { align = { light = 1 } } },
         { text = "I'll learn their tricks and use them on anyone.", next = "BACK", reply = "The cougar uses her tricks for her cubs and her supper, not for anyone. I'd ask you to think about that before you use them.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -815,7 +815,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll follow the Warchief's rules, as you do.", next = "BACK", reply = "Good, that's all I ask of anyone, tauren or orc or otherwise. Cairne gave Thrall his word, and I keep it.", fx = { align = { order = 1 } } },
-        { text = "Watch me all you like. I answer to myself.", next = "BACK", reply = "Then I'll keep watching, and my spear will stay near my hand. Answer to yourself, but don't answer to anything else.", fx = { align = { order = -1 } } },
+        { text = "Watch me all you like. I answer to myself.", next = "BACK", reply = "So be it. I'll keep watching, and my spear will stay near my hand. Answer to yourself, but don't answer to anything else.", fx = { align = { order = -1 } } },
         { text = "What threats does Mulgore face?", next = "threats" },
       },
     },
@@ -1088,7 +1088,7 @@ P:NPC {
     w7_harant2 = {
       lines = {
         { id = "w7_harant2_l1", text = "Neither of us, and both of us know it, and neither of us will say it first. Every brave in Bloodhoof buys from both of us, which tells you the answer, and we pretend not to notice." },
-        { id = "w7_harant2_l2", when = { class = "WARRIOR" }, text = "You're a warrior, so you'll know the true answer: you buy both. Harant's shield and my axe, and you come home. But don't tell Harant I said so; I'd never hear the end of it." },
+        { id = "w7_harant2_l2", when = { class = "WARRIOR" }, text = "Any warrior knows the true answer: you buy both. Harant's shield and my axe, and you come home. But don't tell Harant I said so; I'd never hear the end of it." },
       },
       choices = {
         { text = "I won't tell him.", next = "BACK", reply = "Good. Now buy something heavy." },

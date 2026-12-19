@@ -46,7 +46,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "My sister Suzetta keeps a tally, and she sighs, but good wine wants sharing! Your spirits would agree, surely." } },
       choices = {
-        { text = "Sharing's generous, but pay your sister her due.", next = "BACK", reply = "You sound like Suzetta, friend, and she'd adore you for it. Very well, I'll pay her, eventually.", fx = { align = { honor = 1 } } },
+        { text = "Sharing's generous, but pay your sister her due.", next = "BACK", reply = "My sister said the very same, friend, and she'd adore you for it. Very well, I'll pay her, eventually.", fx = { align = { honor = 1 } } },
         { text = "Pour freely, Renato. Generosity always returns.", next = "BACK", reply = "Exactly, friend! The spirits and I understand each other perfectly. Have a glass.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -258,7 +258,7 @@ P:NPC {
     gilneas = { { id = "tp_gilneas", text = "Gilnean wine was our only rival in the north, and now it's all behind their wall. I miss the competition, and I don't miss it at all, which is a very Gallina sort of feeling." } },
     dalaran = { { id = "tp_dalaran", text = "The mages of Dalaran were our finest customers, and they had the most refined palates in the world. When they open their gates again, I'll be first in line with a case of our best." } },
     knows = { { id = "tp_knows", text = "A man who stands in the Trade District all day hears everybody's business whether he wants to or not. Go on, ask; the square's been very chatty this week." } },
-    background = { { id = "tp_bg", text = "I'm a Gallina, and the Gallinas sell wine. The rest is just the years I've spent shouting about it.", next = "family" } },
+    background = { { id = "tp_bg", text = "The Gallinas sell wine, and I was born one. The rest is just the years I've spent shouting about it.", next = "family" } },
     advice = { { id = "tp_ad", text = "Never buy wine from a man who won't drink it in front of you. I drink mine in front of everybody, friend, and I've not been sick from it yet." } },
     trade = { { id = "tp_tr", text = "Wine, red and white, by the bottle or the cask, at the winery along the canals. I only sell it with my mouth; my sisters sell it with their hands.", next = "offer" } },
     _none = { { id = "tp_none", text = "That's not something a wine man knows, friend. Ask me about grapes and I'll talk till dusk." } },
@@ -787,7 +787,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll fight beside my pet, not hide behind it.", next = "BACK", reply = "That's the hunter who lives longest. I'll find you an axe.", fx = { align = { honor = 1 } } },
-        { text = "That's what the pet's for. I'll stay back.", next = "BACK", reply = "Then I'll see you buried beside the mages. Buy an axe anyway.", fx = { align = { honor = -1 } } },
+        { text = "That's what the pet's for. I'll stay back.", next = "BACK", reply = "You'll be buried beside the mages, then. Buy an axe anyway.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -805,7 +805,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "They're taught to swing for the crowd, not for the fight, and a pretty swing leaves your side wide open. A weapon is a tool, and it should feel like one, not like something out of a tapestry." } },
       choices = {
         { text = "The order's drills have served us for generations, Gunther.", next = "BACK", reply = "They've served you for parades, and for the songs. I'll still show you the other way.", fx = { align = { order = 1 } } },
-        { text = "Show me your way, then. I'll fight however wins.", next = "BACK", reply = "Now that's a paladin I can teach. Hold your blade like a tool.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Show me your way, then. I'll fight however wins.", next = "BACK", reply = "Good. That's a paladin I can teach. Hold your blade like a tool.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -894,7 +894,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hear ye, hear ye, a true hero returns! Well met, friend, for I've news to share, and you're the first I wanted to tell." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I've news from near and far, but I'll not be shouting your name up and down the street, I'm afraid." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well. I've news from near and far, but I'll not be shouting your name up and down the street, I'm afraid." },
     { id = "g_news", text = "Well met, hero! I've news from near and far, and a throat that's ready to tell it." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, good traveller! Come for fresh news, or come to make some? Either suits me." },
   },
@@ -976,7 +976,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Wolves in Duskwood, spiders in the Brightwood Grove and murlocs on the Westfall coast, all asking for someone with a sharp eye! And with a fine {pet} at your side, no less! I'll mention it in the next announcement, if you don't mind: a hero, a bow and a faithful beast." },
       },
       choices = {
-        { text = "I'll answer them for the people's sake, not the fame.", next = "BACK", reply = "Now that's a hunter worth crying for, friend. I'll mention your modesty.", fx = { align = { honor = 1 } } },
+        { text = "I'll answer them for the people's sake, not the fame.", next = "BACK", reply = "Hear ye! A hunter worth crying for, friend. I'll mention your modesty.", fx = { align = { honor = 1 } } },
         { text = "Mention my name loudly. A hunter needs a reputation.", next = "BACK", reply = "Loudly it is, friend! Bring me a wolf's head and I'll do it twice.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1057,7 +1057,7 @@ P:NPC {
         fx = { learn = { "argent_dawn", "scholomance" } } } },
       choices = {
         { text = "There can't be many left in the Plaguelands to save.", next = "plague_who" },
-        { text = "Then I'll go north.", next = "BACK", reply = "Then I'll cry your name with the others, friend. The north needs every blade.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "Then I'll go north.", next = "BACK", reply = "Your name goes up with the others, friend. The north needs every blade.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "Lordaeron's dead; let the dead keep it.", next = "BACK", reply = "The dead are keeping it, friend, and they're coming south. I'd think again.", fx = { align = { honor = -1 }, affinity = -1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1174,7 +1174,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "They trust anyone who walks up calm and doesn't wave a totem in their faces. Gryphons are Wildhammer-bred, so maybe your spirit-talk sounds like home to them." } },
       choices = {
-        { text = "Calm and steady, then. I'll mind your crew's manners, Dungar.", next = "BACK", reply = "Aye, that's the way. My crew'll thank ye for it.", fx = { align = { order = 1 } } },
+        { text = "Calm and steady, then. I'll mind your crew's manners, Dungar.", next = "BACK", reply = "Steady it is. My crew'll thank ye for it.", fx = { align = { order = 1 } } },
         { text = "Let me ride one without a saddle. The wind will hold me.", next = "BACK", reply = "Without a saddle? Ha! Ye'd be in the canal before the first turn. Saddle on, friend.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1449,7 +1449,7 @@ P:NPC {
       },
       choices = {
         { text = "My pet gets the best care I can give it.", next = "BACK", reply = "Good. My cat agrees with you, and she's very hard to please.", fx = { align = { light = 1 } } },
-        { text = "My pet heals on its own. Save the salve.", next = "BACK", reply = "Then I'll keep it for my cat, who's grateful.", fx = { align = { light = -1 } } },
+        { text = "My pet heals on its own. Save the salve.", next = "BACK", reply = "Suit yourself. I'll keep it for my cat, who's grateful.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1673,7 +1673,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Merchants' guards, noble houses, men heading to Westfall and men heading north, and none of them say why. I sell fair and ask nothing, but I'd like to know what's coming as much as anyone." } },
       choices = {
-        { text = "Whatever comes, the Silver Hand will stand against it.", next = "BACK", reply = "I hope so. I'd sleep better knowing it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Whatever comes, the Silver Hand will stand against it.", next = "BACK", reply = "Light willing. I'd sleep better knowing it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Sell to the highest bidder, Harlan. That's how trade works.", next = "BACK", reply = "For some it does. I'll keep trading honestly anyway, and sleep better for it.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

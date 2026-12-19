@@ -149,7 +149,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "I don't know, and I'd love to find out, because nothing I've tried has made one take yet. The corruption is in the roots and the water both, so perhaps it needs a blessing as much as a salve, or perhaps I'm only hoping out loud again." } },
+      lines = { { id = "xapriest_default", text = "No idea, and I'd love to find out, because nothing I've tried has made one take yet. The corruption is in the roots and the water both, so perhaps it needs a blessing as much as a salve, or perhaps I'm only hoping out loud again." } },
       choices = {
         { text = "Keep planting, Eridan, and I'll say a prayer over the rows.", next = "BACK", reply = "I'll plant a row just for your prayers, then. We'll see which one takes first.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Blessings won't touch the satyrs. Kill them, and the soil follows.", next = "BACK", reply = "Perhaps it does, and I'll not argue the satyrs need killing. But the soil will need more than that.", fx = { align = { light = -1 } } },
@@ -232,7 +232,7 @@ P:NPC {
       },
       choices = {
         { text = "They chose the Legion. They're owed no pity.", next = "BACK", reply = "Some did, and some were dragged along, and I can't tell which from here. Strike them down, but I'll grieve them anyway.", fx = { align = { light = -1 } } },
-        { text = "I hope some part of them is glad to be freed.", next = "BACK", reply = "I hope so too. I like to think there's an elf in there somewhere, glad to finally rest.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I hope some part of them is glad to be freed.", next = "BACK", reply = "So do I. I like to think there's an elf in there somewhere, glad to finally rest.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -290,7 +290,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "The forest still speaks to the Circle, even poisoned, if we listen gently enough. Ask me about any of these." },
     },
-    background = { { id = "tp_ba", text = "I'm a druid of the Circle, sent where the land hurts most, and Felwood hurts most.", next = "what" } },
+    background = { { id = "tp_ba", text = "The Circle sends its druids where the land hurts most, and Felwood hurts most.", next = "what" } },
     advice = { { id = "tp_ad", text = "Don't drink from the streams, don't eat the fruit, and don't trust anything that glows green." } },
     cenarion_circle = { { id = "tp_circle", text = "The Emerald Circle is the Cenarion Circle's hands in Felwood, and our hands are tired, but they're still working." } },
     emerald_dream = {
@@ -396,7 +396,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Any power held too tightly can be turned, and the Shadow Council were once orcs who only wanted to win a war. I don't doubt your heart, paladin, but Jaedenar is full of people who never doubted theirs either." } },
       choices = {
         { text = "The Light asks for humility. I'll hold it gently, not tightly.", next = "BACK", reply = "That's wise, paladin, and the Earth Mother would agree. Felwood has a way of pulling on anything held too tightly.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Power is a tool, and I'll use whatever I need to win.", next = "BACK", reply = "Then I'll pray for you, and I'll watch you too. Felwood takes the ones who think that.", fx = { align = { light = -1 } } },
+        { text = "Power is a tool, and I'll use whatever I need to win.", next = "BACK", reply = "Earth Mother keep you, then, and I'll watch you too. Felwood takes the ones who think that.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -533,7 +533,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, friend! Come and sit; I've a new salve to show you, and it's working better than I ever hoped." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. There's always more work than hands, but I'd rather your hands were somewhere else today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you. There's always more work than hands, but I'd rather your hands were somewhere else today." },
     { id = "g_hello", text = "The Earth Mother's blessing on you. Come and sit a moment; there's always more work than hands in Felwood." },
   },
 

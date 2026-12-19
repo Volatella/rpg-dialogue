@@ -11,7 +11,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favorite nose, {g:lad|lass}! Come in, come in, an' let me tell ye about the batch I've got brewin', for it's a beauty." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the mash, an' mind yer manners, for I've no time for folk who don't appreciate a good brew." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ach, it's yerself. Mind the mash, an' mind yer manners, for I've no time for folk who don't appreciate a good brew." },
     { id = "g_main", text = "Well met, well met! Sit a moment, if ye can stand the smell of the mash." },
     { id = "g_back", when = { metBefore = true }, text = "Followed the smell, did ye, {g:lad|lass}? Ye've a nose for a good brew, I'll give ye that." },
   },
@@ -19,10 +19,10 @@ P:NPC {
   nodes = {
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "I hope so, friend, because a world where the dead cannae taste ale is a sorry place tae be dead in. The Light's still in ye, which surprises me, an' if the Light's still in ye then maybe the taste is too, an' I'd be glad tae find out." } },
+      lines = { { id = "xfpala_default", text = "Let's pray so, friend, because a world where the dead cannae taste ale is a sorry place tae be dead in. The Light's still in ye, which surprises me, an' if the Light's still in ye then maybe the taste is too, an' I'd be glad tae find out." } },
       choices = {
         { text = "Duty first, Gregan. Ale can wait.", next = "BACK", reply = "Aye, duty first, an' I'll keep a mug warm for when ye're done, because the Light'll want ye tae have it.", fx = { align = { order = 1 } } },
-        { text = "Pour me one. Duty can wait an hour.", next = "BACK", reply = "Now there's a paladin after my own heart, an' I'll pour ye the dark one, the one that blew its own lid off.", fx = { align = { order = -1 } } },
+        { text = "Pour me one. Duty can wait an hour.", next = "BACK", reply = "Ha! A paladin after my own heart, an' I'll pour ye the dark one, the one that blew its own lid off.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -30,7 +30,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Strong enough to make a warrior forget the ogre that hit him, aye, and nearly strong enough to forget the ogre altogether. The fruit out here ferments wild, and I've had a barrel blow its own lid off, which is the mark of a proper brew." } },
       choices = {
-        { text = "A warrior keeps a clear head. I'll drink after the fighting.", next = "BACK", reply = "Aye, that's the sensible way, an' I'll have a cask waitin' for ye when the ogres are lyin' still.", fx = { align = { order = 1 } } },
+        { text = "A warrior keeps a clear head. I'll drink after the fighting.", next = "BACK", reply = "There's sense in that, an' I'll have a cask waitin' for ye when the ogres are lyin' still.", fx = { align = { order = 1 } } },
         { text = "A strong ale before battle never hurt anyone.", next = "BACK", reply = "By my beard, a warrior who knows his ale, an' I'll pour ye a wee one for courage an' a big one for after.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -460,7 +460,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Freedom first, and then for the Grimtotem to learn that they cannot take what is wild and keep it in a box. I do not need them dead, though many of my sisters would disagree, because a dead Grimtotem learns nothing." } },
       choices = {
-        { text = "Free the beasts and spare the Grimtotem who yield.", next = "BACK", reply = "That is the path I would choose, and I am glad to hear it from someone with a blade in their hand.", fx = { align = { light = 1 } } },
+        { text = "Free the beasts and spare the Grimtotem who yield.", next = "BACK", reply = "I would choose the same path, and I am glad to hear it from someone with a blade in their hand.", fx = { align = { light = 1 } } },
         { text = "The Grimtotem chose cruelty. They've earned the blade.", next = "BACK", reply = "Perhaps they have, but I would rather they learned than died, and I will not stop hoping for it.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -823,7 +823,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "From hiding, or from the front, as long as they fall and Mojache stands. My braves prefer to fight in the open, but I have learned that ogres do not deserve the honor of a fair fight." } },
       choices = {
-        { text = "Every enemy deserves a fair fight.", next = "BACK", reply = "That is the tauren way, and it does you honour, but the Gordunni will not return the favour.", fx = { align = { honor = 1 } } },
+        { text = "Every enemy deserves a fair fight.", next = "BACK", reply = "You speak as a tauren would, and it does you honour, but the Gordunni will not return the favour.", fx = { align = { honor = 1 } } },
         { text = "Ogres don't deserve fairness. I'll strike unseen.", next = "BACK", reply = "Then strike, and do not let them see you, because a Gordunni who sees you is a Gordunni who strikes back.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I had something else on my mind, Hadoken.", next = "BACK" },
       },
@@ -1090,7 +1090,7 @@ P:NPC {
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     s_1 = {
-      lines = { { id = "s_1_l", text = "Some of the young ones hunt for coin and leave the meat to rot. I do not like it, though the goblins pay them well." } },
+      lines = { { id = "s_1_l", text = "Too many young ones hunt for coin and leave the meat to rot. I do not like it, though the goblins pay them well." } },
       choices = { { text = "Take only what you need from the land.", next = "BACK", reply = "That is the old way, and the right one, and I wish the young ones would remember it.", fx = { affinity = 1, align = { light = 1 } } }, { text = "A hunter must eat, and coin buys food.", next = "BACK", fx = { affinity = -1, align = { light = -1 } } }, { text = "I had something else on my mind.", next = "BACK" } },
     },
     xhcast = {

@@ -245,7 +245,7 @@ P:NPC {
     scarlet_crusade = { { id = "tp_sc", text = "They carry the Light like a torch, and they mean to burn us with it. I pray for them, and I'd still cut them down to save Brill." } },
     background = { { id = "tp_bg", text = "I held the Light once, lost it when I rose, and found it again with Danitha's help. That's all of it that matters." } },
     advice = { { id = "tp_ad", text = "When the Light burns, don't flinch from it. The flinch is what people see, and they remember it." } },
-    _none = { { id = "tp_none", text = "I don't know, I'm afraid. The Light doesn't tell me everything." } },
+    _none = { { id = "tp_none", text = "That I can't answer, I'm afraid. The Light doesn't tell me everything." } },
   },
 }
 

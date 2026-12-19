@@ -358,7 +358,7 @@ P:NPC {
       lines = { { id = "mf_default", text = "Forgeries? A forgery pretends to be somethin' it ain't, and mine say treasure map right on the top, in very nice letters. Whether there's treasure at the X is between the customer and the jungle, and it's all in the small print, which I write extra small so it fits." } },
       choices = {
         { text = "That's cheating desperate people. You should stop.", next = "BACK", reply = "Stop? Pal, the walk alone is worth the price, fresh air, scenery, the thrill of discovery! I'm practically sellin' a holiday with a free map thrown in.", fx = { align = { honor = 1 } } },
-        { text = "Anyone fool enough to buy one deserves the walk.", next = "BACK", reply = "Now there's a customer who gets the business! Every map's a lesson, friend, and a lesson's worth payin' for, so tell your gullible friends where I am.", fx = { align = { honor = -1 } } },
+        { text = "Anyone fool enough to buy one deserves the walk.", next = "BACK", reply = "Heh, you get the business! Every map's a lesson, friend, and a lesson's worth payin' for, so tell your gullible friends where I am.", fx = { align = { honor = -1 } } },
         { text = "How small is the small print?", next = "BACK", fx = { trait = { witty = 1 } } },
       },
     },
@@ -369,7 +369,7 @@ P:NPC {
 
     past = {
       lines = {
-        { id = "ps_default", text = "I was a clerk for the Steamwheedle Cartel, scholar, copying bills of lading in the Baron's counting house, twelve hours a day with a quill in each hand. Then one day I misfiled a ship, and that's a long story with a short ending, which is me out on the dock with a crate of ink." },
+        { id = "ps_default", text = "Once upon a time I clerked for the Steamwheedle Cartel, scholar, copying bills of lading in the Baron's counting house, twelve hours a day with a quill in each hand. Then one day I misfiled a ship, and that's a long story with a short ending, which is me out on the dock with a crate of ink." },
       },
       choices = {
         { text = "How do you misfile a whole ship?", next = "past_ship" },

@@ -43,7 +43,7 @@ P:NPC {
         { id = "q4_first2_l", text = "The ones who skip straight tae the dynamite are the ones Steelgrill sends me the repair bill for. A dwarf who's made his own tool respects his work, an' a dwarf who respects his work doesnae light fuses for fun. Well, no' often." },
       },
       choices = {
-        { text = "Respect first, explosions later.", next = "BACK", reply = "Aye, that's the order. Write it on yer bench." },
+        { text = "Respect first, explosions later.", next = "BACK", reply = "That's the proper order. Write it on yer bench." },
         { text = "I'm in it for the explosions, honestly.", next = "BACK", reply = "Ha! So was I. Just dinnae tell Beldin." },
       },
     },
@@ -318,7 +318,7 @@ P:NPC {
     deeper = {
       lines = { { id = "xdeeper_default", text = "The young ones especially, fer the deep seams pay an' the shallow ones dinnae. I teach them tae stop where the stone says stop, but there's a few who say the mountain only gives tae the bold. What would ye teach?" } },
       choices = {
-        { text = "Stop where the stone tells you. No ore's worth a life.", next = "BACK", reply = "Aye, that's the lesson, an' I'd have ye carry it tae every miner ye meet. Thank ye fer hearin' it.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Stop where the stone tells you. No ore's worth a life.", next = "BACK", reply = "There's the lesson, an' I'd have ye carry it tae every miner ye meet. Thank ye fer hearin' it.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Dig deep. The bold find the best seams.", next = "BACK", reply = "Some o' them find a cave-in instead. I'll pray ye're one o' the lucky ones, fer I've buried enough.", fx = { align = { order = -1 } } },
       },
     },
@@ -463,7 +463,7 @@ P:NPC {
   },
   topics = {
     kharanos = { { id = "tp_xkharanos", text = "Kharanos has the bigger market, but Brewnall has the trappers. I'll stay where the hides come in." } },
-    background = { { id = "tp_bg", text = "I'm a tanner by trade, an' I set up in Brewnall because the trappers all pass through it fer the ale." } },
+    background = { { id = "tp_bg", text = "Tannin' hides is my trade, an' I set up in Brewnall because the trappers all pass through it fer the ale." } },
     frostmane = { { id = "tp_fm", text = "Their hold's beyond the lake. We watch the ice in winter, an' in Dun Morogh it's always winter." } },
     _none = { { id = "tp_none", text = "I dinnae know, friend. Ask Keeg, he hears every tale that's told over a mug." } },
   },

@@ -510,7 +510,7 @@ P:NPC {
       },
     },
     wall = {
-      lines = { { id = "wl_default", text = "It is the largest thing men ever built in the north, and they built it to keep their own neighbours out. Gilneas shut that gate before the plague came, and not a word has passed it since, not a trader, not a refugee, not so much as smoke." } },
+      lines = { { id = "wl_default", text = "The Greymane Wall is the largest thing men ever built in the north, and they built it to keep their own neighbours out. Gilneas shut that gate before the plague came, and not a word has passed it since, not a trader, not a refugee, not so much as smoke." } },
       choices = {
         { text = "They abandoned Lordaeron to its fate.", next = "wall2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -520,7 +520,7 @@ P:NPC {
       big = true,
       lines = { { id = "wl2_default", text = "They did, and I died of it, along with most of the people I knew. And yet I stand here some evenings and cannot decide whether Greymane was a coward or the only king in the north who saw what was coming and did the one thing that worked." } },
       choices = {
-        { text = "A coward. He left his allies to die.", next = "BACK", reply = "That is the just answer, and on most days it is mine. A king who saves only his own has saved very little worth the name.", fx = { align = { honor = 1 } } },
+        { text = "A coward. He left his allies to die.", next = "BACK", reply = "You give the just answer, and on most days it is mine. A king who saves only his own has saved very little worth the name.", fx = { align = { honor = 1 } } },
         { text = "He saved his people. That is a king's first duty.", next = "BACK", reply = "If he did save them. Nobody knows what is behind that wall, and I notice that the silence could mean either thing.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

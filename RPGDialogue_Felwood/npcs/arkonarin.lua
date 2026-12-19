@@ -190,7 +190,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a night elf from Darnassus who walked into a trap with her best friend. Ask me again when I'm out of this cage." } },
+    background = { { id = "tp_bg", text = "I left Darnassus with my best friend and walked us both into a trap. Ask me again when I'm out of this cage." } },
     advice = { { id = "tp_ad", text = "Don't let them take you alive. Whatever happens on the stairs, don't let them take you alive." } },
     silver_hand = { { id = "tp_sh", text = "My friend Trey was one of them. He'd want me to say something kind, so I'll say they make friends worth dying for." } },
     burning_legion = { { id = "tp_bl", text = "They're here, walking around this barrow as if it were theirs. Whoever says the demons left Felwood has never been down these stairs." } },

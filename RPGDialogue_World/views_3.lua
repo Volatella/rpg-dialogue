@@ -121,7 +121,7 @@ P:Views { topic = "new_plague", views = {
     { id = "b", text = "That's Undercity talking. Keep that pride away from Southshore, though; they won't share it." },
   } },
   { id = "wary", when = { race = { "Orc", "Troll", "Tauren" } }, text = "I trust the Dark Lady, but I'd keep those crates far from Orgrimmar.", fx = { opinion = { new_plague = "dangerous" }, trait = { cautious = 1 } }, replies = {
-    { id = "a", text = "You're not the only one thinking it. The Warchief keeps his own counsel, but he's no fool where the Forsaken are concerned.", fx = { affinity = 1 } },
+    { id = "a", text = "Plenty in Orgrimmar are thinking it. The Warchief keeps his own counsel, but he's no fool where the Forsaken are concerned.", fx = { affinity = 1 } },
     { id = "b", text = "The Forsaken are our allies, and they've earned their place. Still, a plague doesn't read the treaty." },
   } },
   { id = "southshore", when = { faction = "Alliance" }, text = "Mark me, that plague is meant for Southshore, not the Scourge.", fx = { opinion = { new_plague = "distrust" }, trait = { skeptical = 1 }, align = { order = 1 } }, replies = {
@@ -503,7 +503,7 @@ P:Views { topic = "firegut", views = {
     { id = "b", text = "Then clear the way, {class}, and every camp in the Steppes will thank you for it. They've been a thorn in our side for years." },
   } },
   { id = "fear", text = "Someone teaching ogres fire magic worries me more than the ogres do.", fx = { opinion = { firegut = "fear" }, trait = { cautious = 1 } }, replies = {
-    { id = "a", text = "You're not wrong. They took to the fires of the mountain like they were born for it, and now they guard the passes for whoever pays." },
+    { id = "a", text = "That worry's well placed. They took to the fires of the mountain like they were born for it, and now they guard the passes for whoever pays." },
     { id = "b", text = "Sharp of you. Ogre mages were trouble enough in the Second War, and these are no better." },
   } },
   { id = "hire", text = "They sell their axes to anyone. Maybe someone should outbid the Dark Irons.", fx = { align = { honor = -1 }, opinion = { firegut = "profit" }, trait = { practical = 1 } }, replies = {

@@ -44,7 +44,7 @@ P:NPC {
   nodes = {
     opn_light = {
       lines = {
-        { id = "opn_light_q", text = "Now there's a question that's emptied a few tankards in this Hall. Some o' my priests say it shines on everyone whether they like it or no', an' some say ye have tae reach for it first. Which way d'ye lean, yerself?" },
+        { id = "opn_light_q", text = "Ah, that question's emptied a few tankards in this Hall. Some o' my priests say it shines on everyone whether they like it or no', an' some say ye have tae reach for it first. Which way d'ye lean, yerself?" },
       },
       choices = {
         { text = "It shines on everyone. That's what makes it the Light.", next = "opn_light_r_faith", fx = { affinity = 1, align = { light = 1 }, opinion = { the_light = "faith" } } },
@@ -598,7 +598,7 @@ P:NPC {
       { id = "wy_3", text = "I worry about the King, {name}, for he carries Moira's loss like a stone in his chest. He'll no' speak of it, but I see it on him every time he comes tae pray." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope tae see Gnomeregan cleansed an' its people home, wi' a priest o' their own in every hall. The gnomes have a fine sort o' faith once they find it, curious an' bright." },
+      { id = "hp_1", text = "Light willin', I'll see Gnomeregan cleansed an' its people home, wi' a priest o' their own in every hall. The gnomes have a fine sort o' faith once they find it, curious an' bright." },
       { id = "hp_2", text = "I hope tae see the Church stand together again, Stormwind an' Ironforge an' whatever's left in the north, wi' nae Scarlet madness among us." },
       { id = "hp_3", text = "I'd like tae retire tae a wee chapel in Dun Morogh an' tend the sick o' Kharanos, wi' a good fire an' a better ale. That'd be a fine end tae a long road." },
     },
@@ -750,7 +750,7 @@ P:NPC {
       },
       choices = {
         { text = "Perhaps someday. I'll remember the offer, Theodrus.", next = "BACK", reply = "I'll hold ye tae it, an' I'll be waitin', for I've walked that road wi' a few before, an' some o' them made it home.", fx = { align = { light = 1 } } },
-        { text = "I've no need of a road back. I like where I am.", next = "BACK", reply = "Then I'll no' push ye, but the offer stands, for I've seen yer sort change their minds at the very end o' things.", fx = { align = { light = -1 } } },
+        { text = "I've no need of a road back. I like where I am.", next = "BACK", reply = "I'll no' push ye, then, but the offer stands, for I've seen yer sort change their minds at the very end o' things.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -859,7 +859,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I'm a trainer, no' a gossip, but I've ears. Here's what I've heard worth repeatin'." } },
+    knows = { { id = "tp_knows", text = "Trainin's my business, no' gossip, but I've ears. Here's what I've heard worth repeatin'." } },
     background = { { id = "tp_bg", text = "I teach priests in the Hall, an' that's the whole o' it. My history's my own business, an' it's no' very interestin' besides." } },
     advice = { { id = "tp_ad", text = "Don't turn yer back on the Light. I say it tae everyone, an' I'll say it tae ye twice, for ye asked." } },
     holy_light = { { id = "tp_holy_light", text = "Dinnae turn yer back on the Light, for it won't turn its back on ye, an' that's the whole sermon. I've given it a thousand times an' I'll give it a thousand more." } },
@@ -883,7 +883,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "I hope the Light is wi' ye today, {name}. Ye look well, an' I'm glad o' it, for ye've been in my prayers." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "The Light be wi' ye today, {name}. Ye look well, an' I'm glad o' it, for ye've been in my prayers." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "The Light's wi' everyone, {name}, even ye. I'll do what I can for ye, but I'll no' pretend it's a pleasure today." },
     { id = "g_hope", text = "I hope the Light is wi' ye today, {name}. Is there anythin' I can do for ye?" },
     { id = "g_back", when = { metBefore = true }, text = "Ye're lookin' better than last time, or perhaps the lamps are kinder. Either way, welcome back." },
@@ -1108,7 +1108,7 @@ P:NPC {
       choices = {
         { text = "A priest should carry messages faithfully, word for word.", next = "BACK", reply = "Aye, for the Temple o' the Moon trusts me wi' its summons, an' I'll no' betray that.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Soften the message if it's harsh. The recipient will thank you.", next = "BACK", reply = "They'd thank me, aye, until they learned the truth, an' then they'd never trust me again.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Tell them it's no heresy. The Light and earth aren't rivals.", next = "BACK", reply = "I hope tae say exactly that. Mind if I quote ye? The Cathedral listens better when it comes from a believer.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Tell them it's no heresy. The Light and earth aren't rivals.", next = "BACK", reply = "That's exactly what I mean tae say. Mind if I quote ye? The Cathedral listens better when it comes from a believer.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Tell them it's none of the temples' business.", next = "BACK", reply = "Ha, I'll no' be writin' that tae the Cathedral, but I'll admit I've thought it once or twice myself.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -2105,7 +2105,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "I hear everything twice in this Hall, once from the mages and once from the priests, and they never agree. Here's my half." } },
-    background = { { id = "tp_bg", text = "I'm a mage trainer, and a gnome, and I taught arcane theory in Gnomeregan before the troggs gave us all an early recess. I've got a brother called Dink who trains mages too, so yes, we've heard all the jokes." } },
+    background = { { id = "tp_bg", text = "I train mages here, and before the troggs gave us all an early recess, I taught arcane theory in Gnomeregan. I've got a brother called Dink who trains mages too, so yes, we've heard all the jokes." } },
     advice = { { id = "tp_ad", text = "Befriend a mage! And if you are one, befriend a priest, because a mage alone is mostly a fire looking for somewhere to happen." } },
     dalaran = { { id = "tp_dalaran", text = "Dalaran's the greatest city of mages in the world, and they're rebuilding it, and I'd love to go back. Then again, they'd want to know where I picked up some of my tricks, and I've no intention of telling them." } },
     kirin_tor = { { id = "tp_kirin_tor", text = "The Kirin Tor are stuffy, slow and terribly clever, and they'll tell you so if you sit still long enough. I made a friend of one once, and he still won't lend me his books." } },

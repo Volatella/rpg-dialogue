@@ -193,6 +193,6 @@ P:NPC {
     second_war = { { id = "tp_second_war", text = "I was too young for the Second War, so these wastes were my first real fight. I'd have liked a better one." } },
     dark_portal = { { id = "tp_dark_portal", text = "The Portal's shadow is where the demons waited for us, and they knew our names before we knew theirs. Don't go near the Tainted Scar unless you mean to kill something." } },
     dreadmaul = { { id = "tp_dreadmaul", text = "The Dreadmaul ogres watched the demons take us and didn't lift a finger. I'd have done the same, in their place, but I still hope you kill a few." } },
-    _none = { { id = "tp_none", text = "I don't know that, and a dead warrior hasn't time to wonder about it." } },
+    _none = { { id = "tp_none", text = "No idea, and a dead warrior hasn't time to wonder about it." } },
   },
 }

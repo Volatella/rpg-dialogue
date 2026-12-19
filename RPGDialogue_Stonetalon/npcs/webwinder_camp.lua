@@ -17,7 +17,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello, hello! Splendid, I've rebuilt the detonator and it's eleven percent less likely to go off by accident, so come and admire it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Don't touch the crate with the red stripe, or the blue one, or really any of them, please." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Gah, it's you! Don't touch the crate with the red stripe, or the blue one, or really any of them, please." },
     { id = "g_hello", text = "Oh, good, a visitor! Don't touch the crate with the red stripe. Or the blue one, actually." },
     { id = "g_respite", when = { questActive = TODO_QUEST("A Gnome's Respite") }, text = "Stop ten loggers and ten deforesters in the Crag! Every one you stop buys me an hour at the workbench." },
     { id = "g_lomac", when = { questActive = TODO_QUEST("An Old Colleague") }, text = "Lomac's in Tinker Town, in Ironforge. Be charming! He hates charming, but try anyway." },

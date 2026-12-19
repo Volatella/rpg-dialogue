@@ -195,9 +195,9 @@ P:NPC {
     },
     stay_living = {
       big = true,
-      lines = { { id = "sv_default", text = "You're not wrong, and I tend them too, when they come up the hill hungry or hurt. But a people who forget their heroes' graves will soon forget why they had heroes at all, and I'll not be the one to let that happen." } },
+      lines = { { id = "sv_default", text = "True enough, and I tend them too, when they come up the hill hungry or hurt. But a people who forget their heroes' graves will soon forget why they had heroes at all, and I'll not be the one to let that happen." } },
       choices = {
-        { text = "Then keep the grave. Someone must remember.", next = "BACK", reply = "Then I'll keep it, gladly, and sweep the steps tomorrow as I did today. Thank you for understanding.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then keep the grave. Someone must remember.", next = "BACK", reply = "Gladly I'll keep it, and sweep the steps tomorrow as I did today. Thank you for understanding.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the dead go. The living need you more.", next = "BACK", reply = "I won't turn them away, not ever. But I'll not let Uther be forgotten while I can still lift a broom.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -301,7 +301,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "You are a good soul, traveler, and the garden seems a little greener when you climb the hill. I've learned to trust that feeling." },
+      { id = "rg_1", text = "The garden seems a little greener when you climb the hill, traveler. I've learned to trust that feeling." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've been kind to this place and to the people who come to it, and you've never asked for thanks. Uther would have liked you, I think." },
       { id = "rg_tone", when = { fondness = "tone" }, text = "You speak gently in this holy place, which few remember to do. It does an old tomb-keeper good to hear it." },
       { id = "rg_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "The Light is strong in you, traveler, and you carry it humbly. That is the rarest thing I know, and the most precious." },
@@ -326,7 +326,7 @@ P:NPC {
     },
     hopes = {
       { id = "hp_1", text = "I hope to see the fields below this hill planted again, and children playing where the plague once spread. Then I'll know Uther's tomb kept its watch for a reason." },
-      { id = "hp_2", text = "I hope to see the Silver Hand reborn as Uther made it, with mercy at its heart. I may not live to see it, but I hope for it all the same." },
+      { id = "hp_2", text = "Would that I could see the Silver Hand reborn as Uther made it, with mercy at its heart. I may not live to see it, but I hope for it all the same." },
     },
     favor = {
       { id = "fv_1", text = "Sit in the garden a while, when you've the time, and remember what the Light is for. That's all Uther ever asked of anyone who came here." },

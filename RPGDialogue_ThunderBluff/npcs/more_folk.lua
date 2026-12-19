@@ -377,7 +377,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I teach herbs on the middle rise. Before that, I gathered them on the plains, and some days I wish I still did." } },
     camping = { { id = "tp_camp", text = "Kaga Wildhoof teaches the fire, and I teach the herbs to burn beside it. Ask her first." } },
-    _none = { { id = "tp_none", text = "That is not a thing that grows, so I know little of it. Ask me about leaves." } },
+    _none = { { id = "tp_none", text = "It doesn't grow, so I know little of it. Ask me about leaves." } },
   },
 }
 
@@ -538,7 +538,7 @@ P:NPC {
   },
   topics = {
     advice = { { id = "tp_ad", text = "Listen to the rock before you swing. A vein that rings dull is already played out, and you will only tire your arm." } },
-    background = { { id = "tp_bg", text = "I'm a Stonehoof. We work stone and metal, and we argue about it at supper." } },
+    background = { { id = "tp_bg", text = "Stonehoofs work stone and metal, and we argue about it at supper." } },
     stonehoof = { { id = "tp_stonehoof", text = "Karn, Orm, Melor, Zangen and me, and more cousins than I can count. We're a tribe that likes its hands dirty." } },
     _none = { { id = "tp_none", text = "Never dug that up. Ask somebody who doesn't spend all day looking at rocks." } },
   },
@@ -774,7 +774,7 @@ P:NPC {
     w5_strange2 = {
       lines = { { id = "w5_strange2_l", text = "Twice since. Six candles, then seven. I keep a box aside for her now, with one more each time. I do not ask what she is counting toward. Some customers want to be asked, and some want to be left in peace, and you learn which kind by the way they hold their coin." } },
       choices = {
-        { text = "You give her the kindness of not asking.", next = "BACK", reply = "It is the only kindness I could think of. Flour I have, but she has no need of flour." },
+        { text = "You give her the kindness of not asking.", next = "BACK", reply = "I could think of no other kindness. Flour I have, but she has no need of flour." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1034,7 +1034,7 @@ P:NPC {
   topics = {
     advice = { { id = "tp_ad", text = "Hold a staff a hand's width below where it feels natural. You will thank me the first time something heavy lands on it." } },
     background = { { id = "tp_bg", text = "Ragetotem by birth, staff-maker by choice, and merchant because the staves must go somewhere." } },
-    _none = { { id = "tp_none", text = "I don't know. Shake a rainstick and ask the spirits, they may have a better answer." } },
+    _none = { { id = "tp_none", text = "Your guess beats mine. Shake a rainstick and ask the spirits, they may have a better answer." } },
   },
 }
 
@@ -1101,7 +1101,7 @@ P:NPC {
     w5_worst2 = {
       lines = { { id = "w5_worst2_l", text = "I sold him a proper axe at Karn's price and let him keep the pretty one for his tent wall. Then I told him that the next time a goblin smiled at him over a blade, he should test it on a stone before he ever touched his purse." } },
       choices = {
-        { text = "Test the steel before the smile. Good advice.", next = "BACK", reply = "It is the only advice worth giving about weapons. The rest is just taste." },
+        { text = "Test the steel before the smile. Good advice.", next = "BACK", reply = "No other advice about weapons is worth giving. The rest is just taste." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1193,7 +1193,7 @@ P:NPC {
   },
   topics = {
     advice = { { id = "tp_ad", text = "Buy the weapon you can swing all day, not the one that looks best on your back." } },
-    background = { { id = "tp_bg", text = "I'm a Stonehoof who sells instead of forges. Somebody in the family had to learn to count." } },
+    background = { { id = "tp_bg", text = "The rest of the Stonehoofs forge, and I sell. Somebody in the family had to learn to count." } },
     stonehoof = { { id = "tp_stonehoof", text = "We're metal and stone people. Brek digs it, Karn forges it, Orm shapes the helms and I sell what's left." } },
     _none = { { id = "tp_none", text = "Not my trade. If it hasn't got an edge, I don't keep track of it." } },
   },
@@ -2357,7 +2357,7 @@ P:NPC {
     },
     x7_next2 = {
       lines = {
-        { id = "x7_next2_l", text = "That is the point; the doctor tests you on wounds from a real battlefield, and the Arathi have no shortage of those. Go when your hands are steady, not when your pride says you are ready, because the two are seldom the same day." },
+        { id = "x7_next2_l", text = "That's just it; the doctor tests you on wounds from a real battlefield, and the Arathi have no shortage of those. Go when your hands are steady, not when your pride says you are ready, because the two are seldom the same day." },
       },
       choices = {
         { text = "I'll go when my hands are ready, not before.", next = "BACK", fx = { affinity = 1 } },
@@ -2673,7 +2673,7 @@ P:NPC {
     cairne = { { id = "tp_cairne", text = "The High Chieftain gave us a place to stand still, and a bank is only what follows from that. I have never spoken to him, and I am not sure my tongue would work if I did." } },
     background = { { id = "tp_bg", text = "I was raised among the Bloodhoof herds below, counting kodo with my mother. I came up the lifts when the bank needed a third pair of hands." } },
     advice = { { id = "tp_ad", text = "Count what you carry before you leave a town, and again when you arrive. Most losses on the road are found too late to mend." } },
-    _none = { { id = "tp_none", text = "That is not written in any ledger of mine. Chesmu may know, for she remembers everything that was ever said at this counter." } },
+    _none = { { id = "tp_none", text = "You won't find that in any ledger of mine. Chesmu may know, for she remembers everything that was ever said at this counter." } },
   },
 }
 
@@ -3116,7 +3116,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I am a Mistrunner, and we have always been the ones who fed the camp. I feed the crafts instead, which my aunts consider a near thing." } },
+    background = { { id = "tp_bg", text = "The Mistrunners have always been the ones who fed the camp. I feed the crafts instead, which my aunts consider a near thing." } },
     goblins = { { id = "tp_gob", text = "A goblin will sell you anything, including your own crate back. Count twice, smile, and they are good enough neighbours." } },
     advice = { { id = "tp_advice", text = "Keep a spare needle in your hat and a coil of thread in your boot. You will bless me for it somewhere far from any shop." } },
     cairne = { { id = "tp_cairne", text = "The High Chieftain buys nothing from me himself, but his lodge keepers do, and they pay before I have finished counting." } },
@@ -3310,7 +3310,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "I have all day and plenty of leather, so stay a while." },
-        { id = "h_again2", text = "You are not the sort to carry a question about unasked, so ask it." },
+        { id = "h_again2", text = "A question carried unasked grows heavy, and you do not seem the sort to carry one, so ask it." },
         { id = "h_again3", text = "Yes, friend? Set your pack down first. Your shoulders will thank me." },
       },
       choices = {
@@ -3905,7 +3905,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I am a Stonehoof, so I was given a hammer about when I was given a name. I have never wanted to hold anything else." } },
+    background = { { id = "tp_bg", text = "Among the Stonehoof, a calf is given a hammer about when it is given a name. I have never wanted to hold anything else." } },
     camping = { { id = "tp_camp", text = "Kaga Wildhoof in Mulgore teaches the campfire, and sends folk on to each craft after. See her first." } },
     advice = { { id = "tp_ad", text = "Keep your eyes on the colour of the iron and not on the hammer. The hammer knows where it is going." } },
     _none = { { id = "tp_none", text = "That is no kind of metal I know! Ask Karn, if you can get a word out of him." } },
@@ -4200,10 +4200,10 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I am a Stonehoof, and we have always known rock. I made picks for the family before I ever thought to sell one." } },
+    background = { { id = "tp_bg", text = "We Stonehoofs have always known rock. I made picks for the family before I ever thought to sell one." } },
     venture = { { id = "tp_vc", text = "The Venture Company strips a hill to the bone and moves on. They are the reason some of our elders mistrust every pick, mine included." } },
     advice = { { id = "tp_advice", text = "Never mine alone under an overhang, and never mine at all with your back to the open plain. The stone is patient, and so are the things that hunt miners." } },
-    _none = { { id = "tp_none", text = "That is not a thing I can dig up for you. Ask Brek, or try the inn." } },
+    _none = { { id = "tp_none", text = "I can't dig that up for you, I'm afraid. Ask Brek, or try the inn." } },
   },
 }
 
@@ -4509,7 +4509,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I am a Mistrunner, and I have carried for Aska's fire since we were both calves. It was a smaller fire then, and she was just as certain." } },
+    background = { { id = "tp_bg", text = "I have carried for Aska's fire since we were both calves. It was a smaller fire then, and she was just as certain." } },
     aska = { { id = "tp_aska", text = "Aska Mistrunner teaches cooking right behind me. Be polite about her methods, and she will teach you things no other cook in the Horde knows." } },
     cairne = { { id = "tp_cairne", text = "The High Chieftain's lodge sends down for Aska's ribs on feast days. I carry them up myself, and I walk very carefully." } },
     _none = { { id = "tp_none", text = "That is beyond my shelf, friend. Ask Aska, who has an opinion on everything." } },
@@ -4609,7 +4609,7 @@ P:NPC {
       },
     },
     pond = {
-      lines = { { id = "pond_d", text = "It is the Earth Mother's doing and a little of ours. Rain gathers in the hollow of the rise, and the first families up here carried fish from Stonebull Lake in waterskins, one lift at a time, until the pond had learned to keep itself." } },
+      lines = { { id = "pond_d", text = "The Earth Mother did most of it, and we did a little. Rain gathers in the hollow of the rise, and the first families up here carried fish from Stonebull Lake in waterskins, one lift at a time, until the pond had learned to keep itself." } },
       choices = {
         { text = "Do the fish mind the height?", next = "pond_height" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -5195,7 +5195,7 @@ P:NPC {
     orcs_war = {
       lines = { { id = "orcs_war_d", text = "So I hear, and I am not sure what I think of it. My axes were made to build and defend, not to start fights with elves, but an axe does not choose its work, and neither, I suppose, does the orc who carries it." } },
       choices = {
-        { text = "Then let the orc choose well.", next = "BACK", reply = "I hope he does. I will not sell to one who doesn't." },
+        { text = "Then let the orc choose well.", next = "BACK", reply = "Earth Mother grant he does. I will not sell to one who doesn't." },
         { text = "Let me ask you another question.", next = "BACK" },
       },
     },
@@ -5421,7 +5421,7 @@ P:NPC {
   },
   topics = {
     background = { { id = "tp_bg", text = "I am Ragetotem, and I carried a mace against the centaur as my kin did. I found afterward that I liked the weapons better when they were resting." } },
-    spirits = { { id = "tp_spirit", text = "I am no shaman, but I have handled enough old wood to think that it listens. Ask on Spirit Rise if you want certainty." } },
+    spirits = { { id = "tp_spirit", text = "Spirits are a shaman's business, but I have handled enough old wood to think that it listens. Ask on Spirit Rise if you want certainty." } },
     _none = { { id = "tp_none", text = "On that I have nothing to say, and I have learned not to say it at length. Ask Kard, who never learned." } },
   },
 }
@@ -5502,7 +5502,7 @@ P:NPC {
     strong_hard = {
       lines = { { id = "strong_hard_d", text = "Nobody thought it hard then; it was the way of our people. Now the young grow up on the bluff with lifts to carry everything, and I wonder sometimes if they will be as strong as their grandparents." } },
       choices = {
-        { text = "Strength will find them in other ways.", next = "BACK", reply = "I hope so. The world beyond Mulgore will test them soon enough." },
+        { text = "Strength will find them in other ways.", next = "BACK", reply = "Perhaps so. The world beyond Mulgore will test them soon enough." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -5645,7 +5645,7 @@ P:NPC {
       },
     },
     hard_care = {
-      lines = { { id = "hard_care_d", text = "It is the only kind of care that matters, young one. A brave in a bad harness thinks about the harness, and a brave thinking about his harness is not thinking about the centaur in front of him." } },
+      lines = { { id = "hard_care_d", text = "No other kind of care matters, young one. A brave in a bad harness thinks about the harness, and a brave thinking about his harness is not thinking about the centaur in front of him." } },
       choices = {
         { text = "Fair point.", next = "BACK" },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -5863,7 +5863,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I was a hunter with a spear, and not a bad one. Then a goblin in Ratchet let me fire his rifle, and that was the end of the spear." } },
+    background = { { id = "tp_bg", text = "I hunted with a spear once, and not badly. Then a goblin in Ratchet let me fire his rifle, and that was the end of the spear." } },
     goblins = { { id = "tp_gob", text = "Goblins are clever and careless in equal measure. Buy what they make, friend, and stand well back from how they make it." } },
     advice = { { id = "tp_advice", text = "Clean the barrel after every hunt, even when you are tired. Powder is forgiving until the one time it is not." } },
     cairne = { { id = "tp_cairne", text = "The High Chieftain has never told me to stop, though some would like him to. He said only that a weapon is judged by the heart behind it." } },
@@ -6292,7 +6292,7 @@ P:NPC {
       big = true,
       lines = { { id = "weave_buy_d", text = "I do. A young weaver whose first robe is refused will go back to hides and never try again. So I pay for it, and I sell it cheaply to some calf going out to the Barrens, and both of them are better off." } },
       choices = {
-        { text = "That's how a craft is kept alive.", next = "BACK", reply = "It is the only way I know. Tepa does it with thread, and I do it with coin.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's how a craft is kept alive.", next = "BACK", reply = "I know no other way. Tepa does it with thread, and I do it with coin.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Poor work should be refused, or it stays poor.", next = "BACK", reply = "Poor work is unpicked and shown again, and I see to that as well. But I pay for the trying.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -6320,7 +6320,7 @@ P:NPC {
   },
   topics = {
     background = { { id = "tp_bg", text = "I mended for the tribe's elders before I sold anything. I have always been at the edge of things with a needle." } },
-    spirits = { { id = "tp_spirit", text = "I am no shaman, but I notice that the wind takes more interest in some robes than in others. I do not ask it why." } },
+    spirits = { { id = "tp_spirit", text = "I leave the spirits to the shaman, but I notice that the wind takes more interest in some robes than in others. I do not ask it why." } },
     advice = { { id = "tp_advice", text = "Hang your robe in the open air when you make camp. The wind will take out the smoke and the worry together." } },
     _none = { { id = "tp_none", text = "I watched for that and saw nothing, so I cannot tell you. Ask on Elder Rise." } },
   },
@@ -6412,7 +6412,7 @@ P:NPC {
       },
     },
     own_una = {
-      lines = { { id = "own_una_d", text = "I hope so, and so does Una, though she shows it by finding faults. She told me once that she only criticises the work of those she thinks will be masters, so I have learned to be glad when she frowns at me." } },
+      lines = { { id = "own_una_d", text = "With luck. Una hopes so too, though she shows it by finding faults. She told me once that she only criticises the work of those she thinks will be masters, so I have learned to be glad when she frowns at me." } },
       choices = {
         { text = "A strange kind of praise.", next = "BACK" },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -6514,7 +6514,7 @@ P:NPC {
         { id = "h_again3", text = "Either way, friend, I have advice ready." },
       },
       choices = {
-        { text = "Your work deserves notice, Mak. I'll ask about your patterns.", next = "BACK", reply = "You are the first, friend, and I will show you gladly.", fx = { align = { honor = 1 } } },
+        { text = "Your work deserves notice, Mak. I'll ask about your patterns.", next = "BACK", reply = "No one has asked before, friend, and I will show you gladly.", fx = { align = { honor = 1 } } },
         { text = "Patterns are best left to the teachers.", next = "BACK", reply = "So everyone says. Very well, then, I will keep to the salt.", fx = { align = { honor = -1 } } },
         { text = "Let us get to business.", next = "BUSINESS" },
         { text = "What does curing a hide take?", next = "cure" },
@@ -6839,7 +6839,7 @@ P:NPC {
       },
     },
     news_half = {
-      lines = { { id = "news_half_d", text = "It is the half that would cause trouble, and so it stays with me. A merchant who repeats everything soon has no customers who trust him, and I would rather be trusted than interesting." } },
+      lines = { { id = "news_half_d", text = "That half would cause trouble, and so it stays with me. A merchant who repeats everything soon has no customers who trust him, and I would rather be trusted than interesting." } },
       choices = {
         { text = "A sensible choice.", next = "BACK", reply = "It has kept me in business, and kept the peace between the tents." },
         { text = "I have another question for you.", next = "BACK" },
@@ -6854,7 +6854,7 @@ P:NPC {
       },
     },
     quiet_peace = {
-      lines = { { id = "quiet_peace_d", text = "I am a merchant who likes his customers alive and buying. If that is what a peacemaker is, then I suppose I am one, though the elders would laugh to hear it." } },
+      lines = { { id = "quiet_peace_d", text = "A merchant likes his customers alive and buying, and so do I. If that is what a peacemaker is, then I suppose I am one, though the elders would laugh to hear it." } },
       choices = {
         { text = "The elders might be impressed.", next = "BACK" },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -7292,7 +7292,7 @@ P:NPC {
       },
     },
     w5_fed2 = {
-      lines = { { id = "w5_fed2_l", text = "I am an enchanter, dear. I have the touch, the same as they do. But someone in every family has to count, and I found that I like counting. Teg asks the world for things. I make sure we can afford what it asks back." } },
+      lines = { { id = "w5_fed2_l", text = "The enchanting touch is in me too, dear, the same as in them. But someone in every family has to count, and I found that I like counting. Teg asks the world for things. I make sure we can afford what it asks back." } },
       choices = {
         { text = "Somebody has to count, or the dream goes hungry.", next = "BACK", reply = "Exactly that. You would make a fine Dawnstrider, if you can add." },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -7379,7 +7379,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I am a Dawnstrider, and the family has the gift. Mine turned out to be for sums, which the family needed more." } },
+    background = { { id = "tp_bg", text = "The Dawnstriders have the gift. Mine turned out to be for sums, which the family needed more." } },
     advice = { { id = "tp_ad", text = "Weigh what you buy and weigh what you sell. Trust is a fine thing, and scales are finer." } },
     teg = { { id = "tp_teg", text = "Teg is the best enchanter our people have, and the worst at asking to be paid. That is why he has me." } },
     goblins = { { id = "tp_goblins", text = "I trade with goblins every moon, and I like them better than I trust them. They respect anyone who checks their sums." } },
@@ -7684,7 +7684,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I am a Winterhoof, so I was sorting herbs before I could count them. I came to the bottles because someone had to." } },
+    background = { { id = "tp_bg", text = "Winterhoof calves sort herbs before they can count them, and I was no different. I came to the bottles because someone had to." } },
     forsaken = { { id = "tp_fors", text = "The Forsaken apothecaries are good customers and poor talkers. I sell them glass, and what goes into it is between them and the Earth Mother." } },
     advice = { { id = "tp_advice", text = "Never put a new draught into an old vial without scalding it first. What was in it before has opinions." } },
     cairne = { { id = "tp_cairne", text = "When the High Chieftain's joints trouble him in the cold, it is a Winterhoof salve that he sends for. We do not speak of it outside the tent." } },
@@ -7780,7 +7780,7 @@ P:NPC {
     },
     m_tauren = {
       big = true,
-      lines = { { id = "mta_default", text = "You are the first of your people to learn it from me, and I confess I am curious. You know this bluff from the inside, its lodges and the smell of its cookfires, and I know it only from below, so describe the high rise to me as you would to a child." } },
+      lines = { { id = "mta_default", text = "No tauren has learned it from me before you, and I confess I am curious. You know this bluff from the inside, its lodges and the smell of its cookfires, and I know it only from below, so describe the high rise to me as you would to a child." } },
       choices = {
         { text = "Wind, drums, woodsmoke, and the Earth Mother's sky.", next = "BACK", reply = "There. Hold that in your mind exactly as you said it, and you will never miss the anchor.", fx = { affinity = 1 } },
         { text = "I'd rather learn it your way, by measure.", next = "BACK", reply = "Measure, then: thirty strides from the lodge door, and the wind at your left shoulder. It is less poetic, and it works.", fx = { align = { order = 1 } } },
@@ -8077,7 +8077,7 @@ P:NPC {
       lines = { { id = "leader_d", text = "The Dark Lady's servants in Hammerfall, and through them the Dark Lady herself. The orcs of Hammerfall lend us their walls and their warriors, and we lend them our hatred of humans, which is a fair exchange." } },
       choices = {
         { text = "The orcs and Forsaken fight together, then.", next = "leader_orcs" },
-        { text = "Hammerfall sounds like a good base.", next = "BACK", reply = "It is the only base, and it serves. The orcs keep it well." },
+        { text = "Hammerfall sounds like a good base.", next = "BACK", reply = "It's the only base we have, and it serves. The orcs keep it well." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -8156,7 +8156,7 @@ P:NPC {
   },
   topics = {
     sylvanas = { { id = "tp_syl", text = "The Dark Lady gave us back our will. Everything I do in Arathi is a small payment on that account." } },
-    background = { { id = "tp_bg", text = "I was a clerk in Lordaeron and then I was a corpse. The Defilers found the second trade suited me better." } },
+    background = { { id = "tp_bg", text = "In Lordaeron I clerked, and then I was a corpse. The Defilers found the second trade suited me better." } },
     _none = { { id = "tp_none", text = "I neither know nor care. Ask one of the tauren, who will at least be pleasant about not knowing." } },
   },
 }

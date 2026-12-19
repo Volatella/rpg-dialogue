@@ -143,7 +143,7 @@ P:NPC {
       lines = { { id = "ud_default", text = "Every one of us woke up the same way he did, and some of us were lucky. I don't like knowing how thin that line is, and I like even less that the cure for it is a sword." } },
       choices = {
         { text = "Then killing him is a mercy. I'll give it cleanly.", next = "BACK", reply = "A mercy, then, and a clean one, which is more than the Scourge ever gave him. Do it quickly and don't stop to look at his face, because you'll only remember it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "He's Scourge. Mercy has nothing to do with it.", next = "BACK", reply = "You sound like the Dark Lady's orders, and perhaps that's the right way to sound. I only wish I could believe it as easily as you do.", fx = { align = { light = -1 } } },
+        { text = "He's Scourge. Mercy has nothing to do with it.", next = "BACK", reply = "That's the Dark Lady's orders in your mouth, and perhaps that's the right way to sound. I only wish I could believe it as easily as you do.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -179,7 +179,7 @@ P:NPC {
     grievance = {
       { id = "dp_gv", text = "You've given me cause to watch you. I will." },
     },
-    background = { { id = "tp_bg", text = "I was a soldier before, and I'm a soldier now. What happened in between isn't worth the telling." } },
+    background = { { id = "tp_bg", text = "I soldiered before, and I'm a soldier now. What happened in between isn't worth the telling." } },
     advice = { { id = "tp_ad", text = "Never turn your back on a corpse until you've seen it fall over twice, because in Tirisfal once is a habit, not a promise." } },
     scarlet_crusade = { { id = "tp_scarlet", text = "Executor Zygand worries about the Crusade, and he's right to. I worry about the Scourge, because they never stop coming and they never get tired." } },
     scourge = { { id = "tp_scourge", text = "The mindless shamble up this road every few nights, and I cut them down like a farmer cuts wheat. It would be good to fight something that fought back properly, now and then." } },

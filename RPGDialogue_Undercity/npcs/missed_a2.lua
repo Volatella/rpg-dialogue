@@ -312,7 +312,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Good, watch Tyler's feet with me; you're the only one here who listens." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Did you learn to watch the feet yet, or are you still staring at the blades?" },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Did you learn to watch the feet yet, or are you still staring at the blades?" },
     { id = "g_default", text = "If you've come to watch, watch Tyler's feet. Everyone here stares at the blades, and they miss the whole of it." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the rail? Then you've sense, or at least a taste for blood, and either will do." },
     { id = "g_warrior", when = { class = "WARRIOR" }, text = "Warrior? Good, then you can tell Andrew that I'm right about footwork, since he won't hear it from me." },
@@ -927,6 +927,6 @@ P:NPC {
     tyler = { { id = "ytp_tyler", text = "Tyler fights like a man with nothing to lose, which is half true." } },
     brother_malach = { { id = "ytp_malach", text = "Malach pays in silver and sermons. I keep the silver." } },
     background = { { id = "tp_bg", text = "I carried a spear for Lordaeron, and I died holding it. They gave me a sword when I got up, and I've not been idle since." } },
-    _none = { { id = "tp_none", text = "I don't know. I watch the gate, and that takes all the attention I have." } },
+    _none = { { id = "tp_none", text = "Can't say. I watch the gate, and that takes all the attention I have." } },
   },
 }

@@ -291,7 +291,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "wailing_caverns" } } } },
     },
     druid = {
-      lines = { { id = "dr_default", text = "I hope you will, because I'm no druid myself. I followed Naralex for his purpose, not his gift. If you can feel what's in a hide that I can only see, sit down by the rack and tell me, and I'll write down every word." } },
+      lines = { { id = "dr_default", text = "Please do, because I'm no druid myself. I followed Naralex for his purpose, not his gift. If you can feel what's in a hide that I can only see, sit down by the rack and tell me, and I'll write down every word." } },
       choices = { { text = "I'll look them over with you. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     nightelf = {
@@ -513,7 +513,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I am a disciple of Naralex, the last of us who still walks these caverns with a clear mind. I have the means to wake him, but not the strength to fight my way to him alone, and my shan'do has slept too long already." },
+        { id = "h_default", key = true, text = "Of all Naralex's disciples, I am the last who still walks these caverns with a clear mind. I have the means to wake him, but not the strength to fight my way to him alone, and my shan'do has slept too long already." },
         { id = "h_cleared", when = { cleared = "Wailing Caverns" }, text = "You came back. I feel him stirring more each time someone reaches his chamber, as if the nightmare loosens a little with every blow struck against it." },
       },
       again = {

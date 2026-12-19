@@ -86,7 +86,7 @@ P:Views { topic = "steamwheedle", views = {
     { id = "b", text = "Polite's the part that matters. The Venture Company would just take the boots and leave you the feet, if you were lucky." },
   } },
   { id = "profit", text = "Wherever there's coin to be had, I'd rather be on their side.", fx = { align = { honor = -1 }, opinion = { steamwheedle = "profit" }, trait = { greedy = 1 } }, replies = {
-    { id = "a", text = "You sound like a goblin already, {class}. Gadgetzan's full of folk who thought so and ended up owing the Cartel." },
+    { id = "a", text = "That's goblin talk, {class}. Gadgetzan's full of folk who thought so and ended up owing the Cartel." },
     { id = "b", text = "Their side's a ledger, and it only has one name at the top. Still, I can't fault the thinking." },
   } },
 } }
@@ -134,7 +134,7 @@ P:Views { topic = "grimtotem", views = {
     { id = "b", text = "Lost is a heavy word for a whole clan. Their children didn't choose anything at all." },
   } },
   { id = "watch", text = "Magatha sits too close to Cairne for my liking.", fx = { opinion = { grimtotem = "distrust" }, trait = { cautious = 1 }, align = { honor = 1 } }, replies = {
-    { id = "a", text = "You're not the only one who thinks so. Thunder Bluff has long ears, though, so say it softly there." },
+    { id = "a", text = "Others think the same, but Thunder Bluff has long ears, so say it softly there." },
     { id = "b", when = { faction = "Alliance" }, text = "Tauren politics are a long way from here, friend, but a schemer at a chieftain's elbow is never good news for anyone." },
   } },
   { id = "fight", text = "They want a fight, so I'll give them one.", fx = { opinion = { grimtotem = "hate" }, trait = { brave = 1 } }, replies = {
@@ -259,7 +259,7 @@ P:Views { topic = "uldaman", views = {
     { id = "b", when = { race = "Dwarf" }, text = "Shut? It's our own beginnings in that stone, {g:lad|lass}! No dwarf worth his beard would leave it.", fx = { affinity = -1 } },
   } },
   { id = "darkiron", text = "If the Dark Irons want it, someone had better get there first.", fx = { opinion = { uldaman = "race" }, trait = { practical = 1 } }, replies = {
-    { id = "a", text = "Aye, that's the size of it. Whatever's in Uldaman, a Dark Iron should never be the one holding it." },
+    { id = "a", text = "That's about the size of it. Whatever's in Uldaman, a Dark Iron should never be the one holding it." },
     { id = "b", when = { faction = "Horde" }, text = "First, aye, and before the dwarves too. The Badlands aren't theirs, whatever their maps say." },
   } },
 } }

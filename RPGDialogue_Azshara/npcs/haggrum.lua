@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Lok'tar, friend! Sit, sit, find a rock that isn't wet, and tell me how you've been; Ag'tor will pretend not to listen." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Find yourself a rock if you like, but I'll not pretend I'm in a smiling mood today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hrmph. Find yourself a rock if you like, but I'll not pretend I'm in a smiling mood today." },
     { id = "g_op_ashenvale", when = { gossip = { topic = "ashenvale", stance = "wrong" } }, text = "My brother says you think the elves have the right of it in Ashenvale. He didn't shout, which means he's been thinking the same thing, so thank you for giving him something to frown about besides me." },
     { id = "g_default", text = "Lok'tar, friend! Sit, if you can find a rock that isn't wet." },
     { id = "g_betrayed", when = { questActive = TODO_QUEST("Betrayed") }, text = "My brother's sent you after the elf who betrayed us, hasn't he? Good. Bring her down, and I'll smile twice as wide." },

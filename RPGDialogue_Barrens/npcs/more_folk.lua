@@ -73,7 +73,7 @@ P:NPC {
     kz_pr_more = {
       lines = { { id = "kz_pr_more_l", text = "And then they'd have taken one of ours to bargain back, and the gulch would be all hostages and no fighting. I've seen where that road goes, soldier, and it ends with nobody trading anything. Fight them hard, and give back what you take." } },
       choices = {
-        { text = "Maybe you're right.", next = "BACK", reply = "I'm a quartermaster. I'm right about what things cost." },
+        { text = "Maybe you're right.", next = "BACK", reply = "Quartermasters are always right about what things cost." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -338,7 +338,7 @@ P:NPC {
     cairne = { { id = "tp_cairne", text = "Cairne Bloodhoof gathered the wandering tribes and gave them a home. My mother named her loom for him, though she would never have told him so." } },
     earth_mother = { { id = "tp_em", text = "She clothes the plains in grass each spring and asks nothing for it. I try to remember that when I set my prices." } },
     thrall = { { id = "tp_thrall", text = "The orc Warchief stood with Cairne against the centaur when he owed us nothing. I sew for his people gladly." } },
-    _none = { { id = "tp_none", text = "I'm only a clothier, traveler. Ask someone wiser." } },
+    _none = { { id = "tp_none", text = "I sew cloth, traveler, not answers. Ask someone wiser." } },
   },
 }
 
@@ -633,7 +633,7 @@ P:NPC {
     oases = { { id = "tp_oases", text = "The Forgotten Pools, the Lushwater and the Stagnant Oasis. All three too green, and Tonga Runetotem wants to know why." } },
     ratchet = { { id = "tp_ratchet", text = "Goblin rum comes up from there, and it's good, and it's dear. They say a ship sank. A ship always sank." } },
     thrall = { { id = "tp_thrall", text = "The Warchief drank from my barrel when he rode through to Thunder Bluff. Water, mind. I respected him for it." } },
-    _none = { { id = "tp_none", text = "I don't know, but have a drink and maybe you'll stop caring." } },
+    _none = { { id = "tp_none", text = "Beats me, but have a drink and maybe you'll stop caring." } },
   },
 }
 
@@ -701,7 +701,7 @@ P:NPC {
       },
     },
     ratchet = {
-      lines = { { id = "ra_default", text = "It is the one town on this coast where I am judged solely on whether my coin is good. In Stormwind my kind practise in a cellar beneath a tavern. In Orgrimmar we are kept in a cleft and watched. Here I have a window, a sea view, and neighbours who think a demon is merely an unusual employee." } },
+      lines = { { id = "ra_default", text = "Ratchet is the one town on this coast where I am judged solely on whether my coin is good. In Stormwind my kind practise in a cellar beneath a tavern. In Orgrimmar we are kept in a cleft and watched. Here I have a window, a sea view, and neighbours who think a demon is merely an unusual employee." } },
       choices = {
         { text = "You left Stormwind by choice, then.", next = "ratchet2" },
         { text = "Let's talk about something else.", next = "BACK" },
@@ -979,7 +979,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I am a warrior of the Ragetotem, and I have stood where I was needed for more winters than I count. That is all a warrior's story should be." } },
+    background = { { id = "tp_bg", text = "The Ragetotem raised me a warrior, and I have stood where I was needed for more winters than I count. That is all a warrior's story should be." } },
     advice = { { id = "tp_ad", text = "Do not chase the one that runs. Among the silithid, and among most enemies, it is running toward its friends." } },
     silithid = { { id = "tp_silithid", text = "They came up through the Field of Giants and they are still coming. I do not think the Barrens is where they began, or where they mean to stop." } },
     quilboar = { { id = "tp_quilboar", text = "The Bristleback are a foe I understand. They want land and they fight for it, as we once did. I do not hate them, and I do not yield to them." } },
@@ -1052,7 +1052,7 @@ P:NPC {
       },
       choices = {
         { text = "Let him go. Even a quilboar deserves his freedom.", next = "BACK", reply = "He would not go. But I am glad someone thinks of it.", fx = { align = { honor = 1 } } },
-        { text = "Keep him caged. He's useful there.", next = "BACK", reply = "That is the camp's thinking, and he seems to agree with it.", fx = { align = { honor = -1 } } },
+        { text = "Keep him caged. He's useful there.", next = "BACK", reply = "The camp thinks the same, and he seems to agree with it.", fx = { align = { honor = -1 } } },
         { text = "He asks to stay. That settles it.", next = "BACK" },
       },
     },
@@ -1150,7 +1150,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I am a brave of Taurajo, with a mate and a young son in the camp behind me. That is reason enough to watch a road." } },
+    background = { { id = "tp_bg", text = "My mate and young son sleep in the camp behind me, here at Taurajo. That is reason enough to watch a road." } },
     advice = { { id = "tp_ad", text = "Count the wheels. When fewer carts come by than yesterday, something up the road has changed." } },
     quilboar = { { id = "tp_quilboar", text = "The Bristleback were always here, and we always skirmished. This boldness is new. Something in Razorfen is driving them." } },
     silithid = { { id = "tp_silithid", text = "Ask Ruga Ragetotem. I only know that the ground at the Field of Giants is not where I left it." } },
@@ -1346,7 +1346,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite customer! Sit down, sit down, Duhng's had the pot on since sunrise and you'll eat before you say a word." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The stew's on and you can pay for a bowl like anyone else, but don't expect a seat by the fire." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. The stew's on and you can pay for a bowl like anyone else, but don't expect a seat by the fire." },
     { id = "g_default", text = "Come in, sit, mind the low beam. Nobody leaves Grub's hungry, and nobody leaves without an opinion on the stew." },
     { id = "g_cook", when = { profession = "Cooking" }, text = "You've a cook's hands, I can tell by the scars. Good! Then you'll know why I'm in a foul mood about my larder." },
     { id = "g_back", when = { metBefore = true }, text = "Back at my table! Duhng, another bowl. Sit, sit." },
@@ -1685,7 +1685,7 @@ P:NPC {
         { id = "x4_why2_1", text = "Sometimes, when the wind smells of rain and I remember my mother's oven at Bloodhoof. But Moorane bakes for the tauren who pass through, and I bake for the orcs, and between us nobody on this road goes without." },
       },
       choices = {
-        { text = "That's a good way to share a road.", next = "BACK", reply = "That is the Earth Mother's way, friend. She feeds every mouth she can." },
+        { text = "That's a good way to share a road.", next = "BACK", reply = "The Earth Mother would have it so, friend. She feeds every mouth she can." },
         { text = "Moorane must miss you.", next = "BACK", reply = "She does, though she will say she misses my firewood more." },
       },
     },
@@ -2437,7 +2437,7 @@ P:NPC {
     quilboar = { { id = "tp_quilboar", text = "The Razormane take the cart horses and leave the load. I've bought my own coal back off the roadside twice." } },
     ratchet = { { id = "tp_ratchet", text = "The goblins sell everything I need and know exactly how badly I need it. I respect them for it, and it costs me dearly." } },
     thrall = { { id = "tp_thrall", text = "The Warchief wants the Crossroads held. I'd like him to want the road to it held as well." } },
-    _none = { { id = "tp_none", text = "I don't know. If it isn't in my ledger, I've not given it thought." } },
+    _none = { { id = "tp_none", text = "Not a clue. If it isn't in my ledger, I've not given it thought." } },
   },
 }
 
@@ -2930,7 +2930,7 @@ P:NPC {
     w5_masters2 = {
       lines = { { id = "w5_masters2_l", text = "I drive them back to what is fair, and not a copper past it. A caravan master cheated every season stops coming, and then the hides rot here. But a caravan master who cheats me once learns quickly that I remember, and that my smile is not my price." } },
       choices = {
-        { text = "Fair, and not a copper past it. That's the right line.", next = "BACK", reply = "That is the only line that keeps both of us coming back next season.", fx = { align = { honor = 1 } } },
+        { text = "Fair, and not a copper past it. That's the right line.", next = "BACK", reply = "Only that line keeps both of us coming back next season.", fx = { align = { honor = 1 } } },
         { text = "Drive them as hard as they drive you.", next = "BACK", reply = "I could, and the camp would be richer for a season, and poorer for every season after.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -3600,7 +3600,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Next! Oh, it's you. Welcome back, friend. Your vault is safe." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Next! State your business. Hands on the counter." },
     { id = "g_default", text = "Next! Step up, state your business, and keep your hands on the counter where I can count 'em, friend, it's nothin' personal." },
-    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. Good, good, a known face. Your box is exactly as ya left it, I checked it this mornin', and again after lunch." },
+    { id = "g_back", when = { metBefore = true }, text = "Phew, it's you. Good, good, a known face. Your box is exactly as ya left it, I checked it this mornin', and again after lunch." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Whoa, whoa, not so close to the grille, pal. I know your line of work, I'm insured against your line of work, and the premiums are murder." },
     { id = "g_away", when = { away = 14 }, text = "Ya haven't been by in weeks! I was about to file your account under dormant, which is a whole lotta paperwork, so thanks for showin' up." },
   },
@@ -3794,7 +3794,7 @@ P:NPC {
       lines = { { id = "w5_shop2_l", text = "Close enough to taste, far enough to starve. The Cartel would loan me the rest tomorrow, at their rates. Or I keep scrapin' coin out of this corner for another three years and build it clean, with nobody owning a brick of it but me." } },
       choices = {
         { text = "Save and build it clean. A debt-free sign reads better.", next = "BACK", reply = "My gut agrees. My gut is also very tired of this corner.", fx = { align = { honor = 1 } } },
-        { text = "Take the loan. Three years is a lot of rent.", next = "BACK", reply = "You sound like the Cartel's loan man, and he sounds very convincing.", fx = { align = { honor = -1 } } },
+        { text = "Take the loan. Three years is a lot of rent.", next = "BACK", reply = "That's the Cartel's loan man talkin', and he sounds very convincing.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -4474,7 +4474,7 @@ P:NPC {
     third = "{name} met Acolyte Fenrick, a young human warlock studying under Strahad Farsan in Ratchet.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Oh, it's you. You may step over the chalk; I trust you." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, good, a friend. You may step over the chalk; I trust you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Please mind the chalk. Please." },
     { id = "g_default", text = "Please mind the chalk, if you would. I have redrawn that line three times today, and Master Strahad notices if it is a hair out of true." },
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "You practise the art as well, I can tell by how you looked at the circle before you looked at us. Are you here for the master, or for one of the others?" },
@@ -4525,7 +4525,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm a warlock. My imp is just as rude.", when = { class = "WARLOCK" }, next = "BACK", reply = "We are both in good company, I suppose. Or bad company. It is hard to tell.", fx = { affinity = 1 } },
-        { text = "Demons know more than they should.", next = "BACK", reply = "That is the first lesson, and the master says it is also the last." },
+        { text = "Demons know more than they should.", next = "BACK", reply = "You've learned the first lesson, and the master says it is also the last." },
       },
     },
     hello = {
@@ -4782,7 +4782,7 @@ P:NPC {
     burning_blade = { { id = "tp_blade", text = "Orcs who took the Legion's leash back in their own teeth. I would burn every one of them, and I know how." } },
     thrall = { { id = "tp_thrall", text = "He broke the demon's hold on us. Everything I learn in this room, I learn so that it can never be set again." } },
     warsong = { { id = "tp_warsong", text = "I was with them in Ashenvale when Hellscream drank and when he died. Do not ask me more than that." } },
-    _none = { { id = "tp_none", text = "I don't know, and I've a point to hold." } },
+    _none = { { id = "tp_none", text = "Not my concern. I've a point to hold." } },
   },
 }
 
@@ -5011,7 +5011,7 @@ P:NPC {
       },
     },
     w5_change2 = {
-      lines = { { id = "w5_change2_l", text = "That is the question I put to myself each time a hunter climbs this hill. Kalldan says the patterns are a way to make some good of what the dream ruined. I say a craftsman who cannot tell which hides are safe should not be sold them." } },
+      lines = { { id = "w5_change2_l", text = "I put that question to myself each time a hunter climbs this hill. Kalldan says the patterns are a way to make some good of what the dream ruined. I say a craftsman who cannot tell which hides are safe should not be sold them." } },
       choices = {
         { text = "Keep the dangerous hides out of trade. Someone must decide.", next = "BACK", reply = "Then the deciding falls to me, and I do not much like the weight of it. But you are right.", fx = { align = { order = 1 } } },
         { text = "Let each crafter judge the hide for themselves.", next = "BACK", reply = "Many would judge well. It is the one who does not that I lie awake over.", fx = { align = { order = -1 } } },

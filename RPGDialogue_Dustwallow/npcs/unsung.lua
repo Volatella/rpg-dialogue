@@ -434,7 +434,7 @@ P:NPC {
 
   topics = {
     jaina = { { id = "tp_ktjaina", text = "She was right about her father, and I'll never forgive her for it, nor stop working for her." } },
-    background = { { id = "tp_bg", text = "I was a shieldsmith in Kul Tiras before I followed Lady Jaina's ships here. The work's the same, but the weather's worse." } },
+    background = { { id = "tp_bg", text = "In Kul Tiras I made shields, before I followed Lady Jaina's ships here. The work's the same, but the weather's worse." } },
     advice = { { id = "tp_ad", text = "Oil it every night, or don't bother buying it." } },
     theramore = { { id = "tp_theramore", text = "Theramore eats armor, plain and simple. The damp gets into every rivet and every strap, and I spend half my days scraping rust off soldiers." } },
     onyxia = { { id = "tp_onyxia", text = "Dragonfire warps a plate so it'll never sit right again, and I've seen enough of that from the south to know it. A good shield buys you a breath, and that's all it buys you." } },
@@ -509,7 +509,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Short swords and daggers, mostly, balanced for a quick hand rather than a heavy arm. The marsh's raptors are fast, so a slow blade gets you killed, so I send folk out with something they can trust in the fog." } },
       choices = {
-        { text = "A good blade, used fairly, is worth any price.", next = "BACK", reply = "Then I'll sell you one I'm proud of. Feel the balance on this one, and tell me it isn't worth the silver.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A good blade, used fairly, is worth any price.", next = "BACK", reply = "Let me sell you one I'm proud of, then. Feel the balance on this one, and tell me it isn't worth the silver.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The quick strike is all that matters. Fair has no place in fog.", next = "BACK", reply = "A rogue's answer, and I'll not argue with it. Quick it is, then, and balanced.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Piter.", next = "BACK" },
       },
@@ -558,7 +558,7 @@ P:NPC {
       },
       choices = {
         { text = "You should ask. A smith shares the blame for his blades.", next = "BACK", reply = "Maybe I should, and maybe I will, now you've said it. Hans would agree with you, I think.", fx = { align = { order = 1 } } },
-        { text = "You're right. A blade's a blade, Piter.", next = "BACK", reply = "Then I'll not lose sleep over it. Thank you for not judging me, friend.", fx = { align = { order = -1 } } },
+        { text = "You're right. A blade's a blade, Piter.", next = "BACK", reply = "Good. I'll not lose sleep over it. Thank you for not judging me, friend.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -637,7 +637,7 @@ P:NPC {
     },
     horde_last = {
       lines = {
-        { id = "hl_default", text = "I hope so, but I'm not betting the shop on it. The Shady Rest burned not far up the road, and folk are still arguing over whose doing it was, and that sort of thing has a way of turning into a war." },
+        { id = "hl_default", text = "Maybe so, but I'm not betting the shop on it. The Shady Rest burned not far up the road, and folk are still arguing over whose doing it was, and that sort of thing has a way of turning into a war." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },

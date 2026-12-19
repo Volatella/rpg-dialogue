@@ -359,7 +359,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Friend, come in! I've a stave of Elwynn yew drying in the back with your name all but carved on it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The bows are on the rack, and I'll thank you not to bend them for fun." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. Yes. Welcome, I suppose. The bows are on the rack, and I'll thank you not to bend them for fun." },
     { id = "g_default", text = "Bows and arrows, friend, the finest yew this side of the Greymane Wall!" },
     { id = "g_back", when = { metBefore = true }, text = "Did that bow serve you well? Of course it did." },
   },
@@ -436,7 +436,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll choose the bow that suits me, not the grand one.", next = "BACK", reply = "Good, friend. That's the hunter who lives long enough to buy a second bow from me.", fx = { align = { order = 1 } } },
-        { text = "I want the biggest bow you've got.", next = "BACK", reply = "Then I'll sell you the biggest, friend, and I'll see you back here in a week for a smaller one.", fx = { align = { order = -1 } } },
+        { text = "I want the biggest bow you've got.", next = "BACK", reply = "The biggest it is, friend, and I'll see you back here in a week for a smaller one.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -453,7 +453,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Every knight in the old wars rode with archers behind him, though you'd never know it from the statues. The bows soften the line, the knights break it, and the bards remember only the knights." } },
       choices = {
-        { text = "Then the archers deserve their share of the glory.", next = "BACK", reply = "You're the first knight to say so, friend. I'll tell the archers at the Barracks.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then the archers deserve their share of the glory.", next = "BACK", reply = "No knight has said so before you, friend. I'll tell the archers at the Barracks.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Knights break the line. The glory goes where it's earned.", next = "BACK", reply = "Maybe so, friend, but the knights still ride home on the archers' work. I'll leave it there.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -572,7 +572,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "It's how I put food on the table, dear, and the brides want roses in winter whether the roses agree or not. I don't think it's cruel, but I wouldn't want a druid telling me otherwise in front of the whole Trade District." } },
       choices = {
         { text = "Tell your customers the truth, Felicia. The roses are forced.", next = "BACK", reply = "Honest? To a bride in winter? Oh, dear, I'd lose half my custom by spring.", fx = { align = { honor = 1 } } },
-        { text = "Your secret's safe. A little lie keeps everyone happy.", next = "BACK", reply = "You're a dear. The brides are happy, and the roses forgive me eventually.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Your secret's safe. A little lie keeps everyone happy.", next = "BACK", reply = "Oh, bless you. The brides are happy, and the roses forgive me eventually.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

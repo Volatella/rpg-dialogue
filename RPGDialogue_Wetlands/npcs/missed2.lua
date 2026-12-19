@@ -501,7 +501,7 @@ P:NPC {
     tarrel = { { id = "ythomas_tp_tarrel", text = "Tarrel Rockweaver says I dig like a human. I say he digs like a dwarf who's never seen a bog." } },
     deepwater = { { id = "ythomas_tp_deepwater", text = "The Deepwater Tavern's warm, dry, and Helbrek pours a fair pint." } },
 
-    background = { { id = "tp_bg", text = "I'm a labourer for the keep. I dig, I haul, and I get blamed when it rains." } },
+    background = { { id = "tp_bg", text = "I labour for the keep. I dig, I haul, and I get blamed when it rains." } },
     _none = { { id = "tp_none", text = "No idea, friend. I only know what's at the end of a shovel." } },
   },
 }
@@ -675,7 +675,7 @@ P:NPC {
     thelsamar = { { id = "ymounta_tp_thelsamar", text = "Thelsamar's a fine wee town wi' a proper inn. Tell 'em Thar sent ye." } },
     fog = { { id = "ymounta_tp_fog", text = "The fog rolls in off the marsh at night. When it does, keep yer back tae the wall." } },
 
-    background = { { id = "tp_bg", text = "I'm a mountaineer of Ironforge, posted tae the Dun Algaz pass." } },
+    background = { { id = "tp_bg", text = "My post is the Dun Algaz pass, an' I hold it for Ironforge." } },
     dragonmaw = { { id = "tp_dm", text = "Orcs in the hills an' the tunnels. Keep tae the road an' ye'll likely nae meet them." } },
     _none = { { id = "tp_none", text = "Nae my post, nae my business. Ask in Menethil or Thelsamar." } },
   },
@@ -826,7 +826,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I'm a rifleman of Ironforge, wi' Longbraid's company. We lost the Span, an' we mean tae have it back." } },
+    background = { { id = "tp_bg", text = "I carry a rifle in Longbraid's company. We lost the Span, an' we mean tae have it back." } },
     thandol_span = { { id = "tp_ts", text = "The great bridge north o' here. The Dark Irons mined it, an' my friends were on it." } },
     dark_iron = { { id = "tp_di", text = "Traitors tae every other dwarf since the War o' the Three Hammers. They hold Dun Modr now." } },
     _none = { { id = "tp_none", text = "I dinnae ken, {class}. Ask Longbraid, if he'll talk." } },
@@ -847,7 +847,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you again! I've a few new bits on the wagon, and you're the only one I'd let take a proper look." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Stand well back from the wagon, and I mean well back." },
     { id = "g_default", text = "That's close enough, friend! This is my wagon, and I'm only saying so because people keep looking at it." },
-    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. You can stand there, but the wagon is still mine." },
+    { id = "g_back", when = { metBefore = true }, text = "Still hanging about? You can stand there, but the wagon is still mine." },
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
@@ -967,7 +967,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I'm a travelling man with a wagon. I pick things up, I hear things, and I keep moving." } },
+    background = { { id = "tp_bg", text = "I've a wagon and no fixed home. I pick things up, I hear things, and I keep moving." } },
     dragonmaw = { { id = "tp_dm", text = "Orcs at Angerfang, east of here. They've been hitting the caravans." } },
     explorers_league = { { id = "tp_el", text = "The dwarves who dig things up. They left a lot behind at Whelgar's when the raptors came." } },
     _none = { { id = "tp_none", text = "I haven't heard a thing about that, and I hear most things. It's not about my wagon, is it?" } },

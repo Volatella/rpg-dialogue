@@ -196,7 +196,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You're not like the rest of Lexlort's dogs. You might even understand why a smart orc picks the winning side." },
+      { id = "dp_rg", text = "The rest of Lexlort's dogs aren't like you. You might even understand why a smart orc picks the winning side." },
     },
     grievance = {
       { id = "dp_gv", text = "You've made an enemy of me, and the Blackrock have long arms. Remember that when you sleep." },

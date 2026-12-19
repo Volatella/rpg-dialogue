@@ -175,7 +175,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I lit candles in a chapel once, and now I light them here. The walls are different and the prayers are harder, but the candles are the same." } },
     advice = { { id = "tp_ad", text = "Pray even when you don't believe. The Light doesn't seem to mind, and neither will you, in time." } },
-    _none = { { id = "tp_none", text = "I don't know, child. I only know what comes when I call it." } },
+    _none = { { id = "tp_none", text = "That I cannot say, child. I only know what comes when I call it." } },
   },
 }
 
@@ -244,7 +244,7 @@ P:NPC {
         { id = "fzfl_default", text = "So I tell myself, and so I do it, even when the bier is empty and my voice is the only thing in the chapel. If the Light is listening, it hears the names, and if it isn't, well, I've had worse audiences." },
       },
       choices = {
-        { text = "It's listening, Father.", next = "BACK", reply = "I hope it's taking notes, because some of those names are hard to spell.", fx = { affinity = 1 } },
+        { text = "It's listening, Father.", next = "BACK", reply = "With luck it's taking notes, because some of those names are hard to spell.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -551,7 +551,7 @@ P:NPC {
   },
 
   topics = {
-    _none = { { id = "tp_none", text = "That is not a matter of faith, and so not a matter for me. Bring me a question about the soul, and you'll have my full attention." } },
+    _none = { { id = "tp_none", text = "Faith has nothing to do with that, so neither do I. Bring me a question about the soul, and you'll have my full attention." } },
   },
 }
 

@@ -51,7 +51,7 @@ P:NPC {
           text = "A druid; good. You'll understand that cutting down a creature of the forest is never a light thing, even when it's the only kindness left." },
       },
       again = {
-        { id = "h_again", text = "I'm only sorting seeds, friend, so I've time to talk." },
+        { id = "h_again", text = "Sorting seeds is slow work, friend, so I've time to talk." },
         { id = "h_again2", text = "Talking is better than staring at these tumors." },
       },
       choices = {
@@ -78,7 +78,7 @@ P:NPC {
     },
     sickness_where = {
       lines = {
-        { id = "sw_default", text = "That is the question Denalan has been chasing for months. Wellspring Lake, north of Dolanaar, is the worst of it, so whatever feeds it is near there, or flows down from there." },
+        { id = "sw_default", text = "Denalan has been chasing that question for months. Wellspring Lake, north of Dolanaar, is the worst of it, so whatever feeds it is near there, or flows down from there." },
       },
       choices = {
         { text = "The source might be in the tree itself.", next = "sickness_tree" },
@@ -92,7 +92,7 @@ P:NPC {
       },
       choices = {
         { text = "Then someone has to say it plainly.", next = "BACK", reply = "Plainly, then, and I hope your voice carries further than mine has. The Enclave hears a truth more easily from a stranger than from one of its own.", fx = { align = { order = -1 } } },
-        { text = "Bring proof first. Rumour helps no one.", next = "BACK", reply = "You sound like the elders, and in this you are right, which stings a little. Bring me seeds and I will bring the Arch Druid the proof.", fx = { align = { order = 1 } } },
+        { text = "Bring proof first. Rumour helps no one.", next = "BACK", reply = "The elders would say the same, and in this you are right, which stings a little. Bring me seeds and I will bring the Arch Druid the proof.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "teldrassil" } } },
       },
     },

@@ -100,7 +100,7 @@ P:Pool {
   topics = {
     knows = {
       { id = "kn1", text = "News travels with the goods, and I unpack both. Here's what came in with the last load." },
-      { id = "kn_warm", when = { disposition = { min = 65 } }, text = "You're a good customer, so I'll throw this in for nothing: everything I've heard across this table." },
+      { id = "kn_warm", when = { disposition = { min = 65 } }, text = "Good customers get a little extra, so I'll throw this in for nothing: everything I've heard across this table." },
       { id = "kn_cold", when = { disposition = { max = 34 } }, text = "Talk costs nothing, which is exactly what I'll spend on it. Ask about one of these, and then buy something." },
     },
     trade = {
@@ -197,7 +197,7 @@ P:Pool {
       { id = "ad_druid", when = { class = "DRUID" }, text = "Spend time in every shape, not only the one you like best. The wild punishes a druid who knows one trick." },
     },
     background = {
-      { id = "bg1", text = "I was a student once, and a bad one, which is what makes me a good teacher now, and my own teacher would laugh to hear me say it." },
+      { id = "bg1", text = "Once I was a student, and a bad one, which is what makes me a good teacher now, and my own teacher would laugh to hear me say it." },
       { id = "bg2", text = "I fought for years before I taught, and the ones I trained beside are mostly in the ground now, so I teach what killed them." },
     },
   },
@@ -553,7 +553,7 @@ P:Pool {
       { id = "ad1", text = "Read the whole job before you take it, because the part at the bottom of the page is usually the part that bites." },
       { id = "ad2", text = "Come back and tell me when it's done, even if it went badly. I'd rather know the truth than guess at it." },
       { id = "ad_low", when = { band = { "Greenhorn", "Blooded" } }, text = "Start with the small jobs near town, {class}, because the far ones are on my list for a reason." },
-      { id = "ad_warm", when = { disposition = { min = 65 } }, text = "You're one of the few I don't worry about once you're out of sight, and that's high praise from me." },
+      { id = "ad_warm", when = { disposition = { min = 65 } }, text = "Once you're out of sight, I don't worry about you, and few earn that from me, so take it as high praise." },
     },
     background = {
       { id = "bg1", text = "I used to do the work myself, until my knees gave out and my patience didn't, so now I send others." },

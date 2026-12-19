@@ -88,7 +88,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Hiding? Me? I'm simply keeping out of the way of an engineer with too much spare fur and not enough sense, darling. If you see it creaking about, you could always give it a nudge into a snowdrift, and I'd never tell a soul who did it, not even for money." } },
       choices = {
-        { text = "I'll warn you if it comes, fair and square.", next = "BACK", reply = "You're a dear, and I'll remember it, darling, I always remember a favour. Just shout loud enough that I hear you over my own screaming.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll warn you if it comes, fair and square.", next = "BACK", reply = "What a dear, and I'll remember it, darling, I always remember a favour. Just shout loud enough that I hear you over my own screaming.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll tip it over myself. Sounds like fun.", next = "BACK", reply = "Oh, would you? Darling, that would make my whole winter, and Umi's face would be priceless. I'll pretend I never asked.", fx = { align = { honor = -1 } } },
         { text = "I'll stay out of this one.", next = "BACK" },
       },
@@ -485,7 +485,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "No, I don't, though I've tried to, and it's harder with that thing standing there and that sulphur smell coming off it. The men who brought the plague to Lordaeron dabbled in the same things you do, but if you've seen Darrowshire, I'd hear it from anyone, even you and your servant." },
       },
       choices = {
-        { text = "Fear is fair. I'll prove I'm nothing like the Cult.", next = "BACK", reply = "Then I'll try to see it, I promise you. Only you'll understand if I watch your little friend more closely than I watch you.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Fear is fair. I'll prove I'm nothing like the Cult.", next = "BACK", reply = "I'll try to see it, I promise you. Only you'll understand if I watch your little friend more closely than I watch you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power is power. The Cult just used it badly.", next = "BACK", reply = "That's exactly what they said, I think, before the plague. Please be careful with it, for all our sakes.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -584,7 +584,7 @@ P:NPC {
           text = "You're a warrior, aren't you? Darrowshire had soldiers once, good ones, who stood against the dead in the streets, but I've never heard who came out again." },
         { id = "h_huntcl", when = { ["not"] = { questDone = TODO_QUEST("Sister Pamela") }, class = "HUNTER" },
           text = "You look like someone who can find a trail where nobody else sees one. I wonder if you could find anything left of the road my family took out of Darrowshire." },
-        { id = "h_shamancl", when = { class = "SHAMAN", faction = "Horde" }, text = "You're a shaman? I've never met one, though I've heard the orcs who speak to spirits are gentler than the ones I was taught to fear as a girl." },
+        { id = "h_shamancl", when = { class = "SHAMAN", faction = "Horde" }, text = "A shaman? I've never met one, though I've heard the orcs who speak to spirits are gentler than the ones I was taught to fear as a girl." },
         { id = "h_magecl", when = { class = "MAGE" },
           text = "You're a mage? Then perhaps you've been to Dalaran, or what's left of it. My family used to say the city's light could be seen from the hills on a clear night." },
         { id = "h_roguecl", when = { ["not"] = { questDone = TODO_QUEST("Sister Pamela") }, class = "ROGUE" },
@@ -604,7 +604,7 @@ P:NPC {
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest of the Horde. If you're one of the Forsaken, I'll ask you plainly whether you ever walked near Darrowshire, and I'll try to bear whatever answer you give." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "I've heard druids can make dead ground grow again, and I can't stop wondering whether that could ever reach the fields around Darrowshire." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin, and one of the Forsaken. My father said the Silver Hand would never let Lordaeron fall, and now here you stand, one of Lordaeron's dead, with the Light still on you." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "You're a shaman? I was raised in Darrowshire to think only orcs called on spirits, and here you are, as kind-faced as anybody." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, here in Everlook? I was raised in Darrowshire to think only orcs called on spirits, and here you are, as kind-faced as anybody." },
       },
       again = {
         { id = "h_again", text = "Is there something else? I don't mind talking; it passes the time." },
@@ -891,7 +891,7 @@ P:NPC {
         { id = "h_apaladin", when = { class = "PALADIN" },
           text = "You clank like a cart of scrap, paladin. The Light means little to a Dark Iron, ant, but your armour is decent work, so I will grant you a minute." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "Robes, in this cold. Pray all you like, ant, but no god ever tempered a blade, and I've no time for anything that can't." },
-        { id = "h_druidcl", when = { class = "DRUID" }, text = "You're the sort that sleeps in trees. You'll find nothing here for you, ant, unless you've learned to bend a forge to your will the way you bend your shape." },
+        { id = "h_druidcl", when = { class = "DRUID" }, text = "So, a tree-sleeper. You'll find nothing here for you, ant, unless you've learned to bend a forge to your will the way you bend your shape." },
       },
       again = {
         { id = "h_again", text = "Still here? Then say what you want." },

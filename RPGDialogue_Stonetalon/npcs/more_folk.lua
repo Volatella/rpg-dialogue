@@ -508,7 +508,7 @@ P:NPC {
       },
       choices = {
         { text = "At least you're honest about it.", next = "BACK", reply = "Honesty's free, pal. It's about the only thing here that is.", fx = { align = { honor = 1 } } },
-        { text = "Business is business. I respect that.", next = "BACK", reply = "Now there's a customer after my own heart. I'd give ya a discount if I was allowed, which I ain't.", fx = { align = { honor = -1 } } },
+        { text = "Business is business. I respect that.", next = "BACK", reply = "A customer after my own heart, finally. I'd give ya a discount if I was allowed, which I ain't.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

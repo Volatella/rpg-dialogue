@@ -120,7 +120,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "You're welcome in the Lion's Pride, same as anybody. I'd only ask you not to turn into anything too large, because the floorboards are old." } },
       choices = {
         { text = "I'll keep my shape. It's your house.", next = "BACK", reply = "That's good of you, and the floorboards thank you too. Sit wherever you like, in whatever shape you came in.", fx = { align = { order = 1 } } },
-        { text = "No promises. The bear does as it likes.", next = "BACK", reply = "Then I'll ask the bear to sit near the door, if it's all the same. Farley will have my hide if the floor goes.", fx = { align = { order = -1 } } },
+        { text = "No promises. The bear does as it likes.", next = "BACK", reply = "Right you are. I'll ask the bear to sit near the door, if it's all the same. Farley will have my hide if the floor goes.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -263,7 +263,7 @@ P:NPC {
       choices = {
         { text = "Rope should hold what the seller says it'll hold.", next = "BACK", reply = "Every coil I sell, I've hung my own weight from. That's the only promise worth making.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell frayed rope to the green ones; they'll never climb anything.", next = "BACK", reply = "They'll climb something eventually, friend, and I'd not have it snap on my account.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Preparation saves lives, Brog. I'll buy what I need.", next = "BACK", reply = "Now there's a sensible customer, and you'll be glad of the rope before Fargodeep's done with you. Pick out a good coil.", fx = { align = { order = 1 } } },
+        { text = "Preparation saves lives, Brog. I'll buy what I need.", next = "BACK", reply = "Good thinking, and you'll be glad of the rope before Fargodeep's done with you. Pick out a good coil.", fx = { align = { order = 1 } } },
         { text = "I'll find out at midnight. That's the fun of it.", next = "BACK", reply = "Half the fun until the torch gutters and you're feeling for the wall. I'll keep a coil behind the counter for when you come back.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -366,7 +366,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Can I interest you in bags? You'll need more than you think." },
-        { id = "h_again2", text = "I'm only counting candles, so take your time." },
+        { id = "h_again2", text = "Candles to count, nothing urgent, so take your time." },
       },
       choices = {
         { text = "What do adventurers forget most?", next = "forget" },
@@ -430,7 +430,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite customer. Come and look; the boar's fresh today, and none of it stringy." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The cuts are priced, and I'll not haggle with you over a joint of boar." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Right. The cuts are priced, and I'll not haggle with you over a joint of boar." },
     { id = "g_cut", text = "The best cuts in Goldshire; ask anyone, though don't ask the boars." },
   },
   notice = {
@@ -621,7 +621,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "A butcher's block hears more gossip than a confessional, friend, because folk talk while they wait. Ask me about any of this." },
     },
-    background = { { id = "tp_bg", text = "I'm the butcher: I cut, I sell and I argue with Farley. It's a good life." } },
+    background = { { id = "tp_bg", text = "I cut meat, I sell it and I argue with Farley about it. It's a good life." } },
     advice = { { id = "tp_ad", text = "Never buy meat from a man who won't tell you what it was." } },
     _none = { { id = "tp_none", text = "If it's not meat, I'm no use to you." } },
     hogger = { { id = "tp_hogger", text = "I've seen what's left of a cow after Hogger's gnolls are done. Not even I could sell that." } },
@@ -698,7 +698,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Most of the good ones, since they bring home the hides anyway, and Adele Fielder by the lake will teach you. Your {pet} would look grand in a collar of your own make, if it'd let you near its neck." },
       },
       choices = {
-        { text = "I'll learn to work what I take.", next = "BACK", reply = "Now that's a hunter after my own heart, and Adele will be glad of a new student. You'll want my thread when you start.", fx = { align = { order = 1 } } },
+        { text = "I'll learn to work what I take.", next = "BACK", reply = "That's the way to hunt, and Adele will be glad of a new student. You'll want my thread when you start.", fx = { align = { order = 1 } } },
         { text = "I'll sell the hides and let others work them.", next = "BACK", reply = "Your choice, though you'll pay twice for boots that way. Adele will still be there when you change your mind.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -805,7 +805,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I'm a trader with a wagon and a plan, so ask me again when the plan's a shop." } },
+    background = { { id = "tp_bg", text = "A wagon and a plan are what I've got, so ask me again when the plan's a shop." } },
     advice = { { id = "tp_ad", text = "Pick a trade, friend; fighters spend, but crafters earn." } },
     _none = { { id = "tp_none", text = "That's not a trade good, so I can't help you." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay is where the real trade happens, friend, with goblin docks and goods from every shore. When my wagon becomes a ship, that's where I'm sailing." } },
@@ -840,8 +840,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Anyone who holds the line belongs behind one. If your spirits keep you in front, I'll make you a good shield myself." } },
       choices = {
-        { text = "A shield is a promise to stand firm. I'll keep it.", next = "BACK", reply = "Then I'll make you a shield that keeps its promises too. Come back when you're ready.", fx = { align = { order = 1 } } },
-        { text = "Shields slow me down. I'll trust my spirits.", next = "BACK", reply = "Then I'll hope your spirits are quick, because a gnoll's axe is quicker. The shield will be here if you want it.", fx = { align = { order = -1 } } },
+        { text = "A shield is a promise to stand firm. I'll keep it.", next = "BACK", reply = "A fine answer. I'll make you a shield that keeps its promises too. Come back when you're ready.", fx = { align = { order = 1 } } },
+        { text = "Shields slow me down. I'll trust my spirits.", next = "BACK", reply = "Let's hope your spirits are quick, because a gnoll's axe is quicker. The shield will be here if you want it.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -925,7 +925,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "You're a healer, so you'll want nothing I make, though I've seen what a good shield does for the healer standing behind it." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Healers want nothing I make, I find, though I've seen what a good shield does for the healer standing behind it." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Paladin! Now there's somebody who knows what a shield is for, and it isn't hiding." },
         { id = "h_default", text = "I'm Andrew Krighton. Smith Argus makes things sharp and I make things that stop sharp things, so we get on." },
         { id = "h_plate", when = { metBefore = true }, text = "Every recruit from Northshire walks in wanting plate, and then they try to lift it." },
@@ -985,7 +985,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I'm the armorer at this forge and this anvil, and the work's more interesting than I am." } },
+    background = { { id = "tp_bg", text = "This forge and this anvil are mine, and the armor off them, and the work's more interesting than I am." } },
     advice = { { id = "tp_ad", text = "Check your straps every morning. A shield that falls off is a very heavy hat." } },
     _none = { { id = "tp_none", text = "Can I put it on your arm? If not, I can't help you." } },
     magni = { { id = "tp_magni", text = "Ironforge plate is the best in the world, and King Magni's smiths know it. I've studied the rivets on a dwarven shield until I could draw them with my eyes shut." } },
@@ -1423,7 +1423,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "They sense everything, and a horse knows a shaman before I do, so I'll ask you to keep your spirits out of my stalls." } },
       choices = {
         { text = "Your beasts come first, Erma. I'll respect your stalls.", next = "BACK", reply = "That's all I ask, and the horses will know it too. Come and meet the old grey when you've time.", fx = { align = { order = 1 } } },
-        { text = "Spirits go where they please. I can't stop them.", next = "BACK", reply = "Then I'll ask them nicely to stay outside, and you'll ask them too. My horses have enough to fret about.", fx = { align = { order = -1 } } },
+        { text = "Spirits go where they please. I can't stop them.", next = "BACK", reply = "Well, I'll ask them nicely to stay outside, and you'll ask them too. My horses have enough to fret about.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1590,7 +1590,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and still in one piece! You're one of the few who actually listened about the linen, and I'm proud of you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look at the state of you again. Linen, a clean hand and five minutes, but I don't suppose you'll listen." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Look at the state of you again. Linen, a clean hand and five minutes, but I don't suppose you'll listen." },
     { id = "g_bandage", text = "If you're bleeding, sit, and if you're not, sit anyway and learn how to stop it." },
   },
   notice = {
@@ -1624,7 +1624,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Tired, knocked down, too far gone to speak: that's how a word fails you, and one day it will. A bandage doesn't care how you feel. Learn both, and you'll be the one still standing at the end of the fight." } },
       choices = {
         { text = "You're right. I'll learn the bandage as well as the word.", next = "BACK", reply = "That's wisdom, and rarer than you'd think. Sit, and we'll start with a simple wrap.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Nature mends better than linen. I'll trust my gift.", next = "BACK", reply = "Then I'll pray your gift doesn't fail you on the Goldshire road. I'll have linen ready if it does.", fx = { align = { order = -1 } } },
+        { text = "Nature mends better than linen. I'll trust my gift.", next = "BACK", reply = "I'll pray your gift doesn't fail you on the Goldshire road. I'll have linen ready if it does.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -2265,7 +2265,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Another angler, and my favourite! Sit down and I'll tell you about the one I nearly caught yesterday; it was this big, no, bigger." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The lake's open to all, I suppose, but I'll not be sharing my best spot with you, not after last time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm. The lake's open to all, I suppose, but I'll not be sharing my best spot with you, not after last time." },
     { id = "g_lake", text = "Quiet now, or you'll scare the fish." },
   },
   notice = {
@@ -2341,7 +2341,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Clever, maybe, but you'd kill every fish in it and leave nothing for next spring, and Goldshire would have to eat Toddrick's mutton forever. A good fisherman takes what he needs and leaves the rest for tomorrow." } },
       choices = {
         { text = "You're right. Take what's needed and leave the rest.", next = "BACK", reply = "That's sense, and it's good to hear it from a mage. Goldshire thanks you, and so does Toddrick's mutton.", fx = { align = { order = 1 } } },
-        { text = "Clever's clever. I'd empty the pond if I needed to.", next = "BACK", reply = "Then I'll pray you never need to, and keep my youngsters well away from you. A pond doesn't come back as quick as you'd think.", fx = { align = { order = -1 } } },
+        { text = "Clever's clever. I'd empty the pond if I needed to.", next = "BACK", reply = "I'll pray you never need to, and I'll keep my youngsters well away from you. A pond doesn't come back as quick as you'd think.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2433,7 +2433,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I'm a fisherman: this pier, this lake and these fish, mostly these fish." } },
+    background = { { id = "tp_bg", text = "This pier, this lake and these fish, mostly these fish: that's all of me there is." } },
     advice = { { id = "tp_ad", text = "Patience, because the fish have more of it than you, so you'll need to borrow some." } },
     _none = { { id = "tp_none", text = "Ask me about bait; anything else and I'm out of my depth, ha." } },
     booty_bay = { { id = "tp_booty_bay", text = "I hear the fishing off Booty Bay is the finest in the world, if you can keep the sharks off the line and the pirates off the boat. Here I only have to worry about Matt." } },
@@ -2516,7 +2516,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "It's sharp and small and easy to hide, which makes it as useful to a cutpurse as it is to me. I'd sooner see it on a wolf's pelt than in a Defias purse-string, but the knife doesn't care either way." } },
       choices = {
-        { text = "Mine stays on pelts, Helene. I'll skin clean and fair.", next = "BACK", reply = "Then I'll sell you a good one, and gladly. Keep it on the pelts and we'll get on fine.", fx = { align = { honor = 1 } } },
+        { text = "Mine stays on pelts, Helene. I'll skin clean and fair.", next = "BACK", reply = "That I like to hear. I'll sell you a good one, and gladly. Keep it on the pelts and we'll get on fine.", fx = { align = { honor = 1 } } },
         { text = "A knife's a knife. I'll use it however I need.", next = "BACK", reply = "So it is, and I can't stop you, only hope. Mind you use it on wolves first.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -2553,7 +2553,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "You're a gentle soul, priest. You'll not want to watch me work, I expect, so I'll keep the knife low." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Priests have gentle souls, I'm told. You'll not want to watch me work, I expect, so I'll keep the knife low." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "In all that plate, you'll have stripped a few gnolls of their gear, I expect, but never a wolf of its coat." },
         { id = "h_default", key = true, text = "I'm Helene Peltskinner. Wolves, boars and the odd bear: everything out there has a coat, and every coat's worth something." },
         { id = "h_eagan", when = { heardLine = "eagan.h_default" },
@@ -2678,7 +2678,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Every hide I've got, because the loggers strip the bark before the logs go to Stormwind and sell it to me by the sack. It's the one good thing to come out of that mill, though I'd not say so to Supervisor Raelen." } },
       choices = {
         { text = "Good. A trade that uses every part keeps things in balance.", next = "BACK", reply = "It's good to hear a druid say it. Nothing wasted, nothing taken that isn't needed.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Trade or not, the mill takes too much. Somebody should stop it.", next = "BACK", reply = "You're not wrong, and Raelen won't hear it from me. Still, the mill pays the loggers, and the loggers pay me.", fx = { align = { order = -1 } } },
+        { text = "Trade or not, the mill takes too much. Somebody should stop it.", next = "BACK", reply = "There's truth in that, and Raelen won't hear it from me. Still, the mill pays the loggers, and the loggers pay me.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2717,7 +2717,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "The wise ones do, because they walk from Northshire to the tower and back and wonder why their feet bleed. Robes look lovely, but they don't keep the mud of Elwynn out of your toes." } },
       choices = {
         { text = "Practical gear comes first. I'll buy a sturdy pair.", next = "BACK", reply = "Sensible, and your feet will thank you. I've a pair that'll last you to the tower and back.", fx = { align = { order = 1 } } },
-        { text = "I'll suffer the mud. Fine robes are worth it.", next = "BACK", reply = "Then I'll have a pair waiting for when your toes complain. They always do.", fx = { align = { order = -1 } } },
+        { text = "I'll suffer the mud. Fine robes are worth it.", next = "BACK", reply = "Your choice. I'll have a pair waiting for when your toes complain. They always do.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2734,7 +2734,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Sword belts for Marshal Dughan's men, and boots for Deputy Rainer's at Westbrook, when the kingdom remembers to pay. I sent twenty pairs to Westbrook last month and got a letter back that said thank you and nothing else, which is a soldier's way of saying they're still owed." } },
       choices = {
-        { text = "The kingdom keeps its debts, Adele. It will pay.", next = "BACK", reply = "I hope you're right, and I'll keep a copy of the bill in case. The soldiers deserve their boots either way.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The kingdom keeps its debts, Adele. It will pay.", next = "BACK", reply = "Let's hope so, and I'll keep a copy of the bill in case. The soldiers deserve their boots either way.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Don't wait on the crown. Sell to whoever pays.", next = "BACK", reply = "I've thought of it, but those men need boots more than I need a full purse. I'll keep sending them.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -2822,7 +2822,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I'm a leatherworker, and the house by the lake is mine. My husband's at the front, and Helene keeps me company." } },
+    background = { { id = "tp_bg", text = "The house by the lake is mine, and so is the leather drying behind it. My husband's at the front, and Helene keeps me company." } },
     advice = { { id = "tp_ad", text = "Buy boots a little big, because feet swell on the march, and blisters will beat you before any gnoll does." } },
     _none = { { id = "tp_none", text = "Can you stitch it? If you can't, I'm afraid I'm no help to you." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "Helene drags me to the Faire every time it's in Goldshire, and every time I come home with a pair of boots I didn't need. They make lovely boots, and that's the trouble." } },

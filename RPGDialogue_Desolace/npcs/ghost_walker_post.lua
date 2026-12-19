@@ -85,7 +85,7 @@ P:NPC {
     plan_honour = {
       big = true,
       lines = {
-        { id = "ph_default", text = "Some of the braves say so, and Takata Steelblade would rather ride out and fight them all with the Warchief's blessing. But honour won't bring back the families the centaur trampled in the Barrens, and I'm a shaman, not a song." },
+        { id = "ph_default", text = "Many braves say so, and Takata Steelblade would rather ride out and fight them all with the Warchief's blessing. But honour won't bring back the families the centaur trampled in the Barrens, and I'm a shaman, not a song." },
       },
       choices = {
         { text = "Better a clever peace than an honest grave.", next = "BACK", reply = "That is my thinking too, and the Earth Mother would rather see her children alive and clever than proud and buried.", fx = { align = { honor = -1 } } },
@@ -168,7 +168,7 @@ P:NPC {
     },
     graveyard_hard = {
       lines = {
-        { id = "gh_default", text = "It is the only gentle thing I do, and it keeps me honest about the rest. I sing for the kodo in the morning and count dead centaur in the evening, and I ask the Earth Mother to forgive whichever of those needs it." },
+        { id = "gh_default", text = "Singing them on is the only gentle thing I do, and it keeps me honest about the rest. I sing for the kodo in the morning and count dead centaur in the evening, and I ask the Earth Mother to forgive whichever of those needs it." },
       },
       choices = {
         { text = "She'll understand, I think.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -453,7 +453,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I cooked for my family in Mulgore, and then for a whole post in Desolace. The bowls got bigger." } },
     advice = { { id = "tp_ad", text = "Carry water. Never drink from the pools near Maraudon, whatever colour they are." } },
-    _none = { { id = "tp_none", text = "I don't know, friend, but I'll feed you while you find out." } },
+    _none = { { id = "tp_none", text = "Beats me, friend, but I'll feed you while you find out." } },
   },
 }
 
@@ -639,7 +639,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a trader's daughter from Bloodhoof, and I go where the trade is thin and make it thicker." } },
+    background = { { id = "tp_bg", text = "My family traded out of Bloodhoof, and I go where the trade is thin and make it thicker." } },
     advice = { { id = "tp_ad", text = "Never sell to the first buyer. Never buy from the first seller, either." } },
     _none = { { id = "tp_none", text = "I don't know. It isn't for sale, so I haven't asked." } },
   },

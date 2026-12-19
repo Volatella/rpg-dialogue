@@ -338,7 +338,7 @@ P:NPC {
         { id = "xmage_default", text = "All the time, and then they're stuck on the docks waiting for a boat like everyone else, looking very cross. I don't sell runes, I'm afraid, because the kaldorei here won't stock them, so you'll have to go to Darnassus or across to Menethil if you've run out." },
       },
       choices = {
-        { text = "I'll check my packs. Thank you for the warning.", next = "BACK", reply = "I hope it saves you a wait on the docks. They do look very cross.", fx = { align = { order = 1 } } },
+        { text = "I'll check my packs. Thank you for the warning.", next = "BACK", reply = "With luck it saves you a wait on the docks. They do look very cross.", fx = { align = { order = 1 } } },
         { text = "Worry less, Dalmond. Mages manage.", next = "BACK", reply = "Mostly, after a long wait on the docks. I'll keep worrying anyway, it's my job.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -791,7 +791,7 @@ P:NPC {
     blackfathom = { { id = "tp_blackfathom", text = "Blackfathom's where blades go to rust. If you're going in, buy two, and dry them after." } },
     warsong = { { id = "tp_warsong", text = "Warsong axes are heavy and cruel, and I've repaired a few Sentinel blades that blocked them. Buy something thick." } },
     gurubashi_arena = { { id = "tp_gurubashi_arena", text = "There's an arena in Stranglethorn where fools fight for gold. I've sold to a few who went there, and none came back to complain." } },
-    _none = { { id = "tp_none", text = "I don't know, and I don't much care, so do you want a weapon or not?" } },
+    _none = { { id = "tp_none", text = "No idea, and I don't much care, so do you want a weapon or not?" } },
   },
 }
 

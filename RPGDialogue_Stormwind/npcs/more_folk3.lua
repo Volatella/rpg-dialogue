@@ -15,7 +15,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ach, it's yerself! I've a pick put by wi' a handle o' good Dun Morogh ash, an' I thought o' ye the moment I set it there." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Picks are on the rack an' flux is in the bin; take what ye need an' leave me be." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. You again. Picks are on the rack an' flux is in the bin; take what ye need an' leave me be." },
     { id = "g_default", text = "Well met! Picks, lamps and flux, and every handle on that rack's been across my knee and held." },
     { id = "g_2", when = { metBefore = true }, text = "Did the pick hold, or did ye find the one bad rock in Elwynn?" },
     { id = "g_3", when = { race = "Dwarf" }, text = "Ach, a proper face at last! Come in, come in, and tell me what the mountain's saying." },
@@ -112,7 +112,7 @@ P:NPC {
         { id = "leave_1", text = "That's elf talk, and kindly meant, I'll grant. But every plough and every nail in this city came out of the ground first. The stone's been giving since before there were dwarves to ask. Ye take with care, and ye prop what ye open." },
       },
       choices = {
-        { text = "Take what's needed, and shore up what you leave.", next = "BACK", reply = "Now there's a miner's creed! Ye'd do well under the mountain.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Take what's needed, and shore up what you leave.", next = "BACK", reply = "Spoken like a miner! Ye'd do well under the mountain.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Every mine is a wound that never closes.", next = "BACK", reply = "Then I'm sorry for the world, for it's a great many wounds old, and it's still turning.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -802,7 +802,7 @@ P:NPC {
         { id = "hello_again3", text = "Aye?" },
       },
       choices = {
-        { text = "A true hunter stalks the beast fair and takes it cleanly.", next = "BACK", reply = "Aye, that's the mountaineer's way, an' the only one I'll teach.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A true hunter stalks the beast fair and takes it cleanly.", next = "BACK", reply = "That's the mountaineer's way, an' the only one I'll teach.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Poison the water hole and collect what drops.", next = "BACK", reply = "That's nae huntin', that's butcherin', an' the whole mountain'd spit on ye for it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "What does a hunter learn first?", next = "first" },
@@ -1584,7 +1584,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "What more would you know? The wild in you is restless today, I think." },
-        { id = "hello_again2", text = "I am not in haste, so take your time." },
+        { id = "hello_again2", text = "There is no haste in me today, so take your time." },
         { id = "hello_again3", text = "Yes?" },
       },
       choices = {
@@ -1675,7 +1675,7 @@ P:NPC {
         { id = "secrets_1", text = "We do. Some knowledge is a seed, and it rots if it is planted in cold ground. I have seen a pupil given the cat before he had learned the bear's patience, and he has not come back to himself yet." },
       },
       choices = {
-        { text = "Wisdom should be given when one can carry it.", next = "BACK", reply = "That is the Circle's way, and I am glad you see the kindness in it.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Wisdom should be given when one can carry it.", next = "BACK", reply = "So the Circle teaches, and I am glad you see the kindness in it.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Knowledge hoarded by elders serves only the elders.", next = "BACK", reply = "So I said to my own shan'do, long ago, and loudly. He waited three hundred years for me to apologise.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -2065,7 +2065,7 @@ P:NPC {
     },
     q7_taste2 = {
       lines = {
-        { id = "q7_taste2_l0", text = "That is the eastern rows above the old Maclure house, from the year before the thieves came into the vines. Remember it, because if the Defias stay on those slopes there may not be another year like it for a long while." },
+        { id = "q7_taste2_l0", text = "That wine comes from the eastern rows above the old Maclure house, from the year before the thieves came into the vines. Remember it, because if the Defias stay on those slopes there may not be another year like it for a long while." },
       },
       choices = {
         { text = "I'll remember it, and hope for a better harvest.", next = "BACK" },
@@ -2278,7 +2278,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, perfect timing! I've sketched a new device for your guild, and I'd love your opinion before they vote on it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Tabards are on the desk, and Aldwin is at the next one, if you need anything else." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Busy day. Tabards are on the desk, and Aldwin is at the next one, if you need anything else." },
     { id = "g_default", text = "Good day. If you've a guild, I've a tabard for it, and if you've no guild, Aldwin's at the next desk." },
     { id = "g_2", when = { metBefore = true }, text = "Don't tell me they've voted to change the colours, because I warned them." },
     { id = "g_3", when = { guild = true }, text = "Ah, you belong to someone already. Let me see what you've been made to wear." },
@@ -2530,7 +2530,7 @@ P:NPC {
         { id = "rich_1", text = "That's a hard charge, and I've made it myself, to my betters. I'm ordered to keep four guards on the Keep road for each one on the canals. I move them after dark, and I've not been caught at it." },
       },
       choices = {
-        { text = "Bending a bad order to guard the poor is right.", next = "BACK", reply = "I hope the Light sees it so. A court-martial wouldn't, and I've made my peace with that.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Bending a bad order to guard the poor is right.", next = "BACK", reply = "May the Light see it so. A court-martial wouldn't, and I've made my peace with that.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Orders are orders, Captain. Even those.", next = "BACK", reply = "So my old commander would have said. He never walked the canals at midnight, though.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -3020,7 +3020,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "why_1", text = "I'm a nurse and no spy, but I know the difference between a brawl and an ambush when I've stitched up both. The men who go in come out hurt in ways that tell me the prisoners knew they were coming." },
+        { id = "why_1", text = "Nursing isn't spying, but I know the difference between a brawl and an ambush when I've stitched up both. The men who go in come out hurt in ways that tell me the prisoners knew they were coming." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -3153,7 +3153,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! I've told Elly all about you, and it was all good this time, I promise." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm on errands for Reese, and I've not got time to chat." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind out, I'm on errands for Reese, and I've not got time to chat." },
     { id = "g_default", text = "Well, hello there! You're new on this street, or I'd remember." },
     { id = "g_2", when = { metBefore = true }, text = "Oh, it's you! I was just telling Elly about you. It was mostly good." },
     { id = "g_3", when = { drunk = true }, text = "You've been at Reese's bar, haven't you? Mind the kerb, love, it moves when you're in that state." },
@@ -3240,7 +3240,7 @@ P:NPC {
       },
       choices = {
         { text = "You know your own streets best. Walk where you like.", next = "BACK", reply = "I do and I will. It's nice to meet someone who doesn't need telling.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "The streets have changed. Take an escort after dark.", next = "BACK", reply = "You sound like Reese. He's not wrong lately, I'll give you that, and I don't cut through the alley any more.", fx = { align = { order = 1 } } },
+        { text = "The streets have changed. Take an escort after dark.", next = "BACK", reply = "That's Reese talking, that is. He's not wrong lately, I'll give you that, and I don't cut through the alley any more.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -3344,7 +3344,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite listener. Lovely day for it, isn't it, whatever it is we're not doing." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll keep my advice to myself today, friend, and you keep your hands where I can see them." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, my old friend. I'll keep my advice to myself today, friend, and you keep your hands where I can see them." },
     { id = "g_default", text = "Afternoon, friend. Lovely day to stand about doing nothing unlawful." },
     { id = "g_2", when = { metBefore = true }, text = "There's a familiar face. I'd say I've been keeping busy, and you'd know I was lying." },
     { id = "g_3", when = { class = "ROGUE" }, text = "Well, well. You've the hands for it, haven't you? I can always tell by the fingers." },
@@ -3650,7 +3650,7 @@ P:NPC {
   },
   topics = {
     rumors = { { id = "tp_rumors", text = "It is said the regent wishes to send soldiers south and is overruled each time. I have watched who stands nearest the throne when that is done." } },
-    background = { { id = "tp_background", text = "I was a tracker of the southern marches of Quel'Thalas. I hunted trolls for two hundred years, and I was hunting them on the day the kingdom died behind me." } },
+    background = { { id = "tp_background", text = "In Quel'Thalas I tracked the southern marches. I hunted trolls for two hundred years, and I was hunting them on the day the kingdom died behind me." } },
     advice = { { id = "tp_advice", text = "Watch the one that the others do not watch. In a forest or a court, that is where the danger is." } },
     _none = { { id = "tp_none", text = "I do not know your kingdom well enough to say." } },
   },
@@ -4004,7 +4004,7 @@ P:NPC {
       choices = {
         { text = "Only my lunch, Officer.", next = "q7_pack2", fx = { trait = { witty = 1 } }, reply = "If your lunch hums, I'd still like to know about it." },
         { text = "A few blasting charges, nothing to fear.", next = "q7_pack2", when = { profession = "Engineering" }, reply = "Nothing to fear, he says, in the Mage Quarter, with a straight face." },
-        { text = "Nothing you'd want to see, Officer.", next = "q7_pack2", when = { class = "WARLOCK" }, reply = "Then I'll not ask to see it, and you'll not show it to anybody else." },
+        { text = "Nothing you'd want to see, Officer.", next = "q7_pack2", when = { class = "WARLOCK" }, reply = "Good. I'll not ask to see it, and you'll not show it to anybody else." },
         { text = "That's my own business.", next = "q7_pack2", fx = { trait = { stern = 1 } }, reply = "Your business, aye, until it goes off on my round." },
       },
     },

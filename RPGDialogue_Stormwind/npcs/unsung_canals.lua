@@ -364,7 +364,7 @@ P:NPC {
     dalaran = { { id = "tp_dalaran", text = "Every mage in Stormwind came to Lucan once Dalaran shut its gates, and I've been guarding his time ever since. If the Kirin Tor ever open up again, I'll send them a very long bill." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Darkmoon Faire sells enchanted trinkets that glow for a week and then crumble to dust. Lucan looked at one and sighed, and I've never heard him sigh at anything else." } },
     gnomeregan = { { id = "tp_gnomeregan", text = "A gnome apprentice from Gnomeregan came to us after his city fell, and he's the cleverest boy I've ever met. He blew up two shelves in his first week, but he's learned since, mostly." } },
-    background = { { id = "tp_bg", text = "I'm a Cordell, and this shop is my family's. I sell what Lucan needs and what his students break." } },
+    background = { { id = "tp_bg", text = "This shop belongs to the Cordells, and I'm the Cordell behind the counter. I sell what Lucan needs and what his students break." } },
     _none = { { id = "tp_none", text = "No idea. Ask Lucan, if you can catch him." } },
   },
 }
@@ -381,7 +381,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my angler! I've set aside a line of the good stuff, the kind that won't snap on the big one." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Lines and bait are on the board, friend, so help yourself and be off." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ahoy, I suppose. Lines and bait are on the board, friend, so help yourself and be off." },
     { id = "g_default", text = "Best deals in all of Stormwind, friend, you won't find better. Browsing, or after something in particular?" },
     { id = "g_back", when = { metBefore = true }, text = "There's my angler again! Did the lakes treat you kindly, or did the big one slip the hook?" },
   },
@@ -559,7 +559,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "I still remember your size, and I've something on the rack that'll suit you perfectly." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the damp, look at the racks, and don't expect me to fuss over your fitting." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yes, come in. Mind the damp, look at the racks, and don't expect me to fuss over your fitting." },
     { id = "g_default", text = "Come in, friend, and mind the damp. Are you browsing, or do you need something fitted?" },
     { id = "g_back", when = { metBefore = true }, text = "Hello, dear! I remember your size, you know. I never forget a size." },
   },
@@ -607,7 +607,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "I can make one that scorches less, and I can make one that looks better scorched, but nobody's managed a robe that won't burn at all. The Sanctum's tailors claim otherwise, and I've seen their hems." } },
       choices = {
         { text = "I'll wear my scorch marks honestly. They're earned.", next = "BACK", reply = "Good for you, dear. A scorched robe shows you've been working.", fx = { align = { honor = 1 } } },
-        { text = "I'll take whichever one hides the scorching best.", next = "BACK", reply = "Then I'll make it look better scorched, dear, which is my particular gift.", fx = { align = { honor = -1 } } },
+        { text = "I'll take whichever one hides the scorching best.", next = "BACK", reply = "Scorched it is, dear, and I'll make it look better that way, which is my particular gift.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -708,7 +708,7 @@ P:NPC {
     armour2 = {
       lines = { { id = "a2_default", text = "That the king isn't coming home soon, and nobody wants to say it aloud. I could be wrong; I sell clothes, not secrets." } },
       choices = {
-        { text = "Trust the regent, because he'll keep us safe.", next = "BACK", reply = "I hope he will, dear, I truly do. He's the best we've got.", fx = { align = { order = 1 } } },
+        { text = "Trust the regent, because he'll keep us safe.", next = "BACK", reply = "Let's pray he does, dear. He's the best we've got.", fx = { align = { order = 1 } } },
         { text = "If the nobles hide things, people should demand answers.", next = "BACK", reply = "Maybe they should, dear, but I sell clothes. I'll leave the demanding to braver folk.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

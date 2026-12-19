@@ -182,7 +182,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Evening, {class}. Lakeshire sleeps a bit easier with you back from the ridge, and so do I." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'd like to know where you're sleeping tonight, and I'll be keeping an eye on you until I do." },
-    { id = "g_y1", when = { questActive = TODO_QUEST("Blackrock Menace") }, text = "You're the Marshal's new sword against the Blackrock. Mind the ridge road, and come back by daylight if you can." },
+    { id = "g_y1", when = { questActive = TODO_QUEST("Blackrock Menace") }, text = "So the Marshal's sent you against the Blackrock. Mind the ridge road, and come back by daylight if you can." },
     { id = "g_x1", when = { timeOfDay = "night" }, text = "Evening, {class}. If you're lodging, the inn's that way; if you're not, I'd like to know where you're sleeping." },
     { id = "g_default", text = "Good day, {class}. Lakeshire's glad of visitors, so long as they're the helpful sort." },
     { id = "g_back", when = { metBefore = true }, text = "Back in town? Good. We could use a few more familiar faces." },
@@ -514,7 +514,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you're back. Good, because you're the only one who brings iron instead of advice." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Make it quick. Oslow says I'm to be civil to you, and I'm trying." },
-    { id = "g_x1", when = { questActive = TODO_QUEST("The Everstill Bridge") }, text = "You're the one fetching iron for Oslow. Good. We're down to bent nails and what Dmitri can beg." },
+    { id = "g_x1", when = { questActive = TODO_QUEST("The Everstill Bridge") }, text = "Fetching iron for Oslow, are you? Good. We're down to bent nails and what Dmitri can beg." },
     { id = "g_default", text = "Mind the stones, {class}. They're heavier than they look." },
     { id = "g_back", when = { metBefore = true }, text = "Look who's still standing. Good." },
     { id = "g_tools", when = { questActive = TODO_QUEST("The Lost Tools") }, text = "You're after Oslow's toolbox? It went down with the boat, off the end of the pier. Good luck to you." },
@@ -677,7 +677,7 @@ P:NPC {
     third = "{name} met Bridge Worker Matthew, who mixes the mortar on the Everstill Bridge.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you. That's the best thing that's happened on this bridge all week, which isn't saying much." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, look. You. That's the best thing that's happened on this bridge all week, which isn't saying much." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. Say what you need; I've a stone to set and no wish to talk." },
     { id = "g_x1", when = { questDone = TODO_QUEST("The Lost Tools") }, text = "You're the one who brought Oslow's tools up out of the lake. That's a week's work saved, and I don't say that about much." },
     { id = "g_x2", when = { questActive = TODO_QUEST("The Everstill Bridge") }, text = "Any sign of that iron? I ask because the sky's asked me twice already today." },
@@ -911,7 +911,7 @@ P:NPC {
         { id = "hello_again3", text = "Yes, {class}?" },
       },
       choices = {
-        { text = "A guard keeps his post, even when nobody's watching.", next = "BACK", reply = "Aye, that's the job. Lindsay says I'd stand here through a flood, and she's likely right.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "A guard keeps his post, even when nobody's watching.", next = "BACK", reply = "That's the job, sure enough. Lindsay says I'd stand here through a flood, and she's likely right.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Nobody would notice if you slipped home to Lindsay for an hour.", next = "BACK", reply = "The gnolls would notice, friend. I'll see her at the end of my watch.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "How many times a day do you cross this?", next = "cross" },
         { text = "Your wife keeps the supply shop.", next = "wife" },
@@ -1091,7 +1091,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "It's likely under something, so describe it and I'll dig." },
-        { id = "hello_again2", text = "I'm only tidying, so ask away." },
+        { id = "hello_again2", text = "Tidying can wait, so ask away." },
         { id = "hello_again3", text = "Yes? Ask, and if I've not got it, I'll tell you which gryphon it's coming on." },
       },
       choices = {

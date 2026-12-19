@@ -25,7 +25,7 @@ P:NPC {
     { id = "g_op_orcs_hate", when = { gossip = { topic = "orcs", stance = "hate" } }, text = "Keeshan says you've no time for any orc, Thrall's or otherwise. Good, because my walls have no time for them either, so take a post." },
     { id = "g_watch", text = "Keep your eyes east, friend; with the Blackrock it's always the east." },
     { id = "g_menace", when = { questActive = TODO_QUEST("Blackrock Menace") }, text = "Back from the valley already? Good, now tell me how many." },
-    { id = "g_keeshan", when = { questDone = TODO_QUEST("Missing In Action") }, text = "You're the one who brought Keeshan home, and I won't forget it." },
+    { id = "g_keeshan", when = { questDone = TODO_QUEST("Missing In Action") }, text = "You brought Keeshan home, and I won't forget it." },
     { id = "g_away", when = { away = 14 }, text = "The Blackrock haven't let up for a single day since you left {away} ago. Good to have another blade back on the lake." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've come on a good deal since I first sent you east. I'd count you as two guards now, and I need every one I can count." },
     { id = "g_word_intim", when = { word = "intimidated" }, text = "I hear you've been putting the fear into folk in town. Save it for the orcs, because Lakeshire's frightened enough already." },
@@ -60,7 +60,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else, Marshal.", next = "BACK" } },
     },
     op_demons_2 = {
-      lines = { { id = "op_demons_r2", text = "You sound like the clerks at the Keep. Come stand on my wall at night and watch one of those orbs light up the dark, and then tell me again." } },
+      lines = { { id = "op_demons_r2", text = "The clerks at the Keep say the same. Come stand on my wall at night and watch one of those orbs light up the dark, and then tell me again." } },
       choices = { { text = "I have another question for you, Marshal.", next = "BACK" } },
     },
     op_demons_3 = {
@@ -343,7 +343,7 @@ P:NPC {
     grievance = {
       { id = "dp_gv", text = "You've given me cause to doubt you, and my guards have died for less." },
     },
-    second_war = { { id = "tp_second_war", text = "I was a sergeant in the Second War, and I watched orcs take hills like these in an afternoon. I'm not ashamed to say the Blackrock frighten me, because a soldier who isn't frightened of them hasn't been paying attention." } },
+    second_war = { { id = "tp_second_war", text = "Back in the Second War I was a sergeant, and I watched orcs take hills like these in an afternoon. I'm not ashamed to say the Blackrock frighten me, because a soldier who isn't frightened of them hasn't been paying attention." } },
     blackrock_spire = { { id = "tp_blackrock_spire", text = "Tharil'zun's orders come down from that black mountain to the north, I'm sure of it, and the mountain has more orcs than Stormwind has soldiers. I'd like a hundred men to hold the passes, and I'd settle for fifty." } },
     bolvar = { { id = "tp_bolvar", text = "I've written to the Highlord three times, and the replies are courteous and empty. I don't blame him, because I know what's on his desk, but I wish Redridge were nearer the top of it." } },
     prestor = { { id = "tp_prestor", text = "The Regent's letters come back in a lady's hand these days, I'm told, and they're very polite. Politeness doesn't hold a bridge, so I've stopped reading the second page." } },
@@ -358,7 +358,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "Every guard on the lake reports to me, so I hear the bad news before the town does. Ask me about any of this." },
     },
-    background = { { id = "tp_bg", text = "I'm a Marshal of the Stormwind Army, and they posted me to Lakeshire. I've stopped expecting to be posted anywhere else." } },
+    background = { { id = "tp_bg", text = "The Army gave me a Marshal's rank and a posting to Lakeshire. I've stopped expecting to be posted anywhere else." } },
     advice = { { id = "tp_ad", text = "Count your arrows before you leave, and your friends when you come back." } },
     stonewatch_keep = { { id = "tp_stonewatch", text = "Our keep, flying their flag. Every morning I look at it from the bridge, and every morning it's still theirs.", next = "stonewatch" } },
     keeshan = { { id = "tp_keeshan", text = "He's my corporal: stubborn, loud, and alive, if the scouts are right. I'll take all three." } },

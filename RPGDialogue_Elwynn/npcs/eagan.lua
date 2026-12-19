@@ -73,7 +73,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Clean, and close to the ridge, before they're down among the recruits. That {pet} of yours has a good nose, so let it find their trail, but keep it off the she-wolves still nursing." },
       },
       choices = {
-        { text = "I'll take the hungry ones and spare the young.", next = "BACK", reply = "Now there's a hunter who thinks ahead, and I'll be glad of you on the ridge. The young ones grow up to be next year's trouble, but they're not this year's.", fx = { align = { honor = 1 } } },
+        { text = "I'll take the hungry ones and spare the young.", next = "BACK", reply = "That's thinking ahead, and I'll be glad of you on the ridge. The young ones grow up to be next year's trouble, but they're not this year's.", fx = { align = { honor = 1 } } },
         { text = "A wolf's a wolf. I'll take every one on the ridge.", next = "BACK", reply = "They'll come back with every litter, friend, and you'll be up there forever. Take the hungry ones.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -220,7 +220,7 @@ P:NPC {
     pity = {
       lines = { { id = "p_default", text = "Sorry for them? They'd eat me if I let them, and I don't let them." } },
       choices = {
-        { text = "Then keep them off your doorstep.", next = "BACK", reply = "Aye, that's the plan. And I'll keep doing it till I'm too old to lift a trap.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "Then keep them off your doorstep.", next = "BACK", reply = "That's the plan. And I'll keep doing it till I'm too old to lift a trap.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "Seems a hard way to see it.", next = "pity_hard", fx = { align = { light = 1 }, trait = { kind = 1 }, affinity = -1 } },
       },
     },
@@ -249,7 +249,7 @@ P:NPC {
     grievance = {
       { id = "dp_gv", text = "You've given me cause to mind my back, and I'd rather be minding the traps." },
     },
-    background = { { id = "tp_bg", text = "I'm a trapper and a skinner, here in Northshire, and that's the lot." } },
+    background = { { id = "tp_bg", text = "Traps and skins are my work, here in Northshire, and that's the lot." } },
     advice = { { id = "tp_ad", text = "Feed your animal before yourself and clean your knife before you sleep, and never turn your back on a wolf that's stopped growling." } },
     kobolds = { { id = "t_kobolds", text = "Kobolds don't wear anything worth taking." } },
     hogger = { { id = "t_hogger", text = "A gnoll that big has a hide like a door. I'd like it, but I'd not like to be the one taking it." } },

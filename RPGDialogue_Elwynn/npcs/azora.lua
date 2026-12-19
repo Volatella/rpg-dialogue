@@ -88,7 +88,7 @@ P:NPC {
       },
       choices = {
         { text = "A steady hand matters more than any scroll, I think.", next = "BACK", reply = "You'd be surprised how few hunters know it. Still, the scroll's here if you want it.", fx = { align = { honor = 1 } } },
-        { text = "Any edge in a hunt is worth buying, scroll or not.", next = "BACK", reply = "Then I'll sell you one of each, and gladly. Just don't tell my master I'm encouraging you.", fx = { align = { honor = -1 } } },
+        { text = "Any edge in a hunt is worth buying, scroll or not.", next = "BACK", reply = "In that case, I'll sell you one of each, and gladly. Just don't tell my master I'm encouraging you.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -318,7 +318,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "In a heartbeat, though I'd want you to tell me what it's for first, because a rune for smiting and a rune for showing off look very much alike to the dust. A noble's son once asked me for a glowing sword to wear to a wedding, and I said no, which is the proudest thing I've done all year." } },
       choices = {
-        { text = "It would be for the wicked only. You have my word.", next = "BACK", reply = "Then I'll make you the finest rune I can manage. Come back when you've the dust.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "It would be for the wicked only. You have my word.", next = "BACK", reply = "Your word is enough. I'll make you the finest rune I can manage. Come back when you've the dust.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A glowing hammer cows a crowd. That's worth something too.", next = "BACK", reply = "It might, but that's what the noble's son said too. I'll not make one for show.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

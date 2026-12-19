@@ -354,7 +354,7 @@ P:NPC {
     },
     ws_berserk = {
       big = true,
-      lines = { { id = "wsbk_default", text = "It is the stance of a warrior who has given up defending, and it makes you faster and angrier and easier to hurt. Everything I teach is about where your feet are, and Berserker Stance is the one where you stop caring, so I teach it last and I teach it with a frown." } },
+      lines = { { id = "wsbk_default", text = "That stance belongs to a warrior who has given up defending, and it makes you faster and angrier and easier to hurt. Everything I teach is about where your feet are, and Berserker Stance is the one where you stop caring, so I teach it last and I teach it with a frown." } },
       choices = {
         { text = "Then I'll keep it on a short chain, as you'd want.", next = "BACK", reply = "As I'd want, yes, and as the people behind you would want too. Use it for the finish, never the start.", fx = { align = { order = 1 } } },
         { text = "A warrior who stops caring is a warrior who wins.", next = "BACK", reply = "Sometimes, and the rest of the time he's a warrior who wins alone, in an empty field. Remember that I warned you.", fx = { align = { order = -1 } } },
@@ -443,7 +443,7 @@ P:NPC {
     valley_of_heroes = { { id = "tp_valley_of_heroes", text = "The heroes in the Valley were warriors once, and they learned their stance like anyone else. I take my students there, and I tell them to look at the feet." } },
     background = { { id = "tp_bg", text = "I served, and then I taught, and teaching turned out to be the harder posting. That's all the history a trainer needs.", next = "purpose" } },
     advice = { { id = "tp_ad", text = "Never step backwards without knowing what's behind you. More warriors have died to a step than to a sword." } },
-    _none = { { id = "tp_none", text = "I don't know. Ask me something about feet; I know feet the way a priest knows prayers." } },
+    _none = { { id = "tp_none", text = "You've found the edge of what I know. Ask me something about feet; I know feet the way a priest knows prayers." } },
   },
 }
 
@@ -637,7 +637,7 @@ P:NPC {
       lines = { { id = "b_default", text = "The blade, obviously, though Ander will tell you otherwise and he's not entirely a fool. A shield keeps you alive, and a greatsword makes sure the other fellow isn't, so you tell me which sounds like more fun." } },
       choices = {
         { text = "The shield. Someone has to hold the line.", next = "BACK", reply = "Ander will love hearing that, and I'll tell him you said so, though I'll tease him about it after.", fx = { align = { honor = 1 } } },
-        { text = "The blade. End it fast.", next = "BACK", reply = "Now that's a recruit after my own heart! End it fast, and nobody has to hold anything.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "The blade. End it fast.", next = "BACK", reply = "Hah! A recruit after my own heart! End it fast, and nobody has to hold anything.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I could carry both, one at a time.", next = "blade_both" },
       },
     },
@@ -848,7 +848,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "I trust the ones who tell me before they cast, and I don't stand in front of the others twice. A line is only as strong as the trust behind it, and that goes for the ones throwing fire as well as the ones holding shields." } },
       choices = {
-        { text = "I'll always warn the line before I cast.", next = "BACK", reply = "Then I'll stand in front of you without a second thought. The last mage who trained here set my cloak alight twice.", fx = { align = { honor = 1 } } },
+        { text = "I'll always warn the line before I cast.", next = "BACK", reply = "In that case, I'll stand in front of you without a second thought. The last mage who trained here set my cloak alight twice.", fx = { align = { honor = 1 } } },
         { text = "The line can watch out for itself, Ander.", next = "BACK", reply = "The line won't stand in front of you twice. Remember that the next time you need it.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

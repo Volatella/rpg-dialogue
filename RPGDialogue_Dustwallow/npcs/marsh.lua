@@ -11,7 +11,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, come in, you've found your way back! Wipe your boots and sit, and I'll put the kettle back on for you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Wipe your boots and mind the kettle, and please don't touch anything that's bubbling." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmm. Wipe your boots and mind the kettle, and please don't touch anything that's bubbling." },
     { id = "g_journey", when = { questActive = TODO_QUEST("Journey to the Marsh") }, text = "Hush, please, I'm halfway through something delicate, so stand on the mat and don't breathe on the kettle for a moment." },
     { id = "g_main", text = "Come in, come in, and wipe your boots, though in this marsh I suppose there's little point, and mind the frog in the kettle, he's a guest." },
     { id = "g_back", when = { metBefore = true }, text = "You found your way back through the mire! Most people don't bother twice, so you'd better come in and have some tea." },
@@ -336,7 +336,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you again, and I'm glad of it! Come in, come in, and I'll tell you who's been sneakin' through my swamp lately." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've got my eye on you, same as I've got it on everybody who comes pokin' round my swamp." },
     { id = "g_main", text = "Hold there! Who're you and what d'you want in my swamp?" },
-    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. Fine, come on in, I suppose." },
+    { id = "g_back", when = { metBefore = true }, text = "Hrm. Fine, come on in, I suppose." },
   },
   notice = {
     { id = "n_lock_shadow", cat = "lock_shadow", when = { class = "WARLOCK" },

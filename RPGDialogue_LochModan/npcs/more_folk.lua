@@ -162,7 +162,7 @@ P:NPC {
     },
     pilot_dead = {
       big = true,
-      lines = { { id = "pd_default", text = "Then I'll know, an' that's better than not knowin'. Some say a pilot should accept the risks an' move on when a comrade falls. Do ye agree?" } },
+      lines = { { id = "pd_default", text = "At least I'll know, an' that's better than not knowin'. Some say a pilot should accept the risks an' move on when a comrade falls. Do ye agree?" } },
       choices = {
         { text = "No. You owe him the truth, and justice.", next = "BACK", reply = "Aye, that's how I feel. Thank ye for understandin'.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Yes. Grief won't fly the next mission.", next = "BACK", reply = "Maybe ye're right, but I cannae do it, no' yet.", fx = { align = { honor = -1 } } },
@@ -182,7 +182,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I'm a pilot. That's all I've ever been." } },
+    background = { { id = "tp_bg", text = "I fly. That's all I've ever done." } },
     _none = { { id = "tp_none", text = "Couldnae tell ye. Ask someone who's no' starin' at hills all day." } },
   },
 }
@@ -227,7 +227,7 @@ P:NPC {
         { id = "h_again2", text = "Right, I'm listenin'." },
       },
       choices = {
-        { text = "A fair hunter gives the beast a fair chance.", next = "BACK", reply = "Aye, that's the Farstrider way: a clean shot an' nae cruelty, an' the hills will provide.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A fair hunter gives the beast a fair chance.", next = "BACK", reply = "That's the Farstrider way, right enough: a clean shot an' nae cruelty, an' the hills will provide.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Bait, snares and poison all put meat on the table.", next = "BACK", reply = "Meat, aye, but they'll no' make ye a hunter. That takes patience, an' the wind.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "What's the secret to a good shot?", next = "shot" },
@@ -312,7 +312,7 @@ P:NPC {
       big = true,
       lines = { { id = "sm_default", text = "Then ye've wounded somethin' that's no' dead yet, an' that's the worst sin a hunter can commit. D'ye follow a wounded beast, or let it go?" } },
       choices = {
-        { text = "Follow it. You finish what you start.", next = "BACK", reply = "Aye, that's the right answer. Ye'll make a fine hunter.", fx = { align = { honor = 1 } } },
+        { text = "Follow it. You finish what you start.", next = "BACK", reply = "Now that's the right answer. Ye'll make a fine hunter.", fx = { align = { honor = 1 } } },
         { text = "Let it go. It's not worth the risk.", next = "BACK", reply = "Hmph. That's how hunters get eaten, an' how beasts suffer.", fx = { align = { honor = -1 } } },
       },
     },
@@ -353,7 +353,7 @@ P:NPC {
     daryl = { { id = "tp_daryl", text = "A gifted lad who thinks the gift is the whole o' it. He'll learn, an' I hope it's from me an' no' from a bear." } },
     marek = { { id = "tp_marek", text = "Marek Ironheart's the heart o' this Lodge, an' a better hunter than me, though he shoots for the wall an' I shoot for the pot." } },
     crocolisks = { { id = "tp_croc", text = "They lie on the islands like logs till ye're close, an' then they're no' logs. Dinnae wade where ye cannae see the bottom." } },
-    background = { { id = "tp_bg", text = "I'm a Farstrider an' a trainer. My aim speaks for itself." } },
+    background = { { id = "tp_bg", text = "I shoot for the Farstriders an' teach the young ones. My aim speaks for itself." } },
     _none = { { id = "tp_none", text = "I couldnae say. Ask me about huntin'." } },
   },
 }
@@ -372,7 +372,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! I recalibrated the number three sluice by four percent since your visit, and I've been dying to show someone who'll appreciate it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The dam is very busy, and so am I, so please state your engineering business." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm! The dam is very busy, and so am I, so please state your engineering business." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! Nobody comes back, they say the wind's too much. Come and see what I've done to the number three sluice." },
     { id = "g_hi", text = "Hello, hello! Isn't the dam marvellous? Six thousand tons of stone, and every gear in it calculated to the last tooth!" },
     { id = "g_eng", when = { profession = "Engineering" }, text = "A fellow engineer! Come, come, I've something to show you." },
@@ -522,7 +522,7 @@ P:NPC {
     tinker_town = { { id = "tp_tinker", text = "Crowded and brilliant and loud. I visit for parts and leave the same day, before someone talks me into a committee." } },
     hinderweir = { { id = "tp_hind", text = "The Chief Engineer, seventh of his name, and the most careful person I've ever met. If he's worried about something, I start worrying immediately." } },
     dark_iron = { { id = "tp_dark", text = "They'd like nothing better than to crack this dam, and they're good with powder, which I say with professional regret. The mountaineers watch the north approach for exactly that reason." } },
-    background = { { id = "tp_bg", text = "I'm a gnome engineer, and I love this dam." } },
+    background = { { id = "tp_bg", text = "Engineering's my life, and I love this dam." } },
     _none = { { id = "tp_none", text = "I'm afraid I don't know, unless it has gears in it." } },
   },
 }
@@ -541,7 +541,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite fellow traveller! I've a heel o' the good rye saved, an' it's yers if ye'll walk wi' me a while." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Bread's for sale, but I'll no' be walkin' wi' ye today." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mornin'. Bread's for sale, but I'll no' be walkin' wi' ye today." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Ye're on the road late! So am I, mind. Have a heel o' bread an' walk wi' me as far as the next post." },
     { id = "g_hi", text = "Bread! Fresh bread, or as fresh as it gets after a day on the road. Hungry?" },
     { id = "g_back", when = { metBefore = true }, text = "Hungry again? Ye must like my bread, or ye're just starvin'." },
@@ -687,7 +687,7 @@ P:NPC {
     dun_algaz = { { id = "tp_algaz", text = "The pass north tae the Wetlands. It's a steep road, an' there's been orc trouble on the far side, so I turn round at the gate." } },
     thelsamar = { { id = "tp_thel", text = "Home, an' the best wee town on the loch. Ye'll smell Vidra's sausages before ye see the roofs." } },
     mountaineers = { { id = "tp_mount", text = "Good lads an' lasses, an' hungry every one. They keep the troggs off the road an' I keep them fed, an' that's Loch Modan in a sentence." } },
-    background = { { id = "tp_bg", text = "I'm a baker an' a walker. That's my life." } },
+    background = { { id = "tp_bg", text = "I bake an' I walk. That's my life." } },
     _none = { { id = "tp_none", text = "Couldnae tell ye, but have some bread anyway." } },
   },
 }
@@ -848,7 +848,7 @@ P:NPC {
     marek = { { id = "tp_marek", text = "Marek Ironheart runs the Lodge, in so far as hunters let themselves be run. He's fair, an' he pays his bill." } },
     farstrider_lodge = { { id = "tp_lodge", text = "The best hall on the loch, an' the loudest after a good hunt. There's a bed here for anybody who can tell a true story about a beast." } },
     mogrosh = { { id = "tp_mog", text = "Ogres, up in the north-east hills. They leave the Lodge alone, mostly, but they'll take a cart if they find one unguarded." } },
-    background = { { id = "tp_bg", text = "I'm a Goodbeard, an' I keep the Lodge's stores. I've never shot anythin' bigger than a rabbit, an' I'm content wi' that." } },
+    background = { { id = "tp_bg", text = "I keep the Lodge's stores. I've never shot anythin' bigger than a rabbit, an' I'm content wi' that." } },
     _none = { { id = "tp_none", text = "I couldnae tell ye, friend. Ask the hunters, for they wander further than I do." } },
   },
 }
@@ -1004,7 +1004,7 @@ P:NPC {
     powder = { { id = "tp_powder", text = "Keep it dry, keep it in horn an' no' in tin, an' never borrow a stranger's. Half the misfires I'm blamed for are somebody else's damp powder." } },
     farstriders = { { id = "tp_far", text = "The best shots on the loch, an' the worst at cleanin' up after themselves. I'd no' live anywhere else." } },
     cliff_hadin = { { id = "tp_cliff", text = "The bowyer. He makes a bonny bow, I'll give him that, for all the good it does anybody." } },
-    background = { { id = "tp_bg", text = "I'm a Sureshot an' a gunsmith. I make them, I test them, an' I sell the ones that pass." } },
+    background = { { id = "tp_bg", text = "Guns are the Sureshot trade. I make them, I test them, an' I sell the ones that pass." } },
     _none = { { id = "tp_none", text = "I couldnae say. If it cannae be measured wi' a bore gauge, I've likely no opinion." } },
   },
 }
@@ -1023,7 +1023,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. I've a new stave curing in the corner, and I'd value your opinion on it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The bows are on the rack, and the prices are on the tags." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "The bows are on the rack, and the prices are on the tags." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Good evening. I've put the tools away, but I'm happy to talk, if you don't mind the smell of glue." },
     { id = "g_hi", text = "Good day to you. Bows and arrows here, for the few in this lodge who still care for a quiet shot." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again. How is the string holding? Loch Modan's damp is hard on a string." },
@@ -1160,7 +1160,7 @@ P:NPC {
     vyrin = { { id = "tp_vyrin", text = "Vyrin Swiftwind keeps the beds and shoots better than any of us. She's the one person here whose opinion of a bow I'd lose sleep over." } },
     irene = { { id = "tp_irene", text = "Irene Sureshot, the gunsmith. She's the best at her trade I've ever met, and I'd thank you not to tell her I said it." } },
     farstriders = { { id = "tp_far", text = "They hunted with elven rangers once, and they still keep a few of the old ways about wood and patience, under all the gunsmoke." } },
-    background = { { id = "tp_bg", text = "I'm a bowyer from the south who came for the timber. That's the whole of it." } },
+    background = { { id = "tp_bg", text = "I came up from the south for the timber, bows bein' my trade. That's the whole of it." } },
     _none = { { id = "tp_none", text = "Couldn't tell you. I spend most of my days looking at wood grain." } },
   },
 }
@@ -1462,7 +1462,7 @@ P:NPC {
     daryl = { { id = "tp_daryl", text = "A fine shot who's never once hung up his own cloak. I've told him a hero wi' a crumpled collar is only half a hero." } },
     farstrider_lodge = { { id = "tp_lodge", text = "A fine hall full o' fine shots, an' no' one of them can fold a shirt. I do what I can." } },
     rann = { { id = "tp_rann", text = "Rann Flamespinner, in Thelsamar. He's the best dyer on the loch, an' the only dwarf I ken who's quieter than his own thread." } },
-    background = { { id = "tp_bg", text = "I'm a clothier, an' I keep the Farstriders decent. Somebody must." } },
+    background = { { id = "tp_bg", text = "I stitch for the Farstriders an' keep them decent. Somebody must." } },
     _none = { { id = "tp_none", text = "I couldnae say, I'm afraid. Unless it's made o' cloth, I've likely no' looked at it closely." } },
   },
 }
@@ -1618,7 +1618,7 @@ P:NPC {
     rugelfuss = { { id = "tp_rugel", text = "Captain Rugelfuss commands the mountaineers from the tower south o' town. He's hard on his troops an' harder on my delivery dates." } },
     thelsamar = { { id = "tp_thel", text = "A town that's had tae fight for its sleep. Good folk, an' they pay their armourer, mostly." } },
     mountaineers = { { id = "tp_mount", text = "The best o' Ironforge's young ones, sent out tae stand in the cold. I'd give them plate if they could climb in it." } },
-    background = { { id = "tp_bg", text = "I'm an armorer, same as my father. I rivet rings an' I fit shoulders." } },
+    background = { { id = "tp_bg", text = "My father was an armorer, an' so am I. I rivet rings an' I fit shoulders." } },
     _none = { { id = "tp_none", text = "I couldnae tell ye. I ken what stops a blow, an' no' much past that." } },
   },
 }

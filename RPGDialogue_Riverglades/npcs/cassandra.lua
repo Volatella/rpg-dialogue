@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite, back for more! Sit down, love, I kept a bowl of the good stew warm in case you came by." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll feed you, because I feed everyone, but don't expect me to smile while I ladle it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I see you're back. I'll feed you, because I feed everyone, but don't expect me to smile while I ladle it." },
     { id = "g_bread", text = "Bread's fresh, ale's cold, and the stew's whatever the hunters brought in. What'll it be?" },
     { id = "g_back", when = { metBefore = true }, text = "There you are, love! Good, you looked thin last time." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and I'll wager you didn't eat a proper meal the whole time. Sit down, I'll find you something." },
@@ -182,7 +182,7 @@ P:NPC {
     },
 
     siege = {
-      lines = { { id = "si_default", text = "I was a girl, and I remember being hungry, and I remember the night the Brotherhood rode out of the gate and didn't stop. After that I decided nobody in this keep would ever go hungry again if I could help it." } },
+      lines = { { id = "si_default", text = "Back then I was just a girl, and I remember being hungry, and I remember the night the Brotherhood rode out of the gate and didn't stop. After that I decided nobody in this keep would ever go hungry again if I could help it." } },
       choices = {
         { text = "And you've kept that promise.", next = "BACK", fx = { affinity = 2, learn = { "siege_of_farholde" } } },
         { text = "Let me ask you about something else.", next = "BACK" },

@@ -53,7 +53,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Doctor Martin Felben. I was a physician in Lordaeron, and now I teach alchemy in the Apothecarium, which is much the same work except that nobody thanks me for it." },
-        { id = "h_notalch", when = { ["not"] = { profession = "Alchemy" } }, text = "You're not one of my students, but a doctor never minds a visitor. Mind the floor; it's been mopped, but not with water." },
+        { id = "h_notalch", when = { ["not"] = { profession = "Alchemy" } }, text = "Not one of my students, I see, but a doctor never minds a visitor. Mind the floor; it's been mopped, but not with water." },
       },
       again = {
         { id = "h_again", text = "Another question? I'm mid-distillation, and it takes an hour whatever I do, so ask away." },
@@ -166,7 +166,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my dearie! Come see, the peacebloom's put out two new leaves since you last visited." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind you don't stand over my pot, dearie; it wilts when certain folk lean near it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, are we? Mind you don't stand over my pot, dearie; it wilts when certain folk lean near it." },
     { id = "g_default", text = "Oh, mind the pot, dearie. That's my peacebloom, and it's the only one in the city." },
     { id = "g_back", when = { metBefore = true }, text = "Hello, dearie! Did you bring me anything green? No? Well, never mind; nothing grows down here but mould and grudges." },
   },

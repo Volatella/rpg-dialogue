@@ -61,7 +61,7 @@ P:Views { topic = "prestor", views = {
   } },
   { id = "distrust", when = { faction = "Alliance" }, text = "Nobody rises that fast at court without something to hide.", fx = { opinion = { prestor = "distrust" }, trait = { skeptical = 1 }, align = { order = -1 } }, replies = {
     { id = "a", text = "Hush, now. The last man I heard say that in the Keep found himself posted to the Burning Steppes the following week." },
-    { id = "b", text = "You're not alone in thinking it. Her family's lands in Alterac are beyond question, so they say, though I've never met anyone who's seen them.", fx = { affinity = 1 } },
+    { id = "b", text = "A good many at court think the same, quietly. Her family's lands in Alterac are beyond question, so they say, though I've never met anyone who's seen them.", fx = { affinity = 1 } },
     { id = "c", when = { disposition = { min = 60 } }, text = "Between us, I've wondered the same. Every petition from Lakeshire seems to stall on her desk, and nobody can say why." },
   } },
   { id = "scorn", when = { faction = "Horde" }, text = "Some painted noblewoman giving the humans orders. Their problem, not mine.", fx = { opinion = { prestor = "scorn" }, trait = { proud = 1 } }, replies = {
@@ -141,7 +141,7 @@ P:Views { topic = "theramore", views = {
     { id = "b", text = "She keeps it, aye. Her soldiers in the marsh aren't always so careful, so don't go testing it." },
   } },
   { id = "fortress", when = { faction = "Horde" }, text = "A human fortress on our doorstep. I don't care who rules it.", fx = { align = { order = -1 }, opinion = { theramore = "distrust" }, trait = { stern = 1 } }, replies = {
-    { id = "a", text = "You're not alone. Brackenwall Village keeps a close eye on it, and there are ships in that harbour that could carry soldiers as easily as fish." },
+    { id = "a", text = "Brackenwall would agree with you. The village keeps a close eye on it, and there are ships in that harbour that could carry soldiers as easily as fish." },
     { id = "b", text = "Thrall cares, and so should you, because a war with Theramore is one we don't need.", fx = { affinity = -1 } },
   } },
   { id = "swamp", text = "Fine city, shame about the swamp around it.", fx = { opinion = { theramore = "wry" }, trait = { witty = 1 } }, replies = {
@@ -278,7 +278,7 @@ P:Views { topic = "aviana", views = {
   } },
   { id = "doubt", text = "I've never heard of her. Are you sure she was real?", fx = { opinion = { aviana = "doubt" }, trait = { skeptical = 1 } }, replies = {
     { id = "a", text = "Ask any night elf, and they'll tell you a seed from her Mother Tree became Nordrassil. Gods leave marks like that behind them." },
-    { id = "b", when = { race = "NightElf" }, text = "You're a kaldorei and you ask me that? Some of your eldest watched her fly with their own eyes.", fx = { affinity = -1 } },
+    { id = "b", when = { race = "NightElf" }, text = "A kaldorei, asking me that? Some of your eldest watched her fly with their own eyes.", fx = { affinity = -1 } },
   } },
 } }
 
@@ -601,7 +601,7 @@ P:Views { topic = "earth_mother", views = {
     { id = "b", text = "Don't let the Archbishop hear you say so. Still, I've met a tauren or two, and they're calmer folk than most priests I know." },
   } },
   { id = "doubt", text = "Earth and sky are just earth and sky. I don't see a goddess.", fx = { opinion = { earth_mother = "doubt" }, trait = { skeptical = 1 }, align = { light = -1 } }, replies = {
-    { id = "a", text = "You're not looking the way the tauren look. They see her in every herd that comes back in spring, and they've been right more often than not." },
+    { id = "a", text = "That's because you don't look the way the tauren look. They see her in every herd that comes back in spring, and they've been right more often than not." },
     { id = "b", when = { race = "Tauren" }, text = "The grass doesn't need you to see her, {class}. It grows all the same.", fx = { affinity = -1 } },
   } },
   { id = "land", text = "Whatever you call her, the land deserves better care than it gets.", fx = { opinion = { earth_mother = "respect" }, trait = { kind = 1 } }, replies = {
@@ -807,7 +807,7 @@ P:Views { topic = "tauren", views = {
   { id = "w2_horde_pawn", text = "Cairne sold his people's freedom to an orc for a strip of grass.", fx = { opinion = { tauren = "pity" }, trait = { stern = 1 }, align = { light = -1 } }, replies = {
     { id = "a", text = "The centaur were killing them by the tribe until Thrall's warriors came, so I'd call it a fair trade, and so would any tauren you asked." },
     { id = "b", when = { race = "Tauren" }, text = "Say that again at the foot of the bluff, {class}, and you'll hear what the Earth Mother's children think of it.", fx = { affinity = -2 } },
-    { id = "c", when = { faction = "Alliance" }, text = "You're not the first on our side to say so, though it's a crueller way of putting it than most." },
+    { id = "c", when = { faction = "Alliance" }, text = "Others on our side have said the same, though it's a crueller way of putting it than most." },
   } },
   { id = "w2_slow", text = "They take a week to say what an orc says in a breath.", fx = { opinion = { tauren = "slow" }, trait = { witty = 1 } }, replies = {
     { id = "a", text = "And they're right twice as often, so the week is cheap at the price. I'd sooner wait on a tauren than mend what an orc broke in a hurry." },

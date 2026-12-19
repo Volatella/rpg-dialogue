@@ -51,7 +51,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll be your honest answer, Bishop.", next = "BACK", reply = "Bless you. Commander Ebonlocke will be glad of a straight report for once.", fx = { align = { honor = 1 } } },
-        { text = "Honest answers cost extra, Bishop.", next = "BACK", reply = "Then I'll pay what I can, which isn't much, and pray for you with the change.", fx = { align = { honor = -1 } } },
+        { text = "Honest answers cost extra, Bishop.", next = "BACK", reply = "Ha! I'll pay what I can, which isn't much, and pray for you with the change.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Bishop?", next = "BACK" },
       },
     },
@@ -69,7 +69,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Darkshire welcomes anyone who stands between it and Raven Hill, and the Night Watch has never once asked a volunteer's school. Fire does well against the walking dead, so long as the one throwing it remembers there are living folk in the houses nearby." } },
       choices = {
         { text = "I'll keep my fire well away from the living, Bishop.", next = "BACK", reply = "Bless you for that. The Night Watch has seen enough of fire in the wrong places.", fx = { align = { light = 1 } } },
-        { text = "War burns what it burns, Bishop, and I won't hold back.", next = "BACK", reply = "Then I'll pray for you twice, my friend. Be careful in those woods.", fx = { align = { light = -1 } } },
+        { text = "War burns what it burns, Bishop, and I won't hold back.", next = "BACK", reply = "Twice the prayers for you, then, my friend. Be careful in those woods.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -311,7 +311,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My friend of the iron book! Come and hear the newest part of my sermon, for I've worked fortitude into it like good steel." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Forgive me, I'm rehearsing, and I'd rather not be interrupted, though I suppose the Light teaches patience." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. Yes. Forgive me, I'm rehearsing, and I'd rather not be interrupted, though I suppose the Light teaches patience." },
     { id = "g_rehearse", text = "Oh! Forgive me, I was rehearsing. Did that sound like a sermon to you, or like a man talking to a wall?" },
     { id = "g_book", when = { questActive = TODO_QUEST("Speaking of Fortitude") }, text = "Any luck at the Royal Library? Milton will find it, if anyone can." },
     { id = "g_done", when = { questDone = TODO_QUEST("Return to Kristoff") }, text = "My friend of the iron book! The sermon's coming along, slowly, like good steel." },
@@ -363,7 +363,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "I'd put anyone in it who knows that the hidden work is the hard work, and I suspect you do. The congregation would be scandalised, of course, but a sermon nobody argues about afterwards has failed." } },
       choices = {
         { text = "Hidden work still answers to the Light, Brother.", next = "BACK", reply = "So it does, my friend, though I'll not be preaching it from the steps. The congregation would be scandalised.", fx = { align = { light = 1 } } },
-        { text = "Hidden work answers to whoever pays for it, Brother.", next = "BACK", reply = "Then I'll pray whoever pays for it is kind. The Light still sees the work.", fx = { align = { light = -1 } } },
+        { text = "Hidden work answers to whoever pays for it, Brother.", next = "BACK", reply = "Then let me pray whoever pays for it is kind. The Light still sees the work.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -465,7 +465,7 @@ P:NPC {
       },
     },
     opening_more = {
-      lines = { { id = "om_default", text = "You're the first person who's answered instead of nodding politely, so I'll take it to heart. Archbishop Benedictus says a good sermon is one the farmer can carry home in his pocket, and I keep writing ones that need a cart." } },
+      lines = { { id = "om_default", text = "Nobody else has answered instead of nodding politely, so I'll take it to heart. Archbishop Benedictus says a good sermon is one the farmer can carry home in his pocket, and I keep writing ones that need a cart." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     book = {
@@ -616,7 +616,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Every day, and mostly from the Barracks just over the way, to pray before they march or to give thanks when they come home. I say hello to them all, and I try very hard to remember which ones I haven't seen in a while." } },
       choices = {
         { text = "I'll come back and say hello when I return.", next = "BACK", reply = "Do, my friend! I keep a list of the ones who came back, and I'd like to add your name.", fx = { align = { light = 1 } } },
-        { text = "Don't count on me returning. That's the job.", next = "BACK", reply = "Then I'll pray all the harder for you, my friend, and hope you surprise yourself.", fx = { align = { light = -1 } } },
+        { text = "Don't count on me returning. That's the job.", next = "BACK", reply = "In that case, I'll pray all the harder for you, my friend, and hope you surprise yourself.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -825,7 +825,7 @@ P:NPC {
   topics = {
     kaldorei = { { id = "tp_kaldorei", text = "The kaldorei pray to the moon, and some of the brothers fret about it. I greet them at the door like anyone else, and I've never once regretted it." } },
     holy_light = { { id = "tp_holy_light", text = "I greet everyone who walks through these doors, because the Light lives in all of them. Even the ones who come in to get out of the rain are welcome, and I tell them so." } },
-    scourge = { { id = "tp_scourge", text = "Some of the refugees who come through these doors have lost everything to the Scourge, even their names. I give them a blessing and a bowl, and I hope that's a start." } },
+    scourge = { { id = "tp_scourge", text = "Refugees come through these doors who've lost everything to the Scourge, even their names. I give them a blessing and a bowl, and I hope that's a start." } },
     magni = { { id = "tp_magni", text = "King Magni gave the gnomes of Gnomeregan a home in Ironforge after their city was poisoned, and that's the Light at work, whether the dwarves call it that or not. I pray for him every week." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Darkmoon Faire visited Goldshire once while I was there, and a gnome there showed me a mechanical bird that sang hymns. I've not stopped thinking about it, and I'm sure the Light was pleased." } },
     knows = {
@@ -941,7 +941,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "They say warriors are brave but loud, and Brother Joshua says you can be both if you mean it. I carried candles to a soldier's funeral last week and everybody was very quiet, even the warriors." } },
       choices = {
         { text = "Being brave means being quiet sometimes, Thomas.", next = "BACK", reply = "I'll remember that. I was quiet at the funeral, and I think it was brave.", fx = { align = { order = 1 } } },
-        { text = "Warriors are loud because they're brave, Thomas.", next = "BACK", reply = "Then I'll be loud too, someday, when I'm brave enough. Thank you!", fx = { align = { order = -1 } } },
+        { text = "Warriors are loud because they're brave, Thomas.", next = "BACK", reply = "I'm going to be loud too, someday, when I'm brave enough. Thank you!", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -976,7 +976,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Are you a hunter? You've got a bow, so you must be, unless you stole it, but you don't look like a thief." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "You're a druid, aren't you? I can tell by the leaves on your boots, and the Bishop says nobody else in Stormwind ever brings leaves in." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Oh! You smell like the stairs down to the Lamb. I've never met anyone from there, not properly, only seen them going down at night." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "You're a shaman? I won't tell anyone. I'm very good at secrets. Mostly very good. Are you on a secret errand too?" },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman? I won't tell anyone. I'm very good at secrets. Mostly very good. Are you on a secret errand too?" },
       },
       again = {
         { id = "h_again", text = "I've got four more candles on this side, so you can ask while I light them." },
@@ -1059,7 +1059,7 @@ P:NPC {
     },
     background = { { id = "tp_bg", text = "I'm the altar boy. That's it, really, but it's a good thing to be." } },
     advice = { { id = "tp_ad", text = "Don't run in the nave, because Brother Joshua will see you, he always does." } },
-    _none = { { id = "tp_none", text = "I don't know, sorry, I'm only the altar boy. Ask a priest, they know everything." } },
+    _none = { { id = "tp_none", text = "Couldn't say, sorry, I'm only the altar boy. Ask a priest, they know everything." } },
   },
 }
 
@@ -1125,7 +1125,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Bread, shoes, and someone who stays. The war cost this city a generation of parents, and the crown counts it in coin when it should count it in children." } },
       choices = {
         { text = "Then the crown should keep proper count of them.", next = "BACK", reply = "It should, {class}, and I'll keep writing letters until it does. Thank you.", fx = { align = { order = 1 } } },
-        { text = "The crown won't help. Neighbours will, or no one.", next = "BACK", reply = "Then I'll be grateful for every neighbour who comes, and there are a few. Thank you for being one.", fx = { align = { order = -1 } } },
+        { text = "The crown won't help. Neighbours will, or no one.", next = "BACK", reply = "Every neighbour who comes has my thanks, and there are a few. Thank you for being one.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1137,7 +1137,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep away from them, Matron. You have my word.", next = "BACK", reply = "That means more than you'd think, {class}.", fx = { align = { light = 1 } } },
-        { text = "Children who ask about power always find it, Matron. One way or another.", next = "BACK", reply = "Then I'll pray they ask someone kinder than the Lamb. Please, don't be the one they find.", fx = { align = { light = -1 } } },
+        { text = "Children who ask about power always find it, Matron. One way or another.", next = "BACK", reply = "Light help them, then. I'll pray they ask someone kinder than the Lamb. Please, don't be the one they find.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Matron?", next = "BACK" },
       },
     },

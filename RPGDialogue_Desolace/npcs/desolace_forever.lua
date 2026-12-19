@@ -212,7 +212,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I be Darkspear, born on the Echo Isles, and I came to Desolace to hunt satyrs. That's enough story for anybody, mon." } },
     advice = { { id = "tp_ad", text = "When a satyr laughs, mon, duck. It means something's coming." } },
     satyrs = { { id = "tp_satyrs", text = "Satyrs be elves that sold themselves to demons, mon, and got horns for the trouble. Kill them where you find them." } },
-    _none = { { id = "tp_none", text = "I don't know that one, mon. Ask the tauren up at Ghost Walker, they know this land better than me." } },
+    _none = { { id = "tp_none", text = "Dat one's past me, mon. Ask the tauren up at Ghost Walker, they know this land better than me." } },
   },
 }
 

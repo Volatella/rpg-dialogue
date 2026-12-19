@@ -102,7 +102,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_dwarf_default", text = "Well enough, for the humans built the harbour and we hold the road, and between us the Dragonmaw stay up at Grim Batol where they belong. But Menethil's a human town at heart, and a dwarf here learns to like fish whether he wants to or not." } },
       choices = {
-        { text = "Humans and dwarves holding a road together. That's the Alliance.", next = "BACK", reply = "Aye, that's the Alliance as it ought tae be, an' Menethil's proof it can work. If ye're ever in Stormwind, tell the lords that, for some o' them have forgotten who holds their back door.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Humans and dwarves holding a road together. That's the Alliance.", next = "BACK", reply = "That's the Alliance as it ought tae be, by my beard, an' Menethil's proof it can work. If ye're ever in Stormwind, tell the lords that, for some o' them have forgotten who holds their back door.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Every folk should hold its own lands and leave the rest.", next = "BACK", reply = "Easy tae say when ye've lands tae hold. Ours were taken by the Dark Irons, an' without the humans' harbour we'd have nae foothold left at all.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -250,7 +250,7 @@ P:NPC {
         { id = "d_default", text = "Orcs that rode dragons in the Second War. They burned half the coast from those beasts' backs. Now they've no dragons left to ride an' they're angrier for it." },
       },
       choices = {
-        { text = "Then let's finish them.", next = "BACK", reply = "Aye, that's the spirit I've been waitin' on, an' there's few enough of it in this bog. Mind ye, Grim Batol's a long climb, so we'll start wi' their camps on the road an' work our way up.", fx = { affinity = 2, learn = { "dragonmaw" }, align = { honor = 1 } } },
+        { text = "Then let's finish them.", next = "BACK", reply = "Now there's the spirit I've been waitin' on, an' there's few enough of it in this bog. Mind ye, Grim Batol's a long climb, so we'll start wi' their camps on the road an' work our way up.", fx = { affinity = 2, learn = { "dragonmaw" }, align = { honor = 1 } } },
         { text = "Let them rot in the hills, and spare our own soldiers.", next = "BACK", reply = "That's my aim exactly, an' it's why I keep the lads close tae the walls. The Dragonmaw can freeze up there in Grim Batol's shadow for all I care.", fx = { align = { honor = -1 } } },
         { text = "No dragons at all?", next = "none", fx = { learn = { "dragonmaw" } } },
       },
@@ -532,7 +532,7 @@ P:NPC {
       { id = "wy_2", text = "That the Dragonmaw will push in force before the Dark Irons are dealt wi', an' I'll have tae choose which gate tae hold. I cannae hold both, an' I know it." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope tae see bare banner poles on every Dragonmaw camp in the highlands, an' Nek'rosh's head on my wall. After that, a quiet ale an' a long sleep." },
+      { id = "hp_1", text = "Give me bare banner poles on every Dragonmaw camp in the highlands, an' Nek'rosh's head on my wall. After that, a quiet ale an' a long sleep." },
       { id = "hp_2", text = "I hope tae see the road tae the Thandol Span open again, wi' wagons from Ironforge rollin' in every week. That'd mean the harbour's safe, an' I could go home." },
     },
     favor = {
@@ -768,7 +768,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "You've the wild about you! We had a ship's cat aboard the Wave Mistress that I swore was a druid, because it always knew when a storm was coming." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue, is it? Keep your hands where I can see them, friend, though there's nothing in my pockets but sand and the smell of mead." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Sit down, sit down; you can't smell any worse than I do, though there's a whiff of brimstone on you I'd thank you to keep downwind." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "You're one of the shamans, is it? You wouldn't happen to know how to ask the sea for a ship back, would you? I've lost one, and I'd like it returned." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Shaman, are you? You wouldn't happen to know how to ask the sea for a ship back, would you? I've lost one, and I'd like it returned." },
         { id = "dd_drown", when = { deathCause = "drowning" },
           text = "You've been under the water, haven't you? I can see it in the way you flinch at the harbour. The sea took my whole crew, so I'll forgive you for not liking her." },
       },
@@ -1446,7 +1446,7 @@ P:NPC {
           text = "Ye've been killin' Dark Irons, I hear, an' plenty o' them. Good, for every one is a debt paid for the lads at Dun Modr who never woke up in a cot like I did." },
       },
       again = {
-        { id = "h_again", text = "I'm no' goin' anywhere till this rain stops, an' it never stops." },
+        { id = "h_again", text = "This rain'll stop before I move, an' it never stops." },
         { id = "h_again2", text = "Talkin' keeps my mind off the back, so keep at it." },
       },
       choices = {
@@ -1479,7 +1479,7 @@ P:NPC {
       },
     },
     road = {
-      lines = { { id = "r_default", text = "Aye, that's the question. When I can stand, I'll ask one of 'em, politely, wi' an axe." } },
+      lines = { { id = "r_default", text = "Och, that's the question. When I can stand, I'll ask one of 'em, politely, wi' an axe." } },
       choices = {
         { text = "Was it only the fort they hit?", next = "span" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1651,7 +1651,7 @@ P:NPC {
       },
       choices = {
         { text = "Magic is for the war, not for grain sacks.", next = "BACK", reply = "There's a war on, I'll grant you. But I've thrown out more grain to the damp this year than the Dragonmaw ever stole.", fx = { align = { order = 1 } } },
-        { text = "Magic should serve ordinary folk, cargo and all.", next = "BACK", reply = "Now there's a mage I'd buy a drink for! Come to the warehouse and look at my holds, if you've a spell for damp.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Magic should serve ordinary folk, cargo and all.", next = "BACK", reply = "Ha! That's a mage I'd buy a drink for! Come to the warehouse and look at my holds, if you've a spell for damp.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "How do you keep the harbour going?", next = "manage" },
       },
     },

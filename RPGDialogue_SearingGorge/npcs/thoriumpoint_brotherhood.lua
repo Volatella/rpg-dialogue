@@ -173,7 +173,7 @@ P:NPC {
       big = true,
       lines = { { id = "sld_default", text = "Is there? The Emperor exploited us an' called it glory, an' the Brotherhood pays us an' calls it work, an' I'd say the Brotherhood's the honest one. If I'm goin' tae exploit anythin', I'd rather it was a seam o' ore than a dwarf." } },
       choices = {
-        { text = "The world's there to be taken. Nothing wrong with that.", next = "BACK", reply = "Now that's a wage-earner talkin', an' I'll drink tae that. The world owes us a bit, after all.", fx = { align = { honor = -1 } } },
+        { text = "The world's there to be taken. Nothing wrong with that.", next = "BACK", reply = "That's a wage-earner talkin', an' I'll drink tae that. The world owes us a bit, after all.", fx = { align = { honor = -1 } } },
         { text = "Explore all you like, but leave something for the next dwarf.", next = "BACK", reply = "Fair, an' sensible, an' I'll grant it's kinder than the Emperor ever was. Leave a bit for the next lot.", fx = { align = { honor = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

@@ -55,7 +55,7 @@ P:Pool {
   greetings = {
     { id = "g_peace", text = "Goldshire's a peaceful town, traveller, so let's keep it that way." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The inn's that way, friend. If there's going to be a fight tonight, take it outside the inn, and well away from my post." },
-    { id = "g_hogger", when = { questDone = TODO_QUEST("WANTED: \"Hogger\"") }, text = "You're the one who brought in Hogger's claw, aren't you? Well done." },
+    { id = "g_hogger", when = { questDone = TODO_QUEST("WANTED: \"Hogger\"") }, text = "Hogger's claw, that was you, wasn't it? Well done." },
     { id = "g_hero", when = { townStanding = { town = "goldshire", min = 55 } }, text = "Didn't think I'd ever salute someone who smells that much of gnoll." },
     { id = "g_distrust", when = { townStanding = { town = "goldshire", max = -20 } }, text = "Hands where I can see them." },
   },

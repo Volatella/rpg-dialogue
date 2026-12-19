@@ -129,7 +129,7 @@ P:NPC {
       },
       choices = {
         { text = "Build them. Tradition won't stop a furbolg.", next = "BACK", reply = "Perhaps you are right, and an old elder is too slow to change. Still, I would hate to stand behind a wall and not hear the forest cry out.", fx = { align = { order = 1 } } },
-        { text = "Heal the forest instead, and it will warn you again.", next = "BACK", reply = "That is the old answer, and I believe it still. Go and see Tharnariun at the edge of town; he can use your hands.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Heal the forest instead, and it will warn you again.", next = "BACK", reply = "The old answer still holds, and I believe it. Go and see Tharnariun at the edge of town; he can use your hands.", fx = { align = { order = -1 }, affinity = 1 } },
       },
     },
     mage_th = {
@@ -337,7 +337,7 @@ P:NPC {
     paladin = {
       lines = { { id = "pa_default", text = "Then hear this: if Stilwell the blacksmith ever sends a paladin to me for a Kor gem, I will help them. The naga of Blackfathom Deeps carry such gems, though never clean ones." } },
       choices = {
-        { text = "I'll remember.", next = "BACK", reply = "I hope you never need it. If you do, my door is open.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "I'll remember.", next = "BACK", reply = "Elune grant you never need it. If you do, my door is open.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "I'll find my own way to a gem, thank you.", next = "BACK", reply = "As you wish, paladin, and I hope you find one. The offer stands.", fx = { align = { honor = -1 } } },
       },
     },
@@ -496,7 +496,7 @@ P:NPC {
       { id = "tp_knows_warm", when = { disposition = { min = 70 } },
         text = "Sit, friend, and ask what you like. You have done enough for this village that I would keep very little from you." },
     },
-    background = { { id = "tp_bg", text = "I am an elder of this village, and a druid in my small way. Auberdine asked me to look after its days, and I have not yet found a way to stop." } },
+    background = { { id = "tp_bg", text = "Auberdine asked me to look after its days, as its elder and a druid in my small way, and I have not yet found a way to stop." } },
     advice = { { id = "tp_ad", text = "Keep to the road between Auberdine and Ashenvale, and do not drink from any river that runs down from the east." } },
     twilights_hammer = { { id = "tp_hammer", text = "They dig at the Master's Glaive for something better left buried, and I would very much like to know what." } },
     fel_moss = { { id = "tp_moss", text = "Terenthis knows more of it than I do, so ask him. I know only that it turns gentle creatures savage." } },
@@ -511,7 +511,7 @@ P:NPC {
     emerald_dream = { { id = "tp_emerald_dream", text = "The Circle's druids walk the Dream for answers, and lately they come back with fewer than they went in with. That worries me more than any naga." } },
     theramore = { { id = "tp_theramore", text = "The Theramore ships call at our docks more often these days, and the humans are courteous guests. I'm glad of allies who come by sea and not with axes." } },
     green_dragons = { { id = "tp_green_dragons", text = "Ysera's children watch over the Dream, and something has unsettled them lately, if the druids are to be believed. I am an old elf, and I would prefer the dragons settled." } },
-    _none = { { id = "tp_none", text = "I don't know, but I will find someone who does. Auberdine is small, but its memory is long." } },
+    _none = { { id = "tp_none", text = "That I cannot answer, but I will find someone who does. Auberdine is small, but its memory is long." } },
     regard = {
       { id = "rg_1", text = "You listen before you speak, which is a rarer gift than any spell, and you come back when you say you will. Auberdine has learned to count on you, and so have I." },
       { id = "rg_tone", when = { fondness = "tone" }, text = "You are courteous to an old elf who talks too long, {name}, and I am grateful for it. Courtesy has grown scarce on this shore since the troubles began." },
@@ -535,7 +535,7 @@ P:NPC {
       { id = "wy_2", text = "The young Sentinels think the Highborne ghosts are harmless because they only weep. I have heard what those ghosts say between their weeping, and I would not stand near them so carelessly." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to walk the road to Ameth'Aran one day and hear nothing but the sea. It has been a long while since that road was quiet." },
+      { id = "hp_1", text = "One day I would walk the road to Ameth'Aran and hear nothing but the sea. It has been a long while since that road was quiet." },
       { id = "hp_2", text = "I hope the Blackwood remember us as friends when they are healed, and not as the people who stood by while they went mad." },
     },
     favor = {
@@ -547,7 +547,7 @@ P:NPC {
       { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "You have done more for Auberdine than many who were born here, {name}, and I count you a friend of the village and of mine." },
     },
     never_told = {
-      { id = "nt_1", text = "I was a druid at Hyjal, and when the wisps rose I was too far down the mountain to see them. I have always been a little ashamed that I missed the one moment worth seeing in that whole war." },
+      { id = "nt_1", text = "At Hyjal I served as a druid, and when the wisps rose I was too far down the mountain to see them. I have always been a little ashamed that I missed the one moment worth seeing in that whole war." },
       { id = "nt_2", text = "I chose Auberdine because it was the farthest place from Darnassus I could find that still had a moonwell. I love the village truly, {name}, but that was the first reason, and I am not proud of it." },
     },
   },
@@ -1115,7 +1115,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     op_r3 = {
-      lines = { { id = "op_r3_default", text = "That is the whole war in one sentence, and I've heard druids talk all night and say less." } },
+      lines = { { id = "op_r3_default", text = "You've put the whole war in one sentence, and I've heard druids talk all night and say less." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     op_r4 = {
@@ -1235,7 +1235,7 @@ P:NPC {
         { id = "h_fragments", tags = { "news" }, when = { questActive = TODO_QUEST("The Fragments Within") },
           text = "Bone, inside the crystal, and half a jaw that may have belonged to someone who walked on two legs? That answers one question and raises a dozen more, so I'll take it to the council." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "You heal, priest? Good, because the Sentinels I send up the coast come back with wounds that do not close cleanly, and I have too few hands to mend them." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "You are a paladin, then. Your kind at Maestra's Post in Ashenvale fight hard, I am told, so I will not waste your strength on small things." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, is it? Your kind at Maestra's Post in Ashenvale fight hard, I am told, so I will not waste your strength on small things." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "Kaldorei and druid both, by the look of you. The groves along this shore are sickening faster than the Circle can tend them, so I am glad to see another of you on the beach." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I've found what the satyrs leave of druids in the north, and satyrs were born of your kind of bargain. Say what you came to say." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Back, and the groves still green behind you. Speak, then." },
@@ -1374,7 +1374,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "She was my beloved, lost when Ameth'Aran fell, and I dreamed of her through thousands of years of sleep. Your spirits may know whether she rests." } },
       choices = {
-        { text = "Then I hope you find peace, Cerellean.", next = "BACK", reply = "I hope I find it too, friend. It has been a very long sleep.", fx = { align = { light = 1 } } },
+        { text = "Then I hope you find peace, Cerellean.", next = "BACK", reply = "So do I, friend. It has been a very long sleep.", fx = { align = { light = 1 } } },
         { text = "The past is gone. Let her go.", next = "BACK", reply = "I cannot, not yet. Perhaps when I know what became of her.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1732,7 +1732,7 @@ P:NPC {
           reply = "Then I'll learn to love grey, and we'll make the most of the moons we have.",
           fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "shaussiy_flirt_yes" }, clear = { "shaussiy_flirt_no" } } } },
         { text = "I'd walk your shore, lass, if the damp kept out of my beard.", next = "flirt_yes", when = { race = "Dwarf" },
-          reply = "Then I'll bring a towel for your beard, and the damp may do its worst.",
+          reply = "I'll bring a towel for your beard, and the damp may do its worst.",
           fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "shaussiy_flirt_yes" }, clear = { "shaussiy_flirt_no" } } } },
         { text = "That's kind, Shaussiy, but I'll just take the tea.", next = "BACK",
           reply = "Then take it hot, for once, and forgive an innkeeper her daydreams. The sea puts strange ideas in all of us.",
@@ -1743,7 +1743,7 @@ P:NPC {
       },
     },
     flirt_yes = {
-      lines = { { id = "fy_default", text = "Then I'll bring the lantern, and you'll bring nothing but yourself, and we'll see whether the moonkin keep out of our way. Elune guard your dreams until then; I suspect mine will be pleasant." } },
+      lines = { { id = "fy_default", text = "I'll bring the lantern, and you'll bring nothing but yourself, and we'll see whether the moonkin keep out of our way. Elune guard your dreams until then; I suspect mine will be pleasant." } },
       choices = {
         { text = "Until the full moon, Shaussiy.", next = "BACK",
           reply = "Until the full moon. I'll keep the tea warm, and I'll try very hard not to spill it." },

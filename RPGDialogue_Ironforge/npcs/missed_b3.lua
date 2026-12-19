@@ -323,7 +323,7 @@ P:NPC {
     },
     gnomes = {
       lines = { { id = "xgnomes_default", text = "No' closer, but no' less either, for since the refugees came, some o' the Senate blame every lost purse on yer folk. I've caught more dwarves than gnomes, an' I tell them so." } },
-      choices = { { text = "Thank you for that.", next = "BACK", reply = "I'm only tellin' the truth. A thief's a thief, whatever height he stands." } },
+      choices = { { text = "Thank you for that.", next = "BACK", reply = "It's the plain truth, that's all. A thief's a thief, whatever height he stands." } },
     },
   },
   topics = {
@@ -376,7 +376,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "I'm a thief catcher, an' the name on my warrant doesnae matter much, for the folk I'm after never ask it. The others walk the middle o' the hall tae be seen, an' I walk the edge tae see." },
+        { id = "h_default", text = "Thief catchin's my trade, an' the name on my warrant doesnae matter much, for the folk I'm after never ask it. The others walk the middle o' the hall tae be seen, an' I walk the edge tae see." },
       },
       again = {
         { id = "h_again", text = "If there's somethin' more, say it softly." },
@@ -681,7 +681,7 @@ P:NPC {
         { id = "h_default", text = "Thonys Pillarstone, apprentice enchanter. I came tae Master Gimble because I wanted tae know why a runed blade bites deeper, an' I've learned that the answer is long an' mostly in gnomish." },
       },
       again = {
-        { id = "h_again", text = "I'm only grindin' dust, so ask away." },
+        { id = "h_again", text = "Nothin' but dust tae grind here, so ask away." },
         { id = "h_again2", text = "Aye, go on, an' if my beard starts glowin' again, tell me quick." },
         { id = "h_again_x0", when = { profession = "Enchanting" }, text = "Come in, come in, an' see what I've broken down today." },
       },
@@ -789,7 +789,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my fellow tall one! Come and lean on the bar with me, for the company's improved the moment you walked in." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. There's room at the bar, I suppose, though I'd rather you took the far end of it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again? There's room at the bar, I suppose, though I'd rather you took the far end of it." },
     { id = "g_default", text = "Pull up to the bar, there's room. Mind the beam on your way in, though I suppose that's only a worry for some of us." },
     { id = "g_human", when = { race = "Human" }, text = "Another tall one! Come and stand by me, and for once I won't be the only person in here who can see over the bar." },
     { id = "g_back", when = { metBefore = true }, text = "Back at Bruuk's? I knew you would be. Nobody comes here only once." },

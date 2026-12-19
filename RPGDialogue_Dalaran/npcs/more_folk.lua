@@ -963,7 +963,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, my favourite customer! Step right up, pal, your hair's still standing up from the last one, and it looks great, it really does." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Step right up for a zap, I guess, but don't go blaming Smokywood if your eyebrows end up somewhere else this time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Heh. Step right up for a zap, I guess, but don't go blaming Smokywood if your eyebrows end up somewhere else this time." },
     { id = "g_default", text = "Step right up to the Winter Wondervolt! One zap and you're a Little Helper, courtesy of Smokywood Pastures." },
     { id = "g_back", when = { metBefore = true }, text = "Back for another zap? Your hair's still standing up from the last one, pal." },
   },

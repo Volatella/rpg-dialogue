@@ -194,7 +194,7 @@ P:NPC {
     back_take = {
       lines = { { id = "bt_default", text = "The thieves gone, and the Harvest Watchers, those walking scarecrows, gone too, and me not jumping every time a crow lands. That last one's the hardest." } },
       choices = {
-        { text = "The first two, I can help with.", next = "BACK", reply = "Then I'll handle the third myself, somehow. Thank you, friend, it means more than I can say.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "The first two, I can help with.", next = "BACK", reply = "The third I'll handle myself, somehow. Thank you, friend, it means more than I can say.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Thieves and scarecrows are the militia's problem, not mine.", next = "BACK", reply = "Aye, the militia's, and they've got more problems than men. I'll keep jumping at crows, then.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -285,7 +285,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "I've had a lot of time to think, sitting here by a broken wagon. Ask me about any of this, if you've a mind to." },
     },
-    background = { { id = "tp_bg", text = "I'm a pumpkin farmer, and husband to Verna, which is the better job of the two. There's not much else to me, these days.", next = "night" } },
+    background = { { id = "tp_bg", text = "I grow pumpkins and I'm husband to Verna, which is the better job of the two. There's not much else to me, these days.", next = "night" } },
     advice = { { id = "tp_ad", text = "Get out of Westfall while you still can, or don't, since nobody listens to me anyway. Saldean certainly doesn't." } },
     defias = { { id = "tp_defias", text = "Please, don't ask me about them. I see red masks every time I close my eyes." } },
     old_blanchy = { { id = "tp_blanchy", text = "She's pulled our wagon longer than I can remember, and now she can barely pull herself. Verna won't hear of selling her." } },

@@ -204,7 +204,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, my best patient! You've fewer cuts than last time, so either you're learning or the raptors are getting lazy." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Sit down and bleed quietly, then, and I'll get to you when I get to you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Sit down and bleed quietly, then, and I'll get to you when I get to you." },
     { id = "g_default", text = "Hold still, hold still, is that blood or swamp water? Either way, sit down and let me look." },
     { id = "g_back", when = { metBefore = true }, text = "Still in one piece, mostly! I'll take some of the credit, if you don't mind." },
   },
@@ -613,7 +613,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "The herbs of these marshes, and a little of Ashenvale, long ago." } },
-    _none = { { id = "tp_none", text = "That is not something the reeds have told me." } },
+    _none = { { id = "tp_none", text = "The reeds have told me nothing of that." } },
   },
 }
 
@@ -819,7 +819,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on my dock! I saved you a bucket of the good bait, and the supper's still warm if you want it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Buy your hooks and move along, I've got fish to gut." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back, are you? Buy your hooks and move along, I've got fish to gut." },
     { id = "g_default", text = "Line, hooks, bait or supper, friend? I've got all four, and the supper's fresh this morning." },
     { id = "g_back", when = { metBefore = true }, text = "Back on the dock! Catch anything, or are you buying supper from me again?" },
   },

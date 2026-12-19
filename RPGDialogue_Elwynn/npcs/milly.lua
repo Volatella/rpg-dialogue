@@ -123,7 +123,7 @@ P:NPC {
           text = "You've the look of someone who knows how the Defias think, and I'll not ask why, so long as you're on my side." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "There's something about you that makes the vines droop, and I don't like it, but I'll take any help I can get with the Defias." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You're a warrior! Then you can carry crates, and you can carry them past the Defias, which is twice what I hoped for." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Then you can carry crates, and you can carry them past the Defias, which is twice what I hoped for." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Hunter? You'll be quiet, then, and you'll get into the vineyard without them hearing, which is more than the recruits manage." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf, out here among the vines? If you can talk to grapes, tell them I'm coming back for them once the Defias are gone." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Mage, can you burn out the Defias in my vineyard? Only, leave the grapes, if you can manage it." },
@@ -229,7 +229,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You're a good sort, and the vines like you, I swear it. They grow better when you visit." },
+      { id = "dp_rg", text = "The vines like you, I swear it. They grow better when you visit." },
     },
     grievance = {
       { id = "dp_gv", text = "You've been careless with my vines and careless with me. Be gentler." },

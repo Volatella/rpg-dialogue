@@ -60,7 +60,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "No, and I didn't say that, so don't go telling the Stonefields I did. But a strong arm walking the fence line now and then would remind certain people that the Maclures aren't to be trifled with." } },
       choices = {
         { text = "I'll not take sides in your feud, Pa.", next = "BACK", reply = "Wiser than half of Goldshire, you are, and I'll not ask again. Mind the Stonefields don't try to rope you in either.", fx = { align = { honor = 1 } } },
-        { text = "I'll walk the fence for you, Pa. Let them see me.", next = "BACK", reply = "Now there's a stranger after my own heart. Walk slow past their side, and make sure Ma Stonefield's watching.", fx = { align = { honor = -1 } } },
+        { text = "I'll walk the fence for you, Pa. Let them see me.", next = "BACK", reply = "Ha! A stranger after my own heart. Walk slow past their side, and make sure Ma Stonefield's watching.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -207,7 +207,7 @@ P:NPC {
       lines = { { id = "cm_default", text = "She'll want what's good for her, when she's old enough to see it. Some lad from a proper family, and no Stonefield, I can tell you that much for nothing." } },
       choices = {
         { text = "Maybe she should choose for herself.", next = "BACK", reply = "Choose for herself? She's a girl, and girls choose with their hearts and nothing else. I'll do her choosing until she's wiser.", fx = { align = { order = -1 }, affinity = -1, learn = { "maybell_tommy" } } },
-        { text = "A father knows best for his daughter.", next = "BACK", reply = "Aye, that's the way of it, and it always was. I'll see her well married, and nowhere near a Stonefield.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "A father knows best for his daughter.", next = "BACK", reply = "That's the way of it, and it always was. I'll see her well married, and nowhere near a Stonefield.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

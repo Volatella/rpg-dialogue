@@ -15,7 +15,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's yerself again, an' thank the stone ye're here! Ye've a sharp eye, so tell me ye've spotted Gimlok." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I've nae time for ye today, for I've a boy tae find an' a ledger tae balance." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ach, no' you again. I've nae time for ye today, for I've a boy tae find an' a ledger tae balance." },
     { id = "g_default", text = "Welcome, {g:lad|lass}! Ye havenae seen a wee dwarf boy about so high, have ye, likely wet tae the knees?" },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it's yerself again. Where has that boy gotten to now, I ask ye?" },
   },
@@ -158,7 +158,7 @@ P:NPC {
     gruham = { { id = "yderina_tp_gruham", text = "Gruham's a good husband an' a better shopkeeper. He'll sell ye a rope ye didnae know ye needed." } },
     gimlok = { { id = "yderina_tp_gimlok", text = "Gimlok's somewhere he shouldnae be. If ye see him, send him home, an' tell him his mam means it." } },
 
-    background = { { id = "tp_bg", text = "I'm a shopkeeper's wife an' a mother, an' both are full days' work in this town." } },
+    background = { { id = "tp_bg", text = "Keepin' a shop wi' my husband an' raisin' bairns are both full days' work in this town." } },
     _none = { { id = "tp_none", text = "I wouldnae know, dearie. Ask Gruham, he hears everythin' over that counter." } },
   },
 }

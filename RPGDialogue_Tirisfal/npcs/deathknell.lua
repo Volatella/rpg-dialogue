@@ -406,7 +406,7 @@ P:NPC {
       },
       choices = {
         { text = "It never left. We left it, and I came back.", next = "BACK", reply = "Came back to it, did you? Then you're more forgiving than I'll ever be, and I'm not sure whether that makes you a saint or a fool.", fx = { affinity = -1, align = { light = 1 } } },
-        { text = "I use it because it hurts the living. Nothing more.", next = "BACK", reply = "Now that's a use for the Light I can admire. Let the Crusade feel what their god has become in our hands.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "I use it because it hurts the living. Nothing more.", next = "BACK", reply = "A use for the Light I can admire, at last. Let the Crusade feel what their god has become in our hands.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Who taught you the shadow, then?", next = "paladin_shadow" },
       },
     },
@@ -517,7 +517,7 @@ P:NPC {
   confides = {
     { id = "cnf_1", text = "The old crypt beneath the Deathknell chapel connects to the catacombs, and Scourge stragglers still wander up through it some nights." },
     { id = "cnf_2", text = "The Forgotten Shadow keeps a quiet list of the freshly risen who won't take to unlife, and the Deathguard are told to watch them closely." },
-    { id = "cnf_3", text = "Some of the Scarlet zealots near the graves are deserters who can't go back, and they'll trade what they know for a quick death." },
+    { id = "cnf_3", text = "A few of the Scarlet zealots near the graves are deserters who can't go back, and they'll trade what they know for a quick death." },
   },
   blurts = {
     { id = "bl1", text = "Night Web's Hollow is crawling with spiders bigger than the Deathguard who tried to clear it. If you're sent there, take a torch and someone slower than you." },
@@ -533,7 +533,7 @@ P:NPC {
       { id = "rg_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "You still cling to the Light, which seems a bit like courting someone who keeps slapping you. Still, you've been decent to me, so I'll not hold it against you more than I must." },
     },
     confide = {
-      { id = "cf_1", text = "I was a priest of the Light in a parish south of here, and I was rather good at it. I preached that death was nothing to fear, and I find it funny now that I was right for all the wrong reasons." },
+      { id = "cf_1", text = "Once I was a priest of the Light, in a parish south of here, and I was rather good at it. I preached that death was nothing to fear, and I find it funny now that I was right for all the wrong reasons." },
       { id = "cf_2", text = "The chapel at Deathknell still has its old pews, and I've never moved them. I tell the Deathguard it's thrift, but I sat in one as a boy, and that's the truth of it." },
     },
     trust = {
@@ -550,7 +550,7 @@ P:NPC {
       { id = "wy_2", text = "I worry, very occasionally, that the shadow listens more closely than I'd like. It's served me well so far, but so did the Light, until it didn't." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Deathknell empty one day, with no more graves opening and no more dead to wake. Then I'll find out whether I'm good at anything other than welcomes." },
+      { id = "hp_1", text = "What I want is Deathknell empty one day, with no more graves opening and no more dead to wake. Then I'll find out whether I'm good at anything other than welcomes." },
       { id = "hp_2", text = "I hope Arthas lives long enough to watch everything he built come apart. I'm not a forgiving man, and death hasn't improved me." },
     },
     favor = {
@@ -570,7 +570,7 @@ P:NPC {
       { id = "gv1", text = "My problem with you? You've been tiresome, and death left me very little patience for the tiresome. That's all, and it's quite enough." },
       { id = "gv_values", when = { grudge = "values" }, text = "You've been handed a second life and seem determined to waste it. I find that personally offensive, as someone who also went to the trouble of dying." },
       { id = "gv_pers", when = { grudge = "persuade" }, text = "You tried to talk me round as though I hadn't heard every lie the living ever told. I was a priest once, and I heard confessions for a living." },
-      { id = "gv_enemy", when = { grudge = "enemy" }, text = "You're not one of ours, and you're standing in Deathknell asking a Shadow Priest for his opinion. That's either very brave or very stupid." },
+      { id = "gv_enemy", when = { grudge = "enemy" }, text = "Not one of ours, yet here you stand in Deathknell, asking a Shadow Priest for his opinion. That's either very brave or very stupid." },
     },
     amends = {
       { id = "am1", text = "Go and be useful to the Dark Lady for a while, and do try to be less tedious about it. I'll notice eventually." },
@@ -877,7 +877,7 @@ P:NPC {
         { id = "xrogue_default", text = "The Light condemns nothing, as far as I can tell, though it burns me every time I touch it, so perhaps I'm the wrong one to ask. Turn your blades on the Scourge and I'll count you an ally, whatever the priests of Stormwind would think." },
       },
       choices = {
-        { text = "My blades are for the Scourge, Aramis.", next = "BACK", reply = "Then I'll pray for them to stay sharp. That's as much blessing as the Light will let me give a rogue.", fx = { align = { light = 1 } } },
+        { text = "My blades are for the Scourge, Aramis.", next = "BACK", reply = "So be it. I'll pray for them to stay sharp. That's as much blessing as the Light will let me give a rogue.", fx = { align = { light = 1 } } },
         { text = "My blades are for whoever pays.", next = "BACK", reply = "Then may whoever pays you be on the side of the angels, and may the Scourge be the one who comes to collect.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -964,7 +964,7 @@ P:NPC {
       },
       choices = {
         { text = "It's enough for me too.", next = "BACK", reply = "Then we'll be content together, and keep each other company in the burning.", fx = { affinity = 2, align = { light = 2 } } },
-        { text = "It isn't enough for me, and I need more than pain.", next = "BACK", reply = "I hope you find it, though I doubt the Light will hand it over easily. Ask carefully, and expect only the burning in reply.", fx = { align = { light = -2 } } },
+        { text = "It isn't enough for me, and I need more than pain.", next = "BACK", reply = "May you find it, though I doubt the Light will hand it over easily. Ask carefully, and expect only the burning in reply.", fx = { align = { light = -2 } } },
       },
     },
     xhsham = {

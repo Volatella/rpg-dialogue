@@ -296,7 +296,7 @@ P:Persuade { id = "guard", role = { "guard", "soldier", "militia" },
     },
     fail = {
       { id = "f1", text = "One more word like that and you'll spend a night in the stockade to think it over." },
-      { id = "f2", text = "I'm the law here, {class}, and the law doesn't take kindly to cheek." },
+      { id = "f2", text = "This badge means law, {class}, and the law doesn't take kindly to cheek." },
     },
   },
   intimidate = {
@@ -673,7 +673,7 @@ P:Generic { id = "grudges", topics = {
     { id = "gr_al_honor", when = { grudge = "alignment", alignment = { axis = "honor", min = 30 } }, text = "You and your precious honour. It's easy to keep your hands clean when someone else does the dirty work." },
     { id = "gr3", text = "My problem is you walk about as though the rest of us are scenery. We're not, and I've had enough of it." },
     { id = "gr4", text = "I don't owe you an answer, but here's one anyway: I don't trust you, and I've good reason not to." },
-    { id = "gr5", text = "You're the sort who's always somewhere else when the bill comes due. I've known plenty, and you're one." },
+    { id = "gr5", text = "Some folk are always somewhere else when the bill comes due. I've known plenty, and you're one." },
     { id = "gr6", text = "Every time you come through here, trouble isn't far behind you. I've watched it happen, and I'm tired of it." },
     { id = "gr_wronged3", when = { grudge = "wronged" }, text = "You made a fool of me in front of folk I have to see every day. You'll be gone tomorrow, and I'll still be here." },
     { id = "gr_tone_p2", when = { grudge = "tone", tone = "polite" }, text = "Every word out of you is so sweet it makes my teeth ache, and I don't believe a drop of it." },
@@ -690,7 +690,7 @@ P:Generic { id = "grudges", topics = {
     { id = "gr_al_shadow2", when = { grudge = "alignment", alignment = { axis = "light", max = -30 } }, text = "Something about you turns my stomach, {class}. Folk who walk with shadows bring them home to the rest of us." },
     { id = "gr_al_honor2", when = { grudge = "alignment", alignment = { axis = "honor", min = 30 } }, text = "You think you're better than everyone because you keep your word. Plenty of us keep ours without the sermon." },
     { id = "gr_al_liar2", when = { grudge = "alignment", alignment = { axis = "honor", max = -30 } }, text = "I caught you in a lie once, and I've doubted every word you've said since. That's my problem." },
-    { id = "gr_low", when = { maxLevel = 15 }, text = "You're a child with a weapon and no sense, poking at things you don't understand. That's my problem." },
+    { id = "gr_low", when = { maxLevel = 15 }, text = "Look at you: a child with a weapon and no sense, poking at things you don't understand. That's my problem." },
     { id = "gr_high", when = { minLevel = 50 }, text = "You've grown so strong you've forgotten what it's like to be one of us, and it shows every time you open your mouth." },
     { id = "gr_orc", when = { grudge = "prejudice", race = "Orc" }, text = "Your people burned half the world not long ago, and you expect me to forget because you've a new warchief?" },
     { id = "gr_human", when = { grudge = "prejudice", race = "Human" }, text = "Your kind think the whole world is Stormwind's to tax and order about. I'm sick of it, and I'm sick of you." },
@@ -699,9 +699,9 @@ P:Generic { id = "grudges", topics = {
     { id = "gr_ne", when = { grudge = "prejudice", race = "NightElf" }, text = "Your people look down on everyone born in the last ten thousand years, and you're no different. I can feel it from here." },
     { id = "gr_troll", when = { grudge = "prejudice", race = "Troll" }, text = "Trolls were eating people within living memory, and some still do. I'll not pretend I've forgotten it." },
     { id = "gr_tauren", when = { grudge = "prejudice", race = "Tauren" }, text = "You're slow and you're huge and you take up the whole road. I know it's petty, but there it is." },
-    { id = "gr_scourge", when = { grudge = "prejudice", race = "Scourge" }, text = "You're a corpse that walks and talks. I can't look at you without smelling the grave, and I won't try." },
+    { id = "gr_scourge", when = { grudge = "prejudice", race = "Scourge" }, text = "A corpse that walks and talks, that's what you are. I can't look at you without smelling the grave, and I won't try." },
     { id = "gr_wlk", when = { class = "WARLOCK" }, text = "You deal with demons, {class}. What did you think my problem would be?" },
-    { id = "gr_rog", when = { class = "ROGUE" }, text = "You're a thief and a cutthroat by trade, and I count my purse every time you walk past. I'm right to." },
+    { id = "gr_rog", when = { class = "ROGUE" }, text = "Thief and cutthroat by trade, and you wonder why I count my purse every time you walk past? I'm right to." },
     { id = "gr_pal", when = { class = "PALADIN" }, text = "Your sort march in, judge everyone and march out again. I've had my fill of paladins telling me how to live." },
     { id = "gr_mag", when = { class = "MAGE" }, text = "Mages think the rest of us are children who need everything explained slowly, and you're no exception." },
     { id = "gr_dru", when = { class = "DRUID" }, text = "You turn into a beast whenever it suits you. How am I meant to trust something that won't keep its own shape?" },
@@ -748,13 +748,13 @@ P:Generic { id = "grudges", topics = {
     { id = "am_wlk", when = { class = "WARLOCK" }, text = "Keep that demon of yours out of my sight, and I might stop flinching every time you walk past." },
     { id = "am_rog", when = { class = "ROGUE" }, text = "Pay for things, openly, with coin, where folk can see you do it. That would be a novelty for you." },
     { id = "am_pal", when = { class = "PALADIN" }, text = "Listen for once instead of judging. The Light gave you two ears and one mouth for a reason." },
-    { id = "am_sc", when = { grudge = "prejudice", race = "Scourge" }, text = "I'm not sure you can. I see the grave on you every time, and I don't know how to stop seeing it." },
+    { id = "am_sc", when = { grudge = "prejudice", race = "Scourge" }, text = "Perhaps you can't. I see the grave on you every time, and I don't know how to stop seeing it." },
     { id = "am_orc", when = { grudge = "prejudice", race = "Orc" }, text = "Show me the orc Thrall keeps talking about, the one who builds instead of burns. I've not met many." },
     { id = "am_troll", when = { grudge = "prejudice", race = "Troll" }, text = "Give me time, and give me no reason. That's the only way your kind will ever change my mind." },
   },
   spite = {
     { id = "sp1", text = "You want it to your face? Fine. I think you're trouble, and the sooner you're gone the better I'll sleep." },
-    { id = "sp2", text = "You're the sort who leaves graves behind and calls it heroism. Now get out of my sight." },
+    { id = "sp2", text = "Your kind leaves graves behind and calls it heroism. Now get out of my sight." },
     { id = "sp3", text = "The world would be a quieter place without you in it, and I'm not alone in wishing it." },
     { id = "sp_wronged", when = { grudge = { worst = "wronged" } }, text = "I think you're cruel and you enjoy it. I've met your sort before, and they always end badly." },
     { id = "sp_prej", when = { grudge = { worst = "prejudice" } }, text = "I think your people are a plague, and you're no different from the rest. There, I've said it." },
@@ -1353,7 +1353,7 @@ P:Generic { id = "fondness", topics = {
     { id = "fr_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "A friend, and one I'm proud to have. There's a goodness in you I'd like a little more of in myself." },
     { id = "fr_al_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "A friend, though I'd not say so in front of the priests. Whatever you carry, I'll not turn my back on you." },
     { id = "fr_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "You're as steady a friend as anyone could want, and I always know where I stand with you." },
-    { id = "fr_al_chaos", when = { alignment = { axis = "order", max = -30 } }, text = "You're a friend, you scoundrel, and I'll not hear a word said against you, whatever you get up to." },
+    { id = "fr_al_chaos", when = { alignment = { axis = "order", max = -30 } }, text = "Scoundrel or not, you're my friend, and I'll not hear a word said against you, whatever you get up to." },
     { id = "fr_al_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "A friend, and an honest one. I'd trust you with my life, and I'd not say that of my own brother." },
     { id = "fr_al_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "A friend, and a crafty one. I'd hate to be your enemy, so it's lucky for me I'm not." },
     { id = "fr_a", when = { faction = "Alliance" }, text = "A friend, and a comrade besides. We've all got to stand together these days, and I'm glad I stand with you." },
@@ -1385,7 +1385,7 @@ P:Generic { id = "fondness", topics = {
     { id = "nt8", text = "When I was young I stole a loaf from a widow. She saw me and let me go, and I've thought of her every day since." },
     { id = "nt9", text = "I'm afraid of the dark. Not of what's in it, only the dark itself, and I'm a grown person afraid of the night." },
     { id = "nt10", text = "I once found a purse full of gold on the road and gave it back, and then I spent a year wishing I hadn't." },
-    { id = "nt_earned", when = { fondness = { best = "earned" } }, text = "You're the reason I've not given up on folk. I'd never say that aloud, so don't make me say it twice." },
+    { id = "nt_earned", when = { fondness = { best = "earned" } }, text = "If I've not given up on folk, it's your doing. I'd never say that aloud, so don't make me say it twice." },
     { id = "nt_values", when = { fondness = "values" }, text = "I used to be the sort of person you'd have no time for. I changed, and nobody here knows what I was." },
     { id = "nt_al_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "I've had dark thoughts, {name}, darker than anyone knows. I think you'd understand them better than most." },
     { id = "nt_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "I stopped praying after my father died. Being around you makes me think I might start again." },
@@ -1446,14 +1446,14 @@ P:Pool { id = "fondness_guard", role = "guard", askOnly = true, topics = {
   never_told = {
     { id = "n1", text = "I let a thief go once. A child, starving. I've never regretted it, and I've never told my captain." },
     { id = "n2", text = "I fell asleep on watch once, years ago, and nothing happened. I've stayed awake every night since out of pure fright." },
-    { id = "n3", text = "I'm not much good with a sword. I'm good at looking as if I am, and that's most of the job." },
+    { id = "n3", text = "Truth is, the sword was never my strength. I'm good at looking as if I am, and that's most of the job." },
   },
 } }
 
 P:Pool { id = "fondness_innkeeper", role = "innkeeper", askOnly = true, topics = {
   regard = {
-    { id = "r1", text = "You're a good guest and a better friend. Your room's always clean, and that's no accident." },
-    { id = "r2", text = "You're the sort of guest who makes the whole room friendlier, and I can't put a price on that." },
+    { id = "r1", text = "A good guest and a better friend, that's what you've been. Your room's always clean, and that's no accident." },
+    { id = "r2", text = "The whole room's friendlier when you're in it, and I can't put a price on that." },
     { id = "r3", text = "You've a good heart and an honest purse, and I've known plenty with neither." },
   },
   confide = {
@@ -1862,7 +1862,7 @@ P:Pool { id = "fondness_soldier", role = "soldier", askOnly = true, topics = {
     { id = "f2", text = "If I fall, write to my mother for me. Tell her I wasn't afraid, even if I was." },
   },
   friendship = {
-    { id = "fr1", text = "You're a comrade, and that's better than a friend, because comrades don't leave each other behind." },
+    { id = "fr1", text = "Call it comradeship, which is better than friendship, because comrades don't leave each other behind." },
     { id = "fr2", text = "Aye, a friend, and I'd take an arrow for you without stopping to think about it." },
   },
   never_told = {
@@ -1902,7 +1902,7 @@ P:Pool { id = "fondness_priest", role = "priest", askOnly = true, topics = {
     { id = "f2", text = "Sit with the sick sometimes. They're lonely, and a visitor heals more than a bandage does." },
   },
   friendship = {
-    { id = "fr1", text = "You're a friend and a blessing both, and I don't use that word carelessly." },
+    { id = "fr1", text = "Friend and blessing both, that's what you are to me, and I don't use that word carelessly." },
     { id = "fr2", text = "I count you a friend, {name}, and I keep you in my prayers, whatever you believe." },
   },
   never_told = {
@@ -2223,7 +2223,7 @@ cityFondness("darnassus", "Darnassus", -20, function() return {
 
 cityFondness("stormwind", "Stormwind City", -20, function() return {
   regard = {
-    { id = "r_sw1", text = "You're the best of what Stormwind stands for, {name}, and I'd say so to the Highlord himself." },
+    { id = "r_sw1", text = "Everything Stormwind stands for at its best, I see in you, {name}, and I'd say so to the Highlord himself." },
     { id = "r_sw2", text = "You've been good to the folk of this city, and the city remembers. So do I." },
     { id = "r_sw3", text = "Few out there are still fighting for the right reasons, and you're one of them." },
   },

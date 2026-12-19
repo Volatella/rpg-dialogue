@@ -487,7 +487,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! I always know business is going to be good when you walk through Thalanaar's gate." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Clean pelts or nothing, if you please, because I'm not running a charity here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Right. Clean pelts or nothing, if you please, because I'm not running a charity here." },
     { id = "g_default", text = "Afternoon! If you've come up from the Needles, you've probably met the Pesterhides. I'm interested in the hyenas, not the bites." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Pristine Pesterhide Pelts") }, text = "Any luck with the pelts? Clean ones, mind, not the ragged sort with half the fur gone." },
   },
@@ -1161,7 +1161,7 @@ P:NPC {
       },
     },
     outpost = {
-      lines = { { id = "o_default", text = "It is the eastern gate of Feralas and a waystation for anyone crossing from the Needles. We keep the road open, as much as anyone can." } },
+      lines = { { id = "o_default", text = "This is the eastern gate of Feralas and a waystation for anyone crossing from the Needles. We keep the road open, as much as anyone can." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xwho = {
@@ -1223,7 +1223,7 @@ P:NPC {
       },
       choices = {
         { text = "Stay at the counter. The patrol needs runners.", next = "BACK", reply = "Yes. That is the sensible answer, and the one I will keep giving.", fx = { align = { order = 1 } } },
-        { text = "Try it. Only you can know your limits.", next = "BACK", reply = "You sound like my old captain. Perhaps one short patrol, then.", fx = { align = { order = -1 } } },
+        { text = "Try it. Only you can know your limits.", next = "BACK", reply = "My old captain said the same. Perhaps one short patrol, then.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

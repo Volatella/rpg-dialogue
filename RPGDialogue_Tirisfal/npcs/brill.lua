@@ -61,7 +61,7 @@ P:NPC {
       choices = { { text = "I see. Let me answer you, then.", next = "prej_zygand" }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     prej_zygand_calm = {
-      lines = { { id = "prej_zygand_calm_default", text = "That is the only kind of answer I trust. Go to the Scarlet camps at Solliden and come back with their colours; then we'll see what you are." } },
+      lines = { { id = "prej_zygand_calm_default", text = "Only that kind of answer earns my trust. Go to the Scarlet camps at Solliden and come back with their colours; then we'll see what you are." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     op_horde = {
@@ -411,7 +411,7 @@ P:NPC {
       { id = "wy_2", text = "The faces of the Crusaders I've cut down, some of whom I'd have known in life. I keep count so I don't have to look at them, and some nights the count isn't enough." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see the Scarlet Monastery empty and its banners burned in the yard. After that, I'll find out whether I'm good for anything besides this." },
+      { id = "hp_1", text = "I want to see the Scarlet Monastery empty and its banners burned in the yard. After that, I'll find out whether I'm good for anything besides this." },
       { id = "hp_2", text = "I hope the Dark Lady turns east one day with every soldier she has, and that Brill can spare me when she does." },
     },
     favor = {
@@ -1108,7 +1108,7 @@ P:NPC {
     scourge = { { id = "tp_scourge", text = "The Scourge got into the grain long before it got into us. You didn't see it coming because it came in the bread, and that's the wickedest thing I ever heard of." } },
     arthas = { { id = "tp_arthas", text = "My cousin served in the prince's company when it went north to Stratholme, and he wrote home that the prince had gone strange. We laughed, because we thought princes were always strange." } },
     sylvanas = { { id = "tp_sylvanas", text = "The Dark Lady keeps her word to her people, and I'll grant her that much freely. I could name a noble family on a hill above Brill that never did." } },
-    _none = { { id = "tp_none", text = "I don't know, friend, but ask me about the Agamands; that I could talk about all night." } },
+    _none = { { id = "tp_none", text = "Can't help you there, friend, but ask me about the Agamands; that I could talk about all night." } },
   },
 }
 
@@ -1378,7 +1378,7 @@ P:NPC {
       lines = { { id = "flw_default", text = "Nervous? Love, you're the warmest thing that's sat in this tavern in months, and I've half a mind to warm my hands on you like a hearth. Don't fret, I'll ask first, and I'll take no for an answer." } },
       choices = {
         { text = "Ask away, Renee. The answer's yes.", next = "fl_yes", fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "ren_fl_yes" }, clear = { "ren_fl_no" } } } },
-        { text = "No, I think, but thank you for asking.", next = "BACK", fx = { trait = { reserved = 1 }, npcFlag = { set = { "ren_fl_no" }, clear = { "ren_fl_yes" } } }, reply = "Then I'll warm them by the fire like a proper innkeeper. Thank you for being gentle about it." },
+        { text = "No, I think, but thank you for asking.", next = "BACK", fx = { trait = { reserved = 1 }, npcFlag = { set = { "ren_fl_no" }, clear = { "ren_fl_yes" } } }, reply = "I'll warm them by the fire, then, like a proper innkeeper. Thank you for being gentle about it." },
       },
     },
     fl_yes = {
@@ -1451,7 +1451,7 @@ P:NPC {
       },
       choices = {
         { text = "They're frightened children. Some can still be turned, as you were.", next = "BACK",
-          reply = "I hope so, love, because if I could be, anyone could. I keep a chair by the fire for the first one who walks in here asking.",
+          reply = "From your lips, love, because if I could be, anyone could. I keep a chair by the fire for the first one who walks in here asking.",
           fx = { affinity = 1, align = { light = 1 }, opinion = { humans = "forgive" } } },
         { text = "Fear doesn't excuse burning people. The Crusade should pay.", next = "BACK",
           reply = "It doesn't excuse it, and I paid for mine, and I'm still paying. Only I'd ask you not to drink to it at my bar, because some debts aren't for toasting.",

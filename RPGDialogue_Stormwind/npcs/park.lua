@@ -395,7 +395,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you. You've stepped on none of my seedlings this time, so I suppose I can spare you a moment." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind your feet! You've trampled my seedlings once too often, so say your piece and let me get back to them." },
-    { id = "g_work", text = "I hope this interruption is for a good cause, because I was busy, and I have been busy since long before this city's first stone was laid." },
+    { id = "g_work", text = "This interruption had better be for a good cause, because I was busy, and I have been busy since long before this city's first stone was laid." },
     { id = "g_sample", when = { questActive = TODO_QUEST("A Green Sample") }, text = "Well? Did you get into Dalaran, or did the Kirin Tor shoo you off?" },
   },
 
@@ -437,7 +437,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Very much, which is exactly why I want Dalaran's garden, because mana seeps into the soil and the roots drink it like rain. The Mage Quarter's own window boxes grow stranger every year, and nobody there has noticed but me." } },
       choices = {
-        { text = "Magic shouldn't seep into living things. It's unnatural.", next = "BACK", reply = "You sound like a Sentinel, and they are not wrong. But the roots do not ask permission, and nor will I.", fx = { align = { light = 1 } } },
+        { text = "Magic shouldn't seep into living things. It's unnatural.", next = "BACK", reply = "Spoken like a Sentinel, and they are not wrong. But the roots do not ask permission, and nor will I.", fx = { align = { light = 1 } } },
         { text = "Stranger is often stronger, Shylamiir. Let it grow.", next = "BACK", reply = "Exactly what I think, and it is why the Circle frowns at me. Thank you for being on my side.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -500,7 +500,7 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You walk past the herbs as if they were nothing, as warriors always do, and yet you'll be grateful for them when you bleed." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You've walked through more of the world than most who come to this Park, and you'll know how to look at what grows underfoot." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Something cold walks with you into my Park. The peacebloom will close if you linger, so be quick, and be useful if you can manage it." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "You're an interruption, but perhaps a useful one. Do your spirits know where plants grow best, or only where the stone is loudest?" },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "This is an interruption, but perhaps a useful one. Do your spirits know where plants grow best, or only where the stone is loudest?" },
       },
       again = {
         { id = "h_again", text = "Something else? Ask it quickly, then, for I have centuries of work ahead of me and would like to begin it today." },

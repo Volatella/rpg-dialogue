@@ -911,7 +911,7 @@ P:NPC {
           text = "Someone who draws circles, in a portal mage's tower. I'll be civil, but I'll be watching what you do with your hands." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You don't need a portal; you need a road and a pair of good boots, and I suspect you already have both." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "I suppose you'd like to know whether your beast can come through a portal. It can, but it won't like it." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "You're a druid, which means you'll have walked or swum here, I suppose. Your people do seem to prefer the long way round to everything." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid, so you'll have walked or swum here, I suppose. Your people do seem to prefer the long way round to everything." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "I doubt you'd grasp portal theory, but then I doubt you'd want to. Spirits must be terribly simple by comparison." },
       },
       again = {
@@ -1043,7 +1043,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Nothing at all, which suits everyone. My colleagues prefer their guests quiet and their soldiers absent, and I prefer that nobody causes a scene I'll have to tidy up afterwards." } },
       choices = {
         { text = "I'll keep the peace while I'm here.", next = "BACK", reply = "Then we'll get along splendidly, because the peace is all the cellar ever asks of its guests.", fx = { align = { order = 1 } } },
-        { text = "If I find something rotten down here, I'll make a scene.", next = "BACK", reply = "Then I'll be watching you very closely, warrior, and so will the things in the corners.", fx = { align = { order = -1 } } },
+        { text = "If I find something rotten down here, I'll make a scene.", next = "BACK", reply = "How bold. I'll be watching you very closely, warrior, and so will the things in the corners.", fx = { align = { order = -1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },
@@ -1249,7 +1249,7 @@ P:NPC {
     warlock = {
       big = true,
       lines = {
-        { id = "warlock_l", text = "Then I'll ask your help, of a discreet kind, with a noble who talks too much about us at the wrong dinners. You understand that if Wishock's speech succeeds, there will be no cellar for anyone to be one of." },
+        { id = "warlock_l", text = "So. I'll ask your help, of a discreet kind, with a noble who talks too much about us at the wrong dinners. You understand that if Wishock's speech succeeds, there will be no cellar for anyone to be one of." },
         { id = "warlock_gnome", when = { race = "Gnome" }, text = "Then I'll ask your help with a noble who talks too much about us at the wrong dinners. You've lost one home already, my friend, so I don't need to tell you what it's like when the doors are shut behind you." },
       },
       choices = {
@@ -1738,7 +1738,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Officially the crown, unofficially Master Dumas, and practically whoever's standing at the bottom of the stairs. I keep my books in order and my mouth shut, and nobody's arrested me yet, which I take as a sort of permit." } },
       choices = {
-        { text = "Silence isn't a permit, Spackle. The law should rule here too.", next = "BACK", reply = "Then I'll be ready when the law comes, with my ledgers in perfect order.", fx = { align = { order = 1 } } },
+        { text = "Silence isn't a permit, Spackle. The law should rule here too.", next = "BACK", reply = "When the law comes, I'll be ready, with my ledgers in perfect order.", fx = { align = { order = 1 } } },
         { text = "If no one's stopped you, the law can't mind much.", next = "BACK", reply = "My thinking entirely, though I'd not say it too loudly near the Cathedral.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "We'll leave the law for now.", next = "BACK" },
       },

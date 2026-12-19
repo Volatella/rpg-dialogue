@@ -315,7 +315,7 @@ P:NPC {
     sentinels = { { id = "tp_sentinels", text = "The Sentinels ride the cats of Ashenvale and Darnassus, but the best of them ride mine. I raised each one from a blind kit, and I'm proud of them all." } },
     humans = { { id = "tp_humans", text = "Loud, quick and brave, I'm told, and gone before the forests they cut grow back. I've not much patience for them, and they've no time for mine.", next = "loud" } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw leave my cats alone, and I leave their tunnels alone. It's a fair arrangement, and it's lasted many years." } },
-    _none = { { id = "tp_none", text = "I don't know. The cubs might, but they're not telling, and frostsabers keep their secrets well." } },
+    _none = { { id = "tp_none", text = "Your guess is as good as mine. The cubs might, but they're not telling, and frostsabers keep their secrets well." } },
   },
 }
 
@@ -670,7 +670,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I'm a priestess of Elune, and I know exactly what you've bound. Speak, but keep your distance from me and from the altars." },
+        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "A priestess of Elune knows exactly what you've bound. Speak, but keep your distance from me and from the altars." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You return. The moonlight doesn't flinch from you as much as I'd feared. What do you need?" },
         { id = "h_lockcl", when = { class = "WARLOCK" },
           text = "Whatever you carry doesn't sit easily with a priestess of Elune, but the hills are dangerous, and two walk to the altars more safely than one." },
@@ -755,7 +755,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a priestess of the Temple of the Moon, though I've spent more time in the snow than in the temple lately." } },
+    background = { { id = "tp_bg", text = "The Temple of the Moon trained me, though I've spent more time in the snow than in the temple lately." } },
     elune = { { id = "tp_elune", text = "Elune's light still shines on the old altars of Winterspring, if you know how to wake them. I mean to light them all, whatever waits around them." } },
     sisterhood_of_elune = { { id = "tp_sisterhood_of_elune", text = "The Sisterhood serves Elune in Darnassus and in every corner of Kalimdor. I'm one of them, though I've wandered further than most." } },
     tyrande = { { id = "tp_tyrande", text = "The High Priestess sent me north to see what remains of the old shrines. I'd like to bring her good news." } },
@@ -1013,7 +1013,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Less than Felwood, but it reached. Demons still keep to Darkwhisper Gorge in the south of this valley, and the snow around it is never quite clean. I could tell you the spirits fled, shaman, but I think they simply turned their backs, which is what anyone sensible does with a satyr." } },
       choices = {
-        { text = "Spirits can forgive, if you make amends.", next = "BACK", reply = "Then I'll make what amends I can, and pray the spirits are as forgiving as you say. The gorge still owes me some.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Spirits can forgive, if you make amends.", next = "BACK", reply = "I will make what amends I can, and pray the spirits are as forgiving as you say. The gorge still owes me some.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "You chose your bargain. Your debts are your own.", next = "BACK", reply = "I carry them every day in this cold. I only ask for a chance to pay them back.", fx = { align = { honor = -1 } } },
         { text = "Back to your tale, then.", next = "BACK" },
       },
@@ -1216,7 +1216,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Meat, and more meat, and a heel of bread to push it around with, because a warrior on an empty stomach is a warrior who loses to a Winterfall. I bring the salt meat over the pass from Felwood, mind, though none of it ever grew there, because nobody should eat anything that grew in that forest." } },
       choices = {
-        { text = "I'll pay full price. A warrior shouldn't cheat the cook.", next = "BACK", reply = "You're a gem, friend, and I wish all my warriors thought like you. Eat hearty, and go knock some furbolg heads.", fx = { align = { honor = 1 } } },
+        { text = "I'll pay full price. A warrior shouldn't cheat the cook.", next = "BACK", reply = "Bless you, friend, and I wish all my warriors thought like you. Eat hearty, and go knock some furbolg heads.", fx = { align = { honor = 1 } } },
         { text = "I'll eat now and settle up after the next furbolg camp.", next = "BACK", reply = "After? I've heard that one, chum, and half of 'em never came back from the camp. Silver first, then soup.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Himmik.", next = "BACK" },
       },
@@ -1228,7 +1228,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Is {pet} hungry? Don't answer that, chum, I can see it is, and I can see it looking at my soup pot like an old friend who owes it money." },
       },
       choices = {
-        { text = "I'll sell you only what I kill cleanly and quickly.", next = "BACK", reply = "Now that's a hunter I'll do business with, friend. Clean meat makes clean soup, and my customers can tell.", fx = { align = { light = 1 } } },
+        { text = "I'll sell you only what I kill cleanly and quickly.", next = "BACK", reply = "Ah, a hunter I'll do business with, friend. Clean meat makes clean soup, and my customers can tell.", fx = { align = { light = 1 } } },
         { text = "I'll sell you whatever I find dead in the snow. Nobody would know.", next = "BACK", reply = "They'd know, friend, believe me, one bite and they'd know. Bring me fresh or bring me nothing.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

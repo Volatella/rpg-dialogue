@@ -399,7 +399,7 @@ P:NPC {
       lines = { { id = "b_default", text = "VanCleef knows hungry people are easier to recruit. Burn the mill and every family on this hill has to choose between starving and taking up the red mask.", fx = { learn = { "defias" } } } },
       choices = {
         { text = "Then the mill matters more than any wall.", next = "BACK", reply = "Exactly. Stoutmantle understood that before anyone, and I followed him out here for it.", fx = { align = { light = 1 } } },
-        { text = "Burn their camps first, then. Make them hungry.", next = "BACK", reply = "Some of the militia say that, and maybe they're right. I'll still guard the mill.", fx = { align = { light = -1 } } },
+        { text = "Burn their camps first, then. Make them hungry.", next = "BACK", reply = "The militia say that often, and maybe they're right. I'll still guard the mill.", fx = { align = { light = -1 } } },
       },
     },
     refugees = {
@@ -621,7 +621,7 @@ P:NPC {
   topics = {
     moonbrook = { { id = "tp_xmoonbrook", text = "My old workshop's there, if it's still standing." } },
     deadmines = { { id = "tp_xdeadmines", text = "Where my timber goes when it gets stolen, they say." } },
-    background = { { id = "tp_bg", text = "I was a carpenter in Moonbrook. Now I'm a guard for the wood I'd rather be working." } },
+    background = { { id = "tp_bg", text = "Moonbrook knew me as a carpenter. Now I'm a guard for the wood I'd rather be working." } },
     _none = { { id = "tp_none", text = "No idea, friend. I just watch the wood." } },
   },
 }

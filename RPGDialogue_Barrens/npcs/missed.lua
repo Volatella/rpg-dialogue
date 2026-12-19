@@ -333,7 +333,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I was a man of Stormwind once, and I left when the seeing grew too loud. I'd rather not say more, and I know already that you won't press me." } },
+    background = { { id = "tp_bg", text = "Stormwind was my home once, and I left when the seeing grew too loud. I'd rather not say more, and I know already that you won't press me." } },
     burning_legion = { { id = "tp_legion", text = "I've watched it come to this world in the water, once at the Well of Eternity and once at Hyjal, and either time was more than enough. Ask Gakin about it, since he looks at it from much closer than I'd care to." } },
     _none = { { id = "tp_none", text = "I haven't looked that way, {class}, and I'd rather not guess. Guessing is how seers get a bad name." } },
   },
@@ -353,7 +353,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, {class}, and I'm glad of it; there's few enough who'll bother with a lame old smith out here by the peak." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Look over the steel if you must, but I've nothing to say to you beyond the price of it." },
     { id = "g_default", text = "Hail, {class}. I'd stand to greet you properly, but this cursed leg has other ideas today." },
-    { id = "g_war", when = { class = "WARRIOR" }, text = "Now there's a sword arm that looks as if it's been used. I may have steel worth your coin, and I may have work for you as well." },
+    { id = "g_war", when = { class = "WARRIOR" }, text = "That's a sword arm that looks as if it's been used. I may have steel worth your coin, and I may have work for you as well." },
     { id = "g_back", when = { metBefore = true }, text = "Come to stare again? The leg is no better, since I can see you looking at it." },
   },
   notice = {
@@ -868,7 +868,7 @@ P:NPC {
     },
     x4_others2 = {
       lines = {
-        { id = "x4_others2_1", text = "I'm a pilot, pal, not a hero. But Sputtervalve says the Union might find work for a goblin who knows how the Company's rigs work, and if there's work, there's a way out. Should I try and pull 'em out, you think?" },
+        { id = "x4_others2_1", text = "I fly 'em, pal, I don't play hero. But Sputtervalve says the Union might find work for a goblin who knows how the Company's rigs work, and if there's work, there's a way out. Should I try and pull 'em out, you think?" },
       },
       choices = {
         { text = "Yes. You know what the Company does to them.", next = "BACK", reply = "Yeah, yeah, my conscience has been nagging me about that, and it's got a louder voice than I'd like.", fx = { align = { light = 1 } } },

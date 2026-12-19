@@ -292,7 +292,7 @@ P:NPC {
   topics = {
     centaur = { { id = "tp_ce", text = "Fast, fierce and fond of burning tents! Keep your shield up and your back to a rock." } },
     cairne = { { id = "tp_ca", text = "The High Chieftain could put me on my back in three breaths, even now! Nobody else living can say that." } },
-    background = { { id = "tp_bg", text = "I'm a Ragetotem and a warrior, and now a teacher, which means I hit things and then show others how!" } },
+    background = { { id = "tp_bg", text = "Ragetotem by birth, warrior by trade, and now a teacher, which means I hit things and then show others how!" } },
     advice = { { id = "tp_ad", text = "Keep your shield arm up. Every warrior who forgot is buried somewhere." } },
     _none = { { id = "tp_none", text = "What? Never heard of it! Ask someone who spends more time with the elders than with a spear." } },
   },
@@ -441,7 +441,7 @@ P:NPC {
   topics = {
     centaur = { { id = "tp_ce", text = "They aim for the legs. Remember that and you'll keep yours." } },
     earth_mother = { { id = "tp_em", text = "She gave us our weight. Learning to carry it well is how we honour her." } },
-    background = { { id = "tp_bg", text = "I'm a Ragetotem who trains warriors, and I'd rather my students spoke for me than speak for myself." } },
+    background = { { id = "tp_bg", text = "I train warriors for the Ragetotem, and I'd rather my students spoke for me than speak for myself." } },
     advice = { { id = "tp_ad", text = "Plant your back hoof before you swing. Everything else is decoration." } },
     _none = { { id = "tp_none", text = "I don't know. I'd rather say so than guess, and the Earth Mother respects an honest blank." } },
   },
@@ -738,7 +738,7 @@ P:NPC {
       lines = { { id = "ksk_default", text = "The ground here takes learning, because the wind on the plains lies about which way the herd went. I'd like to hear what the wind tells you, though, and whether it's ever told you something the ground didn't." } },
       choices = {
         { text = "It tells me when a storm is coming.", next = "k_trail", reply = "So does my knee, but I'll grant the wind is prettier about it.", fx = { trait = { witty = 1 } } },
-        { text = "Our spirits have been quiet. I hope they speak again.", next = "k_trail", reply = "I hope so too, and until they do, the ground will talk to you. It never stops.", fx = { affinity = 1 } },
+        { text = "Our spirits have been quiet. I hope they speak again.", next = "k_trail", reply = "So do I, and until they do, the ground will talk to you. It never stops.", fx = { affinity = 1 } },
       },
     },
     grim = {
@@ -1427,6 +1427,6 @@ P:NPC {
   topics = {
     venture_company = { { id = "tp_venture", text = "The grass dies around their camps. I don't know why, but I don't like it." } },
     advice = { { id = "tp_ad", text = "Look down sometimes. The ground tells you more than people think." } },
-    _none = { { id = "tp_none", text = "I don't know about that, I'm afraid. Ask someone who spends less time looking at grass." } },
+    _none = { { id = "tp_none", text = "That's past my knowing, I'm afraid. Ask someone who spends less time looking at grass." } },
   },
 }

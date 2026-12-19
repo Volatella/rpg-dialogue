@@ -17,7 +17,7 @@ P:NPC {
 
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome back, dear friend. Nighthaven feels a little warmer whenever you walk in from the path." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You are a guest of the Circle here, as anyone is. I trust you will remember what that asks of you." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Here, anyone is a guest of the Circle, you included. I trust you will remember what that asks of you." },
     { id = "g_default", text = "Welcome to Nighthaven. However you came here, and whoever you came with, you're a guest of the grove now." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back to the grove. It does that to people; they always come back." },
   },
@@ -125,7 +125,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "A few, and fewer every season, since the road through the Timbermaw tunnels is long. I like the strangers; druids talk about the Dream and the balance all day long, and a traveler will tell me what bread costs in Stormwind or Orgrimmar, which is a nice change." } },
       choices = {
         { text = "Moonglade should stay hidden. The fewer strangers, the safer.", next = "BACK", reply = "There's sense in that, and the Keeper keeps it hidden for good reason. Still, I like a new face now and then.", fx = { align = { order = 1 } } },
-        { text = "Let strangers come. Moonglade could teach them a great deal.", next = "BACK", reply = "Now that's a druid after my own heart. A little peace could go a long way out there.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Let strangers come. Moonglade could teach them a great deal.", next = "BACK", reply = "That's a druid's thought, and I share it. A little peace could go a long way out there.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind, Daeolyn.", next = "BACK" },
       },
     },
@@ -183,7 +183,7 @@ P:NPC {
         { id = "bo2_default", text = "I'd like to believe it could, but Moonglade has Remulos, and Ashenvale doesn't. Out there it's axes and arrows, and in here it's only two travelers buying water." },
       },
       choices = {
-        { text = "If peace works here, it can work anywhere.", next = "BACK", reply = "I hope you're right, with all my heart. I'd like to sell water to a tauren and an elf in Astranaar one day and have nobody stare.", fx = { align = { honor = 1 }, affinity = 1, learn = { "cenarion_circle" } } },
+        { text = "If peace works here, it can work anywhere.", next = "BACK", reply = "Oh, I want you to be right, with all my heart. I'd like to sell water to a tauren and an elf in Astranaar one day and have nobody stare.", fx = { align = { honor = 1 }, affinity = 1, learn = { "cenarion_circle" } } },
         { text = "Peace only lasts where someone enforces it.", next = "BACK", reply = "Perhaps, and the Keeper does enforce it, I'll not deny that. But I like to think we'd keep it even if he didn't.", fx = { align = { honor = -1 }, learn = { "cenarion_circle" } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

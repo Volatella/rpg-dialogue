@@ -223,7 +223,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite supplier, back again! Come and smell the pot, because it's the best batch I've made all season." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the pot, and mind your elbows, because I've a stew to finish and no room for clumsiness." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Kitchen's busy. Mind the pot, and mind your elbows, because I've a stew to finish and no room for clumsiness." },
     { id = "g_pot", text = "Mind the pot, it's hot and it's precious. That's a week of tortoise hunting simmering in there." },
     { id = "g_back", when = { metBefore = true }, text = "There's my favorite supplier, or one of them, anyway, since the list is short!" },
   },
@@ -534,7 +534,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Spider bites from the marsh, mostly, and a few arrows that came back from the Bloodfen tipped with something nasty. I treat them in order of how soon they'll kill, and I write down every one, because a poison you've seen twice is half beaten." } },
       choices = {
         { text = "I'll bring you what I learn about the Bloodfen poisons.", next = "BACK", reply = "That would help more than you'd know. A poison you've seen twice is half beaten, as I said.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Knowing poison is knowing how to use it. I keep mine.", next = "BACK", reply = "Then I'll have to learn it from the patients, as usual. Keep yours, but don't make me treat it.", fx = { align = { light = -1 } } },
+        { text = "Knowing poison is knowing how to use it. I keep mine.", next = "BACK", reply = "I'll have to learn it from the patients, as usual. Keep yours, but don't make me treat it.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Doctor.", next = "BACK" },
       },
     },
@@ -687,7 +687,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Clean the wound before you close it. Every bad death I've seen in this marsh started with a dirty bandage." } },
     scourge = { { id = "tp_scourge", text = "I treated plague victims in Lordaeron until there was no one left to treat, and then I treated the people fleeing it. I learned to keep a calm face, because there was nothing else I could give them." } },
     onyxia = { { id = "tp_onyxia", text = "I've treated dragonfire burns from the south marsh, and they don't heal like ordinary ones. There's something in the black flame that sits in the wound, and I've no name for it." } },
-    holy_light = { { id = "tp_holy_light", text = "I'm a surgeon, not a priest, but I'll take the Light's help over bandages when a priest is to hand. Neither of us wins every time." } },
+    holy_light = { { id = "tp_holy_light", text = "Surgery is my trade, not prayer, but I'll take the Light's help over bandages when a priest is to hand. Neither of us wins every time." } },
     theramore = { { id = "tp_theramore", text = "Theramore keeps me busy with fevers, crocolisk bites and soldiers who think a raptor wound will heal on its own. None of them heal on their own." } },
     jaina = { { id = "tp_jaina", text = "The Lady visits the infirmary every week and remembers every patient's name, which does more for them than half my medicines." } },
     _none = { { id = "tp_none", text = "Not a medical question, so not my concern. Ask someone without blood on their apron." } },

@@ -105,7 +105,7 @@ P:NPC {
       lines = { { id = "w5_kids2_l", text = "Trok has the hunger for it. He is reckless, and fire loves the reckless. Karu has the patience for water, I think, and Okla listens to stones the way I once listened to flame. I could teach them all fire, as I was taught. I am not sure that I should." } },
       choices = {
         { text = "Let each child find their own element.", next = "BACK", reply = "Yes. The spirits choose. A father only makes the choosing harder if he pushes.", fx = { align = { order = -1 } } },
-        { text = "Teach them fire. A father passes on what he knows.", next = "BACK", reply = "That is the old way, and it made me. But I look at Trok and I see what fire did to me first.", fx = { align = { order = 1 } } },
+        { text = "Teach them fire. A father passes on what he knows.", next = "BACK", reply = "It's the old way, and it made me. But I look at Trok and I see what fire did to me first.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -311,6 +311,6 @@ P:NPC {
     background = { { id = "tp_bg", text = "I hunted with a lion of my own for twenty years. When she died, I took this post instead of taming another." } },
     advice = { { id = "tp_ad", text = "Check your companion's paws every evening. The grass here hides more thorns than it shows." } },
     centaur = { { id = "tp_centaur", next = "road_kolkar", text = "The centaur whip their beasts until they hate the world, and then they ride them at our walls." }, { id = "tp_centaur2", text = "When the lions go quiet and look west, the Kolkar are coming. That's all I need to know of them." } },
-    _none = { { id = "tp_none", text = "I don't know, but the old lion in the corner stall might. She's seen more of the Barrens than I have." } },
+    _none = { { id = "tp_none", text = "Can't say, but the old lion in the corner stall might. She's seen more of the Barrens than I have." } },
   },
 }

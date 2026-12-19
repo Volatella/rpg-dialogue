@@ -88,7 +88,7 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "I know, and I'll not lecture you, because Jonathan does enough of that for the whole house. But I keep lists of the fed and the missing, and if your walking keeps one name off the second list, I'll be glad of you." } },
       choices = {
-        { text = "My path serves the living too.", next = "BACK", reply = "Then I'll be glad of you, and I'll not ask what it costs you. The second list is long enough.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "My path serves the living too.", next = "BACK", reply = "I'm glad of you, and I'll not ask what it costs you. The second list is long enough.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My path is my own, not the town's.", next = "BACK", reply = "I'll not pretend otherwise. But the town is walking the same path, whether you like it or not.", fx = { align = { light = -1 } } },
         { text = "Tell me about your family.", next = "family" },
       },
@@ -335,7 +335,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Worgs along the eastern stretch, and spiders that string webs across the road at night as neat as a toll gate. That {pet} would keep my oxen nervous, {class}, but I'd rather nervous oxen than dead drivers, so walk it ahead of the wagons." },
       },
       choices = {
-        { text = "I'll clear the road ahead of your wagons.", next = "BACK", reply = "Then I'll lose fewer crates, and Nethergarde will eat better. Thank you.", fx = { align = { honor = 1 } } },
+        { text = "I'll clear the road ahead of your wagons.", next = "BACK", reply = "That'll mean fewer lost crates, and Nethergarde will eat better. Thank you.", fx = { align = { honor = 1 } } },
         { text = "I'll hunt there if it pays. Supply runs aren't my trade.", next = "BACK", reply = "It pays in gratitude, mostly, and in soldiers who live to see another month. Think on it, all the same.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Watchmaster.", next = "BACK" },
       },
@@ -544,7 +544,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there's my favourite face! Pull up a stool, friend, and we'll keep our voices low like a pair of old conspirators." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll pour what you pay for, but there's nothing under the counter for you, and there never will be." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Coin first. I'll pour what you pay for, but there's nothing under the counter for you, and there never will be." },
     { id = "g_default", text = "Come in, come in, and have something to drink, friend. Darkshire's grim enough without dry throats." },
     { id = "g_psst", text = "Lean in a moment. There's a new jug under the counter, if you take my meaning." },
     { id = "g_back", when = { metBefore = true }, text = "There's a face I remember! That's either a compliment to you or a warning about my memory." },
@@ -748,7 +748,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again! Grandmother turned up a card this morning and said a friend was coming, and for once I think she was right." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Grandmother says to be civil to everyone who comes through the door, so I'm being civil, and that's all." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hello. Grandmother says to be civil to everyone who comes through the door, so I'm being civil, and that's all." },
     { id = "g_default", text = "Reagents, powders, candles and seeds. If it's for a spell, I've likely got it, and if it's for a curse, ask my grandmother." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more? Good, because the candles don't buy themselves, and Grandmother keeps telling me business will pick up." },
   },
@@ -893,7 +893,7 @@ P:NPC {
         { id = "c_default", text = "I believe she sees something, and I believe she's very good at telling people what they already fear. I'd rather trust a good lock and a lamp than a card, but I'd never say so in front of her." },
       },
       choices = {
-        { text = "Fate is real, Alyssa. Listen to your gran.", next = "BACK", reply = "You sound like her, and that's a little frightening. I'll heed her, mostly.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Fate is real, Alyssa. Listen to your gran.", next = "BACK", reply = "Now you're talking like her, and that's a little frightening. I'll heed her, mostly.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Make your own fate with good locks and lamps.", next = "BACK", reply = "Exactly, and Gran will never forgive you for agreeing with me. Thank you.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "What does she see for you?", next = "cards_you" },
       },
@@ -1202,7 +1202,7 @@ P:NPC {
   nodes = {
     dd_farrin_s = {
       lines = {
-        { id = "dd_farrin_s_a", text = "Then I'll ask you plainly, because nobody else will tell me: is his grave still whole? My father was laid in the east corner by the old oak, and every night I dream it's empty." },
+        { id = "dd_farrin_s_a", text = "Let me ask you plainly, then, because nobody else will tell me: is his grave still whole? My father was laid in the east corner by the old oak, and every night I dream it's empty." },
       },
       choices = {
         { text = "I didn't see an empty grave by the oak.", next = "dd_farrin_s2", fx = { align = { light = 1 } } },
@@ -1232,7 +1232,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I'm afraid of most things lately, so you're in good company, though that creature at your side is doing nothing to help. Somebody is raising the dead out there, and you're the first person I've met who might understand how, which makes me wonder whether you'd stop it or take notes." },
       },
       choices = {
-        { text = "I'd stop it, Farrin. Raising your father isn't my work.", next = "BACK", reply = "You're the first I've trusted with it, and I'm glad I did. Thank you, truly.", fx = { align = { light = 1 } } },
+        { text = "I'd stop it, Farrin. Raising your father isn't my work.", next = "BACK", reply = "I've told no one else, and I'm glad it was you. Thank you, truly.", fx = { align = { light = 1 } } },
         { text = "Both. It's worth knowing how it's done.", next = "BACK", reply = "Both? Then I'll not ask you to help me. Good night to you.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Farrin.", next = "BACK" },
       },
@@ -1253,7 +1253,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Wolves as big as ponies, some of them, and spiders that hang in the trees by the cemetery. Your {pet} would see the dead coming before they reached you, {class}; I'd buy a dog myself, but there's none left in Darkshire." },
       },
       choices = {
-        { text = "I'll clear the way to the cemetery for you.", next = "BACK", reply = "Then I'll be in your debt for the rest of my life. Thank you.", fx = { align = { honor = 1 } } },
+        { text = "I'll clear the way to the cemetery for you.", next = "BACK", reply = "I'd be in your debt for the rest of my life. Thank you.", fx = { align = { honor = 1 } } },
         { text = "I'll hunt the wolves. You'll have to brave the dead yourself.", next = "BACK", reply = "I'll try, I will, but my legs aren't brave. Thank you anyway.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Farrin.", next = "BACK" },
       },
@@ -1287,7 +1287,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "I've asked myself that every night since you walked in, and the answer keeps changing. With you beside me, perhaps, but I'd want to go in daylight, if Duskwood still has any." } },
       choices = {
-        { text = "In daylight, then. I'll come back for you.", next = "BACK", reply = "Then I'll wait, and I'll have my good coat brushed. He always liked that coat.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "In daylight, then. I'll come back for you.", next = "BACK", reply = "I'll wait, and have my good coat brushed. He always liked that coat.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If you won't walk alone, you'll never really walk.", next = "BACK", reply = "That's the truth, and I hate that it's the truth. I'll try.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Farrin?", next = "BACK" },
       },
@@ -1352,7 +1352,7 @@ P:NPC {
     },
     grave_fear = {
       lines = {
-        { id = "gf_default", text = "I don't know, and that's the worst of it. I lie awake wondering whether he's still in it, and then I'm ashamed of wondering." },
+        { id = "gf_default", text = "No one can tell me, and that's the worst of it. I lie awake wondering whether he's still in it, and then I'm ashamed of wondering." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
@@ -1377,7 +1377,7 @@ P:NPC {
 
     dark = {
       lines = {
-        { id = "d_default", text = "I don't know, only that something is. It feels as if the Light has turned its face from Darkshire, and when the Light leaves a place, something else always moves in." },
+        { id = "d_default", text = "I can't name it, only that something is. It feels as if the Light has turned its face from Darkshire, and when the Light leaves a place, something else always moves in." },
       },
       choices = {
         { text = "The Light hasn't left. I'm here.", next = "BACK", when = { class = { "PRIEST", "PALADIN" } }, fx = { affinity = 2, standing = { darkshire = 1 } } },

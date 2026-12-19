@@ -103,7 +103,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Some of the older druids sigh at me, because every arrow I sell finds something in the forest sooner or later. I tell them a hunter who shoots straight kills cleanly, and a clean death is a mercy beside a beast left wounded in the brush." } },
+      lines = { { id = "xdruid_default", text = "The older druids sigh at me, because every arrow I sell finds something in the forest sooner or later. I tell them a hunter who shoots straight kills cleanly, and a clean death is a mercy beside a beast left wounded in the brush." } },
       choices = {
         { text = "The elders are right, and fewer arrows would serve the forest.", next = "BACK", reply = "Perhaps they are, and I try to keep my arrows few and true. But hunters must eat, and so must Sentinels.", fx = { align = { order = 1 } } },
         { text = "A clean kill is a fair one, and I agree with you.", next = "BACK", reply = "A clean kill wastes nothing and wounds nothing. I am glad we agree.", fx = { affinity = 1, align = { order = -1 } } },
@@ -233,7 +233,7 @@ P:NPC {
     centaur = { { id = "tp_centaur", text = "Centaur use short horn bows, I've heard, very strong and very stubborn to draw. I'd like to get my hands on one and see what I could learn." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw make bows of their own, rough-cut but true. I traded one off a Sentinel once, and I still use it to teach." } },
     everlook = { { id = "tp_everlook", text = "Winterspring yew is the best there is, but the goblins of Everlook sell it at prices that make my splinters ache. I buy a little anyway." } },
-    _none = { { id = "tp_none", text = "I don't know about that. Ask Keldamyr at the inn; everyone talks to him, and he remembers all of it." } },
+    _none = { { id = "tp_none", text = "Not my field. Ask Keldamyr at the inn; everyone talks to him, and he remembers all of it." } },
   },
 }
 
@@ -284,7 +284,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     op_r2 = {
-      lines = { { id = "op_r2_default", text = "You're not the first to say so, and the ones who did were usually right, which is far more irritating than being wrong." } },
+      lines = { { id = "op_r2_default", text = "Others have said so before you, and they were usually right, which is far more irritating than being wrong." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     op_r3 = {
@@ -671,7 +671,7 @@ P:NPC {
         { id = "fo2_default", text = "Athridas believes they can be cured, and I'd like to believe it too, because I knew them when they were kind. But a cure does nothing for the scout who comes back with claw marks across her arm." },
       },
       choices = {
-        { text = "They were friends once. They deserve a cure.", next = "BACK", reply = "I hope Athridas finds it. I knew them when they were kind.", fx = { align = { light = 1 }, learn = { "furbolgs" } } },
+        { text = "They were friends once. They deserve a cure.", next = "BACK", reply = "Elune guide Athridas to it. I knew them when they were kind.", fx = { align = { light = 1 }, learn = { "furbolgs" } } },
         { text = "Protect our own first. Drive them out.", next = "BACK", reply = "I understand why you say it, and many in Dolanaar agree. But I cannot forget who they were.", fx = { align = { light = -1 }, learn = { "furbolgs" } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1476,7 +1476,7 @@ P:NPC {
     },
     village2 = {
       lines = {
-        { id = "vi2_default", text = "Some of the older folk up in Darnassus grumble about it, but not down here. Down here, newcomers buy bait and tell stories, and a busy dock beats a quiet one any evening." },
+        { id = "vi2_default", text = "Older folk up in Darnassus grumble about it, but not down here. Down here, newcomers buy bait and tell stories, and a busy dock beats a quiet one any evening." },
       },
       choices = {
         { text = "The Alliance makes us stronger. Welcome them.", next = "BACK", reply = "I have always thought so. Down here, a newcomer is just another customer.", fx = { align = { order = -1 }, affinity = 1 } },
@@ -1527,7 +1527,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "It is the secret of everything, because the fish come to the patient. Your spirits must know that already." } },
+      lines = { { id = "xdsham_default", text = "Patience is the secret of everything, because the fish come to the patient. Your spirits must know that already." } },
       choices = {
         { text = "Patience is wisdom, Androl.", next = "BACK", reply = "Then sit with me a while, if you like. The fish are in no hurry either.", fx = { align = { order = 1 } } },
         { text = "Patience wastes time.", next = "BACK", reply = "Until the fish bite. Then it is the best time you ever spent.", fx = { align = { order = -1 } } },

@@ -230,7 +230,7 @@ P:NPC {
     w_back2 = {
       lines = {
         { id = "w_back2_default", text = "Rising, that is all. She was knocked down and she kept getting up, and that is the whole lesson: the world beyond this tree is full of people who can knock you down, and the only thing worth carrying home is the habit of rising." },
-        { id = "w_back2_w1", when = { class = "WARRIOR" }, text = "You are a warrior already, so you know the habit. Tell me, who was the first to knock you down, and did you thank them?" },
+        { id = "w_back2_w1", when = { class = "WARRIOR" }, text = "Warriors learn that habit early, so you know it already. Tell me, who was the first to knock you down, and did you thank them?" },
       },
       choices = {
         { text = "Getting up is the real lesson.", next = "BACK", fx = { align = { honor = 1 } }, reply = "Any warrior who forgets it is only a fighter." },
@@ -1084,7 +1084,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     dwarf = {
-      lines = { { id = "dw_default", text = "Then I'll sell you the shot for it and say nothing about the noise, which costs me a great deal. If you ever want to try a bow, the short ash on the left is forgiving, even to a rifleman." } },
+      lines = { { id = "dw_default", text = "Very well, I'll sell you the shot for it and say nothing about the noise, which costs me a great deal. If you ever want to try a bow, the short ash on the left is forgiving, even to a rifleman." } },
       choices = { { text = "Maybe one day, Landria. Something else.", next = "BACK" } },
     },
     w_best = {

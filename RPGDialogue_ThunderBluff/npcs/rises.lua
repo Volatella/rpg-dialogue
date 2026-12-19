@@ -13,7 +13,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again. You're one of the few visitors who doesn't stare at me like a curiosity, and I find I rather appreciate that." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Do come in and stand by the door, where the draught can carry your manners away with it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. The living one returns. Do come in and stand by the door, where the draught can carry your manners away with it." },
     { id = "o_sylv_admire", when = { opinion = { sylvanas = "admire" } }, text = "I'm told you'd die for the Dark Lady. How refreshing, among all these cattle who only ever stare." },
     { id = "g_hi", text = "Do come in, and don't mind the smell. The tauren tell me it's an acquired tolerance." },
     { id = "g_back", when = { metBefore = true }, text = "Still breathing, I see. How refreshing, and how very temporary." },
@@ -826,7 +826,7 @@ P:NPC {
     },
   },
   topics = {
-    _none = { { id = "tp_none", text = "I am a warrior, not an elder. Ask on Elder Rise, and walk with the Earth Mother." } },
+    _none = { { id = "tp_none", text = "That is an elder's question, not a warrior's. Ask on Elder Rise, and walk with the Earth Mother." } },
     cairne = { { id = "tp_cairne", text = "Cairne is the greatest warrior of our people, and he taught us that strength is for protecting the herd. I teach my students the same." } },
     centaur = { { id = "tp_centaur", text = "The centaur have tested the tauren for generations, and we have always stood. My students learn to stand first, and to fight second." } },
     thrall = { { id = "tp_thrall", text = "The Warchief is a strong orc, and a wise one. He came to our aid when we needed it, and the tauren will not forget it." } },

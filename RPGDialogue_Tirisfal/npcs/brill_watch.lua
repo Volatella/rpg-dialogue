@@ -19,7 +19,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back without pumpkins, corpse? If you're not stealing them, you're no use to me, so either fetch some or keep walking." },
     { id = "g_default", text = "Another one fresh up from Deathknell. Stand still a moment and let me see whether you'll do." },
     { id = "g_active", when = { questActive = TODO_QUEST("Fields of Grief") }, text = "I want pumpkins, corpse, not excuses. Solliden Farmstead is west of here, and the pumpkins won't walk over on their own." },
-    { id = "g_done", when = { questDone = TODO_QUEST("Fields of Grief") }, text = "You're the pumpkin thief. Apothecary Johaan's still smiling about it, and I'd not thought his face could do that." },
+    { id = "g_done", when = { questDone = TODO_QUEST("Fields of Grief") }, text = "Ah, our pumpkin thief. Apothecary Johaan's still smiling about it, and I'd not thought his face could do that." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the Crusade's planted a fresh row at Solliden in the meantime. They never learn, and I'm grateful for it." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've filled out since you were stealing vegetables for me. Funny how the Glades does that to the ones who don't fall apart." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Word in Brill is you've been useful. Useful's the best thing a Deathguard can say about anyone, so don't let it go to your head." },
@@ -48,7 +48,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "The road's quiet, so I can spare the breath I don't have." },
-        { id = "h_again2", text = "I'm only watching the hedges. Ask." },
+        { id = "h_again2", text = "Nothing's moving in the hedges. Ask." },
       },
       choices = {
         { text = "What do the apothecaries want with pumpkins?", next = "si_pumpkin" },
@@ -483,7 +483,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I am a soldier of the Scarlet Crusade, and that is all you will get from me. They can bring their vials and their questions, and I'll answer every one with a prayer." },
+        { id = "h_default", key = true, text = "The Scarlet Crusade is my name, my rank and my answer, and that is all you will get from me. They can bring their vials and their questions, and I'll answer every one with a prayer." },
         { id = "h_human", when = { race = "Human" }, text = "A living man, here? Free me, in the Light's name, before they come back with their bottles." },
       },
       again = {

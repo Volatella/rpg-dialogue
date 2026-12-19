@@ -439,7 +439,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Plenty. A good miner knows every crack an' passage, every sound the stone makes, an' few thieves ever learn that much. Just don't use what I teach ye tae rob my own diggings." } },
       choices = {
         { text = "I'll use it against the Dark Irons, not your diggings.", next = "BACK", reply = "Good. The Dark Irons have been tunnellin' where they shouldnae, an' I'd sleep better wi' someone listenin' at their walls.", fx = { align = { honor = 1 } } },
-        { text = "Your diggings are safe until they're worth robbing.", next = "BACK", reply = "Then I'll make sure they're never worth robbin', or at least that it never looks like they are.", fx = { align = { honor = -1 } } },
+        { text = "Your diggings are safe until they're worth robbing.", next = "BACK", reply = "I'll see tae it they're never worth robbin', or at least that it never looks like they are.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -830,7 +830,7 @@ P:NPC {
         { text = "Damp pepper should be sold as damp pepper, and cheaper.", next = "BACK", reply = "Aye, an' it is, wi' a sign tae say so, though my brother calls that bad business.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Dry the crate out and sell it as fresh. Nobody would ever know.", next = "BACK", reply = "The Kettle would know, an' my brother's tongue would know, so I'll thank ye for nothin'.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll not pretend, Emrul. Spices have no spirits.", next = "BACK", reply = "Ha, fair enough, an' Daryl would agree wi' ye, but I'll still be talkin' tae my pepper when nobody's watchin'.", fx = { align = { honor = 1 } } },
-        { text = "For a fair price, I'll whisper sweet things to your pepper.", next = "BACK", reply = "Now there's a business proposal I can respect, an' I'll pay ye in pepper, if it ever stops sulkin' long enough tae be sold.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "For a fair price, I'll whisper sweet things to your pepper.", next = "BACK", reply = "Hah! A business proposal I can respect, an' I'll pay ye in pepper, if it ever stops sulkin' long enough tae be sold.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

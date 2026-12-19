@@ -17,7 +17,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Come stand with us, and don't mind Theresa; she's quite used to people by now." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Gerard would prefer you didn't stare, and I'd prefer you didn't linger." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "So you've come back. Gerard would prefer you didn't stare, and I'd prefer you didn't linger." },
     { id = "g_default", text = "If you've come to stare at Theresa, do it quickly, because Gerard dislikes it when she's distracted from her errands." },
     { id = "g_back", when = { metBefore = true }, text = "Back in our corner? We are still talking about the same thing, since very little else happens here." },
   },
@@ -173,7 +173,7 @@ P:NPC {
     third = "{name} met Leona Tharpe, a Forsaken of the War Quarter who wonders what a mindslave remembers.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you. I'm glad. Did you see her go past again? I'd like to watch for her with someone." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came. I'm glad. Did you see her go past again? I'd like to watch for her with someone." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "It's you. I'd rather you didn't stand so near, today, if you don't mind." },
     { id = "g_default", text = "Did you see her go by just now, the living woman with the empty face? I watch for her every time, and I couldn't tell you why." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back, and so has she, twice, with a basket each time. I've been counting." },
@@ -312,7 +312,7 @@ P:NPC {
   topics = {
     forsaken = { { id = "tp_forsaken_x", text = "We're the ones who woke up. Some days that feels like a gift, and some days like a sentence." } },
     background = { { id = "tp_bg", text = "I was nobody of note in Lordaeron, and then I was a body in the Lich King's ranks, and now I stand in the War Quarter asking questions nobody wants." } },
-    _none = { { id = "tp_none", text = "I don't know, and I've enough unanswered questions already. Joanna might have an opinion; she usually does." } },
+    _none = { { id = "tp_none", text = "Haven't the faintest, and I've enough unanswered questions already. Joanna might have an opinion; she usually does." } },
   },
 }
 
@@ -329,7 +329,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again, friend. Your buckles are still on, you'll notice. I only admire the friends I like." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you. Keep a hand on that purse, then; I'll not take offence, but I won't pretend I'm not looking." },
-    { id = "g_default", text = "I'm not selling anything, friend, and I'm not buying, so you may put your hand back on your purse and relax." },
+    { id = "g_default", text = "Nothing for sale here, friend, and nothing wanted, so you may put your hand back on your purse and relax." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back with everything you left with, I trust. I'd hate to be blamed for somebody else's work." },
   },
   notice = {

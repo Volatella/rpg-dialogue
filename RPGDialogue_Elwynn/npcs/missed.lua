@@ -487,7 +487,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! Have you got anything to eat? You're nicer than the others, so you might." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Go away. My feet hurt enough without you here as well." },
     { id = "g_default", text = "Have you come from Goldshire? Is it far behind us? It feels like it's ever so far behind us." },
-    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. We're still walking, in case you wondered, because we're always still walking." },
+    { id = "g_back", when = { metBefore = true }, text = "You again. We're still walking, in case you wondered, because we're always still walking." },
   },
   notice = {
     { id = "n_cook", cat = "food", when = { profession = "Cooking" },
@@ -623,7 +623,7 @@ P:NPC {
     farley = { { id = "yt_farley", text = "Innkeeper Farley's kitchen smells best on Wednesdays, when he does the pies. I've checked every day to be sure." } },
     northshire = { { id = "yt_north", text = "Northshire is uphill all the way there, and somehow uphill on the way back too, which isn't fair." } },
     background = { { id = "tp_bg", text = "I live in Goldshire, upstairs in the big house, when I'm allowed to stay in it. Mostly I'm out here walking." } },
-    _none = { { id = "tp_none", text = "I don't know anything about that, and I'm too tired to guess." } },
+    _none = { { id = "tp_none", text = "No idea, and I'm too tired to guess." } },
   },
 }
 
@@ -1559,7 +1559,7 @@ P:NPC {
   topics = {
     mcbride = { { id = "yt_mcb", text = "Marshal McBride is a good man with a loud voice, and he'd be lost without the brothers to soften it." } },
     defias = { { id = "yt_def", text = "The Defias were masons once, and some were my pupils' fathers. I'd sooner not speak ill of all of them." } },
-    background = { { id = "tp_bg", text = "I'm an Elwynn woman, and I greet those who come to the abbey to begin. It's small work, and I'm fond of it." } },
+    background = { { id = "tp_bg", text = "Elwynn raised me, and now I greet those who come to the abbey to begin. It's small work, and I'm fond of it." } },
     _none = { { id = "tp_none", text = "I'm afraid that's beyond me, dear. One of the brothers in the library might know." } },
   },
 }

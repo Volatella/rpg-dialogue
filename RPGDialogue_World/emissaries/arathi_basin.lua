@@ -625,5 +625,5 @@ P:NPC {
     },
   },
 
-  topics = { _none = { { id = "t_none", text = "I don't know, and the dead have very little curiosity left. Ask me about Arathi, if you must ask something." } } },
+  topics = { _none = { { id = "t_none", text = "Can't say. The dead have very little curiosity left. Ask me about Arathi, if you must ask something." } } },
 }

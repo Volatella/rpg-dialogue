@@ -139,7 +139,7 @@ P:NPC {
     },
     theramore_why = {
       lines = {
-        { id = "tw_default", text = "I don't know, mon, and dey haven't sent anybody to tell us. Maybe they remember the old Kul Tiras outpost, or maybe somebody in Theramore thinks the islands be good for ships, but it don't matter much why, because they be there and we want them gone." },
+        { id = "tw_default", text = "Dat be past my knowin', mon, and dey haven't sent anybody to tell us. Maybe they remember the old Kul Tiras outpost, or maybe somebody in Theramore thinks the islands be good for ships, but it don't matter much why, because they be there and we want them gone." },
       },
       choices = {
         { text = "Jaina keeps the peace with Thrall. Should we fight?", next = "theramore_peace" },
@@ -296,6 +296,6 @@ P:NPC {
     echo_isles = { { id = "tp_echo", text = "De new home, off Durotar's coast, dat Zalazane stole from us with his voodoo. One day the Darkspear will have it back, and then we'll have two homes to fight for instead of none." } },
     background = { { id = "tp_bg", text = "I be a Darkspear of the Raiders, and they sent me to the capitals because I talk better than I throw spears. That be all you need to know about me, mon." } },
     advice = { { id = "tp_ad", text = "Never turn your back on de sea, mon. It took Sen'jin's islands once, and it be patient." } },
-    _none = { { id = "tp_none", text = "I don't know about that, mon. Ask me about the islands, and I'll talk until the sun goes down." } },
+    _none = { { id = "tp_none", text = "Couldn't tell ya, mon. Ask me about the islands, and I'll talk until the sun goes down." } },
   },
 }

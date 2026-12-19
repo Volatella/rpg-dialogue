@@ -67,7 +67,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "To bring one bear to you instead of three, which is the whole trick in these woods. Shoot the nearest from far off, let it come, and the others stay asleep, because the loggers who learned that are still logging." } },
       choices = {
         { text = "I'll pull them one at a time, like you say.", next = "BACK", reply = "Do that and you'll come home with all your limbs. The bears are patient, so be more patient.", fx = { align = { order = 1 } } },
-        { text = "I'd rather walk in and take all three at once.", next = "BACK", reply = "Then I'll string you a bow anyway, for when you change your mind. I've seen it happen.", fx = { align = { order = -1 } } },
+        { text = "I'd rather walk in and take all three at once.", next = "BACK", reply = "I'll string you a bow anyway, for when you change your mind. I've seen it happen.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -76,7 +76,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "A short bow is a quiet thing, quieter than a thrown knife if you know how to loose it, and plenty of scouts carry one for the long shots. I'll string you one, but don't tell Drake Lindgren next door I took his custom." } },
       choices = {
         { text = "I'll pay you fairly and tell Drake if he asks.", next = "BACK", reply = "Honest, and I'll respect you for it. Drake won't mind much, he's got honey to sell.", fx = { align = { honor = 1 } } },
-        { text = "Drake won't hear a word from me about where I shop.", next = "BACK", reply = "Then I'll string you the best I've got, and we'll say no more. Drake's got enough custom.", fx = { align = { honor = -1 } } },
+        { text = "Drake won't hear a word from me about where I shop.", next = "BACK", reply = "Suits me. I'll string you the best I've got, and we'll say no more. Drake's got enough custom.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -114,7 +114,7 @@ P:NPC {
         { id = "h_default", text = "I'm Rallic Finn, the bowyer here. The loggers bring me the straight-grained pieces they can't sell to Stormwind, and I turn them into bows and arrows for the camp and anyone passing through." },
         { id = "h_nelf", when = { race = "NightElf" }, text = "One of the kaldorei, at my bench! Your people made bows before mine had learned to sharpen a stick, so I'll take any criticism you care to give and try not to sulk about it." },
         { id = "h_dwarf", when = { race = "Dwarf" }, text = "A dwarf! Most of your kin walk past my bows and ask where the guns are. Drake Lindgren next door sells shot, if that's what you're after." },
-        { id = "h_frontier", when = { questDone = TODO_QUEST("Protect the Frontier") }, text = "You're the one who thinned out the wolves and bears around the camp. The loggers have stopped bringing me torn quivers to mend, and I'm glad of the rest for my fingers." },
+        { id = "h_frontier", when = { questDone = TODO_QUEST("Protect the Frontier") }, text = "So it was you who thinned out the wolves and bears around the camp. The loggers have stopped bringing me torn quivers to mend, and I'm glad of the rest for my fingers." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "You've a rogue's way of looking at a room, checking the windows first and the shelves second. Most rogues buy throwing knives from Drake Lindgren next door, not bows from me." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
@@ -125,7 +125,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, eh? Wood has a spirit, if you ask me, and you can feel it in a good stave." },
       },
       again = {
-        { id = "h_again", text = "I'm only rubbing oil into this stave, so I can listen while I work." },
+        { id = "h_again", text = "This stave wants oil, and my ears are free, so I can listen while I work." },
         { id = "h_again2", text = "Bowyers are patient folk, or they'd never finish a bow." },
       },
       choices = {
@@ -368,7 +368,7 @@ P:NPC {
       big = true,
       lines = { { id = "rg_default", text = "Priced a guard lately? One costs more than the cart's worth, and the Stormwind Guard is stretched thin enough already. Marshal Dughan says the crown will put more men on the roads, but I've heard that promise every spring." } },
       choices = {
-        { text = "The crown will keep its word. Give it time.", next = "BACK", reply = "I hope you're right, and I'll keep waiting. It's the only thing I'm good at.", fx = { align = { order = 1 } } },
+        { text = "The crown will keep its word. Give it time.", next = "BACK", reply = "Here's hoping you're right, and I'll keep waiting. It's the only thing I'm good at.", fx = { align = { order = 1 } } },
         { text = "Then the camp should arm its own carts.", next = "BACK", reply = "We might have to, and I've half a mind to start. Raelen won't pay for it, though.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -408,7 +408,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's my favourite visitor! Come and stand by the mill; you're better company than the sawdust." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Say what you need, and don't keep an honest man from his work." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well? Say what you need, and don't keep an honest man from his work." },
     { id = "g_default", text = "Mind the sawdust, friend; it gets everywhere and never comes out." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the lumber camp! Come to watch an honest man work, or to keep him from it?" },
   },

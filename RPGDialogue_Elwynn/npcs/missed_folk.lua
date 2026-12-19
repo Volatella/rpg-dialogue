@@ -175,7 +175,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, dear! Come in, come in; the bombay's been at the window all morning waiting for you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind Mister Whiskers, and the kittens cost what they cost, dear." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. Welcome, I suppose. Mind Mister Whiskers, and the kittens cost what they cost, dear." },
     { id = "g_default", text = "Oh, hello, dear! Mind where you step, that's Mister Whiskers, and he was there first. Have you come about a kitten?" },
     { id = "g_2", when = { metBefore = true }, text = "You came back! The bombay's been asking after you. Well, she looked at the door twice, which is the same thing." },
     { id = "g_3", when = { class = "HUNTER" }, text = "Now you keep that beast of yours on its manners, dear. My babies were here first, and the tabby has never lost a fight." },
@@ -1093,11 +1093,11 @@ P:NPC {
   topics = {
     riverpaw = { { id = "tp_y_riverpaw", text = "Gnolls. Big, mean, and too many. I've counted their campfires from the wall, and I stopped at forty." } },
     defias = { { id = "tp_y_defias", text = "Masks and knives, and they know the patrol times better than we do. Don't tell me that's luck." } },
-    background = { { id = "tp_background", text = "I was a shield-bearer in the king's levy, and I've the dents to show for it. They put me behind a counter when I started flinching at loud noises." } },
+    background = { { id = "tp_background", text = "I carried a shield in the king's levy, and I've the dents to show for it. They put me behind a counter when I started flinching at loud noises." } },
     westfall = { { id = "tp_westfall", text = "It's gone, as far as the crown's concerned. The folk there have a militia now, I hear, and good luck to them. They'll need it." } },
     advice = { { id = "tp_advice", text = "Tighten every strap, then tighten it again when you're tired. Tired is when it matters." } },
     rumors = { { id = "tp_rumors", text = "A patrol found a gnoll camp with a forge in it. A forge! We're finished the day they learn to make shields." } },
-    _none = { { id = "tp_none", text = "I don't know, and I expect it's bad news whatever it is." } },
+    _none = { { id = "tp_none", text = "Haven't heard, and I expect it's bad news whatever it is." } },
   },
 }
 

@@ -388,7 +388,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "The great ward over the city drinks deep, I'll admit, and the trees nearest the walls have grown pale. We rebuild as gently as we can, though gentleness is not a thing the Syndicate respects." } },
       choices = {
         { text = "Dalaran's safety matters more than a few pale trees.", next = "BACK", reply = "I'd like to believe that, and most of the council already does. It's only that I walk past those pale trees every morning.", fx = { align = { order = 1 } } },
-        { text = "Then ease the ward. The forest shouldn't pay for your walls.", next = "BACK", reply = "You're not the first to ask, and I'll admit the request gets harder to refuse each spring. Let me see what the ward can spare.", fx = { align = { order = -1 } } },
+        { text = "Then ease the ward. The forest shouldn't pay for your walls.", next = "BACK", reply = "Others have asked before you, and I'll admit the request gets harder to refuse each spring. Let me see what the ward can spare.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Archmage.", next = "BACK" },
       },
     },
@@ -436,7 +436,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Several, from Syndicate scavengers to plain treasure hunters who heard the vaults were left unguarded. The wards still keep them out of the vaults, and the ones who try too hard are found in the morning, a little singed and very confused about where they are." } },
       choices = {
         { text = "Dalaran's secrets should stay safe. I'd help you guard them.", next = "BACK", reply = "An offer I'll gladly accept, though I'd ask you to report what you find rather than take matters into your own hands. The wards are fussy.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A locked vault is a challenge, Archmage, not a warning.", next = "BACK", reply = "Then I'll wish you luck and leave instructions to have you identified in the morning. The wards are not interested in your sense of sport.", fx = { align = { order = -1 } } },
+        { text = "A locked vault is a challenge, Archmage, not a warning.", next = "BACK", reply = "In that event, I'll wish you luck and leave instructions to have you identified in the morning. The wards are not interested in your sense of sport.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Archmage.", next = "BACK" },
       },
     },
@@ -447,7 +447,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "He sat on our council, and he was brilliant, and he bound things very like the one at your heel before he went looking for worse. We cast him out too late and Dalaran paid for it twice, so forgive me if I keep one eye on your {pet} while I tell you so." },
       },
       choices = {
-        { text = "His choices were his own. Knowledge didn't damn him.", next = "BACK", reply = "That is the comfortable answer, and I wish I believed it more firmly. Knowledge offered him the door, and he walked through it smiling.", fx = { align = { light = -1 } } },
+        { text = "His choices were his own. Knowledge didn't damn him.", next = "BACK", reply = "Yours is the comfortable answer, and I wish I believed it more firmly. Knowledge offered him the door, and he walked through it smiling.", fx = { align = { light = -1 } } },
         { text = "Then I'll learn from his fall and keep my craft in check.", next = "BACK", reply = "That's all any of us can do, and more than most bother to. Keep a close watch on yourself, and ask someone you trust to watch as well.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -703,7 +703,7 @@ P:NPC {
         { id = "to_default", text = "Nothing that was true. A man in chains learns to give answers that send his jailers walking up cold hillsides for no reason, and I have sent them up a great many." },
       },
       choices = {
-        { text = "Lying to the enemy is honorable work.", next = "BACK", reply = "It is the only honor a prisoner has left. Lok'tar, I hope some of them froze up there.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "Lying to the enemy is honorable work.", next = "BACK", reply = "A prisoner has no other honor left. Lok'tar, I hope some of them froze up there.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "Clever, but I'd have just stayed silent.", next = "BACK", reply = "I tried that, the first month, and it earned me nothing but bruises. A clever lie earns a quiet night.", fx = { affinity = -1, align = { honor = -1 } } },
       },
     },

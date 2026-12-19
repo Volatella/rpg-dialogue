@@ -187,7 +187,7 @@ P:NPC {
       },
       choices = {
         { text = "Smash them all. Whatever they are, they're dangerous.", next = "BACK", reply = "Smash them, an' we'd never know what they were. I'll keep mine locked away an' let the League decide, thank ye.", fx = { align = { light = 1 } } },
-        { text = "Study them. Danger is just knowledge nobody's earned yet.", next = "BACK", reply = "Now that's a line I'll be writin' in my book, wi' yer name beside it. Ironband would like ye.", fx = { align = { light = -1 } } },
+        { text = "Study them. Danger is just knowledge nobody's earned yet.", next = "BACK", reply = "Hah, aye, a line I'll be writin' in my book, wi' yer name beside it. Ironband would like ye.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

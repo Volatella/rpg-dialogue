@@ -191,7 +191,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I am a warrior of the Horde, sent to Hillsbrad at the Warchief's word. I was taken at Durnholde." } },
+    background = { { id = "tp_bg", text = "The Warchief sent me to Hillsbrad, and I came. I was taken at Durnholde." } },
     syndicate = { { id = "tp_sy", text = "Human thieves in masks. They fight in numbers and from behind, and they hold this keep." } },
     _none = { { id = "tp_none", text = "I know nothing of that. A prisoner hears only keys and boots." } },
   },
@@ -366,7 +366,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I am a warrior of the Horde, of Gol'dir's party. The Syndicate took me at Durnholde." } },
+    background = { { id = "tp_bg", text = "I marched with Gol'dir's party for the Horde. The Syndicate took me at Durnholde." } },
     syndicate = { { id = "tp_sy", text = "Bandits with a noble's coin behind them. Their orders come from the north." } },
     _none = { { id = "tp_none", text = "I cannot tell you. I have seen nothing but this wall for a long time." } },
   },
@@ -511,7 +511,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I was a farmer's daughter by Lordamere Lake before the Syndicate came. I'd like to be nobody again." } },
+    background = { { id = "tp_bg", text = "Before the Syndicate came I was a farmer's daughter by Lordamere Lake. I'd like to be nobody again." } },
     syndicate = { { id = "tp_sy", text = "Aliden's men. They call themselves the nobility of Alterac, and they behave like wolves." } },
     alterac = { { id = "tp_al", text = "A fallen kingdom. Aliden speaks of raising it again, and I've never heard him say what for." } },
     _none = { { id = "tp_none", text = "I don't know, truly. They never told me anything, and I was careful not to ask." } },
@@ -572,7 +572,7 @@ P:NPC {
     vk_amend = {
       lines = { { id = "vkamend_default", text = "You'd have made a fine priest in Southshore, you know that? I haven't the legs left to make amends myself, but I can tell you where that steward sleeps. That's a start, maybe." } },
       choices = {
-        { text = "A start is more than most men manage.", next = "BACK", reply = "Then I'll take it, and maybe I'll sleep easier tonight.", fx = { affinity = 1 } },
+        { text = "A start is more than most men manage.", next = "BACK", reply = "I'll take that, and maybe I'll sleep easier tonight.", fx = { affinity = 1 } },
         { text = "I've another thing to ask you.", next = "BACK" },
       },
     },
@@ -847,7 +847,7 @@ P:NPC {
   topics = {
     dalaran = { { id = "ytp_dalaran", text = "Dalaran will rise again. It has before." } },
     kirin_tor = { { id = "ytp_kirin_tor", text = "The Kirin Tor rule Dalaran. I serve them, though I don't always agree with them." } },
-    background = { { id = "tp_bg", text = "I am a mage of the Kirin Tor, and this camp is my charge until Dalaran needs it no longer." } },
+    background = { { id = "tp_bg", text = "The Kirin Tor gave me this camp to hold, and I will hold it until Dalaran needs it no longer." } },
     burning_legion = { { id = "tp_bl", text = "They destroyed our city in the last war. We are still counting what was lost." } },
     _none = { { id = "tp_none", text = "That does not concern this camp, and so I have no information to give you." } },
   },
@@ -1031,7 +1031,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! My circumstances have improved by roughly eleven percent just from seeing a friendly face, which is a lot for a cage." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm still in the cage, and you're still not a key, so I suppose we'll just have to be civil about this." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Swell. You again. I'm still in the cage, and you're still not a key, so I suppose we'll just have to be civil about this." },
     { id = "g_default", text = "Oh, thank goodness, somebody who isn't an ogre! You wouldn't happen to have a key, or a crowbar, or failing that, some coin for a few blasting caps?" },
     { id = "g_back", when = { metBefore = true }, text = "You came back! I'm still in the cage, as you can see, so my circumstances have improved by exactly zero percent." },
   },
@@ -1181,7 +1181,7 @@ P:NPC {
   topics = {
     crushridge = { { id = "ytp_crushridge", text = "The Crushridge ogres are not clever, but they are many, and they have my keys." } },
     slaughter_hollow = { { id = "ytp_slaughter_hollow", text = "Slaughter Hollow is where the ogres keep their prisoners. The name is not a joke." } },
-    background = { { id = "tp_bg", text = "I'm a travelling supplier of engineering parts, temporarily stationary. Very temporarily, I hope." } },
+    background = { { id = "tp_bg", text = "Travelling supplier of engineering parts, that's me, temporarily stationary. Very temporarily, I hope." } },
     gnomeregan = { { id = "tp_gn", text = "I lost my workshop when the city fell, and now I've lost my cart to ogres. I'm starting to detect a pattern." } },
     _none = { { id = "tp_none", text = "I haven't the data, I'm afraid, and my sources of news are all ogres." } },
   },
@@ -1250,7 +1250,7 @@ P:NPC {
       },
       choices = {
         { text = "Can I try a drop?", next = "w3_ale" },
-        { text = "The worst ale, but yours.", next = "BACK", reply = "Aye, that's the whole of it. A dwarf's own ale tastes better than another's good ale, an' that's a truth older than the mountain." },
+        { text = "The worst ale, but yours.", next = "BACK", reply = "That's the whole of it, right there. A dwarf's own ale tastes better than another's good ale, an' that's a truth older than the mountain." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

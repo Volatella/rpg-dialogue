@@ -125,7 +125,7 @@ P:NPC {
       big = true,
       lines = { { id = "ts_default", text = "That's the question, isn't it? I found a stone with the same serpent mark on it, and the scientist in me says find out, the businessman in me says it'd fetch a fortune, and every sensible bone in me says run." } },
       choices = {
-        { text = "Leave some doors shut, Marvon.", next = "BACK", reply = "You sound like my mother, and she was right about most things, so maybe I'll keep that stone wrapped up in a sock for a while longer.", fx = { align = { light = 1 } } },
+        { text = "Leave some doors shut, Marvon.", next = "BACK", reply = "My mother said the same, and she was right about most things, so maybe I'll keep that stone wrapped up in a sock for a while longer.", fx = { align = { light = 1 } } },
         { text = "Fortune favors whoever opens the door first.", next = "BACK", reply = "Exactly what worries me, friend, because whoever opens it first might also be the first one eaten, and I've got a lot of plans for this face.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

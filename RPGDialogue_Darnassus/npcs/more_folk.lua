@@ -67,7 +67,7 @@ P:NPC {
     },
     x5_faith2 = {
       lines = {
-        { id = "x5_faith2_default", text = "I'm a guard, not a priest, so I keep my opinion behind my teeth. But I have seen a priestess of the moon close a wound that a priest of the Light could not, and the other way round, so I think the darkness fears them both." },
+        { id = "x5_faith2_default", text = "Guards keep their opinions behind their teeth and leave the preaching to priests. But I have seen a priestess of the moon close a wound that a priest of the Light could not, and the other way round, so I think the darkness fears them both." },
       },
       choices = {
         { text = "Then the Dawn is wise to welcome both.", next = "BACK", reply = "Wiser than some of its members, aye. Keep your mind open like that and you'll do well with us.", fx = { align = { order = 1 } } },
@@ -235,7 +235,7 @@ P:NPC {
       choices = {
         { text = "Worn thin. They're stretched along every road.", next = "x5_ask2" },
         { text = "Steady enough. They hold their ground.", next = "x5_ask2" },
-        { text = "I haven't been that far south yet.", next = "BACK", reply = "Then I'll ask again when you have. Keep your eyes open on the road." },
+        { text = "I haven't been that far south yet.", next = "BACK", reply = "I'll ask again when you have, then. Keep your eyes open on the road." },
       },
     },
     x5_ask2 = {
@@ -567,7 +567,7 @@ P:NPC {
     terrace2 = {
       lines = { { id = "tc2_default", text = "People say to a cook what they would not say to a priestess, because nobody is ashamed in front of a stew. This season the talk is of the young ones leaving for Darkshore and Ashenvale, and how few return. I send them off with a recipe each, so that they will at least eat properly where they are going." } },
       choices = {
-        { text = "They should stay and guard their own tree.", next = "BACK", reply = "Some of the elders say so, and I understand it. But a tree that keeps all its seeds grows no forest.", fx = { align = { order = 1 } } },
+        { text = "They should stay and guard their own tree.", next = "BACK", reply = "There are elders who say so, and I understand it. But a tree that keeps all its seeds grows no forest.", fx = { align = { order = 1 } } },
         { text = "Let them go. The world needs them out in it.", next = "BACK", reply = "Let them go, then, though my fire is lonelier for it. Go well, and eat before you travel.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -580,7 +580,7 @@ P:NPC {
       },
     },
     spice2 = {
-      lines = { { id = "sp2_default", text = "It is the one craft where that can still happen. A blade is a blade and a robe is a robe, but when the boats came, I found there were whole kitchens I had never heard of. I mean to learn every one of them, and I have the time." } },
+      lines = { { id = "sp2_default", text = "Cooking is the one craft where that can still happen. A blade is a blade and a robe is a robe, but when the boats came, I found there were whole kitchens I had never heard of. I mean to learn every one of them, and I have the time." } },
       choices = { { text = "That's a fine use for a long life. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     xfish = {
@@ -823,7 +823,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr_woke2", text = "Not at first, and I am not ashamed to say it, because the Dream is the world as it should have been. Then I saw the young Sentinels on the slopes of Hyjal, and I understood what our sleeping had cost them." } },
       choices = {
-        { text = "The Dream's watch was worth the cost.", next = "BACK", reply = "I hope so, and I tell my students so, though I tell them more quietly than I once did.", fx = { align = { order = 1 }, opinion = { druids = "admire" } } },
+        { text = "The Dream's watch was worth the cost.", next = "BACK", reply = "I want to believe it, and I tell my students so, though I tell them more quietly than I once did.", fx = { align = { order = 1 }, opinion = { druids = "admire" } } },
         { text = "The Circle should never have slept so long.", next = "BACK", reply = "You may be right, and the Sentinels would agree with you. I try to be awake for both of us now.", fx = { align = { order = -1 }, opinion = { druids = "wary" } } },
         { text = "Let me ask you about something else, shan'do.", next = "BACK" },
       },
@@ -1951,7 +1951,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "I'll be plain with you, as always." },
         { id = "h_again2", text = "Keep it short; the hide on my bench will not wait." },
-        { id = "h_again3", text = "I am only honing, so talk if you like." },
+        { id = "h_again3", text = "The edge can take its time, and so can you. Speak if you like." },
       },
       choices = {
         { text = "Skinning honors the beast's sacrifice.", next = "BACK", reply = "A clean cut is how we thank it. The beast gave all it had; we should not waste a strip of it.", fx = { align = { light = 1 } } },
@@ -2765,7 +2765,7 @@ P:NPC {
     w_out2 = {
       lines = {
         { id = "w_out2_default", text = "With interest. The priestesses would like to know which of our allies is learning which craft, and how quickly, and I tell them only what I wrote down. What they make of it is their own business." },
-        { id = "w_out2_w1", when = { race = "Gnome" }, text = "You are one of his people, so perhaps you can tell me whether naming a copper rod is customary or simply a personal habit. I have wondered all week." },
+        { id = "w_out2_w1", when = { race = "Gnome" }, text = "His people are your people, so perhaps you can tell me whether naming a copper rod is customary or simply a personal habit. I have wondered all week." },
       },
       choices = {
         { text = "That's fair to everyone.", next = "BACK" },
@@ -2786,7 +2786,7 @@ P:NPC {
         { id = "w_came2_default", text = "That nothing would pass this stall without being written down, whoever the buyer. I once recorded a purchase by the High Priestess's own steward, and he was offended, and the High Priestess thanked me for it." },
       },
       choices = {
-        { text = "Fairness that bends for no one.", next = "BACK", fx = { align = { order = 1 } }, reply = "That is the only kind worth having. The other kind is called favour." },
+        { text = "Fairness that bends for no one.", next = "BACK", fx = { align = { order = 1 } }, reply = "Only that kind is worth having. The other kind is called favour." },
         { text = "Some people deserve a little trust.", next = "BACK", fx = { align = { order = -1 } }, reply = "Then they will not mind being written down. The honest ones never do." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -3855,7 +3855,7 @@ P:NPC {
     background = { { id = "tp_background", text = "I teach leatherworking to beginners on the Craftsmen's Terrace. Telonis has them after me." } },
     advice = { { id = "tp_advice", text = "Begin with a strap and make it well. Everything else in the craft is a strap that has grown ambitious." } },
     sentinels = { { id = "tp_sentinels", text = "The Sentinels' harness is made on this terrace, some of it by my students. I check every buckle of theirs twice." } },
-    elune = { { id = "tp_elune", text = "I am no priest. But I think the Goddess must be patient, to have made a people who take so long to learn." } },
+    elune = { { id = "tp_elune", text = "I leave the prayers to the priestesses. Still, I think the Goddess must be patient, to have made a people who take so long to learn." } },
     _none = { { id = "tp_none", text = "I am sorry, I do not know. Telonis might, and he will tell you more briefly than I should." } },
   },
 }
@@ -3926,7 +3926,7 @@ P:NPC {
       },
       choices = {
         { text = "Fashion should change with the times.", next = "BACK", reply = "It should, and it will, whether Me'lynn likes it or not.", fx = { align = { order = -1 } } },
-        { text = "Some traditions are worth keeping as they are.", next = "BACK", reply = "You sound like Me'lynn, but kinder. Perhaps one short robe, then, just to see.", fx = { align = { order = 1 } } },
+        { text = "Some traditions are worth keeping as they are.", next = "BACK", reply = "That's Me'lynn talking, only kinder. Perhaps one short robe, then, just to see.", fx = { align = { order = 1 } } },
         { text = "Good luck with that. Something else?", next = "BACK" },
       },
     },
@@ -4042,7 +4042,7 @@ P:NPC {
     w_strange2 = {
       lines = {
         { id = "w_strange2_default", text = "I did, from a gnome who had a drawing of one, and I made it in Darnassian green and wore it to the Temple Gardens. Me'lynn looked at it for a long while and said it was very clever, which from her is nearly an insult." },
-        { id = "w_strange2_w1", when = { race = "Dwarf" }, text = "You are one of his people, so I will ask you instead: is it eight pleats or twelve? The gnome's drawing could not agree with itself." },
+        { id = "w_strange2_w1", when = { race = "Dwarf" }, text = "A dwarf can settle this, so I will ask you instead: is it eight pleats or twelve? The gnome's drawing could not agree with itself." },
       },
       choices = {
         { text = "Fashion needs a little daring.", next = "BACK" },
@@ -4216,7 +4216,7 @@ P:NPC {
         { id = "w_self2_w1", when = { profession = "Alchemy" }, text = "You brew, so I will say it plainly: keep a book of what you drink. One day you will be glad of it." },
       },
       choices = {
-        { text = "A careful habit worth keeping.", next = "BACK", fx = { align = { order = 1 } }, reply = "It is the only habit I recommend to everyone without exception." },
+        { text = "A careful habit worth keeping.", next = "BACK", fx = { align = { order = 1 } }, reply = "I recommend that habit to everyone, without exception, and no other." },
         { text = "Some things you just know by feel.", next = "BACK", fx = { align = { order = -1 } }, reply = "Feel is how accidents introduce themselves. I prefer a written record." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -4384,7 +4384,7 @@ P:NPC {
     w_unmake2 = {
       lines = {
         { id = "w_unmake2_default", text = "Then I do it, as carefully as I know how, and I give them the dust in their own hand before I use it. It does not change anything, I know that, but it seems to matter to them, and it matters to me." },
-        { id = "w_unmake2_w1", when = { class = "MAGE" }, text = "You are a mage, so you know that magic can be taken and spent without any thought at all. I think the thought is the whole of what keeps us from becoming the Highborne again." },
+        { id = "w_unmake2_w1", when = { class = "MAGE" }, text = "Mages learn early that magic can be taken and spent without any thought at all. I think the thought is the whole of what keeps us from becoming the Highborne again." },
       },
       choices = {
         { text = "That's a kind ritual.", next = "BACK", fx = { trait = { kind = 1 } } },

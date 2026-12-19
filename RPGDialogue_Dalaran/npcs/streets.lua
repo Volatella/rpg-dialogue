@@ -166,7 +166,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Beepo's been sulking since you left, at roughly ninety percent confidence, so do say hello." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'd ask you to hold a spring, but I've run the numbers and I'd rather not." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mm. Hello. I'd ask you to hold a spring, but I've run the numbers and I'd rather not." },
     { id = "g_default", text = "Hello! Watch your feet; there's a cat under them, probably, at roughly a seventy percent likelihood." },
     { id = "g_gnome", when = { race = "Gnome" }, text = "Oh, a fellow gnome! Come in, and step over Beepo; he won't move." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, perfect timing! You can hold this spring while I find out why it's sulking." },

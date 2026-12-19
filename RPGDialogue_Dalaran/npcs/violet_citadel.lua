@@ -466,7 +466,7 @@ P:NPC {
       { id = "wy_2", text = "That the council will remember the shame of Kel'Thuzad better than its lessons. We hid things once, and the hiding helped the Scourge." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Dalaran open its gates to the world again, without a barrier between us and everyone who needs us. That's what the Kirin Tor were meant for." },
+      { id = "hp_1", text = "Someday I want Dalaran to open its gates to the world again, without a barrier between us and everyone who needs us. That's what the Kirin Tor were meant for." },
       { id = "hp_2", text = "I hope to see the library with a roof on it again. It sounds like a small thing, but you'd be amazed how much rain an archmage can endure." },
     },
     favor = {
@@ -570,7 +570,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else.", next = "BACK" } },
     },
     prej_b = {
-      lines = { { id = "prej_b_default", text = "That is the most sensible thing a warlock has ever said to me. Keep to it, and the Citadel will keep its doors open to you, if not its arms." } },
+      lines = { { id = "prej_b_default", text = "No warlock has ever said anything so sensible to me. Keep to it, and the Citadel will keep its doors open to you, if not its arms." } },
       choices = { { text = "Let's speak of something else.", next = "BACK" } },
     },
     prej_calm = {
@@ -824,7 +824,7 @@ P:NPC {
     { id = "cnf_3", text = "The Purple Parlor holds a portal that hasn't been used since the city fell, and I'm the only one who still knows how to open it." },
   },
   blurts = {
-    { id = "bl1", text = "Some of the worst books from our vaults turned up in Scholomance, in the Barov family's own library, after the Cult of the Damned had them. Nobody upstairs will say how they got there." },
+    { id = "bl1", text = "Several of the worst books from our vaults turned up in Scholomance, in the Barov family's own library, after the Cult of the Damned had them. Nobody upstairs will say how they got there." },
     { id = "bl2", text = "The Kirin Tor have pulled more of their magi back behind the barrier than we admit to Stormwind. We cannot spare them, and we will not say so." },
   },
   topics = {
@@ -852,7 +852,7 @@ P:NPC {
       { id = "wy_2", text = "That we're rebuilding the city exactly as it was, with all the same mistakes. Antonidas would have told us to build it better, and nobody's listening." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see a day when I can lower the wards and not lie awake wondering what's coming through. I'd sleep for a week." },
+      { id = "hp_1", text = "Give me one day when I can lower the wards and not lie awake wondering what's coming through. I'd sleep for a week." },
       { id = "hp_2", text = "I hope to take up my own research again some day, the work I set aside when Antonidas died. I'll know the city is truly safe when I can." },
     },
     favor = {

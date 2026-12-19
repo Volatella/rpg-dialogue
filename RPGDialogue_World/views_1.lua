@@ -34,7 +34,7 @@ P:Views { topic = "kobolds", views = {
     { id = "b", text = "Ha! It's a strange thing to die over, a candle stub, but they seem to mean every word." },
   } },
   { id = "why", text = "What worries me more is whatever's driving them up out of the deep.", fx = { opinion = { kobolds = "doubt" }, trait = { curious = 1 } }, replies = {
-    { id = "a", text = "Now that's a thought most folk don't have. Kobolds don't usually come up to the light unless something below wants their tunnels." },
+    { id = "a", text = "Sharp. Most folk never think of that. Kobolds don't usually come up to the light unless something below wants their tunnels." },
     { id = "b", text = "Maybe so, or maybe they've just run out of room. Either way, the miners want them gone before supper." },
   } },
 } }
@@ -141,7 +141,7 @@ P:Views { topic = "lions_pride", views = {
   } },
   { id = "ears", text = "You hear everything in that common room, if you sit quietly.", fx = { opinion = { lions_pride = "curious" }, trait = { discreet = 1 } }, replies = {
     { id = "a", text = "You do, and not all of it's meant for honest ears. Plenty of the Defias talk in Elwynn starts at that bar." },
-    { id = "b", text = "You sound like someone who's done it. Just don't let them catch you listening." },
+    { id = "b", text = "Spoken like someone who's done it. Just don't let them catch you listening." },
   } },
 } }
 
@@ -348,7 +348,7 @@ P:Views { topic = "people_militia", views = {
     { id = "b", text = "They'd rather be holding hoes, though. Nobody joins the militia because they want to." },
   } },
   { id = "vigilante", text = "Armed peasants with no royal charter is how rebellions start.", fx = { opinion = { people_militia = "distrust" }, align = { order = 1 }, trait = { stern = 1 } }, replies = {
-    { id = "a", text = "Some of the nobles say so, oddly enough, about the only people in Westfall actually fighting the Defias.", fx = { affinity = -1 } },
+    { id = "a", text = "Funny, the nobles say so too, about the only people in Westfall actually fighting the Defias.", fx = { affinity = -1 } },
     { id = "b", text = "They've had no help from the crown, so where would the charter come from? Still, I take your point about rebellions." },
   } },
   { id = "help", text = "They're stretched thin. I'll lend Sentinel Hill my blade.", fx = { opinion = { people_militia = "support" }, align = { honor = 1 }, trait = { generous = 1 } }, replies = {
@@ -367,7 +367,7 @@ P:Views { topic = "harvest_watchers", views = {
     { id = "b", text = "Scrap's good money, too, if you can find someone who'll buy it without asking where it came from." },
   } },
   { id = "creepy", text = "I hate walking past them at dusk. Something's watching through those eyes.", fx = { opinion = { harvest_watchers = "fear" }, trait = { cautious = 1 } }, replies = {
-    { id = "a", text = "You're not the only one who thinks so. The farmers swear they move when your back's turned, and on a dark night I half believe them." },
+    { id = "a", text = "Half the valley thinks so. The farmers swear they move when your back's turned, and on a dark night I half believe them." },
     { id = "b", text = "Then don't walk past them at dusk. Simplest advice I'll give you today." },
   } },
 } }

@@ -74,7 +74,7 @@ P:NPC {
         { id = "x8_alone_1", text = "He trusts me to sit still, which isn't the same thing, though I'll take the kindness. Truthfully, some nights I wonder whether an apprentice should be out here at all while the cult walks these hills. What would you do in my place, stay or go back to the village?" },
       },
       choices = {
-        { text = "Stay. Someone has to watch, and you're the one who listens.", next = "BACK", reply = "Then I'll stay, and I'll listen harder for knowing someone thought it mattered. Thank you.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Stay. Someone has to watch, and you're the one who listens.", next = "BACK", reply = "I'll stay, and I'll listen harder for knowing someone thought it mattered. Thank you.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Go back. No stone is worth an apprentice's life.", next = "BACK", reply = "Maybe you're right, and Rorian would never say it himself. I'll think on it, though I suspect the wind will keep me here.", fx = { align = { order = -1 } } },
         { text = "Who would watch if you didn't?", next = "x8_alone2" },
       },
@@ -229,7 +229,7 @@ P:NPC {
     the_elements = { { id = "tp_the_elements", text = "The sprites aren't wicked, they only feel what's near them, and something near them has been angry. Rorian says I must learn to tell the anger that's theirs from the anger that's ours." } },
     highborne = { { id = "tp_highborne", text = "The Highborne used magic without asking anything first, Rorian says, and the sprites remember that kind of carelessness. I try very hard to ask first." } },
     elune = { { id = "tp_elune", text = "I've never prayed to the moon, but I sometimes thank it when it lights my way back from the stones. I don't think it minds." } },
-    _none = { { id = "tp_none", text = "I don't know. Rorian might; he knows most things eventually, the way the wind finds every gap in a wall." } },
+    _none = { { id = "tp_none", text = "The wind hasn't told me. Rorian might; he knows most things eventually, the way the wind finds every gap in a wall." } },
   },
 }
 
@@ -352,7 +352,7 @@ P:NPC {
     },
     flies_why = {
       lines = {
-        { id = "fw_default", text = "I'm a ranger, not a Windshaper, so I'll not pretend to know. Every creature on this island has been strange lately, the vuldren and the ursera and now the bugs, and I'd guess it's all one trouble with many faces." },
+        { id = "fw_default", text = "Rangers don't hear what Windshapers hear, so I'll not pretend to know. Every creature on this island has been strange lately, the vuldren and the ursera and now the bugs, and I'd guess it's all one trouble with many faces." },
       },
       choices = {
         { text = "Then we should find the cause.", next = "flies_cause" },
@@ -582,7 +582,7 @@ P:NPC {
       },
       choices = {
         { text = "The orders should stop arguing and save the island.", next = "BACK", reply = "I couldn't agree more, though I'd not say it where Falorne can hear. The ursera won't wait for a vote.", fx = { align = { order = -1 } } },
-        { text = "The elders will find a way. We hold the line meanwhile.", next = "BACK", reply = "I hope so, and I'll hold my end of it. Elders think best on full stomachs, and I mean to keep them full.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The elders will find a way. We hold the line meanwhile.", next = "BACK", reply = "Let's trust they will, and I'll hold my end of it. Elders think best on full stomachs, and I mean to keep them full.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -634,7 +634,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Winds be with you, and welcome back! You always seem to turn up with a pocket full of good fortune." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you've no windstones for me, I'm afraid I've no time, with the pylons as they are." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hello again. If you've no windstones for me, I'm afraid I've no time, with the pylons as they are." },
     { id = "g_default", text = "Hello there, and winds be with you! Have you seen any blue crystals lying about?" },
     { id = "g_active", when = { questActive = TODO_QUEST("Harvesting Windstones") }, text = "The raw windstones are all over the grove; you can't miss them, they glow." },
     { id = "g_done", when = { questDone = TODO_QUEST("Harvesting Windstones") }, text = "Thank you again for those stones. Every one matters now, with the pylons failing and the isle's magic thinning year by year." },

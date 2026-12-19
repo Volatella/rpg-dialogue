@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hail, {g:lad|lass}, an' welcome! The Guard's always glad o' ye, an' I'm gladder than most." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The valley's still cold an' the Guard's still busy, so what is it ye want?" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. You again. The valley's still cold an' the Guard's still busy, so what is it ye want?" },
     { id = "g_default", text = "Well met! If ye've a strong arm and a warm cloak, the Stormpike Guard has work for ye in the mountains." },
     { id = "g_back", when = { metBefore = true }, text = "Still with us, {g:lad|lass}? Good, because the valley hasn't gotten any warmer while ye were away." },
     { id = "g_marks", when = { carrying = { 20560, min = 3 } }, text = "I can hear those marks clinking from here! Ye've been earning yer keep up at Dun Baldar, and the Guard won't forget it." },
@@ -112,7 +112,7 @@ P:NPC {
       big = true,
       lines = { { id = "vr_default", text = "Bits of old stonework, carvings older than anyone can read, and some say a good deal more under the ice. The Frostwolves call it grave-robbing, but if the past of this world is lying in the ground, I'd rather a dwarf dug it up carefully than a kobold dug it up by accident." } },
       choices = {
-        { text = "Knowledge belongs to whoever has the patience to recover it.", next = "BACK", reply = "Aye, that's the Explorers' League creed near enough, and I'll drink to it, so long as the patient ones remember to write down what they found before they sell it.", fx = { align = { order = 1 } } },
+        { text = "Knowledge belongs to whoever has the patience to recover it.", next = "BACK", reply = "Och, that's the Explorers' League creed near enough, and I'll drink to it, so long as the patient ones remember to write down what they found before they sell it.", fx = { align = { order = 1 } } },
         { text = "If the orcs live there, it's their ground to dig or leave.", next = "BACK", reply = "Hmph, ye sound like a Frostwolf shaman, and I'll grant there's a grain of truth in it, but stone that old was here long before any orc or dwarf, and it belongs to nae clan.", fx = { align = { order = -1 } } },
         { text = "Has the Explorers' League seen any of it?", next = "BACK", fx = { trait = { curious = 1 }, learn = { "explorers_league" } } },
       },
@@ -207,7 +207,7 @@ P:NPC {
     marks = {
       lines = {
         { id = "mk_default", text = "Every mark is a victory the Guard has paid for, struck at Dun Baldar and given to those who were there when the orcs broke. Bring them to me and ye'll find the Stormpike Guard remembers its friends." },
-        { id = "mk_carry", when = { carrying = { 20560, min = 3 } }, text = "Now that's a handful! Every one of those is a day the valley went our way, and I'd be proud to see them laid on this table." },
+        { id = "mk_carry", when = { carrying = { 20560, min = 3 } }, text = "Ha! That's a handful! Every one of those is a day the valley went our way, and I'd be proud to see them laid on this table." },
       },
       choices = {
         { text = "What does the Guard give its friends?", next = "marks_rep" },
@@ -275,7 +275,7 @@ P:NPC {
       big = true,
       lines = { { id = "ke_default", text = "Ye'll not be the first Sentinel to tell me that, and it's true that dwarves don't always know when to stop digging. But the Frostwolves have no love for any of the Alliance, and if the valley falls to them, ye'll be fighting them a good deal closer to Ashenvale." } },
       choices = {
-        { text = "The Alliance stands together, even in the snow.", next = "BACK", reply = "Now that's an Alliance heart, an' I'll no' forget it. Come tae Dun Baldar an' ye'll find dwarves who'll stand by Ashenvale in turn, when the time comes.", fx = { opinion = { alliance = "united" }, align = { order = 1 }, affinity = 1 } },
+        { text = "The Alliance stands together, even in the snow.", next = "BACK", reply = "That's an Alliance heart talkin', an' I'll no' forget it. Come tae Dun Baldar an' ye'll find dwarves who'll stand by Ashenvale in turn, when the time comes.", fx = { opinion = { alliance = "united" }, align = { order = 1 }, affinity = 1 } },
         { text = "I'll fight the orcs. Your digging stays your own affair.", next = "BACK", reply = "Suits me, an' I'll take a Sentinel's bow on any terms ye like. Just keep the orcs off my miners, an' I'll keep my miners out o' your forest.", fx = { opinion = { dwarves = "wary" }, align = { order = -1 } } },
         { text = "Ashenvale has orcs enough already.", next = "BACK", fx = { learn = { "warsong" } } },
       },
@@ -599,7 +599,7 @@ P:NPC {
       lines = { { id = "xl_default", text = "Gul'dan's warlocks sold our people to the demons and sent my clan into exile for refusing to follow. I will take your help in the valley, warlock, but the Frostwolves have long memories, and I will be watching what you call up." } },
       choices = {
         { text = "That was Gul'dan's sin, not mine. I serve the Horde.", next = "BACK", reply = "Words are easy, and Gul'dan had many of them, but if your deeds in the valley match them, the Frostwolves will remember that as long as they remember the rest.", fx = { align = { light = 1 } } },
-        { text = "Power is power. I'll use whatever keeps the valley.", next = "BACK", reply = "That is the answer Gul'dan gave my people before he damned us, so do not be surprised when you find my wolves standing between you and the rest of the clan.", fx = { align = { light = -1 } } },
+        { text = "Power is power. I'll use whatever keeps the valley.", next = "BACK", reply = "Gul'dan gave my people that same answer before he damned us, so do not be surprised when you find my wolves standing between you and the rest of the clan.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -623,6 +623,6 @@ P:NPC {
     knows = { { id = "tp_knows", text = "I know the valley from the gates of Frostwolf Keep to the bridge of Dun Baldar, and the names of the clan's dead in between. Ask me of Alterac, and I will answer." } },
     advice = { { id = "tp_ad", text = "Respect the cold, guard the towers, and never fight in the snow alone. The dwarves are slow, but they do not stop." } },
     alterac = { { id = "tp_alterac", text = "The human kings ruled those mountains once, but the southern valley has been Frostwolf land for longer than they bothered to remember.", next = "clan" } },
-    _none = { { id = "tp_none", text = "That is not a thing the elders taught me. Ask me of the valley, and I will tell you what I know." } },
+    _none = { { id = "tp_none", text = "The elders never taught me that. Ask me of the valley, and I will tell you what I know." } },
   },
 }

@@ -129,7 +129,7 @@ P:NPC {
     },
     x_st = {
       lines = {
-        { id = "xs1", text = "Some of the elders do say it, and quietly. They worry that every dwarven pot and human blade we buy makes Darnassus a little less our own. What do you think?" },
+        { id = "xs1", text = "A few of the elders say it, and quietly. They worry that every dwarven pot and human blade we buy makes Darnassus a little less our own. What do you think?" },
       },
       choices = {
         { text = "Trade binds allies. The house should stay open to all.", next = "BACK", reply = "So I believe, though I am glad to hear it from someone who has walked further.", fx = { align = { order = -1 } } },
@@ -176,7 +176,7 @@ P:NPC {
   },
   topics = {
     teldrassil = { { id = "tp_tel", text = "I have hardly left the great tree, so I am the wrong one to ask what it lacks. To me it holds the whole world, one lot at a time." } },
-    background = { { id = "tp_bg", text = "I am the newest auctioneer of the four. Golothas says I ask too much, and Tolon says I do not ask about prices enough." } },
+    background = { { id = "tp_bg", text = "Of the four auctioneers, I came to the hall last. Golothas says I ask too much, and Tolon says I do not ask about prices enough." } },
     _none = { { id = "tp_none", text = "I do not know, though now I would like to. Tell me if you find out." } },
   },
 }

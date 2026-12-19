@@ -196,7 +196,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My rescuer, back again! I've washed my hair six times since, and I'm still finding Beast in it, but I'm ever so glad to see you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm grateful, truly, but I've had a very trying time and I'd rather not be crowded." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, my rescuer. I'm grateful, truly, but I've had a very trying time and I'd rather not be crowded." },
     { id = "g_default", text = "Air! Glorious, smoky, dragon-tainted air! You've no idea how good this mountain smells after the inside of that thing." },
     { id = "g_back", when = { metBefore = true }, text = "My rescuer again! I'm still picking bits of Beast out of my hair, but I'm ever so grateful." },
   },

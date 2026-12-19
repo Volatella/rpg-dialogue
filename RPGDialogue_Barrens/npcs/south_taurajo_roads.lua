@@ -290,9 +290,9 @@ P:NPC {
     razorfen = { { id = "tp_razorfen", text = "South of here, the big thorn. It's where they mean to take me, and it's where I won't be going." } },
     thrall = { { id = "tp_thrall", text = "The Warchief pinned my rank on me himself, in Orgrimmar. I think of his face when I think of what I've done with it." } },
     darkspear = { { id = "tp_darkspear", text = "Good fighters, and they laugh at everything. I'd give a great deal to hear somebody laugh just now." } },
-    background = { { id = "tp_bg", text = "I was a grunt in Orgrimmar, then promoted to the Crossroads and sent on to Taurajo, and now this. It was a short climb and a long fall." } },
+    background = { { id = "tp_bg", text = "I started as a grunt in Orgrimmar, then got promoted to the Crossroads and sent on to Taurajo, and now this. It was a short climb and a long fall." } },
     advice = { { id = "tp_ad", text = "Count them twice before you charge, {g:brother|sister}. I counted once." } },
-    _none = { { id = "tp_none", text = "I don't know, and I've other things on my mind just now." } },
+    _none = { { id = "tp_none", text = "No idea, and I've other things on my mind just now." } },
   },
 }
 
@@ -441,6 +441,6 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I was a hunter once, and a husband, and now I am only the one who walks these roads." } },
     advice = { { id = "tp_ad", text = "Listen to the ground before you step, {class}. Out here it tells you when the dwarves are blasting." } },
-    _none = { { id = "tp_none", text = "I don't know. The road doesn't tell me much beyond itself." } },
+    _none = { { id = "tp_none", text = "I cannot say. The road doesn't tell me much beyond itself." } },
   },
 }

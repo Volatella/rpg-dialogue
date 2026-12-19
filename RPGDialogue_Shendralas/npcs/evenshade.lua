@@ -206,7 +206,7 @@ P:NPC {
     sundering = {
       big = true,
       lines = {
-        { id = "su_default", text = "That is the cruel part. Eldre'Thalas survived the Great Sundering when it should have killed us all, and then it fell anyway, slowly, not by the catastrophe but by what came after it. The moment the world broke changed my people's fate forever." },
+        { id = "su_default", text = "There lies the cruel part. Eldre'Thalas survived the Great Sundering when it should have killed us all, and then it fell anyway, slowly, not by the catastrophe but by what came after it. The moment the world broke changed my people's fate forever." },
       },
       choices = {
         { text = "Something worse must have come after it.", next = "prince" },
@@ -812,7 +812,7 @@ P:NPC {
     queen_azshara = { { id = "tp_azshara", text = "Our Light of Lights, they called her, and I called her that too. I would rather not speak her name on this hill, if you will forgive me." } },
     shal_nan = { { id = "tp_shalnan", text = "The Veiled One, who wore a golden mask and led the rebels against the Prince. I never knew whose face was under it, and in all these years I have never stopped wondering." } },
     burning_legion = { { id = "tp_legion", text = "My people opened the door for them once. The Prince below keeps one of their creatures chained for its power, and I pray every night it is not opening the door again." } },
-    background = { { id = "tp_bg", text = "I am an archmage of the Shen'dralar, older than I care to count, and I survived the Sundering when I had no right to. Most of my life since has been reading, and the rest has been regret." } },
+    background = { { id = "tp_bg", text = "I have served the Shen'dralar as archmage for longer than I care to count, and I survived the Sundering when I had no right to. Most of my life since has been reading, and the rest has been regret." } },
     advice = { { id = "tp_ad", text = "Do not go into Eldre'Thalas looking for treasure; go looking for understanding, or do not go at all. The city punishes greed, and it has had a long time to practice." } },
     dire_maul = { { id = "tp_dire_maul", text = "Eldre'Thalas survived the Sundering, and then it survived ten thousand years of our own Prince, and now it has ogres in the courtyards and a name that sounds like a tavern brawl. I find \"Dire Maul\" more insulting than the ogres." } },
     elune = { { id = "tp_elune", text = "There is a temple of Elune in these ruins, and I come out at night to watch the moonlight lie on it. I was never devout, but I find I cannot stay away." } },
@@ -847,7 +847,7 @@ P:NPC {
       { id = "wy_2", text = "I worry that when I am gone there will be no one left who remembers what Eldre'Thalas was, before the ogres gave it that dreadful name." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Luminarian's blades made whole again and borne by someone worthy of them. It is a small thing beside all we have lost, but it would be a beginning." },
+      { id = "hp_1", text = "I would see Luminarian's blades made whole again and borne by someone worthy of them. It is a small thing beside all we have lost, but it would be a beginning." },
       { id = "hp_2", text = "I hope that one day the kaldorei will listen to what my people have to say and not only remember what we once did. I do not expect it, but a scholar is permitted to hope for the improbable." },
     },
     favor = {

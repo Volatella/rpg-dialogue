@@ -340,7 +340,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Wonderful, wonderful, I've recalibrated the whole engine twice since you left, and I'd love your opinion!" },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Please stand very still and don't touch anything, because I don't trust you near the fuel lines." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. Oh dear. Please stand very still and don't touch anything, because I don't trust you near the fuel lines." },
     { id = "o_gn_soft", when = { gossip = { topic = "gnomes", stance = "soft" } }, text = "Pozzik has been telling everyone at the track that you think gnomes have no nerve. I have plenty of nerve! Stand still and I'll show you." },
     { id = "g_track", text = "Mind the track, and the fuel lines, and the nitro... actually, just stand very still!" },
     { id = "g_back", when = { metBefore = true }, text = "You, excellent! I've recalibrated everything since you were here, twice." },
@@ -632,7 +632,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my discreet friend returns! Come in, close the flap, an' let's have a wee word where the bettors cannae hear us." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Close the flap if ye're comin' in, an' mind ye keep yer voice down an' yer hands to yerself." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Och, you again. Close the flap if ye're comin' in, an' mind ye keep yer voice down an' yer hands to yerself." },
     { id = "g_flap", text = "Close the flap behind ye. Walls have ears, an' at a racetrack the ears are usually bettin'." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, my discreet friend. Ye've kept quiet, I trust?" },
   },
@@ -826,7 +826,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Depends what they know, don't it? If the wind tells you which car's runnin' rough before the heat, that's worth a coin or two, an' nobody needs to know where the tip came from." } },
       choices = {
         { text = "The spirits aren't for sale, Kravel, and certainly not to you.", next = "BACK", reply = "No offence meant, friend, an' I'll take my business tae the wind direct, if it ever learns tae talk.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Make me an offer, and we'll see what the wind says.", next = "BACK", reply = "Now there's a shaman I can work with, an' I'll be waitin' for that whisper, with coin in hand.", fx = { align = { honor = -1 } } },
+        { text = "Make me an offer, and we'll see what the wind says.", next = "BACK", reply = "Hah, aye, a shaman I can work with, an' I'll be waitin' for that whisper, with coin in hand.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

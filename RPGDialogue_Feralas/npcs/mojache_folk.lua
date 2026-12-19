@@ -202,7 +202,7 @@ P:NPC {
     knows = { { id = "tp_knows", text = "The Grimtotem, the bounty, and my orders. That's all I need." } },
     background = { { id = "tp_bg", text = "Grunt of Orgrimmar, sent west by Belgrom Rockmaul to break Grimtotem horns. That's the whole story, and I like it that way.", next = "belgrom" } },
     grimtotem = { { id = "tp_grim", text = "The Grimtotem are traitors to their own kind, so bring me their horns." } },
-    _none = { { id = "tp_none", text = "I don't know and I don't care, so bring me horns or bring me nothing." } },
+    _none = { { id = "tp_none", text = "Not my concern, so bring me horns or bring me nothing." } },
   },
 }
 

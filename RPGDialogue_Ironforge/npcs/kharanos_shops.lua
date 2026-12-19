@@ -505,7 +505,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "If ye stand in front o' them, aye, an' that's what a paladin's for, I've heard. My armor will keep yer ribs whole, an' yer ribs will keep the troggs off the recruits behind ye, so we'll call it a partnership." } },
       choices = {
-        { text = "Then I'll stand in front, every time. That's my duty.", next = "BACK", reply = "Then I'll make sure ye're well armoured for it. A paladin who stands in front has tae last longer than the troggs.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll stand in front, every time. That's my duty.", next = "BACK", reply = "Spoken like a paladin. I'll make sure ye're well armoured for it. A paladin who stands in front has tae last longer than the troggs.", fx = { align = { honor = 1 } } },
         { text = "Armour keeps me alive. The recruits must look after themselves.", next = "BACK", reply = "Maybe they must, but I'd rather ye didnae say it tae their faces, for they're young an' they look up tae a paladin.", fx = { align = { honor = -1 } } },
         { text = "Thanks, Boran.", next = "BACK" },
       },

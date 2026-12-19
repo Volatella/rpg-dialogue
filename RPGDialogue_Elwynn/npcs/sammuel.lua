@@ -273,7 +273,7 @@ P:NPC {
       },
       choices = {
         { text = "Please do.", next = "BACK", reply = "I will, every morning, alongside the rest. The north hasn't been forgotten here.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Keep your prayers, because the north is past saving.", next = "BACK", reply = "Then I'll pray for those who still believe it isn't, and for you as well. Go in the Light.", fx = { align = { light = -1 } } },
+        { text = "Keep your prayers, because the north is past saving.", next = "BACK", reply = "So be it. I'll pray for those who still believe it isn't, and for you as well. Go in the Light.", fx = { align = { light = -1 } } },
         { text = "Pray for the ones who stayed.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
       },
     },

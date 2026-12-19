@@ -48,7 +48,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Healing, always, and something against fire, because the Shadowsworn don't fight fair. I'd tell you to carry an elixir of strength as well, but I've seen what the bloodmages put in theirs, and I'll stick to selling you something honest." } },
       choices = {
-        { text = "Preparation wins fights. I'll carry what you recommend.", next = "BACK", reply = "You're the kind of soldier I like to supply, and the kind who comes back up these stairs. Healing first, fire ward second.", fx = { align = { order = 1 } } },
+        { text = "Preparation wins fights. I'll carry what you recommend.", next = "BACK", reply = "That's the kind of soldier I like to supply, and the kind who comes back up these stairs. Healing first, fire ward second.", fx = { align = { order = 1 } } },
         { text = "I don't fight with bottles. Steel is enough.", next = "BACK", reply = "Steel's fine until the Shadowsworn set you alight, and then you'll be glad of a bottle. Take one anyway, for my peace of mind.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -157,7 +157,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "I've a flask of something cooling on the sill, and it mustn't boil over." },
-        { id = "h_again2", text = "I'm not going anywhere. Those stairs are terrible, and I've climbed them nine times today already." },
+        { id = "h_again2", text = "Leave? Never. Those stairs are terrible, and I've climbed them nine times today already." },
       },
       choices = {
         { text = "You disapprove of the bloodmages?", next = "dd_bloodmages", when = { questDone = TODO_QUEST("The Basilisk's Bite") } },
@@ -211,6 +211,6 @@ P:NPC {
     dalaran = { { id = "tp_dalaran", text = "The mages here talk about Dalaran like it was the center of the world, and maybe it was. I learned my trade in Stormwind, and I'm happy with it." } },
     kirin_tor = { { id = "tp_kirin_tor", text = "The Kirin Tor mages upstairs ask me for potions and never ask what's in them. That's either trust or carelessness, and I haven't decided which." } },
     dreadmaul = { { id = "tp_dreadmaul", text = "The ogres trample the best herbs in the Blasted Lands, and I'd like to see them gone just for that." } },
-    _none = { { id = "tp_none", text = "I don't know about that, I'm afraid. Ask one of the mages downstairs; they love being asked things." } },
+    _none = { { id = "tp_none", text = "That's beyond my herbs, I'm afraid. Ask one of the mages downstairs; they love being asked things." } },
   },
 }

@@ -194,7 +194,7 @@ P:NPC {
     blackrock_spire = { { id = "tp_blackrock_spire", text = "That black mountain north of the Steppes is where every raider in these hills comes from, and it's where they run home to. One day the King will march on it, and I'll be in the front rank if he lets me." } },
     bolvar = { { id = "tp_bolvar", text = "Highlord Fordragon is a soldier, and I'd follow him anywhere. I only wish he'd look east to Redridge as often as he looks at his council." } },
     varian = { { id = "tp_varian", text = "The King went off to make peace and never came home, and I won't say more than that a guard ought to say. I still say his name every morning on this bridge, as my oath requires." } },
-    holy_light = { { id = "tp_holy_light", text = "I'm no priest, but I pray to the Light every morning before I take the bridge. Some mornings I ask it for strength, and some mornings I just ask it to send more soldiers." } },
+    holy_light = { { id = "tp_holy_light", text = "Priest I'm not, but I pray to the Light every morning before I take the bridge. Some mornings I ask it for strength, and some mornings I just ask it to send more soldiers." } },
     dark_portal = { { id = "tp_dark_portal", text = "The orcs came through that cursed gate in the Black Morass, and the King's men should have smashed every stone of it. Nobody will convince me it's safe to leave a single stone of it standing." } },
     background = { { id = "tp_bg", text = "Guard of Lakeshire, posted at the bridge. Before that, I farmed. The Blackrock settled that question for me." } },
     advice = { { id = "tp_ad", text = "Kill the champion first. Everything else in Redridge follows from that." } },

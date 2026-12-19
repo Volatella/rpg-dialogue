@@ -25,7 +25,7 @@ P:NPC {
       text = "Careful of the plans, friend; those are the Mage Quarter's new drains, which I gather your city has no need of. Ishnu-alah, is it? I've been practising." },
     { id = "g_nelf_soft", when = { race = "NightElf", npcFlagBefore = "baros_nelf_soft" }, priority = 10,
       text = "Ah, my conscience from Darnassus. Come in, and mind the drains; I've stopped writing to your city about timber, if that's what you've come to check." },
-    { id = "g_op_nobles_just", when = { opinion = { topic = "defias", stance = "nobles_justified" } }, text = "You're the one who thinks the lords did what they could. Come and look at my ledgers some day, friend, and tell me again." },
+    { id = "g_op_nobles_just", when = { opinion = { topic = "defias", stance = "nobles_justified" } }, text = "So the lords did what they could, you think? Come and look at my ledgers some day, friend, and tell me again." },
     { id = "g_plans", text = "Careful of the plans. Those are the Mage Quarter's new drains." },
     { id = "g_letter", when = { questActive = TODO_QUEST("The Unsent Letter") }, text = "A letter, for me, and from whom? Let me sit down before I open it." },
     { id = "g_after", when = { questDone = TODO_QUEST("The Unsent Letter") }, text = "You, yes. I've thought about that letter every day since." },
@@ -75,7 +75,7 @@ P:NPC {
     },
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I'm not sure I would. Half these walls were raised by men we never paid, and if the stone remembers that, it has better manners than they do." } },
+      lines = { { id = "xdsham_default", text = "I doubt I would. Half these walls were raised by men we never paid, and if the stone remembers that, it has better manners than they do." } },
       choices = {
         { text = "The stone holds the city up. Trust what was built properly.", next = "BACK", reply = "It was built properly, every course of it, and I made sure of that myself. The stone's never been the problem; the ledgers were.", fx = { align = { order = 1 } } },
         { text = "The stone remembers the debt. Pay the masons and be done with it.", next = "BACK", reply = "If only it were that simple, friend. I've said it to the House a dozen times, and they nod and send for the next petition.", fx = { align = { order = -1 } } },
@@ -484,7 +484,7 @@ P:NPC {
     valley_of_heroes = { { id = "tp_valley_of_heroes", text = "I drew the plans for the Valley of Heroes, or some of them, and I still walk under the arches to see if they've settled. They haven't, and I'm prouder of that than I should be." } },
     stonemasons = { { id = "tp_stonemasons", text = "The Stonemasons' Guild rebuilt Stormwind after the orcs tore it down, and the House of Nobles refused to pay the bill. I was one of them, in a way, and I stayed, and that is the difference between me and the men in red." } },
     deadmines = { { id = "tp_deadmines", text = "They tell me VanCleef has dug a whole harbour under Moonbrook, and if that's true, then it's a mason's work and a fine one. I'd rather admire it from a long way off." } },
-    second_war = { { id = "tp_second_war", text = "I was a boy on a Westfall farm when the orcs came through, and I watched Stormwind burn from the hills. I've spent my whole life drawing it back up again, one street at a time." } },
+    second_war = { { id = "tp_second_war", text = "When the orcs came through, I was a boy on a Westfall farm, and I watched Stormwind burn from the hills. I've spent my whole life drawing it back up again, one street at a time." } },
     knows = {
       { id = "tp_knows", text = "An architect learns a city from its drains up, and its people along with it. Go on and ask; the stone has told me a great deal over the years." },
     },

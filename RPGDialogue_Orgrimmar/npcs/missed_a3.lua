@@ -130,7 +130,7 @@ P:NPC {
     },
     xhow = {
       lines = {
-        { id = "xhow_default", text = "I was a quartermaster in the Horde's march across the Barrens, and when we reached Durotar, nobody else knew how to count a sack of grain. The Warchief gave me a corner of the Drag, and I made it a market." },
+        { id = "xhow_default", text = "On the Horde's march across the Barrens I kept the stores, and when we reached Durotar, nobody else knew how to count a sack of grain. The Warchief gave me a corner of the Drag, and I made it a market." },
       },
       choices = {
         { text = "Was the march hard?", next = "xmarch" },
@@ -218,7 +218,7 @@ P:NPC {
     mn_as_read = {
       lines = { { id = "mn_as_read_l", text = "Only to the young ones who come in wanting to be shaman, as I once did, and who have not yet heard the elements answer. I read them what the spirits feel like to those who hear them, so they know what to listen for, and so they know there is no shame if it never comes." } },
       choices = {
-        { text = "That's a generous thing to do for them.", next = "BACK", reply = "It is the thing I wished someone had done for me. The pots can wait while I do it.", fx = { affinity = 1 } },
+        { text = "That's a generous thing to do for them.", next = "BACK", reply = "Someone should have done the same for me, once. The pots can wait while I do it.", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -328,7 +328,7 @@ P:NPC {
     mages = {
       lines = {
         { id = "m_mage", when = { class = "MAGE" }, text = "You would know better than I how the old orcs look at you. I say that a rune is a tool and the Horde needs every tool it has, and that our warlocks failed us because of what they bargained with, which is not your art." },
-        { id = "m_default", text = "Some of the elders say all such magic led us to the demons, and they will not walk past my pots. I think the fault lay in what was bargained for, and a troll mage with a pouch of my runes has bargained with nobody." },
+        { id = "m_default", text = "The old ones say all such magic led us to the demons, and they will not walk past my pots. I think the fault lay in what was bargained for, and a troll mage with a pouch of my runes has bargained with nobody." },
       },
       choices = { { text = "There's another matter I'd like to raise.", next = "BACK" } },
     },
@@ -577,7 +577,7 @@ P:NPC {
     kp_pr_cheat = {
       lines = { { id = "kp_pr_cheat_l", text = "Once, a young orc with red paint on his arm where the blood should have been. I sold him the vials at cost anyway and told him that next time the cut had better be real, because I would know. He came back a month later and paid full price without being asked." } },
       choices = {
-        { text = "You taught him something there.", next = "BACK", reply = "I hope so. Glass teaches patience, but that day I was teaching shame.", fx = { affinity = 1 } },
+        { text = "You taught him something there.", next = "BACK", reply = "I would like to think so. Glass teaches patience, but that day I was teaching shame.", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -887,7 +887,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I am a smith's son from the Valley of Honor who liked the patterns better than the hammering. Godan took me on, and I have been here since." } },
+    background = { { id = "tp_bg", text = "My father was a smith in the Valley of Honor, and I liked the patterns better than the hammering. Godan took me on, and I have been here since." } },
     _none = { { id = "tp_none", text = "I do not know that yet! Ask Godan, because he has forgotten more than I have learned." } },
   },
 }
@@ -1028,7 +1028,7 @@ P:NPC {
       },
       choices = {
         { text = "We must master it, or the Alliance will master us.", next = "BACK", reply = "That is Godan's view, and he is usually right, which is irritating.", fx = { align = { light = -1 } } },
-        { text = "Some power is better left alone, after the demon blood.", next = "BACK", reply = "You sound like a shaman. I do not entirely disagree.", fx = { align = { light = 1 } } },
+        { text = "Some power is better left alone, after the demon blood.", next = "BACK", reply = "That is a shaman's thought. I do not entirely disagree.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1052,6 +1052,6 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I kept the stores for a warband once, and dust is easier to count than grunts. It also complains less." } },
     dalaran = { { id = "tp_x_dalaran", text = "The human city of mages. The Forsaken who learned there buy from me and speak of it the way an orc speaks of the old clan lands." } },
-    _none = { { id = "tp_none", text = "That is not on my shelves, so it is not my business. Ask Godan, if he will look up from his runes." } },
+    _none = { { id = "tp_none", text = "If it is not on my shelves, it is not my business. Ask Godan, if he will look up from his runes." } },
   },
 }

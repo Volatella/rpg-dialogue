@@ -119,7 +119,7 @@ P:NPC {
     heat = {
       lines = {
         { id = "ht_forsaken", when = { race = "Scourge" }, text = "You feel it too, I am sure. The dust gets into everything, and the dry air does nothing for what remains of one's complexion, though I am told the cellars under Lordaeron were worse in their own damp way." },
-        { id = "ht_default", text = "I was a man of Lordaeron once, with rain and stone and decent shade, and now I serve in a red canyon full of drums. I do not complain of it, since the dead cannot afford to be particular about their allies." },
+        { id = "ht_default", text = "Lordaeron was my home once, with rain and stone and decent shade, and now I serve in a red canyon full of drums. I do not complain of it, since the dead cannot afford to be particular about their allies." },
       },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
@@ -179,7 +179,7 @@ P:NPC {
     scourge = { { id = "tp_sc", text = "The Lich King made us and lost us, and he would dearly like us back. That is all the strategy one needs to understand about Lordaeron." } },
     forsaken = { { id = "tp_x_forsaken", text = "We are the Dark Lady's people and our own masters, and I should like the Horde to remember the second part as well as the first." } },
     thrall = { { id = "tp_x_thrall", text = "A remarkable orc and a patient one. He reads my despatches, which puts him ahead of most living kings I knew." } },
-    _none = { { id = "tp_none", text = "That is not a matter on which I have been asked to advise, and I do not offer opinions for nothing." } },
+    _none = { { id = "tp_none", text = "No one has asked me to advise on that, and I do not offer opinions for nothing." } },
   },
 }
 
@@ -398,7 +398,7 @@ P:NPC {
       },
     },
     gk_zarg2 = {
-      lines = { { id = "gk_zarg2_l", text = "I hope to walk through the door on my own merit, not to guard it forever. Zarg told me once that the best guards are the ones who don't want the post, and I have been trying to decide since if that was praise." } },
+      lines = { { id = "gk_zarg2_l", text = "One day I want to walk through the door on my own merit, not to guard it forever. Zarg told me once that the best guards are the ones who don't want the post, and I have been trying to decide since if that was praise." } },
       choices = {
         { text = "It sounds like praise to me.", next = "BACK" },
         { text = "I have another question for you, grunt.", next = "BACK" },
@@ -494,7 +494,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I was born in the camps and I learned the axe in Durotar. That is all there is to tell." } },
     thrall = { { id = "tp_x_thrall", text = "The Warchief built this city and this hall. I guard what he built, and that is enough honour for any grunt." } },
-    _none = { { id = "tp_none", text = "That is not my post and not my concern. Ask someone who is paid to talk." } },
+    _none = { { id = "tp_none", text = "I guard the door, and that is not my concern. Ask someone who is paid to talk." } },
   },
 }
 
@@ -765,7 +765,7 @@ P:NPC {
       },
     },
     prize = {
-      lines = { { id = "pz_default", text = "Now that's a pro's question! The winner walks off with a fine pole and a purse of gold, and the honour of having every angler in Booty Bay buy them a drink. Between you and me, pal, the drinks are worth more than the purse." } },
+      lines = { { id = "pz_default", text = "Ha, a pro's question! The winner walks off with a fine pole and a purse of gold, and the honour of having every angler in Booty Bay buy them a drink. Between you and me, pal, the drinks are worth more than the purse." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     bait = {
@@ -1152,7 +1152,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I was a hunter on the plains of Mulgore before I was a druid, and a druid before I was an emissary. Each seemed a long walk at the time." } },
+    background = { { id = "tp_bg", text = "First I hunted on the plains of Mulgore, then I became a druid, and then an emissary. Each seemed a long walk at the time." } },
     silithid = { { id = "tp_sil", text = "They are many, and they are patient, and they do not tire. The Circle watches them from its hold in Silithus." } },
     _none = { { id = "tp_none", text = "That lies outside what the Circle sent me to speak of, friend. Ask among the orcs, whose city this is." } },
   },

@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite face in the Badlands! Sit down, and I'll find you the one stool that doesn't wobble." },
-    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm busy, and the salt's for the folk who've been decent to me, sorry to say." },
+    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you. I'm busy, and the salt's for the folk who've been decent to me, sorry to say." },
     { id = "g_op_elements", when = { gossip = { topic = "the_elements", stance = "respect" } }, text = "Lotwil Veriatus, the gnome out in the Dustbowl who binds elementals, writes that you told him to let them go. His letters have been shorter since, so thank you for that." },
     { id = "g_default", text = "Welcome to the finest camp in the Badlands, {g:lad|lass}, which isn't saying much, so mind the anvil and don't ask what's for supper." },
     { id = "g_back", when = { metBefore = true }, text = "Well, look who's climbed back up the ridge! Pull up a crate, if ye can find one the ogres didn't carry off." },

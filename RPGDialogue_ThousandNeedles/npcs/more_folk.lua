@@ -172,7 +172,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I've been hoping you'd come up the lift again, because nobody else listens to me about the riders." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm very busy sweeping, as you can see, so I hope this won't take very long." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. I'm very busy sweeping, as you can see, so I hope this won't take very long." },
     { id = "g_hi", text = "Oh! You came up the lift. Did you see the riders from below? They look best from below, with the sun behind them." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! Nyse still has not let me fly, in case you were wondering, and I know you were not." },
     { id = "g_eggs", when = { questActive = TODO_QUEST("Wind Rider") }, text = "Have you been to Highperch yet? Please mind the mothers; they are only guarding their young, and they are very good at it." },
@@ -359,7 +359,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite subcontractor! Pal, every time you walk in, my profit projections go up by twelve percent, I swear." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look, pal, time's money, and so far you've cost me more of both than you've made me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Great. Look, pal, time's money, and so far you've cost me more of both than you've made me." },
     { id = "g_hi", text = "Hey, hey, perfect timing, pal! I got a business proposition that needs somebody with two legs and no fear of large cats." },
     { id = "g_back", when = { metBefore = true }, text = "There's my favourite subcontractor! Tell me ya didn't come back empty-handed, because my overhead is killin' me." },
     { id = "g_gizmo", when = { questActive = TODO_QUEST("Hypercapacitor Gizmo") }, text = "The gizmo's in that cage with the panther, friend, right where I told ya. The cat's a liability, sure, but I already priced that in." },
@@ -867,7 +867,7 @@ P:NPC {
     centaur = { { id = "tp_galak", text = "The Galak have ridden this canyon longer than we have held the mesas. They keep no lore that I know of, only grudges, and those they keep well." } },
     background = { { id = "tp_bg", text = "I was taught by the lorekeeper before me, and she by the one before her. It is a long rope, and I am only the latest knot." } },
     advice = { { id = "tp_ad", text = "Ask the old ones while they are still here to be asked. I have never met anyone who regretted listening too soon." } },
-    _none = { { id = "tp_none", text = "That is not among the things I keep. Cliffwatcher Longhorn may know, for he keeps the present as I keep the past." } },
+    _none = { { id = "tp_none", text = "I keep many things, but not that. Cliffwatcher Longhorn may know, for he keeps the present as I keep the past." } },
   },
 }
 
@@ -1125,7 +1125,7 @@ P:NPC {
     },
     rock = {
       lines = {
-        { id = "rock_d", text = "It is the safest home I have ever had, and the smallest. I can walk all the way round it before my tea has gone cold, and I know which board on the bridge creaks, and I would not trade it for all of Mulgore." },
+        { id = "rock_d", text = "This rock is the safest home I have ever had, and the smallest. I can walk all the way round it before my tea has gone cold, and I know which board on the bridge creaks, and I would not trade it for all of Mulgore." },
       },
       choices = {
         { text = "You don't miss open ground?", next = "rock_miss" },
@@ -2062,7 +2062,7 @@ P:NPC {
     m_horde = {
       lines = { { id = "mh_d", text = "Offend me? A year ago, perhaps, when I had standing enough to be offended with. Now I sell chickens beside goblins and gnomes, and a mage of the Horde is simply a customer who knows what the word magus means, which puts you above most of them." } },
       choices = {
-        { text = "Then I'll call you Magus, and mean it.", next = "BACK", reply = "That is the first time in a month anyone has said it without laughing. Thank you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll call you Magus, and mean it.", next = "BACK", reply = "In a month, you're the first to say it without laughing. Thank you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll call you the chicken seller.", next = "BACK", reply = "Everyone does. I had rather hoped a mage would be different.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

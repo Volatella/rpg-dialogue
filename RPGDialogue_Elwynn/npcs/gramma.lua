@@ -120,7 +120,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I've sat with Stonefields who'd sooner burn down a vineyard than shake a Maclure's hand, so a little chill doesn't frighten me. Your creature can have the stool by the hearth if it likes, because it can't be worse company than this family at harvest, and it's a good deal quieter." },
       },
       choices = {
-        { text = "Your kitchen's the warmest place in Elwynn, Gramma.", next = "BACK", reply = "You're a sweet one, aren't you, whatever's whispering behind you. Sit down and warm yourself.", fx = { align = { light = 1 } } },
+        { text = "Your kitchen's the warmest place in Elwynn, Gramma.", next = "BACK", reply = "Aren't you a sweet one, whatever's whispering behind you. Sit down and warm yourself.", fx = { align = { light = 1 } } },
         { text = "My whispers are worse than any feud. Don't mistake me.", next = "BACK", reply = "Worse, is it? You've never seen a Stonefield at harvest, dear. Sit, and I'll cut you some pie.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -145,7 +145,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Well now, a paladin! You'll want to sort out the Maclures, I expect, and I'll tell you now that swinging a hammer won't help, though it would be fun to watch." },
-        { id = "h_default", text = "I'm the oldest Stonefield still breathing, and that gives me the right to say this feud is a waste of good years, and I say it often." },
+        { id = "h_default", text = "Nobody's been a Stonefield longer than I have, and that gives me the right to say this feud is a waste of good years, and I say it often." },
         { id = "h_speak", key = true, tags = { "news" }, when = { questActive = TODO_QUEST("Speak with Gramma") },
           text = "So Tommy Joe's in love with a Maclure. Of course he is; I've known since spring, when he started washing behind his ears." },
         { id = "h_note", when = { questActive = TODO_QUEST("Note to William") },
@@ -362,7 +362,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You're a good one, dear, with sense in your head and manners on your tongue. My boys could learn from you." },
+      { id = "dp_rg", text = "Sense in your head and manners on your tongue, dear, and that's rarer than you'd think. My boys could learn from you." },
     },
     grievance = {
       { id = "dp_gv", text = "You've been rude in my kitchen, and nobody's rude in my kitchen twice. Mind yourself." },
@@ -379,7 +379,7 @@ P:NPC {
     lions_pride = { { id = "tp_inn", text = "William Pestle keeps a room there. We go back further than either of us likes to say." } },
     defias = { { id = "tp_defias", text = "The Defias are thieves in red, and when I was a girl, thieves had the decency to be ashamed of themselves." } },
     _none = { { id = "tp_none", text = "At my age you stop collecting gossip and start collecting chairs." } },
-    heroes_vigil = { { id = "tp_heroes_vigil", text = "I was a grown woman when the orcs came through and put Goldshire to the torch, child, and some of the names on the stone at Stone Cairn Lake were folk I knew. I don't go out there now, but I remember them on the right days." } },
+    heroes_vigil = { { id = "tp_heroes_vigil", text = "When the orcs came through and put Goldshire to the torch, child, I was already a grown woman, and some of the names on the stone at Stone Cairn Lake were folk I knew. I don't go out there now, but I remember them on the right days." } },
     holy_light = { { id = "tp_holy_light", text = "I've prayed to the Light every morning for longer than most folk have been alive, and it's never once answered me in words. It answers in other ways, if you're patient and don't mind waiting." } },
     varian = { { id = "tp_varian", text = "I remember when the king came home from Lordaeron as a young man to take his father's throne, and the whole valley turned out to cheer him. I hope that wherever he is now, somebody's feeding him properly." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Faire's been coming to Goldshire for years, child, and I've not missed it once, though I only watch now. A little music does an old woman more good than any of William's tonics." } },

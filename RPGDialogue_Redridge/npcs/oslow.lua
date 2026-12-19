@@ -331,7 +331,7 @@ P:NPC {
     collapse_schedule = {
       lines = {
         { id = "cs_default", text = "Before the rains, I said, and I meant it. A foreman who says otherwise had better start looking for another trade." },
-        { id = "cs_default2", text = "You sound like the Magistrate. The bridge will be done when I say it'll be done, which is before the rains, which is soon." },
+        { id = "cs_default2", text = "That's the Magistrate talking. The bridge will be done when I say it'll be done, which is before the rains, which is soon." },
       },
       choices = {
         { text = "If you say so.", next = "BACK" },
@@ -363,7 +363,7 @@ P:NPC {
       { id = "tp_knows", text = "A foreman hears plenty from a crew on a long shift, and most of it's about the lake. Ask me about any of this, and mind the measuring line." },
     },
     background = { { id = "tp_bg", text = "Every job on time and under budget. That's my whole story, and I mean to keep it true.", next = "why" },
-                   { id = "tp_bg2", text = "I'm a foreman: bridges, mostly, and lately this one, again." } },
+                   { id = "tp_bg2", text = "I build bridges, mostly, and lately this one, again." } },
     advice = { { id = "tp_ad", text = "Measure twice, then look up for catapults." } },
     redridge_gnolls = { { id = "tp_gnolls", text = "Thieves, the lot of them. They took my iron, and now they're digging Rethban's seam; next they'll want my job." } },
     everstill_bridge = { { id = "tp_bridge", text = "Before the rains, and that's not a hope, that's a schedule." } },

@@ -433,7 +433,7 @@ P:NPC {
       { id = "rg_dwarf", when = { race = "Dwarf" }, text = "Ye're a {g:son|daughter} o' the mountain, or near enough, an' ye've no' once told me I'm a disgrace tae Ironforge. My own cousins cannae manage that, so ye're ahead o' them." },
     },
     confide = {
-      { id = "cf_1", text = "I'm no' as drunk as I let on, most days. A drunk dwarf hears everythin' in a goblin camp, because nobody thinks tae lower their voice around one." },
+      { id = "cf_1", text = "Most days I'm no' as drunk as I let on. A drunk dwarf hears everythin' in a goblin camp, because nobody thinks tae lower their voice around one." },
       { id = "cf_2", text = "I used tae be a fine scout, the best in Windsor's company, an' I can still walk the Steppes wi'out a single orc hearin' me. The ale's just so I don't have tae think about why I'm good at hidin'." },
     },
     trust = {
@@ -534,7 +534,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Anything with old script on it, anything that glows, and anything the Dark Irons look particularly cross about losing, and I pay by the pound. The Seven left their works scattered all over these ruins, and a strong arm is worth more to me than a clever tongue, since I already own the tongue." } },
       choices = {
         { text = "I'll fight for the relics, but they go to scholars, not buyers.", next = "BACK", reply = "Scholars? Pal, scholars pay in footnotes, and footnotes don't buy balconies. Bring the relics, and we'll talk about who gets them later.", fx = { align = { light = 1 } } },
-        { text = "Treasure's treasure. I'll carry it out, and we split the gold.", next = "BACK", reply = "Now that's a partner with sense! Fifty-fifty, minus expenses, minus overhead, which comes to about seventy-thirty, my way.", fx = { align = { light = -1 } } },
+        { text = "Treasure's treasure. I'll carry it out, and we split the gold.", next = "BACK", reply = "Ha, a partner with sense! Fifty-fifty, minus expenses, minus overhead, which comes to about seventy-thirty, my way.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Maxwort.", next = "BACK" },
       },
     },
@@ -693,7 +693,7 @@ P:NPC {
         { id = "xlk_default", text = "Professionally! Now that's a word I like, my friend, because professionals pay for what they want and don't ask silly questions about the price. The Seven called up something big under that mountain, and you can bet your last copper they wrote down how." },
       },
       choices = {
-        { text = "Find me the tablet and name your price.", next = "BACK", reply = "Now that's a customer! Name my price, {g:he|she} says, and I'm already countin'.", fx = { align = { light = -1 }, affinity = 2 } },
+        { text = "Find me the tablet and name your price.", next = "BACK", reply = "Music to my ears! Name my price, {g:he|she} says, and I'm already countin'.", fx = { align = { light = -1 }, affinity = 2 } },
         { text = "Whatever they called up, I want it kept down.", next = "BACK", reply = "Down, pal? Down's where the money is, but I'll keep your opinion in mind. Bring me the tablet anyway.", fx = { align = { light = 1 } } },
         { text = "Who were the Seven?", next = "seven" },
       },
@@ -1023,7 +1023,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Only when they want somethin', which is always, so I sell to them too, pal. Don't look at me like that, because a merchant who only sells to her friends doesn't stay a merchant for long, and the Dark Irons pay in good iron." } },
       choices = {
         { text = "Selling to the Dark Irons arms the enemy. That's wrong, Yuka.", next = "BACK", reply = "Wrong, pal? It's business, and business doesn't take sides. Somebody's selling to them either way, and it may as well be me.", fx = { align = { honor = 1 } } },
-        { text = "Good business is good business. I'd do the same.", next = "BACK", reply = "Now there's a customer who understands the market! You and I will get along fine, pal.", fx = { align = { honor = -1 } } },
+        { text = "Good business is good business. I'd do the same.", next = "BACK", reply = "Finally, a customer who understands the market! You and I will get along fine, pal.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Yuka.", next = "BACK" },
       },
     },
@@ -1316,7 +1316,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "The worg pups go quiet when a shaman walks in, buddy, which is either respect or fear, and Opus says it's fear, but Opus says a lot of things, most of 'em bad for business." },
-        { id = "h_roguecl", when = { class = "ROGUE" }, text = "You're not here to pinch a worg pup out of the cage, are you, rogue? They bite, they howl, and they always find their way back to me, which makes 'em the worst investment a thief ever made." },
+        { id = "h_roguecl", when = { class = "ROGUE" }, text = "Not here to pinch a worg pup out of the cage, are you, rogue? They bite, they howl, and they always find their way back to me, which makes 'em the worst investment a thief ever made." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "Can you turn things into sheep, mage? I've had clients ask for a sheep that used to be a worg, my friend, and I haven't the faintest idea where to start, or what to charge." },
         { id = "h_cl_lbrs", tags = { "news" }, when = { cleared = "Lower Blackrock Spire" },
           text = "Word is you went all the way through the lower Spire and came out with the overlord dead behind you! Did you see any worg pups in there, buddy? Askin' for business reasons, purely." },

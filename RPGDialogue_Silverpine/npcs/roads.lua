@@ -110,7 +110,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "Good, a druid. You'll smell them before I do, and you'll know a worgen's scent from a wolf's, which I never can." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "Thank the Dark Lady, a warrior! Thank the Dark Lady, because a deathstalker's knife is a fine thing in the dark, but it's no good against a worgen twice my size." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest, wonderful! Wonderful, because if a worgen takes a bite out of me on this road, I'd like someone close by who knows what to do about it." },
-        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "You're a paladin, on the road to Yorick's? Oh, please, walk with me, because I've heard the worgen hate holy light, and I'd very much like to find out if it's true from behind you." },
+        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "Is that a paladin on the road to Yorick's? Oh, please, walk with me, because I've heard the worgen hate holy light, and I'd very much like to find out if it's true from behind you." },
       },
       choices = {
         { text = "Are you afraid of dying again, Erland?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
@@ -379,7 +379,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Perhaps, if anyone knew what it was, and nobody in the Sepulcher does. I watch Pyrewood every night, druid, and I've seen a woman bolt her shutters at dusk and a worgen climb out of the same window an hour later." } },
       choices = {
         { text = "Then the villagers deserve mercy, if it can be found.", next = "BACK", reply = "If it can be found, yes, and I'd welcome it. Bring me something better than fire.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Then the village is the danger, and it should burn.", next = "BACK", reply = "You sound like the High Executor, and he may be right. I'd like to be sure first.", fx = { align = { light = -1 } } },
+        { text = "Then the village is the danger, and it should burn.", next = "BACK", reply = "That's the High Executor's view, and he may be right. I'd like to be sure first.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

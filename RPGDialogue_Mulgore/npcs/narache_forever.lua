@@ -623,7 +623,7 @@ P:NPC {
     },
     w7_stone3 = {
       lines = {
-        { id = "w7_stone3_l1", text = "That is the point. The work is the lesson; the rocks are only what we carry it in." },
+        { id = "w7_stone3_l1", text = "That's the whole point. The work is the lesson; the rocks are only what we carry it in." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },

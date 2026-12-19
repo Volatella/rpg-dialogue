@@ -31,7 +31,7 @@ P:NPC {
     { id = "g_marks", when = ANY_MARK, text = "Is that a mark of honor in your pack? Good, because a mark in a soldier's pack does the Alliance more good than a speech at a general's desk." },
     { id = "g_allmarks", tags = { "news" }, when = ALL_MARKS, text = "Ashenvale, Arathi and Alterac, all three in one pack! Now that is what I've been asking this army for, soldier." },
     { id = "g_rank", when = { pvpRank = 10 }, text = "{rank} {name}, as I live and breathe. I've signed your name on more commendations this season than my own." },
-    { id = "g_young", when = { maxLevel = 19 }, text = "You're a little green for the fields yet, recruit, but the war will keep, I promise you that." },
+    { id = "g_young", when = { maxLevel = 19 }, text = "Still a bit green for the fields, recruit? Never mind, because the war will keep, I promise you that." },
   },
 
   notice = {
@@ -444,7 +444,7 @@ P:NPC {
     turnin = {
       big = true,
       lines = {
-        { id = "ti_default", text = "Then I'll send word to the Outriders, the Defilers and the Frostwolves that a warrior of the Horde fought for all of them. But tell me, warrior, what did you fight for?" },
+        { id = "ti_default", text = "Word will go to the Outriders, the Defilers and the Frostwolves that a warrior of the Horde fought for all of them. But tell me, warrior, what did you fight for?" },
       },
       choices = {
         { text = "For the Horde's honor.", next = "BACK", reply = "The right thing, warrior, and Thrall himself would say so, because the Horde's honor is the only thing that ever set us free.", fx = { align = { honor = 1 }, affinity = 1 } },
@@ -672,6 +672,6 @@ P:NPC {
 
   topics = {
     warsong = { { id = "tp_warsong", text = "The Warsong clan feeds Orgrimmar with Ashenvale's lumber, and Warsong Gulch is where they defend it from the elves.", next = "wsg" } },
-    _none = { { id = "tp_none", text = "I'm a warrior, not a scholar. Ask someone else, or go and find out for yourself." } },
+    _none = { { id = "tp_none", text = "Books were never my weapon. Ask someone else, or go and find out for yourself." } },
   },
 }

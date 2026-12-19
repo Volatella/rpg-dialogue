@@ -369,7 +369,7 @@ P:NPC {
         { id = "sw_default", text = "Grey stone, enormous walls, and more people in one market than lived in all of Valanaar. They stared at us at first, and then a crier started calling us friends of the Kirin Tor, and they stared a little more politely." },
       },
       choices = {
-        { text = "Give them time. Most folk are kind underneath.", next = "BACK", reply = "I hope so, and some of them have been very kind already, though one fishwife asked whether we could float her baskets up the stairs for her.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Give them time. Most folk are kind underneath.", next = "BACK", reply = "They are, mostly, and some of them have been very kind already, though one fishwife asked whether we could float her baskets up the stairs for her.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let them stare. Respect is earned, not handed out.", next = "BACK", reply = "A proud answer, and perhaps a true one, but I'd rather be smiled at in the market than respected from across the street.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -529,7 +529,7 @@ P:NPC {
         { id = "vw_default", text = "Nothing at all, in its place. At home a weaver chose a colour for the sky it would be worn under, pale for the high winds and dark for the storms, and here it seems colour is chosen so everyone knows who owns the building." },
       },
       choices = {
-        { text = "A city should show who keeps it. That's only right.", next = "BACK", reply = "You sound like the Kirin Tor's own clerks, and they mean no harm by it, but I'll keep a little sky colour in my stitching all the same.", fx = { align = { order = 1 } } },
+        { text = "A city should show who keeps it. That's only right.", next = "BACK", reply = "Spoken like one of the Kirin Tor's own clerks, and they mean no harm by it, but I'll keep a little sky colour in my stitching all the same.", fx = { align = { order = 1 } } },
         { text = "Colour should belong to the wearer, not the council.", next = "BACK", reply = "How refreshing that someone down here thinks so, because the High Order keeps sending back my samples with polite little notes about the right shade of violet.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -758,7 +758,7 @@ P:NPC {
           text = "You've seen it yourself, then, if you cut a blossom from it. Felwood's green, in a mage's garden, and they call it botany." },
       },
       choices = {
-        { text = "Cleanse it. Even tainted ground can heal.", next = "BACK", reply = "I hope you're right, and the Cenarion Circle has seen Felwood's edges heal before, but it takes patience, and the Kirin Tor have very little of that.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Cleanse it. Even tainted ground can heal.", next = "BACK", reply = "Perhaps you are right, and the Cenarion Circle has seen Felwood's edges heal before, but it takes patience, and the Kirin Tor have very little of that.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Burn it out before it spreads.", next = "BACK", reply = "Fire and arrows, the Sentinel way, and I'm half inclined to agree, though fire in a city of mages is its own kind of trouble.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

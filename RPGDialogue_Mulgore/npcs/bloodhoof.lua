@@ -187,7 +187,7 @@ P:NPC {
     },
     sa_peace = {
       lines = {
-        { id = "sa_peace_a", text = "I hope so. Proudmoore has kept her word to Thrall so far, and my father says a treaty holds only as long as the people at its edges want it to, which is the hard part." },
+        { id = "sa_peace_a", text = "Earth Mother willing, it will. Proudmoore has kept her word to Thrall so far, and my father says a treaty holds only as long as the people at its edges want it to, which is the hard part." },
       },
       choices = { { text = "Let's hope they do.", next = "BACK" } },
     },
@@ -202,7 +202,7 @@ P:NPC {
           reply = "I hope so, and so does my father. If Theramore and Thunder Bluff can keep one honest word between them, perhaps the braves will stop sharpening spears for a war nobody wants.",
           fx = { affinity = 1, align = { honor = 1 }, opinion = { humans = "respect" } } },
         { text = "Talking is for the strong. Burn Northwatch first, then talk.", next = "BACK",
-          reply = "You sound like the young braves, and I understand them. But a burned fort makes a hundred angry humans for every one you kill, and Mulgore has only so many sons.",
+          reply = "The young braves speak as you do, and I understand them. But a burned fort makes a hundred angry humans for every one you kill, and Mulgore has only so many sons.",
           fx = { align = { honor = -1 }, opinion = { humans = "hate" } } },
         { text = "My own kin in Lordaeron would burn me. Don't trust them.", next = "BACK", when = { race = "Scourge" },
           reply = "I'm sorry for that, truly, and I won't tell you your grief is wrong. But the humans in Theramore never knew you, and I'd rather judge them by what they do here.",
@@ -475,7 +475,7 @@ P:NPC {
         { id = "s2", text = "You honor me, and through me the village, and I thank you for both. May the Earth Mother smile on a generous tongue." },
       },
       fail = {
-        { id = "f1", text = "I'm the High Chieftain's son, so I've been flattered since I was a calf, and I learned early what it's worth. Speak to me as you would to any brave." },
+        { id = "f1", text = "The High Chieftain's son is flattered from the day he's a calf, and I learned early what it's worth. Speak to me as you would to any brave." },
         { id = "f2", text = "Those words are bigger than anything I've yet done. Keep them until I've earned them, and tell me honestly what you need." },
       },
     },
@@ -524,7 +524,7 @@ P:NPC {
       { id = "wy_2", text = "I worry the Grimtotem will do something terrible, and my father will not see it until it is too late. He trusts Magatha like an old friend, and I am not so sure." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Mulgore at peace in my lifetime, with no gnolls, no goblins and no dwarves digging in our hills. Just the plains, and the herds, and the wind." },
+      { id = "hp_1", text = "In my lifetime I want to see Mulgore at peace, with no gnolls, no goblins and no dwarves digging in our hills. Just the plains, and the herds, and the wind." },
       { id = "hp_2", text = "I hope to make my father proud, and to deserve the name Bloodhoof when it comes to me. He carries it so well, and I fear I will stumble." },
     },
     favor = {
@@ -567,7 +567,7 @@ P:NPC {
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother gave us these plains when we had walked so long we had almost forgotten what home meant. Every morning I thank her for the grass, and every evening for the people who walk on it." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "When the Darkmoon Faire comes to Mulgore, its tents go up below the bluff, and every calf in the village stops sleeping. Silas Darkmoon is a strange host, but he has always paid his respects to my father." } },
     onyxia = { { id = "tp_onyxia", text = "I know only what the Horde's runners tell me, that a black dragon nests in Dustwallow Marsh and the Brackenwall grunts fear her. Mulgore is far from her, and I would like it to stay that way." } },
-    _none = { { id = "tp_none", text = "I don't know, but I'll ask, and I'll remember you asked first. May the Earth Mother guide you to someone who does." } },
+    _none = { { id = "tp_none", text = "That I cannot answer yet, but I'll ask, and I'll remember you asked first. May the Earth Mother guide you to someone who does." } },
     venture_company = { { id = "tp_venture", text = "We refused them the right to mine, and they poisoned our wells anyway. I'd still rather they sat down and talked, though I'm starting to doubt they know how." } },
     grievance = {
       { id = "gv_1", text = "I try to think well of everyone, and you've made it hard. My father would tell me to be patient, and I am trying." },
@@ -789,7 +789,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, friend! My knees told me good weather was coming, and here you are to prove them right for once." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Well, stand upwind if you'd be so kind, and say what you need, because an old herder's patience is thinner than it was." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. You. Well, stand upwind if you'd be so kind, and say what you need, because an old herder's patience is thinner than it was." },
     { id = "g_prej", when = { prejudiced = true }, text = "Ah, one of the Forsaken. Forgive an old herder if he stands upwind of you; my people believe the dead should rest in the Earth Mother's arms, and seeing you walk about troubles the part of me that was taught it." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "It's good to see you, friend, and I mean it more than I did the first time. Whatever you are, you've the manners of the living, and that's more than I can say for some of the living." },
     { id = "g_plains", text = "Watch the sky over Mulgore for a while, the way the hawks do, and you'll see how many swoops there are this year." },
@@ -1280,7 +1280,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "No, the goblins did it with their machines and their oil, I'm sure of that much. But your demon is standing close enough to my well that I can smell sulphur over the water, and I'd ask you to move it back before it spoils the one clean thing we have." },
       },
       choices = {
-        { text = "I'll take only what I need, Mull.", next = "BACK", reply = "Then I'll trust you, and the wells will too. That's all I'd ask of anyone.", fx = { align = { light = 1 } } },
+        { text = "I'll take only what I need, Mull.", next = "BACK", reply = "I'll trust you, then, and the wells will too. That's all I'd ask of anyone.", fx = { align = { light = 1 } } },
         { text = "Power is power. I'll take whatever serves me.", next = "BACK", reply = "Then think of the wells, as I said, because that's what the goblins said too. Take carefully.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1395,7 +1395,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, friend! It's good to see you again; Kyle's been better behaved since you helped, at least for a day or two." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Well, unless you've seen Kyle, I'd best go on looking for him, because he's run off again." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm? Oh, you. Well, unless you've seen Kyle, I'd best go on looking for him, because he's run off again." },
     { id = "g_kyle", when = { ["not"] = { questDone = TODO_QUEST("Kyle's Gone Missing!") } }, text = "Oh! Hello, traveler, you haven't seen a dog, have you? He's brown and scruffy, and he never sits still, and he stole a whole fish off Kauth's rack last week." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Kyle's Gone Missing!") }, metBefore = true }, text = "You're back! Have you seen any sign of him, any at all?" },
     { id = "g_after", when = { questDone = TODO_QUEST("Kyle's Gone Missing!") },
@@ -1492,7 +1492,7 @@ P:NPC {
           text = "He's home! Look at him, Kyle, sit, Kyle, sit, oh, he won't sit and I don't care one bit. He's home!" },
         { id = "h_fence", when = { questDone = TODO_QUEST("Kyle's Gone Missing!"), metBefore = true }, text = "Kyle chewed through the fence again, but he didn't go anywhere; he just likes chewing fences. I've stopped mending it." },
         { id = "h_watch", when = { questDone = TODO_QUEST("Kyle's Gone Missing!"), timeOfDay = "night" }, text = "He sleeps across the door now, like he's afraid I'll be the one to wander off. Silly dog." },
-        { id = "h_shamancl", when = { ["not"] = { questDone = TODO_QUEST("Kyle's Gone Missing!") }, class = "SHAMAN" }, text = "You're a shaman? Then maybe the spirits have seen my Kyle, because he's a scruffy little thing and he goes wherever his nose takes him." },
+        { id = "h_shamancl", when = { ["not"] = { questDone = TODO_QUEST("Kyle's Gone Missing!") }, class = "SHAMAN" }, text = "Shaman, aren't you? Then maybe the spirits have seen my Kyle, because he's a scruffy little thing and he goes wherever his nose takes him." },
         { id = "h_warcl", when = { ["not"] = { questDone = TODO_QUEST("Kyle's Gone Missing!") }, class = "WARRIOR", faction = "Horde" }, text = "If you happen to see my dog Kyle while you're out fighting things, warrior, please don't fight him; he's only a little scruffy." },
         { id = "h_hpriest", when = { ["not"] = { questDone = TODO_QUEST("Kyle's Gone Missing!") }, class = "PRIEST", race = { "Troll", "Scourge" } }, text = "Would you say a prayer for my Kyle, priest? He's only a dog, but I've a feeling the Earth Mother keeps an eye on dogs too." },
         { id = "h_druidcl", when = { ["not"] = { questDone = TODO_QUEST("Kyle's Gone Missing!") }, class = "DRUID", faction = "Horde" }, text = "You understand animals, druid, don't you? If you meet a scruffy dog called Kyle out on the plains, please tell him I'm not angry and he can come home." },
@@ -1551,7 +1551,7 @@ P:NPC {
     },
     dd_gnolls = {
       lines = {
-        { id = "dd_gnolls_1", text = "I hope not, because they took two sacks of grain last spring and Kyle nearly went after them alone, the silly thing. They sit up on Palemane Rock watching the village like hungry crows, and now there are fewer of them watching." },
+        { id = "dd_gnolls_1", text = "Let's hope not, because they took two sacks of grain last spring and Kyle nearly went after them alone, the silly thing. They sit up on Palemane Rock watching the village like hungry crows, and now there are fewer of them watching." },
       },
       choices = {
         { text = "They'd steal you blind given half a chance. They earned it.", next = "BACK", reply = "Maybe they did, and I won't argue with someone who went up there when I wouldn't. I'll sleep better, at least, and so will the dog.", fx = { align = { light = -1 } } },
@@ -1650,7 +1650,7 @@ P:NPC {
       },
     },
     fl_yes = {
-      lines = { { id = "fly_default", text = "Then I'll keep the bread warm and the best of the pot for you, and I'll try to say something clever next time instead of only staring. Walk with the Earth Mother, friend, and walk back this way whenever you can." } },
+      lines = { { id = "fly_default", text = "Well then, I'll keep the bread warm and the best of the pot for you, and I'll try to say something clever next time instead of only staring. Walk with the Earth Mother, friend, and walk back this way whenever you can." } },
       choices = {
         { text = "I'll walk back soon, Kauth.", next = "BACK", reply = "The lake will still be singing against the shore, and I'll still be here." },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1886,7 +1886,7 @@ P:NPC {
       },
       choices = {
         { text = "Perhaps you're right. I'll light a fire tonight.", next = "BACK", reply = "Do, and if you light it near here, I'll bring a story. The fire's half the camp, and the company's the other half.", fx = { align = { light = 1 } } },
-        { text = "Friends find you too easily. Better cold and alone.", next = "BACK", reply = "I hope the cold is kind to you, friend. My fire will be here if you ever change your mind.", fx = { align = { light = -1 } } },
+        { text = "Friends find you too easily. Better cold and alone.", next = "BACK", reply = "May the cold be kind to you, friend. My fire will be here if you ever change your mind.", fx = { align = { light = -1 } } },
         { text = "What is it you love about camping?", next = "why" },
       },
     },
@@ -2015,6 +2015,6 @@ P:NPC {
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "I've followed the Faire from Mulgore to the human lands and back, and I've never seen a stranger crowd anywhere. They are the best campfire company I know." } },
     thrall = { { id = "tp_thrall", text = "The Warchief walked a long road before he found his home, and so did I. I think he would like my campfire, if he ever came by." } },
     everlook = { { id = "tp_everlook", text = "I wandered as far as Everlook once, in Winterspring, and I learned that snow is a poor blanket. The goblins there sold me a better one at a terrible price." } },
-    _none = { { id = "tp_none", text = "I don't know. The wind hasn't told me, and the wind tells me most things eventually." } },
+    _none = { { id = "tp_none", text = "Who can say? The wind hasn't told me, and the wind tells me most things eventually." } },
   },
 }

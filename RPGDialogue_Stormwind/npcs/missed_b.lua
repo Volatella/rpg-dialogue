@@ -362,7 +362,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back. Sit by me; you're the only one who's ever agreed it ought to be a spell." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. We've a great deal to argue about, and none of it concerns you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You, is it? We've a great deal to argue about, and none of it concerns you." },
     { id = "g_default", text = "Oh, hello. You haven't come to settle the argument, have you, because Suzanne has already offered that job to three strangers this week." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, hello again, and no, we haven't agreed on anything yet, although I'm closer to being right than I was." },
   },
@@ -545,7 +545,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Quick, while they draw breath." },
-        { id = "h_again2", text = "I'm not the one arguing, so you may as well talk to me." },
+        { id = "h_again2", text = "They're the ones arguing, so you may as well talk to me." },
       },
       choices = {
         { text = "A potion, rather than a spell?", next = "potion" },
@@ -651,7 +651,7 @@ P:NPC {
     },
     q7_janey2 = {
       lines = {
-        { id = "q7_janey2_l0", text = "I'm the only one who knows it wasn't, quite. The three she burnt were the wrong ones, and Lisan would never have let go of them otherwise, so Janey did her a kindness and took the blame for clumsiness." },
+        { id = "q7_janey2_l0", text = "Nobody else knows it wasn't, quite. The three she burnt were the wrong ones, and Lisan would never have let go of them otherwise, so Janey did her a kindness and took the blame for clumsiness." },
       },
       choices = {
         { text = "That's a strange sort of kindness.", next = "BACK" },

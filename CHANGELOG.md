@@ -2,6 +2,12 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.133.0 (2026-12-18): Who Goes There
+
+- About 840 NPC lines that opened with the same identity statement ("I'm a smith, and...", "You're a mage, so...", "I'm only sweeping, so talk") now say it each speaker's own way: "Twenty years at this anvil...", "Hunter, are you? Then...", "The edge can take its time, and so can you." A few lines that wrongly assumed the player's class or gender are fixed (Deathguard Baldren, Sentinel Melyria, Bena Winterhoof). Only text inside existing files changed; /reload is enough.
+- About 910 more stock openers now sound like their speaker: the cold "Oh, it's you." greeting (a goblin's "Ugh. You again, pal.", a dwarf's "Och, you again."), the "I don't know" non-answer ("Dat one's past me, mon.", "The wind hasn't told me."), "You sound like..." and "Now there's a...".
+- About 1,200 more lines vary their stock openers: "Then I'll..." ("Evens against the abomination, then"), "I hope..." ("Elune willing", "Gears willing", "Earth Mother grant"), "I was a..." backstories ("Forty years I clerked for the Senate"), flat "That is the/It is the" lines, and the dwarves' "Aye, that's the...".
+
 ## 0.132.0 (2026-12-18): Telling Tongues
 
 - About 750 NPC lines that justified themselves the same way ("Someone has to...", "If I don't, nobody will", "That's why I...") now give each speaker's own reason: pride, habit, money, grief, spite, a joke, or none at all. Only text inside existing files changed; /reload is enough.

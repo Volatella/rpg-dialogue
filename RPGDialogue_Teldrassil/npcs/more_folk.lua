@@ -187,7 +187,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I patrol the road between Dolanaar and Darnassus and carry the Council's orders. It is enough." } },
     sentinels = { { id = "tp_sentinels", text = "We guard the forest while the druids sleep and the priestesses pray. I have not slept a full night since the tree was planted." } },
     furbolgs = { { id = "tp_furbolgs", text = "The Gnarlpine have gone mad with corruption. The Council has set a bounty on them, and I carry it." } },
-    _none = { { id = "tp_none", text = "That is not the Council's concern, and so it isn't mine." } },
+    _none = { { id = "tp_none", text = "The Council has no concern with that, and so neither have I." } },
   },
 }
 
@@ -207,7 +207,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back in Shadowglen! Oh, I am glad, young one; I've been hoping someone kind would come by and keep me company." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Well, I'm still here, as you see, though I'm rather busy, so do say what you need." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. Well, I'm still here, as you see, though I'm rather busy, so do say what you need." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Dolanaar Delivery") } }, text = "Greetings, young one. Can you offer me aid? It's a small thing, I promise." },
     { id = "g_back", when = { metBefore = true }, text = "Back in Shadowglen? I'm still here, as you see. The druids have kept me talking." },
     { id = "g_active", when = { questActive = TODO_QUEST("Dolanaar Delivery") }, text = "Is the package still in your pack? Keldamyr will be waiting, so don't dawdle too long." },
@@ -742,7 +742,7 @@ P:NPC {
     },
     x5_ask2 = {
       lines = {
-        { id = "x5_ask2_default", text = "Then I'll put the weight where you need it and none where you don't. You'd be amazed how many young ones walk out of here wearing iron in all the wrong places because a cousin told them it looked brave." },
+        { id = "x5_ask2_default", text = "I'll put the weight where you need it, then, and none where you don't. You'd be amazed how many young ones walk out of here wearing iron in all the wrong places because a cousin told them it looked brave." },
       },
       choices = {
         { text = "Looking brave won't save anyone.", next = "BACK", reply = "No, but it sells a lot of shields, so I don't complain too loudly." },
@@ -763,7 +763,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we should fight them before it spreads.", next = "BACK", reply = "Perhaps you are right. The young often see the fire before the old do.", fx = { align = { light = -1 } } },
-        { text = "Madness can be cured, if someone tries.", next = "BACK", reply = "I hope Tarindrella and the druids find the cure before I run out of rims.", fx = { align = { light = 1 } } },
+        { text = "Madness can be cured, if someone tries.", next = "BACK", reply = "Elune grant Tarindrella and the druids find the cure before I run out of rims.", fx = { align = { light = 1 } } },
         { text = "Keep the rims coming. What else?", next = "BACK" },
       },
     },
@@ -856,7 +856,7 @@ P:NPC {
     w_dent2 = {
       lines = {
         { id = "w_dent2_default", text = "A broken wrist and a very proud grin. She told me the shield held, which it did, and I told her the wrist did not, which it didn't. I'm making her a better rim now, out of my own pocket, because she reminded me of myself at that age." },
-        { id = "w_dent2_w1", when = { class = "WARRIOR" }, text = "You're the type that goes into places like Fel Rock on purpose, I can tell. Come and see me after, so I can see what they did to you." },
+        { id = "w_dent2_w1", when = { class = "WARRIOR" }, text = "I can tell you go into places like Fel Rock on purpose. Come and see me after, so I can see what they did to you." },
       },
       choices = {
         { text = "She was lucky to have you.", next = "BACK", fx = { trait = { kind = 1 } } },
@@ -1045,7 +1045,7 @@ P:NPC {
     furbolgs = { { id = "tp_furbolgs", text = "The Gnarlpine were neighbours once. I think of that with every blade I hand across." } },
     advice = { { id = "tp_advice", text = "Come back. That is all the advice I have, and I give it to everyone." } },
     background = { { id = "tp_bg", text = "I sell weapons in Dolanaar. More every season, for worse reasons every season." } },
-    _none = { { id = "tp_none", text = "I don't know. I keep to my blades." } },
+    _none = { { id = "tp_none", text = "Not my concern. I keep to my blades." } },
   },
 }
 
@@ -1392,7 +1392,7 @@ P:NPC {
     },
     xrace = {
       lines = {
-        { id = "xrace_default", text = "I am a dryad, a daughter of the forest lord Cenarius, with a deer's four legs and a woman's two hands, and I do admire how hard you are trying not to stare. We keep the wild places. You are the first of your people I have spoken with, and you are less noisy than I was told." },
+        { id = "xrace_default", text = "Dryads are daughters of the forest lord Cenarius, with a deer's four legs and a woman's two hands, and I do admire how hard you are trying not to stare. We keep the wild places. You are the first of your people I have spoken with, and you are less noisy than I was told." },
       },
       choices = {
         { text = "I'll take that as praise. Something else.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -1410,7 +1410,7 @@ P:NPC {
     w_father2 = {
       lines = {
         { id = "w_father2_default", text = "In Ashenvale, against the orcs, when their warlord had drunk the blood of a demon. Your kind and mine have made a kind of peace since then, but we dryads remember. That is part of why I came here, though this tree was raised without his blessing: I listen for him." },
-        { id = "w_father2_w1", when = { race = "Orc" }, text = "You are one of those people, and I do not hate you. The one who struck him paid for it, and the demon is dead. But you will understand why I do not smile." },
+        { id = "w_father2_w1", when = { race = "Orc" }, text = "Your people struck him, yet I do not hate you. The one who struck him paid for it, and the demon is dead. But you will understand why I do not smile." },
       },
       choices = {
         { text = "Grief and peace can live together.", next = "BACK", fx = { trait = { kind = 1 } } },
@@ -1420,7 +1420,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_background", text = "I am a dryad, a keeper of the wood. I came to Shadowglen because its smallest creatures were afraid." } },
+    background = { { id = "tp_background", text = "I keep the wood, as all dryads do. I came to Shadowglen because its smallest creatures were afraid." } },
     fel_moss = { { id = "tp_fel_moss", text = "It grows where demon magic has touched, and it turns a creature's temper before it turns its heart. Burn it, and bury the ash." } },
     teldrassil = { { id = "tp_teldrassil", text = "The tree is young and unblessed, and so it sickens easily. I would see it tended, whatever I think of its planting." } },
     cenarion_circle = { { id = "tp_cenarion_circle", text = "The druids are my father's students, and I love them as an elder sister does: dearly, and with some exasperation." } },
@@ -1576,7 +1576,7 @@ P:NPC {
     },
     hr_keep = {
       lines = {
-        { id = "hrk_default", text = "That is not mine to say, and if I said it you would keep the wrong one. The stalker will hunt beside you and the owl will see for you and the spider will wait with you, so ask yourself which of those you most need, and then which you most like, and if the answers differ, trust the second." },
+        { id = "hrk_default", text = "It isn't mine to say, and if I said it you would keep the wrong one. The stalker will hunt beside you and the owl will see for you and the spider will wait with you, so ask yourself which of those you most need, and then which you most like, and if the answers differ, trust the second." },
       },
       choices = { { text = "Trust the second. I'll remember.", next = "BACK" } },
     },
@@ -2271,7 +2271,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Aldia, and I sell the plain things: packs, rope, torches, flint and a skin for water. Nobody thanks me for them until they are halfway to the Fel Rock without one." },
       },
       again = {
-        { id = "h_again", text = "I am only counting flints, so take your time." },
+        { id = "h_again", text = "The flints will keep count without me, so take your time." },
         { id = "h_again2", text = "While I pack you a waterskin you'll forget to fill, tell me what else you need." },
         { id = "h_again3", text = "Is there anything more you need for the road to Dolanaar?" },
       },
@@ -2515,7 +2515,7 @@ P:NPC {
     },
     crafters2 = {
       lines = {
-        { id = "crafters2_default", text = "It is the only praise I have given this decade, and I should thank you not to repeat it to her. She would raise her prices, and I buy my own boots there." },
+        { id = "crafters2_default", text = "I have given no other praise this decade, and I should thank you not to repeat it to her. She would raise her prices, and I buy my own boots there." },
       },
       choices = {
         { text = "Not a word. Something else.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -2963,7 +2963,7 @@ P:NPC {
   topics = {
     sentinels = { { id = "tp_sentinels", text = "The Sentinels forge their own glaives, as they should. But most of them held one of my daggers first." } },
     highborne = { { id = "tp_highborne", text = "My family made blades for the palace guard, once. We do not boast of it, and we do not forget how that city ended." } },
-    background = { { id = "tp_background", text = "I am the weaponsmith of Aldrassil. My family has armed our people's young since before the Sundering." } },
+    background = { { id = "tp_background", text = "Aldrassil's weapons come from my forge. My family has armed our people's young since before the Sundering." } },
     burning_legion = { { id = "tp_burning_legion", text = "My mother's glaives went to the war against the Legion. I pray mine never need go to another." } },
     teldrassil = { { id = "tp_teldrassil", text = "The damp of this tree rusts a blade in a week. I tell every young one to oil it nightly, and half of them remember." } },
     advice = { { id = "tp_advice", text = "Oil the blade each night and learn the short one before the long. Everything else is practice." } },
@@ -3014,7 +3014,7 @@ P:NPC {
     },
     x5_ask2 = {
       lines = {
-        { id = "x5_ask2_default", text = "Then I'll remember that, and next time you come I'll have it ready. That's the whole of my trade, you see, remembering what people want before they know they want it." },
+        { id = "x5_ask2_default", text = "I'll remember that, and next time you come I'll have it ready. That's the whole of my trade, you see, remembering what people want before they know they want it." },
       },
       choices = {
         { text = "That's a fine trade.", next = "BACK" },
@@ -3655,7 +3655,7 @@ P:NPC {
         { id = "hear2_default", text = "Very little, and that is why they keep telling me. If a child is truly in danger, I mention to Sentinel Kyra Starsong that a certain path might want watching, and I name no names. What would you do with such knowledge, I wonder?" },
       },
       choices = {
-        { text = "Keep it. A confidence is a debt.", next = "BACK", reply = "You are a friend of this shop, then. You may be measured here whenever you like.", fx = { align = { honor = 1 } } },
+        { text = "Keep it. A confidence is a debt.", next = "BACK", reply = "Then this shop counts you a friend. You may be measured here whenever you like.", fx = { align = { honor = 1 } } },
         { text = "Use it. Secrets are worth more than cloth.", next = "BACK", reply = "Perhaps they are, in other shops. In mine they are only kept.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -3713,7 +3713,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_background", text = "I am the clothier of Dolanaar. I bleach my own cloth by the lake, and I mend what the forest tears." } },
+    background = { { id = "tp_background", text = "Dolanaar buys its cloth from me. I bleach my own cloth by the lake, and I mend what the forest tears." } },
     furbolgs = { { id = "tp_furbolgs", text = "The children creep toward Ban'ethil to stare at the Gnarlpine. I wish they feared them a little more than they do." } },
     teldrassil = { { id = "tp_teldrassil", text = "Denalan says the plants by the lake are sick. I only know that my cloth dries slower there than it used to." } },
     elune = { { id = "tp_elune", text = "I bleach by Her light, and so I count every robe I sell as partly Her work." } },
@@ -3903,7 +3903,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_background", text = "I am the armorer and shieldcrafter of Aldrassil. I make what the young wear on their first day out." } },
+    background = { { id = "tp_background", text = "Aldrassil's armor and shields are my work. I make what the young wear on their first day out." } },
     sentinels = { { id = "tp_sentinels", text = "Half the Sentinels on this tree wore my mail before they wore the Temple's. I look for my rivets when they pass." } },
     teldrassil = { { id = "tp_teldrassil", text = "The grells grow bolder each season, and I sell more shields because of it. I take no pleasure in the trade." } },
     advice = { { id = "tp_advice", text = "Loosen your buckles when the fighting is done. Leather that is never rested tears when you need it most." } },
@@ -4092,7 +4092,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_background", text = "I am the bowyer of Aldrassil. Every hunter in Shadowglen takes a first bow from my hands." } },
+    background = { { id = "tp_background", text = "Bows are my craft here at Aldrassil. Every hunter in Shadowglen takes a first bow from my hands." } },
     teldrassil = { { id = "tp_teldrassil", text = "The wood of this tree is quick and restless. I make good bows of it, and I do not pretend it is Ashenvale yew." } },
     sentinels = { { id = "tp_sentinels", text = "The Sentinels string their own bows and trust nobody else to do it. I respect that, and I sell them the staves." } },
     advice = { { id = "tp_advice", text = "Unstring your bow at night. A bow kept bent forgets how to spring." } },
@@ -4174,7 +4174,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Shall I dig something else out from the back of the stall?" },
         { id = "h_again2", text = "Yes, dear? Ask." },
-        { id = "h_again3", text = "I am only counting candles. Ask." },
+        { id = "h_again3", text = "The candles can wait. Ask." },
       },
       choices = {
         { text = "Show me your supplies.", next = "BUSINESS" },
@@ -4628,7 +4628,7 @@ P:NPC {
     w_why2 = {
       lines = {
         { id = "w_why2_default", text = "He went back to his ship the next day and I never saw him again. But he sent a letter, years later, from a harbour called Menethil, to say that the elf who said good morning was the thing he remembered most about Kalimdor. I have the letter still." },
-        { id = "w_why2_w1", when = { race = "Human" }, text = "You are one of his people. If you ever meet an old sailor in Menethil who talks about a tree, tell him Orenthil still says good morning." },
+        { id = "w_why2_w1", when = { race = "Human" }, text = "He was human, like you. If you ever meet an old sailor in Menethil who talks about a tree, tell him Orenthil still says good morning." },
       },
       choices = {
         { text = "A small welcome can mean much.", next = "BACK", fx = { trait = { kind = 1 } } },

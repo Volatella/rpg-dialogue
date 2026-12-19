@@ -558,7 +558,7 @@ P:NPC {
         { id = "s2", text = "There's weight behind that, and I'd be a poor general if I ignored it. I won't yield my post to anyone, but I'll hear you out, and carefully." },
       },
       fail = {
-        { id = "f1", text = "I was a child when the Legion burned Kalimdor, and nothing has frightened me as much since. You're a long way short of that, and every bow on this isle is strung." },
+        { id = "f1", text = "When the Legion burned Kalimdor I was a child, and nothing has frightened me as much since. You're a long way short of that, and every bow on this isle is strung." },
         { id = "f2", text = "Threaten me again on Sardor Isle and my sisters will settle it before I've raised a hand. Stand down, and I'll forget that you tried." },
       },
     },
@@ -628,7 +628,7 @@ P:NPC {
       { id = "wy_2", text = "The High Priestess carries our whole people on her shoulders while Malfurion sleeps. I worry about her more than any ogre, and from here I can't do a thing about it." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see the Highborne of Dire Maul answer for what their pride cost us ten thousand years ago. Some of my family died for it, and I'd like to be there when it ends." },
+      { id = "hp_1", text = "Elune grant I see the Highborne of Dire Maul answer for what their pride cost us ten thousand years ago. Some of my family died for it, and I'd like to be there when it ends." },
       { id = "hp_2", text = "I hope to hand Feathermoon over one day to a commander who never has to fight for it. That would mean I'd done my work properly." },
     },
     favor = {
@@ -669,7 +669,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well met, and welcome back! The kind word's still free, friend, and today I've two of them for you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Leather and repairs I'll do, but I'm afraid I'm short of kind words today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, then. Leather and repairs I'll do, but I'm afraid I'm short of kind words today." },
     { id = "g_shop", text = "Well met! Leather, repairs, or a kind word? The kind word's free, but mind the mould on the straps; it grows overnight in this damp." },
   },
 
@@ -770,7 +770,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "It worries me, which is different, and it troubles the Sentinels far more, especially with your demon standing at my bench. I've seen what fel does to a soul over time, and I'll patch your leathers just the same, though I'll say a quiet word to the Light for you, and maybe one against it." },
       },
       choices = {
-        { text = "Pray all you like. I don't need it.", next = "BACK", reply = "Then I'll pray quietly, and you won't hear it, and we'll both be happier for the arrangement.", fx = { align = { light = -1 } } },
+        { text = "Pray all you like. I don't need it.", next = "BACK", reply = "Fair enough. I'll pray quietly, and you won't hear it, and we'll both be happier for the arrangement.", fx = { align = { light = -1 } } },
         { text = "I'll take any prayers you have to spare.", next = "BACK", reply = "Gladly, friend, every morning, and I'll throw in a quick one for your leathers too.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -1236,7 +1236,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll burn the Gordunni for the Horde.", next = "BACK", reply = "Good. The Horde will remember it, and so will I, and so will the Gordunni, the few who live.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'll use what I wield as I see fit, orc.", next = "BACK", reply = "Then I'll be watching, and you'll find my eyes are sharper than an ogre's.", fx = { align = { honor = -1 } } },
+        { text = "I'll use what I wield as I see fit, orc.", next = "BACK", reply = "Hm. I'll be watching, and you'll find my eyes are sharper than an ogre's.", fx = { align = { honor = -1 } } },
         { text = "Enough of that. Let's talk about something else.", next = "BACK" },
       },
     },
@@ -1520,7 +1520,7 @@ P:NPC {
     intimidate = {
       success = {
         { id = "s1", text = "Hrm. You've got the look of somebody who means it, and I've seen enough fights to know when not to start one. All right, you've made me listen." },
-        { id = "s2", text = "I'm not afraid of you, but I'm no fool, and I'd rather have you swinging beside me than at me. Say what you want, and I'll hear it." },
+        { id = "s2", text = "You don't frighten me, but I'm no fool, and I'd rather have you swinging beside me than at me. Say what you want, and I'll hear it." },
       },
       fail = {
         { id = "f1", text = "You think you're frightening? I fight things twice my height before breakfast, and some of them have two heads to shout with. Stand down." },
@@ -1583,7 +1583,7 @@ P:NPC {
       { id = "wy_2", text = "The Grimtotem in the south grow bolder every season, and Thunder Bluff won't hear a word against a tauren clan. I worry my braves will pay for that silence before the elders do." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see the Gordunni king dead and his whole ruin empty. Then I'll go to Ashenvale and fight a real war, if the Warchief will have me." },
+      { id = "hp_1", text = "I want the Gordunni king dead and his whole ruin empty. Then I'll go to Ashenvale and fight a real war, if the Warchief will have me." },
       { id = "hp_2", text = "I hope to grow old enough to tell young grunts about the camps and have them not believe me. That's the best thing I can wish for my people." },
     },
     favor = {
@@ -1623,7 +1623,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My friend, you're back! Did you bring rocks? Please say you brought rocks, because I have buyers waiting." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Rocks or nothing, my friend, because I've no time for empty hands today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you. Rocks or nothing, my friend, because I've no time for empty hands today." },
     { id = "g_ore", text = "You look like somebody who can carry rocks, my friend: valuable rocks, mysterious rocks, rocks I can sell to a dwarf for twice what they're worth!" },
     { id = "g_away", when = { away = 14 }, text = "My friend! Gone {away}, and here again! Did you bring rocks? A friend who comes back after that long usually brings rocks, or at least I like to think so, and I've already set the price." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Word is you talked somebody in camp into believin' something they shouldn't have, and I have to say I'm impressed! Never on me, of course, because I'm a goblin, and we invented that trick and we hold the patent." },
@@ -1663,7 +1663,7 @@ P:NPC {
       },
       choices = {
         { text = "I hunt for Camp Mojache first. Your ore comes second.", next = "BACK", reply = "That's very loyal of you, my friend, and if you happen to pass any cobalt on the way, I'll be waiting.", fx = { align = { order = 1 } } },
-        { text = "I'll go wherever the coin's best, Horde or not.", next = "BACK", reply = "Now there's a hunter with sense, my friend, and I'll see you're paid in coin that spends anywhere.", fx = { align = { order = -1 } } },
+        { text = "I'll go wherever the coin's best, Horde or not.", next = "BACK", reply = "Hah, a hunter with sense, my friend, and I'll see you're paid in coin that spends anywhere.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

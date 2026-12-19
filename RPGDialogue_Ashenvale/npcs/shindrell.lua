@@ -240,7 +240,7 @@ P:NPC {
     hnt_watch2 = {
       lines = { { id = "hwa2_d", text = "Then I loose once, from somewhere the enemy will not think to look, and move before the second arrow is needed. Learn that and you will outlive most hunters on the Warsong border, though you will not have as many stories to tell at the inn." } },
       choices = {
-        { text = "One arrow, then gone. A good rule.", next = "BACK", reply = "It is the Sentinels' only rule, the rest is commentary.", fx = { align = { honor = -1 }, trait = { cautious = 1 } } },
+        { text = "One arrow, then gone. A good rule.", next = "BACK", reply = "The Sentinels have only that one rule, and the rest is commentary.", fx = { align = { honor = -1 }, trait = { cautious = 1 } } },
         { text = "I'd rather stand and let them see me.", next = "BACK", reply = "Then stand where I can see you too, so I can tell your family where you fell.", fx = { align = { honor = 1 }, trait = { brave = 1 } } },
       },
     },
@@ -255,6 +255,6 @@ P:NPC {
     centaur = { { id = "tp_centaur", text = "Centaur raids on the Barrens edge of Stonetalon come up in my letters too. Darnassus never writes back about those." } },
     tyrande = { { id = "tp_tyrande", text = "The High Priestess reads my reports herself, I'm told. I try to keep them short, and I always fail." } },
     blackfathom = { { id = "tp_blackfathom", text = "Blackfathom's a cult nest and a naga nest at once. I write that in every report, and I'll keep writing it until someone sends more arrows." } },
-    _none = { { id = "tp_none", text = "I don't know, {class}. Faldreas keeps track of the roads; ask him." } },
+    _none = { { id = "tp_none", text = "That's outside my watch, {class}. Faldreas keeps track of the roads; ask him." } },
   },
 }

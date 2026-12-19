@@ -157,7 +157,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite ogre-hunter! I crossed another line off my tally this morning, and I'd bet a silver you had something to do with it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you're here to work, the Dunemaul are still out there, and if you're not, I'm busy." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. If you're here to work, the Dunemaul are still out there, and if you're not, I'm busy." },
     { id = "g_default", text = "You look like someone who can swing something heavy, and I have just the place for you to swing it. Have you heard of the Dunemaul?" },
     { id = "g_done", when = { questDone = TODO_QUEST("The Dunemaul Compound") }, text = "You took the fight to the Dunemaul, and the road's been quieter for it. I crossed three lines off my tally!" },
     { id = "yg_0", when = { race = "Dwarf" }, text = "A dwarf! Good, you've got the shoulders for ogre work. Gnomes have the brains, dwarves have the shoulders." },
@@ -1083,7 +1083,7 @@ P:NPC {
 
     y_hist = {
       lines = {
-        { id = "y_y_hist", text = "I was a hunter of the Ragetotem tribe, long ago, before Cairne gathered the tribes at Thunder Bluff. My tribe wandered the Barrens and the edge of these deserts, and I learned the sand's moods as a young bull." },
+        { id = "y_y_hist", text = "Long ago I hunted for the Ragetotem tribe, before Cairne gathered the tribes at Thunder Bluff. My tribe wandered the Barrens and the edge of these deserts, and I learned the sand's moods as a young bull." },
       },
       choices = {
         { text = "What is the sand's mood today?", next = "y_mood" },
@@ -1208,7 +1208,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, I'll be, ye've come back! Come in out o' the sun, {g:lad|lass}, an' let me tell ye what I found in the sand." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The gates are still shut an' I'm still busy, so tell me what ye want an' let me get back tae work." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Bah, yerself again. The gates are still shut an' I'm still busy, so tell me what ye want an' let me get back tae work." },
     { id = "g_default", text = "Well, I'll be! A visitor, out here in the Valley of the Watchers! Come in out o' the sun, {g:lad|lass}." },
     { id = "g_back", when = { metBefore = true }, text = "Hah, there ye are! I'm still here, and the gates are still shut, if ye were wonderin'." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Easy now, I'm just a dwarf with a pick an' a notebook. Nothin' here worth fightin' over." },
@@ -1259,7 +1259,7 @@ P:NPC {
 
     y_hist = {
       lines = {
-        { id = "y_y_hist", text = "I was a tunnel surveyor in Loch Modan before the League took me on. My first dig was Uldaman, under old Ironband. When the League sent word they wanted someone tae watch these gates, I put my hand up before I thought it through." },
+        { id = "y_y_hist", text = "Before the League took me on, I surveyed tunnels in Loch Modan. My first dig was Uldaman, under old Ironband. When the League sent word they wanted someone tae watch these gates, I put my hand up before I thought it through." },
       },
       choices = {
         { text = "Would you do it again?", next = "y_again" },
@@ -1288,7 +1288,7 @@ P:NPC {
         { id = "y_y_open", text = "If I found a way tae open the gates, the League would want me tae do it straight away. But there's somethin' about this place that feels like it wants tae stay shut. What would ye do?" },
       },
       choices = {
-        { text = "Open them. Knowledge belongs to everyone.", next = "BACK", reply = "Aye, that's the League's motto near enough. I'll keep lookin'.", fx = { align = { order = 1 } } },
+        { text = "Open them. Knowledge belongs to everyone.", next = "BACK", reply = "That's the League's motto near enough, aye. I'll keep lookin'.", fx = { align = { order = 1 } } },
         { text = "Leave them sealed. Some doors are shut for a reason.", next = "BACK", reply = "Aye. Ye might be right. I'll sleep on it, an' keep my pick in my pack.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1378,7 +1378,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My best customer's back, pal! Whatever ya need, Rumsen's got it, and for you I'll even round the fees down." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Ya still owe the Cartel a favour or two, pal, and the interest on that's been climbin'." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well, well, if it ain't my favourite debtor. Ya still owe the Cartel a favour or two, pal, and the interest on that's been climbin'." },
     { id = "g_default", text = "Hey there, pal! Somebody upset the bruisers, did they? Don't worry, Rumsen fixes everything, for a reasonable fee." },
     { id = "g_back", when = { metBefore = true }, text = "My favourite repeat customer! Still owe the Cartel a favour or two? Let's talk." },
     { id = "yg_0", when = { race = "Goblin" }, text = "A fellow goblin! You know how the Cartel works, pal. Let's skip the speech and get to the discount." },

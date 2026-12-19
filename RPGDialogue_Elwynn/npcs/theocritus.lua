@@ -341,7 +341,7 @@ P:NPC {
 
     mage = {
       lines = {
-        { id = "ma_default", text = "I'm not a trainer, but here is one thing for free: Ur's work is sealed for a reason, so if anyone offers you a look inside, refuse, loudly." },
+        { id = "ma_default", text = "Training is someone else's business, but here is one thing for free: Ur's work is sealed for a reason, so if anyone offers you a look inside, refuse, loudly." },
       },
       choices = {
         { text = "I'll refuse.", next = "BACK", reply = "Loudly, as I said. You may thank me later.", fx = { affinity = 2, align = { order = 1 } } },

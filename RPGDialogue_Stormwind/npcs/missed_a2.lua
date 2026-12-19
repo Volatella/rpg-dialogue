@@ -144,7 +144,7 @@ P:NPC {
     justin = { { id = "ybrandoncanals5", text = "He tells stories. Some of them are even true, he says." } },
     roman = { { id = "ybrandoncanals6", text = "He's quiet and he caught an eel. His dad's a guard." } },
     background = { { id = "tp_bg", text = "I live near the canals, and Justin and Roman are my best friends. We're going to get a boat one day, when we've saved up." } },
-    _none = { { id = "tp_none", text = "I don't know. Justin would say he knows, but he'd be making it up." } },
+    _none = { { id = "tp_none", text = "No idea. Justin would say he knows, but he'd be making it up." } },
   },
 }
 
@@ -160,7 +160,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I saved my best secret just for you, and I haven't told Roman or Brandon." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm not telling you any secrets, not even the one about the crocolisks." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "It's you. Well, I'm not telling you any secrets, not even the one about the crocolisks." },
     { id = "g_default", text = "Hey, do you want to know a secret? I know loads, and they're all true." },
     { id = "g_back", when = { metBefore = true }, text = "Psst, over here! I've got a new one, and it's the best one yet." },
   },
@@ -357,7 +357,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, friend! Walk a bit with me, and I'll tell you what Rema's sewing this week." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Forgive me if I don't stop, for I've parcels to carry and no wish to chat." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Afternoon. Forgive me if I don't stop, for I've parcels to carry and no wish to chat." },
     { id = "g_default", text = "Good day, good day! Forgive me if I keep walking, for I've a parcel for Harlan Bagley and a wife who counts the minutes." },
     { id = "g_back", when = { metBefore = true }, text = "Hullo again! I'm on my way home this time, with any luck." },
   },
@@ -509,7 +509,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I married a tailor and I've carried her parcels ever since, and I've never regretted a step of it. We've had the shop by the bridge since the canals were dug anew." } },
     rumors = { { id = "tp_rumors_x", text = "Folk say the Defias have friends in the city. So does everybody, if they pay." } },
-    _none = { { id = "tp_none", text = "I'm not sure, friend. Rema hears more than I do, since half the Trade District's wives sit in her fitting room." } },
+    _none = { { id = "tp_none", text = "Couldn't tell you, friend. Rema hears more than I do, since half the Trade District's wives sit in her fitting room." } },
   },
 }
 
@@ -525,7 +525,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My dear friend, back again! The Recluse has a seat by the window tonight, and I'll tell Joachim it's yours." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll call the quarter to the Recluse, friend, but I'll not be calling you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well, well. I'll call the quarter to the Recluse, friend, but I'll not be calling you." },
     { id = "g_default", text = "You there, {class}! You look thirsty, and the Blue Recluse is just up the lane with the best cellar in the quarter!" },
     { id = "g_back", when = { metBefore = true }, text = "My friend, you've come back! Have you been to the Recluse yet, or must I walk you there myself?" },
   },
@@ -651,7 +651,7 @@ P:NPC {
     },
     q7_voice2 = {
       lines = {
-        { id = "q7_voice2_l0", text = "Then I'll shout that one tomorrow and tell Steven it was your idea, so that if Joachim complains I've somebody to blame. A man in my trade always keeps a spare name about him for that purpose." },
+        { id = "q7_voice2_l0", text = "Oh, I'll shout that one tomorrow and tell Steven it was your idea, so that if Joachim complains I've somebody to blame. A man in my trade always keeps a spare name about him for that purpose." },
       },
       choices = {
         { text = "Blame me, then. I don't mind.", next = "BACK" },
@@ -678,7 +678,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I'm a Lohan, and the Lohans have always been near a tavern, on one side of the bar or the other. I've found my calling out here in the fresh air." } },
+    background = { { id = "tp_bg", text = "The Lohans have always been near a tavern, on one side of the bar or the other. I've found my calling out here in the fresh air." } },
     _none = { { id = "tp_none", text = "I've no idea, friend, but somebody at the Blue Recluse will, so that's one more reason to go!" } },
   },
 }

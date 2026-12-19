@@ -206,7 +206,7 @@ P:NPC {
   nodes = {
     x4_thrall = {
       lines = {
-        { id = "x4_thrall_1", text = "I was a young rider then, and I saw the wolves drag him half-frozen into the village. Drek'Thar would not let us leave him in the snow, though many of us wanted to, because he wore the clothes of a human slave." },
+        { id = "x4_thrall_1", text = "I rode with the wolves then, still young, and I saw them drag him half-frozen into the village. Drek'Thar would not let us leave him in the snow, though many of us wanted to, because he wore the clothes of a human slave." },
       },
       choices = {
         { text = "How did the clan come to accept him?", next = "x4_thrall2" },

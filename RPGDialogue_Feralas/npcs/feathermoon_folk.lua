@@ -195,7 +195,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The kettle's on, and you're just in time! Come in, {name}; it's good to see a friendly face on this island." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Come in if you must, but I'm not in the mood for chatter today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. Come in if you must, but I'm not in the mood for chatter today." },
     { id = "g_hello", text = "Any word from the mainland? No? Come in anyway; the kettle's on." },
     { id = "g_boat", when = { questActive = TODO_QUEST("The Missing Courier") }, text = "The boat, {name}. Find the boat, and we'll know where to start." },
     { id = "g_gnolls", when = { questActive = TODO_QUEST("The Woodpaw Gnolls") }, text = "The Woodpaw camps. Tear them apart if you have to; I'm done being polite." },

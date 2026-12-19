@@ -414,7 +414,7 @@ P:Pool {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     race_taxes = {
-      lines = { { id = "race_taxes_l", text = "You're not the first to say so at this counter, and with the city still paying for its walls and its watch, you'll not be the last. Whatever's left over, though, is safer here than under a floorboard." } },
+      lines = { { id = "race_taxes_l", text = "Plenty have said so at this counter, and with the city still paying for its walls and its watch, plenty more will. Whatever's left over, though, is safer here than under a floorboard." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
   },
@@ -1258,7 +1258,7 @@ P:Pool {
         { id = "l_dwarf", when = { race = "Dwarf", class = "PALADIN" }, text = "A dwarf of the Light! Stubborn faith is the best kind, so let's begin." },
         { id = "l_young", when = { class = "PALADIN", maxLevel = 20 }, text = "Your hammer arm will learn before your heart does, and that's the wrong way round. Pray before you train, not after." },
         { id = "l_veteran", when = { class = "PALADIN", minLevel = 45 }, text = "You wear the Light now like an old coat you've stopped noticing. That's either grace or exhaustion, so tell me which." },
-        { id = "l_other", when = { ["not"] = { class = "PALADIN" } }, text = "You're not of the order, but you're welcome all the same. The Light judges what you do, not what you were trained to do." },
+        { id = "l_other", when = { ["not"] = { class = "PALADIN" } }, text = "No paladin, I see, but welcome all the same. The Light judges what you do, not what you were trained to do." },
         { id = "l_forsaken", when = { race = "Scourge", class = "PALADIN", faction = "Horde" }, text = "Another of the risen who still kneels. There are few enough of us that I'd know your face anywhere, so let's make the most of the lesson." },
       },
       again = {
@@ -2225,7 +2225,7 @@ P:Pool {
     m_fire = {
       lines = { { id = "mf_default", text = "Fire is the loudest school and the least forgiving, and its masters learn a thing called Combustion that turns every flame they throw into a killing one. It ends fights quickly, which is its virtue, and it sometimes ends the forest as well, which is its other side." } },
       choices = {
-        { text = "Fire is honest. Everything burns the same.", next = "m_schools", reply = "You sound like a fire mage already. Just remember that your friends burn the same as everything else, so watch where you're aiming.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "Fire is honest. Everything burns the same.", next = "m_schools", reply = "Spoken like a fire mage already. Just remember that your friends burn the same as everything else, so watch where you're aiming.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Fire's careless. It takes the innocent with the guilty.", next = "m_schools", reply = "Which is why the best fire mages are also the most careful ones. Frost or the arcane might suit your conscience better.", fx = { align = { order = 1 }, trait = { kind = 1 } } },
         { text = "Tell me about another school.", next = "m_schools" },
       },
@@ -2315,7 +2315,7 @@ P:Pool {
     { id = "g_taint", when = { taint = { min = 30 } }, text = "Close the door, and keep your hands where I can see them. Something came in with you, and I'd like to know what it is before we talk." },
     { id = "g_horde", when = { faction = "Horde", class = "WARLOCK" }, text = "Come in out of the light. The Warchief lets us work, but nobody in this city enjoys watching us do it." },
     { id = "g_alliance", when = { faction = "Alliance", class = "WARLOCK" }, text = "Come in, and quietly. The good people outside have agreed not to know we're here, and I'd like to keep it that way." },
-    { id = "g_outsider", when = { ["not"] = { class = "WARLOCK" } }, text = "You're not one of mine, so say what you came to say, and keep your hands off the books while you say it." },
+    { id = "g_outsider", when = { ["not"] = { class = "WARLOCK" } }, text = "No warlock, then. Say what you came to say, and keep your hands off the books while you say it." },
   },
   notice = {
     { id = "n_sp_war1", cat = "spec", when = { class = "WARLOCK", spec = { tree = "Affliction", min = 31 } },
@@ -2694,7 +2694,7 @@ P:Pool {
       },
     },
     shards_hurt = {
-      lines = { { id = "shh_default", text = "I don't know, and nobody who knows has ever come back to tell me. I've heard them, though, faintly, when the bag is full and the room is quiet, so I keep my shards in a box and the box in a drawer." } },
+      lines = { { id = "shh_default", text = "Couldn't tell you, and nobody who knows has ever come back to tell me. I've heard them, though, faintly, when the bag is full and the room is quiet, so I keep my shards in a box and the box in a drawer." } },
       choices = { { text = "I'd rather not have asked.", next = "BACK", reply = "Most of my students say that. It's the right answer, and it won't stop you wondering." } },
     },
     stones = {
@@ -2983,7 +2983,7 @@ P:Pool {
         { id = "l_tr_hunt2", when = { npcRace = "Troll" }, text = "My people been huntin' the jungle since before there was a Horde, ya. Listen well, and I'll teach you what the big cats taught us." },
         { id = "l_young", when = { class = "HUNTER", maxLevel = 20 }, text = "Your shots go wide when you're worried, and you're worried most of the time. Breathe out before you loose, and stop watching the arrow." },
         { id = "l_veteran", when = { class = "HUNTER", minLevel = 45 }, text = "You and your beast move like one animal now. There's not much left I can teach you, except to remember how you got there." },
-        { id = "l_other", when = { ["not"] = { class = "HUNTER" } }, text = "You're not a hunter, but you've eyes, so use them. Most of my craft is noticing what the rest of the world walks past." },
+        { id = "l_other", when = { ["not"] = { class = "HUNTER" } }, text = "Hunter or not, you've eyes, so use them. Most of my craft is noticing what the rest of the world walks past." },
       },
       again = {
         { id = "a_again", text = "The wind won't change for a while yet. Ask." },
@@ -3828,7 +3828,7 @@ P:Pool {
         { id = "l_default", text = "Balance isn't standing still. It's leaning one way and then the other and never quite falling." },
         { id = "l_young", when = { class = "DRUID", maxLevel = 20 }, text = "You still think of the bear as a costume. It isn't; it's a conversation, and the bear has opinions." },
         { id = "l_veteran", when = { class = "DRUID", minLevel = 45 }, text = "You've walked in more shapes than most of the Circle have. Remember which one you were born in." },
-        { id = "l_other", when = { ["not"] = { class = "DRUID" } }, text = "You're not of the Circle, but you walk in the wild like the rest of us. Leave it as you found it, and we'll get along." },
+        { id = "l_other", when = { ["not"] = { class = "DRUID" } }, text = "The Circle never claimed you, but you walk in the wild like the rest of us. Leave it as you found it, and we'll get along." },
       },
       again = {
         { id = "a_again", text = "Something more stirs in you, I think." },
@@ -3919,7 +3919,7 @@ P:Pool {
       },
     },
     tauren_circle2 = {
-      lines = { { id = "tc2_default", text = "Some of the older ones do, and they'll tell you so in Moonglade with a smile that isn't quite kind. The rest have watched tauren druids heal the Barrens' scars, and they've stopped saying it." } },
+      lines = { { id = "tc2_default", text = "A few of the older ones do, and they'll tell you so in Moonglade with a smile that isn't quite kind. The rest have watched tauren druids heal the Barrens' scars, and they've stopped saying it." } },
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 1 } } },
     },
     sky_both = {
@@ -4070,7 +4070,7 @@ P:Pool {
     },
     d_rebirth = {
       lines = {
-        { id = "drb_default", text = "It is the heaviest we have. At twenty you can plant a seed in a fallen friend and call them back from death in the middle of the fight, and the seed costs a few coppers while the choice costs a great deal more. You'll be asked to use it more often than you'd think." },
+        { id = "drb_default", text = "That spell is the heaviest we have. At twenty you can plant a seed in a fallen friend and call them back from death in the middle of the fight, and the seed costs a few coppers while the choice costs a great deal more. You'll be asked to use it more often than you'd think." },
       },
       choices = {
         { text = "Death is part of the wild's balance. I'll use it rarely.", next = "d_path", reply = "The Keeper would nod at that, and so would the oldest of the Circle. Just be sure that rarely doesn't become too late.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
@@ -4099,7 +4099,7 @@ P:Pool {
     },
     d_forty2 = {
       lines = {
-        { id = "dft2_default", text = "That is the whole question, and every druid answers it differently. Some give it to the healer who's keeping everyone alive, some to the mage who's ending the fight, and some keep it for themselves, because a druid who runs dry can heal nobody." },
+        { id = "dft2_default", text = "There's the whole question, and every druid answers it differently. Some give it to the healer who's keeping everyone alive, some to the mage who's ending the fight, and some keep it for themselves, because a druid who runs dry can heal nobody." },
       },
       choices = {
         { text = "Whoever's keeping the rest of us alive gets it.", next = "d_path", reply = "A generous answer, and the healers will love you for it. Just watch your own well, because you'll need some of it back.", fx = { align = { light = 1 }, trait = { kind = 1 } } },
@@ -4468,7 +4468,7 @@ P:Pool {
       lines = { { id = "sp_war2_l", text = "It will, right up until the day it doesn't. A berserker who can't find the bottom of his anger finds the bottom of a grave instead." } },
       choices = {
         { text = "I'll master the rage, not the other way round.", next = "BACK", reply = "Good. The old berserkers who meant that are still alive, and the ones who only said it are not.", fx = { align = { order = 1 } } },
-        { text = "Let it burn; I'll worry about the bottom later.", next = "BACK", reply = "Then I'll not waste breath on you. Come back when you've buried a friend you swung at by mistake.", fx = { align = { order = -1 } } },
+        { text = "Let it burn; I'll worry about the bottom later.", next = "BACK", reply = "I'll not waste breath on you, then. Come back when you've buried a friend you swung at by mistake.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -4844,7 +4844,7 @@ P:Pool {
     w_ward = {
       lines = { { id = "wwd_default", text = "I could tell; the Ward drills its shieldbearers until they could hold the gates of Ironforge in their sleep. Did they ever let you near the Great Forge, or did they keep you marching the Ward from dawn till dark?" } },
       choices = {
-        { text = "They kept us marching, mostly.", next = "BACK", reply = "Aye, that's the Ward. You'll thank them for it the first time you march a day and still have the legs to fight at the end of it.", fx = { trait = { stern = 1 } } },
+        { text = "They kept us marching, mostly.", next = "BACK", reply = "That's the Ward for you. You'll thank them for it the first time you march a day and still have the legs to fight at the end of it.", fx = { trait = { stern = 1 } } },
         { text = "The Forge was our reward for a good watch.", next = "BACK", reply = "A fine reward, too; there's no warmer place in all of Khaz Modan. I hope you earned it often.", fx = { affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -4859,7 +4859,7 @@ P:Pool {
       { id = "w_secondwar_h", when = { faction = "Horde" }, text = "The old Horde won every fight but the last one, because it never learned to stand still. Learn to hold, and then learn when to charge." },
     },
     internment = {
-      { id = "w_intern_h", when = { faction = "Horde" }, text = "Some of the best warriors I know learned to fight in the human camps, for the guards' amusement. They fight for themselves now, and they fight better." },
+      { id = "w_intern_h", when = { faction = "Horde" }, text = "Many of the best warriors I know learned to fight in the human camps, for the guards' amusement. They fight for themselves now, and they fight better." },
     },
     knows = {
       { id = "t_kn1", text = "Soldiers talk in the training yard between bruises, and I listen. Here's what I've heard." },
@@ -5114,7 +5114,7 @@ P:Pool {
           text = "The talk at muster is that you've put a good many of the Horde in the ground out on the front. You carry it well, though I can see you carry it." },
       again = {
         { id = "a_road", text = "Anything else, or can I get back to watching the road?" },
-        { id = "a_go", text = "I'm not going anywhere until the bell." },
+        { id = "a_go", text = "The bell rings when it rings, and I stay till then." },
         { id = "a_city", when = { capital = true }, text = "Something else? The crowds can manage without me for a moment." },
       },
       choices = {
@@ -5342,7 +5342,7 @@ P:Pool {
         { id = "gag_default", text = "The younger lads talk about it the way they talk about marrying a princess, often and with no plan at all. The sergeants who saw your people come out of Dun Morogh don't; they say whatever drove you out is still down there, and the troggs with it. Does your High Tinker mean to go back?" },
       },
       choices = {
-        { text = "One day. We've planned every gear of it.", next = "BACK", reply = "I hope I'm there to see it, and I hope I'm standing well back when it starts." },
+        { text = "One day. We've planned every gear of it.", next = "BACK", reply = "I'd like to be there to see it, and I hope I'm standing well back when it starts." },
         { text = "I don't know if there's anything left to save.", next = "BACK", reply = "There's you, and there's Tinker Town, and that's not nothing. I'm sorry, all the same." },
       },
     },
@@ -5721,7 +5721,7 @@ P:Pool {
   id = "guard_horde", role = "guard", faction = "Horde",
   greetings = {
     { id = "g_h_wv", when = { holiday = "winter_veil" }, text = "Winter Veil, they call it. Even guards get gifts, though mine was socks." },
-    { id = "g_h_harv", when = { holiday = "harvest" }, text = "It is the Harvest Festival. Honor Grom Hellscream, and honor those who fell beside him." },
+    { id = "g_h_harv", when = { holiday = "harvest" }, text = "The Harvest Festival has come. Honor Grom Hellscream, and honor those who fell beside him." },
     { id = "g_h_mid", when = { holiday = "midsummer" }, text = "The Midsummer fires burn tonight. Honor them, but do not steal from the Alliance's, or I will hear about it." },
     { id = "g_h_kids", when = { holiday = "childrens_week" }, text = "An orphan follows you this Children's Week? Good. Teach them honor, and keep them away from the goblins." },
     { id = "g_strength", text = "Strength and honor. What is it you want?" },
@@ -6247,7 +6247,7 @@ P:Pool {
       },
     },
     h_chief_dead = {
-      lines = { { id = "hcd_default", text = "You're not alone in that. The dead keep their own counsel down in the Undercity, and plenty of us wonder what they're brewing there, but the Warchief gave his word, and his word holds." } },
+      lines = { { id = "hcd_default", text = "Many of us feel the same. The dead keep their own counsel down in the Undercity, and plenty of us wonder what they're brewing there, but the Warchief gave his word, and his word holds." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     h_chief_cairne = {

@@ -204,9 +204,9 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I was a fisherman, once. Now I be a troll who pays for naga heads." } },
+    background = { { id = "tp_bg", text = "I fished for a livin', once. Now I be a troll who pays for naga heads." } },
     advice = { { id = "tp_ad", text = "Never turn your back on de water, mon. Never." } },
-    _none = { { id = "tp_none", text = "I don't know, mon, and I don't care much, unless it be about naga." } },
+    _none = { { id = "tp_none", text = "Beats me, mon, and I don't care much, unless it be about naga." } },
   },
 }
 
@@ -568,7 +568,7 @@ P:NPC {
     watch_horn = {
       big = true,
       lines = {
-        { id = "watch_horn_d", text = "That is the question I ask myself every night. Sound it too often and the village stops rising for it, and hold it too long and someone's child is taken off the sand." },
+        { id = "watch_horn_d", text = "I ask myself that every night. Sound it too often and the village stops rising for it, and hold it too long and someone's child is taken off the sand." },
       },
       choices = {
         { text = "Sound it every time. Better tired than taken.", next = "BACK", reply = "I do just that, and the fishermen curse me for it at dawn. I would rather be cursed.", fx = { align = { order = 1 } } },
@@ -598,6 +598,6 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I flew messages for Cairne in the early days of Thunder Bluff. Now I fly travellers, which is quieter." } },
     advice = { { id = "tp_ad", text = "Tie down anything loose before you fly over the sea." } },
-    _none = { { id = "tp_none", text = "I don't know. The riders might, but they don't say." } },
+    _none = { { id = "tp_none", text = "The wind hasn't told me. The riders might, but they don't say." } },
   },
 }

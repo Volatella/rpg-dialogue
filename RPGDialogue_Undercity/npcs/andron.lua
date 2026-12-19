@@ -59,7 +59,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_alterac_r2 = {
-      lines = { { id = "opal_r2", text = "Now there's a reasonable sort of person, and I know people who like reasonable sorts. Keep that thought, friend, and keep it quiet." } },
+      lines = { { id = "opal_r2", text = "A reasonable sort of person, I see, and I know people who like reasonable sorts. Keep that thought, friend, and keep it quiet." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     op_alterac_r3 = {

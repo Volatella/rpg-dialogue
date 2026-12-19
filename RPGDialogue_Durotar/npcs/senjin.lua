@@ -450,8 +450,8 @@ P:NPC {
       { id = "wy_2", text = "I worry the young trolls be forgetting the old songs here in Durotar. The orcs be good friends, but dey don't sing to the loa." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to sit on the shore of the Echo Isles one more time, child, and teach a new student, one with a good heart, before the loa call me home." },
-      { id = "hp_2", text = "I hope Vol'jin outlives all the trouble Zalazane made. He deserve to rule a people who be home, not waiting." },
+      { id = "hp_1", text = "Spirits willing, I'll sit on the shore of the Echo Isles one more time, child, and teach a new student, one with a good heart, before the loa call me home." },
+      { id = "hp_2", text = "May Vol'jin outlive all the trouble Zalazane made. He deserve to rule a people who be home, not waiting." },
     },
     favor = {
       { id = "fv_1", text = "Go to the Echo Isles, child, and bring an end to Zalazane. He was my student, and he should fall by a better hand than the one dat taught him." },

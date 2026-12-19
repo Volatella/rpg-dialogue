@@ -394,7 +394,7 @@ P:NPC {
     onyxia = { { id = "tp_ony", text = "My sister, and a far better actress than I.", next = "onyxia" } },
     _none = { { id = "tp_none", text = "Trivia. Ask me something that matters, or ask nothing at all." } },
     grievance = {
-      { id = "gv1", text = "You are a dull guest, and I have no patience for dull guests. My children have a great deal of patience for them, however, and they find dullness very easy to digest." },
+      { id = "gv1", text = "How dull a guest you are, and I have no patience for dull guests. My children have a great deal of patience for them, however, and they find dullness very easy to digest." },
       { id = "gv_values", when = { grudge = "values" }, text = "You came here swollen with righteousness and heroic purpose, and it bores me to tears. I much preferred you when I thought you might be clever." },
     },
     amends = {

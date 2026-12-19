@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look who it is, still in one piece! Come in, come in, because the crater's been kinder since you started visiting." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I've an expedition to keep alive, so if you've news, tell me, and if not, I'm rather busy." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. You. I've an expedition to keep alive, so if you've news, tell me, and if not, I'm rather busy." },
     { id = "o_ug_danger", when = { gossip = { topic = "ungoro", stance = "dangerous" } }, text = "Spark tells me you agreed Un'Goro's a death trap with nice flowers. Don't encourage him, please, because he already thinks I'm mad for staying." },
     { id = "g_refuge", text = "Welcome, welcome! You made it up the rim in one piece, which puts you ahead of most of my expedition." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece! The crater must like you, and it doesn't like many." },
@@ -372,7 +372,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Now there's a thought, because somebody ought to remember it! All I know is I woke in the marsh with my head ringing, and the water there felt friendly, as if it had carried me somewhere on purpose and was waiting to see what I'd do next." } },
       choices = {
-        { text = "Your memories are yours. Find them, whatever it takes.", next = "BACK", reply = "Then I'll go back to that marsh, I think, once my legs stop shaking at the thought. Would you believe I'm a little excited?", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Your memories are yours. Find them, whatever it takes.", next = "BACK", reply = "I'll go back to that marsh, I think, once my legs stop shaking at the thought. Would you believe I'm a little excited?", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Maybe the past is best left drowned. Start fresh.", next = "BACK", reply = "Maybe it is, and maybe I should let it go. But my dreams won't let me, not yet.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -525,7 +525,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Come in, come in, and listen to the crystals, because they've been humming a new tune since you left." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the crystals and keep your hands to yourself, because some of them don't hum kindly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the crystals and keep your hands to yourself, because some of them don't hum kindly." },
     { id = "g_cave", text = "Welcome to my cave! Mind the crystals, because some of them hum. The humming is fine; it's when they stop humming that you should worry." },
   },
 
@@ -771,7 +771,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Every night, though I'm not sure anybody's listening, because the crater is very loud and my prayers are very small and very cheap. If yours are bigger, friend, then please aim them south of the Refuge, because that's where he was heading." } },
       choices = {
         { text = "I'll pray for him, and then I'll go and look.", next = "BACK", reply = "Oh, would you? That's more than I'd hoped for, much more. Thank you, truly.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Prayers won't find him. Only luck and a sharp eye will.", next = "BACK", reply = "Then I'll hope for luck and a sharp eye, and yours would do nicely, if you're offering.", fx = { align = { light = -1 } } },
+        { text = "Prayers won't find him. Only luck and a sharp eye will.", next = "BACK", reply = "Luck and a sharp eye it is, and yours would do nicely, if you're offering.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -815,7 +815,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "I have to think so, friend, because if I stop thinking so, I'll just sit down and never get up again. He's clever, Ringo is, cleverer than he looks and twice as good at haggling, and if anybody can find water in that crater it's him, but I'd feel better with the Light watching over him too." } },
       choices = {
         { text = "Hold onto hope. The Light hasn't given up on him.", next = "BACK", reply = "I'll hold on, friend, for as long as I can. Thank you for saying the Light's still looking.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Prayer won't find him. Boots and a waterskin will.", next = "BACK", reply = "Then I'll pack them both for you, and pray anyway. Every little bit helps.", fx = { align = { light = -1 } } },
+        { text = "Prayer won't find him. Boots and a waterskin will.", next = "BACK", reply = "I'll pack them both for you, and I'll pray anyway. Every little bit helps.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

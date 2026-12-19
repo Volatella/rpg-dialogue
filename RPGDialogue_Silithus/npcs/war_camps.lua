@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "One o' my best returns! Good to see ye, soldier; the Alliance is better for yer work out here." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. There's silithyst out there an' an extractor waitin', so get to it an' stop wastin' daylight." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Right, you. There's silithyst out there an' an extractor waitin', so get to it an' stop wastin' daylight." },
     { id = "g_default", text = "Another recruit! Good, the Alliance needs every able body, and the desert's been eating them." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more sand? Good {g:lad|lass}, there's always more silithyst out there." },
     { id = "g_scour", when = { questActive = TODO_QUEST("Scouring the Desert") }, text = "Find the silithyst, carry it to the extractor, and don't let a Horde scout take it off you on the way." },
@@ -127,7 +127,7 @@ P:NPC {
       big = true,
       lines = { { id = "sr_default", text = "It's reason enough in a war, recruit. Whatever the Horde gathers, they'll use against us, and if it turns out the crystals are worthless, then we've wasted some sweat and they've wasted a good deal more." } },
       choices = {
-        { text = "Then we gather it all. Deny them everything.", next = "BACK", reply = "Aye, that's the spirit, recruit, every crystal in our sacks is one they'll never carry home, so get out there and fill yours.", fx = { align = { order = 1 } } },
+        { text = "Then we gather it all. Deny them everything.", next = "BACK", reply = "There's the spirit, recruit, every crystal in our sacks is one they'll never carry home, so get out there and fill yours.", fx = { align = { order = 1 } } },
         { text = "Fighting over crystals nobody understands is folly.", next = "BACK", reply = "Folly or not, the Horde's out there gathering, and I'll not be the dwarf who sat on his hands while they stripped the dunes bare.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -200,7 +200,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "One o' Kaldon's best! Come on, then, I've work fer a proper soldier like yerself." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Kaldon must be runnin' low on strays, so do yer work at the hive an' don't waste my time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Bah. Kaldon must be runnin' low on strays, so do yer work at the hive an' don't waste my time." },
     { id = "g_default", text = "Another of Kaldon's strays! Come on, then, let's see if you're good for anything." },
     { id = "g_duty", when = { questActive = TODO_QUEST("Field Duty") }, text = "You'll want your papers signed, aye? Do some proper work at the hive first, and then we'll talk." },
     { id = "g_back", when = { metBefore = true }, text = "Kaldon must like you, or he's run out of better ones." },
@@ -265,7 +265,7 @@ P:NPC {
       lines = { { id = "hw_default", text = "Drones, soldiers, things with too many legs and no names yet. I lost two good footmen last week to something I never saw clearly. The druids want us to leave the hives alone until they understand them, and I'd like to understand them from the far side of a cannon." } },
       choices = {
         { text = "Burn the hive out before it grows.", next = "BACK", reply = "By my beard, I'd like nothing better, and if the druids ever turn their backs for a day, I'll have the torches lit before supper.", fx = { align = { order = -1 } } },
-        { text = "Hold the line and wait for the Circle's word.", next = "BACK", reply = "Aye, that's the sensible answer, and I'll hold it, though it galls me tae sit still while those things breed under our boots.", fx = { align = { order = 1 } } },
+        { text = "Hold the line and wait for the Circle's word.", next = "BACK", reply = "Och, it's the sensible answer, and I'll hold it, though it galls me tae sit still while those things breed under our boots.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -356,7 +356,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are! The lads still talk about those broadswords, and I've not had a single complaint since." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you've brought weapons, set them down, and if you've brought complaints, join the queue." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Next. If you've brought weapons, set them down, and if you've brought complaints, join the queue." },
     { id = "g_default", text = "If you've brought weapons, you're my new favorite. If you've brought complaints, join the queue." },
     { id = "g_arms", when = { questDone = TODO_QUEST("Arms for the Field") }, text = "My lads haven't said a word about dull blades since your broadswords came in. It's been lovely." },
   },
@@ -500,7 +500,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "Supplies, the Brigade's needs, and the captain's bad handwriting." } },
-    silver_hand = { { id = "tp_sh", text = "I'm a sister of the Hand, though I've not seen Lordaeron in years." } },
+    silver_hand = { { id = "tp_sh", text = "The Silver Hand is still my order, though I've not seen Lordaeron in years." } },
     magni = { { id = "tp_b_magni", text = "Ironforge sent us out with the King's blessing and half a supply train. I've made do with the blessing." } },
     holy_light = { { id = "tp_b_holy_light", text = "I say my prayers over the wounded every night, sand or no sand. I can't be certain the Light hears them out here, but the lads do, and that's reason enough." } },
     silithid_hives = { { id = "tp_b_silithid_hives", text = "Hive'Zora's the one over our hill, and it never sleeps. I've stopped counting what comes out of it, because the sum's bad for morale." } },

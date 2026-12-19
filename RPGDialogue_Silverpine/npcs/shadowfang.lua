@@ -195,7 +195,7 @@ P:NPC {
         { id = "bl_default", text = "I know exactly which wall it's on, and I've been thinking about the walk there for a month. You know how it is, deathstalker or not: a blade you've carried a while gets to know your hand." },
       },
       choices = {
-        { text = "Then go and fetch it. I'll guard the door.", next = "BACK", reply = "Then I'll be quick, and you'll hold the door, and we'll both get out of here alive.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Then go and fetch it. I'll guard the door.", next = "BACK", reply = "Quick it is, and you'll hold the door, and we'll both get out of here alive.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Stay with me. Your blade can wait for the plan.", next = "BACK", reply = "You're right, and I hate that you're right. The plan first, then the blade.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -432,7 +432,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a sorcerer of Dalaran, of the sort they send when they'd rather not send anyone important, and I'm told that's a compliment." } },
+    background = { { id = "tp_bg", text = "Dalaran sends sorcerers like me when they'd rather not send anyone important, and I'm told that's a compliment." } },
     dalaran = { { id = "tp_dalaran", text = "It's still standing behind its shield, last I knew, and still arguing about what to do with itself." } },
     _none = { { id = "tp_none", text = "Ah, that's outside my reading, and I've read most of the Violet Citadel's lower library." } },
   },

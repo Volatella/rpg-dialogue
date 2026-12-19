@@ -167,7 +167,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Bother me? I hate 'em too, pal, though for business reasons and not spiritual ones. Their shredders chew through these woods like the trees owe them money, so if your rocks want revenge, we're on the same side for once." } },
       choices = {
         { text = "I'd fight the Venture Company openly, for the earth's sake.", next = "BACK", reply = "Openly, huh? Your rocks and my ledger, side by side, pal, and nobody's ever seen that before. Go knock 'em around.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'd rather lift their plans quietly and let the shredders rust.", next = "BACK", reply = "Now that's a plan I can get behind, pal. Quiet and profitable, with a little rust for flavour.", fx = { align = { honor = -1 } } },
+        { text = "I'd rather lift their plans quietly and let the shredders rust.", next = "BACK", reply = "Hoo, a plan I can get behind, pal. Quiet and profitable, with a little rust for flavour.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -345,7 +345,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I am a servant of Duke Hydraxis, sent from the waters to fight fire wherever it rises." } },
+    background = { { id = "tp_bg", text = "Duke Hydraxis sent me from the waters to fight fire wherever it rises." } },
     venture_company = { { id = "tp_venture_company", text = "The goblins burn oil and wood in their machines, so I count them as fire's friends, whether they know it or not." } },
     earth_mother = { { id = "tp_earth_mother", text = "The tauren tell me their Earth Mother weeps rain over the land. If that is so, then she and I want the same thing." } },
     cairne = { { id = "tp_cairne", text = "The tauren chieftain lets me stand on his people's rock, and I am grateful. I only wish his people kept fewer fires." } },
@@ -365,7 +365,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you! Oh, thank the Earth Mother, I feel braver already just knowing you're near. Shall we go and see Sun Rock together?" },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I thought you might be Grimtotem for a moment, and I'm still not sure I'm glad you're not." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah! You. I thought you might be Grimtotem for a moment, and I'm still not sure I'm glad you're not." },
     { id = "g_default", text = "You're not Grimtotem! Oh, thank the Earth Mother, I thought they'd found me." },
     { id = "g_back", when = { metBefore = true }, text = "It's you again! Please, are we leaving now? I'd like to see Sun Rock before nightfall." },
   },
@@ -423,7 +423,7 @@ P:NPC {
         { id = "h_hrogue", when = { class = "ROGUE", race = { "Orc", "Troll", "Scourge" } }, text = "Oh! I didn't hear you come up at all, and I'm so glad you're not Grimtotem. Can you walk that quietly with me all the way to Sun Rock?" },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior! Oh, thank the Earth Mother, because the Grimtotem were big and there were so many of them, and I didn't have anything but a walking stick." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "You'll know how to stay hidden, hunter, and you'll know the Grimtotem are hunters too, which frightens me more than anything." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "You're a druid, aren't you? My uncle says druids can become a bear, and if you did that now, I think I'd feel a whole lot safer." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "Are you a druid? My uncle says druids can become a bear, and if you did that now, I think I'd feel a whole lot safer." },
       },
       again = {
         { id = "h_again1", text = "I'll answer anything you like, if it means we're closer to leaving." },
@@ -454,7 +454,7 @@ P:NPC {
     },
     grimtotem2 = {
       lines = {
-        { id = "grimtotem2_default", text = "Some of the elders say we must make peace with them for the sake of the shu'halo, and others say they've earned a war. I'm too tired to know which is right." },
+        { id = "grimtotem2_default", text = "Half the elders say we must make peace with them for the sake of the shu'halo, and the other half say they've earned a war. I'm too tired to know which is right." },
       },
       choices = {
         { text = "Peace, if they'll take it. They're still tauren.", next = "BACK", reply = "My uncle prays for that every night, and I want to believe him. Maybe one day they'll come home to the tribes.", fx = { align = { order = 1 }, affinity = 1 } },
@@ -507,7 +507,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Yes, for I heard them chanting before the braves came over the ridge. I don't understand how anyone can ask the Earth Mother's spirits to help them kill other tauren." } },
       choices = {
-        { text = "The spirits don't belong to killers. They'll answer someone better.", next = "BACK", reply = "I hope so too, and I'll ask the Earth Mother tonight. Thank you for saying it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The spirits don't belong to killers. They'll answer someone better.", next = "BACK", reply = "So do I, and I'll ask the Earth Mother tonight. Thank you for saying it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The spirits answer strength, and the Grimtotem simply have more.", next = "BACK", reply = "I don't want to believe that, because then the spirits would be on their side. Please don't say it again.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

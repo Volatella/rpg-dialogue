@@ -493,7 +493,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep my demon out of the dragons' sight.", next = "BACK", reply = "Good idea, and I'd like to keep my list short. Dragons have long memories and short tempers.", fx = { align = { order = 1 } } },
-        { text = "Let them come. My demon could use the practice.", next = "BACK", reply = "Then I'll start your line on the list now, friend, and save myself the ink later. Good luck.", fx = { align = { order = -1 } } },
+        { text = "Let them come. My demon could use the practice.", next = "BACK", reply = "I'll start your line on the list now, friend, and save myself the ink later. Good luck.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -501,7 +501,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "I keep a list of customers who went looking for dragonscale and didn't come back, and it's longer than I'd like. The blue dragons over the ruins don't care what your spirits say about it. Ask your elements for luck before you ask them for anything else." } },
       choices = {
-        { text = "The spirits will guide me. I'll be careful with the dragons.", next = "BACK", reply = "I hope they guide you well, because the dragons won't. I'll keep your name off the list if I can.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The spirits will guide me. I'll be careful with the dragons.", next = "BACK", reply = "May they guide you well, because the dragons won't. I'll keep your name off the list if I can.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll take what scales I need and come back for more.", next = "BACK", reply = "More? You'll be lucky to get the first lot. I'll have the ink ready.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -511,7 +511,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Here's how it goes: your kind walk up to the dragon and hit it, the dragon breathes, and I add a name to my list. The ones who come back are the ones who brought a dozen friends and a priest, and even they come back singed." } },
       choices = {
         { text = "Then I'll go with friends and a plan. Bravery isn't foolishness.", next = "BACK", reply = "There's a warrior who'll come back, and I'm glad of it. Bring the friends by the shop after, and we'll see about those scales.", fx = { align = { order = 1 } } },
-        { text = "I'll take my chances alone. Glory doesn't share well.", next = "BACK", reply = "Then I'll write your name now and save myself the trouble. Glory doesn't skin dragons, friend.", fx = { align = { order = -1 } } },
+        { text = "I'll take my chances alone. Glory doesn't share well.", next = "BACK", reply = "Your name goes down now, and that saves me the trouble. Glory doesn't skin dragons, friend.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Peter.", next = "BACK" },
       },
     },
@@ -686,7 +686,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite employee returns! Step right up, partner, because I've got another profitable opportunity and the fee's barely worth mentioning." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look, partner, business is business, but you'll be payin' the full administrative fee this time, no discounts." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Great. The deadbeat's back. Look, partner, business is business, but you'll be payin' the full administrative fee this time, no discounts." },
     { id = "g_default", text = "Psst! Over here, partner, before the elves see you, because I've got a business opportunity with your name on it and only a small administrative fee attached!" },
     { id = "g_back", when = { metBefore = true }, text = "My favourite employee! Back for more profitable danger? Mostly profitable for me, but you get to keep your limbs, usually." },
   },

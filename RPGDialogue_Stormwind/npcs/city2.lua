@@ -86,7 +86,7 @@ P:NPC {
       },
       choices = {
         { text = "Perhaps one day, my lord, though it won't come easy.", next = "BACK", reply = "Nothing worth having comes easy, and the Light least of all. My door will be open on the day you knock.", fx = { align = { light = 1 } } },
-        { text = "I've no intention of turning back, my lord.", next = "BACK", reply = "Then I'll pray for you all the same, and keep my hammer close. That's as civil as I can be.", fx = { align = { light = -1 } } },
+        { text = "I've no intention of turning back, my lord.", next = "BACK", reply = "I'll pray for you all the same, and keep my hammer close. That's as civil as I can be.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -373,7 +373,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "You keep your arms clean and your word cleaner, and I judge a {class} by both. You have not yet given me cause to find fault with either." },
-      { id = "rg_2", text = "I am not an easy man to please, as my students will tell you at length. You please me, and you may take that as a rare thing." },
+      { id = "rg_2", text = "My students will tell you at length that I am hard to please. You please me, and you may take that as a rare thing." },
       { id = "rg_values", when = { fondness = "values" }, text = "You hold to discipline when no one is there to see it, and that is the whole of what I try to teach. Most never learn it." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "The Light answers you readily, I can see it in the way you carry yourself. Uther had that same ease, and I have rarely seen it since." },
       { id = "rg_order", when = { alignment = { axis = "order", max = -30 } }, text = "You chafe at rule and rank, and I would have you flogged for it in my younger days. Yet you've done more good than many who obey, and I am old enough now to wonder at that." },
@@ -399,9 +399,9 @@ P:NPC {
       { id = "wy_3", text = "I worry that my sternness drives away the ones who might have been the best of us. Uther was hard, but he was never cold, and I fear I have confused the two." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see the Silver Hand whole again, with honest knights in every city of the Alliance. Even a hundred would do, if they were the right hundred." },
+      { id = "hp_1", text = "Light grant I see the Silver Hand whole again, with honest knights in every city of the Alliance. Even a hundred would do, if they were the right hundred." },
       { id = "hp_2", text = "I hope one of my students surpasses me, and that I live to see it. I would give my title gladly to one who earned it." },
-      { id = "hp_3", text = "I hope to make pilgrimage to Uther's tomb in Lordaeron one day, when it is safe to walk there. I never said goodbye to him." },
+      { id = "hp_3", text = "When it is safe to walk there, I mean to make pilgrimage to Uther's tomb in Lordaeron. I never said goodbye to him." },
     },
     favor = {
       { id = "fv_1", text = "If you pass through the north, bring me word of any Silver Hand knight who still holds true. I keep a list, and it is shorter than I'd like." },
@@ -409,7 +409,7 @@ P:NPC {
     },
     friendship = {
       { id = "fr_1", text = "I do, and I have not said that to anyone since Lordaeron fell. You will forgive me if I say it stiffly; I have fallen out of practice." },
-      { id = "fr_2", text = "You are a friend, and I would stand beside you in any line you chose to hold. From me, that is more than courtesy." },
+      { id = "fr_2", text = "I count you a friend, and I would stand beside you in any line you chose to hold. From me, that is more than courtesy." },
       { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A friend, and a {g:brother|sister} of the Light in all but oath. If ever you would take the oath, I would be honoured to hear it." },
     },
     never_told = {
@@ -451,7 +451,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Care for your gear as if a life depends on it, because one will, and usually not yours." } },
     tome_of_divinity = { { id = "tp_tome", text = "The Tome is only the first trial, and there are many more. The last ones are not written in any book." } },
     scarlet_crusade = { { id = "tp_scarlet", text = "The Scarlet Crusade kept the Hand's zeal and left its mercy in Lordaeron. I pray for them. I would not ride with them." } },
-    _none = { { id = "tp_none", text = "That is not my concern. My concern is whether you're ready." } },
+    _none = { { id = "tp_none", text = "I've no concern with that. My concern is whether you're ready." } },
   },
 }
 
@@ -494,7 +494,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll kneel a moment, Arthur, and listen.", next = "BACK", reply = "That's all it asks, friend. You'd be surprised how often a mage hears something in the quiet.", fx = { align = { light = 1 } } },
-        { text = "I'll trust my study, Arthur. Prayer is for others.", next = "BACK", reply = "Then I'll pray for you quietly, and you needn't know. It's a habit, I'm afraid.", fx = { align = { light = -1 } } },
+        { text = "I'll trust my study, Arthur. Prayer is for others.", next = "BACK", reply = "I'll pray for you quietly, then, and you needn't know. It's a habit, I'm afraid.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Arthur.", next = "BACK" },
       },
     },
@@ -503,7 +503,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "It hears every honest prayer, I believe, though I'm only Arthur and not the Archbishop, so take that as you like. If your goddess hears them too, then nobody's being left out, and I find that a comfort." } },
       choices = {
         { text = "Every honest prayer is heard. That's comfort enough for me.", next = "BACK", reply = "And to me, friend. I suspect the Light and Elune have more in common than our scholars think.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "My prayers are for Elune alone, Arthur. Your Light needn't listen.", next = "BACK", reply = "Then I'll not presume, and I'll keep my prayers to myself. Still, they'll be for you, whether the Light listens or not.", fx = { align = { light = -1 } } },
+        { text = "My prayers are for Elune alone, Arthur. Your Light needn't listen.", next = "BACK", reply = "Forgive me; I'll not presume, and I'll keep my prayers to myself. Still, they'll be for you, whether the Light listens or not.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -523,7 +523,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Every night, in the same breath as the paladins, and tonight I'll add a word for the thing beside you, though I couldn't tell you whether it hears prayers at all. The Light is wider than Lord Shadowbreaker's patience, which is fortunate, because he's been watching your demon since you came in." },
       },
       choices = {
-        { text = "Pray for me, then. I'd be glad of it.", next = "BACK", reply = "Then I'll pray tonight, and every night after. The Light has room for you, whether or not you ask it.", fx = { align = { light = 1 } } },
+        { text = "Pray for me, then. I'd be glad of it.", next = "BACK", reply = "Gladly. I'll pray tonight, and every night after. The Light has room for you, whether or not you ask it.", fx = { align = { light = 1 } } },
         { text = "Save your prayers, Arthur, because I've chosen my path.", next = "BACK", reply = "I'll pray anyway, I'm afraid, and you needn't thank me. Some habits are kinder than they look.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -684,7 +684,7 @@ P:NPC {
     scourge = { { id = "tp_scourge", text = "The Scourge took Lordaeron, and I pray every night for the souls they hold. I'd go north and fight them myself, if Grayson would let me, though I think he's right that I'm needed here." } },
     background = { { id = "tp_bg", text = "A paladin who prays more than he fights. I stayed by the altar when the others rode out, and I never quite left.", next = "served" } },
     advice = { { id = "tp_ad", text = "Kneel before you fight, not after. After, you'll be too tired to mean it." } },
-    _none = { { id = "tp_none", text = "I don't know. I'll pray on it, if that helps." } },
+    _none = { { id = "tp_none", text = "That's beyond me, I'm afraid. I'll pray on it, if that helps." } },
   },
 }
 
@@ -733,7 +733,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I'd forge one if ye brought me the wood, an' it'd be the finest staff ever shod in iron. Yer people would likely call it a crime against the tree, but I'd call it an improvement." } },
       choices = {
-        { text = "Shoe it in iron, Elmore. Good work honours the wood.", next = "BACK", reply = "Now that's a druid wi' sense! Bring me the wood an' I'll make it sing.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Shoe it in iron, Elmore. Good work honours the wood.", next = "BACK", reply = "Hah! A druid wi' sense! Bring me the wood an' I'll make it sing.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Leave the wood as it grew. Iron would only spoil it.", next = "BACK", reply = "Aye, as ye like, though it breaks my heart a wee bit. Wood's grand, but iron's grander.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1334,7 +1334,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "A cheese merchant hears a remarkable amount, you know, people will say anything over a good wheel of cheddar. Ask me about any of this." },
     },
-    background = { { id = "tp_bg", text = "I'm a cheesemaker's husband who tastes everything first. That's my story, and I'm sticking to it." } },
+    background = { { id = "tp_bg", text = "My wife makes the cheese, and I taste everything first. That's my story, and I'm sticking to it." } },
     advice = { { id = "tp_ad", text = "Never trust a man who doesn't like cheese. He's hiding something worse." } },
     trade = { { id = "tp_tr", text = "Cheese: cheddar, bleu and gouda. That is the whole of my trade, as anyone will tell you.", next = "cheese" } },
     defias = { { id = "tp_defias", text = "The Defias are terrible customers, and they steal the samples." } },

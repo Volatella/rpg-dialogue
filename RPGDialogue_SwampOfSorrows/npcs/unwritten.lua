@@ -173,7 +173,7 @@ P:NPC {
     durotar = { { id = "ysosstonardorc4", text = "The homeland. My young have never seen it." } },
     thrall = { { id = "tp_xthrall", text = "The warchief. He freed us, and Stonard is loyal." } },
     nethergarde = { { id = "tp_xnethergarde", text = "A human keep by the Dark Portal. We watch it closely." } },
-    background = { { id = "tp_bg", text = "I am an orc of Stonard, and I have known this swamp longer than I knew freedom." } },
+    background = { { id = "tp_bg", text = "I have known this swamp longer than I knew freedom." } },
     _none = { { id = "tp_none", text = "Ask the Warlord's people. I only guard walls and wring out my boots." } },
   },
 }
@@ -359,7 +359,7 @@ P:NPC {
     sorrowmaw = { { id = "ysosstonardhunter4", text = "A great crocolisk, if he is real. I have seen his wake." } },
     crocolisks = { { id = "tp_xcrocolisks", text = "Tasty and dangerous. Hunt them from the shore, not in the water." } },
     misty_valley = { { id = "tp_xmisty_valley", text = "The lost ones live there. Do not hunt in that valley." } },
-    background = { { id = "tp_bg", text = "I am a hunter of Stonard, and the swamp is my larder and my enemy both." } },
+    background = { { id = "tp_bg", text = "I hunt for Stonard, and the swamp is my larder and my enemy both." } },
     _none = { { id = "tp_none", text = "I know tracks and teeth, not that. Ask in the great hall." } },
   },
 }
@@ -534,7 +534,7 @@ P:NPC {
     spirits = { { id = "ysosstonardshaman5", text = "Water most of all. They are restless here." } },
     hakkar = { { id = "tp_xhakkar", text = "The blood god of the trolls. The water around the temple stinks of him." } },
     thrall = { { id = "tp_xthrall", text = "The warchief brought us back to the spirits. I owe him everything." } },
-    background = { { id = "tp_bg", text = "I am a shaman of the Horde, and the waters of this swamp have been my teachers for many years." } },
+    background = { { id = "tp_bg", text = "I walk with the spirits for the Horde, and the waters of this swamp have been my teachers for many years." } },
     _none = { { id = "tp_none", text = "The spirits are silent on that, and so am I." } },
   },
 }
@@ -677,7 +677,7 @@ P:NPC {
   topics = {
     deadwind_pass = { { id = "tp_xdeadwind_pass", text = "A dead, quiet pass with a tower nobody goes near. Including me." } },
     harborage = { { id = "tp_xharborage", text = "Where the Broken hide. Leave them in peace, if you pass." } },
-    background = { { id = "tp_bg", text = "I'm an explorer for Stonard, and I've worn out more boots than I can count." } },
+    background = { { id = "tp_bg", text = "Exploring for Stonard has worn out more boots than I can count." } },
     _none = { { id = "tp_none", text = "Never walked that way, and never heard of it. Ask me again after my next trip." } },
   },
 }

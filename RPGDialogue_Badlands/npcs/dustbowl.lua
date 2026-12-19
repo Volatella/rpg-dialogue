@@ -149,7 +149,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "No' always, if the old ruins are anythin' tae go by, for nobody builds that grand in a desert. Somethin' dried it out long ago, an' the stones are the only ones left who remember what." } },
       choices = {
-        { text = "Then dig it up and learn, Prospector.", next = "BACK", reply = "Aye, that's the League's whole creed, an' I'll keep diggin'. The land can hang on tae whatever it's stubborn about.", fx = { align = { order = 1 } } },
+        { text = "Then dig it up and learn, Prospector.", next = "BACK", reply = "There's the League's whole creed in a sentence, an' I'll keep diggin'. The land can hang on tae whatever it's stubborn about.", fx = { align = { order = 1 } } },
         { text = "Let the land keep its own secrets.", next = "BACK", reply = "Maybe it should, but the troggs are diggin' them up anyway. Better us than them.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

@@ -183,7 +183,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite student, back at the bench! Sit down, sit down, there's a gear train here that's been dying to meet you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll teach you, since that's the job, but stand on the far side of the bench, please, where the shrapnel goes." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Right, you. I'll teach you, since that's the job, but stand on the far side of the bench, please, where the shrapnel goes." },
     { id = "g_default", text = "I'm never too busy to speak to a stranger! Almost never, anyway... mind the solder, it's still warm." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, back again! Come in, come in, nothing's on fire at the moment." },
   },

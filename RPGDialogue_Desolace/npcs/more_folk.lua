@@ -150,7 +150,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I was a centaur of a tribe. Now I am a centaur of all of them, whether they like it or not." } },
+    background = { { id = "tp_bg", text = "Once I was a centaur of one tribe. Now I am a centaur of all of them, whether they like it or not." } },
     maraudon = { { id = "tp_maraudon", text = "The holy tomb of my people, guarded by the most devout. I cannot enter; you can." } },
     _none = { { id = "tp_none", text = "Bah, I care nothing for that. Ask me of the tribes, or leave me be." } },
   },
@@ -309,7 +309,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I'm a researcher. That's all you need to know, and frankly it's more than most get." } },
+    background = { { id = "tp_bg", text = "Research is my business, and that's all you need to know, and frankly it's more than most get." } },
     maraudon = { { id = "tp_maraudon", text = "Full of wonderful things, darling, and some of them still asleep." } },
     _none = { { id = "tp_none", text = "Don't ask questions. I'm told it's a rule of mine." } },
   },
@@ -497,7 +497,7 @@ P:NPC {
   topics = {
     advice = { { id = "tp_ad", text = "Water your mount before you water yourself in this country. It carries you, and it cannot ask." } },
     background = { { id = "tp_bg", text = "I keep beasts. I have always kept beasts, since I was a calf myself." } },
-    _none = { { id = "tp_none", text = "I don't know that. Ask the beasts; they know more than they say." } },
+    _none = { { id = "tp_none", text = "That's past my knowing. Ask the beasts; they know more than they say." } },
   },
 }
 
@@ -1207,7 +1207,7 @@ P:NPC {
     profit = {
       big = true,
       lines = {
-        { id = "profit_d", text = "Now there's a question for a merchant's conscience. The soldiers pay what I ask because there is nobody else to ask, and I could ask more." },
+        { id = "profit_d", text = "You've asked a question for a merchant's conscience. The soldiers pay what I ask because there is nobody else to ask, and I could ask more." },
       },
       choices = {
         { text = "Charge fairly. They're dying out here for the Alliance.", next = "BACK", reply = "More or less, and I sleep the better for it. Don't tell Janet I said so.", fx = { align = { honor = 1 } } },
@@ -1612,7 +1612,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My best ghost-wrangler's back in business! Pal, the ghost-o-plasm market's never looked better, and you're half the reason." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Ya still owe me for a magnet, by my reckonin', so let's keep this short and profitable, huh?" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well, if it ain't my favourite debtor. Ya still owe me for a magnet, by my reckonin', so let's keep this short and profitable, huh?" },
     { id = "g_hi", text = "Hey, hey, a customer! Or an employee, I ain't fussy. Ya ever hear of ghost-o-plasm, friend? No? Then this is your lucky day." },
     { id = "g_back", when = { metBefore = true }, text = "There ya are! Listen, listen, the market's still hot, so tell me ya brought product." },
     { id = "g_ghost", when = { questActive = TODO_QUEST("Ghost-o-plasm Round Up") }, text = "Set the magnet down in the Valley of Bones, pal, stand back, and collect what drips off the ghosts. Simple as a ledger." },
@@ -1791,7 +1791,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My bone {g:guy|gal}'s back! Pal, ya got no idea how good business has been since you started bringin' me the good stuff." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Ya got bones, I pay for bones, and if ya don't, I got a dead lady here who's better company." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Bah. Ya got bones, I pay for bones, and if ya don't, I got a dead lady here who's better company." },
     { id = "g_hi", text = "Bones! Ya got bones, pal? Well, ya look like somebody who could get bones, so come in, come in, and mind the dead lady, she's workin'." },
     { id = "g_back", when = { metBefore = true }, text = "Hey, it's my bone {g:guy|gal}! Tell me ya got some, pal, my feet are itchin'." },
     { id = "g_bones", when = { questActive = TODO_QUEST("Bone Collector") }, text = "Kodo Graveyard, friend, big bones lyin' right there in the dust. Just grab 'em and run, and I do mean run." },
@@ -2687,7 +2687,7 @@ P:NPC {
   },
   topics = {
     centaur = { { id = "tp_cen", text = "De Kolkar take one wagon in three from the caravan, child, and every one dey take be a month of plain eatin' for this village. I got no kind word for them." } },
-    background = { { id = "tp_bg", text = "I am an Echo Isles cook on a dock at the edge of a dead land. I did not plan it, and I would not undo it." } },
+    background = { { id = "tp_bg", text = "The Echo Isles taught me to cook, and now I cook on a dock at the edge of a dead land. I did not plan it, and I would not undo it." } },
     advice = { { id = "tp_ad", text = "Dry your fish before you carry it inland, child. Nothin' turn faster dan a wet fish in Desolace heat." } },
     _none = { { id = "tp_none", text = "I could not tell you, mon. Ask Sikewa at de inn; travellers tell her everything." } },
   },
@@ -3058,6 +3058,6 @@ P:NPC {
     naga = { { id = "tp_naga", text = "De Slitherblade got scales, mon, and scales turn a thin edge. I grind my axes thicker behind de bite because of dem." } },
     background = { { id = "tp_bg", text = "I learned on de Echo Isles and finished learnin' in Durotar. I came here because dere was no smith, and a village with no smith is only waitin'." } },
     advice = { { id = "tp_ad", text = "Oil de head every night on dis coast, mon. De sea don't sleep, and neither does rust." } },
-    _none = { { id = "tp_none", text = "I don't know, mon, and I got steel coolin'. Ask Sikewa, or Tukk, who never stop listenin'." } },
+    _none = { { id = "tp_none", text = "Dat I can't tell ya, mon, and I got steel coolin'. Ask Sikewa, or Tukk, who never stop listenin'." } },
   },
 }

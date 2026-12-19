@@ -113,7 +113,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Patience under pressure, and how to keep your head when a gnoll's swinging at it, which is more than your books will teach you. The Light and the arcane aren't so different, because both ask you to hold steady when everything around you is breaking." } },
       choices = {
         { text = "Steadiness is worth learning. I'll heed your lesson, Brother.", next = "BACK", reply = "You'll find it serves you in the tower as well as the field. Come and train with us.", fx = { align = { order = 1 } } },
-        { text = "Books teach me well enough. I need no sermons.", next = "BACK", reply = "Then I'll not preach at you, friend. But a gnoll doesn't care how many books you've read.", fx = { align = { order = -1 } } },
+        { text = "Books teach me well enough. I need no sermons.", next = "BACK", reply = "I'll not preach at you, friend. But a gnoll doesn't care how many books you've read.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -125,7 +125,7 @@ P:NPC {
       },
       choices = {
         { text = "Perhaps one day I'll turn, Brother. Keep the door open.", next = "BACK", reply = "It's always open, friend, and I'll be glad to see you at it. I'm behind the smithy most mornings.", fx = { align = { light = 1 } } },
-        { text = "I've no need of redemption. My path is chosen.", next = "BACK", reply = "Then I'll pray for you anyway, quietly. The door won't close.", fx = { align = { light = -1 } } },
+        { text = "I've no need of redemption. My path is chosen.", next = "BACK", reply = "As you like. I'll pray for you anyway, quietly. The door won't close.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -300,7 +300,7 @@ P:NPC {
     },
     dwarf = {
       lines = {
-        { id = "dwarf_l", text = "Then I'll take back the joke and keep the welcome. Ironforge kept the Hand's oath when the north lost it, and I'm not sure I've anything to teach a dwarf about holding to a vow." },
+        { id = "dwarf_l", text = "I take back the joke, then, and keep the welcome. Ironforge kept the Hand's oath when the north lost it, and I'm not sure I've anything to teach a dwarf about holding to a vow." },
         { id = "dwarf_hand", when = { origin = "dwarf_silver_hand" },
           text = "Then I'll take back the joke. You took the oath in Ironforge after the Order broke in the north, and that's more faith than I had at your age." },
       },
@@ -313,7 +313,7 @@ P:NPC {
       lines = { { id = "warrior_l", text = "Lyria Du Lac would say that, and she'd mean it kindly, more or less. A paladin is a warrior who's promised the Light he'll stop when it tells him to, and that promise is the whole difference." } },
       choices = {
         { text = "I'd rather decide for myself when to stop.", next = "BACK", reply = "A warrior's answer, and I'll not fault Lyria for it. But I'd rather have the promise.", fx = { align = { light = -1 } } },
-        { text = "That's a promise worth making.", next = "BACK", reply = "I hope you'll make it. It's the hardest and best thing I ever did.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's a promise worth making.", next = "BACK", reply = "Make it, then, and mean it. It's the hardest and best thing I ever did.", fx = { affinity = 1, align = { light = 1 } } },
       },
     },
     cellar = {
@@ -339,7 +339,7 @@ P:NPC {
     hogger = { { id = "tp_hogger", text = "I don't pray for Hogger. I have limits, and he found them." } },
     lions_pride = { { id = "tp_inn", text = "Farley pours a fair cup. I've been known to sit in the corner and pretend I'm not listening." } },
     northshire_abbey = { { id = "tp_abbey", text = "That's Brother Sammuel's house, with a floor worn smooth where every one of us has knelt." } },
-    _none = { { id = "tp_none", text = "I'm a trainer behind a smithy, friend. That's beyond my little patch." } },
+    _none = { { id = "tp_none", text = "That's beyond my little patch, friend. I train behind a smithy, and I don't see far past it." } },
     holy_light = {
       { id = "tp_holy_light", text = "The Light isn't earned in one great deed but in a thousand small mercies nobody sees. The great deeds come after, if they come at all." },
       { id = "tp_holy_light2", when = { class = "PALADIN" }, text = "You carry the Light now, and it will feel heavy on the days you'd rather be angry. Carry it anyway, because those are the days it matters most." },

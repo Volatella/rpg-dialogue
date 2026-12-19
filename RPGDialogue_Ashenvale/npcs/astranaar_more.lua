@@ -44,7 +44,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I would post you where the Warsong are thickest, because their shamans call lightning and yours could answer it. Darnassus would hear of you." } },
       choices = {
-        { text = "Post me where I'm needed, Sentinel.", next = "BACK", reply = "Then I'll post you east, and gladly, where the lightning is thickest. Elune guide your storms.", fx = { align = { order = 1 } } },
+        { text = "Post me where I'm needed, Sentinel.", next = "BACK", reply = "East it is, and gladly, where the lightning is thickest. Elune guide your storms.", fx = { align = { order = 1 } } },
         { text = "I'll choose my own post.", next = "BACK", reply = "As you like, but choose well, and tell me where. A shaman unaccounted for is a shaman I worry about.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -74,7 +74,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Always, for our nightsabers run beside the hunters' beasts and our bows answer theirs. Your {pet} has the discipline of a Sentinel's companion, and I do not note such things lightly." },
       },
       choices = {
-        { text = "I'll ride with the Sentinels and serve Ashenvale.", next = "BACK", reply = "Then I'll be the one to tell Darnassus your name, and gladly. The nightsabers will be glad of you.", fx = { align = { order = 1 } } },
+        { text = "I'll ride with the Sentinels and serve Ashenvale.", next = "BACK", reply = "I'll be the one to tell Darnassus your name, and gladly. The nightsabers will be glad of you.", fx = { align = { order = 1 } } },
         { text = "I hunt alone. The Sentinels can manage.", next = "BACK", reply = "As you like, hunter. The forest will still be grateful, if you hunt the right things.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -84,7 +84,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "We make use of them when they serve the kaldorei, because the Warsong scouts can't be caught by arrows alone. But a blade in the dark can serve anyone who pays for it, so I judge a rogue by whose coin they carry, and I watch them longer than most." } },
       choices = {
         { text = "My blade serves Ashenvale, not whoever pays most.", next = "BACK", reply = "Good. You'll find Astranaar a friend, and I'll remember your face.", fx = { align = { honor = 1 } } },
-        { text = "Coin is coin. I take the best offer.", next = "BACK", reply = "Then I'll be watching who pays you, rogue. The Sentinels keep careful lists.", fx = { align = { honor = -1 } } },
+        { text = "Coin is coin. I take the best offer.", next = "BACK", reply = "I'll be watching who pays you, rogue. The Sentinels keep careful lists.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -269,7 +269,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "Much of what happens in Astranaar reaches me sooner or later. Ask, and I'll tell you what a Sentinel may." },
     },
-    background = { { id = "tp_bg", text = "I am a Sentinel of the Sisterhood, posted to Astranaar. My story is the watch, and the watch has no end." } },
+    background = { { id = "tp_bg", text = "The Sisterhood posted me to Astranaar. My story is the watch, and the watch has no end." } },
     advice = { { id = "tp_ad", text = "Don't cross Lake Iris at night without a lantern, because the Sentinels on the bridge shoot first at shadows." } },
     sentinels = { { id = "tp_sent", text = "We answer to the High Priestess, and we stand where the forest needs us, which lately is everywhere." } },
     warsong = { { id = "tp_warsong", text = "The orcs' lumber camps are east of here, and every tree they fell is one we will not see grow again." } },
@@ -277,7 +277,7 @@ P:NPC {
     elune = { { id = "tp_elune", text = "Every Sentinel keeps a prayer to Elune ready before a watch. Mine is short and to the point, like me." } },
     blackfathom = { { id = "tp_blackfathom", text = "The drowned temple is cultist ground now, and naga ground. I've watched good Sentinels walk in there and fewer walk out." } },
     centaur = { { id = "tp_centaur", text = "The southern patrols meet centaur from the Barrens. They're fast and hard to frighten, and we don't try." } },
-    _none = { { id = "tp_none", text = "That is not a Sentinel's business. Ask Raene, or the innkeeper; between them they hear everything." } },
+    _none = { { id = "tp_none", text = "A Sentinel has no business with that. Ask Raene, or the innkeeper; between them they hear everything." } },
   },
 }
 

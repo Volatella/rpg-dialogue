@@ -538,7 +538,7 @@ P:NPC {
     ahn_qiraj = { { id = "tp_b_ahn_qiraj", text = "The city lies beyond the Wall, and what dwells in it has had a thousand years to mend. I feel it at night, like a pulse under the sand." } },
     southwind = { { id = "tp_b_southwind", text = "It was my post and my home. Now the silithid crawl over its stones, and the spirits of those who fell there know no more rest than I do." } },
     bronze_dragonflight = { { id = "tp_b_bronze_dragonflight", text = "Anachronos led them when the kaldorei begged for aid. I saw him once, against the sun, and I have not forgotten the size of his shadow." } },
-    _none = { { id = "tp_none", text = "That is not a thing I have watched. I watch this place, and nothing else." } },
+    _none = { { id = "tp_none", text = "I have not watched that. I watch this place, and nothing else." } },
   },
 }
 

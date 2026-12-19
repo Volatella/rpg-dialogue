@@ -372,7 +372,7 @@ P:NPC {
       },
       choices = {
         { text = "Holding is a soldier's honor. I'll take dawn.", next = "BACK", reply = "Lok'tar, warrior! Dawn is yours, and the raptors will learn what a real wall looks like.", fx = { align = { order = 1 }, affinity = 2, standing = { gromgol = 1 } } },
-        { text = "Holding is how you lose. Let me hunt the raiders.", next = "BACK", reply = "I was a young warrior once too. Hold first, and when the raiders break, I'll let you chase them.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "Holding is how you lose. Let me hunt the raiders.", next = "BACK", reply = "Every old warrior was young once. Hold first, and when the raiders break, I'll let you chase them.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Somebody must be raiding the caravans.", next = "road_raiders" },
       },
     },
@@ -502,7 +502,7 @@ P:NPC {
     },
     yenniku = { { id = "tp_yenniku", text = "That's Nimboya's business, and he's welcome to it, as long as he pulls his weight while he's in my camp." } },
     background = {
-      { id = "tp_ba", text = "I'm the Commander of Grom'gol, sent by the Warchief to keep the road to Stonard open. Everything that happened to me before this camp happened to someone with far less to do.", next = "road" },
+      { id = "tp_ba", text = "The Warchief sent me to command Grom'gol and keep the road to Stonard open. Everything that happened to me before this camp happened to someone with far less to do.", next = "road" },
       { id = "tp_ba2", text = "I command a camp, I guard caravans, and I count crates. If you want a song about it, ask Thulbek to make one up." },
     },
     advice = { { id = "tp_ad", text = "Never walk the jungle road alone at night, and never trust the quiet. When the birds stop, something bigger than you is listening." } },
@@ -518,7 +518,7 @@ P:NPC {
     second_war = { { id = "tp_second_war", text = "I fought in the Second War, on the other side of this coast, and I remember the jungle then too. It hasn't gotten any friendlier." } },
     sylvanas = { { id = "tp_sylvanas", text = "The Forsaken have joined the Horde, and the Warchief says that's good enough for him. I'll take a dead soldier who holds the line over a living one who runs." } },
     _gated = {
-      { id = "gt1", text = "That is not talk for someone who hasn't yet sweated for this camp. Work for Grom'gol, and then I may answer." },
+      { id = "gt1", text = "Such talk is not for someone who hasn't yet sweated for this camp. Work for Grom'gol, and then I may answer." },
       { id = "gt2", text = "I don't speak of that with every stranger who walks through my gate, so ask me something else or get back to work." },
     },
     _none = { { id = "tp_none", text = "That's not my problem, and I don't waste breath on what isn't. Find someone with time to talk." } },
@@ -1471,7 +1471,7 @@ P:NPC {
     },
     orc_mage = {
       lines = {
-        { id = "om_default", text = "I'm not easy with it; the last of our people to reach for power without asking ended in chains and fel. But you came and told me plainly, and that counts as asking, near enough, and I'll judge you by what you do with it." },
+        { id = "om_default", text = "It sits uneasily with me; the last of our people to reach for power without asking ended in chains and fel. But you came and told me plainly, and that counts as asking, near enough, and I'll judge you by what you do with it." },
       },
       choices = {
         { text = "That's fair, far seer.", next = "BACK", reply = "You are generous to say so, and I will hold you to it. Prove me wrong, young one, and I will tell the whole camp that I was.", fx = { affinity = 2, align = { order = 1 } } },
@@ -1508,7 +1508,7 @@ P:NPC {
     the_elements = { { id = "tp_the_elements", text = "The elements in this jungle are old and wild, and the beasts here carry some of that power in their blood. I'd like to bring it out of them, and give it back to the land." } },
     thrall = {
       { id = "tp_thrall", text = "Thrall was the first shaman of our people in a generation, and he taught us to listen to the elements again. I wouldn't be here without him." },
-      { id = "tp_thrall2", when = { class = "SHAMAN" }, text = "You're a shaman yourself, so you know what the Warchief gave back to us. We were warlocks and slaves once, and now we listen, and that's his doing." },
+      { id = "tp_thrall2", when = { class = "SHAMAN" }, text = "You walk with the spirits yourself, so you know what the Warchief gave back to us. We were warlocks and slaves once, and now we listen, and that's his doing." },
     },
     earth_mother = { { id = "tp_earth_mother", text = "The tauren call the land the Earth Mother, and I've come to think they hear the same voice we do, by a gentler name. I don't argue with them." } },
     zul_gurub = { { id = "tp_zul_gurub", text = "The spirits around Zul'Gurub are sick, poisoned by blood magic, and the jungle feels it. I won't go near that place without a full war party." } },

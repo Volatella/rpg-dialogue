@@ -416,7 +416,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_ba", text = "I'm a tanner who came north because the soldiers needed boots. That's the whole of it, and it's enough." } },
+    background = { { id = "tp_ba", text = "The soldiers needed boots, so this tanner came north. That's the whole of it, and it's enough." } },
     advice = { { id = "tp_ad", text = "If a hide smells sweet, burn it, because nothing out here should smell sweet." } },
     scourge = { { id = "tp_scourge", text = "The Scourge has plagued most of the beasts in these lands, and their hides are worthless or worse. I check each one that comes to me, and I burn more than I keep." } },
     lordaeron = { { id = "tp_lordaeron", text = "Lordaeron had the finest leather in the north, from the cattle of the Eastweald and the deer of the Alterac foothills. Now I'm lucky to find a hide that doesn't rot in my hands." } },

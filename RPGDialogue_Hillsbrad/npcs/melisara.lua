@@ -211,6 +211,6 @@ P:NPC {
     scourge = { { id = "tp_scourge", text = "The Scourge are slaves who do not know they are slaves, and the Lich King holds every chain. I remember the voice in my head, and I would see it silenced forever." } },
     arthas = { { id = "tp_arthas", text = "The prince of Lordaeron killed me with his own sword, and then he bound me to his will. I do not need to tell you what I would do to him, given the chance." } },
     forsaken = { { id = "tp_forsaken", text = "We are the Forsaken, the dead who chose ourselves, and we serve the Dark Lady and no one else. The living may call us monsters, and some of them are right." } },
-    _none = { { id = "tp_none", text = "That is not my concern, and I doubt it is yours." } },
+    _none = { { id = "tp_none", text = "It concerns me not, and I doubt it concerns you." } },
   },
 }

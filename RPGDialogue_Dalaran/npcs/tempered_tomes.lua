@@ -366,7 +366,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "I know what's on the list and what isn't, and a fair amount about the isles. Ask quickly." } },
-    background = { { id = "tp_bg", text = "I was a ward-keeper's apprentice in Valanaar, and I watched the pylon by our house go dark. It brought me here, and there is no more to it than that." } },
+    background = { { id = "tp_bg", text = "In Valanaar I apprenticed to a ward-keeper, and I watched the pylon by our house go dark. It brought me here, and there is no more to it than that." } },
     advice = { { id = "tp_ad", text = "Keep a list and cross things off it, because the world falls apart much slower when you do." } },
     two_orders = { { id = "tp_orders", text = "We sought the arcane and they sought the spirits who abandoned us, and now they sit with the Horde in Mulgore. That's the short version, and the long one is worse." } },
     _none = { { id = "tp_none", text = "That isn't on the list. Ask Kae'la; she reads everything that isn't." } },

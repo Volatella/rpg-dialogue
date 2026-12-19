@@ -1470,7 +1470,7 @@ P:NPC {
     thrall = { { id = "tp_thrall", text = "The Warchief is the first of us in a generation to be called a far seer. When he speaks to the wind it answers, and I have seen old warriors weep at that." } },
     burning_blade = { { id = "tp_blade", text = "They do in a cave what our whole people once did in the open. That is why it must be answered here, by the young, before it grows." } },
     internment = { { id = "tp_internment", text = "In the camps we sat with nothing, not even anger. I think the silence there was the first time many of us were quiet enough to be heard again." } },
-    _none = { { id = "tp_none", text = "That is not something the spirits have taught me, young one." } },
+    _none = { { id = "tp_none", text = "The spirits have not taught me that, young one." } },
   },
 }
 
@@ -1797,7 +1797,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've not moved and I've nothing to give you, so if you want something, I'm afraid you'll be disappointed." },
     { id = "g_default", text = "Oh, hello there. Forgive me if I don't get up, because my legs stopped listening to me somewhere back on the road." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("A Peon's Burden") }, metBefore = true }, text = "It's you again. I'm still sitting here, as you can see, though the rock has got no softer." },
-    { id = "g_done", when = { questDone = TODO_QUEST("A Peon's Burden") }, text = "You're the one who carried my bundle to Grosk! I slept a whole night through after that, and I've not done that since the founding." },
+    { id = "g_done", when = { questDone = TODO_QUEST("A Peon's Burden") }, text = "You carried my bundle to Grosk! I slept a whole night through after that, and I've not done that since the founding." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
@@ -1952,7 +1952,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I'm a peon out of Razor Hill, and I've hauled timber and stone for the Horde since we came ashore. There isn't more to tell than that." } },
+    background = { { id = "tp_bg", text = "Razor Hill's my post, and I've hauled timber and stone for the Horde as a peon since we came ashore. There isn't more to tell than that." } },
     advice = { { id = "tp_ad", text = "Rest before you're tired, and not after. I learned that today, on this rock." } },
     thrall = { { id = "tp_thrall", text = "The Warchief let every one of us walk out of the camps, peons too. Nobody had to carry me through that gate, and I'll carry what he asks for the rest of my days." } },
     internment = { { id = "tp_internment", text = "I don't remember the camps well, only sitting. I've not liked sitting since, which is a strange thing for me to say just now." } },
@@ -2119,7 +2119,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     pull = {
-      lines = { { id = "pu_default", text = "It is the same hunger that every orc of the old Horde felt, and you were born with an ear for it. I cannot take it from you. I can only teach you to answer it on your own terms, which is the whole difference between a warlock of the Horde and a cultist in a cave." } },
+      lines = { { id = "pu_default", text = "Every orc of the old Horde felt that same hunger, and you were born with an ear for it. I cannot take it from you. I can only teach you to answer it on your own terms, which is the whole difference between a warlock of the Horde and a cultist in a cave." } },
       choices = { { text = "On my terms, then. Something else.", next = "BACK" } },
     },
   },
@@ -2350,7 +2350,7 @@ P:NPC {
     burning_legion = { { id = "tp_legion", text = "The Legion is a creditor that never forgives a debt, and we're still paying on the first one." } },
     burning_blade = { { id = "tp_blade", text = "They're poor craftsmen, for the most part. Their circles are sloppy, and it's their masters who profit from that, not they." } },
     thrall = { { id = "tp_thrall", text = "The Warchief permits us and watches us. I've always found I work more carefully when I'm watched." } },
-    second_war = { { id = "tp_second_war", text = "I was a young orc in that war and saw what the death knights were made from. It's why I insist on the chalk." } },
+    second_war = { { id = "tp_second_war", text = "I was young in that war, and I saw what the death knights were made from. It's why I insist on the chalk." } },
     _none = { { id = "tp_none", text = "I haven't studied that, and I don't teach what I haven't studied." } },
   },
 }
@@ -3757,10 +3757,10 @@ P:NPC {
     },
     shield3 = {
       big = true,
-      lines = { { id = "sh3_default", text = "It is the way I was taught, and the way I know. Frang says I should refuse the sale outright, and I say an orc who is forbidden a mistake only makes it later, somewhere worse than this valley." } },
+      lines = { { id = "sh3_default", text = "I was taught that way, and it is the way I know. Frang says I should refuse the sale outright, and I say an orc who is forbidden a mistake only makes it later, somewhere worse than this valley." } },
       choices = {
         { text = "Let them choose. A warrior owns his mistakes.", next = "BACK", reply = "Lok'tar. You'd have done well in my old warband, and you'll do well enough here.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Frang is right. An elder should simply refuse.", next = "BACK", reply = "You sound like him. Perhaps you are both right, and I am only a stubborn old smith, but I'll think on it.", fx = { align = { order = 1 } } },
+        { text = "Frang is right. An elder should simply refuse.", next = "BACK", reply = "Those are Frang's words. Perhaps you are both right, and I am only a stubborn old smith, but I'll think on it.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -3789,7 +3789,7 @@ P:NPC {
     burning_blade = { { id = "tp_blade", text = "Orcs who went crawling back to the demons, after all it cost us to be free of them. I'd not sell them a bent rivet." } },
     thrall = { { id = "tp_thrall", text = "The Warchief wears Doomhammer's own plate. I saw it once, close, and I have been trying to match the riveting ever since." } },
     quilboar = { { id = "tp_quilboar", text = "They make shields out of hide and thorn. It is poor work, but I'll say they hold them properly, which is more than some recruits do." } },
-    _none = { { id = "tp_none", text = "That is not something I know. Ask me about iron and I'll answer all day." } },
+    _none = { { id = "tp_none", text = "I know nothing of that. Ask me about iron and I'll answer all day." } },
   },
 }
 
@@ -4174,7 +4174,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Ghrawt, and I make bows in a land with no trees, which tells you how stubborn I am. The staves come by cart from the Barrens and beyond, and I shape them here for the garrison's scouts and for any hunter with the coin." },
       },
       again = {
-        { id = "h_again", text = "I'm only waiting for glue to set, so I've time to talk." },
+        { id = "h_again", text = "Glue sets in its own time, so I've time to talk." },
         { id = "h_again2", text = "Bowyers have more patience than most, so take your time." },
         { id = "h_again3", text = "Mind the staves behind you, and ask what you like." },
       },
@@ -4240,7 +4240,7 @@ P:NPC {
     warsong = { { id = "tp_warsong", text = "The Warsong cut timber in Ashenvale for Orgrimmar's walls. What they can spare comes to me, and it is never enough." } },
     quilboar = { { id = "tp_quilboar", text = "Their hides are thick, so aim for the throat. I make a narrow-headed arrow for the purpose." } },
     thrall = { { id = "tp_thrall", text = "The Warchief carries a hammer, but I'm told he asks after the scouts by name. That is good enough for a bowyer." } },
-    _none = { { id = "tp_none", text = "I don't know. I spend my days looking at wood grain, not at the world." } },
+    _none = { { id = "tp_none", text = "Couldn't tell you. I spend my days looking at wood grain, not at the world." } },
   },
 }
 
@@ -4725,7 +4725,7 @@ P:NPC {
     quilboar = { { id = "tp_quilboar", text = "They keep boars as we keep wolves, and they treat them better than they treat each other. I can respect that much in them." } },
     thrall = { { id = "tp_thrall", text = "The Warchief rides a frost wolf of the old blood. I've seen her once, and I've not seen her equal." } },
     centaur = { { id = "tp_centaur", text = "They hunt with hyenas in the Barrens. A hyena is a fine beast in bad company." } },
-    _none = { { id = "tp_none", text = "I don't know. If it had four legs I might, but it sounds as though it doesn't." } },
+    _none = { { id = "tp_none", text = "Beats me. If it had four legs I might, but it sounds as though it doesn't." } },
   },
 }
 
@@ -5021,7 +5021,7 @@ P:NPC {
     venture_company = { { id = "tp_venture", text = "Goblins of another sort. They use the same machines I admire to strip land bare, and I don't like what that says about the machines." } },
     thrall = { { id = "tp_thrall", text = "The Warchief hired goblins to help build Orgrimmar. He sees what a machine is worth, even if his commanders don't." } },
     warsong = { { id = "tp_warsong", text = "I hauled timber for them in Ashenvale. They're hard orcs doing hard work, and they'd have welcomed a shredder or two." } },
-    _none = { { id = "tp_none", text = "I don't know. Unless it has moving parts, I likely never looked closely." } },
+    _none = { { id = "tp_none", text = "Not a clue. Unless it has moving parts, I likely never looked closely." } },
   },
 }
 
@@ -5069,7 +5069,7 @@ P:NPC {
       choices = { { text = "That's a heavy thing.", next = "BACK" }, { text = "I had something else on my mind.", next = "BACK" } },
     },
     rw_hands = {
-      lines = { { id = "rw_hands_l", text = "I was a warrior, a long time ago, and I took a spear through the hip in the last war that should have killed me. A troll field healer stitched me shut on the deck of a ship, and I decided I'd rather do that than carry an axe again." } },
+      lines = { { id = "rw_hands_l", text = "A long time ago I carried an axe, and I took a spear through the hip in the last war that should have killed me. A troll field healer stitched me shut on the deck of a ship, and I decided I'd rather do that than carry an axe again." } },
       choices = {
         { text = "A troll saved you? On the voyage from the camps?", next = "rw_hands2" },
         { text = "A healer is worth ten axes.", next = "BACK", reply = "Worth more, some days. An axe never put a grunt back on his feet." },
@@ -5337,7 +5337,7 @@ P:NPC {
     burning_blade = { { id = "tp_blade", text = "They are warlocks who decided the leash was a nuisance. The demons agreed with them, and now hold the other end." } },
     neeru = { { id = "tp_neeru", text = "Neeru Fireblade keeps a tent in the Cleft of Shadow, near Gan'rul. He is well spoken of, and I am told he is helpful to the young." } },
     thrall = { { id = "tp_thrall", text = "The Warchief gave us a place in Orgrimmar and a condition with it, that we police our own. I am part of how that condition is kept." } },
-    _none = { { id = "tp_none", text = "I don't know of it. My watch is narrow, and I keep to it." } },
+    _none = { { id = "tp_none", text = "I've heard nothing of it. My watch is narrow, and I keep to it." } },
   },
 }
 
@@ -5432,7 +5432,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "I've nothing but time and thread up here, so talk all you like." },
         { id = "h_again2", text = "Horizon's empty, I just looked, so talk away." },
-        { id = "h_again3", text = "You're the best company I've had since the last supply cart." },
+        { id = "h_again3", text = "I've not had company this good since the last supply cart." },
       },
       choices = {
         { text = "How often do you blow that horn?", next = "horn" },
@@ -6405,7 +6405,7 @@ P:NPC {
     echo_isles = { { id = "tp_isles", text = "De best raptors I ever knew ran dere. Now dey run for Zalazane, or dey run wild, and I can't say which be worse." } },
     centaur = { { id = "tp_centaur", text = "Lar Prowltusk watches de Kolkar for us. A centaur's a big target, mon, and I've never understood how anyone misses." } },
     thrall = { { id = "tp_thrall", text = "De Warchief asked for Darkspear scouts by name when he raised his city. We be small, but we be seen." } },
-    _none = { { id = "tp_none", text = "I don't know dat. If it left tracks I could tell you more." } },
+    _none = { { id = "tp_none", text = "Dat be news to me. If it left tracks I could tell you more." } },
   },
 }
 

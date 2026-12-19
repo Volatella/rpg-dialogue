@@ -377,7 +377,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I made guns in the Great Forge for twenty years before the garrison here asked for a gunsmith, an' I've regretted sayin' yes every rainy day since." } },
     advice = { { id = "tp_ad", text = "Keep yer powder dry. It's the only advice that matters here." } },
-    _none = { { id = "tp_none", text = "I don't know anythin' about that, an' I'm too wet tae care." } },
+    _none = { { id = "tp_none", text = "Couldnae tell ye a thing about that, an' I'm too wet tae care." } },
     magni = { { id = "tp_magni", text = "I made guns in the Great Forge while King Magni walked the floor, an' once he picked one o' mine up an' fired it intae the roof. Said it was a fine piece, an' the roof disagreed." } },
     dark_iron = { { id = "tp_dark_iron", text = "Dark Iron powder is the best in the world, an' I hate that. I've seen what they do wi' it at Dun Modr." } },
     wildhammer = { { id = "tp_wildhammer", text = "The Wildhammer throw hammers instead o' shootin', which shows a lack o' imagination, if ye ask me. Mind, they hit what they throw at." } },
@@ -695,7 +695,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "A hunter. I've nothing for your beast, I'm afraid, though you might find something for your arrows elsewhere." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid, browsing the poisons. Your kind know more about what grows deadly in the wild than my suppliers ever will, I suspect." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage. I can't think what you'd want with my goods, unless you've lost patience with fireballs and want something quieter." },
-        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Now there's a customer I understand, for I'd wager we both deal in things Captain Stoutfist would rather not hear about." },
+        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Ah, a customer I understand, for I'd wager we both deal in things Captain Stoutfist would rather not hear about." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Spirit-talkers rarely come here. I sell to those who already know what they need, and if you don't, we'll speak of the weather instead." },
       },
       again = {

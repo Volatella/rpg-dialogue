@@ -375,7 +375,7 @@ P:NPC {
     _none = { { id = "tp_none", text = "Is it for sale? If it isn't, kid, I haven't got an opinion, and if it is, it's probably mine." } },
     regard = {
       { id = "rg_1", text = "You, pal? You're a good customer, and you know what that makes you in my book? Practically family, and family's the one thing I don't put a price on, mostly." },
-      { id = "rg_2", text = "You're the best investment that's walked down my dock all year, kid, and I've seen some ships come in. You keep payin' off, and I keep noticin'." },
+      { id = "rg_2", text = "Best investment that's walked down my dock all year, that's you, kid, and I've seen some ships come in. You keep payin' off, and I keep noticin'." },
       { id = "rg_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "You know when to bend a rule and when to snap it clean in half, and I respect that, pal. Honest folk are lovely, but they're murder on the margins." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've done right by the port, kid, and I've got it all written down in the good ledger, the one with the leather cover. That's where I keep my friends." },
     },
@@ -428,7 +428,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite explorer, honey! I saved you the room with the window that almost shuts, and that's worth a silver of goodwill, at least." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. You'll get a room, honey, because your coin spends like anyone's, but I'm charging the full rate and then some." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mm-hm. You. You'll get a room, honey, because your coin spends like anyone's, but I'm charging the full rate and then some." },
     { id = "g_default", text = "Another explorer! Come in, come in, honey, and mind the smell, because it's the sea, mostly, and the sea doesn't pay for cleaning." },
     { id = "g_home", when = { homeInn = { "Powderfuse Port" } }, text = "Your room's ready, explorer! I aired it out, but the air came back in, so it smells like fish again, and I'm not knocking anything off for that." },
     { id = "g_away", when = { away = 14 }, text = "Well, if it ain't my favourite explorer, back after {away} and right on time, because I aired your room this mornin' and only the fish smell came back, which is half the rent's worth of fresh air." },
@@ -563,7 +563,7 @@ P:NPC {
         { id = "xpr_default", text = "Gray, every night, though he'd throw his mug at you for saying so, and I'd charge him for the mug. And Captain Argo, who laughs a little too loud for a man who says he's not frightened of anything." },
       },
       choices = {
-        { text = "Then I'll sit with them both tonight.", next = "BACK", reply = "You're a sweetheart, and they'll both pretend not to like it. I'll keep your mug warm.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll sit with them both tonight.", next = "BACK", reply = "Aren't you a sweetheart! They'll both pretend not to like it. I'll keep your mug warm.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Grown men can carry their own troubles.", next = "BACK", reply = "They can, honey, and they do, badly. Somebody's got to pour.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -596,7 +596,7 @@ P:NPC {
         { id = "xlk_default", text = "Three silver's worth of cheese, explorer! That's what the last guest's little friend ate when it got loose in the pantry, and Fimbo the cook didn't speak to me for a week. I'm sure yours is lovely, but rules are rules." },
       },
       choices = {
-        { text = "Fine, it'll wait outside with the gulls. They'll be fewer by morning.", next = "BACK", reply = "You're a peach, sweetie. My pantry thanks you, and so does my cheese.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Fine, it'll wait outside with the gulls. They'll be fewer by morning.", next = "BACK", reply = "Now that's peachy of you, sweetie. My pantry thanks you, and so does my cheese.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Rules made up today don't count.", next = "BACK", reply = "My inn, my rules, honey, and I make 'em up whenever I like. Outside it goes.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -714,7 +714,7 @@ P:NPC {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Ah, the cloth. If you're here to save my soul, it's at the bottom of this mug, so you'll have to wait your turn." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "A mage. Can you turn water into ale? No? Then what good are you?" },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Whatever that thing is, it's looking at my drink, so tell it to stop." },
-        { id = "h_druidcl", when = { class = "DRUID" }, text = "You're a druid, I hear. Turn into a bear and frighten Zizplink into giving me credit, and I'll love you forever." },
+        { id = "h_druidcl", when = { class = "DRUID" }, text = "Word is you're a druid. Turn into a bear and frighten Zizplink into giving me credit, and I'll love you forever." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Great. Can your spirits fetch me a drink, or are they as useless as the rest of Powderfuse?" },
       },
       again = { { id = "h_again", text = "Still here? Fine, then, talk." }, { id = "h_again2", text = "Well? I'm not going anywhere until this mug's empty." } },
@@ -961,7 +961,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, my favourite pal's back! You're first in line for the next fight, buddy, ground floor and best seat." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. No fights today, pal, and no special favours for you when there are." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well, if it ain't my least favourite customer. No fights today, pal, and no special favours for you when there are." },
     { id = "g_default", text = "No fights today, pal, but soon, very soon, and you can get in on the ground floor!" },
   },
 
@@ -1252,7 +1252,7 @@ P:NPC {
       },
       choices = {
         { text = "You should tell Argo. It's his rum.", next = "BACK", reply = "Tell Argo? He'd want a cut of the stew, buddy, and he'd drink it before it hit the pot.", fx = { align = { honor = 1 } } },
-        { text = "Clever. I won't say a word.", next = "BACK", reply = "You're a pal, buddy! Argo's rum is half the flavour and none of the bill, so mum's the word.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Clever. I won't say a word.", next = "BACK", reply = "Buddy, you're a pal! Argo's rum is half the flavour and none of the bill, so mum's the word.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1296,7 +1296,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep your scraps for the dockhands, Fimbo.", next = "BACK", reply = "Fine, buddy, fine, the dockhands get the scraps. Your little friend can sniff the steam, at least.", fx = { align = { light = 1 } } },
-        { text = "It eats things you'd rather not know about.", next = "BACK", reply = "Then I'll keep my kitchen door locked, buddy, and you can keep the details to yourself.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "It eats things you'd rather not know about.", next = "BACK", reply = "Swell. I'll keep my kitchen door locked, buddy, and you can keep the details to yourself.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1336,7 +1336,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ahoy, matey, ye're back! *hic* Pull up a crate, the crate's free, and so's the good cheer for you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. *hic* The crate's free, but the rum ain't, and neither's my good humour today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye again, eh? *hic* The crate's free, but the rum ain't, and neither's my good humour today." },
     { id = "g_default", text = "Ahoy, matey! *hic* Pull up a crate, and the crate's free, which is more than I can say for the rum." },
   },
 
@@ -1499,7 +1499,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll look, and leave it be if it's only hungry.", next = "BACK", reply = "Live and let live, matey, I always say. *hic* Just don't let it live under my boat.", fx = { align = { light = 1 } } },
-        { text = "I'll find it and lead it to your harpoon.", next = "BACK", reply = "Now there's a plan, matey! *hic* I'll have the harpoon ready, if I can find it.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "I'll find it and lead it to your harpoon.", next = "BACK", reply = "Har! A plan, matey! *hic* I'll have the harpoon ready, if I can find it.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

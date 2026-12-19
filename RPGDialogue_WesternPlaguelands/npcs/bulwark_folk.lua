@@ -305,7 +305,7 @@ P:NPC {
       big = true,
       lines = { { id = "wy_default", text = "The Earth Mother would rather it were buried, or turned on the Scourge, than left with men who burn the living for being afraid. A weapon that good should not sit in such hands." } },
       choices = {
-        { text = "Use it against the Scourge. That's what it's for.", next = "BACK", reply = "I hope so as well, and the Earth Mother would want it so. Let it take the Scourge until the old blood is washed from it.", fx = { align = { light = -1 } } },
+        { text = "Use it against the Scourge. That's what it's for.", next = "BACK", reply = "Earth Mother willing, it will, for she would want it so. Let it take the Scourge until the old blood is washed from it.", fx = { align = { light = -1 } } },
         { text = "Bury it. Weapons made by murderers carry their stain.", next = "BACK", reply = "Perhaps you are right, and it carries their hatred with it. I will think on it on the road to Hearthglen.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "scarlet_crusade" } } },
       },
@@ -348,7 +348,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "A hunter of the plains who followed a rumour too far east. My mother would laugh at me." } },
     scarlet_crusade = { { id = "tp_sc", text = "They fear everything, and fear makes them cruel. I pity them, a little, though I'd not turn my back on one." } },
-    _none = { { id = "tp_none", text = "I don't know, {class}. I'm only a traveller here, as you are." } },
+    _none = { { id = "tp_none", text = "Your guess beats mine, {class}. I'm only a traveller here, as you are." } },
   },
 }
 

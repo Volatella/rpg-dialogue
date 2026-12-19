@@ -58,7 +58,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Right up onto the planks, bold as you like, and they take nets, fish, and once a whole rowboat. If you'd stand the end of the dock at dusk with a blade, I'd count fewer of them and more of my boats." } },
       choices = {
-        { text = "I'll stand the dock at dusk. Your boats will come home.", next = "BACK", reply = "Then I'll put a lantern out for you and count my boats with a lighter heart tonight. The murlocs won't know what hit them.", fx = { align = { honor = 1 } } },
+        { text = "I'll stand the dock at dusk. Your boats will come home.", next = "BACK", reply = "Bless you. I'll put a lantern out for you and count my boats with a lighter heart tonight. The murlocs won't know what hit them.", fx = { align = { honor = 1 } } },
         { text = "Murlocs are a fisherman's problem. I've orcs to fight.", next = "BACK", reply = "Well enough for a soldier, though the orcs don't eat our fish and the murlocs do. I'll manage with my boathook, then.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Baren?", next = "BACK" },
       },
@@ -220,12 +220,12 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You're a good sort, and the docks are better for your visits." },
+      { id = "dp_rg", text = "The docks are better for your visits, and you're a good sort besides." },
     },
     grievance = {
       { id = "dp_gv", text = "You've given me cause to doubt you, and I've enough loose planks without loose friends." },
     },
-    background = { { id = "tp_bg", text = "I'm the dockmaster of Lakeshire: boats, nets and weather. I've never wanted a bigger job; this one's big enough." } },
+    background = { { id = "tp_bg", text = "Boats, nets and weather are a Lakeshire dockmaster's lot, and they're mine. I've never wanted a bigger job; this one's big enough." } },
     advice = { { id = "tp_ad", text = "Don't swim east of the bridge. Whatever's in the deep doesn't care who you are." } },
     murlocs_east = { { id = "tp_murlocs", text = "Elwynn's got them too? They must be breeding in the rivers, then, which is lovely." } },
     blackrock = { { id = "tp_blackrock", text = "They don't fish. That's the only good thing I can say about them." } },

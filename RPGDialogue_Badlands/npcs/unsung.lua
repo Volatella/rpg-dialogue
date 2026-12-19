@@ -42,7 +42,7 @@ P:NPC {
         { text = "An honest smith deserves honest iron, even out here.", next = "BACK", reply = "Listen, I agree completely, and I'm only overcharging you slightly, which is practically charity in Kargath.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Overcharge the orcs. They don't know what iron costs anyway.", next = "BACK", reply = "Whoa, whoa, keep your voice down, pal! They know what an axe costs, and they know where I sleep.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Sell me honest iron at an honest price.", next = "BACK", reply = "Honest iron at an honest price? Sure, buddy, and I'll even throw in a smile for free. Don't tell the orcs about the smile.", fx = { align = { honor = 1 } } },
-        { text = "Charge the orcs double and sell me the good iron.", next = "BACK", reply = "Now that's a customer after my own heart, friend! Double for the orcs and the good stuff for you, and we never had this conversation.", fx = { align = { honor = -1 } } },
+        { text = "Charge the orcs double and sell me the good iron.", next = "BACK", reply = "Heh, my kind of customer, friend! Double for the orcs and the good stuff for you, and we never had this conversation.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

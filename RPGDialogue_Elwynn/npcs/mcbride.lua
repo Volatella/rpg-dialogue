@@ -694,7 +694,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "You're a good recruit, and I've had a great many of the other kind. You listen, you come back, and you report, which is the whole of the job." },
+      { id = "rg_1", text = "Good recruits are rare, and I've had a great many of the other kind. You listen, you come back, and you report, which is the whole of the job." },
       { id = "rg_2", text = "Mark this, recruit: you'll do, which is high praise from me. Ask Deputy Willem; he's been waiting three years to hear me say it." },
       { id = "rg_earned", when = { fondness = { best = "earned" } }, text = "You've done more for this valley than the last two drafts from Stormwind put together. I don't say that to flatter you; I say it because it's in my reports." },
       { id = "rg_order", when = { alignment = { axis = "order", min = 30 } }, text = "You follow orders without needing them shouted, and you think about them first. That's the best kind of soldier there is." },
@@ -721,8 +721,8 @@ P:NPC {
       { id = "wy_3", text = "I worry about the recruits I send out and the ones I can't. Too few soldiers means every one I send goes alone, and alone is how they die." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see a full garrison here before I retire, recruit, every post manned and every patrol doubled. I'd sleep a whole night, for once." },
-      { id = "hp_2", text = "I hope some of the recruits I've trained go on to command, and remember to count before they charge. That's all I'd want for a legacy." },
+      { id = "hp_1", text = "Give me a full garrison here before I retire, recruit, every post manned and every patrol doubled. I'd sleep a whole night, for once." },
+      { id = "hp_2", text = "With luck, a few of the recruits I've trained will go on to command, and remember to count before they charge. That's all I'd want for a legacy." },
       { id = "hp_3", text = "I'd like to walk the valley one day without a sword on my hip. Just walk it, recruit, the way the brothers do, and see the river for what it is." },
     },
     favor = {
@@ -760,7 +760,7 @@ P:NPC {
     scourge = { { id = "tp_scourge", text = "Northshire was founded by clerics from Lordaeron, and the brothers still pray for that land every evening. Most of what they pray for is gone, recruit, and they know it." } },
     second_war = { { id = "tp_second_war", text = "The Abbey was a ruin in the Second War, and the Twilight's Hammer made a nest of it. We built it back stone by stone, and I'll not see it lost again, to kobolds or anyone else.", fx = { learn = { "twilights_hammer" } } } },
     holy_light = {
-      { id = "tp_holy_light", text = "I'm no priest, but I've seen the brothers mend men I'd given up for dead. The Light doesn't need my belief, recruit, but it has my respect." },
+      { id = "tp_holy_light", text = "Prayer was never my trade, but I've seen the brothers mend men I'd given up for dead. The Light doesn't need my belief, recruit, but it has my respect." },
       { id = "tp_holy_light2", when = { class = "PALADIN" }, text = "Good, a paladin. The Light needs more who'll carry it to the front instead of keeping it lit at home, and Brother Sammuel will see you right." },
     },
     silver_hand = { { id = "tp_silver_hand", text = "The Silver Hand was blessed in this kingdom's own faith, and some of its first knights learned their prayers right here under the Archbishop. They're scattered since Lordaeron fell, and we're all still paying for that loss." } },

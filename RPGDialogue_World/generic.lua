@@ -24,7 +24,7 @@ P:Generic {
     knows = {
       { id = "t_kn1", text = "I hear things, same as anyone, though I couldn't swear to all of it. Here's what I could tell you about." },
       { id = "t_kn2", text = "Not much gets past me in this place, and a fair bit gets past everyone else. Ask about any of this." },
-      { id = "t_kn3", text = "I'm no scholar, but I'm not deaf either, and these I can speak to, more or less." },
+      { id = "t_kn3", text = "Never had much schooling, but I'm not deaf either, and these I can speak to, more or less." },
       { id = "t_kn_night", when = { timeOfDay = "night" }, text = "It's late for talk, but I'll tell you what I've heard if you're quick about it." },
       { id = "t_kn_warm", when = { disposition = { min = 65 } }, text = "You've been decent to me, so I'll tell you what I know, and I won't even charge for it." },
       { id = "t_kn_cold", when = { disposition = { max = 34 } }, text = "I'll answer a question or two, but don't expect me to enjoy it." },

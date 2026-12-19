@@ -115,7 +115,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep it. Remembering him is no weakness.", next = "BACK", reply = "Maybe it isn't, and maybe I'll keep it a while longer. You talk like a friend of his would have.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Burn it once Ror is dead. Then let him go.", next = "BACK", reply = "Aye, that's the right order of things. When that beast is dead, I'll burn it and let the smoke carry him home.", fx = { align = { light = -1 } } },
+        { text = "Burn it once Ror is dead. Then let him go.", next = "BACK", reply = "You have the right of it. When that beast is dead, I'll burn it and let the smoke carry him home.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

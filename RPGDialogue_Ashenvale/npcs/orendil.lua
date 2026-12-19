@@ -213,7 +213,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm an herbalist with a healer's habits. I've spent more years kneeling in leaf litter than standing up, and I don't regret it." } },
+    background = { { id = "tp_bg", text = "Herbs are my trade, and healing my habit. I've spent more years kneeling in leaf litter than standing up, and I don't regret it." } },
     advice = { { id = "tp_ad", text = "Never pick a plant you can't name, friend. Ashenvale is generous, but it isn't always kind." } },
     sentinels = { { id = "tp_sentinels", text = "They're brave, all of them, and too few. Bring them your bandages if you've any to spare." } },
     elune = { { id = "tp_elune", text = "I pray to Elune while I work, mostly for patience with the roots. She seems to answer that prayer more than others." } },

@@ -110,7 +110,7 @@ P:NPC {
     },
     dd_blackwood = {
       lines = {
-        { id = "ddb_default", text = "That is the question that keeps me from sleep. The thistle bears' sickness looks nothing like the furbolgs' madness, but both began the same season, and the forest does not usually fall ill twice at once by chance." },
+        { id = "ddb_default", text = "That question keeps me from sleep. The thistle bears' sickness looks nothing like the furbolgs' madness, but both began the same season, and the forest does not usually fall ill twice at once by chance." },
       },
       choices = {
         { text = "Then whoever poisoned them should answer for it.", next = "BACK", reply = "If we ever find them, they will, and I will not stand in the Sentinels' way. Until then I tend what I can.", fx = { align = { order = 1 } } },
@@ -318,7 +318,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "I know bears better than I know people, but I listen to both. Ask, and I'll answer what I can." },
     },
-    background = { { id = "tp_bg", text = "I am a druid of the Circle, and I tend the beasts of this shore. Lately that means tending sick ones, and washing bear froth off my sleeves twice a day." } },
+    background = { { id = "tp_bg", text = "I tend the beasts of this shore for the Circle. Lately that means tending sick ones, and washing bear froth off my sleeves twice a day." } },
     advice = { { id = "tp_ad", text = "If a bear foams at the mouth, do not let it close on you, and wash any bite in the moonwell before you sleep." } },
     furbolgs = { { id = "tp_furbolgs", text = "Terenthis has the furbolgs and I have the bears, and I would not trade with him for anything." } },
     fel_moss = { { id = "tp_moss", text = "The bears do not eat it, so far as I can see, and that is why I doubt it is the whole story." } },
@@ -394,7 +394,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll supply Auberdine before I sell anywhere else.", next = "BACK", reply = "Then Auberdine will be grateful, hunter, and so will the Sentinels in winter. Every hide counts.", fx = { align = { honor = 1 } } },
-        { text = "I sell to whoever pays the most.", next = "BACK", reply = "I hope Auberdine pays well enough, then, because we need you. I will not beg.", fx = { align = { honor = -1 } } },
+        { text = "I sell to whoever pays the most.", next = "BACK", reply = "Then may Auberdine pay well enough, because we need you. I will not beg.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },

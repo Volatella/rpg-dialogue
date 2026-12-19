@@ -113,7 +113,7 @@ P:NPC {
         { id = "h_tools", when = { questDone = TODO_QUEST("The Lost Tools") }, text = "You brought the foreman's tools up from the lake bottom. Those chisels are older than Jess, and they cut truer than anything we could buy in Stormwind." },
         { id = "h_dwarf", when = { race = "Dwarf" }, text = "A dwarf, on my bridge! Your people built the Thandol Span, and I'd give a year's wages to know how they set those foundations." },
         { id = "h_gnome", when = { race = "Gnome" }, text = "A gnome! You'll be thinking of some machine to lift these stones, I expect, and I'll tell you now the foreman doesn't trust machines." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Now there's a pair of shoulders that'd carry a stone or two, though I'd guess you'd rather swing at the orcs who keep knocking our work down." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "That's a pair of shoulders that'd carry a stone or two, though I'd guess you'd rather swing at the orcs who keep knocking our work down." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Hunters know the hills, and you'll know there's more than orcs out there watching us work." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "You'll bless the foundations, I hope, because I've done everything else I can think of to keep them standing." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "You'll know about building things that last, I'd think, since your order's been standing longer than most bridges." },
@@ -202,7 +202,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, you made it back! Sit on the stone pile and tell me everything you fought, because Dmitri never lets me go anywhere." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I used to tell the others I wanted to be like you, but I've stopped saying it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hello again. I used to tell the others I wanted to be like you, but I've stopped saying it." },
     { id = "g_default", text = "Hello! Are you here to fight the gnolls? You look like you're here to fight the gnolls." },
     { id = "g_back", when = { metBefore = true }, text = "You came back, so tell me you fought something out there, because I've been dying to know!" },
   },
@@ -282,7 +282,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", text = "I'm Jess, and I carry stone for Foreman Oslow, which isn't very exciting, but it's for the bridge, and the bridge is important. Everyone says so, especially the foreman." },
-        { id = "h_bridge", when = { questDone = TODO_QUEST("The Everstill Bridge") }, text = "You're the one who got our iron back from the gnolls! I told everyone at the inn about it, and I made it sound even better than it was, I hope you don't mind." },
+        { id = "h_bridge", when = { questDone = TODO_QUEST("The Everstill Bridge") }, text = "It was you who got our iron back from the gnolls! I told everyone at the inn about it, and I made it sound even better than it was, I hope you don't mind." },
         { id = "h_rogue", when = { class = "ROGUE" }, text = "Are you one of Lucius's lot? He teaches the quiet trade down on the docks, and I'm not supposed to know about it, so please forget I asked." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Look at you! A real warrior, with real armour and everything! Is it heavy? It looks heavy, but I suppose you're used to it." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Ooh, a hunter, with a real beast and everything! Can it do tricks? I bet it can do tricks, and I bet it bites gnolls." },

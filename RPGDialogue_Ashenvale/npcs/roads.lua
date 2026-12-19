@@ -61,7 +61,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "If we have enough arrows and enough hands. Your spirits are welcome on the walls." } },
       choices = {
-        { text = "Then count me among your hands, Kayneth.", next = "BACK", reply = "Then I'll count you gladly, and the walls will hold a little longer. Elune bless your storms.", fx = { align = { order = 1 } } },
+        { text = "Then count me among your hands, Kayneth.", next = "BACK", reply = "I'll count you gladly, and the walls will hold a little longer. Elune bless your storms.", fx = { align = { order = 1 } } },
         { text = "Forest Song is lost. Retreat.", next = "BACK", reply = "Not while I can still draw a bow, it isn't. Go if you must, but Forest Song stands.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -230,7 +230,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a druid who ended up commanding a post, and Forest Song is the post nobody else wanted." } },
+    background = { { id = "tp_bg", text = "A druid has no business commanding a post, yet here I am, and Forest Song is the post nobody else wanted." } },
     warsong = { { id = "tp_warsong", text = "Forest Song sits closest to the Warsong lumber camps of anything we hold. I hear their saws every morning, and I count the trees I can see from my post." } },
     thrall = { { id = "tp_thrall", text = "Thrall is far away in Orgrimmar, and his Warsong are right here. I deal with what's right here." } },
     burning_legion = { { id = "tp_burning_legion", text = "There's a demon taint at the edge of this forest, near Felwood. If the Legion sends anything through, Forest Song will see it first." } },
@@ -609,7 +609,7 @@ P:NPC {
     tyrande = { { id = "tp_tyrande", text = "She's the elves' high priestess, the one who sends her Sentinels against our camps. She's a fierce enemy, and I'll not say otherwise." } },
     blackfathom = { { id = "tp_blackfathom", text = "Blackfathom's down the coast from Zoram'gar, and the naga and cultists there trouble us as much as anything. They don't care whose side we're on." } },
     voljin = { { id = "tp_voljin", text = "Vol'jin's trolls are good allies, and many serve at Zoram'gar. They've a long memory and a sharp spear." } },
-    _none = { { id = "tp_none", text = "I don't know. Ask someone who stays indoors more; an orc's work is out here with the blade." } },
+    _none = { { id = "tp_none", text = "No business of mine. Ask someone who stays indoors more; an orc's work is out here with the blade." } },
   },
 }
 
@@ -661,7 +661,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll hunt as they once did, with thanks.", next = "BACK", reply = "Good. The Earth Mother gives to those who remember to thank her.", fx = { align = { light = 1 } } },
-        { text = "Anger's as good a reason to hunt as any.", next = "BACK", reply = "I hope you learn otherwise. Anger is the door the sickness walked through.", fx = { align = { light = -1 } } },
+        { text = "Anger's as good a reason to hunt as any.", next = "BACK", reply = "May the Earth Mother teach you otherwise. Anger is the door the sickness walked through.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -801,7 +801,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I am a tauren druid, Yama's brother. I came to Ashenvale to listen to the forest's sickness, and the Thistlefur caged me for a bear." } },
+    background = { { id = "tp_bg", text = "Yama is my sister, and I walk the druid's path. I came to Ashenvale to listen to the forest's sickness, and the Thistlefur caged me for a bear." } },
     yama = { { id = "tp_yama", text = "My sister Yama keeps house for me at Splintertree Post. She worries more than she lets anyone see, and I give her too many reasons." } },
     thistlefur = { { id = "tp_thistlefur", text = "They starved me and they caged me, and still I do not blame them. The sickness took their minds before it took anything else." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw in the north have kept their minds, I am told. If the Thistlefur can be healed, perhaps their cousins will show us how." } },

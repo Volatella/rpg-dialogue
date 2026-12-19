@@ -364,7 +364,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "You're a better soldier than I was at your age, {class}, because you seem to know what you fight for. I had to lose everything before I learned that much." },
+      { id = "rg_1", text = "At your age I was a worse soldier than you, {class}, because you seem to know what you fight for. I had to lose everything before I learned that much." },
       { id = "rg_2", when = { fondness = "earned" }, text = "You have done right by me and asked nothing for it. A human did the same for me once in Lordaeron, and I have measured people by that ever since." },
       { id = "rg_3", when = { fondness = "values" }, text = "You keep your honor where I can see it, and you don't make a show of it. That is the kind of orc Thrall hoped to raise from the camps, whatever blood you carry." },
       { id = "rg_al", when = { alignment = { axis = "honor", min = 30 } }, text = "Your word holds, {name}, and the hall knows it. In the old Horde we had strength to spare and no word worth anything, so I value yours above most things here." },
@@ -386,8 +386,8 @@ P:NPC {
       { id = "wy_2", text = "Tirion Fordring is alone in the Plaguelands with the dead all around him, and I owe him my life. Every season I hear nothing, I fear the worst." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Rend fall, not for vengeance, but so the Blackrock name can mean something other than slavery to dragons. My clan deserves a better end than him." },
-      { id = "hp_2", text = "I hope one day to stand in front of Tirion again and tell him his mercy was not wasted. I would like to say it while we both still have breath." },
+      { id = "hp_1", text = "Before I die, I want to see Rend fall, not for vengeance, but so the Blackrock name can mean something other than slavery to dragons. My clan deserves a better end than him." },
+      { id = "hp_2", text = "Someday I mean to stand in front of Tirion again and tell him his mercy was not wasted. I would like to say it while we both still have breath." },
     },
     favor = {
       { id = "fv_1", text = "If you ever ride through the Plaguelands, look for an old man in a hut by the water and tell him Eitrigg still lives. That is all I would ever ask of you." },

@@ -178,7 +178,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello, dear, it's good to see you! Did you come over the bridge? Was my husband keeping warm out there?" },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Buy your thread, dear, and go; I've heard enough about you from the watch." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mm. Buy your thread, dear, and go; I've heard enough about you from the watch." },
     { id = "g_default", text = "Hello, dear! Thread, flint, a little something for the road? Have a look." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, you're here! Did you pass the bridge? Was my Ashlock still standing up straight?" },
   },
@@ -332,7 +332,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "Supplies, and who in town is running low on them." } },
-    background = { { id = "tp_bg", text = "I'm a Lakeshire girl who married a guard and opened a shop, and that's all." } },
+    background = { { id = "tp_bg", text = "I grew up in Lakeshire, married a guard and opened a shop, and that's all." } },
     advice = { { id = "tp_ad", text = "Always carry spare flint. Fire's the best friend you have out there." } },
     blackrock = { { id = "tp_blackrock", text = "Since they dug in at Stonewatch, my bandage thread sells faster than I can order it." } },
     guard_ashlock = { { id = "tp_ashlock", text = "My husband, dear, on the bridge. If he looks cold, tell him to put his scarf on." } },
@@ -642,6 +642,6 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Sharp knife, light hand. A torn hide's worth nothing." } },
     blackrock = { { id = "tp_blackrock", text = "They ride worgs and shoot at skinners. I keep to my canyon." } },
     clyde = { { id = "tp_clyde", text = "My kinsman. Works leather, the polite end of my trade." } },
-    _none = { { id = "tp_none", text = "I don't know, and I don't much care." } },
+    _none = { { id = "tp_none", text = "Couldn't tell you, and I don't much care." } },
   },
 }

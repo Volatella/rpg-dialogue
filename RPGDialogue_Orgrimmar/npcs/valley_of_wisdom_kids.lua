@@ -574,7 +574,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! You can be on my side this time, because I'm the night elves again and they need all the help they can get." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Don't step on the forest, and don't tell me who's winning, because I already know it isn't me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph, you. Don't step on the forest, and don't tell me who's winning, because I already know it isn't me." },
     { id = "br_g_default", text = "Careful, that pebble's a night elf, and she's hiding, so you're not supposed to see her." },
     { id = "br_g_back", when = { metBefore = true }, text = "You came back! Good, because I still say the war chief's rock is too tall, and nobody else will agree with me." },
     { id = "br_g_rocks", when = { questActive = TODO_QUEST("Rocks to Rests") }, text = "Are you getting rocks for Thra? Get some low ones, please, because the tall ones fall over when Migi leans on them." },

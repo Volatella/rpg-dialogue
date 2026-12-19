@@ -324,8 +324,8 @@ P:NPC {
       { id = "wy_2", text = "The naga are digging toward something beneath Eldarath that is older than anything I guard. I do not know what it is, and a dragon who does not know a thing is a very uncomfortable dragon." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see my flight gathered again one day, with the northern sky blue with wings as it was when I was young. I would even sit through my master's speeches for it." },
-      { id = "hp_2", text = "I hope that one day a mortal finds a Highborne relic and has the sense to leave it alone without my having to frighten them. I am not holding my breath, little one, though I have a great deal of breath." },
+      { id = "hp_1", text = "I long to see my flight gathered again one day, with the northern sky blue with wings as it was when I was young. I would even sit through my master's speeches for it." },
+      { id = "hp_2", text = "Someday, perhaps, a mortal will find a Highborne relic and have the sense to leave it alone without my having to frighten them. I am not holding my breath, little one, though I have a great deal of breath." },
     },
     favor = {
       { id = "fv_1", text = "If you see anyone carrying Highborne relics out of Eldarath, tell me where they went. I would rather hear it from you than find out from the explosion." },

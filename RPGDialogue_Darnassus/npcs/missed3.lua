@@ -177,7 +177,7 @@ P:NPC {
   },
   topics = {
     elune = { { id = "tp_elune", text = "Elune watches over the walkers and the wanderers. I would know, since I am both of them." } },
-    background = { { id = "tp_bg", text = "I was a novice of the Temple, long ago. Now I carry a satchel around it, and I am content." } },
+    background = { { id = "tp_bg", text = "Long ago, I was a novice of the Temple. Now I carry a satchel around it, and I am content." } },
     sisterhood_of_elune = { { id = "tp_sis", text = "I serve the Sisters still, in my fashion. I keep them in candles, which is no small thing on a moonless night." } },
     _none = { { id = "tp_none", text = "I do not know, {class}. Ask at the Temple, where the Sisters know a great deal more than I do." } },
   },
@@ -308,7 +308,7 @@ P:NPC {
     },
     x_st = {
       lines = {
-        { id = "xs1", text = "You are not wrong that Ashenvale needs eyes. But the Enclave is where the druids sleep and where the wounded come, and I have a knack for noticing the stranger who walks in quietly." },
+        { id = "xs1", text = "Ashenvale needs eyes, I grant you. But the Enclave is where the druids sleep and where the wounded come, and I have a knack for noticing the stranger who walks in quietly." },
       },
       choices = {
         { text = "Then guard the Enclave. Vengeance helps no one.", next = "BACK", reply = "That is what she taught me, and I am glad someone agrees.", fx = { align = { honor = 1 } } },
@@ -871,7 +871,7 @@ P:NPC {
     w_eater2 = {
       lines = {
         { id = "w_eater2_default", text = "Both, and I would not have it otherwise. I have fed a great many young ones on this terrace, and the hungry ones are the ones who come back from Ashenvale, more often than not. Those who pick at their plates are the ones I worry about." },
-        { id = "w_eater2_w1", when = { class = "WARRIOR" }, text = "You are a warrior, so eat while you can, and take a loaf with you when you go. I will not ask twice." },
+        { id = "w_eater2_w1", when = { class = "WARRIOR" }, text = "Eat while you can, warrior, and take a loaf with you when you go. I will not ask twice." },
       },
       choices = {
         { text = "I'll take the loaf.", next = "BACK", fx = { trait = { kind = 1 } } },
@@ -1025,7 +1025,7 @@ P:NPC {
   },
   topics = {
     tyrande = { { id = "tp_ty", text = "I took my oath at the High Priestess's own hands. I do not speak of her lightly, and neither should you." } },
-    background = { { id = "tp_bg", text = "I am a huntress of the Sentinels, and this patrol is my post. That is all you need to know of me." } },
+    background = { { id = "tp_bg", text = "This patrol is my post, and the Sentinels are my sisters. That is all you need to know of me." } },
     sentinels = { { id = "tp_sen", text = "We guard what remains to our people. We do it mounted, and we do not sleep on watch." } },
     _none = { { id = "tp_none", text = "That is no matter for the patrol. Ask at the Warrior's Terrace." } },
   },
@@ -1129,7 +1129,7 @@ P:NPC {
       },
       choices = {
         { text = "Forgive me. They're comrades, not tools.", next = "BACK", reply = "Better. She heard you, and I think she forgives you.", fx = { align = { light = 1 } } },
-        { text = "I'd say it to anyone. War has no room for sentiment.", next = "BACK", reply = "I hope you never fight beside a nightsaber, for its sake.", fx = { align = { light = -1 } } },
+        { text = "I'd say it to anyone. War has no room for sentiment.", next = "BACK", reply = "Then pray you never fight beside a nightsaber, for its sake.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1171,7 +1171,7 @@ P:NPC {
   },
   topics = {
     tyrande = { { id = "tp_ty", text = "The High Priestess rode a white saber into the War of the Ancients, they say. Every Sentinel's cat descends from that story." } },
-    background = { { id = "tp_bg", text = "I am a huntress of the Sentinels, and I ride the walkways of Darnassus with my saber." } },
+    background = { { id = "tp_bg", text = "My saber and I ride the walkways of Darnassus for the Sentinels." } },
     sentinels = { { id = "tp_sen", text = "We are the watch of the kaldorei, by day and by night. I am proud to ride among them." } },
     _none = { { id = "tp_none", text = "I cannot help you with that, and I cannot stop to try. Ask a Sentinel who is standing still." } },
   },
@@ -1304,7 +1304,7 @@ P:NPC {
     },
     x_st = {
       lines = {
-        { id = "xs1", text = "You sound like every priestess on the Temple steps. Is it really so wrong for me to want to choose my own road?" },
+        { id = "xs1", text = "Every priestess on the Temple steps says the same. Is it really so wrong for me to want to choose my own road?" },
       },
       choices = {
         { text = "Your elders have lived longer. Listen to them.", next = "BACK", reply = "I have been listening for two hundred years, and I am still here.", fx = { align = { order = 1 } } },
@@ -1691,7 +1691,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I am a Sentinel of the Sunblade family, and my post is the Temple of the Moon. I ask for no other." } },
+    background = { { id = "tp_bg", text = "My family is Sunblade, and my post is the Temple of the Moon. I ask for no other." } },
     sentinels = { { id = "tp_sen", text = "We are the watch of our people, and we see only as far as our eyes reach. That is why I ask travellers to look for us." } },
     warsong = { { id = "tp_ws", text = "They fell our forests in Ashenvale. I would know their numbers better than I do." } },
     _none = { { id = "tp_none", text = "I have no word of that, {class}. If you learn something, bring it to me." } },

@@ -133,7 +133,7 @@ P:NPC {
       lines = { { id = "wi_default", text = "Many young mages say so, and many young mages have scorched eyebrows. A bound enchantment works every day for a hundred years and never once burns down a library." } },
       choices = {
         { text = "Then restraint is the wiser path. I see that.", next = "BACK", reply = "Good. Come back when you are ready to practise it, and bring old things to unmake.", fx = { align = { order = 1 } } },
-        { text = "Power held back is power wasted.", next = "BACK", reply = "I hope you never learn otherwise the way my people did. The sea is very deep where the Well once stood.", fx = { align = { order = -1 } } },
+        { text = "Power held back is power wasted.", next = "BACK", reply = "May you never learn otherwise the way my people did. The sea is very deep where the Well once stood.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1062,7 +1062,7 @@ P:NPC {
     },
     fear = {
       big = true,
-      lines = { { id = "fe_default", text = "Some of the old warlords thought so, and their beasts turned on them at the worst moment. A wolf who fears you runs, and a wolf who trusts you stands." } },
+      lines = { { id = "fe_default", text = "Plenty of the old warlords thought so, and their beasts turned on them at the worst moment. A wolf who fears you runs, and a wolf who trusts you stands." } },
       choices = {
         { text = "Trust, then. A bond is stronger than a chain.", next = "BACK", reply = "Now you speak like a Wolfrunner. Bring your companion to me any time.", fx = { align = { honor = 1 } } },
         { text = "Fear works well enough, if you're strong.", next = "BACK", reply = "Then be very strong, and never sleep. I will feed your beast, and hope it forgives you.", fx = { align = { honor = -1 } } },
@@ -1212,7 +1212,7 @@ P:NPC {
           reply = "The oak would approve, and so do I. Watch your companions closely, and you will learn to see a healer running dry before she knows it herself.",
           fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll keep it for myself, unless the fight is lost.", next = "d_road",
-          reply = "That is the weaker tree's way, and it is not always wrong. But the forest that hoards its rain grows thin, little one.",
+          reply = "The weaker tree grows that way, and it is not always wrong. But the forest that hoards its rain grows thin, little one.",
           fx = { align = { light = -1 } } },
         { text = "Back to the road, Jannos.", next = "d_road" },
       },
@@ -1391,7 +1391,7 @@ P:NPC {
     w7_angelas2 = {
       lines = {
         { id = "w7_angelas2_l1", text = "Jewel, usually, who sits on the very map we are arguing over until we give up and go to bed. Angelas says the cat is the only true scholar in the house, since she has never once disturbed a relic." },
-        { id = "w7_angelas2_l2", when = { class = "WARRIOR" }, text = "You're a soldier, so you will take her side, I suspect. Most do. She says a scholar's curiosity has killed more Sentinels than the naga, and I cannot honestly say she is wrong." },
+        { id = "w7_angelas2_l2", when = { class = "WARRIOR" }, text = "Soldiers take her side, I suspect, and you will too. Most do. She says a scholar's curiosity has killed more Sentinels than the naga, and I cannot honestly say she is wrong." },
       },
       choices = {
         { text = "Jewel is wise.", next = "BACK", reply = "Wiser than either of us, and she knows it." },
@@ -1458,7 +1458,7 @@ P:NPC {
         { id = "ravenwind_flames_default", text = "They are not fire as a hearth knows it. Each is a small working of the builders' craft, bound to its stone, and the Stave of Equinex was made to gather them, as a key is made for one lock." },
       },
       choices = {
-        { text = "So someone must walk through the harpies to fetch it.", next = "ravenwind_walk", reply = "It is the only road, and I am a poor hand with a bow. I do not ask it lightly of anyone." },
+        { text = "So someone must walk through the harpies to fetch it.", next = "ravenwind_walk", reply = "There is no other road, and I am a poor hand with a bow. I do not ask it lightly of anyone." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1684,7 +1684,7 @@ P:NPC {
       },
       choices = {
         { text = "Then ask your questions, and keep a Sentinel at your back.", next = "BACK",
-          reply = "That is the most sensible thing anyone has said to me on this island, and the General would hate it. I may borrow it.",
+          reply = "Now that is the most sensible thing anyone has said to me on this island, and the General would hate it. I may borrow it.",
           fx = { align = { order = -1 }, opinion = { highborne = "study" } } },
         { text = "The Sentinels are right. Highborne who still cling to magic are a threat.", next = "BACK",
           reply = "I will not pretend otherwise. I only ask that we burn them knowing what we burn, and not out of habit.",
@@ -1704,7 +1704,7 @@ P:NPC {
   },
   topics = {
     knows = { { id = "tp_knows", text = "I know the eastern elves, the Highborne, and every league of one fugitive's road. Ask, and I shall try to be brief." } },
-    background = { { id = "tp_background", text = "I am a scholar of Darnassus, on loan to the General until my search is done. She tolerates me because I am quiet and I pay for my own lamp oil." } },
+    background = { { id = "tp_background", text = "Darnassus lent me to the General until my search is done. She tolerates me because I am quiet and I pay for my own lamp oil." } },
     highborne = { { id = "tp_highborne", text = "Brilliant, and vain, and ours. I study them so that we need not repeat them." } },
     quel_dorei = { { id = "tp_quel", text = "The Highborne's exiled children, who took their magic east and built another Well. I study them the way a healer studies a fever.", next = "quel" } },
     shendralar = { { id = "tp_shendralar", text = "The Highborne of Eldre'Thalas who never left. Feathermoon would rather they did not exist, and I would rather they answered my letters.", next = "shendralar" } },
@@ -2376,7 +2376,7 @@ P:NPC {
     plain = {
       big = true,
       lines = {
-        { id = "plain_default", text = "Some of the older Sentinels say the same, and they eat my honeyed bread while they say it. A warm meal reminds a soldier that there is something behind the wall worth guarding." },
+        { id = "plain_default", text = "Several of the older Sentinels say the same, and they eat my honeyed bread while they say it. A warm meal reminds a soldier that there is something behind the wall worth guarding." },
       },
       choices = {
         { text = "Comfort is worth fighting for. Feed them well.", next = "BACK", reply = "I shall go on feeding them with a clear conscience, then.", fx = { align = { light = 1 } } },
@@ -2567,7 +2567,7 @@ P:NPC {
         { id = "respect_default", text = "That is what the hurried ones say. I say that the beast gave its life, whether it wished to or not, and that careless work throws the gift into the dust." },
       },
       choices = {
-        { text = "Then honour it. Waste nothing and work it well.", next = "BACK", reply = "That is the whole of my teaching, in one breath. The rest is only stitches.", fx = { align = { honor = 1 } } },
+        { text = "Then honour it. Waste nothing and work it well.", next = "BACK", reply = "You have spoken the whole of my teaching in one breath. The rest is only stitches.", fx = { align = { honor = 1 } } },
         { text = "It's leather. Thanks and prayers don't make it stronger.", next = "BACK", reply = "Perhaps not. But the crafter who gives thanks works with more care, and care does make it stronger.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -2717,7 +2717,7 @@ P:NPC {
     matters = {
       big = true,
       lines = {
-        { id = "matters_default", text = "That is the orc's argument, and it is not a foolish one. But a rifle tells every ogre in the hills where you are standing, and a bow tells only the one it strikes." },
+        { id = "matters_default", text = "Spoken like an orc, and it is not a foolish argument. But a rifle tells every ogre in the hills where you are standing, and a bow tells only the one it strikes." },
       },
       choices = {
         { text = "Quiet and patient wins. I'd take the bow.", next = "BACK", reply = "Quiet and patient is how a tauren hunts, whatever you are. The rack is behind you.", fx = { align = { order = 1 } } },
@@ -3098,7 +3098,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_background", text = "I am a keeper of hippogryphs, as my mother was in Ashenvale. The General asked for someone who would not mind the quiet." } },
+    background = { { id = "tp_background", text = "I keep hippogryphs, as my mother did in Ashenvale. The General asked for someone who would not mind the quiet." } },
     advice = { { id = "tp_advice", text = "If you ride east from here, carry twice the water that you think you need. The Needles give none." } },
     grimtotem = { { id = "tp_grimtotem", text = "They hold the cliffs to the west and they watch us as I watch them. So far, watching has been enough." } },
     sentinels = { { id = "tp_b_sentinels", text = "The Sentinels here are few, and they know every stone of the pass. I would not trade them for a company from the city." } },

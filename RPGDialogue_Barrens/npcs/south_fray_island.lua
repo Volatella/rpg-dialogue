@@ -123,7 +123,7 @@ P:NPC {
     will2 = {
       lines = {
         { id = "wi2_default", text = "Don't stand in front of him, and don't trade blows while he's fresh. Wear him down and make him chase you round the grate, because a big man who's tired is just a heavy one." },
-        { id = "wi2_tauren", when = { race = "Tauren" }, text = "You're one of the few who could stand toe to toe with him, but don't, because he's counting on it. Wear him down first, and then put him on his back." },
+        { id = "wi2_tauren", when = { race = "Tauren" }, text = "Few could stand toe to toe with him like you could, but don't, because he's counting on it. Wear him down first, and then put him on his back." },
       },
       choices = { { text = "I'll remember that.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -215,7 +215,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite fighter! The crowd loves ya, pal, and I love what the crowd spends, so step right up and keep 'em happy." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Fights are on the left, bets are on the right, and the odds on you just got worse, pal, so don't complain." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Great, you again. Fights are on the left, bets are on the right, and the odds on you just got worse, pal, so don't complain." },
     { id = "g_hi", text = "Step right up, pal, fighters to the left and gamblers to the right, and everybody pays Twiggy!" },
     { id = "g_affray", when = { questActive = TODO_QUEST("The Affray") }, text = "There's our fighter! The crowd's warm, the odds are long, so get out there and lose slowly, pal, because slow losses sell drinks." },
     { id = "g_won", when = { questDone = TODO_QUEST("The Affray") }, text = "The one who beat Big Will! You cost me a fortune, pal, and I've never been prouder of a customer." },

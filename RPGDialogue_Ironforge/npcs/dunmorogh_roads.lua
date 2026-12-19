@@ -49,7 +49,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Somethin' big from the high snows, an' Tundra MacGrann swears it's a yeti, though he swears a lot o' things. It comes at night, takes one ram an' leaves the rest screamin', an' I've a ranch tae run in the mornin'." } },
       choices = {
-        { text = "I'll stand by the pen tonight, and every night it comes.", next = "BACK", reply = "Then I'll put the kettle on an' leave the lantern lit, an' if the beast comes, ye'll have the whole ranch cheerin' ye on from behind the fence.", fx = { align = { order = 1 } } },
+        { text = "I'll stand by the pen tonight, and every night it comes.", next = "BACK", reply = "Bless ye. I'll put the kettle on an' leave the lantern lit, an' if the beast comes, ye'll have the whole ranch cheerin' ye on from behind the fence.", fx = { align = { order = 1 } } },
         { text = "I'll go up into the snows and find its den.", next = "BACK", reply = "Up intae the snows, is it? I'll no' stop ye, but take a coat an' a friend, for the high snows have swallowed braver dwarves than both of us.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -224,7 +224,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hullo, hullo! It's my favourite face in all the snow, an' ye're no' even wearin' fur. Come an' sit, the fire's almost warm." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'd offer ye a seat, but the bear took my food, an' frankly ye've no' done much tae win the fire either." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Och, it's you again. I'd offer ye a seat, but the bear took my food, an' frankly ye've no' done much tae win the fire either." },
     { id = "g_snow", text = "Hullo there! Ye're the first face I've seen all week that wasnae covered in fur." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it's you again! Come warm yer hands by the fire, such as it is." },
   },
@@ -708,7 +708,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Every dwarf should carry a gun, an' priests most o' all, for ye're the ones the trolls aim at first. Ye can heal the lads after, but first ye've tae live long enough, an' that's where I come in." } },
       choices = {
         { text = "My faith is protection enough. I'll leave the guns to you.", next = "BACK", reply = "Faith's a fine thing, but faith never stopped a troll's spear, an' I'd rather see ye walk back than be carried, so think on it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "You're right. Faith and a good barrel are both worth having.", next = "BACK", reply = "Now there's a wise priest, an' I'll sell ye somethin' light, so ye can still bless yer lads wi' both hands when the shootin's done.", fx = { align = { light = -1 } } },
+        { text = "You're right. Faith and a good barrel are both worth having.", next = "BACK", reply = "Spoken like a wise priest, an' I'll sell ye somethin' light, so ye can still bless yer lads wi' both hands when the shootin's done.", fx = { align = { light = -1 } } },
         { text = "Let me look at the rack instead.", next = "BACK" },
       },
     },

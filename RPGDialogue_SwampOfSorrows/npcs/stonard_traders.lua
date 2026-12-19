@@ -130,7 +130,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, or just the food?" },
-        { id = "h_again2", text = "I'm not going anywhere till the stock's sold." },
+        { id = "h_again2", text = "Stock's not sold yet, so I'm staying put." },
       },
       choices = {
         { text = "Tok'Kar did mention you, actually.", next = "dd_surplus", when = { questDone = TODO_QUEST("Lack of Surplus") } },
@@ -439,7 +439,7 @@ P:NPC {
       },
     },
     ht_honour = {
-      lines = { { id = "hthonour_default", text = "Now that's a warrior talking. I always tell a buyer where the blade came from, so he knows what kind of foe he's carrying. An axe with a story hits harder, and don't let anyone tell you different." } },
+      lines = { { id = "hthonour_default", text = "A true warrior's question. I always tell a buyer where the blade came from, so he knows what kind of foe he's carrying. An axe with a story hits harder, and don't let anyone tell you different." } },
       choices = {
         { text = "Then tell me the story with every sale.", next = "BACK", reply = "Every sale, and twice for the good ones.", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
@@ -934,7 +934,7 @@ P:NPC {
         { id = "cr_default", text = "Ogromm's hunters, mostly, and anyone else with a spear and a death wish. The sawtooth crocolisks in the south marsh have the best hides, because they're the oldest and the meanest, and every hide I cure cost somebody a bad afternoon." } },
       choices = {
         { text = "Then pay the hunters more. They take the risk.", next = "BACK", fx = { align = { order = -1 } },
-          reply = "You sound like the hunters. I pay what Ruag sets, and Ruag sets it low." },
+          reply = "That's what the hunters say. I pay what Ruag sets, and Ruag sets it low." },
         { text = "They hunt for the Horde, not for coin. That's enough.", next = "BACK", fx = { align = { order = 1 } },
           reply = "Tell that to Ogromm, if you like your ears where they are. Hunters eat coin, same as grunts." },
         { text = "I'd like to talk about something else.", next = "BACK" },

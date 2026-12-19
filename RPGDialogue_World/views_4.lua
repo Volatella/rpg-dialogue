@@ -166,7 +166,7 @@ P:Views { topic = "ahn_qiraj", views = {
     { id = "b", when = { race = "NightElf" }, text = "Your people tried that once, in the War of the Shifting Sands. They won by walling it up, and even that nearly broke them.", fx = { affinity = -1 } },
   } },
   { id = "relics", text = "A city that old must be full of things worth finding.", fx = { opinion = { ahn_qiraj = "profit" }, trait = { curious = 1 } }, replies = {
-    { id = "a", when = { race = "Dwarf" }, text = "Aye, that's the Explorers' League talking in you. Brann would sell his boots for a week inside those walls.", fx = { affinity = 1 } },
+    { id = "a", when = { race = "Dwarf" }, text = "Spoken like the Explorers' League itself. Brann would sell his boots for a week inside those walls.", fx = { affinity = 1 } },
     { id = "b", text = "Full of things, aye, and most of them have more legs than you'd like. Ask the dig teams who came back from the hives." },
   } },
 } }
@@ -331,7 +331,7 @@ P:Views { topic = "forsaken", views = {
   } },
   { id = "doubt_h", when = { faction = "Horde" }, text = "I don't trust the dead in our Horde. They're keeping secrets in those vaults.", fx = { opinion = { forsaken = "distrust" }, trait = { skeptical = 1 }, align = { honor = 1 } }, replies = {
     { id = "a", when = { race = "Scourge" }, text = "Everyone keeps secrets. Your people simply keep theirs better, and the living find that rude.", fx = { affinity = -1 } },
-    { id = "b", text = "You're not the only one, and some of the grunts say it louder. Thrall took them in, though, so we hold our tongues." },
+    { id = "b", text = "Plenty of grunts say it louder than you. Thrall took them in, though, so we hold our tongues." },
   } },
   { id = "pity", when = { faction = "Alliance" }, text = "They were the people of Lordaeron once. I can't help pitying them.", fx = { opinion = { forsaken = "pity" }, trait = { kind = 1 }, align = { light = 1, order = -1 } }, replies = {
     { id = "a", text = "Pity them from a distance, then. Whatever they were, they've taken the Horde's side and the Undercity's poisons with it." },

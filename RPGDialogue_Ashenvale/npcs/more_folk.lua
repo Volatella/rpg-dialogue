@@ -640,7 +640,7 @@ P:NPC {
     advice = { { id = "tp_advice", text = "Take more bandages into the Gulch than you think you need, and then take two more. I've never had anyone come back and complain of too many." } },
     background = { { id = "tp_bg", text = "I keep the Silverwing stores full. How I do that is my own affair." } },
     warsong = { { id = "tp_warsong", text = "The Warsong orcs cut our trees in the Gulch. We cut them back." } },
-    _none = { { id = "tp_none", text = "I don't know, and I don't care, as long as it's not in my crates." } },
+    _none = { { id = "tp_none", text = "Haven't the faintest, and I don't care, as long as it's not in my crates." } },
   },
 }
 
@@ -800,7 +800,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I hold the tunnel at Silverwing Grove and send fighters into Warsong Gulch." } },
     warsong = { { id = "tp_warsong", text = "The Warsong cut our forest for their war. We stop them in the Gulch." } },
     sentinels = { { id = "tp_sentinels", text = "The Silverwing Sentinels hold this grove and the Gulch beyond it. We do not yield." } },
-    _none = { { id = "tp_none", text = "I don't know, and the Gulch doesn't care. Bring me a talisman." } },
+    _none = { { id = "tp_none", text = "That doesn't matter, and the Gulch doesn't care. Bring me a talisman." } },
   },
 }
 
@@ -901,7 +901,7 @@ P:NPC {
       },
     },
     tailor = {
-      lines = { { id = "tl_default", text = "It is the best you will find between Auberdine and the Barrens, which I admit is not the boast it might be. The fine thread comes from Darnassus when the carts get through, and the coarse I get wherever I can, so buy the fine while I have it." } },
+      lines = { { id = "tl_default", text = "You will find none better between Auberdine and the Barrens, which I admit is not the boast it might be. The fine thread comes from Darnassus when the carts get through, and the coarse I get wherever I can, so buy the fine while I have it." } },
       choices = { { text = "I'll remember that. Something else.", next = "BACK" } },
     },
     hello = {
@@ -978,7 +978,7 @@ P:NPC {
     warsong = { { id = "tp_warsong", text = "The Warsong have cut the eastern road, and every week it costs me a little more to stock the same shelf. I would send the orcs the difference, if I thought they could read a bill." } },
     advice = { { id = "tp_advice", text = "Buy your thread and flux here before you go east or south, because there is not another honest trade counter until the Barrens, and that one belongs to the Horde." } },
     background = { { id = "tp_bg", text = "I sell trade goods in Astranaar. Rare things, too, if you ask." } },
-    _none = { { id = "tp_none", text = "I don't know. Ask me about thread and I'll do better." } },
+    _none = { { id = "tp_none", text = "That's not my trade. Ask me about thread and I'll do better." } },
   },
 }
 
@@ -1025,7 +1025,7 @@ P:NPC {
     },
     x5_ask2 = {
       lines = {
-        { id = "x5_ask2_default", text = "Then I'll know you next time, friend, by what you reach for on the sill. I can tell a great deal about Astranaar by which loaves go first, and lately it's the dark ones, for everyone's going out." },
+        { id = "x5_ask2_default", text = "I'll know you next time, friend, by what you reach for on the sill. I can tell a great deal about Astranaar by which loaves go first, and lately it's the dark ones, for everyone's going out." },
       },
       choices = {
         { text = "Then I'll take one for the road.", next = "BACK" },
@@ -1113,7 +1113,7 @@ P:NPC {
     faring = {
       lines = { { id = "fa_default", text = "Bravely. The Horde press from the east and the Thistlefur from the north, and the satyrs lurk in the woods, and still the town stands. I bake more every week, because the Sentinels come back hungrier every week." } },
       choices = {
-        { text = "The town will hold. I'm sure of it.", next = "BACK", reply = "I hope so, friend. I've no wish to bake anywhere else.", fx = { align = { light = 1 } } },
+        { text = "The town will hold. I'm sure of it.", next = "BACK", reply = "From your lips to Elune's ears, friend. I've no wish to bake anywhere else.", fx = { align = { light = 1 } } },
         { text = "It won't hold forever. Prepare.", next = "BACK", reply = "Perhaps not. But I'll bake until it doesn't.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1331,18 +1331,18 @@ P:NPC {
     w_velinde2 = {
       lines = {
         { id = "w_velinde2_default", text = "I told her she would come back changed, and she laughed and said that was the point. I have thought about that laugh every night since she went quiet. I think she knew what Felwood would ask of her, and went anyway." },
-        { id = "w_velinde2_w1", when = { class = "PRIEST" }, text = "You are a priestess, or something like one. Tell me honestly: can faith carry someone too far? I need to know what I am looking for." },
+        { id = "w_velinde2_w1", when = { class = "PRIEST" }, text = "You walk a priest's path, or something like one. Tell me honestly: can faith carry someone too far? I need to know what I am looking for." },
       },
       choices = {
         { text = "Faith carried her where she needed to go.", next = "BACK", fx = { align = { light = 1 } }, reply = "I want to believe that. Help me find out if it is true." },
-        { text = "Faith can blind you.", next = "BACK", fx = { align = { light = -1 } }, reply = "It is the very thing I fear most, and I am ashamed of fearing it." },
+        { text = "Faith can blind you.", next = "BACK", fx = { align = { light = -1 } }, reply = "I fear that more than anything, and I am ashamed of fearing it." },
         { text = "Let's speak of something else, Sentinel.", next = "BACK" },
       },
     },
   },
 
   topics = {
-    background = { { id = "tp_background", text = "I am a Sentinel of Silverwind Refuge, on Mystral Lake. I keep the watch here, and I keep looking for one of ours who is missing." } },
+    background = { { id = "tp_background", text = "Silverwind Refuge, on Mystral Lake, is my post. I keep the watch here, and I keep looking for one of ours who is missing." } },
     sentinels = { { id = "tp_sentinels", text = "We are spread thin from Darkshore to the Barrens, and every post is short of hands. A Sentinel learns early to do the work of three." } },
     warsong = { { id = "tp_warsong", text = "The Warsong ride past us to Splintertree as if the road were theirs. One day we shall have the numbers to tell them otherwise." } },
     advice = { { id = "tp_advice", text = "Do not go into the Howling Vale after dark, and do not go alone. What hunts there hunts in packs." } },
@@ -1514,7 +1514,7 @@ P:NPC {
     dark_strand = { { id = "tp_dark_strand", text = "Hooded cultists at the Tower of Althalaxx, robbing my road. Delgren means to end them, and I mean to help him." } },
     furbolgs = { { id = "tp_furbolgs", text = "The Thistlefur to the east have gone the way of the Blackwood in Darkshore. Two of mine are abed with the proof of it." } },
     advice = { { id = "tp_advice", text = "Travel the Darkshore road by day and in company. I am tired of sending search parties." } },
-    _none = { { id = "tp_none", text = "That is not something I can answer from this post. Ask in Astranaar, where they have the leisure to know things." } },
+    _none = { { id = "tp_none", text = "I cannot answer that from this post. Ask in Astranaar, where they have the leisure to know things." } },
   },
 }
 
@@ -1711,7 +1711,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look who's back, my favourite customer! Pull up a crate, pal, and let's talk business; you always bring somethin' worth invoicing." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Business is business, pal, so if you're buyin', buy, and if you're not, you're blockin' my stock." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Right, you. Business is business, pal, so if you're buyin', buy, and if you're not, you're blockin' my stock." },
     { id = "g_hello", text = "Hey, hey, a customer! Or a courier, I'm not fussy, pal, I've got work for both." },
     { id = "g_back", when = { metBefore = true }, text = "Look who's back! Tell me you brought me somethin' I can put on an invoice." },
     { id = "g_active", when = { questActive = TODO_QUEST("Satyr Horns") }, text = "Horns, friend, sixteen of 'em, and try to keep 'em in one piece. A chipped horn's a discounted horn." },
@@ -1825,7 +1825,7 @@ P:NPC {
       },
       choices = {
         { text = "Hold the blades. They pay or they don't cut.", next = "BACK", reply = "Policy exactly, friend, and I'm stickin' to it. Glory doesn't cover axle grease.", fx = { align = { order = 1 } } },
-        { text = "Give them the blades. The Horde's good for it.", next = "BACK", reply = "You sound like Kuray'bin! Tell ya what, you co-sign and I'll think about it.", fx = { align = { order = -1 } } },
+        { text = "Give them the blades. The Horde's good for it.", next = "BACK", reply = "Ha, that's Kuray'bin's line! Tell ya what, you co-sign and I'll think about it.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -2255,7 +2255,7 @@ P:NPC {
     warsong = { { id = "tp_warsong", text = "Orc axes leave a clean straight cut at the shoulder. I've seen enough of them now to know the smith by the notch." } },
     satyrs = { { id = "tp_satyrs", text = "Satyr fire scorches leather past mending. If you go to Xavian, don't wear anything you're fond of." } },
     dark_strand = { { id = "tp_dark_strand", text = "The cultists up at the tower wear robes, so they're no customers of mine. I only see what they do to other people's armor." } },
-    elune = { { id = "tp_elune", text = "I'm not much for the Temple, but I say a word at the moonwell before a big order. It can't hurt the stitching." } },
+    elune = { { id = "tp_elune", text = "The Temple never saw much of me, but I say a word at the moonwell before a big order. It can't hurt the stitching." } },
     background = { { id = "tp_background", text = "I sell leather armor in Astranaar. I can usually tell you where you've been before you tell me." } },
     furbolgs = { { id = "tp_furbolgs", text = "I mend more Thistlefur claw-marks than anything else. They never used to come south of the road." } },
     sentinels = { { id = "tp_sentinels", text = "They're prouder than they are well supplied, just now. I do what I can, quietly." } },
@@ -2438,7 +2438,7 @@ P:NPC {
     w_answer2 = {
       lines = {
         { id = "w_answer2_default", text = "I believe he believed it, which is all I ask. I write every answer in a book, and the book disagrees with itself on every page. A priestess, a druid and three mages have each told me something different about the same candle." },
-        { id = "w_answer2_w1", when = { class = "MAGE" }, text = "You are a mage, so you can settle it for me, perhaps. What does the powder do, in your own words? I have a fresh page ready." },
+        { id = "w_answer2_w1", when = { class = "MAGE" }, text = "A mage could settle it for me, perhaps. What does the powder do, in your own words? I have a fresh page ready." },
       },
       choices = {
         { text = "Every answer is a piece of truth.", next = "BACK", fx = { trait = { curious = 1 } } },
@@ -2503,7 +2503,7 @@ P:NPC {
     },
     x5_ask2 = {
       lines = {
-        { id = "x5_ask2_default", text = "Then I'll tell Raene, and she'll weigh it with what her own scouts saw. Quiet roads worry me more than busy ones, because it means someone is waiting." },
+        { id = "x5_ask2_default", text = "Raene will hear of it, and she'll weigh it with what her own scouts saw. Quiet roads worry me more than busy ones, because it means someone is waiting." },
       },
       choices = {
         { text = "I'll keep my eyes open.", next = "BACK" },
@@ -3566,7 +3566,7 @@ P:NPC {
     w_odd2 = {
       lines = {
         { id = "w_odd2_default", text = "The salt was gone in the morning, and there was a small carved kodo where it had been. I have it on my shelf. I have never told the Sentinels, and I would thank you not to, either." },
-        { id = "w_odd2_w1", when = { race = "Tauren" }, text = "You are one of his people. If you know a tauren who carves little kodos, tell him the elf by the salt still has his gift." },
+        { id = "w_odd2_w1", when = { race = "Tauren" }, text = "His people are your people. If you know a tauren who carves little kodos, tell him the elf by the salt still has his gift." },
       },
       choices = {
         { text = "Your secret's safe.", next = "BACK", fx = { trait = { discreet = 1 } } },
@@ -4388,7 +4388,7 @@ P:NPC {
     },
     lives2 = {
       lines = {
-        { id = "lives2_default", text = "It is the reason for every hour that I make them stand in the mud. They hate me for it. I let them. I had rather be hated by a living hunter than be mourned over by a fond one. Do you think that too hard a way to teach?" },
+        { id = "lives2_default", text = "For that reason I make them stand in the mud, hour after hour. They hate me for it. I let them. I had rather be hated by a living hunter than be mourned over by a fond one. Do you think that too hard a way to teach?" },
       },
       choices = {
         { text = "No. Hard drill is a kindness, in a war.", next = "BACK", reply = "At my mark you would have done well. Few of them think so until afterward.", fx = { align = { order = 1 } } },
@@ -4853,7 +4853,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_background", text = "I am the butcher at Silverwind Refuge. I turn what the hunters bring into something that a Sentinel can carry." } },
+    background = { { id = "tp_background", text = "The hunters of Silverwind Refuge bring their kills to me, and I turn them into something a Sentinel can carry." } },
     warsong = { { id = "tp_warsong", text = "East of here the Warsong have hunted the wood empty. Our hunters go twice as far for a stag as they did." } },
     sentinels = { { id = "tp_sentinels", text = "The Sentinels call my smoked venison bark, and then they ask for more of it. I take that as praise." } },
     advice = { { id = "tp_advice", text = "Cook low and slow over hardwood, and never boil a bear. And smell the meat at the bone before you buy." } },
@@ -5039,7 +5039,7 @@ P:NPC {
     sentinels = { { id = "tp_sentinels", text = "They kill from where you are not looking. I plan against them as I would against orcs, and that is high praise." } },
     ashenvale = { { id = "tp_ashenvale", text = "This forest has more timber in one valley than all of Durotar. That is the whole reason we are here." } },
     advice = { { id = "tp_advice", text = "Strike at what your enemy must defend. Then, for once, he has to stand where you can see him." } },
-    _none = { { id = "tp_none", text = "That is not on my map. Ask Kaylisk at the inn, or Senani, if it concerns the forest." } },
+    _none = { { id = "tp_none", text = "My map does not show it. Ask Kaylisk at the inn, or Senani, if it concerns the forest." } },
   },
 }
 
@@ -5214,7 +5214,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_background", text = "I am a dryad of Aessina's shrine, in Ashenvale. My sisters and I tend it, all but the one who wanders." } },
+    background = { { id = "tp_background", text = "Aessina's shrine, here in Ashenvale, is my home. My sisters and I tend it, all but the one who wanders." } },
     twilights_hammer = { { id = "tp_twilights_hammer", text = "There are people in dark robes at the Master's Glaive who pray to things under the earth. My sister went to look at them." } },
     satyrs = { { id = "tp_satyrs", text = "A satyr killed Illiyana's friend Anilia. She has not been gentle since, and I do not blame her." } },
     warsong = { { id = "tp_warsong", text = "The cutting to the east hurts Aessina. I can hear it in how slowly she breathes." } },

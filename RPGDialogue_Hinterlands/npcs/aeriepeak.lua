@@ -490,7 +490,7 @@ P:NPC {
     },
     confide = {
       { id = "cf_1", text = "Every night at the bar I drink one tae Kurdran an' the riders who went through the Dark Portal an' never came back. Nobody asks why, an' I've never told 'em." },
-      { id = "cf_2", text = "I was a rider long before I was a Thane, an' I'd go back tae it in a heartbeat. Thanin' is mostly listenin' tae folk complain about feed prices." },
+      { id = "cf_2", text = "I rode gryphons long before I was a Thane, an' I'd go back tae it in a heartbeat. Thanin' is mostly listenin' tae folk complain about feed prices." },
     },
     trust = {
       { id = "tr_1", text = "Trust any rider in Aerie Peak wi' yer life, for they'd trust ye wi' theirs. Trust Talonaxe wi' the gryphons an' Fraggar wi' the spirits, an' ye'll no' go far wrong." },
@@ -506,7 +506,7 @@ P:NPC {
       { id = "wy_2", text = "That the young riders think the Wildhammer are a story from the Second War an' no' a living clan. I worry they'll forget what we fought fer, an' why." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope tae see every troll tribe in the Hinterlands driven back intae the dark, an' my riders flyin' over a land at peace. Then I'll drink fer a month!" },
+      { id = "hp_1", text = "Some day I'll see every troll tribe in the Hinterlands driven back intae the dark, an' my riders flyin' over a land at peace. Then I'll drink fer a month!" },
       { id = "hp_2", text = "I hope tae see a Wildhammer flag over Grim Batol again some day, though I know it's a fool's hope. A dwarf can dream, cannae he?" },
     },
     favor = {
@@ -1110,7 +1110,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Maybe, if neither one tries tae own the other. The Light mends what's broken in a body an' the spirits mend what's broken in the land, an' the Vilebranch have bled both dry up at their altars." } },
       choices = {
-        { text = "Each to its own work. Neither should rule the other.", next = "BACK", reply = "Aye, that's the way o' it. Ye'd make a fine healer at the Peak.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Each to its own work. Neither should rule the other.", next = "BACK", reply = "That's the way o' it, sure enough. Ye'd make a fine healer at the Peak.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "The Light answers to no spirit. It stands above them all.", next = "BACK", reply = "The spirits were here before yer Light had a name, but I'll no' fight ye over it. Heal well.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1312,7 +1312,7 @@ P:NPC {
       },
       choices = {
         { text = "Ironforge ale, and I'll fight anyone who disagrees.", next = "BACK", reply = "Ha! Sit down, sit down, I'll no' have a brawl over Thunderbrew. Ye can have yer cellar-water, an' I'll pity ye quietly.", fx = { align = { order = 1 } } },
-        { text = "Wildhammer honey ale. No contest.", next = "BACK", reply = "Now that's a guest wi' taste! Drink up, an' don't let the riders hear ye; they'll want ye at their table till dawn.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Wildhammer honey ale. No contest.", next = "BACK", reply = "There's a guest wi' taste! Drink up, an' don't let the riders hear ye; they'll want ye at their table till dawn.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else, Thulfram.", next = "BACK" },
       },
     },

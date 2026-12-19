@@ -267,7 +267,7 @@ P:NPC {
       lines = { { id = "al_default", text = "That the army stands with Lakeshire and I'd carry his words to the throne. The rest I wrote in confidence. Don't break the seal on the road." } },
       choices = {
         { text = "I wouldn't.", next = "BACK", reply = "Good. Carry it straight to Lakeshire, and the Magistrate will thank you.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I make no promises about seals, General.", next = "BACK", reply = "Then I'll find another courier, and you'll hand that letter back. Seals are a soldier's word.", fx = { align = { honor = -1 } } },
+        { text = "I make no promises about seals, General.", next = "BACK", reply = "In that case I'll find another courier, and you'll hand that letter back. Seals are a soldier's word.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -442,7 +442,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "You're a credit to the Alliance, {name}, and I say that having read the reports of a great many who weren't. You've conducted yourself as well as any officer under my command." },
+      { id = "rg_1", text = "Credit to the Alliance, that's what you are, {name}, and I say that having read the reports of a great many who weren't. You've conducted yourself as well as any officer under my command." },
       { id = "rg_2", text = "You've done what my soldiers would have done, if the Keep had ever let me send them. That earns more of my respect than a medal could." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "Your name keeps turning up in letters from the provinces, and always next to the word thanks. I've learned to read those letters first." },
       { id = "rg_order", when = { alignment = { axis = "order", min = 30 } }, text = "You respect the chain of command even when it fails you, which is the hardest discipline there is. I know, because I practise it every day." },
@@ -469,7 +469,7 @@ P:NPC {
       { id = "wy_3", text = "I worry that I've grown too good at obeying, {name}. A younger man would have marched on the Stockade without leave and been hanged a hero." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to march the Army west one day and clear Westfall from the Jangolode to the sea. I've had the plan drawn up for a year, and I keep it current." },
+      { id = "hp_1", text = "Give me the soldiers, and I'll march the Army west and clear Westfall from the Jangolode to the sea. I've had the plan drawn up for a year, and I keep it current." },
       { id = "hp_2", text = "I hope to see the King ride back through this gate, and hand him the Army in better shape than he left it. I'm failing at the second part, but I haven't given up." },
       { id = "hp_3", text = "I'd like to retire to a small house near Lakeshire, of all places, and fish the lake. I was stationed there as a young man, and it was the happiest year of my life." },
     },
@@ -508,7 +508,7 @@ P:NPC {
       { id = "tp_valley_of_heroes", text = "The Valley of Heroes is Stormwind's front door, and I've stood guard over it since the day the statues went up. Those heroes gave everything, and I'll not let anyone pass beneath them who means the city harm." },
       { id = "tp_valley_of_heroes2", when = { disposition = { min = 65 } }, text = "I knew some of the people those statues are carved for, and they weren't marble then, only tired soldiers. I walk the Valley at dawn to say good morning to them, and I'd thank you not to tell anyone." },
     },
-    second_war = { { id = "tp_second_war", text = "I was a captain in the Second War, and I watched the Horde break against Lordaeron's walls. We won, and we paid for it in lives I can still count, and I still count them." } },
+    second_war = { { id = "tp_second_war", text = "In the Second War I was a captain, and I watched the Horde break against Lordaeron's walls. We won, and we paid for it in lives I can still count, and I still count them." } },
     the_stockade = { { id = "tp_the_stockade", text = "The prisoners have the Stockade, and I've told the Keep that I can take it back in an afternoon if they'll let me. They won't let me, and I'm told it's for reasons above my rank." } },
     deadmines = { { id = "tp_deadmines", text = "The Defias have a nest under Moonbrook, and Stoutmantle's been asking for soldiers to clear it out for months. I've none to send, and I've told him so, and he still writes every week." } },
     thrall = { { id = "tp_thrall", text = "Thrall's orcs keep to Kalimdor, and he's made peace with Theramore, and I'm told I'm to treat that as good news. I'll treat it as good news when the Blackrock in Redridge hear about it." } },
@@ -581,7 +581,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Renzik pays for results, chum, and a cat nobody notices gets results nobody can trace, which is the most expensive kind there is. But you'd be workin' for Renzik, not for some tree, so if the tree calls, you tell it to wait its turn like every other client." } },
       choices = {
         { text = "The forest comes first, Renzik. Your coin won't change that.", next = "BACK", reply = "Sure, sure, the trees, Renzik respects the trees. But the trees don't pay, chum, and Renzik does.", fx = { align = { honor = 1 } } },
-        { text = "Pay me well enough and the trees can wait.", next = "BACK", reply = "Now that's a druid Renzik can work with! Trees ain't gonna miss ya for a week or two, pal.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Pay me well enough and the trees can wait.", next = "BACK", reply = "Finally, a druid Renzik can work with! Trees ain't gonna miss ya for a week or two, pal.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -777,7 +777,7 @@ P:NPC {
       },
       choices = {
         { text = "Understood, Major. I'll keep my hands in sight.", next = "BACK", reply = "Good. Keep them there, and we'll get along.", fx = { align = { order = 1 } } },
-        { text = "Your reports tell half of it, Major.", next = "BACK", reply = "Then I'll read the other half too, and I'll keep both eyes on you while I do.", fx = { align = { order = -1 } } },
+        { text = "Your reports tell half of it, Major.", next = "BACK", reply = "I'll read the other half too, and keep both eyes on you while I do.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Major.", next = "BACK" },
       },
     },
@@ -915,7 +915,7 @@ P:NPC {
       },
     },
     conduct_court = {
-      lines = { { id = "cc_default", text = "Some of the court forget it. You won't. I notice who forgets, and I don't forget who forgets." } },
+      lines = { { id = "cc_default", text = "Half the court forgets it. You won't. I notice who forgets, and I don't forget who forgets." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     farren = {
@@ -965,7 +965,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my regular! I set a warm loaf aside this morning, hoping you'd come by." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The bread's on the board and the price is on the bread, so take it or leave it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Morning, then. The bread's on the board and the price is on the bread, so take it or leave it." },
     { id = "g_bread", text = "Bread, friend? Best price in the Trade District, and I'll stand behind every crust." },
   },
 

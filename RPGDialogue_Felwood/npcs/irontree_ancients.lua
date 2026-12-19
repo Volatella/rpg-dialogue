@@ -347,7 +347,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "I know quivers and sinew and the Irontree Woods, and my two brothers, of whom I know far too much." } },
-    background = { { id = "tp_bg", text = "I am an Ancient of Lore who died at Hyjal and stayed, though Vartrus tells it better and at greater length." } },
+    background = { { id = "tp_bg", text = "I died at Hyjal and stayed, though Vartrus tells it better and at greater length." } },
     burning_legion = { { id = "tp_legion", text = "They burned my body. They will not get my craft, and that pleases me more than it should." } },
     _none = { { id = "tp_none", text = "Hm. That is beyond an old tree's roots, small one. Ask the living, for they grow faster." } },
   },

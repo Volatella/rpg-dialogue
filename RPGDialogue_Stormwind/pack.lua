@@ -2,7 +2,7 @@ RPGDialogueAPI:RegisterPack {
   id = "rpgd.stormwind",
   name = "Stormwind",
   author = "RPG Dialogue",
-  version = "1.61.0",            -- this pack's own version: see CHANGELOG.md here
+  version = "1.62.0",            -- this pack's own version: see CHANGELOG.md here
   format = 1,
   priority = 0,
   requires = { "rpgd.world" },

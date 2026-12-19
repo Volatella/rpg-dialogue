@@ -35,7 +35,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "It's a close race, by my beard. The Dark Irons called up fire and it burned half their own kingdom, so I keep a close eye on anyone who talks to the elements, even one of ours." } },
       choices = {
-        { text = "Ironforge's law keeps me honest, whatever the spirits say.", next = "BACK", reply = "Aye, that's the answer I hoped for, and Ironforge will be glad of you. Fly safe out of this soot.", fx = { align = { order = 1 } } },
+        { text = "Ironforge's law keeps me honest, whatever the spirits say.", next = "BACK", reply = "That's the answer I hoped for, and Ironforge will be glad of you. Fly safe out of this soot.", fx = { align = { order = 1 } } },
         { text = "The elements answer to no king, and neither will I.", next = "BACK", reply = "Thaurissan's sorcerers told themselves the same, {g:lad|lass}, and look what's left of their kingdom. Mind yourself.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -378,6 +378,6 @@ P:NPC {
     thrall = { { id = "tp_thrall", text = "The Warchief sends us where we're needed, and I'm needed here, among dwarves. I don't understand why, but I don't ask." } },
     dark_iron = { { id = "tp_dark_iron", text = "The Dark Irons are dwarves, and dwarves are dwarves. I watch them all the same, whatever they call themselves." } },
     blackrock_spire = { { id = "tp_blackrock_spire", text = "The Blackrock in the Spire are what the Horde used to be, and the Warchief means to make sure we never go back. I'd like to help." } },
-    _none = { { id = "tp_none", text = "I don't know it. Ask the dwarves, and bring earplugs, because they never stop at one story." } },
+    _none = { { id = "tp_none", text = "Not my business. Ask the dwarves, and bring earplugs, because they never stop at one story." } },
   },
 }

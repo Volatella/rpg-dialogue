@@ -678,7 +678,7 @@ P:NPC {
     feathermoon_stronghold = { { id = "tp_yfeathermoon_stronghold", text = "Every arrow and water skin on this island passes my counter first." } },
     forgotten_coast = { { id = "tp_yforgotten_coast", text = "Where the boat comes from. It is late more often than I would like." } },
     background = { { id = "tp_bg", text = "I kept the stores for the Sentinels in Ashenvale before this, and I came south with General Feathermoon's expedition." } },
-    _none = { { id = "tp_none", text = "That is not in my stores or my ledgers. Ask Ginro Hearthkindle, who reads every dispatch." } },
+    _none = { { id = "tp_none", text = "My stores and ledgers hold nothing of that. Ask Ginro Hearthkindle, who reads every dispatch." } },
   },
 }
 
@@ -1048,7 +1048,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. Mind the wind. And please mind your own business, too." },
     { id = "g_default", text = "Oh, a traveller! Ishnu-alah, {class}, and mind the wind between the stones, for it took my good cloak last week." },
     { id = "g_back", when = { metBefore = true }, text = "You came by again! I was sure I had something to tell you, and it will come back to me in a moment." },
-    { id = "g_horde", when = { faction = "Horde" }, text = "You are a long way from Camp Mojache. I keep no quarrel with travellers on this road, so long as they keep none with me." },
+    { id = "g_horde", when = { faction = "Horde" }, text = "Camp Mojache lies a long way behind you. I keep no quarrel with travellers on this road, so long as they keep none with me." },
   },
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },

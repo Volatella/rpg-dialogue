@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, back again, and you're the only one who ever listens to me. Come closer, I've a new idea for that pet." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Go and bother Niby, would you, because I'm busy and you're getting in the way of my pet." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ugh, you. Go and bother Niby, would you, because I'm busy and you're getting in the way of my pet." },
     { id = "g_default", text = "What? Can't you see I'm busy being ignored by Niby the Almighty? Go and bother him instead." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Oh, a warlock, a real one, not a puffed-up imp with a fancy title. Come closer, I've got a proposition for you." },
     { id = "g_cloth", when = { questActive = TODO_QUEST("The Wrong Stuff") }, text = "Wood and ooze, wood and ooze! Have you got my wood and ooze yet, or are you just standing there?" },

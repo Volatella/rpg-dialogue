@@ -425,7 +425,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are, dear! Come an' stand by me; Howin's wandered off again an' I've been missin' the company." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Say what ye need quickly, dear, for I've Howin tae find an' no time tae spare ye." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Och, it's you. Say what ye need quickly, dear, for I've Howin tae find an' no time tae spare ye." },
     { id = "g_default", text = "Hello, dear! Come an' stand by me a moment; Howin's off wanderin' again an' I could do wi' the company." },
     { id = "g_back", when = { metBefore = true }, text = "There ye are again! Howin asked after ye, or I think he did; he was mumblin'." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "Oh, an' who's this? {pet}! What a lovely beast. Keep it away from the aviary, though, there's a dear." },

@@ -216,7 +216,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, a regular! The beasts don't even flick their tails at ya anymore, pal, and in my trade that's what I call a loyal customer base." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Fare's up front, pal, and if a stinger catches ya, that's between you and the beast." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Fare's up front, pal, and if a stinger catches ya, that's between you and the beast." },
     { id = "g_ledge", text = "These wind riders carry the Horde and nobody else, pal, fare up front. Stand clear of the tails, because the stingers aren't for show and I don't cover the healer's bill." },
     { id = "g_back", when = { metBefore = true }, text = "Back, eh? Good, the beasts like a familiar smell, and I like a familiar purse." },
   },
@@ -404,7 +404,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My valued depositor returns! Your vault's sittin' pretty, friend, and frankly it's the most cheerful box in the building." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Your account's still open, friend, which is all the Steamwheedle requires of me, and all you'll get." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. You. Your account's still open, friend, which is all the Steamwheedle requires of me, and all you'll get." },
     { id = "g_vault", text = "Welcome, welcome, friend! Your valuables are safe with the Steamwheedle, safer than with you, frankly, and the fees are modest by Booty Bay standards." },
     { id = "g_back", when = { metBefore = true }, text = "A returning customer! My favorite kind, after the rich kind, and you might be both, given time and compound interest." },
   },
@@ -423,7 +423,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Everything worries a banker, friend, it's in the job description. Dwarves keep their gold in stone and you talk to stone, so I'd rather not find out what happens if the vault walls start listening to you and asking for a cut." } },
       choices = {
         { text = "Your vault is safe. I don't steal, with spirits or hands.", next = "BACK", reply = "Glad to hear it, friend, and the walls are glad too. Honest depositors are the best kind, and the rarest.", fx = { align = { honor = 1 } } },
-        { text = "Then keep me happy, and the walls stay quiet.", next = "BACK", reply = "Now that's a threat a banker can respect, friend! I'll keep you happy, within the bounds of the fee schedule.", fx = { align = { honor = -1 } } },
+        { text = "Then keep me happy, and the walls stay quiet.", next = "BACK", reply = "Heh, a threat a banker can respect, friend! I'll keep you happy, within the bounds of the fee schedule.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -482,7 +482,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The Cartel takes no chances, and some of our depositors keep things in their boxes that whisper at night. Your demon is pressing its face to the vault wards right now and getting nowhere, which is exactly what we pay the wizards for. Do call it back before it scuffs the paint." },
       },
       choices = {
-        { text = "Smart of the Cartel. I'll keep my demon away.", next = "BACK", reply = "You're a sensible warlock, friend, and rarer than gold. Keep it outside and we'll get along fine.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Smart of the Cartel. I'll keep my demon away.", next = "BACK", reply = "A sensible warlock, friend, is rarer than gold. Keep it outside and we'll get along fine.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Your wards won't stop a determined summoner.", next = "BACK", reply = "Maybe not, friend, but the Bruisers will, and the Baron's displeasure is worse than any demon. I'd not test it.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -501,7 +501,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "I charged the druid extra for storing a plant, naturally, and then I moved it to a shelf with a window, because I'm not a monster. It's three feet tall now and I've grown fond of it, which I'd thank you not to tell the other bankers." } },
       choices = {
         { text = "Then water it and don't charge for it. It's earned its keep.", next = "BACK", reply = "Earned its keep? It doesn't pay rent, friend, it just grows, which is the worst kind of tenant. I'll water it, but I'm still charging.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Business is business. Charge the druid for every foot it grows.", next = "BACK", reply = "Now that's a customer after my own heart! Every inch is billable, and the druid's going to get quite a statement.", fx = { align = { honor = -1 } } },
+        { text = "Business is business. Charge the druid for every foot it grows.", next = "BACK", reply = "Spoken like a true customer! Every inch is billable, and the druid's going to get quite a statement.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -922,7 +922,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, buying steel? I sell to the faithful as readily as anyone, and I'll tell you plainly that a good mace beats a sermon when the Bloodsail board your ship." },
-        { id = "h_apaladin", when = { class = "PALADIN", faction = "Alliance" }, text = "Now there's a customer worth having, because you'll actually use what you buy instead of hanging it on a wall to impress the sailors." },
+        { id = "h_apaladin", when = { class = "PALADIN", faction = "Alliance" }, text = "A customer worth having, that's what you are, because you'll actually use what you buy instead of hanging it on a wall to impress the sailors." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "You'll want a mace or an axe, shaman, because I've seen your lot swing both, and you swing them like you mean it." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "Most priests want a mace and an apology, and I only sell the mace." },
         { id = "h_hmage", when = { class = "MAGE", race = { "Troll", "Scourge" } }, text = "A mage in a weaponsmith's? A staff, then, and I'll make it heavy enough to settle an argument after your mana runs dry." },
@@ -1024,7 +1024,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Chum, you're back! You're lookin' more like a buccaneer every visit, and I like to think I deserve the credit, and the commission." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look the part all you like, chum, but you'll never look the part of somebody I like." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hah. You. Look the part all you like, chum, but you'll never look the part of somebody I like." },
     { id = "g_hats", text = "Come in, come in, pal! I sell everything a fearsome buccaneer needs except the ship and the nerve, and I can get you a very good price on the nerve, in bottles." },
   },
 
@@ -1257,7 +1257,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Hunters, mostly, and fishermen, and a few sailors who bring strange things back from Jaguero Isle that I don't ask about. A good hunter keeps my kitchen going and a bad one keeps the infirmary going, so I know whom to be nice to. And your {pet} has been eyeing my sausages, and I don't blame it." },
       },
       choices = {
-        { text = "I hunt for the table, never for waste.", next = "BACK", reply = "Now that's a customer, pal! Bring me what you hunt and I'll make it worth the walk.", fx = { align = { light = 1 } } },
+        { text = "I hunt for the table, never for waste.", next = "BACK", reply = "Music to a cook's ears, pal! Bring me what you hunt and I'll make it worth the walk.", fx = { align = { light = 1 } } },
         { text = "I hunt for coin. If cooks pay, they get meat.", next = "BACK", reply = "Then bring me meat, pal, and I'll pay fair, which is better than most cooks in this town. Coin's coin.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1312,7 +1312,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Fruit from the jungle, bread off the boats, and fish the sailors swear by, so there's something for anyone who won't eat meat. I've a druid customer who orders nothing but melon, and I've stopped asking why, because he pays in gold and he tips." } },
       choices = {
         { text = "Simple food from the land is best. Your fruit sounds fine.", next = "BACK", reply = "Good taste, pal, simple and fresh. The fruit's picked this morning and the bread's off this morning's boat.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A druid eats like anyone else. Bring me your richest dish.", next = "BACK", reply = "Now that's a druid after my own heart, pal! Rich it is, and I'll make sure there's extra butter.", fx = { align = { order = -1 } } },
+        { text = "A druid eats like anyone else. Bring me your richest dish.", next = "BACK", reply = "A hungry druid! My favourite kind, pal! Rich it is, and I'll make sure there's extra butter.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1425,7 +1425,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite clean-handed customer, back again! Come, come, you can touch the silk, pal; you've earned that much trust." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Hands off the silk, pal, tar or no tar, because with you I'm not takin' the chance." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Not you again. Hands off the silk, pal, tar or no tar, because with you I'm not takin' the chance." },
     { id = "g_cloth", text = "I've thread, cloth and patterns for anyone who sews, pal, but please don't touch the silk with tar on your hands, because you'll be buying the whole bolt." },
   },
 

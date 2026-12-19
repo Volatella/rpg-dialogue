@@ -180,10 +180,10 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "I know this gulch, the Hold and every path the orcs take to reach it. Ask." } },
-    background = { { id = "tp_bg", text = "I am a Sentinel of Silverwing, sent from Ashenvale to hold this gulch, and I have fought orcs since they first set axe to our forest." } },
+    background = { { id = "tp_bg", text = "Silverwing sent me from Ashenvale to hold this gulch, and I have fought orcs since they first set axe to our forest." } },
     advice = { { id = "tp_ad", text = "Guard the healers, watch the tunnel, and never let a carrier out of your sight." } },
     ashenvale = { { id = "tp_ash", text = "Ashenvale is the oldest forest in Kalimdor, and the orcs want it only for its wood. That is reason enough to fight." } },
-    _none = { { id = "tp_none", text = "That is not my concern while the orcs are at the gate." } },
+    _none = { { id = "tp_none", text = "Nothing concerns me while the orcs are at the gate." } },
   },
 }
 
@@ -247,7 +247,7 @@ P:NPC {
     },
     w2_peons2 = {
       lines = {
-        { id = "w2_peons2_l", text = "That is the Outriders' work, and I take it seriously. Every peon who dies at the mill is a peon Orgrimmar has to send again from the docks. Hellscream fought for his warriors, and I fight for my peons." },
+        { id = "w2_peons2_l", text = "Keeping them alive is the Outriders' work, and I take it seriously. Every peon who dies at the mill is a peon Orgrimmar has to send again from the docks. Hellscream fought for his warriors, and I fight for my peons." },
       },
       choices = {
         { text = "Let me ask you about something else, Outrider.", next = "BACK" },
@@ -408,7 +408,7 @@ P:NPC {
     },
     y_hist = {
       lines = {
-        { id = "y_y_hist", text = "I was a Sentinel in Ashenvale for four centuries before the Warsong came. I watched them cut the first tree, and I swore that day I would stop them. Shandris chose me to guard this banner, and I have not left it since." },
+        { id = "y_y_hist", text = "For four centuries I stood Sentinel in Ashenvale before the Warsong came. I watched them cut the first tree, and I swore that day I would stop them. Shandris chose me to guard this banner, and I have not left it since." },
       },
       choices = {
         { text = "Guarding the banner is a sacred duty, held without question.", next = "BACK", reply = "So Shandris teaches, and so we hold it here, night after night.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -551,7 +551,7 @@ P:NPC {
     },
     y_hist = {
       lines = {
-        { id = "y_y_hist", text = "I was a lumberjack for the Warsong before I was a guard. I cut the trees the elves call holy, and I thought nothing of it. Now the elves come for our banner, and I think of the trees more than I used to." },
+        { id = "y_y_hist", text = "Before I was a guard, I cut timber for the Warsong. I cut the trees the elves call holy, and I thought nothing of it. Now the elves come for our banner, and I think of the trees more than I used to." },
       },
       choices = {
         { text = "Warsong law says nobody leaves their post at the banner.", next = "BACK", reply = "Yes. Grom's people keep their posts, and so will you, here.", fx = { align = { order = 1 } } }, -- dp_stance

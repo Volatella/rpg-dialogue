@@ -423,7 +423,7 @@ P:NPC {
     ashenvale = {
       lines = { { id = "as_default", text = "They cut it for their war and their fires, and the Sentinels fight them for every tree. I am no warrior, but I have heard an old tree fall, and it is a sound I will carry with me until I die.", fx = { learn = { "ashenvale" } } } },
       choices = {
-        { text = "The Horde will answer for every tree.", next = "BACK", reply = "I hope they do not answer only in blood, for the forest has seen enough of it. Still, I understand the anger, and I share some of it.", fx = { align = { light = -1 }, opinion = { orcs = "hate" } } },
+        { text = "The Horde will answer for every tree.", next = "BACK", reply = "Pray Elune they do not answer only in blood, for the forest has seen enough of it. Still, I understand the anger, and I share some of it.", fx = { align = { light = -1 }, opinion = { orcs = "hate" } } },
         { text = "Perhaps peace is possible, if both sides want it.", next = "BACK", reply = "Perhaps, though I have heard the axes all night and seen nothing that sounds like peace. I would like to believe you.", fx = { align = { light = 1 }, opinion = { peace = "for" } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -518,6 +518,6 @@ P:NPC {
 
   topics = {
     teldrassil = { { id = "tp_teldrassil", text = "Teldrassil is our new home, and still a little strange to me. I miss the old forests more than I can say." } },
-    _none = { { id = "tp_none", text = "I am a stranger here, and I do not know. Ask one of the humans; they seem to know everything, or say they do." } },
+    _none = { { id = "tp_none", text = "This city is still strange to me, and I do not know. Ask one of the humans; they seem to know everything, or say they do." } },
   },
 }

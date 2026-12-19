@@ -347,7 +347,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "I don't get much past the vineyard, but you'd be surprised what people say over the grapes. Ask me about any of this, only quietly, please." },
     },
-    background = { { id = "tp_bg", text = "I'm a Maclure, and I grew up in the vines, and that's all there is, apart from one boy across the river, and I'm not telling you about him." } },
+    background = { { id = "tp_bg", text = "Maclure born and vine raised, and that's all there is, apart from one boy across the river, and I'm not telling you about him." } },
     advice = { { id = "tp_ad", text = "If you love someone, find a friend who can keep a secret. Then find a second one, in case the first is Billy." } },
     maybell_tommy = {
       { id = "tp_us", text = "Is it that obvious? Don't answer that, I know it is." },

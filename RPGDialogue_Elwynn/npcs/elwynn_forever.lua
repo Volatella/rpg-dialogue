@@ -554,7 +554,7 @@ P:NPC {
         { id = "h_again2", text = "Aye? What else, friend?" },
       },
       choices = {
-        { text = "A gun should be sold with honest powder and an honest word.", next = "BACK", reply = "Aye, that's the dwarven way! Bad powder's killed more hunters than the wolves ever did.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A gun should be sold with honest powder and an honest word.", next = "BACK", reply = "Now that's the dwarven way! Bad powder's killed more hunters than the wolves ever did.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Mix sand in the powder; humans won't know the difference.", next = "BACK", reply = "Sand in me powder? By my beard, ye'd have half o' Goldshire blowin' its own thumbs off!", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Gun or bow: which should I carry?", next = "gunbow" },
         { text = "You sell out here instead of in Ironforge?", next = "road" },
@@ -859,7 +859,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a miner's daughter from the hills above Goldshire, and I had a pick in my hands before I had boots that fit." } },
+    background = { { id = "tp_bg", text = "My father mined the hills above Goldshire, and I had a pick in my hands before I had boots that fit." } },
     advice = { { id = "tp_ad", text = "Mine the vein, not the wall. You'll save your arms and your temper." } },
     _none = { { id = "tp_none", text = "If it's not in the rock, I don't know about it. Ask somebody who sees daylight more than I do." } },
   },

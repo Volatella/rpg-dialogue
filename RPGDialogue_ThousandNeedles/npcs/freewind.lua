@@ -112,7 +112,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll find their camps, and Freewind can strike them openly.", next = "BACK", reply = "Openly, as tauren fight, and the braves will be glad to ride behind your word when the time comes.", fx = { align = { honor = 1 } } },
-        { text = "I'll find their camps and burn them while they sleep.", next = "BACK", reply = "That is not how Freewind fights, but I have buried too many of my people to argue with you tonight.", fx = { align = { honor = -1 } } },
+        { text = "I'll find their camps and burn them while they sleep.", next = "BACK", reply = "Freewind does not fight that way, but I have buried too many of my people to argue with you tonight.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -258,7 +258,7 @@ P:NPC {
     },
     lh_fl_drive = {
       lines = {
-        { id = "lhfd_default", text = "Some of the elders say the same. But the flats are not ours to guard, and driving the goblins out would only bring the Venture Company in their place. Better a racetrack than a mine." },
+        { id = "lhfd_default", text = "Several elders say the same. But the flats are not ours to guard, and driving the goblins out would only bring the Venture Company in their place. Better a racetrack than a mine." },
       },
       choices = {
         { text = "That's a fair point.", next = "BACK" },
@@ -503,7 +503,7 @@ P:NPC {
     },
     hopes = {
       { id = "hp_1", text = "I hope to see my brother again, and to sit by a fire with him in Desolace and say the things I could not write. That is the hope I carry closest." },
-      { id = "hp_2", text = "I hope one day the Needles are quiet enough that Freewind needs no watchman. Then I could put down my spear and go home." },
+      { id = "hp_2", text = "Perhaps one day the Needles will be quiet enough that Freewind needs no watchman. Then I could put down my spear and go home." },
     },
     favor = {
       { id = "fv_1", text = "If you ever travel to Desolace, find my brother Nataka at Ghost Walker Post and tell him I think of him. That would ease my heart more than any victory." },
@@ -532,7 +532,7 @@ P:NPC {
       { id = "sp_prej", when = { grudge = "prejudice" }, text = "I think whatever you've bound to yourself will eat you in the end, the way the dark has eaten the Galak's hearts. I'll not mourn you, and I'll not light a fire for you." },
     },
     _gated = {
-      { id = "gt1", text = "That is not a matter I will speak of with one I do not yet trust. Prove yourself to Freewind, and ask again." },
+      { id = "gt1", text = "Trust comes before such talk, and I do not yet trust you. Prove yourself to Freewind, and ask again." },
       { id = "gt2", text = "I will keep my own counsel on that. A watcher learns to be careful about what he lets past the gate, and that goes for words as well." },
     },
     knows = {
@@ -1032,7 +1032,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a scholar from Thunder Bluff with a weakness for strange eggs. That's how I came to be sitting on a mesa." } },
+    background = { { id = "tp_bg", text = "Thunder Bluff's scholars are a sober lot, but I have a weakness for strange eggs. That's how I came to be sitting on a mesa." } },
     advice = { { id = "tp_ad", text = "If a wind serpent is guarding something, there's a reason, and it's usually a good one. Go carefully." } },
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother lays every egg in the world, in a way, and I find that very comforting. Have you seen a very large egg, by any chance?" } },
     centaur = { { id = "tp_centaur", text = "The Galak are a nuisance, but they don't eat eggs, which is the most important thing. I'd forgive them most things for that." } },
@@ -1129,7 +1129,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "They say the land belongs to the tauren alone, and every other race is a weed to be pulled. Somewhere along that road, they started pulling tauren too." } },
       choices = {
-        { text = "They can still be shown the way back.", next = "BACK", reply = "I hope you are right, and I hope someone shows them before there is nothing left of them to show.", fx = { align = { light = 1 } } },
+        { text = "They can still be shown the way back.", next = "BACK", reply = "Earth Mother grant you are right, and that someone shows them before there is nothing left of them to show.", fx = { align = { light = 1 } } },
         { text = "They chose their road. Cut them down.", next = "BACK", reply = "Perhaps that is the only answer left, though it breaks my heart to hear it said so plainly.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

@@ -281,7 +281,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a Stonefield by marriage, and a widow these years. I bake, and that's the rest of it." } },
+    background = { { id = "tp_bg", text = "I married into the Stonefields, and I've been a widow these years. I bake, and that's the rest of it." } },
     advice = { { id = "tp_ad", text = "Don't rush the crust. It's good advice for more than pies." } },
     maybell_tommy = { { id = "tp_lovers", text = "What about them? There's nothing to tell about them, so why do you ask, and what have you heard?" } },
     kobolds = { { id = "tp_kobolds", text = "Kobolds are thieving little candle-heads, and nearly worse than Maclures." } },
@@ -306,7 +306,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there you are, and welcome back! My cabbages and I are both glad to see you, though only I can say so." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you're here for the vegetables, there aren't many, and I'll not give the ones that are left to you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. If you're here for the vegetables, there aren't many, and I'll not give the ones that are left to you." },
     { id = "hum_g1", when = { race = "Human" }, priority = 5,
       text = "Elwynn folk! Good, then you'll know a pig in the carrots is no laughing matter, whatever the Brackwells say." },
     { id = "g_field", when = { ["not"] = { questDone = TODO_QUEST("Princess Must Die!") } }, text = "If you're here for the vegetables, there aren't many left. Ask the pig." },

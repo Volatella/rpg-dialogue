@@ -47,7 +47,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep it well away from the apples.", next = "BACK", reply = "That's kind of you, and the barrels thank you. I'd hate to find out what that thing does to a russet.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "My pet goes where it likes, Lamar.", next = "BACK", reply = "Then I'll keep my eye on it and my hand on the lid. The apples are for paying customers only.", fx = { align = { order = -1 } } },
+        { text = "My pet goes where it likes, Lamar.", next = "BACK", reply = "My eye stays on it, then, and my hand on the lid. The apples are for paying customers only.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Lamar?", next = "BACK" },
       },
     },
@@ -237,7 +237,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Sharpening stones, mostly, and coal for whoever does your repairs, because Verner's forge is cold half the time. A warrior who sharpens his own blade is a warrior I'd sell to before any other." } },
       choices = {
-        { text = "I'll keep my own edge. A warrior should know their own steel.", next = "BACK", reply = "Now that's a warrior talking. I'll sell you the best whetstone I've got, the grey one that came over from Ironforge.", fx = { align = { order = 1 } } },
+        { text = "I'll keep my own edge. A warrior should know their own steel.", next = "BACK", reply = "That's a warrior's answer. I'll sell you the best whetstone I've got, the grey one that came over from Ironforge.", fx = { align = { order = 1 } } },
         { text = "That's a smith's job. I pay for the work.", next = "BACK", reply = "Then pay Verner, if his forge is lit. I'll sell you coal for it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Karen.", next = "BACK" },
       },
@@ -301,7 +301,7 @@ P:NPC {
       lines = {
         { id = "h_default", text = "Karen Taylor. I sell what smiths and miners need, and mostly I sell it to Verner Osgood, who'd buy every bar of iron in Redridge if the Guard let him keep any of it." },
         { id = "h_dwarf", when = { race = "Dwarf" }, text = "A dwarf! Good, then you'll not try to tell me that copper and tin are the same thing, like the last three humans did." },
-        { id = "h_bridge", when = { questDone = TODO_QUEST("The Everstill Bridge") }, text = "You're the one who got Oslow's iron back from the gnolls. Good work, because I'd no more to sell him, and he'd been looking at my anvil." },
+        { id = "h_bridge", when = { questDone = TODO_QUEST("The Everstill Bridge") }, text = "So it was you who got Oslow's iron back from the gnolls. Good work, because I'd no more to sell him, and he'd been looking at my anvil." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "If you know how to swing a weapon, you might know how to swing a hammer too, and I'd respect you twice as much." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You'll be wanting ammunition for that gun, hunter, and I'll tell you now Henry Chapal's the man for shot, but I've the best whetstones for arrowheads." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Holy robes, among the picks and coal? You'll want nothing here, I'd guess, but you're welcome to warm your hands at the brazier." },
@@ -624,7 +624,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Ruined it? They've taken it over, and they catch more fish than every man in Lakeshire put together. If a warrior cleared the north shore, my customers might catch something besides a cold." } },
       choices = {
         { text = "I'll clear the shore. Lakeshire should fish its own lake.", next = "BACK", reply = "It should, and I'll sell hooks to everyone who wants to try. Thank you.", fx = { align = { honor = 1 } } },
-        { text = "Fishing isn't my trade. The murlocs can keep it.", next = "BACK", reply = "Then I'll keep selling to the murlocs' leftovers. It's a living.", fx = { align = { honor = -1 } } },
+        { text = "Fishing isn't my trade. The murlocs can keep it.", next = "BACK", reply = "I'll go on selling to the murlocs' leftovers. It's a living.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Vernon.", next = "BACK" },
       },
     },
@@ -670,7 +670,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", text = "Vernon Hale. I sell fishing tackle to anyone fool enough to fish Lake Everstill with the murlocs about, and Lakeshire has never once run short of fools." },
-        { id = "h_poachers", when = { questDone = TODO_QUEST("Murloc Poachers") }, text = "You're the one who cleared the murlocs off the shore for Baren! My customers have started catching fish again, and I'm selling hooks faster than I can bend them." },
+        { id = "h_poachers", when = { questDone = TODO_QUEST("Murloc Poachers") }, text = "Baren tells me you cleared the murlocs off the shore! My customers have started catching fish again, and I'm selling hooks faster than I can bend them." },
         { id = "h_dwarf", when = { race = "Dwarf" }, text = "A dwarf on the docks! Your people fish Loch Modan, don't they? Then you'll find Everstill a good deal less friendly, I'm afraid." },
         { id = "h_lakeborn", when = { origin = "human_redridge_born" },
           text = "You don't need me to tell you about Everstill, do you? You've the look of somebody who learned to fish off this very dock, back before the murlocs got so bold." },
@@ -793,7 +793,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "They did, and they ate everything in it and left the door hanging, the brutes. Without it I have to sell everything the day it's butchered, and a mage who could leave a chill in the cellar would be worth more to Lakeshire than a squad of soldiers." } },
       choices = {
         { text = "I'll leave a frost on it before I go.", next = "BACK", reply = "Would you? Then I'll sell the meat for a week instead of a day. Thank you.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "My frost is for gnolls, not cellars.", next = "BACK", reply = "Then I'll keep selling it fresh, and the gnolls can have the cellar. Fair enough.", fx = { align = { honor = -1 } } },
+        { text = "My frost is for gnolls, not cellars.", next = "BACK", reply = "Fresh it stays, then, and the gnolls can have the cellar. Fair enough.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Sherman.", next = "BACK" },
       },
     },
@@ -849,7 +849,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The condors have grown fat on the battlefields, and the bears have moved down toward the lake where the orcs don't go. I've cut tarantulas twice the size they used to be, too, which I'd rather not think about." } },
       choices = {
-        { text = "Then thin the fattened condors. Keep their numbers in check.", next = "BACK", reply = "Now there's a thought, and the condors would make decent stew if they weren't so stringy. I'll take them.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then thin the fattened condors. Keep their numbers in check.", next = "BACK", reply = "Hah, a fair thought, and the condors would make decent stew if they weren't so stringy. I'll take them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The hills will balance themselves. Let the beasts be.", next = "BACK", reply = "Maybe they will, but I'd rather not wait for the tarantulas to get any bigger.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -860,7 +860,7 @@ P:NPC {
         { id = "h_cook", when = { profession = "Cooking" }, text = "A cook! Chef Breanna will want to talk to you, and so do I, because you'll know good meat from the stringy stuff the hills mostly give." },
         { id = "h_tauren", when = { race = "Tauren" }, text = "Oh! Now, there's no beef on this block, I promise you that, and I'll not be selling any while you're standing there." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Before you swing that blade, you'll want something hearty before you go out, and I've a goretusk shank that'd put iron in a gnoll's spine, if gnolls had spines." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You're a proper hunter, I'd say, by the look of you. Bring me what you kill, and I'll tell you if you did it right." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "That's a proper hunter's look about you, I'd say. Bring me what you kill, and I'll tell you if you did it right." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest at my block. You'll not want to watch the cleaver, I'd guess, but you're welcome to a bit of sausage." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Holy work in heavy armour needs meat that lasts all day, and I've just the shank for it." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Before you start, druid: not one of the beasts on this block was killed cruelly, I'll have you know, so you can save the look." },

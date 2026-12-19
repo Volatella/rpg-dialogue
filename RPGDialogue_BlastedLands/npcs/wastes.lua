@@ -422,7 +422,7 @@ P:NPC {
     second_war = { { id = "tp_second_war", text = "Your Second War was fought over a world you never saw. Mine was lost before your war began." } },
     _none = { { id = "tp_none", text = "Kum'isha does not care, {race}, so bring crystals or leave." } },
     _gated = {
-      { id = "gt1", text = "That is not for strangers, and you are still a stranger to Kum'isha. Bring me what I seek, and then perhaps I will speak of it." },
+      { id = "gt1", text = "Such things are not for strangers, and you are still a stranger to Kum'isha. Bring me what I seek, and then perhaps I will speak of it." },
       { id = "gt2", text = "I will not tell you that. You have done nothing yet to show me that you are different from all the others." },
     },
   },
@@ -812,7 +812,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "That is the question, and the answer is in their gizzards, I'm almost certain. They've learned to digest corruption the way a goat digests thorns, and if I can learn the trick, perhaps I can teach it to people who must live beside it, like you." },
+        { id = "xlock_default", text = "You've hit on the very question, and the answer is in their gizzards, I'm almost certain. They've learned to digest corruption the way a goat digests thorns, and if I can learn the trick, perhaps I can teach it to people who must live beside it, like you." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "That is the question, and the answer is in their gizzards, I'm almost certain. Your demon seems to agree, since it's been staring at my sample jars since you arrived, so keep it away from them, and perhaps I'll learn a trick worth teaching to people like you." },
       },
       choices = {

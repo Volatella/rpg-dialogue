@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there's the one who knows how tae break a trogg! Come here, come here, for my heart's beatin' easier just seein' ye." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Unless ye've come tae clear my quarry, stand aside, for I've powder tae count an' tempers tae keep." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Unless ye've come tae clear my quarry, stand aside, for I've powder tae count an' tempers tae keep." },
     { id = "g_default", text = "Look at that, look at it! The troggs are smashin' another barrel o' my powder down in the quarry, an' I'm standin' up here like a statue watchin' it happen!" },
     { id = "g_back", when = { metBefore = true }, text = "Ye're back! Tell me ye've been down there breakin' trogg skulls, for nothin' else will calm me." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' the troggs have dug another tunnel in that time. They've no respect for a survey line." },
@@ -199,7 +199,7 @@ P:NPC {
 
   topics = {
     troggs = { { id = "tp_troggs", text = "Filthy, stupid, strong as rams, an' they'll eat the boots off yer feet if ye stand still. Don't stand still." } },
-    _none = { { id = "tp_none", text = "I don't know an' I don't care, not while there's troggs in my quarry." } },
+    _none = { { id = "tp_none", text = "Couldnae tell ye, an' couldnae care less, not while there's troggs in my quarry." } },
   },
 }
 

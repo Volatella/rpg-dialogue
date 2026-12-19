@@ -131,7 +131,7 @@ P:NPC {
       },
     },
     kolkar_op = {
-      lines = { { id = "ko_default", text = "Some of the grunts at the Crossroads say so after a few drinks, and the rest say we've enough enemies already. I've fought centaur longer than most of them have been alive, so I'd like to hear it from you: what would you do?" } },
+      lines = { { id = "ko_default", text = "Grunts at the Crossroads say so after a few drinks, and the rest say we've enough enemies already. I've fought centaur longer than most of them have been alive, so I'd like to hear it from you: what would you do?" } },
       choices = {
         { text = "Carry the war to Desolace and finish them.", next = "ko_war", fx = { affinity = 1, align = { light = -1 }, opinion = { centaur = "war" } } },
         { text = "Hold the oases here. Desolace isn't worth the blood.", next = "ko_hold", fx = { align = { light = 1 }, opinion = { centaur = "contain" } } },

@@ -740,7 +740,7 @@ P:NPC {
       },
     },
     late = {
-      lines = { { id = "l_default", text = "I was a miner all my life, an' I dug the ore that other dwarves made intae fine things. When my back said nae more tunnels, I thought I'd like tae see what happens tae the stuff after it leaves the cart." } },
+      lines = { { id = "l_default", text = "Minin' was my whole life, an' I dug the ore that other dwarves made intae fine things. When my back said nae more tunnels, I thought I'd like tae see what happens tae the stuff after it leaves the cart." } },
       choices = {
         { text = "And how is it going?", next = "late2" },
         { text = "I would rather hear about something else.", next = "BACK" },

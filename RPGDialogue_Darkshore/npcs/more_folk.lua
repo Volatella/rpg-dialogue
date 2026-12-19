@@ -434,7 +434,7 @@ P:NPC {
       },
     },
     mind = {
-      lines = { { id = "mi_default", text = "Some of the elders do, and they grumble about axes and noise. But I like it; Auberdine was very quiet for a very long time, and I think we'd forgotten how to talk to strangers." } },
+      lines = { { id = "mi_default", text = "A few elders do, and they grumble about axes and noise. But I like it; Auberdine was very quiet for a very long time, and I think we'd forgotten how to talk to strangers." } },
       choices = {
         { text = "Strangers bring new ideas. Good for you.", next = "BACK", reply = "Exactly! The elders keep not listening, though.", fx = { align = { order = -1 } } },
         { text = "Your elders have reason to be careful.", next = "BACK", reply = "I suppose. Ten thousand years of careful is still a lot of careful.", fx = { align = { order = 1 } } },
@@ -678,7 +678,7 @@ P:NPC {
     furbolgs = { { id = "tp_furbolgs", text = "The Blackwood have closed the northern woods to me, and my green dye with them. It is a small loss beside the others, I know, but it is mine." } },
     advice = { { id = "tp_advice", text = "Wash a good robe in cold water and dry it out of the sun. Half the robes I mend were ruined by their owners and not by any enemy." } },
     background = { { id = "tp_bg", text = "I sell cloth armor in Auberdine, dyed with colours from the shore." } },
-    _none = { { id = "tp_none", text = "I don't know anything about that, I'm afraid. Ask me about cloth and colour." } },
+    _none = { { id = "tp_none", text = "That's beyond me, I'm afraid. Ask me about cloth and colour." } },
   },
 }
 
@@ -1052,7 +1052,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_background", text = "I'm a gnome naturalist, working out of the inn at Auberdine. I've four buzzboxes across Darkshore, and one of them works perfectly." } },
+    background = { { id = "tp_background", text = "Gnomish naturalism is my field, and the inn at Auberdine is my laboratory. I've four buzzboxes across Darkshore, and one of them works perfectly." } },
     gnomeregan = { { id = "tp_gnomeregan", text = "Lost, for now. I got out with my notebooks and one boot. I'd much rather talk about crabs, if it's all the same to you. Crabs have very interesting joints." } },
     furbolgs = { { id = "tp_furbolgs", text = "Every reading I take gets worse toward their dens. I don't know what they've got up there, but it's in the water." } },
     advice = { { id = "tp_advice", text = "The green stud, never the red. I really can't stress that enough." } },
@@ -1247,7 +1247,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_background", text = "I am a Sentinel of Auberdine, carrying dispatches south. I was delayed on the road." } },
+    background = { { id = "tp_background", text = "I carry dispatches south for the Sentinels of Auberdine. I was delayed on the road." } },
     furbolgs = { { id = "tp_furbolgs", text = "The Blackwood were friends once. They ambush like bandits now, and there is nothing in their eyes." } },
     sentinels = { { id = "tp_sentinels", text = "We are eight on this coast. Each of us does what three should, and does not complain of it." } },
     advice = { { id = "tp_advice", text = "Count your arrows before you count on anyone else. I learned that today." } },
@@ -1271,7 +1271,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back again! I'd composed a very long prayer of thanks to Elune about you, and I've decided to say all of it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm grateful for what was done, I suppose, but I'd rather you stopped breathing so loudly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. I'm grateful for what was done, I suppose, but I'd rather you stopped breathing so loudly." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") } }, text = "Hsst! Here, behind the stones. You are not one of them, are you? No. You are breathing too loudly." },
     { id = "g_back", when = { metBefore = true }, text = "You came back for me. I had begun to compose what I would say to Elune about you if you did not." },
     { id = "g_active", when = { questActive = TODO_QUEST("Therylune's Escape") }, text = "Stay close, and strike the ones who chant first. I can walk, but I cannot run far." },
@@ -1637,7 +1637,7 @@ P:NPC {
 
   topics = {
     sentinels = { { id = "tp_sentinels", text = "The elf lasses on patrol wear leather against furbolgs, which is madness. I've forged a few bucklers for them, on the quiet." } },
-    background = { { id = "tp_background", text = "I'm a smith out o' Ironforge, teachin' in Auberdine. They'd no anvil till I came, if ye can credit it." } },
+    background = { { id = "tp_background", text = "Ironforge taught me smithin', an' now I teach it in Auberdine. They'd no anvil till I came, if ye can credit it." } },
     explorers_league = { { id = "tp_explorers_league", text = "The League's diggin' up the coast at Remtravel's. Daft beggars, the lot, but they buy my chisels." } },
     furbolgs = { { id = "tp_furbolgs", text = "Whatever's got into the Blackwood, it's why half this town's learnin' to make a blade. I'd rather teach for a happier reason." } },
     advice = { { id = "tp_advice", text = "Oil everythin' ye own, every night. This coast'll rust the buttons off your coat." } },

@@ -106,7 +106,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Say it straight, {class}, the way a warrior should." },
-        { id = "h_again2", text = "I am only sorting needles." },
+        { id = "h_again2", text = "The needles need sorting, nothing more. Speak." },
       },
       choices = {
         { text = "Who buys thread in an ogre village?", next = "who" },
@@ -173,7 +173,7 @@ P:NPC {
   topics = {
     camps = { { id = "yghokkah4", text = "I will not forget them, but I will not live in them either." } },
     stonemaul = { { id = "yghokkah5", text = "The ogres. Loud, strong and very hard on their loincloths." } },
-    background = { { id = "tp_bg", text = "I was a grunt once, and a prisoner after that. Now I am what the Horde needs here, and that is enough." } },
+    background = { { id = "tp_bg", text = "First I was a grunt, and then a prisoner. Now I am what the Horde needs here, and that is enough." } },
     _none = { { id = "tp_none", text = "I do not know. Ask Krog; he is the one who sends reports." } },
   },
 }

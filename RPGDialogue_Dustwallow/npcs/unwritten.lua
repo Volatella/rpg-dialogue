@@ -973,7 +973,7 @@ P:NPC {
         { id = "w7_report2_l2", when = { faction = "Horde" }, text = "Every draft sounded like an accusation against your people, and I don't believe it was them. I wrote only what I saw. I hope, for both our sakes, that someone finds the truth soon." },
       },
       choices = {
-        { text = "You did the right thing.", next = "BACK", reply = "I hope so. The Lady thought so, at least." },
+        { text = "You did the right thing.", next = "BACK", reply = "So we all hope. The Lady thought so, at least." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

@@ -19,7 +19,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Pal! My favourite rescuer in the world! Every time I see you, I feel about forty percent less likely to die." },
-    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'd rather you than a quilboar, pal, but honestly, not by much right now." },
+    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Great, it's you. I'd rather you than a quilboar, pal, but honestly, not by much right now." },
     { id = "g_default", text = "Hey, hey, over here, pal! You're not a quilboar, which already makes you my favorite person in this whole thorny dump." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Willix the Importer") }, text = "Okay, we're doin' this, we're really doin' this, so stay close and keep those pigs off me, because I'm not built for runnin'." },
     { id = "g_done", when = { questDone = TODO_QUEST("Willix the Importer") }, text = "You came back in here on purpose? Friend, I don't know whether to admire you or bill you for my nerves." },

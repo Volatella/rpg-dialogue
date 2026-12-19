@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's my favourite bone supplier! Keep it down, pal, but I'm glad to see ya, and that's sayin' somethin' out here." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Unless you're my ride home, pal, I got nothin' to say to ya that's worth the breath." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Aw, nuts. You. Unless you're my ride home, pal, I got nothin' to say to ya that's worth the breath." },
     { id = "g_default", text = "Please tell me you've come to take us home, pal. No? Then what good are you, and what are you chargin' for it?" },
     { id = "g_bones", when = { questActive = TODO_QUEST("Roll the Bones") }, text = "Eight dinosaur bones, pal, and I don't want to know where from. Seriously, don't tell me, because what I don't know can't go on an invoice." },
     { id = "g_bones_done", when = { questDone = TODO_QUEST("Roll the Bones") }, text = "My bone supplier! Keep your voice down, pal, the Marshals are within earshot, and they think I'm earning my wages." },

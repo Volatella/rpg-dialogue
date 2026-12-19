@@ -150,11 +150,11 @@ P:NPC {
     resonite2 = {
       big = true,
       lines = {
-        { id = "re2_default", text = "That is the question that keeps me awake. Some at Sun Rock say we should take all of it ourselves before the goblins hear of it, and I say we should throw it back into the dark and let the mountain close over it." },
+        { id = "re2_default", text = "That question keeps me awake. Some at Sun Rock say we should take all of it ourselves before the goblins hear of it, and I say we should throw it back into the dark and let the mountain close over it." },
       },
       choices = {
         { text = "Throw it back. Some treasures are better left buried.", next = "BACK", reply = "My heart says the same, though the others at Sun Rock will grumble. Let the mountain close over it, and let us sleep.", fx = { align = { order = 1 } } },
-        { text = "Keep it and study it, before the goblins get it.", next = "BACK", reply = "You sound like the younger braves, and they're not wholly wrong. But a thing kept is a thing the goblins will hear of, sooner or later.", fx = { align = { order = -1 } } },
+        { text = "Keep it and study it, before the goblins get it.", next = "BACK", reply = "The younger braves say as much, and they're not wholly wrong. But a thing kept is a thing the goblins will hear of, sooner or later.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

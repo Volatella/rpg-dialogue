@@ -21,7 +21,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite investor's back! Come in, friend, I've got a new spectral reveal machine that's practically begging for customers." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Unless you're buying capacitors, friend, I've got paying customers to see to." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Bah. Unless you're buying capacitors, friend, I've got paying customers to see to." },
     { id = "g_default", text = "Greetings, friend! Can I interest you in some ectoplasmic capacitors, or perhaps a nice omni-directional spectral assimilator?" },
     { id = "g_back", when = { metBefore = true }, text = "My favorite investor's back! Well, my favorite errand-runner, but in this town that's practically the same thing, pal." },
     { id = "g_ecto", when = { questActive = TODO_QUEST("Hunting for Ectoplasm") }, text = "Scorched ectoplasm from Silithus, frozen from Winterspring and stable from the Plaguelands, and don't forget to set the distiller down first, chum!" },
@@ -90,7 +90,7 @@ P:NPC {
       lines = { { id = "re_default", text = "For finding the ones who haven't quite moved on, pal, and talking to 'em! Think of the market: lost inheritances, unfinished business, a buried chest nobody ever told the family about. Every ghost's a customer with a story and no wallet, so the family pays." } },
       choices = {
         { text = "The dead should be left in peace.", next = "re_more", fx = { align = { light = 1 } }, reply = "Peace, sure, and who's gonna pay for all that peace and quiet, pal? I'll tell ya who's payin' for my end of it." },
-        { text = "If the dead know something, I want to hear it.", next = "re_more", fx = { align = { light = -1 } }, reply = "Now that's a customer talkin'! Course, hearin' 'em costs money, and you'd be amazed who's payin' for it." },
+        { text = "If the dead know something, I want to hear it.", next = "re_more", fx = { align = { light = -1 } }, reply = "Now you're talkin'! Course, hearin' 'em costs money, and you'd be amazed who's payin' for it." },
         { text = "Who pays you for all this?", next = "re_more" },
       },
     },
@@ -141,7 +141,7 @@ P:NPC {
       },
     },
     im_haggle = {
-      lines = { { id = "imh_default", text = "I'm a goblin, pal, I haggle with everybody, including my own mother. Just make sure he only charges you forty, because that's the price he quoted me, and I'll know if you paid more." } },
+      lines = { { id = "imh_default", text = "Goblins haggle with everybody, pal, and I'd haggle with my own mother. Just make sure he only charges you forty, because that's the price he quoted me, and I'll know if you paid more." } },
       choices = {
         { text = "I'll hold him to it.", next = "BACK", fx = { trait = { stern = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -361,7 +361,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha, you're back, and I'd bet ya brought thorium! Come on, come on, let's make somethin' worth the trouble." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If ya ain't got thorium, I ain't got time, so either show me the bars or move along." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Pfft, you. If ya ain't got thorium, I ain't got time, so either show me the bars or move along." },
     { id = "g_default", text = "Aright, what d'ya want? If it ain't thorium, I ain't buyin'." },
     { id = "g_back", when = { metBefore = true }, text = "Back fer more punishment, eh? I got plans, ya got bars, let's not waste each other's day." },
     { id = "g_away", when = { away = 30 }, text = "Gone {away}, and ya didn't bring me a single bar in all that time. Hmph." },
@@ -441,7 +441,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "I ain't got all day, and neither does the forge." },
-        { id = "h_again2", text = "I'm a busy dwarf, so get to it." },
+        { id = "h_again2", text = "This dwarf's got work waitin', so get to it." },
       },
       choices = {
         { text = "What's this hot deal?", next = "deal" },
@@ -556,7 +556,7 @@ P:NPC {
 
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Hey, it's my star pupil, sort of! Pull up a crate, pal, I got some new formulas you're gonna love." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh, it's you. Fine, I'll teach ya, pal, but I'm chargin' extra for the attitude." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ugh, fine, I'll teach ya, pal, but I'm chargin' extra for the attitude." },
     { id = "g_default", text = "Let me break down a little math for ya, pal: goblin plus engineering equals know-how, baby!" },
     { id = "g_back", when = { metBefore = true }, text = "Back for more math? Good, because I've got a whole ledger of it, and it all adds up to explosions." },
   },
@@ -1091,7 +1091,7 @@ P:NPC {
       },
       choices = {
         { text = "More than any gold in that vault.", next = "BACK", reply = "They all say so, pal. I'll put ya down as \"priceless, unverified.\"", fx = { trait = { brave = 1 } } },
-        { text = "Not much, honestly.", next = "BACK", reply = "Then I'll put ya down as \"growth potential,\" which is the nicest thing a banker can say.", fx = { trait = { kind = 1 } } },
+        { text = "Not much, honestly.", next = "BACK", reply = "No problem! I'll put ya down as \"growth potential,\" which is the nicest thing a banker can say.", fx = { trait = { kind = 1 } } },
         { text = "Why do you need to know?", next = "x8_count2" },
       },
     },
@@ -1107,7 +1107,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "hello_default", key = true, text = "Qizzik, pal, of the Bank of Gadgetzan, licensed and bonded by the Steamwheedle Cartel. Your goods go in, your goods stay in, and nobody touches 'em but you and a small handling fee." },
-        { id = "hello_2", when = { questDone = TODO_QUEST("Wastewander Justice") }, text = "You're the one who's been thinning out the Wastewanderers! Friend, those bandits were murder on our insurance rates, so consider yourself a preferred customer." },
+        { id = "hello_2", when = { questDone = TODO_QUEST("Wastewander Justice") }, text = "So it's you who's been thinning out the Wastewanderers! Friend, those bandits were murder on our insurance rates, so consider yourself a preferred customer." },
       },
       again = {
         { id = "hello_again1", text = "Anything further, valued customer? The window's open." },

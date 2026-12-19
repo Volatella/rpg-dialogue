@@ -256,7 +256,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite adventurer, back again! The cataloguing goes ever so much better when you're about, and I mean that sincerely, mostly." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm busy appraising, er, cataloguing, so please keep your very capable-looking hands well away from the heirlooms." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh! It's, ah, you. I'm busy appraising, er, cataloguing, so please keep your very capable-looking hands well away from the heirlooms." },
     { id = "g_default", text = "You there, adventurer! Yes, you, with the very capable-looking hands." },
     { id = "g_back", when = { metBefore = true }, text = "My favourite adventurer! Well, my favourite this week, which is no small thing." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Important Heirlooms") }, text = "Any heirlooms yet? Shiny ones? Er, I mean, culturally significant ones?" },

@@ -59,7 +59,7 @@ P:NPC {
       },
     },
     x7_watch2 = {
-      lines = { { id = "x7_watch2_l", text = "That is the heart for it, and it is rarer than a strong arm. The secret is to keep your eyes moving and your hooves still, and never to look into the fire, or you will be blind when you look away." } },
+      lines = { { id = "x7_watch2_l", text = "You have the heart for it, and it is rarer than a strong arm. The secret is to keep your eyes moving and your hooves still, and never to look into the fire, or you will be blind when you look away." } },
       choices = {
         { text = "Eyes moving, hooves still. I'll remember.", next = "BACK", fx = { affinity = 1 } },
         { text = "Good advice. Something else.", next = "BACK" },
@@ -184,7 +184,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I am a brave of Bloodhoof, and the Wildrunners have stood watch here since the village was a ring of tents." } },
+    background = { { id = "tp_bg", text = "The Wildrunners have stood watch over Bloodhoof since the village was a ring of tents, and I stand it now." } },
     _none = { { id = "tp_none", text = "I cannot point you to that. Ask an elder, they know more than a brave on watch." } },
   },
 }
@@ -736,7 +736,7 @@ P:NPC {
   topics = {
     advice = { { id = "tp_ad", text = "Mend your straps before you mend your plates. I have seen more braves hurt by a slipped buckle than by a broken shield." } },
     background = { { id = "tp_bg", text = "I fit armour in Bloodhoof. I've done it since my horns were half this size." } },
-    _none = { { id = "tp_none", text = "I don't know. Ask someone who isn't up to his elbows in leather straps." } },
+    _none = { { id = "tp_none", text = "Beats me. Ask someone who isn't up to his elbows in leather straps." } },
   },
 }
 
@@ -922,7 +922,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Cast into the shade under the bank in the heat of the day. The fish are no fonder of An'she at noon than we are." } },
     background = { { id = "tp_bg", text = "I fish, and I teach fishing. There is not much more to tell, and that is how I like it." } },
     camping = { { id = "tp_camp", text = "Kaga teaches the fire. I only add the fish." } },
-    _none = { { id = "tp_none", text = "I don't know. The lake has never told me." } },
+    _none = { { id = "tp_none", text = "The lake has never told me that." } },
   },
 }
 
@@ -1101,7 +1101,7 @@ P:NPC {
   topics = {
     advice = { { id = "tp_ad", text = "Before you ask anything of the elements, sit and listen for as long as you can bear. Then sit a little longer." } },
     background = { { id = "tp_bg", text = "I am a shaman of the Earthen Ring, younger than most, and stubborner than some." } },
-    _none = { { id = "tp_none", text = "I don't know. The elements have not spoken to me of that." } },
+    _none = { { id = "tp_none", text = "The elements have not spoken to me of that." } },
   },
 }
 
@@ -1422,7 +1422,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the water should have its vengeance.", next = "BACK", reply = "It may yet, and I will not stand in its way. But I would not ask it to, because vengeance sits badly in water, and it sours everything downstream.", fx = { align = { light = -1 } } },
-        { text = "Cleanse the wells and let the anger go.", next = "BACK", reply = "That is the shaman's answer, and the harder one. You may have the makings of a good one.", fx = { align = { light = 1 } } },
+        { text = "Cleanse the wells and let the anger go.", next = "BACK", reply = "Spoken like a shaman, and it is the harder answer. You may have the makings of a good one.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2528,7 +2528,7 @@ P:NPC {
     quilboar = { { id = "tp_quil", text = "The Bristleback carry stolen iron and treat it badly. I have reforged a few of their blades, and the metal was grateful." } },
     background = { { id = "tp_bg", text = "The Keenblades have armed Narache's young since the camp was raised. I learned the forge from my father, and the patience from spoiling good iron." } },
     advice = { { id = "tp_ad", text = "Oil the haft as often as the edge. A blade that leaves the handle is of no use to anyone but the boar." } },
-    _none = { { id = "tp_none", text = "That is not a matter of iron, so I have nothing useful to say. Ask Chief Hawkwind." } },
+    _none = { { id = "tp_none", text = "Iron has nothing to do with that, so I have nothing useful to say. Ask Chief Hawkwind." } },
   },
 }
 
@@ -2871,7 +2871,7 @@ P:NPC {
   },
   topics = {
     quilboar = { { id = "tp_quil", text = "A Bristleback charges with his head down and his tusks up. Meet him with the shield's edge low, and he will do half your work for you." } },
-    background = { { id = "tp_bg", text = "I am a Steelrage, and we have been smiths as long as the tribes have had iron. I make shields because one saved me." } },
+    background = { { id = "tp_bg", text = "Steelrages have been smiths as long as the tribes have had iron. I make shields because one saved me." } },
     advice = { { id = "tp_ad", text = "Look to your straps! The face of a shield takes care of itself." } },
     _none = { { id = "tp_none", text = "Ho, that is beyond me, young one. I know mail and shields, and I know them loudly." } },
   },
@@ -3385,7 +3385,7 @@ P:NPC {
         { id = "strange_d", text = "It is strange, and I have not finished thinking about it. The bow asks you to come near and to be quiet, and the gun asks neither, and I wonder what we shall forget if nobody asks those things of us." },
       },
       choices = {
-        { text = "The hunt should cost the hunter something.", next = "BACK", reply = "That is the elders' view, and on most days it is mine. I tell every buyer to stalk as though they carried a bow.", fx = { align = { honor = 1 } } },
+        { text = "The hunt should cost the hunter something.", next = "BACK", reply = "The elders say the same, and on most days so do I. I tell every buyer to stalk as though they carried a bow.", fx = { align = { honor = 1 } } },
         { text = "A clean kill from afar is a mercy. Use it.", next = "BACK", reply = "Quicker for the beast, I grant, when the shot is good. I only fear how easy it makes the next one.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -3446,7 +3446,7 @@ P:NPC {
   },
   topics = {
     venture_company = { { id = "tp_ven", text = "The Venture Company's goblins carry guns and fire them at anything that moves. It is the worst argument against my trade that I know of." } },
-    background = { { id = "tp_bg", text = "I was a hunter with a bow for most of my life. The gun came late, and I am still making up my mind about it." } },
+    background = { { id = "tp_bg", text = "For most of my life I hunted with a bow. The gun came late, and I am still making up my mind about it." } },
     advice = { { id = "tp_ad", text = "Stalk as near as you would with a bow, and then shoot. The gun is no excuse to be clumsy." } },
     _none = { { id = "tp_none", text = "I cannot say. I have thought about one thing for many years, and it has left little room for others." } },
   },
@@ -3544,7 +3544,7 @@ P:NPC {
     },
     kit_others = {
       lines = {
-        { id = "kit_others_d", text = "That is the whole worth of it. One traveller with a kit beside the fire can mend whoever stumbles in out of the dark, and you would be surprised how often somebody does." },
+        { id = "kit_others_d", text = "There you have the whole worth of it. One traveller with a kit beside the fire can mend whoever stumbles in out of the dark, and you would be surprised how often somebody does." },
       },
       choices = {
         { text = "Then I'll keep it well stocked.", next = "BACK", fx = { affinity = 1 } },
@@ -3629,7 +3629,7 @@ P:NPC {
     harpies = { { id = "tp_harp", text = "The Windfury harpies foul their own claws, I am sure of it. Nothing they scratch heals as it should without washing." } },
     background = { { id = "tp_bg", text = "I learned from my mother, who followed the hunters with a bag of cloth. I only do the same, with a roof over me." } },
     advice = { { id = "tp_ad", text = "Bind it when it happens, and never when you get home. Home is always farther than you think." } },
-    _none = { { id = "tp_none", text = "That is not a wound, so I cannot mend it. Ask Baine Bloodhoof, or the innkeeper." } },
+    _none = { { id = "tp_none", text = "I mend wounds, and that isn't one. Ask Baine Bloodhoof, or the innkeeper." } },
   },
 }
 

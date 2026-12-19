@@ -49,7 +49,7 @@ P:NPC {
     x7_found2 = {
       lines = { { id = "x7_found2_l", text = "He didn't; he drove every road in Tirisfal asking after a woman with a crooked front tooth. The others laughed at us, two corpses still pretending to be married, and we let them laugh, because we were the only ones who weren't alone." } },
       choices = {
-        { text = "Then he'll drive every road to get back to you.", next = "BACK", reply = "I hope so. Some nights I even believe it.", fx = { affinity = 1 } },
+        { text = "Then he'll drive every road to get back to you.", next = "BACK", reply = "I'd like to think so. Some nights I even believe it.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else, Monika.", next = "BACK" },
       },
     },
@@ -175,7 +175,7 @@ P:NPC {
     knows = { { id = "tp_knows", text = "I know Vorrel, the Scarlets, and how long a night can be when you don't sleep." } },
     background = { { id = "tp_bg", text = "I was a carter's wife in Hillsbrad, then a corpse, and now a carter's wife again, after a fashion.", next = "vorrel" } },
     scarlet_crusade = { { id = "tp_scarlet", text = "They took my husband and asked him questions he couldn't answer. That's all I know of them, and all I need to." } },
-    _none = { { id = "tp_none", text = "I don't know, stranger, and I don't much care." } },
+    _none = { { id = "tp_none", text = "Couldn't say, stranger, and I don't much care." } },
   },
 }
 
@@ -571,7 +571,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "I know blades, and I know who in this town needs one." } },
-    _none = { { id = "tp_none", text = "I don't know. I only make weapons." } },
+    _none = { { id = "tp_none", text = "Not my trade. I only make weapons." } },
   },
 }
 
@@ -986,7 +986,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite, love! Sit by the window, and I'll bring your usual before you've even taken your gloves off." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Sit where you like, love, and I'll get to you when I get to you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back, are you? Sit where you like, love, and I'll get to you when I get to you." },
     { id = "g_default", text = "Sit anywhere, love, I'll be right with you. Unless you're the one who ordered the stew, in which case it's coming." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again, love! The usual, or shall I surprise you?" },
   },
@@ -1174,7 +1174,7 @@ P:NPC {
   greetings = {
     { id = "g_default", text = "Good evening. Hillsbrad keeps its doors open to honest travellers, so long as they keep their weapons sheathed in my town." },
     { id = "g_day", when = { tod = "day" }, text = "Good day to you. If you've business with the town, you'll find me here, and if you've news from Tarren Mill, I'll want it first." },
-    { id = "g_horde", when = { faction = "Horde" }, text = "You're a long way from friendly ground. Say what you came to say, and then I'd ask you to be on your way." },
+    { id = "g_horde", when = { faction = "Horde" }, text = "Friendly ground is a long way behind you. Say what you came to say, and then I'd ask you to be on your way." },
   },
 
   start = "hello",
@@ -1305,7 +1305,7 @@ P:NPC {
     hw_de_law = {
       lines = { { id = "hw_de_law_d", text = "Thank you! If the law can't settle a field, then the biggest fist in Hillsbrad will, and I've seen what that looks like. I've sent copies of every doubtful claim to Southshore and on to Stormwind, though I doubt anyone in Stormwind has ever opened them." } },
       choices = {
-        { text = "Someone will read them one day.", next = "BACK", reply = "I hope so, and I hope they admire the penmanship. I took great care over the margins.", fx = { affinity = 1 } },
+        { text = "Someone will read them one day.", next = "BACK", reply = "One would like to think so, and I hope they admire the penmanship. I took great care over the margins.", fx = { affinity = 1 } },
         { text = "Can we speak of something else?", next = "BACK" },
       },
     },

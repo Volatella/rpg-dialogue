@@ -64,7 +64,7 @@ P:NPC {
     },
     x6_brawl3 = {
       lines = {
-        { id = "x6_brawl3_l0", text = "Then I'll be watchin' ye, friend, an' I'll be the one who steps outside wi' ye, an' I've no' lost that walk in eleven years. Hearthstove charges for broken windows, an' he charges the winner." },
+        { id = "x6_brawl3_l0", text = "Mark me, I'll be watchin' ye, friend, an' I'll be the one who steps outside wi' ye, an' I've no' lost that walk in eleven years. Hearthstove charges for broken windows, an' he charges the winner." },
       },
       choices = {
         { text = "Fair warning. I'll keep my temper.", next = "BACK" },
@@ -326,7 +326,7 @@ P:NPC {
   topics = {
     thelsamar = { { id = "tp_ythelsamar", text = "My town, near enough. I've guarded it longer than most o' its roofs have stood." } },
     second_war = { { id = "tp_ysecond_war", text = "The Horde came through Khaz Modan like a flood, an' we held. That's all I'll say o' it over a pint." } },
-    background = { { id = "tp_bg", text = "I'm the oldest Mountaineer still drawin' pay in Thelsamar. They'll have tae carry me off this post." } },
+    background = { { id = "tp_bg", text = "Nae Mountaineer in Thelsamar's drawn pay longer than me. They'll have tae carry me off this post." } },
     troggs = { { id = "tp_tr", text = "In my day they stayed under the ground where they belong. Somethin' stirred them up, an' I dinnae like no' knowin' what." } },
     _none = { { id = "tp_none", text = "That's after my time or before it, I cannae tell which. Ask a younger dwarf." } },
   },
@@ -654,7 +654,7 @@ P:NPC {
   topics = {
     stonesplinter_valley = { { id = "tp_ystonesplinter_valley", text = "Trogg country over the ridge. I've a map o' every cave mouth I've seen, an' it's longer every week." } },
     captain_rugelfuss = { { id = "tp_ycaptain_rugelfuss", text = "A good soldier who wants proof before he'll spend men. I'd want the same, if I didnae already know." } },
-    background = { { id = "tp_bg", text = "I'm a Mountaineer, an' I watch the west. There's nae more tae me than that until the troggs are gone." } },
+    background = { { id = "tp_bg", text = "The west is mine tae watch. There's nae more tae me than that until the troggs are gone." } },
     troggs = { { id = "tp_tr", text = "They'll come over that ridge one night. I mean tae be awake for it." } },
     _none = { { id = "tp_none", text = "I dinnae know an' I've nae time tae wonder. Ask in the town." } },
   },
@@ -821,7 +821,7 @@ P:NPC {
   topics = {
     thelsamar = { { id = "tp_ythelsamar", text = "A quiet town by day an' a quieter one by night, if ye know how tae listen tae it." } },
     dakk_blunderblast = { { id = "tp_ydakk_blunderblast", text = "Dakk waits up for spiders wi' a boot in his hand. I've told him it's no' a weapon." } },
-    background = { { id = "tp_bg", text = "I'm a Mountaineer who likes the dark hours. Somebody has tae, an' I've the ears for it." } },
+    background = { { id = "tp_bg", text = "Gie me the dark hours over the day watch any time. Somebody has tae, an' I've the ears for it." } },
     dark_iron = { { id = "tp_di", text = "Hobnailed boots an' a smell o' coal smoke, so the old hands say. I listen for the first." } },
     _none = { { id = "tp_none", text = "I've heard nothin' about that, an' I hear most things. I'm sorry." } },
   },
@@ -993,7 +993,7 @@ P:NPC {
   topics = {
     thelsamar = { { id = "tp_ythelsamar", text = "Honest shops an' honest folk, mostly. I'm here for the rest." } },
     vrok_blastmaster = { { id = "tp_yvrok_blastmaster", text = "He'll sell ye a blunderbuss an' a scowl, an' both are worth the coin." } },
-    background = { { id = "tp_bg", text = "I'm a Mountaineer who'd rather catch a thief than shoot a trogg. Every garrison needs one." } },
+    background = { { id = "tp_bg", text = "Catchin' a thief suits me better than shootin' a trogg. Every garrison needs one." } },
     kobolds = { { id = "tp_kob", text = "Candle thieves. They'll take the wax an' leave the silver, the daft wee things." } },
     _none = { { id = "tp_none", text = "I couldnae say. If it didnae happen at a shop counter, I likely missed it." } },
   },
@@ -1011,7 +1011,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's yerself! Ye've the look o' somebody who's had a fine supper, an' I'm only a wee bit jealous." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm far too hungry tae be pleasant, so dinnae push yer luck." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Bah. I'm far too hungry tae be pleasant, so dinnae push yer luck." },
     { id = "g_default", text = "Hello there! Ye wouldnae be carryin' anythin' tae eat, would ye, only it's a long while till the bell." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it's yerself! Have ye tried the sausages yet, like I told ye?" },
   },
@@ -1348,7 +1348,7 @@ P:NPC {
   topics = {
     thelsamar = { { id = "tp_ythelsamar", text = "A town wi' an old garrison an' a green one. I'm the bit in between." } },
     mountaineers = { { id = "tp_ymountaineers", text = "The Ironforge Mountaineers. We're fewer than we were, but we'll stand." } },
-    background = { { id = "tp_bg", text = "I'm the drill-master o' whatever Thelsamar has left tae drill. It keeps me busy." } },
+    background = { { id = "tp_bg", text = "I drill whatever Thelsamar has left tae drill. It keeps me busy." } },
     _none = { { id = "tp_none", text = "That's no' a garrison matter, so I've nae answer for ye. Ask the Magistrate." } },
   },
 }
@@ -1551,7 +1551,7 @@ P:NPC {
       choices = {
         { text = "I left to make a name. They'll understand.", next = "x6_family2", fx = { trait = { ambitious = 1 } } },
         { text = "The war took them. I keep walking.", next = "x6_family3", fx = { trait = { brave = 1 } } },
-        { text = "I'd rather not talk about it.", next = "BACK", reply = "Then I'll no' ask again. Ye're welcome on my street all the same." },
+        { text = "I'd rather not talk about it.", next = "BACK", reply = "I'll no' ask again, then. Ye're welcome on my street all the same." },
       },
     },
     x6_family2 = {
@@ -1671,7 +1671,7 @@ P:NPC {
   topics = {
     thelsamar = { { id = "tp_ythelsamar", text = "A good town wi' good folk, an' I mean tae keep it that way." } },
     magistrate_bluntnose = { { id = "tp_ymagistrate_bluntnose", text = "He keeps the town's business an' wants a new tower. I'll build it for him one day." } },
-    background = { { id = "tp_bg", text = "I was a mason before I was a Mountaineer, an' I'll be one again when the troggs are back underground." } },
+    background = { { id = "tp_bg", text = "I laid stone before I took up the Mountaineer's axe, an' I'll be a mason again when the troggs are back underground." } },
     kobolds = { { id = "tp_kob", text = "More nuisance than danger, unless ye're small. I keep them out o' the cellars." } },
     _none = { { id = "tp_none", text = "I'm sorry, I dinnae know. Ask Magistrate Bluntnose, for he keeps the town's business." } },
   },
@@ -2476,7 +2476,7 @@ P:NPC {
         { id = "yyfli_carry_d", text = "Powder, if ye want my fear o' it. Dark Iron love their black powder, an' that dam holds back the whole loch. I'd go look myself, but if I leave the road an' somethin' crosses it, that's on my head as well." },
       },
       choices = {
-        { text = "Stay on your road. That's your post.", next = "BACK", reply = "Aye, that's the soldier's answer, an' I'll give it. Maybe ye'll go look for me.", fx = { align = { order = 1 } } },
+        { text = "Stay on your road. That's your post.", next = "BACK", reply = "That's the soldier's answer, an' I'll give it. Maybe ye'll go look for me.", fx = { align = { order = 1 } } },
         { text = "Go to the dam. The prints matter more.", next = "BACK", reply = "Ye might be right. I'll ask Harn tae cover me an' go at first light.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

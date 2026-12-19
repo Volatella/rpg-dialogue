@@ -220,7 +220,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "Everyone on the hill comes through my door for a bed or a bowl, and they all talk. Ask me about any of this." },
     },
-    background = { { id = "tp_bg", text = "I'm an innkeeper. The inn came with the hill and I came with the inn, and that's as far back as anyone here cares." } },
+    background = { { id = "tp_bg", text = "The inn came with the hill and I came with the inn, and that's as far back as anyone here cares." } },
     advice = { { id = "tp_ad", text = "Bind your hearthstone here. You'll want somewhere to come back to that isn't a field." } },
     defias = { { id = "tp_defias", text = "Some of them drank here, before all this, a few masons among them, and nice enough men they were. I try not to think about that." } },
     people_militia = { { id = "tp_militia", text = "They're farmers with spears and no pay, so they eat for free here. Gryan pays when he can, which is hardly ever." } },
@@ -301,7 +301,7 @@ P:NPC {
     xmage = {
       lines = { { id = "xma_default", text = "Linen, water and plenty of wishing, since the reagent wagon from Stormwind gets robbed twice as often as the rest. If you've ever conjured water for a militia patrol, you've done more for this hill than my ledger ever has." } },
       choices = {
-        { text = "I'll conjure for the patrols. Put it in the ledger.", next = "BACK", reply = "Then I'll put it in the ledger as a miracle, which is what it is. The patrols will thank you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll conjure for the patrols. Put it in the ledger.", next = "BACK", reply = "Into the ledger it goes, as a miracle, which is what it is. The patrols will thank you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll conjure for whoever pays best, Lewis.", next = "BACK", reply = "The Defias pay better than I do, so you'll be conjuring for them. Think on that.", fx = { align = { honor = -1 } } },
         { text = "What goes in the ledger?", next = "ledger" },
       },
@@ -440,7 +440,7 @@ P:NPC {
     booty_bay = { { id = "tp_booty_bay", text = "I could get proper supplies from Booty Bay if the road south weren't full of trolls and the sea weren't full of pirates. As it is, I get what Stormwind sends me, which is mostly paperwork." } },
     stonemasons = { { id = "tp_stonemasons", text = "The Stonemasons built Sentinel Hill's tower, and I've their ledgers somewhere in this wagon. Nobody paid them for it either, and I keep those pages folded so I don't have to read them." } },
     second_war = { { id = "tp_second_war", text = "I kept the books for a supply train in the Second War, and I've been counting arrows ever since. The numbers were worse then, but I was younger and they didn't feel as heavy." } },
-    background = { { id = "tp_bg", text = "I'm a quartermaster, and the ledger's the only history I keep, and it's mostly losses." } },
+    background = { { id = "tp_bg", text = "The ledger's the only history a quartermaster keeps, and mine's mostly losses." } },
     advice = { { id = "tp_ad", text = "Buy food before you need it. Out here the bread runs out before the hunger does." } },
     trade = { { id = "tp_tr", text = "General goods for a hill at war: what I have, I sell, and what I don't have was stolen.", next = "ledger" } },
     defias = { { id = "tp_defias", text = "They eat better than we do, I'm told, off our wagons. I'd like that told to someone who can do something about it." } },
@@ -461,7 +461,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! The birds have been preening since they heard your boots on the hill, and I'll admit I'm not far behind them." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The birds are fed and cross, and so am I, so tell me where you're bound and let's be done with it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. The birds are fed and cross, and so am I, so tell me where you're bound and let's be done with it." },
     { id = "g_fly", text = "Need a ride? The birds are fed and cross, which is the best time to fly, since they'll get you there quicker just to be rid of you." },
     { id = "g_back", when = { metBefore = true }, text = "Landed well, did you? Good, because the birds talk about the bad ones." },
     { id = "g_flirt", when = { flirt = true, chance = 0.4, ["not"] = { npcFlag = "thor_flirt_no" } }, cooldown = "2d",
@@ -670,7 +670,7 @@ P:NPC {
     blackrock_spire = { { id = "tp_blackrock_spire", text = "My birds won't fly within a league of that black mountain north of Redridge, and I've stopped trying to make them. A gryphon knows when there's something bigger in the sky, and that's enough for me." } },
     dark_portal = { { id = "tp_dark_portal", text = "I flew a message to Nethergarde once and saw the Dark Portal from above, a great black gate standing in a red waste. The bird turned back on its own, and I didn't argue." } },
     deadmines = { { id = "tp_deadmines", text = "My gryphons won't land near Moonbrook, because the Defias have taken to shooting at anything with wings. I'd rather a bird be sulky than dead, so I fly the long way round." } },
-    onyxia = { { id = "tp_onyxia", text = "Some of the riders who fly south to Theramore say there's a black dragon in the marshes there who'd eat a gryphon whole. I've told my birds about her, and they've been behaving ever since." } },
+    onyxia = { { id = "tp_onyxia", text = "Riders who fly south to Theramore say there's a black dragon in the marshes there who'd eat a gryphon whole. I've told my birds about her, and they've been behaving ever since." } },
     background = { { id = "tp_bg", text = "I'm the gryphon master, and that's the whole of it. The birds don't care where I came from, so neither do I." } },
     advice = { { id = "tp_ad", text = "Fly over trouble, not through it, and never feed a gryphon from your hand. I did it once, and never again." } },
     trade = { { id = "tp_tr", text = "I sell rides out of Westfall for a little coin, cheaper than walking and safer than the road.", next = "routes" } },
@@ -919,7 +919,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you, friend. I've a few good strings set aside for you, and yes, they're still extra." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Bows are priced, strings are extra, and I'm not haggling with you today." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Bows are priced, strings are extra, and I'm not haggling with you today." },
     { id = "g_bows", text = "Bows, arrows, and a quiver if you've the coin. Strings are extra, mind; strings are always extra." },
   },
 
@@ -1084,7 +1084,7 @@ P:NPC {
     sentinels = { { id = "tp_sentinels", text = "The night elves make bows from their own trees and string them with something I've never seen this side of the sea. I'd trade my whole stock for one, and still feel I'd got the better deal." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "I sold bows at the Darkmoon Faire one summer, and a gnome bought one twice his height just to see if he could. He couldn't, but he paid, and that's what counts." } },
     deadmines = { { id = "tp_deadmines", text = "The Defias are dug into the old mines under Moonbrook, and they've been buying arrows from somebody who isn't me. I'd like to know who, because that's my trade they're stealing as well." } },
-    background = { { id = "tp_bg", text = "I'm a bowyer, working Westfall wood with Westfall patience, and there's nothing else worth telling." } },
+    background = { { id = "tp_bg", text = "I make bows from Westfall wood with Westfall patience, and there's nothing else worth telling." } },
     advice = { { id = "tp_ad", text = "Keep your string dry and your quiver full. Out here you won't get a second chance to restock." } },
     _none = { { id = "tp_none", text = "I sell bows, friend, so ask me about bows." } },
   },

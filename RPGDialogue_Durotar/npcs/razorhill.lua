@@ -99,7 +99,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "I trust grunts, walls and reports, and the spirits have never sent me a report. But my scouts say the earth went quiet before the last quilboar raid, so if you hear it go quiet again, you tell me first." } },
       choices = {
         { text = "I'll report what the spirits tell me, Commander, like any grunt would.", next = "BACK", reply = "Good, that's all I ask of anyone, spirit-talker or not. Tell me first, and I'll have the wall ready.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The spirits take no orders, and neither does their shaman.", next = "BACK", reply = "Then I'll take whatever the shaman offers and be glad of it. Just don't let the spirits make my grunts wait.", fx = { align = { order = -1 } } },
+        { text = "The spirits take no orders, and neither does their shaman.", next = "BACK", reply = "Hmph. I'll take whatever the shaman offers and be glad of it. Just don't let the spirits make my grunts wait.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -291,7 +291,7 @@ P:NPC {
     rogue = {
       lines = { { id = "ro_default", text = "Without being seen is what every scout says before the Kul Tirans hang him from their tower. Bring me a count of their sentries and the hour they change, and then I'll believe you." } },
       choices = {
-        { text = "You'll have it, and no one will know I was there.", next = "BACK", reply = "Then I'll believe you when I see the count. Bring it, and I'll stop calling you a scout who talks.", fx = { affinity = 2, align = { order = 1 } } },
+        { text = "You'll have it, and no one will know I was there.", next = "BACK", reply = "I'll believe you when I see the count. Bring it, and I'll stop calling you a scout who talks.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "I'll bring the count. Maybe a few of their throats too.", next = "BACK", reply = "The count first, and the throats if you've time. Don't get greedy and get yourself hanged.", fx = { align = { order = -1 } } },
       },
     },
@@ -404,7 +404,7 @@ P:NPC {
       { id = "wy_2", text = "The Burning Blade grows in the caves like rot in a beam, and every month I find another orc missing from the farms. I don't know if they're dead or recruited, and I don't know which is worse." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Tiragarde Keep empty and the Kul Tiran flag cut down. Then Razor Hill can be a town instead of a garrison." },
+      { id = "hp_1", text = "My wish is to see Tiragarde Keep empty and the Kul Tiran flag cut down. Then Razor Hill can be a town instead of a garrison." },
       { id = "hp_2", text = "I'd like one year where my reports are dull, {name}. Nothing burned, nobody missing, no cultists in the caves." },
     },
     favor = {
@@ -444,12 +444,12 @@ P:NPC {
     },
     burning_blade = { { id = "tp_blade", text = "The Burning Blade are Orgnil Soulscar's business, and he's good at it. I give him whatever he asks for." } },
     thrall = { { id = "tp_thrall", fx = { learn = { "internment" } }, text = "The Warchief freed me from the camps with his own hands, and I've followed him ever since. Razor Hill is his, and I'll hold it for him the way he held the line for us." } },
-    second_war = { { id = "tp_second_war", text = "I was a grunt in the Second War and a prisoner after it. I learned more about holding ground in the camps than I ever did on a battlefield." } },
+    second_war = { { id = "tp_second_war", text = "I fought as a grunt in the Second War and sat as a prisoner after it. I learned more about holding ground in the camps than I ever did on a battlefield." } },
     darkspear = { { id = "tp_darkspear", text = "The trolls of Sen'jin are good fighters and better neighbours, and they never ask me for anything they wouldn't give back. I'd trust a Darkspear at my side before half the orcs in this town." } },
     centaur = { { id = "tp_centaur", text = "The Kolkar have been pushing in from the west, and Lar Prowltusk, the Darkspear scout near Sen'jin, watches them for me. If they come over the ridge in force, Razor Hill will meet them, and they won't like the meeting." } },
     theramore = { { id = "tp_theramore", text = "The humans' fortress is across the water to the south, and Lady Proudmoore keeps her soldiers on her side of it. That's the kind of peace I can respect, as long as it lasts." } },
     forsaken = {
-      { id = "tp_forsaken", when = { race = "Scourge" }, text = "You're one of the Dark Lady's dead, and the Warchief says you're Horde. That's good enough for me, so keep your hands clean in my town." },
+      { id = "tp_forsaken", when = { race = "Scourge" }, text = "One of the Dark Lady's dead, are you? The Warchief says you're Horde, and that's good enough for me, so keep your hands clean in my town." },
       { id = "tp_forsaken2", text = "The Warchief brought the dead of Lordaeron into the Horde, and some of my grunts don't like it. I tell them what I tell anyone: keep your eyes open and your mouth shut." },
     },
     _none = { { id = "tp_none", text = "Not now. Ask Orgnil, or the innkeeper, and leave me to my reports." } },
@@ -897,7 +897,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Cactus, mostly, and the peons cut it for the fruit. There's a bit of green down by the coast and up in Thunder Ridge, but nobody who lives here calls this land kind." } },
       choices = {
-        { text = "Even a hard land deserves care.", next = "BACK", reply = "Some of the trolls try with their little gardens by the wall. But it'll take more than kindness to grow anything in this dirt.", fx = { align = { light = 1 } } },
+        { text = "Even a hard land deserves care.", next = "BACK", reply = "The trolls try, with their little gardens by the wall. But it'll take more than kindness to grow anything in this dirt.", fx = { align = { light = 1 } } },
         { text = "Kind land makes soft people. This one suits orcs.", next = "BACK", reply = "That's the way of it, and the land suits us well enough. Nobody ever came to Durotar for the soft grass.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1133,7 +1133,7 @@ P:NPC {
       choices = { { text = "I hope it did.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } } },
     },
     shaman = {
-      lines = { { id = "sh_default", text = "I'm no shaman, but fire's an element, isn't it? Some nights it talks louder than others, and on those nights I bank it down and listen. Maybe you could tell me what it says." } },
+      lines = { { id = "sh_default", text = "I never trained with the shamans, but fire's an element, isn't it? Some nights it talks louder than others, and on those nights I bank it down and listen. Maybe you could tell me what it says." } },
       choices = { { text = "It says it's glad of the company.", next = "BACK", fx = { affinity = 2 } } },
     },
     why = {

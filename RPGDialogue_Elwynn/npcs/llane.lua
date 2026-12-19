@@ -99,7 +99,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "To stay standing when the Light goes quiet, because one day it will, and you'll still have a gnoll in front of you. Brother Sammuel teaches you to pray and I teach you to take a hit, and you'll need both before you're through." } },
       choices = {
         { text = "I'll learn both. Duty asks it of me.", next = "BACK", reply = "Good, and you'll learn them in that order, I hope. My yard's open.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The Light won't go quiet for me. I'll trust it.", next = "BACK", reply = "I hope it doesn't, paladin, I truly do. But I'll teach you to take a hit anyway.", fx = { align = { order = -1 } } },
+        { text = "The Light won't go quiet for me. I'll trust it.", next = "BACK", reply = "Light keep it so, paladin, I truly mean that. But I'll teach you to take a hit anyway.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

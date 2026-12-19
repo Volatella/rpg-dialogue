@@ -522,7 +522,7 @@ P:NPC {
     regard = {
       { id = "rg_1", text = "Of everyone who's come asking, {name}, you're the honest one, and honest about what you don't know, which is the only kind of honesty I've ever really trusted." },
       { id = "rg_2", text = "You help both orders without keeping score, and I've watched you do it. Do you know how few people on this isle can say the same?" },
-      { id = "rg_kin", when = { race = "Skyborne" }, text = "You're one of ours, child, and you've grown into someone I'd be proud to see on the Council, though I'd never wish the Council on anyone I liked." },
+      { id = "rg_kin", when = { race = "Skyborne" }, text = "Ah, child of our own people, you've grown into someone I'd be proud to see on the Council, though I'd never wish the Council on anyone I liked." },
       { id = "rg_order", when = { alignment = { axis = "order", min = 30 } }, text = "You respect our laws even where they make little sense to someone from below. That costs you something, and I've noticed you pay it without complaint." },
     },
     confide = {

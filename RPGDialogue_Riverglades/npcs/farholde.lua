@@ -645,7 +645,7 @@ P:NPC {
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Oh, a paladin, how wonderful! I have a hundred questions about how the Light actually works, and you probably can't answer any of them, can you? Nobody ever can; they just say 'faith' and look at me kindly." },
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "Is that your companion? Please don't let it near the stone table; the cult's trinkets on it upset animals, which is a sentence I only learned to say this year." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "You came in very quietly, which is either good manners or professional habit, and I'm going to assume manners." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "You're a priest, thank goodness! Sister Rowland will be so relieved, and so will I, because there's a thing on my stone table I'd like someone holy to look at, from a sensible distance." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest at last, thank goodness! Sister Rowland will be so relieved, and so will I, because there's a thing on my stone table I'd like someone holy to look at, from a sensible distance." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "Is that the Cenarion leaf on you? I've read about the Cenarion Circle, though only what the kaldorei let humans write down, which I suspect was the boring half." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Oh, a dwarf shaman! I've read about the orcs' shamans and the tauren's, but never a dwarf's, and I'm sorry, I'm already writing notes." },
       },
@@ -1023,7 +1023,7 @@ P:NPC {
     second_war = { { id = "tp_second_war", text = "The old war broke against these walls, and the book in the hall tells it far better than I can. Have you read it? You should, and then come back and tell me what you thought." } },
     bolvar = { { id = "tp_bolvar", text = "Lord Bolvar is a good man with too many duties, and I think the Knight Commander is unfair to him. I'd never say so in front of Demar, mind, so please don't repeat it." } },
     holy_light = {
-      { id = "tp_holy_light", text = "I'm no priest, but I've seen Sister Rowland keep a dying soldier calm with nothing but a prayer and a steady voice. I don't understand it, but I'd never mock it." },
+      { id = "tp_holy_light", text = "Prayer was never my gift, but I've seen Sister Rowland keep a dying soldier calm with nothing but a prayer and a steady voice. I don't understand it, but I'd never mock it." },
       { id = "tp_holy_light2", when = { class = "PRIEST" }, text = "Sister Rowland would be glad of another pair of hands in the chapel, and so would the soldiers. Go and see her, because she won't ask for help herself." },
     },
     blackrock = { { id = "tp_blackrock", text = "The Blackrock orcs were the Horde's iron fist in the old war, and the histories say they came this way more than once. I keep wondering whether any of them stayed in the mountains." } },
@@ -1041,7 +1041,7 @@ P:NPC {
     },
     confide = {
       { id = "cf_1", text = "The box under my bed hums louder when it rains. I've measured it, which isn't at all the same as understanding it, and I'd much rather understand it." },
-      { id = "cf_2", text = "I'm the one who talks Demar out of riding on Krol'dok with twelve men every few months. He thinks it was his own idea each time, and I let him." },
+      { id = "cf_2", text = "Every few months it falls to me to talk Demar out of riding on Krol'dok with twelve men. He thinks it was his own idea each time, and I let him." },
     },
     trust = {
       { id = "tr_1", text = "Demar, absolutely, even when he's being impossible, and Sister Rowland, who's never once told me a kind lie. Cady too, though she says about four words a week." },
@@ -1272,7 +1272,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll break their callings, and nothing more.", next = "BACK", reply = "Good. Break them, and I'll keep my arrows for whatever's left.", fx = { align = { light = 1 } } },
-        { text = "Whatever they call, I'll take for myself.", next = "BACK", reply = "Then I'll be watching you as closely as the cultists. Mind yourself.", fx = { align = { light = -1 } } },
+        { text = "Whatever they call, I'll take for myself.", next = "BACK", reply = "That earns you as close a watch as the cultists get. Mind yourself.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1342,7 +1342,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I don't know, and that's the worst of it. I pray over them and they don't get better, so if the earth or the water knows something, I'll listen." } },
+      lines = { { id = "xdsham_default", text = "Nobody knows, and that's the worst of it. I pray over them and they don't get better, so if the earth or the water knows something, I'll listen." } },
       choices = {
         { text = "The Light and the spirits can work together here.", next = "BACK", reply = "I'd like that, I truly would. Anything that helps them is welcome in my chapel.", fx = { align = { light = 1 } } },
         { text = "Prayer isn't working. Try harsher remedies.", next = "BACK", reply = "Harsher? They're already suffering. I'll try anything that doesn't make them suffer more.", fx = { align = { light = -1 } } },
@@ -1435,7 +1435,7 @@ P:NPC {
       choices = { { text = "I won't.", next = "BACK", fx = { affinity = 2, standing = { farholde = 1 } } } },
     },
     xdruid = {
-      lines = { { id = "xdr_default", text = "Then I'll take every one you know, and I won't ask whether they come from the Light or from the earth. Some of the men will stare at you, so please don't change shape on the ward; they've seen enough strange things this year." } },
+      lines = { { id = "xdr_default", text = "I'll take every one you know, then, and I won't ask whether they come from the Light or from the earth. Some of the men will stare at you, so please don't change shape on the ward; they've seen enough strange things this year." } },
       choices = {
         { text = "I'll mind the ward. Show me the worst.", next = "illness", fx = { affinity = 2 } },
         { text = "They'll get used to me.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -1922,7 +1922,7 @@ P:NPC {
         { id = "xap_default", text = "Bless them? Nobody's ever asked. Rowland's too busy and the riders think it's soft, but I'd hold the bridles if you'd do it, and I won't tell anyone if you won't." },
       },
       choices = {
-        { text = "Every creature deserves a blessing. Hold the bridles.", next = "BACK", reply = "Then I'll fetch them now. Nobody's ever asked, and they'll not know what to make of it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Every creature deserves a blessing. Hold the bridles.", next = "BACK", reply = "I'll go and fetch them. Nobody's ever asked, and they'll not know what to make of it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Better to bless the riders. Horses don't need it.", next = "BACK", reply = "The riders think the same, and they're wrong. Still, I'll not argue with a priest.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

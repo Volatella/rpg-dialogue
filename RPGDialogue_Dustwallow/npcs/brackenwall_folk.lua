@@ -307,7 +307,7 @@ P:NPC {
       big = true,
       lines = { { id = "ts_default", text = "I trust Thrall, and Thrall trusts the human woman. Some of the grunts here say she's just buying time to build up her walls." } },
       choices = {
-        { text = "Trust the Warchief. The peace is real.", next = "BACK", reply = "Then I'll hold my tongue at the fire, though it won't be easy. Thrall's never led us wrong yet, and I'd sooner be wrong trusting him than right doubting him.", fx = { align = { light = 1 } } },
+        { text = "Trust the Warchief. The peace is real.", next = "BACK", reply = "All right, I'll hold my tongue at the fire, though it won't be easy. Thrall's never led us wrong yet, and I'd sooner be wrong trusting him than right doubting him.", fx = { align = { light = 1 } } },
         { text = "The grunts are right. Be ready for her.", next = "BACK", reply = "I keep my axe by my bunk either way, so nobody needs tell me twice. If she means it, it costs me nothing, and if she doesn't, I'm ready.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

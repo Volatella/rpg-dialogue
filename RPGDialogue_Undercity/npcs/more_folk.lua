@@ -148,7 +148,7 @@ P:NPC {
     },
     ab_li_use = {
       lines = {
-        { id = "abu_default", text = "You sound like some in the Apothecarium. Perhaps the Dark Lady would approve. But I remember the chains, and I will not wish them on anything, not even a quilboar. Bring me his skull, not his army." },
+        { id = "abu_default", text = "That's how they talk in the Apothecarium. Perhaps the Dark Lady would approve. But I remember the chains, and I will not wish them on anything, not even a quilboar. Bring me his skull, not his army." },
       },
       choices = {
         { text = "Understood.", next = "BACK" },
@@ -380,7 +380,7 @@ P:NPC {
     sylvanas = { { id = "tp_syl", text = "The Dark Lady asks for warlocks who obey her and fear nothing else. I supply them, and she has not yet had cause to complain of my work." } },
     scarlet_crusade = { { id = "tp_sc", text = "They burn us for what we are and would burn my students twice for what they study. It is one of the few subjects on which my demons and I are in perfect agreement." } },
     advice = { { id = "tp_ad", text = "Never summon anything while you are angry at it. The circle holds the demon, and nothing at all holds you." } },
-    _none = { { id = "tp_none", text = "That is not my concern, and therefore not yours while you're in my hall." } },
+    _none = { { id = "tp_none", text = "I don't concern myself with that, and in my hall, neither do you." } },
   },
 }
 
@@ -1745,7 +1745,7 @@ P:NPC {
     },
     x3_brows2 = {
       lines = {
-        { id = "x3_brows2_1", text = "I don't know what I was before, honestly, but my hands never shake when a wand goes off, so it can't have been anything gentle. Sydney next door says I was probably a blacksmith or a madman, and I've told him the two aren't so different." },
+        { id = "x3_brows2_1", text = "No idea what I was before, honestly, but my hands never shake when a wand goes off, so it can't have been anything gentle. Sydney next door says I was probably a blacksmith or a madman, and I've told him the two aren't so different." },
       },
       choices = {
         { text = "A blacksmith or a madman. Fair. Something else.", next = "BACK" },
@@ -2063,7 +2063,7 @@ P:NPC {
       },
     },
     druid2 = {
-      lines = { { id = "d2_default", text = "Then I'll cut it with more care. I've only ever taken deadfall and storm-broken limbs, never a standing tree, and I'm glad of that now. Thank you for telling me, and I'll think on it for a good while." } },
+      lines = { { id = "d2_default", text = "I'll cut it with more care, then. I've only ever taken deadfall and storm-broken limbs, never a standing tree, and I'm glad of that now. Thank you for telling me, and I'll think on it for a good while." } },
       choices = {
         { text = "That's the right way to take it.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -2419,7 +2419,7 @@ P:NPC {
       },
     },
     sergeant = {
-      lines = { { id = "s_default", text = "I was a quartermaster's wife in the old army, and I ran the stores better than he did. When I came back I knew what a soldier needs before he knows it himself, and I saw no reason to waste that." } },
+      lines = { { id = "s_default", text = "My husband was quartermaster in the old army, and I ran the stores better than he did. When I came back I knew what a soldier needs before he knows it himself, and I saw no reason to waste that." } },
       choices = {
         { text = "So you still serve an army.", next = "sergeant2" },
         { text = "I have another question for you.", next = "BACK" },
@@ -2541,7 +2541,7 @@ P:NPC {
       big = true,
       lines = { { id = "w2_default", text = "Some are, and some are merely a convenience with a crest on it. I write the charter either way. Which sort would you make, {class}?" } },
       choices = {
-        { text = "A family. Loyal to the last.", next = "BACK", reply = "Then I'll write it with care. Those are the charters that last.", fx = { align = { honor = 1 } } },
+        { text = "A family. Loyal to the last.", next = "BACK", reply = "I'll take care with that one. Those are the charters that last.", fx = { align = { honor = 1 } } },
         { text = "A convenience. Loyalty is earned by results.", next = "BACK", reply = "Honest, at least. Those charters come back to me torn, usually, but they come back.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -3422,7 +3422,7 @@ P:NPC {
     m_diff = {
       lines = { { id = "md_default", text = "Entirely. A teleport needs only to be right about one person, who is you, and who will forgive you. A portal must be right about everyone who steps through after you, and none of them will have read the theory." } },
       choices = {
-        { text = "Then I'll study until I'm right for all of them.", next = "BACK", reply = "That is the only acceptable answer, and I have heard it perhaps four times.", fx = { align = { order = 1 } } },
+        { text = "Then I'll study until I'm right for all of them.", next = "BACK", reply = "You've given the only acceptable answer, and I have heard it perhaps four times.", fx = { align = { order = 1 } } },
         { text = "If they step through, the risk is theirs.", next = "BACK", reply = "They do not know there is a risk. That is precisely why it is yours.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -3926,7 +3926,7 @@ P:NPC {
     w3_worst = {
       lines = {
         { id = "w3_worst_1", text = "A young mage who thought a fireball would boil water faster than a stove, and he was quite right about that, though he was wrong about the pot. We had stew on the ceiling for a week, and the Magic Quarter still teases him about it, I'm happy to say." },
-        { id = "w3_worst_2", when = { class = "MAGE" }, text = "You're a mage, dear, so I hope you'll take this as a warning: he thought a fireball would boil water faster than a stove. He was right about the water and wrong about the pot, and we scraped stew off the ceiling for a week." },
+        { id = "w3_worst_2", when = { class = "MAGE" }, text = "A mage, are you, dear? Then I hope you'll take this as a warning: he thought a fireball would boil water faster than a stove. He was right about the water and wrong about the pot, and we scraped stew off the ceiling for a week." },
       },
       choices = {
         { text = "Did he ever learn to cook properly?", next = "w3_learnt" },
@@ -3991,7 +3991,7 @@ P:NPC {
     },
     eats2 = {
       big = true,
-      lines = { { id = "e2_default", text = "Some of the apothecaries say I waste good provisions on a habit. I say that a people who sit down to supper together are still a people. I'll not be told otherwise in my own kitchen, but I'll hear your view." } },
+      lines = { { id = "e2_default", text = "A few of the apothecaries say I waste good provisions on a habit. I say that a people who sit down to supper together are still a people. I'll not be told otherwise in my own kitchen, but I'll hear your view." } },
       choices = {
         { text = "You're right. Keep the table laid.", next = "BACK", reply = "I will, dear. There'll be a bowl for you whenever you're through.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The apothecaries are right. It's waste.", next = "BACK", reply = "Then there's more for those who do want it. Mind the door on your way.", fx = { align = { light = -1 } } },
@@ -4056,7 +4056,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back. The mushrooms by the old well have been asking after you, in their quiet way." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. The mushrooms shrink when you walk past, and I'd rather they didn't." },
     { id = "g_default", text = "Mushrooms? They're fresh this hour. I picked them where the old well drips, and they've hardly noticed yet." },
-    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. The ones you had last time came from the same bed, so they'll remember you." },
+    { id = "g_back", when = { metBefore = true }, text = "Back for more, then? The ones you had last time came from the same bed, so they'll remember you." },
     { id = "g_living", when = { race = { "Orc", "Troll", "Tauren" } }, text = "You're warm! I can feel it from here. Come and choose, the caps like a warm hand." },
   },
 
@@ -4189,7 +4189,7 @@ P:NPC {
       lines = { { id = "s_default", text = "I've wondered. They grow so eagerly here, more than they ever did in my mother's cellar. I can't tell whether that's because the ground's ill, or because they're the first thing trying to mend it." } },
       choices = {
         { text = "They're mending it. That's what they do.", next = "BACK", reply = "Oh. Oh, I had hoped so. I'll tell every bed tonight, they ought to know what they're for.", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "They're feeding on the sickness. Be careful.", next = "BACK", reply = "Then I'll watch them more closely, and thank you. I'd not want to carry harm about in a basket.", fx = { trait = { cautious = 1 } } },
+        { text = "They're feeding on the sickness. Be careful.", next = "BACK", reply = "Oh, I'll watch them more closely, and thank you. I'd not want to carry harm about in a basket.", fx = { trait = { cautious = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -4201,7 +4201,7 @@ P:NPC {
     lordaeron = { { id = "tp_lord", text = "It's still up there, over the beds. Sometimes the rain comes down through the old palace floor, and they like that best of all." } },
     sylvanas = { { id = "tp_syl", text = "I saw her once, crossing the bridge. I don't think she saw me, and I didn't mind. I told the mushrooms about it for a week." } },
     scourge = { { id = "tp_scourge", text = "Nothing grew where they walked. That's how you can tell we're different, I think, because things grow for us." } },
-    _none = { { id = "tp_none", text = "I don't know that. I could ask the mushrooms, but they only know what I've told them." } },
+    _none = { { id = "tp_none", text = "Can't help you there. I could ask the mushrooms, but they only know what I've told them." } },
   },
 }
 

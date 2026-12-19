@@ -78,7 +78,7 @@ P:Pool {
     { id = "l_owls", when = { faction = "Alliance", questBefore = TODO_QUEST("Feathers in Flight") }, text = "The fletcher's always short of feathers. The white owls nest in the valley to the south, and they shed plenty." },
   },
   choices = {
-    { text = "Burn the fel-tainted growth. Start the slopes fresh.", next = "END", reply = "Some of the younger druids say so. The elders say fire remembers the Legion too well.", fx = { align = { order = -1 } } },
+    { text = "Burn the fel-tainted growth. Start the slopes fresh.", next = "END", reply = "The younger druids say so. The elders say fire remembers the Legion too well.", fx = { align = { order = -1 } } },
     { text = "Tend it slowly. The mountain heals at its own pace.", next = "END", reply = "Patience is the Circle's way, and the Ancients' way before it. Thank you.", fx = { align = { order = 1 } } },
     { text = "I'll help where I can.", next = "END", fx = { affinity = 1 } },
     { text = "Good luck with the work.", next = "END" },

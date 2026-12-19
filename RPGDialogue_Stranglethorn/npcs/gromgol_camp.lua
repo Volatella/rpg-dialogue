@@ -25,7 +25,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Your beast is fed and rested. It is a better creature than you, so take it and go." },
     { id = "g_default", text = "Mind the stakes and keep your hands where the raptors can see them, because they bite what surprises them." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Your beast remembers me, even if you have forgotten my name, so come in." },
-    { id = "g_alliance", when = { faction = "Alliance" }, text = "You are a long way from your own kind, and the grunts at the gate are watching you. Say what you want and go." },
+    { id = "g_alliance", when = { faction = "Alliance" }, text = "Your own kind are a long way from here, and the grunts at the gate are watching you. Say what you want and go." },
   },
 
   notice = {
@@ -395,7 +395,7 @@ P:NPC {
       lines = { { id = "pi_default", text = "He drinks a little to calm his nerves, and he flies a little better calm, so I call it a safety measure and I bill it as one. You want a nervous pilot over Arathi with the wind coming off the mountains? I didn't think so." } },
       choices = {
         { text = "A pilot who drinks shouldn't fly. Ground him.", next = "BACK", reply = "Ground him? Pal, do you know what a grounded pilot costs me per day in idle zeppelin? I'll take a calm drunk over an empty sky every time, and so will my ledger.", fx = { align = { order = 1 } } },
-        { text = "If he gets us there, I don't care what he drinks.", next = "BACK", reply = "Now that's a customer I can work with, friend! Arrival's what you paid for, and arrival's what you get, give or take a bit of tree on the gondola.", fx = { align = { order = -1 } } },
+        { text = "If he gets us there, I don't care what he drinks.", next = "BACK", reply = "My kind of passenger, friend! Arrival's what you paid for, and arrival's what you get, give or take a bit of tree on the gondola.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -879,7 +879,7 @@ P:NPC {
     x7_squibby2 = {
       lines = { { id = "x7_squibby2_l", text = "Every crate that passes through a goblin's hands comes out a little lighter, the way a river comes out of a mountain a little colder. I count what lands, I write down what is missing, and the commander reads it every month and sighs." } },
       choices = {
-        { text = "Honest counting is its own victory.", next = "BACK", reply = "It is the only kind of victory a quartermaster gets, so I take it." },
+        { text = "Honest counting is its own victory.", next = "BACK", reply = "A quartermaster gets no other kind, so I take it." },
         { text = "I have another question for you, Nerrist.", next = "BACK" },
       },
     },

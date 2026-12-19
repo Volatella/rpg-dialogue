@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are, my best student! Come in, come in, an' tell me what seam ye've found, for I'm always glad tae hear it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Brock's School o' Mining's open tae all, but I'll thank ye tae listen this time, an' no' just nod." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ach, the nodder's back. Brock's School o' Mining's open tae all, but I'll thank ye tae listen this time, an' no' just nod." },
     { id = "g_default", text = "I'm Brock Stoneseeker, o' Brock's School o' Mining an' Surveying, an' aye, the name on the sign is mine. Come in, an' wipe yer boots, for the students have only just swept." },
     { id = "g_back", when = { metBefore = true }, text = "Come in, come in! Either ye've found a seam ye cannae make sense of, or ye've come tae tell me about one. Both are welcome." },
     { id = "g_away", when = { away = 14 }, text = "There ye are, after {away} away! I'd half decided ye'd fallen down a shaft somewhere, an' I was writin' ye intae my safety lecture." },
@@ -193,7 +193,7 @@ P:NPC {
       },
       choices = {
         { text = "A good miner takes every risk the vein demands.", next = "BACK", reply = "Ye'll find the vein demands more than ye've got, someday. Mind my three rules, an' ye might live tae see it.", fx = { align = { order = -1 } } },
-        { text = "A good miner comes home. The vein can wait.", next = "BACK", reply = "Aye, that's the wisest thing ye've said yet. The vein's waited ten thousand years, an' it'll wait till ye've slept.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
+        { text = "A good miner comes home. The vein can wait.", next = "BACK", reply = "That's the wisest thing ye've said yet. The vein's waited ten thousand years, an' it'll wait till ye've slept.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -331,7 +331,7 @@ P:NPC {
         { id = "h_again2", text = "Ghak's no' the only one in this family who likes tae talk." },
       },
       choices = {
-        { text = "Pick herbs with care, and leave enough for them to grow back.", next = "BACK", reply = "Aye, that's the right way, an' ye'll find silverleaf on these hills for years if ye do.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Pick herbs with care, and leave enough for them to grow back.", next = "BACK", reply = "Och, that's the right way, an' ye'll find silverleaf on these hills for years if ye do.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Strip the whole patch. Someone else will if I don't.", next = "BACK", reply = "Then there'll be none next year, for ye or for anyone else.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "How did you come by the name Healtouch?", next = "kt_name" },
         { text = "What grows around the loch?", next = "herbs" },

@@ -36,7 +36,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_therum_default", text = "Had tae, {g:lad|lass}! Ever since the Second War, when Lothar's men an' Ironforge's hammers held the same line. Humans are quick an' we're stubborn, an' between quick an' stubborn there's no' much an orc could ever find tae break." } },
       choices = {
-        { text = "The bond of hammer and sword should never be broken.", next = "BACK", reply = "Aye, that's the way o' it, an' I'll drink tae it at the Pig wi' anyone who'll stand me a round.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The bond of hammer and sword should never be broken.", next = "BACK", reply = "Och, that's the way o' it, an' I'll drink tae it at the Pig wi' anyone who'll stand me a round.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Alliances last as long as they're useful, and no longer.", next = "BACK", reply = "Ye sound like a goblin, {g:lad|lass}, an' I'll thank ye no' tae say it near my anvil. Some bonds are forged, no' bought.", fx = { align = { honor = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -123,7 +123,7 @@ P:NPC {
       lines = {
         { id = "h_pt_therum", tags = { "news" }, when = { party = { race = "Dwarf" } },
           text = "There's a dwarf in yer company, I see, an' {companion} has the good sense tae wear proper Ironforge steel. Bring them by if their armour ever needs work, because I'll no' have one o' my own folk walkin' about Stormwind in human tin." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Now there's a customer worth the coal, for I've fitted plate tae the Silver Hand since afore ye were born, an' I'll fit ye too." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! That's a customer worth the coal, for I've fitted plate tae the Silver Hand since afore ye were born, an' I'll fit ye too." },
         { id = "h_default", text = "Therum Deepforge, armourer tae the House o' Wrynn, though these days that means fittin' guards more than kings. If ye want tae learn the hammer, I'll teach ye, an' if ye don't, mind the sparks." },
         { id = "h_priest", when = { class = "PRIEST" },
           text = "A priest in the Dwarven District! We don't see many robes down here; they cannae abide the soot. Stay a moment, then, because the lads could use a kind word as much as a hot forge." },

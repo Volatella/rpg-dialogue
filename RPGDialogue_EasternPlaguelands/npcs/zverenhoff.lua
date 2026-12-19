@@ -263,7 +263,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You're the sort the Dawn was made for, my friend: steady, honest, and too stubborn to give up." },
+      { id = "dp_rg", text = "The Dawn was made for folk like you, my friend: steady, honest, and too stubborn to give up." },
     },
     grievance = {
       { id = "dp_gv", text = "You've done little to earn the Dawn's trust, and less to earn mine. Change that, if you can." },

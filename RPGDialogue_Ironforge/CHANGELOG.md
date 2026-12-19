@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.58.0 (2026-12-18): Who Goes There
+- NPC introductions and sizing-ups open in each speaker's own voice.
+
 ## 1.57.0 (2026-12-18): Telling Tongues
 - NPCs give their own reasons instead of stock 'Someone has to...' justifications.
 

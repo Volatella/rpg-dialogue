@@ -98,7 +98,7 @@ P:NPC {
     },
     opn_marsh_r_balance = {
       lines = {
-        { id = "opn_marsh_r_balance", text = "That is the oldest bargain there is, and the one your kind forgets first. Remember it when your hunger grows, which it will." },
+        { id = "opn_marsh_r_balance", text = "You name the oldest bargain there is, and the one your kind forgets first. Remember it when your hunger grows, which it will." },
       },
       choices = {
         { text = "I'd like to talk about something else, Greenwarden.", next = "BACK" },

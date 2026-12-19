@@ -76,7 +76,7 @@ P:NPC {
     },
     opn_crusade_r_pity = {
       lines = {
-        { id = "opn_crusade_r_pity", text = "Aye, that's the right of it, an' it's the hardest thing tae hold ontae when one o' them's comin' at ye wi' a torch. Hold ontae it anyway." },
+        { id = "opn_crusade_r_pity", text = "Ye've the right of it, an' it's the hardest thing tae hold ontae when one o' them's comin' at ye wi' a torch. Hold ontae it anyway." },
       },
       choices = {
         { text = "Let me take this another way, Brandur.", next = "BACK" },
@@ -279,7 +279,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "The Light's servants hear plenty in this hall, an' I've kept my ears open. Ask me about any o' this." },
     },
-    background = { { id = "tp_bg", text = "I'm a paladin o' the Silver Hand an' a trainer in the Hall. I've sent more young ones up tae Tiza than I can count, an' I can count." } },
+    background = { { id = "tp_bg", text = "The Silver Hand made me a paladin, an' the Hall made me a trainer. I've sent more young ones up tae Tiza than I can count, an' I can count." } },
     advice = { { id = "tp_ad", text = "Mend yer armor before ye pray. The Light hears ye either way, but the troll's quicker." } },
     tome_of_divinity = { { id = "tp_tome", text = "Tiza teaches the Tome o' Divinity here an' Rall teaches it in Stormwind. It's the same book, just in different accents." } },
     holy_light = { { id = "tp_holy_light", text = "The Light's a plain thing at heart: ye stand up for folk who cannae stand up for themselves, an' ye mean it. The rest is sermons, an' I give a few o' those too." }, { id = "tp_holy_light2", when = { class = "PALADIN" }, text = "Ye know it already, I'd wager, in yer arms when ye swing an' in yer chest when ye stand fast. The Light's no' a book; it's a beard that grows on the inside." } },
@@ -305,7 +305,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, my good friend! The orphans of Stormwind speak of you, you know, and I'm always glad to see a kind face." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll ask you again about the orphans, as I ask everyone, though I expect I know your answer already." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Good day, I suppose. I'll ask you again about the orphans, as I ask everyone, though I expect I know your answer already." },
     { id = "g_orphans", text = "Friend! Have you a moment for the orphans of Stormwind?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again! The orphans thank you for your attention, though they'd thank you more for linen." },
   },
@@ -353,7 +353,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "More than anything, for most of them have never been outside the city walls, and a bear is as good as a dragon to them. If you bring your {pet} to the orphanage, they'll never forget it, though I'd keep it away from the little ones' sweets." },
       },
       choices = {
-        { text = "I'll visit, and bring the gentlest story I have.", next = "BACK", reply = "Then I'll tell them you're coming, and they'll talk of nothing else for a week, so do come, and bring the bear story if you have one.", fx = { align = { light = 1 } } },
+        { text = "I'll visit, and bring the gentlest story I have.", next = "BACK", reply = "Wonderful. I'll tell them you're coming, and they'll talk of nothing else for a week, so do come, and bring the bear story if you have one.", fx = { align = { light = 1 } } },
         { text = "I've no time for children, John. I'm sorry.", next = "BACK", reply = "I understand, adventuring keeps a person busy, but if you ever find a spare afternoon in Stormwind, the door's always open.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -403,7 +403,7 @@ P:NPC {
           text = "Oh, a mage! The orphans back in Stormwind love a bit of magic, and if you ever pass that way, a small light show would mean more to them than coin." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "I won't ask what you carry with you, but I'll ask you to keep it away from the collection box, if you would." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You're a fighter! The children at the orphanage would be thrilled to hear it, for half of them want to grow up to be one." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A fighter, are you? The children at the orphanage would be thrilled to hear it, for half of them want to grow up to be one." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You've a bow on your back, I see. The children would love to hear about the beasts you've seen, if you're ever passing through Stormwind." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid from Teldrassil! You've come a long way, and I hope you'll forgive me for asking whether you'd spare a thought for Stormwind's orphans." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman! I'd heard there were some now. The children in Stormwind would never believe me, so I suppose I'll have to bring them one of you someday." },
@@ -538,7 +538,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's good to see you again, friend. Come in by the anvil and warm yourself, for the Light's work goes easier in good company." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The anvil's warm enough for anyone, I suppose, but I've hammers on order and little time for talk today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. The anvil's warm enough for anyone, I suppose, but I've hammers on order and little time for talk today." },
     { id = "g_gate", text = "It's cold out here by the gates, but it's warmer by the anvil, so come closer." },
     { id = "g_fist", when = { questActive = TODO_QUEST("The Test of Righteousness") }, text = "You're here about the hammer? Good; bring me what I asked for and I'll do the rest." },
   },
@@ -596,7 +596,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = { { id = "xlock_default", text = "I don't know, and not knowing is reason enough to ask you to step back. Every piece I forge for the paladins carries a prayer, and I'll not risk a prayer on a guess." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I don't know, and with your demon standing this close to the anvil I'd rather not learn today, so I'll ask you both to step back. Every piece I forge for the paladins carries a prayer, and I'll not risk a prayer on a guess, nor on the heat that's coming off that thing." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I can't say, and with your demon standing this close to the anvil I'd rather not learn today, so I'll ask you both to step back. Every piece I forge for the paladins carries a prayer, and I'll not risk a prayer on a guess, nor on the heat that's coming off that thing." },
       },
       choices = {
         { text = "I'll step back, Jordan. Your prayers deserve respect.", next = "BACK", reply = "Much obliged, because most of your sort wouldn't have cared, and I'll forge a little easier knowing you're mindful of it.", fx = { align = { light = 1 } } },
@@ -616,7 +616,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "I don't know, and I won't find out on a hammer meant for the Church. Stormwind's mages and the Cathedral have always kept a polite distance, and I think there's wisdom in that, even if I couldn't tell you exactly why." },
+        { id = "xmage_default", text = "That's beyond me, and I won't find out on a hammer meant for the Church. Stormwind's mages and the Cathedral have always kept a polite distance, and I think there's wisdom in that, even if I couldn't tell you exactly why." },
       },
       choices = {
         { text = "Then I'll keep my distance from your anvil.", next = "BACK", reply = "I'm grateful, truly, and it's nothing personal, only that a blessed hammer is a fussy thing and I've never known how it takes to arcane hands.", fx = { align = { order = 1 } } },

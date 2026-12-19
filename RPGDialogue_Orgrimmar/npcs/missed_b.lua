@@ -167,7 +167,7 @@ P:NPC {
         { id = "x4_hard2_1", text = "Once, a year later, to have the hem mended where his hooves had worn it through. He told me the robe had walked to the Barrens and back, and that it smelled of rain, and that was enough to make the whole commission worthwhile." },
       },
       choices = {
-        { text = "That's a good reason to do the work.", next = "BACK", reply = "It is the only reason, really. The coin is only what lets me keep doing it." },
+        { text = "That's a good reason to do the work.", next = "BACK", reply = "Really, that's the whole reason. The coin is only what lets me keep doing it." },
         { text = "I'd have charged him for the mending.", next = "BACK", reply = "I did, a little. He paid in Mulgore wool, which was better." },
       },
     },
@@ -514,7 +514,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     smell = {
-      lines = { { id = "sm_default", text = "That is the tanning, and you stop smelling it after the first winter. The Drag sits in shadow and the air does not move much, which is bad for noses and very good for curing hides slowly." } },
+      lines = { { id = "sm_default", text = "You're smelling the tanning, and you stop noticing it after the first winter. The Drag sits in shadow and the air does not move much, which is bad for noses and very good for curing hides slowly." } },
       choices = { { text = "A fair trade, I suppose. Something else.", next = "BACK" } },
     },
     karolek = {
@@ -982,7 +982,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I am an old soldier with time on his hands, and Tamaro is the same. We earned the right to waste a day." } },
+    background = { { id = "tp_bg", text = "I soldiered long enough to earn time on my hands, and Tamaro is the same. We earned the right to waste a day." } },
     internment = { { id = "tp_in", text = "We sat behind human walls and forgot what we were. Thrall reminded us, and I do not forget twice." } },
     second_war = { { id = "tp_x_second_war", text = "We lost the Second War, and nobody needs to remind me. Tamaro carried me out of it, which he reminds me of instead." } },
     _none = { { id = "tp_none", text = "I do not know, and Tamaro knows less, whatever he tells you." } },
@@ -1143,7 +1143,7 @@ P:NPC {
     },
     xspirits = {
       lines = {
-        { id = "xspirits_default", text = "I am no shaman, but I feel what you mean. The stone holds the sound of the drums below, and it is a calm sound from up here, like rain heard from under a good roof." },
+        { id = "xspirits_default", text = "The shamans would say it better, but I feel what you mean. The stone holds the sound of the drums below, and it is a calm sound from up here, like rain heard from under a good roof." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -1169,7 +1169,7 @@ P:NPC {
     third = "{name} met Tosamina, who helps care for the war orphans in the Drag.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Oh, it's you. The little ones love it when you visit. Come in, and keep your voice soft." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, welcome back. The little ones love it when you visit. Come in, and keep your voice soft." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Keep your voice down, {class}. The small ones are resting, and I'd rather you didn't wake them." },
     { id = "g_default", text = "Keep your voice down a little, {class}, because the small ones have only just settled. You are welcome here, so long as your weapons stay sheathed." },
     { id = "g_back", when = { metBefore = true }, text = "The children asked whether you would come back. I told them heroes are busy, and here you are making a liar of me." },
@@ -1195,7 +1195,7 @@ P:NPC {
         { id = "x4_food2_1", text = "Even the goblins, though they would deny it to your face and charge you for the insult. I think every merchant in the Drag has lost someone to these wars, and a sack of flour is easier to give than to talk about." },
       },
       choices = {
-        { text = "Then I'll say nothing and leave them to it.", next = "BACK", reply = "That is the kindest thing anyone can do for a goblin's pride." },
+        { text = "Then I'll say nothing and leave them to it.", next = "BACK", reply = "You couldn't do a kinder thing for a goblin's pride." },
         { text = "Grief makes generous neighbours.", next = "BACK", reply = "Here, anyway. I have seen it make cruel ones elsewhere." },
       },
     },

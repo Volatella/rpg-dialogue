@@ -111,7 +111,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I think the Horde paid for demon power once, and I never want us paying that price again, and the sight of {pet} at your side reminds me what we paid with. But Thrall lets your kind serve, and I follow Thrall, so you'll fight beside us, and I'll judge you by what you and your creature do here." },
       },
       choices = {
-        { text = "Judge me by my deeds, then. I'll fight with honor.", next = "BACK", reply = "Then I'll judge you by them, and gladly, if they're honest. The Horde has room for that.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Judge me by my deeds, then. I'll fight with honor.", next = "BACK", reply = "By your deeds, then, and gladly, if they're honest. The Horde has room for that.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Power is power. The Horde needs every weapon.", next = "BACK", reply = "The Shadow Council said that too, and look where it got us. I'll watch you all the same.", fx = { align = { honor = -1 } } },
         { text = "Can't argue with that.", next = "BACK" },
       },
@@ -277,7 +277,7 @@ P:NPC {
     queen_azshara = { { id = "tp_queen_azshara", text = "The elves named this land for a queen who brought demons into the world. And they say orcs are the dangerous ones." } },
     burning_legion = { { id = "tp_burning_legion", text = "The orcs learned from the Legion what it means to be slaves. We will not be slaves again, not to demons, not to elves, not to anyone." } },
     sylvanas = { { id = "tp_sylvanas", text = "The Banshee Queen sends her dead to the Horde's councils, and Thrall says they are allies. I say I will believe it when they bleed for us." } },
-    _none = { { id = "tp_none", text = "I don't know about that. Ask Jediga; she's the one who thinks about things, and I'm the one who swings the axe." } },
+    _none = { { id = "tp_none", text = "That's not for me to know. Ask Jediga; she's the one who thinks about things, and I'm the one who swings the axe." } },
   },
 }
 

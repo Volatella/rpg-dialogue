@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha, there you are! Pull up a bit of sand, friend, and tell me what you've been up to with the crazies." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm busy keeping an eye on the crazies, so if you've news, out with it, and if not, off you go." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm. You again. I'm busy keeping an eye on the crazies, so if you've news, out with it, and if not, off you go." },
     { id = "o_th_pity", when = { opinion = { twilights_hammer = "pity" } }, text = "Ha, somebody says you feel sorry for the crazies! I don't, but I'll let you read their papers to me, if you like, since I can't make out a word of them." },
     { id = "o_fan_distrust", when = { gossip = { topic = "fandral", stance = "distrust" } }, text = "Ha, Mar'alith says you think Staghelm's proud and cold! That makes two of us, or three if you count Huum, though he'd never say it out loud." },
     { id = "g_default", text = "Ho there! Come to help keep an eye on the crazies? Pull up a bit of sand; it's no Mulgore grass, but it'll do." },
@@ -529,7 +529,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I hope not, or my work is wasted. Still, a shaman who listens to stone might know whether the stone I'm working wants to be a lie, and I'd value that." } },
       choices = {
-        { text = "A lie is a lie, even one told to the cult.", next = "BACK", reply = "You're a hard judge, and perhaps right, but I'd rather tell a lie to a cult than tell the truth at a funeral.", fx = { align = { honor = 1 } } },
+        { text = "A lie is a lie, even one told to the cult.", next = "BACK", reply = "That's a hard judgment, and perhaps right, but I'd rather tell a lie to a cult than tell the truth at a funeral.", fx = { align = { honor = 1 } } },
         { text = "A disguise that stops the cult is no sin.", next = "BACK", reply = "It helps to hear a dwarf say it while I work, since dwarves are honest to a fault.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

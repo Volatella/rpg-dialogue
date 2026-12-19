@@ -90,7 +90,7 @@ P:NPC {
     },
     opn_crusade_r_hate = {
       lines = {
-        { id = "opn_crusade_r_hate", text = "Some of the good ones will find their way out, and some will die in the breaking, and those are the ones I'd have to name in my prayers. I don't say you're wrong; I only say it'll cost." },
+        { id = "opn_crusade_r_hate", text = "The good ones will find their way out, some of them, and some will die in the breaking, and those are the ones I'd have to name in my prayers. I don't say you're wrong; I only say it'll cost." },
       },
       choices = {
         { text = "I had something else on my mind, Raleigh.", next = "BACK" },

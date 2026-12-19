@@ -495,7 +495,7 @@ P:NPC {
       },
       choices = {
         { text = "No, but I thought you ought to know.", next = "BACK", reply = "Thank ye, love, an' I'll keep an eye out. I've already lost two loaves off the sill this week.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I might, if the smell keeps up like this.", next = "BACK", reply = "Then I'll keep the ovens hot an' the door open, an' ye can buy one like everyone else. The rye's best, if ye ask me.", fx = { align = { honor = -1 } } },
+        { text = "I might, if the smell keeps up like this.", next = "BACK", reply = "Well, I'll keep the ovens hot an' the door open, an' ye can buy one like everyone else. The rye's best, if ye ask me.", fx = { align = { honor = -1 } } },
         { text = "What's the secret in your bread?", next = "secret" },
       },
     },

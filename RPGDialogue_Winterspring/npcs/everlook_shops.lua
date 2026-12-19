@@ -258,7 +258,7 @@ P:NPC {
       lines = { { id = "vy_default", text = "I don't send anybody anywhere, pal, I just sell 'em picks and wave goodbye. What they do with the picks is between them and the yeti, and some of 'em come back rich, and some of 'em come back in pieces, and both kinds paid up front." } },
       choices = {
         { text = "You should warn them properly.", next = "BACK", reply = "Warn 'em? Pal, I put a sign up, and the yetis ate the sign. Anybody who walks into those caves without hearin' the roaring first wasn't gonna listen to me anyway.", fx = { align = { honor = 1 } } },
-        { text = "Their risk, your profit. Smart.", next = "BACK", reply = "Now there's a customer who reads the small print! Every pick that walks out that door is paid for in full, and whatever comes back is a happy bonus.", fx = { align = { honor = -1 } } },
+        { text = "Their risk, your profit. Smart.", next = "BACK", reply = "Hah, a customer who reads the small print! Every pick that walks out that door is paid for in full, and whatever comes back is a happy bonus.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

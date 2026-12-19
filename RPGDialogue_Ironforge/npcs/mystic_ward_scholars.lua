@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite patron, back again! Come in, come in, I've polished the cases in your honour, and one of them very nearly has something in it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Please don't knock over the empty cases, because they used to be full and I'm still rather attached to them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hello again. Please don't knock over the empty cases, because they used to be full and I'm still rather attached to them." },
     { id = "g_default", text = "A customer? A real one? Come in, come in, mind the empty cases, they used to be full and they will be again." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, my favorite patron, and very nearly my only one! What can Talvash del Kissel do for you today?" },
   },
@@ -191,7 +191,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, an' I'm fair glad o' it! I've three new glyphs pinned up, an' ye're the only one who'll let me explain them all." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the papers on the floor, an' mind yer elbows, for I've no' forgotten what happened tae my last good chart." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. Mind the papers on the floor, an' mind yer elbows, for I've no' forgotten what happened tae my last good chart." },
     { id = "g_default", text = "Oh, a visitor, an' ye've not knocked anythin' over yet. Come in, but mind the papers on the floor, they're in order, even if it doesnae look it." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, ye're back! I've worked out two more glyphs since last time, an' I'm fair burstin' to tell someone." },
   },

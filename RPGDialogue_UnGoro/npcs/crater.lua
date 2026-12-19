@@ -76,7 +76,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Some days, more than another rifle would. A scout who can slip past a devilsaur without stirring it can warn a camp before the raptors reach it, and my last two scouts were brave and loud, and I buried them both." } },
       choices = {
-        { text = "A good scout slips past the beast. Fighting it is a fool's job.", next = "BACK", reply = "You're the scout I need, and the expedition will thank you. Slip past and bring back what you see.", fx = { align = { honor = -1 } } },
+        { text = "A good scout slips past the beast. Fighting it is a fool's job.", next = "BACK", reply = "That's the scout I need, and the expedition will thank you. Slip past and bring back what you see.", fx = { align = { honor = -1 } } },
         { text = "I'd rather face a beast than creep around it.", next = "BACK", reply = "A short career in this crater, so it'll be. Brave's grand, but a live scout's better.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },
@@ -183,7 +183,7 @@ P:NPC {
     silithid = { { id = "tp_silithid", text = "The bugs from Silithus have started crawling up out of the crater's southern edge, and I don't like it one bit. They didn't used to come this far north." } },
     explorers_league = { { id = "tp_explorers_league", text = "The Explorers' League would kill for the bones we've dug up, and some of them have tried, in a manner of speaking. My brother keeps the best ones for himself." } },
     booty_bay = { { id = "tp_booty_bay", text = "I bought my first rifle in Booty Bay, from a goblin who swore it'd never misfire. It misfired twice the first week, and I've kept it twenty years anyway." } },
-    _none = { { id = "tp_none", text = "I don't know, and I don't think the crater does either." } },
+    _none = { { id = "tp_none", text = "Search me, and I don't think the crater knows either." } },
   },
 }
 
@@ -267,7 +267,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "She speaks louder here, I think, and with less patience. The beasts are larger, the plants hungrier and the mountain breathes fire, as if this were a place she shaped first and never finished taming." } },
       choices = {
-        { text = "Then we must hunt here with great care and humility.", next = "BACK", reply = "That is the only way, and you have learned it quickly. The crater has humbled me every day since I first came down its slope.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then we must hunt here with great care and humility.", next = "BACK", reply = "There is no other way, and you have learned it quickly. The crater has humbled me every day since I first came down its slope.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A wild land rewards the boldest hunter. Take what you can.", next = "BACK", reply = "The boldest hunter feeds the boldest raptor here. Take what you need, and leave the rest for the crater.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -349,7 +349,7 @@ P:NPC {
       hub = true,
       narr = "He crouches lower in the ferns and motions you down beside him, never taking his eyes from the treeline.",
       lines = {
-        { id = "th_default", text = "You are a hunter, so I will speak to you as one, quietly and with my eyes on the trees. This crater tests everything a hunter has learned on the road, so ask what you would know of hunting here." },
+        { id = "th_default", text = "Hunter speaks to hunter, so I will speak to you quietly and with my eyes on the trees. This crater tests everything a hunter has learned on the road, so ask what you would know of hunting here." },
         { id = "th_bait", when = { questDone = TODO_QUEST("The Bait for Lar'korwi") }, text = "You brought me Lar'korwi's head, and I have not yet decided whether to thank you or mourn with you. Sit, hunter, and ask what you would; the crater has more to teach than one raptor." },
       },
       again = {
@@ -447,7 +447,7 @@ P:NPC {
     cairne = { { id = "tp_cairne", text = "Cairne is a great hunter, and he would understand why I chase Lar'korwi. Some prey is worth a lifetime of tracking." } },
     thrall = { { id = "tp_thrall", text = "The Warchief's people fight beside mine, and I am grateful, but there is no Warchief in Un'Goro. Here the beasts rule, and we only visit." } },
     silithid = { { id = "tp_silithid", text = "The silithid are crawling north out of the desert, and they do not belong here. The Earth Mother does not weep for them." } },
-    _none = { { id = "tp_none", text = "That is not something the trails have taught me." } },
+    _none = { { id = "tp_none", text = "The trails never taught me that one." } },
   },
 }
 
@@ -460,7 +460,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again! The sprouts have grown so much, and I think they remember you, so come and see." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Please mind the sprouts and keep your feet on the path, if you would." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. Hello, I suppose. Please mind the sprouts and keep your feet on the path, if you would." },
     { id = "g_main", text = "Oh! Mind the sprouts, please, they're very delicate." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! The sprouts are growing nicely, thank you for asking." },
   },
@@ -633,7 +633,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my old rescuer, buddy! I'd buy ya a drink if I had any coin left after all that canteen money." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look, buddy, I'm grateful and all, but I'm tired, and you ain't makin' this any easier." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Aw, you again. Look, buddy, I'm grateful and all, but I'm tired, and you ain't makin' this any easier." },
     { id = "g_main", text = "Oh, thank the Cartel, a person! I thought I'd never see another face, buddy, let alone one that might have a canteen." },
     { id = "g_back", when = { metBefore = true }, text = "You came back, buddy! I wasn't sure you would, and I'd have bet against it, which shows what I know." },
   },
@@ -780,7 +780,7 @@ P:NPC {
     gadgetzan = { { id = "tp_gadgetzan", text = "Gadgetzan's got water, cold water, buddy, and I'd sell my mother's ledger for a single glass right now. I'm kidding, I'd sell it for half a glass." } },
     steamwheedle = { { id = "tp_steamwheedle", text = "The Cartel will hear about this, the whole expedition, the lack of maps, the lack of water, the dinosaurs! I'm filing a complaint as soon as I can hold a pen." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's got sea breezes and shade and no dinosaurs, which I appreciate more now than I ever did when I lived there." } },
-    _none = { { id = "tp_none", text = "I don't know, buddy, I'm too tired to think about it." } },
+    _none = { { id = "tp_none", text = "Beats me, buddy, I'm too tired to think about it." } },
   },
 }
 

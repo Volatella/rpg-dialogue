@@ -479,7 +479,7 @@ P:NPC {
     sentinels = { { id = "tp_sentinels", text = "We guard what the druids grow and the priestesses bless. Most of us are in Ashenvale now, and the rest are stretched thin." } },
     warsong = { { id = "tp_warsong", text = "Orcs cutting Ashenvale's trees for their war. They're the reason I have five Sentinels instead of fifteen." } },
     advice = { { id = "tp_ad", text = "Look up. Harpies, spiders and owlbeasts all come from above, and nobody looks up until it's too late." } },
-    _none = { { id = "tp_none", text = "I don't know, and I haven't time to wonder. Ask in Darnassus." } },
+    _none = { { id = "tp_none", text = "That's past my knowing, and I haven't time to wonder. Ask in Darnassus." } },
   },
 }
 
@@ -662,7 +662,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, good; you're the only one who'll listen when I talk about Syurna, and I've three new things to tell you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you've come to laugh at me about Syurna, I'd rather you laughed somewhere else." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again? If you've come to laugh at me about Syurna, I'd rather you laughed somewhere else." },
     { id = "g_hello", text = "Ah, a visitor. Forgive me, I was thinking about Syurna, which I'm told I do too often." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you again! Have you been to Darnassus? Did you see Syurna?" },
     { id = "g_rose", when = { questDone = TODO_QUEST("The Apple Falls") },
@@ -786,7 +786,7 @@ P:NPC {
     w_say2 = {
       lines = {
         { id = "w_say2_default", text = "I know, I know, and still I cannot seem to leave it out. Perhaps I shall send her the list instead and let her draw her own conclusions. A rogue ought to appreciate a careful record. That is what I tell myself at night." },
-        { id = "w_say2_w1", when = { class = "ROGUE" }, text = "You are one of us, so tell me honestly: if a rogue sent you a list of your own best work, would you be flattered or would you move house?" },
+        { id = "w_say2_w1", when = { class = "ROGUE" }, text = "A fellow rogue! So tell me honestly: if a rogue sent you a list of your own best work, would you be flattered or would you move house?" },
       },
       choices = {
         { text = "Just tell her plainly.", next = "BACK", fx = { align = { order = 1 } }, reply = "Plainly. Yes. I shall practise plainly on the cat tonight." },
@@ -1099,7 +1099,7 @@ P:NPC {
     },
     dy_ol_share = {
       lines = {
-        { id = "dyosh_default", text = "That is the question that keeps every lore keeper awake. I've copied every name onto fresh paper, so anyone may read them. The leaf itself stays here. Copies can be shared. The original can only be lost once." },
+        { id = "dyosh_default", text = "Every lore keeper lies awake over that question. I've copied every name onto fresh paper, so anyone may read them. The leaf itself stays here. Copies can be shared. The original can only be lost once." },
       },
       choices = {
         { text = "That's a good compromise.", next = "BACK" },

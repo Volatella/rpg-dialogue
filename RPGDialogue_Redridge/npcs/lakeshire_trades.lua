@@ -91,7 +91,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "No, and not because I doubt your courage, but because the Blackrock have archers on the walls and my birds won't fly low through that smoke. I'll set you down at the edge of it, and from there you'll walk, same as the Marshal's scouts." } },
       choices = {
         { text = "Fair. Your birds and your rules come first.", next = "BACK", reply = "My birds, my rules, and I'm glad you understand. The edge of the smoke, then.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Then I'll find another way in, rules or not.", next = "BACK", reply = "Then I'll not be the one to pick you up afterward. Good luck to you, truly.", fx = { align = { order = -1 } } },
+        { text = "Then I'll find another way in, rules or not.", next = "BACK", reply = "Don't expect me to pick you up afterward. Good luck to you, truly.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Ariena.", next = "BACK" },
       },
     },
@@ -428,7 +428,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Rifle, every time, because a goretusk's skull will turn an arrow but not a ball of good dwarven lead. Your {pet} doesn't flinch at a gunshot, {class}, I can tell, and that's a well-trained beast." },
       },
       choices = {
-        { text = "I'll measure every grain. Care is half of good shooting.", next = "BACK", reply = "Now there's a marksman talking. Come to the counter, and I'll find you a rifle that deserves you.", fx = { align = { order = 1 } } },
+        { text = "I'll measure every grain. Care is half of good shooting.", next = "BACK", reply = "That's how a marksman talks. Come to the counter, and I'll find you a rifle that deserves you.", fx = { align = { order = 1 } } },
         { text = "I'll pack it heavy. More powder, more punch.", next = "BACK", reply = "And then you'll be a one-handed hunter with an unhappy boar. Measure it, friend.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Henry.", next = "BACK" },
       },

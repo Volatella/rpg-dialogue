@@ -100,7 +100,7 @@ P:NPC {
     },
     trial_mercy = {
       big = true,
-      lines = { { id = "tm_default", text = "I hope so, though I can't be certain, and I've wondered whether I'm wrong to wake them at all. Tell me what you think, since you'll be the one standing among them." },
+      lines = { { id = "tm_default", text = "I believe so, though I can't be certain, and I've wondered whether I'm wrong to wake them at all. Tell me what you think, since you'll be the one standing among them." },
       },
       choices = {
         { text = "Giving them a second chance is right. Wake them.", next = "BACK", reply = "Then I'll wake them, and trust you to stand among them kindly. They waited a long while in the dark for someone to come.", fx = { affinity = 1, align = { light = 1 } } },
@@ -253,7 +253,7 @@ P:NPC {
           text = "I'll tell ye what I tell every young soldier who brags: the dead don't stay down because ye're proud of yerself. They stay down because ye were careful." },
       },
       choices = {
-        { text = "The Dawn's supplies belong to those who've earned them.", next = "BACK", reply = "Aye, that's the rule, an' I keep it like a dwarf keeps her beard.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "The Dawn's supplies belong to those who've earned them.", next = "BACK", reply = "There's the rule, an' I keep it like a dwarf keeps her beard.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Nobody would miss a few crates from stores this big.", next = "BACK", reply = "I would, an' I'd know exactly which crates, an' exactly who to blame.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'm proud of it all the same. I've earned it.", next = "BACK", fx = { align = { honor = -1 } } },
         { text = "Fair enough. I'll be careful and keep at it.", next = "BACK", fx = { align = { honor = 1 } } },

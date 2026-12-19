@@ -243,7 +243,7 @@ P:NPC {
           text = "An enchanter, so you've come for my formulas, or for directions to Hgarth, or both. Most enchanters who reach Sun Rock want both, and they want the directions first." },
       },
       again = {
-        { id = "h_again", text = "I'm only sorting thread, so there's time for more." },
+        { id = "h_again", text = "The thread can wait, so there's time for more." },
         { id = "h_again2", text = "Craft goes better with talk, {class}." },
       },
       choices = {
@@ -376,7 +376,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I traded between Thunder Bluff and the Crossroads for years before I came up here. The mountain is quieter, most days." } },
     advice = { { id = "tp_ad", text = "Wrap your vials in cloth before you climb, because glass doesn't forgive a fall." } },
-    _none = { { id = "tp_none", text = "I don't know that, {class}. Ask Jayka, because everyone tells the innkeeper everything eventually." } },
+    _none = { { id = "tp_none", text = "I can't say, {class}. Ask Jayka, because everyone tells the innkeeper everything eventually." } },
   },
 }
 

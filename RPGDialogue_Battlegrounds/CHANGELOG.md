@@ -1,5 +1,8 @@
 # RPG Dialogue: Battlegrounds
 
+## 1.17.0 (2026-12-18): Who Goes There
+- NPC introductions and sizing-ups open in each speaker's own voice.
+
 ## 1.16.0 (2026-12-18): Telling Tongues
 - NPCs give their own reasons instead of stock 'Someone has to...' justifications.
 

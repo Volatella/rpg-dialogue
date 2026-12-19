@@ -360,7 +360,7 @@ P:NPC {
       },
       choices = {
         { text = "Westfall will come back. Farmers don't give up their land.", next = "BACK", reply = "From your mouth to the Light's ear, because I've a menu built on Westfall corn and I'm not rewriting it for anyone's barley.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "It's finished. The People's Militia can't save it alone.", next = "BACK", reply = "Then I'll be buying my onions from Lakeshire at bandit prices for the rest of my days. You've ruined my evening, but thank you for the truth.", fx = { align = { light = -1 } } },
+        { text = "It's finished. The People's Militia can't save it alone.", next = "BACK", reply = "Oh, splendid. So I'll be buying my onions from Lakeshire at bandit prices for the rest of my days. You've ruined my evening, but thank you for the truth.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

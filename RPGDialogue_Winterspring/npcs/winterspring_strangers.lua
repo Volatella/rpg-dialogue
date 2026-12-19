@@ -189,7 +189,7 @@ P:NPC {
     argent_dawn = { { id = "tp_ad", text = "Good people, I think. Gregor has my book; I hope he's reading it." } },
     queen_azshara = { { id = "tp_b_queen_azshara", text = "The Highborne here won't say her name, you know. They only say 'the Queen', and then they look at the floor." } },
     everlook = { { id = "tp_b_everlook", text = "A cheerful, noisy little town, and I go in once a month for tea and lamp oil. The goblins think I'm harmless, which I take as a compliment." } },
-    _none = { { id = "tp_none", text = "I don't know, I'm afraid. The living world rather passes me by." } },
+    _none = { { id = "tp_none", text = "Haven't the foggiest, I'm afraid. The living world rather passes me by." } },
   },
 }
 

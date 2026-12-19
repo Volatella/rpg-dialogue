@@ -66,7 +66,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They have, in older days, and they would again if Darnassus called for it. For now I keep them for messengers and travellers, and I watch the smoke from the vale so I'll know when that day is coming." } },
       choices = {
-        { text = "If that day comes, I'll answer it alongside the Sentinels.", next = "BACK", reply = "Then I'll know your face when the day comes, and I'll be glad of it. Elune keep your blade sharp until then.", fx = { align = { honor = 1 } } },
+        { text = "If that day comes, I'll answer it alongside the Sentinels.", next = "BACK", reply = "When the day comes, I'll know your face, and I'll be glad of it. Elune keep your blade sharp until then.", fx = { align = { honor = 1 } } },
         { text = "Your wars aren't mine. I fight for my own cause.", next = "BACK", reply = "Go with your own cause, and may it be a good one. The Sentinels will fight for the mountain whether or not you stand with them.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Teloren.", next = "BACK" },
       },
@@ -213,7 +213,7 @@ P:NPC {
         { id = "po2_default", text = "The Horde holds Sun Rock to the east, and their wind riders cross our sky now and then, though they've never come to the Peak. I watch them as they watch me, and so far neither of us has done more than watch." },
       },
       choices = {
-        { text = "Keep watching, and let the peace hold as long as it can.", next = "BACK", reply = "I hope the same, and I'm glad you share it. Sun Rock has kept to its rock so far, and I'd like it to stay that way.", fx = { align = { honor = 1 } } },
+        { text = "Keep watching, and let the peace hold as long as it can.", next = "BACK", reply = "As do I, and I'm glad you share it. Sun Rock has kept to its rock so far, and I'd like it to stay that way.", fx = { align = { honor = 1 } } },
         { text = "Watching isn't enough. One day they'll come, so prepare.", next = "BACK", reply = "Perhaps they will, and I've told the Sentinels the same. Still, I would rather be ready and wrong than unready and right.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

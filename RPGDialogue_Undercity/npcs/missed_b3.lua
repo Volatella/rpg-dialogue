@@ -319,7 +319,7 @@ P:NPC {
   topics = {
     lordaeron = { { id = "tp_lordaeron_x", text = "Every village had a chapel and a sexton. Now there are only the graves, and fewer to dig them." } },
     forsaken = { { id = "tp_forsaken_x", text = "We lost the Light and kept the habits. I still take my hat off when I pass a grave." } },
-    background = { { id = "tp_bg", text = "I was a sexton in a parish of Lordaeron and buried people with these things round their necks. It seemed right that somebody should gather them up again." } },
+    background = { { id = "tp_bg", text = "In a parish of Lordaeron I served as sexton, and I buried people with these things round their necks. It seemed right that somebody should gather them up again." } },
     _none = { { id = "tp_none", text = "I've no relic that answers that, nor any knowledge either. Ask the warlocks, if you can pay what they charge for an answer." } },
   },
 }
@@ -490,7 +490,7 @@ P:NPC {
     third = "{name} met Theodore Griffs, who reads at a bookshelf in the Undercity's Apothecarium.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you. Come in, come in. I've found a page you might like, though I've forgotten why." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again! Come in, come in. I've found a page you might like, though I've forgotten why." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm? Oh. Please don't touch the shelf, or the green volume, or anything else, thank you." },
     { id = "g_default", text = "Hm? Oh, do come in, only don't move the green volume, because I've left it open at a page I shall want again." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it's you, I know the footsteps. I'm on the same shelf, I'm afraid, though two books further along." },
@@ -955,7 +955,7 @@ P:NPC {
   topics = {
     edward = { { id = "ytp_edward", text = "Edward's the only man I'd trust at my back. He's earned it twice over." } },
     andorhal = { { id = "ytp_and", text = "Andorhal's where it started. The grain. I can still smell it, some nights." } },
-    background = { { id = "tp_bg", text = "I was a brawler in Lordaeron, the sort who got thrown out of taverns. Now I'm paid for it, in a manner of speaking, and nobody throws me anywhere but the abomination." } },
+    background = { { id = "tp_bg", text = "Back in Lordaeron I was trouble, the sort who got thrown out of taverns. Now I'm paid for it, in a manner of speaking, and nobody throws me anywhere but the abomination." } },
     _none = { { id = "tp_none", text = "No idea, friend, and no time to think about it. Ask me when the gate's shut." } },
   },
 }
@@ -1079,7 +1079,7 @@ P:NPC {
   topics = {
     scholomance = { { id = "ytp_scholo", text = "The Barovs' old estate. I kept its books, once. I don't like to think about what it keeps now." } },
     jezelle_pruitt = { { id = "ytp_pruitt", text = "Mistress Pruitt is the most precise person I have ever met, and I've met clerks." } },
-    background = { { id = "tp_bg", text = "I was a notary in Lordaeron and drew up other people's wills. I find the warlock's trade is the same work, with clients who bite." } },
+    background = { { id = "tp_bg", text = "Lordaeron knew me as a notary, and I drew up other people's wills. I find the warlock's trade is the same work, with clients who bite." } },
     _none = { { id = "tp_none", text = "It isn't in my notes, and I shouldn't like to guess. Mistress Pruitt would know, once the lesson's over." } },
   },
 }
@@ -1204,6 +1204,6 @@ P:NPC {
     richard_kerwin = { { id = "ytp_rich", text = "Richard trains warlocks and disapproves of me. I find both admirable." } },
     jezelle_pruitt = { { id = "ytp_pruitt", text = "Mistress Pruitt is the only teacher I've ever wanted to impress. Don't tell her." } },
     background = { { id = "tp_bg", text = "The Kerwins had a talent for the forbidden arts before the plague made them respectable. I mean to be better at them than any Kerwin yet, Richard included." } },
-    _none = { { id = "tp_none", text = "I don't know, which annoys me. I shall look it up and know by tomorrow." } },
+    _none = { { id = "tp_none", text = "That I can't answer, which annoys me. I shall look it up and know by tomorrow." } },
   },
 }

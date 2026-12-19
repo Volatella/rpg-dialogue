@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "My favorite customer! Truly my favorite! Come in, get warm, and I'll fetch something hot." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh, it's you. Come in and get warm, I suppose. Just don't make trouble." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hmph. Come in and get warm, I suppose. Just don't make trouble." },
 
     { id = "g_rep1", when = { rep = { faction = "Everlook", min = "Friendly" } }, text = "Everlook's favourite customer! Well, one of them. Come in and get warm, there's a spot by the fire." },
     { id = "g_hu_human", when = { race = "Human" }, priority = 5,
@@ -688,7 +688,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "In the Plaguelands at least, where the very soil has gone grey and the rivers carry it downstream. Some in the Dawn think it can be scrubbed clean in a generation, and others say it must be burned out and begun again." } },
       choices = {
-        { text = "The land can be healed with patience.", next = "BACK", reply = "I hope so, with all my heart, and the Cenarion folk say the same. It will take longer than any of us will live, but patience is cheaper than fire.", fx = { align = { light = 1 } } },
+        { text = "The land can be healed with patience.", next = "BACK", reply = "Pray it can, with all my heart, and the Cenarion folk say the same. It will take longer than any of us will live, but patience is cheaper than fire.", fx = { align = { light = 1 } } },
         { text = "Burn it out. Some sickness can't be cured.", next = "BACK", reply = "Some in the Dawn would agree with you, and on the worst days I'm one of them. But burning the sickness out of a land leaves nothing for anyone to come home to.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -868,7 +868,7 @@ P:NPC {
     kelthuzad = { { id = "tp_kelthuzad", text = "Kel'Thuzad's necropolis floats over the east, and every trader who's seen it says the same thing. It doesn't move, and it doesn't sleep, and it watches." } },
     stratholme = { { id = "tp_stratholme", text = "Stratholme is the Dawn's great concern in the east, and every scourgestone you bring me helps the fight there. Even here, so far from it, I can do that much." } },
     everlook = { { id = "tp_everlook", text = "Everlook is a neutral town, and the goblins take anyone's gold, which makes it a good place to keep the Dawn's ear. Horde and Alliance both pass through, and I greet them the same." } },
-    holy_light = { { id = "tp_holy_light", text = "I'm not a priest, but I've seen the Light do great things at Light's Hope. I'd like to see it again someday, when I've a moment to eat." } },
+    holy_light = { { id = "tp_holy_light", text = "Priests know the Light better than I do, but I've seen it do great things at Light's Hope. I'd like to see it again someday, when I've a moment to eat." } },
     forsaken = { { id = "tp_forsaken", text = "The Forsaken bring me scourgestones as readily as anyone, and I give them the same thanks. The Dawn doesn't ask what you are, only whom you fight." } },
     _none = { { id = "tp_none", text = "I can't say, but if it touches the Scourge, I'd ask about it at Light's Hope." } },
   },

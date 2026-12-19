@@ -387,7 +387,7 @@ P:NPC {
     thrall = { { id = "tp_thrall", text = "The Warchief needs riders in Felwood, so I'm here. I'd rather be home, but home's where he sends me." } },
     timbermaw = { { id = "tp_timbermaw", text = "Furbolgs who throw rocks at my wind riders. I throw them back, which doesn't help relations." } },
     everlook = { { id = "tp_everlook", text = "Everlook's a goblin town past the tunnels. They take Horde gold and Alliance gold, and they don't care which, which is the only reason I tolerate them." } },
-    _none = { { id = "tp_none", text = "I don't know. Ask someone who isn't busy; an orc's work doesn't wait for talk." } },
+    _none = { { id = "tp_none", text = "That's not for me to know. Ask someone who isn't busy; an orc's work doesn't wait for talk." } },
   },
 }
 

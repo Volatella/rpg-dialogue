@@ -128,7 +128,7 @@ P:NPC {
         { id = "bd_default", text = "It's no' about the coin. We're happy mindin' our own business an' lettin' folk come as they may, an' the day I'm sellin' some Booty Bay rotgut tae make a merchant rich is the day I close the door." },
       },
       choices = {
-        { text = "Good. Keep it your own.", next = "BACK", reply = "Aye, that's the plan, an' it's held fine since the day we opened. Sit down an' have a pint, then, if ye're no' sellin' anythin'.", fx = { affinity = 2, align = { order = -1 } } },
+        { text = "Good. Keep it your own.", next = "BACK", reply = "That's the plan, an' it's held fine since the day we opened. Sit down an' have a pint, then, if ye're no' sellin' anythin'.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "A deal or two would keep you safe in hard times.", next = "BACK", reply = "Safe? I've a stone tower, a full cellar an' a stout door, an' that's all the safe a dwarf needs. Keep yer deals for the harbour folk.", fx = { affinity = -1, align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -197,7 +197,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, thank goodness, it's you! You're the one bit of good luck I've had since this whole disaster began, and I mean that." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Still here, still alive, and still not inclined to chat, so tell me what you need and let me get on." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, good, it's you. Still here, still alive, and still not inclined to chat, so tell me what you need and let me get on." },
     { id = "g_default", text = "You came just in time! We ran into some trouble, and then some problems, and then there were several accidents!" },
     { id = "g_back", when = { metBefore = true }, text = "Still here, still alive, and still not moving any faster. What do you need?" },
     { id = "g_heart", when = { questActive = TODO_QUEST("Heartwoven") }, text = "Have you still got the heart? Don't squash it; I braided it with shaking hands." },
@@ -255,7 +255,7 @@ P:NPC {
           text = "The big stone thing is down? I heard it fall from here, and I've never been so glad to hear something enormous hit the floor." },
       },
       again = {
-        { id = "h_again", text = "I'm not going anywhere, clearly. Ask." },
+        { id = "h_again", text = "Clearly I'm staying put. Ask." },
         { id = "h_again2", text = "Keep talking. It stops my hands shaking." },
         { id = "h_again3", text = "Anything else before you go deeper?" },
       },

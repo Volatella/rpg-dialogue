@@ -81,7 +81,7 @@ P:NPC {
         { id = "xh1", text = "They hate what I am, and I can't blame them for it. I'd have hated me too, before. They bring their soldiers up the hill and set fire to the houses we used to share Midsummer suppers in." },
       },
       choices = {
-        { text = "They're the enemy now. Let them burn.", next = "BACK", reply = "You sound like a Deathguard. Some days I agree with you.", fx = { align = { light = -1 } } },
+        { text = "They're the enemy now. Let them burn.", next = "BACK", reply = "That's Deathguard talk. Some days I agree with you.", fx = { align = { light = -1 } } },
         { text = "They're still your neighbours, whatever's happened.", next = "BACK", reply = "That's a soft thing to say, and I don't know whether to thank you for it.", fx = { align = { light = 1 } } },
       },
     },
@@ -468,7 +468,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, {class}, back again! You've a sturdy look about you, and I'd trust you with any bucket on this green." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "{class}. Back again, are you? Mind the bucket and mind your manners, for I've Forsaken to watch for." },
     { id = "g_default", text = "Ah, {class}, you've a sturdy look about you. Hallow's End is here, and the Forsaken are up to their old tricks in Tirisfal." },
-    { id = "g_horde", when = { faction = "Horde" }, text = "You're a long way from friends, Horde. Move along, before I call the guard." },
+    { id = "g_horde", when = { faction = "Horde" }, text = "Horde, this far into Hillsbrad? Move along, before I call the guard." },
   },
   start = "hello",
   nodes = {
@@ -735,7 +735,7 @@ P:NPC {
     plague = { { id = "ytp_plague", text = "The plague came on grain carts. I won't eat a loaf I didn't watch baked, not now." } },
     forsaken = { { id = "xtp_fs", text = "They say the Forsaken are free of the Lich King. I say a corpse is a corpse, and I bury them deep." } },
     tarren_mill = { { id = "xtp_tm", text = "I had a cousin in Tarren Mill. I don't ask what became of him." } },
-    _none = { { id = "tp_none", text = "I'm only the caretaker, {class}. Ask the Magistrate." } },
+    _none = { { id = "tp_none", text = "Caretakers don't know such things, {class}. Ask the Magistrate." } },
   },
 }
 
@@ -1029,7 +1029,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's my frostbitten pal again! Get over here by the stove, friend, and warm up while I tally your order." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look, I'll sell to ya, 'cause cold soldiers pay, but cash first and no complainin' about mountain prices." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, great. You. Look, I'll sell to ya, 'cause cold soldiers pay, but cash first and no complainin' about mountain prices." },
     { id = "g_default", text = "Hey, pal, you look frozen! Hot food, warm drinks, and a price that'll warm ya even faster, 'cause I'm practically givin' it away." },
   },
   start = "hello",
@@ -1170,7 +1170,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ding-a-ling, it's my sweetheart regular! Come up to the stove, love, and warm yourself while I fetch your pie." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll ring the bell anyway, sweetheart, but coin up front, and no sob stories about the snow." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well, look who's back. I'll ring the bell anyway, sweetheart, but coin up front, and no sob stories about the snow." },
     { id = "g_default", text = "Ding-a-ling, sweetheart! Hot pies, cold ale, and a warm smile at no extra charge, which is the only free thing on this stall." },
   },
   start = "hello",
@@ -1652,7 +1652,7 @@ P:NPC {
         { id = "xr1", text = "I respect any foe that stands his ground in the snow. Doesnae mean I won't take his mine." },
       },
       choices = {
-        { text = "Respect them, then drive them out. That's war.", next = "BACK", reply = "Aye, that's the dwarven way, an' it's served us well.", fx = { align = { honor = -1 } } },
+        { text = "Respect them, then drive them out. That's war.", next = "BACK", reply = "That's how dwarves fight, an' it's served us well.", fx = { align = { honor = -1 } } },
         { text = "If you respect them, you could share the valley.", next = "BACK", reply = "Share? Ye've a soft heart, {g:lad|lass}, an' Vanndar would laugh ye out o' the hall.", fx = { align = { honor = 1 } } },
       },
     },

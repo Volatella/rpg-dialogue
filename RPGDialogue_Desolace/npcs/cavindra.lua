@@ -216,7 +216,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a dryad of Moonglade and a daughter of Remulos. I followed my brother here, and I wish I hadn't." } },
+    background = { { id = "tp_bg", text = "Moonglade is my home, and Remulos is my father. I followed my brother here, and I wish I hadn't." } },
     advice = { { id = "tp_ad", text = "Follow the crystals' colours, and don't listen to the laughter." } },
     cenarion_circle = { { id = "tp_cc", text = "My father keeps Moonglade for them. He doesn't know yet what happened here, and I can't bring myself to send word." } },
     _none = { { id = "tp_none", text = "I don't know. I'm sorry; I don't know much outside these caves anymore." } },

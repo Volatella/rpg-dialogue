@@ -393,7 +393,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "I have watched this swamp and the world beyond it for a long while, mortal. I will tell you what a dragon thinks a mortal should know." },
     },
-    background = { { id = "tp_ba", text = "I am a servant of Ysera, keeper of whelps, and watcher at the edge of a ruined temple. That is all I am at present." } },
+    background = { { id = "tp_ba", text = "I serve Ysera, I keep the whelps, and I watch at the edge of a ruined temple. That is all I am at present." } },
     advice = { { id = "tp_ad", text = "Do not sleep near the sunken temple, mortal. Your dreams are not as private as you believe." } },
     atalhakkar = { { id = "tp_temple", text = "The Temple of Atal'Hakkar lies beneath the Pool of Tears, sunk by the trolls' own folly, and my kin who guard it are lost to madness." } },
     emerald_dream = { { id = "tp_emerald_dream", text = "The Dream is the world as it was meant to be, green and unbroken, and my mistress Ysera watches over it from within. Mortals glimpse its edges when they sleep, and most of them forget by morning." } },

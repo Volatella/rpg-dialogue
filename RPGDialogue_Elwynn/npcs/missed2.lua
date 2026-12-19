@@ -157,7 +157,7 @@ P:NPC {
     raelen = { { id = "yt_raelen", text = "Supervisor Raelen shouts a lot, but she knows the name of every tree in the cutting." } },
     wolves = { { id = "yt_wolves", text = "The grey wolves come right up to the woodpile now. The men carry axes even to the privy." } },
     background = { { id = "tp_bg", text = "I live at the logging camp. It's the best place, because there's always something falling over." } },
-    _none = { { id = "tp_none", text = "I don't know. Is it to do with trees? I only really know trees." } },
+    _none = { { id = "tp_none", text = "Couldn't say. Is it to do with trees? I only really know trees." } },
   },
 }
 
@@ -466,7 +466,7 @@ P:NPC {
     kyle = { { id = "yt_kyle", text = "Kyle's my cousin. He's careful about everything, which is useful, but he never ever wants to have any fun." } },
     wolves = { { id = "yt_wolves", text = "I've heard them howling at night by the horses. I want to see one, just once, from very far away." } },
     background = { { id = "tp_bg", text = "I live here at the camp, in this house, and lately only in this house." } },
-    _none = { { id = "tp_none", text = "I don't know. I haven't been outside in ages, so I don't know anything new." } },
+    _none = { { id = "tp_none", text = "No idea. I haven't been outside in ages, so I don't know anything new." } },
   },
 }
 
@@ -912,7 +912,7 @@ P:NPC {
       },
       choices = {
         { text = "Never. Everything I own was found.", next = "q7_made2", fx = { trait = { witty = 1 } }, reply = "I can tell, and I say that with great sympathy." },
-        { text = "My mother made this, long ago.", next = "q7_made2", fx = { trait = { kind = 1 } }, reply = "Then I'll not say a word against it, though the seams are begging me to." },
+        { text = "My mother made this, long ago.", next = "q7_made2", fx = { trait = { kind = 1 } }, reply = "Your mother's work? I'll not say a word against it, though the seams are begging me to." },
         { text = "I made it myself, thank you.", next = "q7_made2", when = { profession = "Tailoring" }, reply = "Did you? The cuffs are good; the shoulders we'll not discuss." },
       },
     },
@@ -929,7 +929,7 @@ P:NPC {
   topics = {
     theocritus = { { id = "yt_theo", text = "The archmage stands for a fitting like a cat stands for a bath, and pays like a lord. I forgive the first for the second." } },
     tailoring = { { id = "yt_tail", text = "A good seam is invisible, and a bad one is all anyone sees. That's the whole of tailoring, really." } },
-    background = { { id = "tp_bg", text = "I'm a clothier by trade, and the tower's by appointment. I came up these stairs years ago and have seldom seen cause to go down them." } },
+    background = { { id = "tp_bg", text = "Clothes are my trade, and the tower's by appointment. I came up these stairs years ago and have seldom seen cause to go down them." } },
     _none = { { id = "tp_none", text = "I measure and I cut, friend, and beyond that I know little. Ask Theocritus, on the days he's answering questions." } },
   },
 }

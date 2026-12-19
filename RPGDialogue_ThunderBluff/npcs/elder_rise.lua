@@ -418,7 +418,7 @@ P:NPC {
       lines = { { id = "fs_default", text = "Slower, and the hard way, with the bear teaching you instead of me. The young bulls on Hunter Rise always think the claws are the lesson, and they always come back here bruised." } },
       choices = {
         { text = "Stillness first, then. I'll try.", next = "BACK", reply = "Good, that's all I ask of a young druid. The bear is patient with those who are patient with it, and much less so with anyone else.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll learn by doing, bruises and all.", next = "BACK", reply = "Then I'll see you back here soon with fur in your teeth and a bruise on your pride. Come in quietly when you do, and I won't say I told you.", fx = { align = { order = -1 } } },
+        { text = "I'll learn by doing, bruises and all.", next = "BACK", reply = "I expect I'll see you back here soon with fur in your teeth and a bruise on your pride. Come in quietly when you do, and I won't say I told you.", fx = { align = { order = -1 } } },
       },
     },
     hamuul = {
@@ -487,7 +487,7 @@ P:NPC {
       },
     },
     d_tranq2 = {
-      lines = { { id = "dr_tq2_default", text = "You're one of the few who's worked that out without being told. Everyone thinks I teach stillness because I'm slow, and I let them, because the ones who understand are the ones I'd trust with Tranquility." } },
+      lines = { { id = "dr_tq2_default", text = "Few work that out without being told, and you did. Everyone thinks I teach stillness because I'm slow, and I let them, because the ones who understand are the ones I'd trust with Tranquility." } },
       choices = { { text = "I had something else on my mind, Sheal.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } } },
     },
     d_bark = {
@@ -556,7 +556,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Kym Wildmane, and I teach druids here alongside Turak and Sheal, though I'm the one who'll take you out onto the plains to practice. You learn the cat on grass, not on stone floors." },
-        { id = "h_notdruid", when = { ["not"] = { class = "DRUID" } }, text = "You're not one of ours, are you? That's all right. Ask what you like, but I warn you I talk fast." },
+        { id = "h_notdruid", when = { ["not"] = { class = "DRUID" } }, text = "No druid's mark on you, is there? That's all right. Ask what you like, but I warn you I talk fast." },
         { id = "h_dr_cat", when = { class = "DRUID", minLevel = 20, maxLevel = 29 },
           text = "You've got the cat! I can tell from the way you came up the lift, all shoulders and no noise. Come on, ask me about it, because I've been waiting all season for someone to talk cats with." },
         { id = "h_dr_travel", when = { class = "DRUID", minLevel = 30, maxLevel = 39 },
@@ -659,7 +659,7 @@ P:NPC {
           reply = "Good answer, and you can still race me on the way. Mulgore's big, and the Barrens are bigger, and someone's always waiting for a healer.",
           fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll use it to go wherever the wind takes me.", next = "BACK",
-          reply = "Now that's a druid after my own heart! Just don't let Sheal hear you say it, because she'll have you sitting on a cushion for a month.",
+          reply = "Spoken like a druid after my own heart! Just don't let Sheal hear you say it, because she'll have you sitting on a cushion for a month.",
           fx = { affinity = 1, align = { order = -1 } } },
         { text = "Who taught you to run like that?", next = "d_travel2" },
       },

@@ -207,7 +207,7 @@ P:NPC {
       big = true,
       lines = { { id = "ca_default", text = "Quiet. Too quiet, because everyone's watching everyone and nobody says it. Some of the men want the Lieutenant to line us all up and question us one by one, and some say that's just what Kurzen would do." } },
       choices = {
-        { text = "Question everyone. One traitor can kill the whole camp.", next = "BACK", reply = "You sound like half the camp, and maybe half the camp is right. But line us up like prisoners and you might lose more good men than one traitor ever could.", fx = { align = { light = -1 } } },
+        { text = "Question everyone. One traitor can kill the whole camp.", next = "BACK", reply = "Half the camp says the same, and maybe half the camp is right. But line us up like prisoners and you might lose more good men than one traitor ever could.", fx = { align = { light = -1 } } },
         { text = "Find the traitor without treating every man like one.", next = "BACK", reply = "The hard way, and the right one, I think, and the Lieutenant agrees. Keep your eyes open, though, because I can't watch every tent at once.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -430,7 +430,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello, and I'm glad of the visit, though I'm sorry the shelves haven't grown since you left. You're one of the few who never complains." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm sorry about the prices, as always, but today I'm not very sorry, if I'm honest." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. Here again. I'm sorry about the prices, as always, but today I'm not very sorry, if I'm honest." },
     { id = "g_default", text = "Camp stores, such as they are. If you need it and I have it, it's yours for coin, and if I don't have it, it's probably in Booty Bay at twice the price." },
     { id = "g_back", when = { metBefore = true }, text = "Hello, and I've still not restocked, before you ask." },
   },

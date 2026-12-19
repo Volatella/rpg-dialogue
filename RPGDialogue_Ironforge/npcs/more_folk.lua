@@ -311,7 +311,7 @@ P:NPC {
       lines = { { id = "lr_default", text = "Maybe so, but ye cannae fight what ye refuse tae read about. Every dwarf who ever sealed a tunnel did it because someone first went in an' looked." } },
       choices = {
         { text = "Then read carefully, and burn what's too dangerous.", next = "BACK", reply = "Careful's my middle name, near enough. As for burnin', I'll be the judge o' that.", fx = { align = { light = 1 } } },
-        { text = "Knowledge is knowledge. Burning books is for cowards.", next = "BACK", reply = "Now there's a customer after my own heart. Keep sayin' that, quietly.", fx = { align = { light = -1 } } },
+        { text = "Knowledge is knowledge. Burning books is for cowards.", next = "BACK", reply = "Heh. A customer after my own heart. Keep sayin' that, quietly.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -364,7 +364,7 @@ P:NPC {
   },
   topics = {
     blackfathom_deeps = { { id = "tp_bfd", text = "An old night elf temple, sunk under the Zoram Strand, an' now the naga keep it. Whatever they found down there, they're prayin' to it." } },
-    background = { { id = "tp_bg", text = "I'm a collector an' a shopkeeper, an' that's all I'll say tae a stranger." } },
+    background = { { id = "tp_bg", text = "I collect, I sell, an' that's all I'll say tae a stranger." } },
     _none = { { id = "tp_none", text = "If it's no' written in an old book wi' a lock on it, I've no interest in it." } },
   },
 }
@@ -383,7 +383,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you! Wonderful, wonderful, you're the only person who's ever brought me an ooze in a jar that was actually sealed." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the jars, please, and please don't touch the green one, because I remember very clearly what happened last time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. Hello. Mind the jars, please, and please don't touch the green one, because I remember very clearly what happened last time." },
     { id = "g_hi", text = "Oh, hello, hello! Mind the jars, they're labelled but not sealed, which is a problem I've been meaning to solve." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! Have you seen any oozes since we spoke? Any colour, any consistency, I'm not fussy." },
     { id = "g_active", when = { questActive = TODO_QUEST("A Little Slime Goes a Long Way") }, text = "Have you been to Un'Goro yet? The slimes there are the purest I've read about, and I simply must have samples!" },
@@ -695,7 +695,7 @@ P:NPC {
   },
   topics = {
     alterac_valley = { { id = "tp_av", text = "It's Stormpike land, an' the Frostwolf orcs can argue the point wi' our rifles if they like." } },
-    background = { { id = "tp_bg", text = "I'm a Stormpike an' a warrior, an' I've tested more young fighters than I can count." } },
+    background = { { id = "tp_bg", text = "The Stormpikes raised me a warrior, an' I've tested more young fighters than I can count." } },
     _none = { { id = "tp_none", text = "That's no' my concern, {g:lad|lass}, so go an' ask somebody who cares about it." } },
   },
 }
@@ -885,7 +885,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite recruit! Reclaimers Inc. could use more folk like you, and Desolace could use a bit more cheer as well." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you've come to work, there's Desolace, and if you've come to complain, I'll need that in writing." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. If you've come to work, there's Desolace, and if you've come to complain, I'll need that in writing." },
     { id = "g_hi", text = "Reclaimers Inc., at your service! Well, at our service, really, but you'll be paid for it." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again! Thought any more about Desolace? It's not as bad as they say, mostly." },
   },
@@ -1020,7 +1020,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ho, there's a face I've been hopin' for! Sit down, for I've a story tae tell ye about the time my engine caught fire over Loch Modan." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'd tell ye a story, but ye didnae listen tae the last one, so I'll save my breath for the gyrocopter." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Och, you. I'd tell ye a story, but ye didnae listen tae the last one, so I'll save my breath for the gyrocopter." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Up late, are ye? So am I, for an old pilot never sleeps sound wi'out an engine hummin' under him." },
     { id = "g_hi", text = "Ho there! Pilot Longbeard, at your service, though my flyin' days are fewer than they were." },
     { id = "g_back", when = { metBefore = true }, text = "There ye are! Have ye been tae the Shimmering Flats yet? Tell me everythin'." },
@@ -1174,7 +1174,7 @@ P:NPC {
     gyrocopters = { { id = "tp_gyro", text = "Gnomish cleverness wi' dwarven nerve in the seat, an' that's the only way they've ever worked. Ye fly them by ear, for when the engine changes its tune ye've about a breath tae find somewhere flat." } },
     burning_steppes = { { id = "tp_steppes", text = "I've seen it from above, an' it's all ash an' orc fires as far as the mountain. I didnae care for it then, an' I'd no' care for it now." } },
     shimmering_flats = { { id = "tp_flats", text = "Salt as far as the eye can see, an' rocket cars racin' across it. Best place in the world, if ye ask me." } },
-    background = { { id = "tp_bg", text = "I'm an old pilot wi' more stories than sense." } },
+    background = { { id = "tp_bg", text = "Forty years o' flyin' left me wi' more stories than sense." } },
     _none = { { id = "tp_none", text = "No idea, friend, unless it flies." } },
   },
 }
@@ -1193,7 +1193,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha, my favourite shot! Come here an' tell me what ye've brought down since I saw ye last, an' dinnae spare the details." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If ye've come tae talk about bows again, ye can keep walkin', for I've a rifle tae clean." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Bah, you again! If ye've come tae talk about bows again, ye can keep walkin', for I've a rifle tae clean." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "A dwarf, good! Now tell me ye carry a rifle an' no' one o' those bent sticks, an' we'll be friends." },
     { id = "g_hi", text = "Bang! Ha, made ye jump, didn't I? Artilleryman Sheldonore, an' I love the sound o' a good rifle." },
     { id = "g_back", when = { metBefore = true }, text = "Hullo again! Ye've no' taken up the bow, I hope?" },
@@ -1347,7 +1347,7 @@ P:NPC {
     second_war = { { id = "tp_war", text = "The Horde came at Khaz Modan wi' everythin' it had, an' the gates o' Ironforge never opened for them. I like tae think my battery had a say in that." } },
     stormpike = { { id = "tp_storm", text = "Good dwarves in a hard valley. Rotimer'll tell ye the rest, whether ye ask him or no'." } },
     rifles = { { id = "tp_rifles", text = "Buy dwarven, keep it oiled, an' never lend it tae a gnome who says he can improve it. That's forty years o' wisdom, free." } },
-    background = { { id = "tp_bg", text = "I'm an artilleryman, an' proud o' it. Twenty years on the guns." } },
+    background = { { id = "tp_bg", text = "Twenty years on the guns, an' I'm proud o' every one o' them." } },
     _none = { { id = "tp_none", text = "Eh? Speak up! Oh, never mind, I wouldnae know anyway." } },
   },
 }
@@ -1444,7 +1444,7 @@ P:NPC {
       lines = { { id = "dc_default", text = "I've controlled it for twenty years, and I'm still here. Tell me, do you think power should be feared, or mastered?" } },
       choices = {
         { text = "Feared. Some power should never be touched.", next = "BACK", reply = "The warlock's path isn't yours, then, and perhaps that's for the best.", fx = { align = { light = 1 } } },
-        { text = "Mastered. Fear is for the weak.", next = "BACK", reply = "Now that's an answer I can respect, and I'd ask you to remember it the first time you're afraid.", fx = { align = { light = -1 } } },
+        { text = "Mastered. Fear is for the weak.", next = "BACK", reply = "Well said, and I respect it, but I'd ask you to remember it the first time you're afraid.", fx = { align = { light = -1 } } },
       },
     },
     power = {
@@ -1507,7 +1507,7 @@ P:NPC {
     forlorn_cavern = { { id = "tp_cavern", text = "It is damp, ill lit, and avoided by everyone with a reputation to keep. I could not have designed a better classroom." } },
     gerrig = { { id = "tp_gerrig", text = "My landlord. He pays for books that others would burn, and I find it more restful not to ask why." } },
     slaughtered_lamb = { { id = "tp_lamb", text = "The tavern in Stormwind's Mage Quarter where I learned the craft, under Demisette Cloyce. The ale was poor and the lessons were not." } },
-    background = { { id = "tp_bg", text = "I am a teacher from Stormwind who preferred a mountain over his head to a cathedral. The rest is my own affair." } },
+    background = { { id = "tp_bg", text = "Stormwind made a teacher of me, but I preferred a mountain over my head to a cathedral. The rest is my own affair." } },
     _none = { { id = "tp_none", text = "I have no interest in that, and I suspect you have better people to ask." } },
   },
 }
@@ -1733,7 +1733,7 @@ P:NPC {
     hp_food = {
       lines = { { id = "hpf_default", text = "Depends on the beast. A boar'll eat anythin' ye drop, a bear likes fish an' fruit an' bread, an' a cat or wolf wants meat an' looks at ye like ye've insulted its mother if ye offer a biscuit. Feed it somethin' near its own strength, for a beast grown past wolf meat won't thank ye for it." } },
       choices = {
-        { text = "I'll carry what it likes, even if it costs me.", next = "BACK", reply = "Now there's a good hunter, an' yer beast will know it, even if ye never see it say so.", fx = { align = { light = 1 } } },
+        { text = "I'll carry what it likes, even if it costs me.", next = "BACK", reply = "Aye, spoken like a good hunter, an' yer beast will know it, even if ye never see it say so.", fx = { align = { light = 1 } } },
         { text = "It'll eat what I have, or go hungry.", next = "BACK", reply = "Then it'll go hungry, an' then it'll go, an' ye'll have only yerself tae blame.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1820,7 +1820,7 @@ P:NPC {
     dun_morogh = { { id = "tp_dm", text = "Snow, pine an' the best bears in Khaz Modan. If ye want a companion that'll stand a winter, look there first." } },
     regnus = { { id = "tp_regnus", text = "My cousin, an' the better shot o' the two of us, though I'll thank ye no' tae tell him I said so." } },
     beasts = { { id = "tp_beasts", text = "Feed them before ye feed yerself, an' never raise yer hand tae one. Everythin' else is practice." } },
-    background = { { id = "tp_bg", text = "I'm a Thundergranite an' a pet trainer, an' I love my work." } },
+    background = { { id = "tp_bg", text = "Thundergranites have always kept beasts, an' trainin' them is the work I love." } },
     _none = { { id = "tp_none", text = "No idea, friend. Ask me about beasts instead." } },
   },
 }
@@ -1972,7 +1972,7 @@ P:NPC {
     vanndar = { { id = "tp_vanndar", text = "Vanndar Stormpike commands at Dun Baldar, an' ye'll no' meet a harder dwarf nor a fairer one." } },
     frostwolf = { { id = "tp_frost", text = "Orcs who've lived in that valley for years an' mean tae keep it. I'll give them this much, they fight for it." } },
     alterac_valley = { { id = "tp_av", text = "Stormpike land, an' we'll hold it." } },
-    background = { { id = "tp_bg", text = "I'm a soldier o' the Stormpike Guard, an' I'm proud o' it." } },
+    background = { { id = "tp_bg", text = "The Stormpike Guard's my regiment, an' I'm proud o' it." } },
     _none = { { id = "tp_none", text = "No idea, but have ye heard about Alterac?" } },
   },
 }

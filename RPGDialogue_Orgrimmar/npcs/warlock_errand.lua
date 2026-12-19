@@ -491,6 +491,6 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I was born in a camp, though I barely remember it, so Orgrimmar is the only place that ever felt like home." } },
     advice = { { id = "tp_ad", text = "Tell the people you love that you're sad when they leave. I didn't, and I wish I had." } },
-    _none = { { id = "tp_none", text = "I don't know anything about that, I'm afraid. I mostly know which wind rider is which." } },
+    _none = { { id = "tp_none", text = "That's well outside my roost, I'm afraid. I mostly know which wind rider is which." } },
   },
 }

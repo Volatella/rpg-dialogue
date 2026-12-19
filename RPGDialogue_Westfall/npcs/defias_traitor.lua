@@ -102,7 +102,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "If you can do that, then you'll spot the lookouts VanCleef keeps in the Moonbrook houses before they spot me. Only don't leave me alone on the road while you're prowling, because I'm the one they want." } },
       choices = {
-        { text = "I'll stay at your side, as I promised Stoutmantle.", next = "BACK", reply = "Then I'll stop jumping at shadows, mostly. Stoutmantle was right to trust you, and I'm glad of it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll stay at your side, as I promised Stoutmantle.", next = "BACK", reply = "I'll stop jumping at shadows, then, mostly. Stoutmantle was right to trust you, and I'm glad of it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If they catch you, that's the price of your choices.", next = "BACK", reply = "And a heavy price it'd be, so I'll thank you to stay close anyway. Prowl if you must, but don't prowl far.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

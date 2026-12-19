@@ -52,7 +52,7 @@ P:NPC {
       },
     },
     mg_back2 = {
-      lines = { { id = "mg_back2_l", text = "I hope they've gone far, to the Barrens and Ashenvale and beyond. I don't ask Gar'Thok about the others, because he'd tell me, and some things I would rather not know." } },
+      lines = { { id = "mg_back2_l", text = "Far away, I'd like to think, to the Barrens and Ashenvale and beyond. I don't ask Gar'Thok about the others, because he'd tell me, and some things I would rather not know." } },
       choices = {
         { text = "Then I'll come back and show you my scars.", next = "BACK", reply = "You'd better, {class}. I'll be right here with the basket.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else, Magga.", next = "BACK" },
@@ -300,7 +300,7 @@ P:NPC {
   topics = {
     tiragarde_keep = { { id = "ytp_tiragarde_keep", text = "Tiragarde Keep is a human fort on our coast. It shouldn't be there." } },
     razor_hill = { { id = "ytp_razor_hill", text = "Razor Hill is home. I'll defend it till I can't stand." } },
-    background = { { id = "tp_bg", text = "I'm a grunt of Razor Hill, and that tells you everything about me worth knowing." } },
+    background = { { id = "tp_bg", text = "I serve as a grunt in Razor Hill, and that tells you everything about me worth knowing." } },
     _none = { { id = "tp_none", text = "I watch a road, {class}. Ask me about the road or ask someone else." } },
   },
 }

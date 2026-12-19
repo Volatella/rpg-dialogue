@@ -400,7 +400,7 @@ P:NPC {
     },
     xhow = {
       lines = {
-        { id = "x_xhow", text = "I was a dockhand in Ratchet, and I punched a pirate who tried to skip out on a debt. The Cartel liked my form, and they gave me a badge and a club and a pension plan." },
+        { id = "x_xhow", text = "I worked the docks in Ratchet, and I punched a pirate who tried to skip out on a debt. The Cartel liked my form, and they gave me a badge and a club and a pension plan." },
       },
       choices = {
         { text = "A pension plan?", next = "xpension" },
@@ -426,7 +426,7 @@ P:NPC {
     },
     xinvolve = {
       lines = {
-        { id = "x_xinvolve", text = "Some of the boys say we should only break up fights that hurt the merchandise. I say a peaceful market sells more, so I break up all of 'em." },
+        { id = "x_xinvolve", text = "A couple of the boys say we should only break up fights that hurt the merchandise. I say a peaceful market sells more, so I break up all of 'em." },
       },
       choices = {
         { text = "Keep the peace everywhere. Good for everyone.", next = "BACK", reply = "Now that's somebody who understands business.", fx = { align = { order = 1 } } },
@@ -609,7 +609,7 @@ P:NPC {
   },
   topics = {
     background = { { id = "tp_bg", text = "I was a soldier of Lordaeron once, and then I was nothing, and now I serve the Dark Lady. I have found the last arrangement suits me best." } },
-    _none = { { id = "tp_none", text = "I am a guard, living one, not a librarian. Ask someone who still has a pulse to waste on curiosity." } },
+    _none = { { id = "tp_none", text = "This is a guard post, living one, not a library. Ask someone who still has a pulse to waste on curiosity." } },
   },
 }
 
@@ -758,7 +758,7 @@ P:NPC {
       },
     },
     festival = {
-      lines = { { id = "f_default", text = "It is the turning of the year, when the old moon gives way to the new. We remember Elune's Omen, who drove the dark from the world long ago, and we honour the elders who carry the memory of those who walked before us." } },
+      lines = { { id = "f_default", text = "The year turns now, and the old moon gives way to the new. We remember Elune's Omen, who drove the dark from the world long ago, and we honour the elders who carry the memory of those who walked before us." } },
       choices = {
         { text = "And the ancestors themselves?", next = "ancestors" },
         { text = "Can we turn to something else, elder?", next = "BACK" },
@@ -1210,7 +1210,7 @@ P:NPC {
     burning_blade = { { id = "tp_xburning_blade", text = "The Burning Blade worships demons. They hide in the Cleft and in the hills." } },
     orgrimmar = { { id = "tp_xorgrimmar", text = "Orgrimmar is strong walls and many secrets. I watch both." } },
     background = { { id = "tp_bg", text = "Scout of the old Horde, scout of the new one. The work never changed, only the colours." } },
-    _none = { { id = "tp_none", text = "I don't know, and I'm not paid to guess. Ask a grunt." } },
+    _none = { { id = "tp_none", text = "That's above my pay, and I'm not paid to guess either. Ask a grunt." } },
   },
 }
 

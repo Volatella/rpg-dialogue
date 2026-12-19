@@ -294,7 +294,7 @@ P:NPC {
     andorhal = { { id = "ycombatmasterszigeti5", text = "I would rather not speak of Andorhal." } },
     criton = { { id = "ycombatmasterszigeti6", text = "He shouts, and I don't. We want the same thing for them, though we argue about how." } },
     background = { { id = "tp_bg", text = "I was a swordsman in Lordaeron, and I'm one here. I've found it's the only trade that's always wanted." } },
-    _none = { { id = "tp_none", text = "I don't know. I'd not guess at it." } },
+    _none = { { id = "tp_none", text = "Couldn't say. I'd not guess at it." } },
   },
 }
 
@@ -918,7 +918,7 @@ P:NPC {
     mud = { { id = "tp_xmud", text = "Don't mention the mud." } },
    
     background = { { id = "tp_bg", text = "My mother was a marine of Kul Tiras, and I was carried off the ship here as a child. The Guard was always where I was going." } },
-    _none = { { id = "tp_none", text = "I don't know. Captain Andrews might." } },
+    _none = { { id = "tp_none", text = "Ask Captain Andrews. That's above my post." } },
   },
 }
 
@@ -1406,7 +1406,7 @@ P:NPC {
     red_team = { { id = "tp_xred_team", text = "Strong, slow and very proud of it. I like them anyway." } },
     captain_thomas = { { id = "tp_xcaptain_thomas", text = "Captain Thomas took me off the street. I owe him more than bruises." } },
    
-    background = { { id = "tp_bg", text = "I was a runner for the citadel before I was old enough to enlist. I've never been any good at keeping still." } },
+    background = { { id = "tp_bg", text = "Before I was old enough to enlist, I ran messages for the citadel. I've never been any good at keeping still." } },
     _none = { { id = "tp_none", text = "Not a clue! Ask the Captain, he's got a slate for everything." } },
   },
 }
@@ -1929,7 +1929,7 @@ P:NPC {
   topics = {
     hyjal = { { id = "ypained4", text = "Where the Lady stood with my people against the Burning Legion. I do not forget it." } },
     jaina = { { id = "ypained5", text = "The Lady. I guard her, and that is all you need know." } },
-    background = { { id = "tp_bg", text = "I was a warrior of my people for a very long time before I came here. The rest is my own affair." } },
+    background = { { id = "tp_bg", text = "For a very long time I was a warrior of my people before I came here. The rest is my own affair." } },
     _none = { { id = "tp_none", text = "That is not mine to discuss. Ask the Lady, if she has time for you." } },
   },
 }

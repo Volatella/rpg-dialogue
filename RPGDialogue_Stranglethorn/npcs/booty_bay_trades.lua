@@ -21,7 +21,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back at my anvil, pal! I can hear from here that your hammer's been ringin' true, and that makes you my favourite line in the lesson ledger." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Lesson fee up front, pal, and I'll be listenin' to every dent in that armor while I take it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yeah, yeah, I remember you. Lesson fee up front, pal, and I'll be listenin' to every dent in that armor while I take it." },
     { id = "g_forge", text = "Step up, step up, but not too close to the coals, pal, because singed eyebrows aren't covered by the lesson fee. Brikk Keencraft, master of the anvil, at your service and on the clock." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the anvil, eh? Either the last lesson took or you've come to complain, and I'll take your money either way, friend." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away} and you come back wearing that? Sparks and sprockets, the jungle's been chewing on you, and I can hear every dent from here." },
@@ -794,7 +794,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite customer, and I mean top five this time, sweetheart! Come in, come in, and let me see who's been tailoring you while I wasn't lookin'." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll teach you, sweetheart, because your coin's as good as anyone's, but I won't enjoy a stitch of it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for more, are ya? I'll teach you, sweetheart, because your coin's as good as anyone's, but I won't enjoy a stitch of it." },
     { id = "g_shop", text = "Welcome to A Tailor to Cities, the finest establishment of its kind between Undermine and anywhere, and yes, sweetheart, the name is on purpose. Grarnik Goodstitch, master tailor, head of the family and very expensive." },
     { id = "g_back", when = { metBefore = true }, text = "My favorite returning customer, or one of the top forty, anyway! Come in, come in, and don't drip on the silk." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and look at the state of those sleeves! I'd weep if weeping didn't ruin the velvet." },
@@ -954,7 +954,7 @@ P:NPC {
       lines = { { id = "pi_default", text = "The Blackwater, gladly, and the Bloodsail never through the front door, though I'll admit a red sash or two has gone out the back at a premium. A Goodstitch is neutral, sweetheart, and neutral means the coin's the same color whoever's holding it." } },
       choices = {
         { text = "Selling to the Bloodsail behind the Baron's back is shameful.", next = "pirates_baron", fx = { align = { honor = 1 }, learn = { "bloodsail" } } },
-        { text = "Coin is coin. The back door is good business.", next = "pirates_baron", fx = { align = { honor = -1 }, learn = { "bloodsail" } }, reply = "Now that's a customer after my own heart, sweetheart. And between us, it isn't really behind anybody's back." },
+        { text = "Coin is coin. The back door is good business.", next = "pirates_baron", fx = { align = { honor = -1 }, learn = { "bloodsail" } }, reply = "Ha, you get it, sweetheart. And between us, it isn't really behind anybody's back." },
         { text = "Does the Baron know about the back door?", next = "pirates_baron" },
       },
     },
@@ -1002,7 +1002,7 @@ P:NPC {
       lines = { { id = "xp_default", text = "White linen and a loose cut, sweetheart, because the Light may keep you holy but it won't keep you cool. Your temple robes are lovely, but a priest who faints on the docks isn't converting anybody." } },
       choices = {
         { text = "Vestments are sacred. I'll wear mine as they are.", next = "BACK", reply = "Sure, sweetheart, and I'll sell you the smelling salts for when you faint on the pier. Holy's lovely, but heatstroke doesn't care what you pray to.", fx = { align = { light = 1 } } },
-        { text = "Comfort first. The Light won't mind a little linen.", next = "BACK", reply = "Now that's a priest with sense! The Light made you, but linen keeps you breathin', and I've got both in your size.", fx = { align = { light = -1 } } },
+        { text = "Comfort first. The Light won't mind a little linen.", next = "BACK", reply = "A priest with sense, at last! The Light made you, but linen keeps you breathin', and I've got both in your size.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1056,7 +1056,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey hey, chum, and you didn't even wrinkle your nose this time! That's how I know you're a real regular." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The stink's still free, chum, and for you it's the only thing in here that is." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. The stink's still free, chum, and for you it's the only thing in here that is." },
     { id = "g_shop", text = "Welcome to Tan-Your-Hide Leatherworks, pal, and don't make that face, because the smell's free and everything else costs money. Blixrez Goodstitch, the Goodstitch who isn't ashamed of a little stink." },
     { id = "g_back", when = { metBefore = true }, text = "Look who it is! Either you've got the nose of a crocolisk or you just can't stay away, and either way I'm glad of the custom, chum." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away} and back with all your own hide still on you, I see. Good, because I'd hate to have to buy it off a hunter." },

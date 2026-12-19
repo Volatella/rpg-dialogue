@@ -91,7 +91,7 @@ P:NPC {
       lines = { { id = "ls_default", text = "No, it shouldn't. There isn't time to send word to Darnassus and wait, but some here say we should, rather than send more brave souls after the first two." } },
       choices = {
         { text = "Don't wait. Strike the crone now.", next = "BACK", reply = "My heart answers the same, and I will find the arrows for whoever is willing, though I fear for them.", fx = { align = { order = -1 } } },
-        { text = "Send word to Darnassus first. Do it properly.", next = "BACK", reply = "It is the proper way, I know, but the crone will not wait for a reply from Darnassus.", fx = { align = { order = 1 } } },
+        { text = "Send word to Darnassus first. Do it properly.", next = "BACK", reply = "That would be proper, I know, but the crone will not wait for a reply from Darnassus.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -432,6 +432,6 @@ P:NPC {
     background = { { id = "tp_bg", text = "A Sentinel who came with the expedition and stayed in the hills.", next = "kindal" } },
     grimtotem = { { id = "tp_grim", text = "The Grimtotem are cruel to the forest and proud of it. I've no pity left for them." } },
     sentinels = { { id = "tp_b_sentinels", text = "We are Sentinels still, whatever our orders said. Guarding this forest is the oath, and nobody told us it stopped at the stronghold's walls." } },
-    _none = { { id = "tp_none", text = "I don't know, and I haven't the time to find out." } },
+    _none = { { id = "tp_none", text = "That's past my knowing, and I haven't the time to find out." } },
   },
 }

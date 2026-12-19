@@ -16,7 +16,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, lookit you, pal, still unflattened! See, I told ya, stick with Knot and you'll go far, and so will I." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Keep it down, pal, and don't go messin' with my materials, because I need every scrap." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ugh. You. Keep it down, pal, and don't go messin' with my materials, because I need every scrap." },
     { id = "g_default", text = "Psst, over here, and keep it down! You ain't an ogre, which makes you my new best friend, pal, so listen up, because I got a proposition." },
     { id = "g_suit", when = { questActive = TODO_QUEST("The Gordok Ogre Suit") }, text = "You got my materials? Hand 'em over, and don't forget the tannin, because without the tannin all I can make ya is a real big sack." },
     { id = "g_free", when = { questDone = TODO_QUEST("Free Knot!") }, text = "My hero! I'm out of here the second those lugs look the other way, and I ain't never sewin' anything bigger than a vest again." },

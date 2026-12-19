@@ -318,7 +318,7 @@ P:NPC {
       { id = "dp_rg", text = "You've seen the real city, and you didn't flinch. I respect that." },
     },
     grievance = {
-      { id = "dp_gv", text = "You're one of those who only sees the pretty parts. Walk down my street sometime." },
+      { id = "dp_gv", text = "So you only see the pretty parts. Walk down my street sometime." },
     },
     background = { { id = "tp_bg", text = "Old Town, born and wed and widowed, with a few hard years in Lordaeron between. Nothing grand, but it was mine." } },
     advice = { { id = "tp_ad", text = "Don't sign for anything you'd not sign for twice. I learned that too late." } },

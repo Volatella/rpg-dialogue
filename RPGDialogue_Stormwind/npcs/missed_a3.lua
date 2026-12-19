@@ -18,7 +18,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's one of our regulars! Find a bench and I'll tell Elly you're in, so she brings your usual." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. You can drink here same as anyone, friend, but keep your temper in your mug." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Evening. You can drink here same as anyone, friend, but keep your temper in your mug." },
     { id = "g_default", text = "Welcome to the Pig and Whistle! Find a seat where you can, and Elly will be round before you've warmed it." },
     { id = "g_back", when = { metBefore = true }, text = "Back with us again! That's how it starts, friend, and then you're a regular." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Evening! You've come at the loud hour, so you'll have to speak up." },
@@ -174,7 +174,7 @@ P:NPC {
   },
   topics = {
     background = { { id = "tp_bg", text = "I was raised between these tables, and I learned my numbers counting mugs. I can't picture living anywhere that doesn't smell of ale and woodsmoke." } },
-    _none = { { id = "tp_none", text = "I don't know, friend, but sit here long enough and somebody will come in who does." } },
+    _none = { { id = "tp_none", text = "Beats me, friend, but sit here long enough and somebody will come in who does." } },
   },
 }
 
@@ -345,7 +345,7 @@ P:NPC {
     william = { { id = "ydonnastormwind5", text = "He took Betsy. He's horrible, mostly." } },
     betsy = { { id = "ydonnastormwind6", text = "My doll, with a button eye and a blue dress my gran sewed." } },
     background = { { id = "tp_bg", text = "I live in Stormwind, and I know all the short cuts. William knows them too, and that's the trouble." } },
-    _none = { { id = "tp_none", text = "I don't know, and I haven't got time! Have you seen William or not?" } },
+    _none = { { id = "tp_none", text = "No idea, and I haven't got time! Have you seen William or not?" } },
   },
 }
 
@@ -472,7 +472,7 @@ P:NPC {
     },
     e3_riders2 = {
       lines = {
-        { id = "e3_riders2_l0", text = "That is the thought that keeps me at this post past midnight, {class}. Orcs don't read our cipher, but the Defias have a fondness for knowing where the army is, and they have friends inside these walls." },
+        { id = "e3_riders2_l0", text = "That thought keeps me at this post past midnight, {class}. Orcs don't read our cipher, but the Defias have a fondness for knowing where the army is, and they have friends inside these walls." },
       },
       choices = {
         { text = "Then the cipher needs changing, Marshal.", next = "BACK" },
@@ -522,7 +522,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I earned this rank in the field, and I've no intention of keeping it from behind a desk. That is all you need know of me." } },
     blackrock = { { id = "tp_blackrock", text = "The Blackrock clan never surrendered after the Second War. They hold the Spire, and they are patient." } },
     advice = { { id = "tp_advice_x", text = "Know the ground before the enemy does, and never fight uphill against an orc if you can avoid it." } },
-    _none = { { id = "tp_none", text = "That is not my command, and I'll not speculate. Ask at the Keep." } },
+    _none = { { id = "tp_none", text = "It's not my command, and I'll not speculate. Ask at the Keep." } },
   },
 }
 
@@ -872,7 +872,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I'm a student at the Sanctum, in my third year. I'm quite good at frost and quite bad at being patient." } },
-    _none = { { id = "tp_none", text = "I don't know, but I could look it up. Well, I could ask Suzanne to look it up, since she's the one who likes the library." } },
+    background = { { id = "tp_bg", text = "This is my third year studying at the Sanctum. I'm quite good at frost and quite bad at being patient." } },
+    _none = { { id = "tp_none", text = "No clue, but I could look it up. Well, I could ask Suzanne to look it up, since she's the one who likes the library." } },
   },
 }

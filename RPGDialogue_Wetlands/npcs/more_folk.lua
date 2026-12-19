@@ -21,7 +21,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and thank the Light for a grown-up face! Sit a moment, while the children are quiet." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I've no patience left today, I'm afraid, so be brief." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Not now. I've no patience left today, I'm afraid, so be brief." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Hush, please, they're finally asleep. I'd forgotten what the harbor sounds like without them." },
     { id = "g_hi", text = "Oh, hello! Sorry, I'm only half listening; I've lost sight of Jesse again, and that's never a good sign." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! Have you seen a small boy halfway up anything tall? If you have, don't tell me which." },
@@ -209,7 +209,7 @@ P:NPC {
       lines = { { id = "w8_last_a", text = "That she'd be back before the rain, and to mind the fire. It rained that night, and I minded the fire until it went out, and then I came looking." } },
       choices = {
         { text = "Where were you both living then?", next = "w8_last2" },
-        { text = "You kept your promise. She'd know that.", next = "BACK", reply = "I hope so, friend. Thank you for saying it; most folk only ask whether I've eaten." },
+        { text = "You kept your promise. She'd know that.", next = "BACK", reply = "I like to think she would, friend. Thank you for saying it; most folk only ask whether I've eaten." },
         { text = "I had something else on my mind, Comar.", next = "BACK" },
       },
     },
@@ -350,7 +350,7 @@ P:NPC {
         { id = "h_again3", text = "Aye? I'm listenin', an' watchin' the door, as always." },
       },
       choices = {
-        { text = "Honest weights at the scales, whatever the market.", next = "BACK", reply = "Aye, that's the way I trade, an' it's why folk trust my table.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Honest weights at the scales, whatever the market.", next = "BACK", reply = "That's how I trade, an' it's why folk trust my table.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A thumb on the scale is just good business.", next = "BACK", reply = "Then ye'd better hope I'm no' the one weighin' yer silver, friend.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your goods.", next = "BUSINESS" },
         { text = "What comes in on the ships?", next = "ships" },
@@ -452,7 +452,7 @@ P:NPC {
     theramore = { { id = "tp_ther", text = "Lady Proudmoore's city, across the sea in Kalimdor. I've never seen it, but I've sold a great deal o' what it sends." } },
     menethil = { { id = "tp_men", text = "A keep, a dock an' a tavern, wi' a marsh pressin' in on three sides. It's the Alliance's door tae the north, an' doors get knocked on." } },
     dragonmaw = { { id = "tp_dragon", text = "Orcs from the old Horde, still up in the hills by Dun Algaz. They've cost me three carts this year, an' I've stopped sendin' any." } },
-    background = { { id = "tp_bg", text = "I'm a tradesman. I buy at the dock an' sell at the fire, an' I've done it since before the last war." } },
+    background = { { id = "tp_bg", text = "Trade's my business. I buy at the dock an' sell at the fire, an' I've done it since before the last war." } },
     _none = { { id = "tp_none", text = "I couldnae tell ye. If it didnae come in on a ship or get said at this bar, it's passed me by." } },
   },
 }
@@ -607,7 +607,7 @@ P:NPC {
     murlocs = { { id = "tp_murloc", text = "Bluegills, all along the shore north o' the wall. They're bolder every month, an' they've taken tae the wrecks in the bay." } },
     menethil = { { id = "tp_men", text = "A harbor wi' a wall round it an' a bog round that. It's no' bonny, but it's held through worse than this." } },
     whelgar = { { id = "tp_whel", text = "The League's dig tae the north-east. They keep findin' old bones, an' the bones keep objectin', from what I hear." } },
-    background = { { id = "tp_bg", text = "I'm an Ironforge dwarf who came for a season an' stayed eleven years. I sell supplies." } },
+    background = { { id = "tp_bg", text = "I came down from Ironforge for a season an' stayed eleven years. I sell supplies." } },
     _none = { { id = "tp_none", text = "I couldnae say. I ken the price o' rope an' the state o' the road, an' little past that." } },
   },
 }
@@ -774,7 +774,7 @@ P:NPC {
     wetlands = { { id = "tp_wet", text = "Others see mud. I see a land that drinks the sea and the mountain both and makes green of them. It is not gentle, but it is very much alive." } },
     auberdine = { { id = "tp_aub", text = "The harbor on Darkshore where the ship from here makes land. It is grey and quiet and smells of pine, and I think of it when the taverns are loud." } },
     telurinon = { { id = "tp_tel", text = "Telurinon Moonshadow teaches herbalism here. He has been in Menethil longer than I, and has more patience with being stared at." } },
-    background = { { id = "tp_bg", text = "I am a student of growing things who sells glass to pay for his lodging. There is no more to it." } },
+    background = { { id = "tp_bg", text = "I study growing things, and I sell glass to pay for my lodging. There is no more to it." } },
     _none = { { id = "tp_none", text = "That I do not know. I have been here only a few years, which among my people is hardly an arrival." } },
   },
 }
@@ -955,7 +955,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again, hello! I set aside a spool of the oiled thread for you, because I know what this rain does to a cloak." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Pick what you need, and please don't drip on the dye pots." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hello, I suppose. Pick what you need, and please don't drip on the dye pots." },
     { id = "g_gnome", when = { race = "Gnome" }, text = "Thread, dye, needles and patterns, and a friendly face at eye level for once! Hello, hello." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "I'm just putting the cover on, but I'll take it off again for a customer. What do you need?" },
     { id = "g_hi", text = "Thread, dye, needles and patterns! And if your cloak is letting the rain in, which it is, I can tell you why." },
@@ -1102,7 +1102,7 @@ P:NPC {
   topics = {
     helbrek = { { id = "tp_helb", text = "The innkeeper. He grumbles when I park under his eaves, and then he sends his barmaid out with soup, so I've stopped taking the grumbling seriously." } },
     menethil = { { id = "tp_men", text = "Wet, busy and full of people with torn clothes. Professionally speaking, it's perfect." } },
-    gnomeregan = { { id = "tp_gnomer", text = "I was a seamstress there, in a workshop with proper lamps. I do miss the lamps." } },
+    gnomeregan = { { id = "tp_gnomer", text = "I sewed there, in a workshop with proper lamps. I do miss the lamps." } },
     background = { { id = "tp_bg", text = "I sew, I sell, and I push a cart. It's a small business, and it's entirely mine." } },
     _none = { { id = "tp_none", text = "Not the foggiest notion. If it can't be stitched or dyed, I probably wasn't paying attention." } },
   },
@@ -1122,7 +1122,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Perfect timing! I've finally fixed the east bell, and you're the first person to test it, which I mean as a compliment." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm in the middle of a calculation, so please be brief." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm? Ah. I'm in the middle of a calculation, so please be brief." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Oh! You set off the east bell. No harm done, I'm awake, I'm always awake. What can I get you?" },
     { id = "g_eng", when = { profession = "Engineering" }, text = "An engineer, at my camp! Sit, sit, there's tea, and I've a question about fuse cord I've been saving for someone qualified." },
     { id = "g_hi", text = "A customer! Out here! Wonderful, I was beginning to think the sign had fallen over again." },
@@ -1270,7 +1270,7 @@ P:NPC {
     gnomeregan = { { id = "tp_gnomer", text = "I try not to think about it too directly. I think about bolts, and the bolts have never let me down the way the ventilation did." } },
     wenna = { { id = "tp_wenna", text = "Wenna Silkbeard, my neighbour at the fire. She's sharp, she's kind, and she's right about most things, which I try not to hold against her." } },
     menethil = { { id = "tp_men", text = "Down the road to the south-west. I go in once a month for tea and solder, and come back with a headache from the noise." } },
-    background = { { id = "tp_bg", text = "I'm an engineer from Gnomeregan who tests parts in bad weather. It's a narrow field, but I'm at the top of it." } },
+    background = { { id = "tp_bg", text = "Gnomeregan trained me, and now I test parts in bad weather. It's a narrow field, but I'm at the top of it." } },
     _none = { { id = "tp_none", text = "No idea, I'm afraid! News reaches this camp about a month after it's stopped being news." } },
   },
 }
@@ -1446,7 +1446,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, my favourite customer! I've got a fresh batch with your name on it, pal, and I mean that almost literally." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Full price, pal, and don't make me count your copper twice." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh great, the cheapskate. Full price, pal, and don't make me count your copper twice." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Whoa, hey, don't sneak up on a guy! Night rates apply, pal, that's just the lamp oil talkin'." },
     { id = "g_poor", when = { money = { max = 100 } }, text = "Hey, pal, I can hear your purse from here and it ain't jinglin'. Come back when it does, I'll still be sittin' on this blanket." },
     { id = "g_hi", text = "Hey, hey, pal, over here! You look like somebody who's about to need a potion, and I happen to be the only one sellin' for ten miles." },
@@ -1500,7 +1500,7 @@ P:NPC {
       },
       choices = {
         { text = "A potion seller should say plainly what's in the bottle.", next = "BACK", reply = "Plainly? Pal, that's bad for business, but fine, I'll tell you, for a valued customer.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Swamp water with a bit of colour sells just as well.", next = "BACK", reply = "Now that's a business plan, buddy, though I'd keep it quiet near the guards.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Swamp water with a bit of colour sells just as well.", next = "BACK", reply = "Smart thinkin', buddy, though I'd keep it quiet near the guards.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you're selling.", next = "BUSINESS" },
         { text = "An empty road seems a strange place to set up.", next = "road" },
         { text = "You sell to both sides?", next = "sides" },
@@ -1594,7 +1594,7 @@ P:NPC {
     menethil = { { id = "tp_men", text = "Nice little port, lots of rules. I go in for supplies and get out before somebody mentions a vendor's licence." } },
     steamwheedle = { { id = "tp_steam", text = "The Cartel's got ports and rules and dues. Me, I'm what you'd call an independent, which means I keep all of it and nobody comes lookin' if I go missin'." } },
     dragonmaw = { { id = "tp_dragon", text = "Mean, broke and always bleedin', so they're decent customers. I don't ask about the war and they don't ask about my margins." } },
-    background = { { id = "tp_bg", text = "I'm a businessman, friend. I found a spot with no competition, and I've been sittin' on it ever since." } },
+    background = { { id = "tp_bg", text = "Business is business, friend. I found a spot with no competition, and I've been sittin' on it ever since." } },
     _none = { { id = "tp_none", text = "Couldn't tell ya, pal, and if I could, I'd be chargin' for it." } },
   },
 }
@@ -1653,7 +1653,7 @@ P:NPC {
         { id = "h_dwarf", when = { race = "Dwarf" }, text = "Naela Trance. If it's a gun you're after, Murndan Derth is your man. If you'd like to hunt something without waking the whole marsh, stay and talk to me." },
       },
       again = {
-        { id = "h_again", text = "I'm only waxing, it'll keep." },
+        { id = "h_again", text = "This wax will keep, so ask." },
         { id = "h_again2", text = "Rain's coming, so neither of us is going anywhere." },
       },
       choices = {
@@ -1918,7 +1918,7 @@ P:NPC {
     naela = { { id = "tp_naela", text = "Naela Trance is a fine bowyer with wrong opinions. We take tea together, and I let her think she's winning." } },
     stoutfist = { { id = "tp_stoutfist", text = "Captain Stoutfist pays what he owes and drills his archers twice a week. I've no complaint about the dwarf." } },
     background = { { id = "tp_bg", text = "My father fletched for the king's army. I do the same for a smaller wall, and it's needed more." } },
-    _none = { { id = "tp_none", text = "I don't know. If it can be shot, I can tell you with what." } },
+    _none = { { id = "tp_none", text = "Not my field. If it can be shot, I can tell you with what." } },
   },
 }
 
@@ -1939,7 +1939,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Take your reagents, and do mind the stoppers this time." },
     { id = "g_hi", text = "Good day to you. Reagents for every school, all of them dry, which I promise you is an achievement here." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. I hope the last lot served, and that you kept them stoppered as I asked." },
-    { id = "g_mage", when = { class = "MAGE" }, text = "You're a mage, and bound for Theramore or Darnassus, I'd guess. Do stock up, for there's nothing between here and the far shore." },
+    { id = "g_mage", when = { class = "MAGE" }, text = "Those are mage's robes, so you're bound for Theramore or Darnassus, I'd guess. Do stock up, for there's nothing between here and the far shore." },
   },
   notice = {
     { id = "n_lock", cat = "class", when = { class = "WARLOCK" },
@@ -2084,7 +2084,7 @@ P:NPC {
     menethil = { { id = "tp_menethil", text = "A fine harbor and a dreadful climate. If the Wetlands were dry I'd have nothing to complain about, and I'd miss it." } },
     theramore = { { id = "tp_theramore", text = "Lady Proudmoore's mages come through on their way to Ironforge. They buy the best I have and never haggle, which tells you how Theramore is supplied." } },
     dewin = { { id = "tp_dewin", text = "Dewin Shimmerdawn sells alchemists their supplies, and we share a salt merchant. He is far calmer about the damp than I am." } },
-    background = { { id = "tp_bg", text = "I was a clerk to a mage in Stormwind, and I learned what they run short of. It seemed wiser to sell it than to cast it." } },
+    background = { { id = "tp_bg", text = "For years I clerked for a mage in Stormwind, and I learned what they run short of. It seemed wiser to sell it than to cast it." } },
     _none = { { id = "tp_none", text = "I couldn't say, and I'd hate to tell you wrong and send you into the marsh for nothing." } },
   },
 }
@@ -2265,7 +2265,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again! Still the same pier, and still the same friendly face waiting for you on it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. It's still this pier, so go on and stand on it like last time." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. It's still this pier, so go on and stand on it like last time." },
     { id = "g_hi", text = "Theramore? This pier, right here. She'll be along shortly, so mind the gap when you board." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! Still the same pier, I'm afraid, they haven't moved it." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "She sails at night as well, don't worry. Stand under the lamp, where the crew can see you." },
@@ -3003,7 +3003,7 @@ P:NPC {
     menethil = { { id = "tp_menethil", text = "Wet above and dry below. I know which half I prefer." } },
     stoutfist = { { id = "tp_stoutfist", text = "The captain's a fair dwarf and a busy one. I try to be the sort of problem he never has time to notice." } },
     timothy = { { id = "tp_timothy", text = "Timothy Clark hangs about the keep hoping to be made a guard. He's a good lad, and far too eager for his own comfort." } },
-    background = { { id = "tp_bg", text = "I was a clerk's boy in Stormwind and came north for the pay. I stayed for the basement." } },
+    background = { { id = "tp_bg", text = "I grew up a clerk's boy in Stormwind and came north for the pay. I stayed for the basement." } },
     _none = { { id = "tp_none", text = "No idea. News takes a long time to get down these stairs." } },
   },
 }
@@ -3039,7 +3039,7 @@ P:NPC {
       lines = { { id = "w8_msg_a", text = "Orders to the wall posts, letters to the harbormaster, and once a sealed letter to the Mountaineers at Dun Algaz that I wasn't allowed to read, and I didn't, even though I wanted to. The captain says a messenger who reads the message is a messenger who gets hanged." } },
       choices = {
         { text = "Did you ever wonder what it said?", next = "w8_msg2" },
-        { text = "The captain trusts you. That counts.", next = "BACK", reply = "I hope so! Mountaineer Thar said I'd make a good soldier, because I can keep my mouth shut." },
+        { text = "The captain trusts you. That counts.", next = "BACK", reply = "Really? Mountaineer Thar said I'd make a good soldier, because I can keep my mouth shut." },
         { text = "Let me ask you about something else, Timothy.", next = "BACK" },
       },
     },
@@ -3325,7 +3325,7 @@ P:NPC {
     ardin = { { id = "tp_ardin", text = "My husband. He's gentle and anxious and far too curious, and the house is too quiet without his complaining." } },
     menethil = { { id = "tp_menethil", text = "It's damp and it smells of fish, and everyone knows everyone's business. Half the town has brought me soup since he left." } },
     excavation = { { id = "tp_dig", text = "I know only what the crew said: a dig, something old, and plants that had no business growing so tall. I wish I'd never heard of it." } },
-    background = { { id = "tp_bg", text = "I'm an alchemist. I learned from my aunt in Southshore and came here when I married." } },
+    background = { { id = "tp_bg", text = "My aunt taught me alchemy in Southshore, and I came here when I married." } },
     _none = { { id = "tp_none", text = "That I can't tell you. My mind's been on one thing only, lately." } },
   },
 }

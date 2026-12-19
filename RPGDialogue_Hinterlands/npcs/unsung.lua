@@ -66,7 +66,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Depends on the beast an' the bird: a wolf they'll tolerate, a cat they'll watch, an' anythin' wi' feathers they'll fight. My birds are lookin' at {pet} already, so it's lucky they've eaten this mornin'." },
       },
       choices = {
-        { text = "Beasts deserve respect, whether they carry us or hunt beside us.", next = "BACK", reply = "Aye, that's the Wildhammer way, an' ye'll find my birds agree.", fx = { align = { honor = 1 } } },
+        { text = "Beasts deserve respect, whether they carry us or hunt beside us.", next = "BACK", reply = "Ye talk like a Wildhammer, an' ye'll find my birds agree.", fx = { align = { honor = 1 } } },
         { text = "A beast serves its master. Respect is for people.", next = "BACK", reply = "My birds'll disagree wi' ye at the first chance, an' they've sharp beaks. Watch yerself.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -456,7 +456,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! My repeat rate's up another percentage point, and I've re-sorted the dyes by colour since you left." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Please look without touching, because everything's sorted and you unsorted it last time." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, the unsorter. Please look without touching, because everything's sorted and you unsorted it last time." },
     { id = "g_default", text = "Oh, a customer! Splendid. Thread, vials, flux, dye and fishing poles, all sorted by weight and then by colour." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! That makes you a repeat customer, and my repeat rate just went up by a whole percentage point." },
     { id = "g_craft", when = { profession = { "Tailoring", "Leatherworking", "Blacksmithing", "Engineering", "Alchemy" } }, text = "A crafter, I can tell by the hands! Do look, I have nearly everything, and a list of what I haven't." },

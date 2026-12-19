@@ -321,7 +321,7 @@ P:NPC {
     sergeant_houser = { { id = "ytp_houser", text = "Houser shouts because he cares. At least that's what Eldin says, and Eldin thinks about everything far too much." } },
     andorhal = { { id = "ytp_andorhal", text = "Andorhal was my home before the plague grain came. I'll see it again one day, sword in hand." } },
     background = { { id = "tp_bg", text = "I woke in Tirisfal with nothing but a grudge, and the War Quarter was the first place that had a use for one." } },
-    _none = { { id = "tp_none", text = "I'm a recruit. Nobody tells me anything except to keep my guard up." } },
+    _none = { { id = "tp_none", text = "Recruits get told nothing except to keep their guard up." } },
   },
 }
 
@@ -477,7 +477,7 @@ P:NPC {
   topics = {
     brother_malach = { { id = "ytp_malach", text = "Malach runs the pit like a sermon, with the collection plate passed round afterwards." } },
     edward_and_tyler = { { id = "ytp_et", text = "Edward's the steady one and Tyler's the show. Put my money on Tyler, every time, and lose it." } },
-    background = { { id = "tp_bg", text = "I was a Lordaeron man with a quiet trade, once. Now I've a place at the rail, and I find I prefer it." } },
+    background = { { id = "tp_bg", text = "A quiet trade in Lordaeron was my life, once. Now I've a place at the rail, and I find I prefer it." } },
     _none = { { id = "tp_none", text = "Couldn't tell you. If it didn't happen in the pit, I didn't see it." } },
   },
 }
@@ -535,7 +535,7 @@ P:NPC {
     },
     x3_plague2 = {
       lines = {
-        { id = "x3_plague2_1", text = "That is not a question I answer, and not one I ask. I carry what I'm given and deliver it sealed, and what the Royal Quarter does with the finished work is spoken of above my head, which is where I prefer it." },
+        { id = "x3_plague2_1", text = "I don't answer that question, and I don't ask it either. I carry what I'm given and deliver it sealed, and what the Royal Quarter does with the finished work is spoken of above my head, which is where I prefer it." },
       },
       choices = {
         { text = "Then I won't ask again. Something else.", next = "BACK" },
@@ -634,7 +634,7 @@ P:NPC {
     stratholme = { { id = "ytp_strat", text = "My father's shop was on the market square. It's still there, I'm told, full of things that walk." } },
     apothecarium = { { id = "ytp_apoth", text = "The Apothecarium is where I belong. I don't enjoy it. That isn't the same thing." } },
     background = { { id = "tp_bg", text = "I ground powders for a chemist in life, and I carry bottles for the Society in death. The work is better now, and so is the cause." } },
-    _none = { { id = "tp_none", text = "That is not the Society's business, and so it isn't mine. Ask a guard." } },
+    _none = { { id = "tp_none", text = "The Society has no business with that, and so neither have I. Ask a guard." } },
   },
 }
 
@@ -776,7 +776,7 @@ P:NPC {
   topics = {
     advice = { { id = "tp_advice_x", text = "Sell on the day the soldiers are paid, and buy on the day after a battle." } },
     goblins = { { id = "tp_goblins_x", text = "The Steamwheedle runs the neutral houses, and they charge accordingly. I admire them, from a distance." } },
-    background = { { id = "tp_bg", text = "I was a factor's clerk in the capital upstairs, back when it had a market square. The square is rubble now, and the trade simply moved down a floor." } },
+    background = { { id = "tp_bg", text = "I clerked for a factor in the capital upstairs, back when it had a market square. The square is rubble now, and the trade simply moved down a floor." } },
     _none = { { id = "tp_none", text = "I've no figures on that, and I don't guess without figures. Ask me what it costs instead." } },
   },
 }

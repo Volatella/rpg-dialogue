@@ -38,7 +38,7 @@ P:NPC {
       choices = {
         { text = "Sell a mace for what it is, with no hidden fees.", next = "BACK", reply = "No hidden fees? Buddy, the fees are right there on the tag, in very small writing. Fine, fine, you're right, mostly.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Hidden fees are just the price of a buyer's carelessness.", next = "BACK", reply = "Ha! Now that's poetry, buddy, and I'm writin' it over the door. Don't tell the Baron I said so.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "The right weapon for the fight. That's sense, not fashion.", next = "BACK", reply = "Now that's a customer with a head on those shoulders, and I'd like to keep it there, chum. Grab a mace for the ogres and keep your sword for the duelists.", fx = { align = { order = 1 } } },
+        { text = "The right weapon for the fight. That's sense, not fashion.", next = "BACK", reply = "Finally, a customer with a head on those shoulders, and I'd like to keep it there, chum. Grab a mace for the ogres and keep your sword for the duelists.", fx = { align = { order = 1 } } },
         { text = "I'll fight with whatever I've got and make it work.", next = "BACK", reply = "Sure, sure, and when your sword bounces off a Mosh'Ogg helmet, you come see Kizz. I'll have something heavy waiting, at a very fair price.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -59,7 +59,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Of course! A mage with a mace is a mage who doesn't die when the raptor gets close, and live customers are repeat customers. I'll even sell you a light one, so you can still wave your hands about afterwards." } },
       choices = {
-        { text = "Sensible. I'll take one, and learn to swing it properly.", next = "BACK", reply = "Now that's a mage who plans to grow old! Hold it with both hands, chum, and swing like the raptor owes you money.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Sensible. I'll take one, and learn to swing it properly.", next = "BACK", reply = "Ha! A mage who plans to grow old! Hold it with both hands, chum, and swing like the raptor owes you money.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll stick to spells and burn the raptor first.", next = "BACK", reply = "Burn it first, sure, and when it doesn't burn fast enough, you'll wish you'd listened to Kizz. The offer stands, pal.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -234,7 +234,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, pal, you've been skinnin', I can smell it! My favourite kind of customer, the productive kind." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Salt, thread and dye, prices posted, pal, and no friendly advice included, not for you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "What d'ya want? Salt, thread and dye, prices posted, pal, and no friendly advice included, not for you." },
     { id = "g_shop", text = "Thread, salt, dyes and patterns, all the things a leatherworker needs and can't find in the jungle, pal, priced for people who can't find them. What are you after?" },
     { id = "g_back", when = { metBefore = true }, text = "Well, well, my best customer! Still skinning things, I hope; it's good for business, and business is good for me." },
   },
@@ -523,7 +523,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "You have no idea, because they come in smelling of moss with roots in their pockets and seeds in their hair, and then they want a vial. I sell them the vial, they fill it with something green, and I spend the afternoon wiping up after them, unpaid." } },
       choices = {
         { text = "A little dirt never hurt anyone, Glyx. It's honest earth.", next = "BACK", reply = "Honest earth, sure, pal, but it's still on my counter. Wipe your boots, and we'll call it honest business.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "I'll wipe my boots and keep the moss off your counter.", next = "BACK", reply = "You're a gem, friend, a real gem. I'll knock... well, I'll think kindly of you, which is almost as good.", fx = { align = { order = 1 } } },
+        { text = "I'll wipe my boots and keep the moss off your counter.", next = "BACK", reply = "What a gem you are, friend, a real gem. I'll knock... well, I'll think kindly of you, which is almost as good.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -849,7 +849,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "Stormwind docks, then a goblin's contract, then this shop. It's not a grand story, but it's mine." } },
     advice = { { id = "tp_ad", text = "Keep your iron dry and your coal drier. The jungle ruins both." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's a goblin town, and I'm just a man selling coal, but it pays. I came for the work and never left, and I don't regret it." } },
-    second_war = { { id = "tp_second_war", text = "I was a boy in Stormwind during the Second War, carrying coal for the forges that made the swords. I've been doing it ever since." } },
+    second_war = { { id = "tp_second_war", text = "As a boy in Stormwind during the Second War, I carried coal for the forges that made the swords. I've been doing it ever since." } },
     stonemasons = { { id = "tp_stonemasons", text = "My father was a Stonemason, and he helped rebuild Stormwind after the war, and they never paid him what they owed. So I came south, where at least the goblins pay on time." } },
     defias = { { id = "tp_defias", text = "The Defias are what happens when a city doesn't pay its debts, and I understand them better than I'd like. I don't hold with what they do, but I know why they do it." } },
     _none = { { id = "tp_none", text = "I couldn't tell you, friend. I know iron and coal, and that's about the end of it." } },
@@ -927,7 +927,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Every single one, because a town full of pirates makes for a very nervous banker, and nerves aren't covered by the Cartel's insurance. I've never once lost a coin to a thief, and I intend to keep it that way, no matter how charming they are." } },
       choices = {
-        { text = "Your caution is wise. I'll keep my hands to myself.", next = "BACK", reply = "You're a rare sort of rogue, friend, and the vault appreciates it. I'll still count after you leave, mind.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Your caution is wise. I'll keep my hands to myself.", next = "BACK", reply = "Rogues with manners are rare, friend, and the vault appreciates it. I'll still count after you leave, mind.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Counting twice won't stop a good thief.", next = "BACK", reply = "No, but it'll tell me how much he stole, friend, which is half the battle. The sharks handle the other half.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Rickle?", next = "BACK" },
       },
@@ -1467,7 +1467,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello, love! Tell me you tried the recipe and it went well, because you're one of the few who ever does." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The spices are on the shelf, and you can keep your opinion of my cooking to yourself." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back, are you? The spices are on the shelf, and you can keep your opinion of my cooking to yourself." },
     { id = "g_shop", text = "Spices, recipes and the odd bit of advice about what not to eat in the jungle. Come in!" },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Did you try the recipe? Don't tell me if it went badly; I'd rather not know." },
   },
@@ -1487,7 +1487,7 @@ P:NPC {
       choices = {
         { text = "A cook should tell sailors plainly when the fish is off.", next = "BACK", reply = "Always, and half of them eat it anyway. At least the infirmary can't say I didn't warn them.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Pepper hides a bad fish, so don't waste it.", next = "BACK", reply = "It hides it from the tongue, not the stomach. I'd rather lose a fish than send a sailor to the infirmary.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "The first bowl goes to the sea, Kelsey. Always.", next = "BACK", reply = "Then I'll pour it, and I'll remember you said so. The sea's always been kind to my pot.", fx = { align = { light = 1 } } },
+        { text = "The first bowl goes to the sea, Kelsey. Always.", next = "BACK", reply = "Always it is. I'll pour it, and I'll remember you said so. The sea's always been kind to my pot.", fx = { align = { light = 1 } } },
         { text = "The spirits can catch their own fish.", next = "BACK", reply = "Ha! Maybe they can, and maybe that's why the fishing's so poor some days. I'll keep my bowls for the living.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1679,7 +1679,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Both eyebrows intact, my favourite survivor! Come in; you're officially in the ninety-eight percent I'm not worried about." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Everything's rated ninety-eight percent safe, pal, and today you're the two percent I'm worried about." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Uh-oh. You. Everything's rated ninety-eight percent safe, pal, and today you're the two percent I'm worried about." },
     { id = "g_shop", text = "Gears, bolts, blasting powder and tubes, all of it rated at ninety-eight percent not to explode unless you want it to! The other two percent are a learning opportunity." },
     { id = "g_back", when = { metBefore = true }, text = "Look at you, both eyebrows still on! You're doing better than I am." },
   },
@@ -1878,6 +1878,6 @@ P:NPC {
     gnomeregan = { { id = "tp_gnomeregan", text = "We lost Gnomeregan to the troggs and the radiation, friend, and I still dream about the lower levels. I'd never build anything that dangerous; I only build things that explode." } },
     gadgetzan = { { id = "tp_gadgetzan", text = "Gadgetzan's the home of the best engineers on Kalimdor, pal, and they keep trying to recruit me. I tell them I'm happy here, which is mostly true." } },
     ratchet = { { id = "tp_ratchet", text = "Ratchet's where I bought my first crate of powder, friend, and I still miss the smell of oil and seawater in the morning. Booty Bay's got the seawater, at least." } },
-    _none = { { id = "tp_none", text = "I don't know, but I could build a contraption to find out, if you'd like one, and if not, then suit yourself." } },
+    _none = { { id = "tp_none", text = "No idea, but I could build a contraption to find out, if you'd like one, and if not, then suit yourself." } },
   },
 }

@@ -220,7 +220,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Hehe, I knew you would; come and sit by the moonwell, it's lovely and clean today." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the water, please, and don't touch it; it's the only clean moonwell for miles." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh! It's only you. Mind the water, please, and don't touch it; it's the only clean moonwell for miles." },
     { id = "g_hello", text = "Oh, a visitor! Mind the water, it's the only clean moonwell for miles and I like it that way." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! Hehe, I hoped you would." },
     { id = "g_done", when = { questDone = TODO_QUEST("Raene's Cleansing") },
@@ -364,9 +364,9 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I'm a dryad, a daughter of Cenarius, and I keep the moonwell on this hill. It's quiet work, and I like it." } },
+    background = { { id = "tp_bg", text = "Cenarius is my father, and the moonwell on this hill is mine to keep. It's quiet work, and I like it." } },
     furbolgs = { { id = "tp_furbolgs", text = "The furbolgs used to leave berries by the well, years ago. Now they foul their own streams and snarl at anything that moves, and it makes me so sad." } },
-    _none = { { id = "tp_none", text = "I don't know that one, I'm sorry! I know the well and the trees and not much past the hill." } },
+    _none = { { id = "tp_none", text = "Oh, that one's a mystery to me, I'm sorry! I know the well and the trees and not much past the hill." } },
   },
 }
 
@@ -407,7 +407,7 @@ P:NPC {
         { id = "ddr_default", text = "She would; she talks to anyone who stops long enough, and she has been lonely. The furbolgs were Cenarius' friends once, as we are his daughters, and it hurts us both to see them turned against the woods they guarded." },
       },
       choices = {
-        { text = "The furbolgs are lost. The forest comes first.", next = "BACK", reply = "You sound like the Sentinels, and perhaps you are right. I still hope for them, because someone should.", fx = { align = { light = -1 } } },
+        { text = "The furbolgs are lost. The forest comes first.", next = "BACK", reply = "The Sentinels would say the same, and perhaps you are right. I still hope for them, because someone should.", fx = { align = { light = -1 } } },
         { text = "Maybe the furbolgs can still be saved.", next = "BACK", reply = "My father would like you for saying so. Go gently in the north, then, and look for the ones who can still hear reason.", fx = { align = { light = 1 } } },
         { text = "Let me take this another way, Illiyana.", next = "BACK" },
       },
@@ -600,7 +600,7 @@ P:NPC {
       again = {
         { id = "h_again3", text = "Yes? Ask, please, ask, because the alternative is that I go back to listening for splashing." },
         { id = "h_again", text = "I'm always glad of someone to talk at." },
-        { id = "h_again2", text = "You're a welcome change; I've been talking to the statuette." },
+        { id = "h_again2", text = "What a welcome change; I've been talking to the statuette." },
       },
       choices = {
         { text = "What was Zoram?", next = "zoram" },
@@ -636,7 +636,7 @@ P:NPC {
       },
     },
     st_stance = {
-      lines = { { id = "sts_default", text = "You sound like my mother, and like every Sentinel who's walked past my camp. But nobody learns anything by leaving locks alone." } },
+      lines = { { id = "sts_default", text = "Now you're my mother, and every Sentinel who's walked past my camp. But nobody learns anything by leaving locks alone." } },
       choices = {
         { text = "Leave the Highborne's secrets drowned.", next = "BACK", reply = "There, you sound like my mother too, now. Well, it's too late, because I've already started.", fx = { align = { order = 1 } } },
         { text = "Open it. Knowledge belongs to whoever finds it.", next = "BACK", reply = "Exactly, exactly, and you're the first person who's said so! I'll write your name in my notes.", fx = { align = { order = -1 } } },
@@ -649,7 +649,7 @@ P:NPC {
     },
 
     risk = {
-      lines = { { id = "ri_default", text = "I'm not brave, only curious, and some days that comes to the same thing. Leave the old things, and the sea keeps them, and the naga keep them, and everything Zoram knew is lost for another ten thousand years." } },
+      lines = { { id = "ri_default", text = "Bravery has nothing to do with it, only curiosity, and some days that comes to the same thing. Leave the old things, and the sea keeps them, and the naga keep them, and everything Zoram knew is lost for another ten thousand years." } },
       choices = {
         { text = "That's a good enough reason.", next = "BACK", fx = { trait = { curious = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },

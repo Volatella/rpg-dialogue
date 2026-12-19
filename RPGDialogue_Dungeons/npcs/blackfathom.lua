@@ -152,7 +152,7 @@ P:NPC {
     joined = {
       lines = { { id = "jn_default", text = "My sisters in Ashenvale thought me foolish to take a human order's oath, and some of them still do. But the Dawn asks no one which banner they were born under, only whether they will stand against the dark." } },
       choices = {
-        { text = "Every race should answer the Dawn's call.", next = "BACK", reply = "That is the Dawn's hope as well, though hope is slow work.", fx = { align = { order = -1 } } },
+        { text = "Every race should answer the Dawn's call.", next = "BACK", reply = "The Dawn hopes the same, though hope is slow work.", fx = { align = { order = -1 } } },
         { text = "Your first duty is to your own people.", next = "BACK", reply = "Perhaps, and yet the dark does not care whose people it takes.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

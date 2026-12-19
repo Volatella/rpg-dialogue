@@ -624,7 +624,7 @@ P:NPC {
       },
       choices = {
         { text = "The Darkspear should take the isles back by force.", next = "isles_take", fx = { align = { order = -1 } } },
-        { text = "Vol'jin's wise to wait. The Horde needs Sen'jin strong.", next = "isles_take", reply = "Some of the young ones say we should cross now, spears and all, and they be tired of waitin'.", fx = { align = { order = 1 } } },
+        { text = "Vol'jin's wise to wait. The Horde needs Sen'jin strong.", next = "isles_take", reply = "Plenty of de young ones say we should cross now, spears and all, and they be tired of waitin'.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -865,7 +865,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I lived on the Echo Isles until Zalazane, and I've worked magic since I was small. Now I be unpickin' his." } },
     advice = { { id = "tp_ad", text = "Never wear what you take off the dead, mon. Not on the isles, anyway." } },
     echo_isles = { { id = "tp_echo", text = "The Echo Isles are our home, mon, and Zalazane's now, until we take them back. Every troll on those beaches wears his chain." } },
-    _none = { { id = "tp_none", text = "I don't know that one, mon. Ask Master Gadrin, he knows more than me about most things." } },
+    _none = { { id = "tp_none", text = "Dat one be over my head, mon. Ask Master Gadrin, he knows more than me about most things." } },
   },
 }
 
@@ -1235,9 +1235,9 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I'm a rider without a mount. Morok'ra will fix that." } },
+    background = { { id = "tp_bg", text = "Got the saddle and no mount, see? Morok'ra will fix that." } },
     advice = { { id = "tp_ad", text = "Don't turn your back on anything with teeth, even when it's yours." } },
-    _none = { { id = "tp_none", text = "I don't know and I don't much care. I've a beast to feed." } },
+    _none = { { id = "tp_none", text = "No idea, and I don't much care. I've a beast to feed." } },
   },
 }
 
@@ -1435,6 +1435,6 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I fought at Tiragarde. That's the part of my story worth telling." } },
     advice = { { id = "tp_ad", text = "Learn the names of the ones beside you. You'll want them later." } },
-    _none = { { id = "tp_none", text = "I don't know. Ask Gar'Thok, or somebody who sits in a chair." } },
+    _none = { { id = "tp_none", text = "Not my business. Ask Gar'Thok, or somebody who sits in a chair." } },
   },
 }

@@ -239,7 +239,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 1 } } },
     },
     nightelf = {
-      lines = { { id = "ne_default", text = "You're the first I've poured for, and I've been wondering all evening what your lot drinks. If it's moonlight and dew, I'm afraid I'm out of both, along with everything else." } },
+      lines = { { id = "ne_default", text = "I've never poured for one of your folk before, and I've been wondering all evening what your lot drinks. If it's moonlight and dew, I'm afraid I'm out of both, along with everything else." } },
       choices = {
         { text = "Water from a clean spring will do.", next = "BACK", fx = { affinity = 1 } },
         { text = "Whatever the dwarves drink.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
@@ -353,7 +353,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "I keep the kettle on and count heads, and I keep my voice level, because everyone looks to the inn to see if they ought to panic. If Brianna's still pouring tea, the town reckons it's not the end of the world." } },
       choices = {
-        { text = "I'll be first down those stairs when the bell rings.", next = "BACK", reply = "Then I'll keep the tea on for you, love, and I'll know who's coming down. That's a comfort.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll be first down those stairs when the bell rings.", next = "BACK", reply = "I'll keep the tea on for you, love, and I'll know who's coming down. That's a comfort.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "When that bell rings, I'll be looking after myself.", next = "BACK", reply = "That's honest, at least, and I can't blame you. Just don't knock over my kettle on the way out.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Brianna.", next = "BACK" },
       },

@@ -107,7 +107,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Every druid I've met keeps a little, though they're shy about it, and it's mostly seeds and herbs they swear can't be bought anywhere else. I keep their chests by the cool wall, because one summer I opened a chest and found it full of sprouts and a very fat beetle." } },
       choices = {
         { text = "A sensible druid plans for lean seasons, like any good banker.", next = "BACK", reply = "Exactly, and I respect it. Your seeds are safe by the cool wall.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The land provides. A druid shouldn't hoard anything at all.", next = "BACK", reply = "Then I'll have more room in my vault, and you can explain to the land why you're hungry come winter.", fx = { align = { order = -1 } } },
+        { text = "The land provides. A druid shouldn't hoard anything at all.", next = "BACK", reply = "Suits me. I'll have more room in my vault, and you can explain to the land why you're hungry come winter.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -353,7 +353,7 @@ P:NPC {
     deposit = {
       lines = { { id = "d_default", text = "So nobody lists a hundred rusty swords for a fortune and clogs the house for a day. Sell it and you get the deposit back; leave it unsold and the house keeps it for its trouble." } },
       choices = {
-        { text = "That sounds square to me.", next = "BACK", reply = "You're the first today to say so. Thank you, {class}.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "That sounds square to me.", next = "BACK", reply = "Nobody else has said so today. Thank you, {class}.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "It's a tax on the poor, and you know it.", next = "BACK", reply = "It's a tax on clutter, not on the poor. Sell it, and you get it back.", fx = { align = { order = -1 } } },
         { text = "Who keeps the deposits?", next = "deposit_tax" },
       },
@@ -877,7 +877,7 @@ P:NPC {
     },
     prej_runthak = {
       big = true,
-      lines = { { id = "prej_runthak_default", text = "Then I'll tell you why to your face. I've fought the dead, and the dead don't tire, don't bleed and don't stop when their master falls. You say you've broken free, and maybe you have, but I've seen nothing yet that proves it." } },
+      lines = { { id = "prej_runthak_default", text = "Fine. I'll tell you why to your face. I've fought the dead, and the dead don't tire, don't bleed and don't stop when their master falls. You say you've broken free, and maybe you have, but I've seen nothing yet that proves it." } },
       choices = {
         { text = "Then judge me by what I do, not by what walks in Lordaeron.", next = "BACK", reply = "I'll judge you by it, then, and I hope I'm proved wrong. Show me.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Your fear is your problem, Overlord, not mine.", next = "BACK", reply = "Mine to carry, then, and I'll carry it. But I fought in the Second War, and I'll be watching you all the same.", fx = { align = { order = -1 }, affinity = -1 } },
@@ -919,7 +919,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "I trust the Warchief. He says the Forsaken are our allies, so I let you walk my valley, but the Silver Hand rode past the camps with that same light on their hammers. Keep it sheathed and keep your oath to the Horde, and we'll have no quarrel." } },
       choices = {
-        { text = "My oath is to the Horde, Overlord. You'll see.", next = "BACK", reply = "Then I'll be watching to see it. Keep that Light of yours sheathed in my valley.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "My oath is to the Horde, Overlord. You'll see.", next = "BACK", reply = "I'll be watching for that. Keep that Light of yours sheathed in my valley.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll wield the Light however I see fit.", next = "BACK", reply = "Careful, {class}. I'll be watching you closely, because the Warchief trusts you and his trust isn't endless.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1480,7 +1480,7 @@ P:NPC {
     internment = { { id = "tp_internment", text = "In the camps, I learned to fish with a bent nail and a scrap of thread, because the guards' scraps weren't enough to live on. When I was free, the first thing I did was find a river." } },
     thrall = { { id = "tp_thrall", text = "The Warchief came down to the river once and asked me to teach him to fish. He's terrible at it, but he's patient, and that's the most important thing." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's got the best fishing in the world, the goblins say, and they hold a contest every week. I'd like to try it someday, if the sharks don't get me." } },
-    _none = { { id = "tp_none", text = "I don't know, {class}. Throw a line in the water and think about it; that's what I'd do." } },
+    _none = { { id = "tp_none", text = "No idea, {class}. Throw a line in the water and think about it; that's what I'd do." } },
   },
 }
 
@@ -1564,7 +1564,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Deep scars, and I'll not pretend otherwise, because Durotar heals slower than any land I know. But Orgrimmar's walls had to come from somewhere, and better the Horde digs its own stone than begs it from anyone." } },
       choices = {
         { text = "The Horde needs walls. The hills can bear the cost.", next = "BACK", reply = "They can, and they have. Every wall you see came out of these hills, and I dug some of it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Then dig less, and let the hills heal before the city grows.", next = "BACK", reply = "You sound like a tauren, but maybe you're right. Let them heal.", fx = { align = { order = -1 } } },
+        { text = "Then dig less, and let the hills heal before the city grows.", next = "BACK", reply = "That's tauren talk, but maybe you're right. Let them heal.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1727,7 +1727,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "Everyone in Durotar should carry something, because the scorpids don't ask what you are. I'll make you a mace that's honest about what it does, and you can decide for yourself whether you'd rather heal the wound or make it." } },
       choices = {
         { text = "I'd rather heal, but I'll carry it honestly.", next = "BACK", reply = "That's honest, and honest is all I ask of anyone who walks off with my work.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'll make whatever wound the fight needs.", next = "BACK", reply = "Then I'll forge it honest about that too. A blade shouldn't pretend to be gentle.", fx = { align = { honor = -1 } } },
+        { text = "I'll make whatever wound the fight needs.", next = "BACK", reply = "Good, I'll forge it honest about that too. A blade shouldn't pretend to be gentle.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1799,8 +1799,8 @@ P:NPC {
         { id = "xmage_default", text = "A dagger, or a cap for your staff, and I'd make it honest, though you'll swing it less than you think. A weapon's only honest if the smith would carry it into battle, and I'd carry anything I made for you, so see that you do the same." },
       },
       choices = {
-        { text = "I'll carry it with pride, Saru.", next = "BACK", reply = "Then I'll make it worthy of the pride. Bring it back to me when it needs mending.", fx = { align = { honor = 1 } } },
-        { text = "I'll sell it the moment I find a better wand.", next = "BACK", reply = "Then I'll make it good enough that you won't want to. We'll see.", fx = { align = { honor = -1 } } },
+        { text = "I'll carry it with pride, Saru.", next = "BACK", reply = "In that case I'll make it worthy of the pride. Bring it back to me when it needs mending.", fx = { align = { honor = 1 } } },
+        { text = "I'll sell it the moment I find a better wand.", next = "BACK", reply = "I'll just have to make it good enough that you won't want to. We'll see.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1914,7 +1914,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "Need is a strong word, but it's good for business, isn't it? A student who knows a healer's standing by takes bigger risks, and bigger risks make better gadgets, so I'd call you an investment and pay you in spare parts." } },
       choices = {
         { text = "Safety first, Nogg. I'll heal them, but slow down.", next = "BACK", reply = "Slow down? Pal, slow is how you lose the market. But I'll think about it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let them take the risks. I'll patch whatever's left.", next = "BACK", reply = "Now that's an investment I can get behind, pal! You patch, I build, and we split the market.", fx = { align = { order = -1 } } },
+        { text = "Let them take the risks. I'll patch whatever's left.", next = "BACK", reply = "An investment I can get behind, pal! You patch, I build, and we split the market.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -2230,6 +2230,6 @@ P:NPC {
     darkspear = { { id = "tp_darkspear", text = "The Darkspear have always loved beasts, mon, and the beasts love us back. I came to Orgrimmar because the Warchief wanted a troll to keep his stables." } },
     voljin = { { id = "tp_voljin", text = "Vol'jin's raptor be the finest in the city, and he let me feed it. I take dat as a great honour." } },
     the_elements = { { id = "tp_the_elements", text = "The beasts and the spirits are close, and a good beast-keeper knows both. I talk to the spirits sometimes, when the animals are restless." } },
-    _none = { { id = "tp_none", text = "I don't know that one, mon. Ask the beasts, maybe; they know more than they say." } },
+    _none = { { id = "tp_none", text = "Dat one be a mystery to me, mon. Ask the beasts, maybe; they know more than they say." } },
   },
 }

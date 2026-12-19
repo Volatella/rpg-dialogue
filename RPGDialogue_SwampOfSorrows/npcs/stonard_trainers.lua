@@ -211,7 +211,7 @@ P:NPC {
       big = true,
       lines = { { id = "in2_default", text = "For a little while, if your will holds, and after that it turns on whatever is nearest, including you. I'll teach the rite because the Warchief's enemies are many, but I'll ask you first: who do you mean to drop it on?" } },
       choices = {
-        { text = "Only the Horde's enemies, and only when nothing else will serve.", next = "BACK", reply = "Then I'll teach it, and I'll sleep. Remember those words when you're angry, because that's when you'll want to forget them.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Only the Horde's enemies, and only when nothing else will serve.", next = "BACK", reply = "I can teach it, then, and still sleep. Remember those words when you're angry, because that's when you'll want to forget them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Whoever stands in my way. That's what power's for.", next = "BACK", reply = "The Shadow Council lived by that, and they dropped them on the Horde's own allies when it suited them. I'll still teach you, because the trainers must, but I'll be watching.", fx = { align = { order = -1 } } },
         { text = "I'd rather think it over first.", next = "BACK" },
       },
@@ -979,7 +979,7 @@ P:NPC {
     },
     hrm_far3 = {
       lines = {
-        { id = "hrm_far3_1", text = "I am a patient one, which my students say is harder. I do not shout, and I do not hurry them, and I wait until they hear what the water is saying, however long it takes." },
+        { id = "hrm_far3_1", text = "Patience is my way, which my students say is harder. I do not shout, and I do not hurry them, and I wait until they hear what the water is saying, however long it takes." },
       },
       choices = {
         { text = "That's a rare gift. Something else.", next = "BACK" },

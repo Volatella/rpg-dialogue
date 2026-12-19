@@ -19,7 +19,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's my favourite pterrordax hunter! Come look at the flyer, pal, it's almost ready to crash spectacularly." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look, pal, don't touch the flyer, don't touch my tools, and definitely don't touch my nerves." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back already? Wallet first, talk later. Look, pal, don't touch the flyer, don't touch my tools, and definitely don't touch my nerves." },
     { id = "g_hu_human", when = { race = "Human" }, priority = 5,
       text = "Whoa, whoa, a human! Don't touch the flyer, pal, don't even look at it too hard, because the last human who touched it called it quaint." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "shizzle_human_soft" }, priority = 10,
@@ -366,7 +366,7 @@ P:NPC {
         { id = "dd_devilsaur_1", text = "Oh, you'd not believe it, pal. The leatherworkers back in the capitals will pay through the nose for it, because it stitches up tough and light and nobody wants to go and get it themselves. I've seen a set of devilsaur leggings sell for more than this whole Refuge cost to build, and I've got the receipts." },
       },
       choices = {
-        { text = "I hunt them for the leather. It's good business.", next = "BACK", reply = "Now there's a sensible customer! You and me are gonna get along fine, as long as you remember my cut.", fx = { align = { honor = -1 } } },
+        { text = "I hunt them for the leather. It's good business.", next = "BACK", reply = "Ooh, a sensible customer! You and me are gonna get along fine, as long as you remember my cut.", fx = { align = { honor = -1 } } },
         { text = "I hunt them to keep the Refuge safe, not for coin.", next = "BACK", reply = "Sure, sure, very noble, and the leather's just a lucky accident. If you ever change your mind about the accident, come see me.", fx = { align = { honor = 1 } } },
         { text = "Let me take this another way, Quixxil.", next = "BACK" },
       },

@@ -314,7 +314,7 @@ P:NPC {
       lines = { { id = "w5_heed2_l", text = "I have no orders, and an orc acting without orders on Dreadmist Peak is exactly what the Blade wants: the Horde quarrelling and raiding its own hills. So I watch, and I count, and I write it down, and I wait for someone with the authority to use it." } },
       choices = {
         { text = "Wait for orders. A lone strike only plays into their hands.", next = "BACK", reply = "Yes. Patience is harder than any fight, but it is the right weapon here.", fx = { align = { order = 1 } } },
-        { text = "Strike now. Orders come too late to matter.", next = "BACK", reply = "You sound like a cultist, {class}. I mean that as a warning, not an insult.", fx = { align = { order = -1 } } },
+        { text = "Strike now. Orders come too late to matter.", next = "BACK", reply = "That is how cultists talk, {class}. I mean that as a warning, not an insult.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -343,7 +343,7 @@ P:NPC {
     were = {
       lines = {
         { id = "w_default", text = "I was a warlock of the old Horde, yes, and I'll not dress it up for you. Thrall offered every orc a clean start, and I took mine, and the best use I've found for what I learned is to undo the people who still practice it." },
-        { id = "w_orc", when = { race = "Orc" }, text = "I was a warlock of the old Horde, and you of all people know how many of us were. Thrall gave us a clean start, and I spend mine undoing those who refused theirs." },
+        { id = "w_orc", when = { race = "Orc" }, text = "I practiced the fel arts for the old Horde, and you of all people know how many of us did. Thrall gave us a clean start, and I spend mine undoing those who refused theirs." },
       },
       choices = {
         { text = "A clean start is worth honoring. I believe you.", next = "BACK", reply = "That means more than you know, coming from a stranger. I'll prove you right by what I do to the Burning Blade, and that's the only proof I've got.", fx = { affinity = 1, align = { honor = 1 } } },
@@ -568,7 +568,7 @@ P:NPC {
   topics = {
     burning_blade = { { id = "tp_bb", text = "The Burning Blade light fel fires on Dreadmist Peak, and I'd put them out myself if I could see the path." } },
     background = { { id = "tp_bg", text = "I forged for the old Horde until my eyes gave out, and now I forge for the new one by ear, which suits us both." } },
-    _none = { { id = "tp_none", text = "I'm a smith, and a blind one, so if it can't be heated and hammered, I'd not know it." } },
+    _none = { { id = "tp_none", text = "I hammer metal, and I do it blind, so if it can't be heated and hammered, I'd not know it." } },
   },
 }
 
@@ -743,6 +743,6 @@ P:NPC {
 
   topics = {
     background = { { id = "tp_bg", text = "I fought in the Second War, rotted in the camps, and followed Thrall out of them. Now I teach, which is easier on the knees." } },
-    _none = { { id = "tp_none", text = "I don't know, and I don't care to. Ask some grunt who isn't busy." } },
+    _none = { { id = "tp_none", text = "Not my business, and I don't care to make it mine. Ask some grunt who isn't busy." } },
   },
 }

@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! Have a cup o' mornbrew, it's scaldin', just how ye like it!" },
-    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the pot, an' mind yerself." },
+    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Och, it's yerself. Mind the pot, an' mind yerself." },
     { id = "g_brew", text = "Mind the pot, it's scaldin'! That's the whole point o' mornbrew, mind." },
     { id = "g_back", when = { metBefore = true }, text = "There ye are! I don't suppose ye've seen a stray mug lyin' about, have ye?" },
     { id = "g_run", when = { questActive = TODO_QUEST("Scalding Mornbrew Delivery") }, text = "Why are ye still standin' here? It's goin' cold, run!" },

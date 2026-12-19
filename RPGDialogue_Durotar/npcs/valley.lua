@@ -603,8 +603,8 @@ P:NPC {
       { id = "wy_2", text = "Every season I get more recruits and fewer veterans to train them. One day the Den will be run by grunts who never saw a real fight, and that worries me more than any cultist." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope one of my recruits stands at the Warchief's side someday. I'd tell the Den about it for the rest of my life." },
-      { id = "hp_2", text = "I hope to see the Valley of Trials quiet one season, with no cultists in the caves and no scorpids in the canyon. Just recruits learning, and nobody dying." },
+      { id = "hp_1", text = "Someday, one of my recruits will stand at the Warchief's side. I'd tell the Den about it for the rest of my life." },
+      { id = "hp_2", text = "Just once, I'd like to see the Valley of Trials quiet for a season, with no cultists in the caves and no scorpids in the canyon. Just recruits learning, and nobody dying." },
     },
     favor = {
       { id = "fv_1", text = "When you pass through the Valley, say a word to the green ones. They'll listen to a veteran who got out alive sooner than to an old grunt who never leaves the Den." },
@@ -838,7 +838,7 @@ P:NPC {
     burning_legion = { { id = "tp_burning_legion", text = "The Burning Blade wants the demons back, the same ones whose blood we drank, and who gave us fire for it. I'd sooner drink scorpid venom." } },
     thrall = { { id = "tp_thrall", text = "The Warchief cleansed us of the demon curse, and every cultist in those caves is spitting on his gift. I'll see them burned for that." } },
     dark_portal = { { id = "tp_dark_portal", text = "We came through the Dark Portal from a dying world, and the demons came with us, quietly. Some of them never left, and the Burning Blade are their children." } },
-    _none = { { id = "tp_none", text = "I don't know, but I know the Blade, so ask me about them." } },
+    _none = { { id = "tp_none", text = "That's past my knowing, but I know the Blade, so ask me about them." } },
   },
 }
 
@@ -883,7 +883,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "If it gets them gathering lumber, you can pray over them all day. They'd sleep through it, mind, because I once watched one nap through a scorpid crawling up his back, and by the loa, I was almost proud of him." } },
       choices = {
-        { text = "Let them rest, Foreman. Tired hands make poor work.", next = "BACK", reply = "You sound like a peon, mon, but maybe you're right. Let them nap, and I'll shout later.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Let them rest, Foreman. Tired hands make poor work.", next = "BACK", reply = "Dat be peon talk, mon, but maybe you're right. Let them nap, and I'll shout later.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Work comes first. Wake them, and I'll pray after.", next = "BACK", reply = "Ha! Now we talk the same language, mon. Wake them, and pray all you like.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1267,7 +1267,7 @@ P:NPC {
   topics = {
     internment = { { id = "tp_internment", text = "I cooked in the camps with nothing, for people who wanted nothing. I'll take a valley of ungrateful recruits over that, any day you like." } },
     quilboar = { { id = "tp_quilboar", text = "The Razormane come down for the same cactus apples I want. I've sent more recruits to argue with them over fruit than Gornek has over land." } },
-    _none = { { id = "tp_none", text = "I'm a cook. Ask me about cactus apples." } },
+    _none = { { id = "tp_none", text = "Cooking, I know. Ask me about cactus apples." } },
     thrall = { { id = "tp_thrall", text = "The Warchief ate my scorpid stew once, and he said it was very filling. I've chosen to take that as praise." } },
     darkspear = { { id = "tp_darkspear", text = "The trolls eat anything, and I mean anything, and they always come back for seconds. I like a troll in my kitchen." } },
     centaur = { { id = "tp_centaur", text = "I've never cooked centaur, and I'm not about to start. Some meat is just too close to people." } },
@@ -1407,7 +1407,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Often enough, because a mace that's been struck by its owner's lightning comes back to me blackened and cracked at the haft. I mend them, and then I tell the shaman to stop hitting things with the sky and the hammer at the same time." } },
       choices = {
-        { text = "A good weapon deserves care. I'll be gentler with mine.", next = "BACK", reply = "Then I'll be mending fewer cracked hafts, and you'll be swinging a straighter one.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A good weapon deserves care. I'll be gentler with mine.", next = "BACK", reply = "Good, that means I'll be mending fewer cracked hafts, and you'll be swinging a straighter one.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Weapons break, Kzan, and that's what smiths are for.", next = "BACK", reply = "And I'll mend them, at my price. But a careful shaman visits my anvil a good deal less often.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

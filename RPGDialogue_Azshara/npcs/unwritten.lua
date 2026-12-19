@@ -15,7 +15,7 @@ P:NPC {
     third = "{name} met Alexandra Blazen, a priestess who survived the wreck of the Horizon Scout on the Azshara coast.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Oh, it's you. Light bless you; your visits help more than you know. Sit, if you can find a dry spot." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, it's you! Light bless you; your visits help more than you know. Sit, if you can find a dry spot." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Light be with you, I suppose. I'm very tired, and I'd like to rest." },
     { id = "g_default", text = "Light be with you. Forgive me if I don't stand; I haven't slept since the wreck." },
     { id = "g_healer", when = { class = { "PRIEST", "PALADIN", "SHAMAN", "DRUID" } }, text = "A healer! Oh, thank the Light. Two of the sailors still have fevers, and I'm nearly out of strength." },
@@ -214,7 +214,7 @@ P:NPC {
     xspring = {
       lines = { { id = "xspring_default", text = "I'd go myself, but then who guards the camp? Some say send the strongest sailors; others say we wait for rain and keep everyone together. You've seen the beach. What would you do?" } },
       choices = {
-        { text = "Send a party. Waiting won't bring water.", next = "BACK", reply = "Then I'll ask for volunteers tonight.", fx = { align = { honor = 1 } } },
+        { text = "Send a party. Waiting won't bring water.", next = "BACK", reply = "Right. I'll ask for volunteers tonight.", fx = { align = { honor = 1 } } },
         { text = "Keep everyone together. Splitting up invites slaughter.", next = "BACK", reply = "Wise, perhaps. I'll pray for rain.", fx = { align = { honor = -1 } } },
       },
     },
@@ -303,7 +303,7 @@ P:NPC {
     third = "{name} met Lindros, the tight-lipped mage who survived the wreck of the Horizon Scout.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Oh, it's you. Fine, come in. You're the only one here with sense enough to talk to." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "It's you, then. Fine, come in. You're the only one here with sense enough to talk to." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You. If you're here about the trunk, it's still at the bottom of the sea. Go away." },
     { id = "g_default", text = "Yes? If you're here to ask about my trunk, it's at the bottom of the sea, and good riddance." },
     { id = "g_mage", when = { class = "MAGE" }, text = "Ah, a mage. Perhaps you, at least, won't ask me foolish questions." },
@@ -542,7 +542,7 @@ P:NPC {
       },
     },
     festival = {
-      lines = { { id = "f_default", text = "It is the one night when the living and the remembered sit together. The druids light the sky at Moonglade, and the elders tell the young what the young have forgotten." } },
+      lines = { { id = "f_default", text = "On this one night, the living and the remembered sit together. The druids light the sky at Moonglade, and the elders tell the young what the young have forgotten." } },
       choices = { { text = "Then tell me something I've forgotten.", next = "BACK", fx = { affinity = 1 } } },
     },
     stars = {
@@ -576,7 +576,7 @@ P:NPC {
   topics = {
     eldarath = { { id = "ytp_eld", text = "Eldarath was a city of white towers by the sea. Now the sea has it." } },
     elune = { { id = "ytp_elune", text = "Elune's light falls on Azshara still. It is gentler than the light of the old court." } },
-    _none = { { id = "tp_none", text = "That is not among my memories. Ask the druids of Moonglade, child." } },
+    _none = { { id = "tp_none", text = "My memories hold nothing of that. Ask the druids of Moonglade, child." } },
   },
 }
 
@@ -610,7 +610,7 @@ P:NPC {
       lines = { { id = "yteacher_x", text = "He stayed behind when Gnomeregan was flooded with radiation, trying to shut the valves. Nobody's seen him since. I'd go and look, if the troggs weren't so thick. Should I risk it, or stay with my job?" } },
       choices = {
         { text = "Go. A friend is worth the risk.", next = "BACK", reply = "Aye. That's what I keep tellin' myself. One day, {g:lad|lass}. One day.", fx = { align = { order = -1 } } },
-        { text = "Stay. The Explorers' League needs you here.", next = "BACK", reply = "Aye, that's the sensible answer. I'll keep flyin'.", fx = { align = { order = 1 } } },
+        { text = "Stay. The Explorers' League needs you here.", next = "BACK", reply = "Sensible answer, that. I'll keep flyin'.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -621,7 +621,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", text = "Xiggs Fuselighter, pilot out of Ironforge. I fly where the King's men can't walk, and Azshara has more such places than I'd like." },
-        { id = "h_q", when = { questActive = TODO_QUEST("Xiggs Fuselighter") }, text = "You're the one I was told to expect, then. Good. Let's see what you've brought me, and quick, before the satyrs hear my engine cool." },
+        { id = "h_q", when = { questActive = TODO_QUEST("Xiggs Fuselighter") }, text = "So they sent you, then. Good. Let's see what you've brought me, and quick, before the satyrs hear my engine cool." },
         { id = "yh_gnome", when = { race = "Gnome" }, text = "A gnome! Come look at my rotor coupling, would you? I swear she rattles at altitude and I can't find why." },
         { id = "yh_hunter", when = { class = "HUNTER" }, text = "Keep that pet clear of Fizzle's rotor, would you? Last wolf that sniffed her lost the tip of its tail, and it's never forgiven me." },
       },

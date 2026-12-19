@@ -492,7 +492,7 @@ P:NPC {
         { id = "x_xcheat", text = "Never at me own gallery, mon, Silas would have me ears. But a little edge here and dere, dat be how de Faire stay alive on de road." },
       },
       choices = {
-        { text = "A fair game should be fair. No edges.", next = "BACK", reply = "You sound like Silas, mon, and he be a very borin' man about rules.", fx = { align = { honor = 1 } } },
+        { text = "A fair game should be fair. No edges.", next = "BACK", reply = "Now you be talkin' like Silas, mon, and he be a very borin' man about rules.", fx = { align = { honor = 1 } } },
         { text = "A little edge never hurt anyone.", next = "BACK", reply = "Ha! You be a Faire person at heart, I see it.", fx = { align = { honor = -1 } } },
       },
     },
@@ -791,7 +791,7 @@ P:NPC {
       },
     },
     life = {
-      lines = { { id = "l_default", text = "I was a hunter of the tribe, long before Cairne led us out of the Barrens and into Mulgore. I followed the kodo herds and the thunder, and I buried more friends than I like to count when the centaur came riding." } },
+      lines = { { id = "l_default", text = "Long before Cairne led us out of the Barrens and into Mulgore, I hunted for the tribe. I followed the kodo herds and the thunder, and I buried more friends than I like to count when the centaur came riding." } },
       choices = {
         { text = "And what holds you here now?", next = "holds" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -838,7 +838,7 @@ P:NPC {
     },
     yforget = {
       lines = {
-        { id = "yelderb_yforget_d", text = "Some of the living say we elders should be forgotten, so the young can walk without our shadows. Others say forgetting is how a people loses itself." },
+        { id = "yelderb_yforget_d", text = "Among the living, some say we elders should be forgotten, so the young can walk without our shadows. Others say forgetting is how a people loses itself." },
       },
       choices = {
         { text = "Remember them. The elders guide the living.", next = "BACK", reply = "Then I will linger at the edge of the herd a little longer, and be glad of it. You honour the hunt, child.", fx = { align = { light = 1 } } },
@@ -980,7 +980,7 @@ P:NPC {
       },
     },
     life = {
-      lines = { { id = "l_default", text = "I was a seer of the old tribes, and the hunters came to me before a long hunt to know if the herd would run true. I saw the coming of the green-skinned strangers in a dream long before Cairne ever met their Warchief." } },
+      lines = { { id = "l_default", text = "In the old tribes I was a seer, and the hunters came to me before a long hunt to know if the herd would run true. I saw the coming of the green-skinned strangers in a dream long before Cairne ever met their Warchief." } },
       choices = {
         { text = "And what holds you here now?", next = "holds" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1183,7 +1183,7 @@ P:NPC {
       },
     },
     festival = {
-      lines = { { id = "f_default", text = "It is the new year by the moon, and the turning of the sky's great wheel. The living honour their elders, set off bright fireworks to frighten away the dark, and remember that they are part of something older than themselves." } },
+      lines = { { id = "f_default", text = "We mark the new year by the moon, and the turning of the sky's great wheel. The living honour their elders, set off bright fireworks to frighten away the dark, and remember that they are part of something older than themselves." } },
       choices = {
         { text = "Tell me about the gathering in Moonglade.", next = "moonglade" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1358,7 +1358,7 @@ P:NPC {
       },
     },
     life = {
-      lines = { { id = "l_default", text = "I was a stoneworker and a keeper of the high places, where the tauren went to speak with the Earth Mother. My hands set the stones, and my voice taught the young which ones must never be moved." } },
+      lines = { { id = "l_default", text = "In life I worked stone and kept the high places, where the tauren went to speak with the Earth Mother. My hands set the stones, and my voice taught the young which ones must never be moved." } },
       choices = {
         { text = "And what holds you here now?", next = "holds" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1405,7 +1405,7 @@ P:NPC {
     },
     yforget = {
       lines = {
-        { id = "yess_yforget_d", text = "Some of the young say the old stones should be moved, so the new roads run straight. Others say a stone set by an elder's hand should never be shifted." },
+        { id = "yess_yforget_d", text = "A few of the young say the old stones should be moved, so the new roads run straight. Others say a stone set by an elder's hand should never be shifted." },
       },
       choices = {
         { text = "Remember them. The elders guide the living.", next = "BACK", reply = "Then I will stand here a little longer, as my stones do, and gladly. You honour the work of old hands.", fx = { align = { light = 1 } } },
@@ -1452,7 +1452,7 @@ P:NPC {
   start = "hello",
   nodes = {
     x7_lake = {
-      lines = { { id = "x7_lake_l", text = "It is the deepest water in Mulgore, {class}, and the kodo come down to drink from it every evening. The old tale says a bull kodo of stone stood in it once, so big that the first tribes thought it a hill, and the lake keeps its name." } },
+      lines = { { id = "x7_lake_l", text = "Stonebull Lake is the deepest water in Mulgore, {class}, and the kodo come down to drink from it every evening. The old tale says a bull kodo of stone stood in it once, so big that the first tribes thought it a hill, and the lake keeps its name." } },
       choices = {
         { text = "Is there any truth in the tale?", next = "x7_lake2" },
         { text = "Let me ask something else.", next = "BACK" },
@@ -1709,7 +1709,7 @@ P:NPC {
       },
       choices = {
         { text = "Charge them. Show the goblins tauren strength.", next = "BACK", reply = "Yes! That's what I keep saying!", fx = { align = { honor = 1 } } },
-        { text = "The elders are right. Wait for the right time.", next = "BACK", reply = "You sound like the elders. I suppose I'll listen to you too.", fx = { align = { honor = -1 } } },
+        { text = "The elders are right. Wait for the right time.", next = "BACK", reply = "That's what the elders say. I suppose I'll listen to you too.", fx = { align = { honor = -1 } } },
       },
     },
     xyoung = {
@@ -1780,7 +1780,7 @@ P:NPC {
   start = "hello",
   nodes = {
     hello = {
-      lines = { { id = "h_default", text = "I was a hunter of the plains once, and I sleep now beneath these stones with my kin. The Earth Mother does not let us wander far; we keep watch over the living who still remember us." } },
+      lines = { { id = "h_default", text = "Once I hunted the plains, and I sleep now beneath these stones with my kin. The Earth Mother does not let us wander far; we keep watch over the living who still remember us." } },
       again = { { id = "h_again", text = "The spirit waits, patient as stone. What else would you ask?" } },
       choices = {
         { text = "What is the wisdom of the Rites?", next = "wisdom" },

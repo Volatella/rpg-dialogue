@@ -146,7 +146,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Hillsbrad Fields, where the farmers have been handed swords and told they are soldiers. Kill the ones who fight, let the rest run to Southshore with the story, and Marshal Redpath will spend a month deciding what to do while we take another field." } },
       choices = {
-        { text = "Kill those who fight and spare those who run.", next = "BACK", reply = "That is the order, and you understand it exactly. A survivor who runs to Southshore is worth more to us than a corpse.", fx = { align = { honor = 1 } } },
+        { text = "Kill those who fight and spare those who run.", next = "BACK", reply = "Those are my orders, and you understand them exactly. A survivor who runs to Southshore is worth more to us than a corpse.", fx = { align = { honor = 1 } } },
         { text = "Spare none. Fear spreads faster when no one escapes.", next = "BACK", reply = "Fear spreads fastest when someone is left to carry it, and the Marshal must hear the story. Follow my orders, not your appetite.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, High Executor.", next = "BACK" },
       },
@@ -532,7 +532,7 @@ P:NPC {
     },
     confide = {
       { id = "cf_1", text = "My reports to the Undercity have grown pleasantly short, because the arithmetic is simple. Southshore has more food than I have soldiers, and I have more patience than they have nerve." },
-      { id = "cf_2", text = "I was a quartermaster's daughter in Tarren Mill before the plague. I know which cellars still hold dry grain and which wells were poisoned before the Society ever arrived." },
+      { id = "cf_2", text = "Before the plague, my father was quartermaster in Tarren Mill. I know which cellars still hold dry grain and which wells were poisoned before the Society ever arrived." },
     },
     trust = {
       { id = "tr_1", text = "Trust Apothecary Lydon's work, and never his hospitality. Trust the Deathguards on the ridge, because they have nowhere else to go." },
@@ -548,7 +548,7 @@ P:NPC {
       { id = "wy_2", text = "That the living Horde will leave this ridge again the moment Southshore's militia rides out. I have seen them do it once, and once was enough to plan around." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to stand in Southshore's square and hand its keys to the Dark Lady. After that, the Alterac hills, and after that, whatever she asks." },
+      { id = "hp_1", text = "I mean to stand in Southshore's square and hand its keys to the Dark Lady. After that, the Alterac hills, and after that, whatever she asks." },
       { id = "hp_2", text = "I hope to see Tarren Mill as it was before the plague, with its mill turning, and with my people in it instead of the living." },
     },
     favor = {
@@ -565,7 +565,7 @@ P:NPC {
       { id = "nt_2", text = "I knew Marshal Redpath, before. He bought grain from my father, and he was kind to me once at a harvest fair, and I think of it when I plan his town's fall." },
     },
     _gated = {
-      { id = "gt1", text = "That is not something I discuss with those who have yet to prove their worth to the front, so go and prove it." },
+      { id = "gt1", text = "I do not discuss that with those who have yet to prove their worth to the front, so go and prove it." },
       { id = "gt2", text = "I know the answer, and you have not earned it. The Dark Lady's officers do not confide in every passerby." },
     },
     knows = {
@@ -927,7 +927,7 @@ P:NPC {
     forsaken = { { id = "tp_forsaken", text = "We are what the plague left behind, and I am what my work has made of me. I feel very little now, except about Umpi, and about my vials." } },
     scourge = { { id = "tp_scourge", text = "The Scourge's plague is crude, and wasteful, and I could do better in an afternoon. That is not a boast, merely a statement of fact." } },
     sylvanas = { { id = "tp_sylvanas", text = "The Dark Lady funds my work, and I am grateful, insofar as I am anything. I serve her with my vials and my patience." } },
-    _none = { { id = "tp_none", text = "I don't know, and I don't much care. Few things interest me, and that isn't one." } },
+    _none = { { id = "tp_none", text = "Nor do I much care to. Few things interest me, and that isn't one." } },
   },
 }
 
@@ -1128,7 +1128,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep it quiet. Thank you, Shay.", next = "BACK", reply = "You're welcome, and so is the beast. I'll leave a bucket by the stall, though I've no idea what it eats.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "It'll make what noise it likes. Let Southshore hear it.", next = "BACK", reply = "Then I'll warn the guards, and you'll explain it to them when they come running. Mind they don't put an arrow in it.", fx = { align = { honor = -1 } } },
+        { text = "It'll make what noise it likes. Let Southshore hear it.", next = "BACK", reply = "Very well. I'll warn the guards, and you'll explain it to them when they come running. Mind they don't put an arrow in it.", fx = { align = { honor = -1 } } },
       },
     },
     food = {

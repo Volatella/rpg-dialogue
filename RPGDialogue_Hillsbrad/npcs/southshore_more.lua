@@ -378,7 +378,7 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Stand still a moment while I note your arms, warrior, because my records of Southshore's defenders are very thin, and I've had to guess at the sword sizes." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Excellent, a hunter, because the town records have a gap where the beasts of Hillsbrad ought to be, and nobody who knows about them has ever stood still long enough." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A druid of the kaldorei! I've a whole shelf of guesses about your people and not one proper source, so if you've an hour, I've a quill." },
-        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Now there's a face I'd like to write down properly. Hillsbrad's histories are full of folk who smell as you do, mostly as the reason something burned." },
+        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Hm. A face I'd like to write down properly. Hillsbrad's histories are full of folk who smell as you do, mostly as the reason something burned." },
       },
       again = {
         { id = "h_again", text = "I'll keep writing while you think." },
@@ -794,7 +794,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "The priests stopped nothing the first time, and I don't say that as a slight, because the grain was in every bread oven before anyone knew. This time we might see it coming, and if we do, I want healers ready before the apothecaries have finished their notes." } },
       choices = {
-        { text = "The Light will hold. We must trust it this time.", next = "BACK", reply = "I hope you're right, and I'll pray with you. But I'll keep my eye on those cauldrons all the same.", fx = { align = { light = 1 } } },
+        { text = "The Light will hold. We must trust it this time.", next = "BACK", reply = "May it hold, and I'll pray with you. But I'll keep my eye on those cauldrons all the same.", fx = { align = { light = 1 } } },
         { text = "Prayers failed once. Burn their brews before they're finished.", next = "BACK", reply = "That's my thinking too, though I'd like to know what's in them before I burn them.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -930,7 +930,7 @@ P:NPC {
       lines = { { id = "xma_default", text = "A fellow mage understands, then. The Kirin Tor wanted me reading in a tower while the plague was being brewed a day's ride from Southshore, and I'd rather be wrong out here than right up there." } },
       choices = {
         { text = "Knowledge matters more than one village.", next = "BACK", reply = "In a tower, perhaps, but people live in villages, and the plague went to them first. I'd make the same choice again.", fx = { affinity = -1, align = { order = 1 } } },
-        { text = "You chose right. Theory never stopped a plague.", next = "BACK", reply = "You're the first mage who's said that to me since I left.", fx = { affinity = 2, align = { order = -1 } } },
+        { text = "You chose right. Theory never stopped a plague.", next = "BACK", reply = "No mage has said that to me since I left, not one.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "What's being brewed?", next = "plague" },
       },
     },
@@ -989,7 +989,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "I've one or two big enough, though I'll not part with 'em lightly, 'cause plate an' a heavy rider wear a horse down quicker than anythin'. Merideth Carlson, who breeds 'em, is the one who sells, an' she'll want to know you'll treat the beast right before she even names a price." } },
       choices = {
-        { text = "A good horse deserves care. I'd tend it like a comrade.", next = "BACK", reply = "Then I'll let you have the big bay, an' you'll treat him right. He's earned a good rider.", fx = { align = { honor = 1 } } },
+        { text = "A good horse deserves care. I'd tend it like a comrade.", next = "BACK", reply = "Spoken like a horseman. I'll let you have the big bay, an' you'll treat him right. He's earned a good rider.", fx = { align = { honor = 1 } } },
         { text = "A horse is a tool. I'll ride it as hard as I need.", next = "BACK", reply = "Then I'll keep my good horses an' sell you the nag. She won't mind so much.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Darren.", next = "BACK" },
       },
@@ -1478,7 +1478,7 @@ P:NPC {
           text = "Have you got the biscuits, and the gold? Yes, the gold, all of it, because I've earned every coin of it in misery." },
         { id = "h_feed_done", when = { questDone = TODO_QUEST("Manna-Enriched Horse Feed") },
           text = "You paid me for wrongs you didn't commit, paladin. I misjudged you, and I don't say that often, but I'm keeping the money." },
-        { id = "h_roguecl", when = { class = "ROGUE" }, text = "You're a rogue, and I'll say this plainly: I don't sell horses to those who'd sell them on, and you look like you know exactly what my horses would fetch in Alterac." },
+        { id = "h_roguecl", when = { class = "ROGUE" }, text = "I'll say this plainly to a rogue: I don't sell horses to those who'd sell them on, and you look like you know exactly what my horses would fetch in Alterac." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "You'll not need one of my horses, I suppose, if half of what I've heard about your sort is true. A fiery beast that doesn't need feeding or brushing, they say." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" },
           text = "You'll not call me mad, priest, I hope, since your Cathedral was as quick as the Silver Hand to think it, though at least it was quieter about it." },

@@ -14,7 +14,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again, friend! The kettle's on and there's a log with your name on it, near enough." },
-    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The fire's for friends, and I'm not sure which you are today." },
+    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Evening, I suppose. The fire's for friends, and I'm not sure which you are today." },
     { id = "g_fire", text = "Well, hello there! Pull up a log; the fire's going and the kettle's nearly there." },
     { id = "g_back", when = { metBefore = true }, text = "There's my favorite passer-by! The fire's still warm, so sit." },
   },

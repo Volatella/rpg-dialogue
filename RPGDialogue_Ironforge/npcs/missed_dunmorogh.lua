@@ -128,7 +128,7 @@ P:NPC {
   },
   topics = {
     gnomeregan = { { id = "tp_xgnomeregan", text = "The wee folk come up the valley road wi' nothin' but cogs in their pockets. I sell them bread an' try no' tae ask." } },
-    background = { { id = "tp_bg", text = "I'm a Pridedrift, so I was always goin' tae end up behind a counter or a wagon. Anvilmar's where I landed." } },
+    background = { { id = "tp_bg", text = "Pridedrifts always end up behind a counter or a wagon, an' I'm nae different. Anvilmar's where I landed." } },
     troggs = { { id = "tp_tr", text = "They came up out o' the ground south o' here, an' the mountaineers have been buyin' my torches by the crate ever since." } },
     frostmane = { { id = "tp_fm", text = "The Frostmane hold the caves at the west end o' the valley. They were here before us, an' they've no' forgotten it." } },
     _none = { { id = "tp_none", text = "That's no' on my shelves, friend. Ask Balir Frosthammer outside; he hears what the mountaineers hear." } },

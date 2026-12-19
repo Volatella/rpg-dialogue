@@ -131,7 +131,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I'm a Wildhammer o' Aerie Peak, an' I've hammered armor for the riders since my beard was short." } },
+    background = { { id = "tp_bg", text = "I've hammered armor for the Aerie Peak riders since my beard was short." } },
     falstad = { { id = "y_tp_falstad", text = "Falstad Wildhammer leads us. He flies better than any dwarf alive an' drinks better too." } },
     gryphons = { { id = "y_tp_gryph", text = "A gryphon's nae a mount, she's a partner. Armor her rider, never her." } },
     _none = { { id = "tp_none", text = "Cannae help ye there, {g:lad|lass}. Ask Falstad's folk in the keep." } },
@@ -528,7 +528,7 @@ P:NPC {
       choices = { { text = "I am sorry.", next = "BACK" } },
     },
     y_trouble = {
-      lines = { { id = "y_trouble_d", text = "Some of the younger rangers wish to return north, to what remains of our homeland. Others say our duty is here, holding the Highvale. I am asked to choose who stays." } },
+      lines = { { id = "y_trouble_d", text = "Several of the younger rangers wish to return north, to what remains of our homeland. Others say our duty is here, holding the Highvale. I am asked to choose who stays." } },
       choices = {
         { text = "Let them go home. Their kin need them.", next = "y_choose" },
         { text = "Something more.", next = "BACK" },
@@ -547,7 +547,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I am a ranger of the Highvale, and Quel'Danil is my charge." } },
+    background = { { id = "tp_bg", text = "Quel'Danil is my charge, as a ranger of the Highvale." } },
     farstriders = { { id = "y_tp_fs", text = "The Farstriders were our finest rangers. Few remain, and I am not among the best of them." } },
     vilebranch = { { id = "y_tp_vb", text = "The Vilebranch hunt the hills north of here. We keep our arrows ready." } },
     _none = { { id = "tp_none", text = "I cannot tell you. We keep to our forest, and the world's news reaches us late." } },

@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello, hello! Have you taken up a trade yet? I'd be as pleased as if I'd learned it myself." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Well, the trainers are where I said they'd be, so I'll not point again, if you don't mind." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Well, the trainers are where I said they'd be, so I'll not point again, if you don't mind." },
     { id = "g_default", text = "Hello there! Have you thought about taking up a trade yet? I'd be glad to point you toward the trainers." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you! Did you find the trainer I sent you to, or shall I point again?" },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Look at you, grown strong enough to leave Deathknell well behind! I do hope you took a trade with you when you went." },
@@ -689,7 +689,7 @@ P:NPC {
     third = "{name} found the frightened paladin in the hills west of Deathknell, who would rather die than be Forsaken.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you. You're the only one who's never looked at me like a monster, and I'm grateful, though I'm still afraid." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you, thank the Light. You're the only one who's never looked at me like a monster, and I'm grateful, though I'm still afraid." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stay back! I know you, but stay back anyway, please, I'm not ready to talk to anyone today." },
     { id = "g_default", text = "Get away from me, monster! Don't come any closer!" },
   },
@@ -1065,6 +1065,6 @@ P:NPC {
     deathknell = { { id = "ytp_dk", text = "Deathknell's where we start and, for some of us, where we finish." } },
     stonework = { { id = "ytp_stone", text = "Good stone outlasts its mason. I've proved it twice now." } },
     scarlet_crusade = { { id = "tp_crusade", text = "They bring priests to an ambush now. Keep that in mind on the western road." } },
-    _none = { { id = "tp_none", text = "I don't know, friend, and I've other things on my mind, like my leg." } },
+    _none = { { id = "tp_none", text = "Ask someone with two good legs, friend; I've other things on my mind, like my leg." } },
   },
 }

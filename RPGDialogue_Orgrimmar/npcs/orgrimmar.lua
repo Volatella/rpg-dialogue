@@ -163,7 +163,7 @@ P:NPC {
         { id = "xmage_default", text = "There is, though our people learned stranger powers first, from far worse teachers. The Darkspear and the Forsaken bring the arcane to the Horde with clean hands, and I'd ask you to keep them that way." },
       },
       choices = {
-        { text = "My hands will stay clean, Warchief. For the Horde.", next = "BACK", reply = "Then I'll hold you to it. The last orcs who reached for power with dirty hands were Gul'dan's.", fx = { align = { order = 1 } } },
+        { text = "My hands will stay clean, Warchief. For the Horde.", next = "BACK", reply = "I will hold you to that. The last orcs who reached for power with dirty hands were Gul'dan's.", fx = { align = { order = 1 } } },
         { text = "I'll use the arcane as I see fit.", next = "BACK", reply = "As you see fit, then, but remember who sees you. I'd ask you not to grasp too far.", fx = { align = { order = -1 } } },
         { text = "What does the Horde stand for, Warchief?", next = "horde" },
       },
@@ -557,7 +557,7 @@ P:NPC {
       },
     },
     plague_trust = {
-      lines = { { id = "pt_default", text = "Then I'll take that as a warrior's word, and I'll hold the Dark Lady to that aim until she gives me a reason not to. The Forsaken have bled for the Horde, and I'd sooner trust them a little too far than not at all." } },
+      lines = { { id = "pt_default", text = "I'll take that as a warrior's word, then, and I'll hold the Dark Lady to that aim until she gives me a reason not to. The Forsaken have bled for the Horde, and I'd sooner trust them a little too far than not at all." } },
       choices = { { text = "For the Horde, Warchief.", next = "END" } },
     },
     plague_watch = {
@@ -814,7 +814,7 @@ P:NPC {
       { id = "wy_2", text = "Durotar is a hard land, and every harvest is a battle. If the Horde goes hungry, the old ways will look sweet again, and no speech of mine will stop it." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope for a day when an orc child grows up and never knows a cage, a chain or a demon's whisper. That child would be worth every battle I have fought." },
+      { id = "hp_1", text = "The spirits willing, a day will come when an orc child grows up and never knows a cage, a chain or a demon's whisper. That child would be worth every battle I have fought." },
       { id = "hp_2", text = "I hope the peace with Jaina outlives the both of us. If it does, our peoples may learn what we learned on Hyjal without needing another Hyjal to teach them." },
     },
     favor = {
@@ -864,7 +864,7 @@ P:NPC {
     scourge = { { id = "tp_scourge", text = "The Scourge is a plague that walks, and it serves a master who would see every living thing on Azeroth kneel. We fought its makers once on Hyjal, beside humans and night elves, and I have not forgotten how close we came to losing." } },
     forsaken = {
       { id = "tp_forsaken", text = "The Forsaken came to us outcast and hunted, and the tauren spoke for them in council. I gave them a place in the Horde because they had nowhere else, though I watch Sylvanas and her apothecaries more closely than I would like to admit." },
-      { id = "tp_forsaken2", when = { race = "Scourge" }, text = "You are one of Sylvanas's people, and you are welcome in my city as long as you honour the Horde. Prove the doubters wrong, and you will find no warchief more loyal to you than I am." },
+      { id = "tp_forsaken2", when = { race = "Scourge" }, text = "Sylvanas's people are welcome in my city, you among them, as long as you honour the Horde. Prove the doubters wrong, and you will find no warchief more loyal to you than I am." },
     },
     sylvanas = { { id = "tp_sylvanas", text = "Sylvanas Windrunner broke free of the Lich King's will by her own strength, and I respect that. But she keeps her own counsel, and her Royal Apothecary Society keeps even more of it." } },
     cairne = { { id = "tp_cairne", text = "Cairne Bloodhoof is my friend and my elder, and his counsel has saved me from my own temper more than once. When the centaur hounded his people, the Horde stood with them, and the tauren have stood with us ever since." } },
@@ -875,13 +875,13 @@ P:NPC {
       { id = "tp_internment", text = "I was raised a slave in Durnholde, and when I escaped, I found my people rotting in human camps, too weary in spirit to fight. Freeing them was the first true thing I ever did." },
       { id = "tp_internment2", when = { disposition = { min = 65 } }, text = "Since you ask as a friend, some nights I still wake in a cell at Durnholde with Blackmoore laughing outside the door. Then I hear Orgrimmar's drums, and I remember where I am." },
     },
-    second_war = { { id = "tp_second_war", text = "I was a child in a human fortress while the Horde lost the Second War. I learned of it from my masters and later from those who fought it, and both told me the same thing in the end: the demons had made us into weapons." } },
+    second_war = { { id = "tp_second_war", text = "While the Horde lost the Second War, I was a child in a human fortress. I learned of it from my masters and later from those who fought it, and both told me the same thing in the end: the demons had made us into weapons." } },
     burning_legion = { { id = "tp_burning_legion", fx = { learn = { "dark_portal" } }, text = "The Legion used my people as a sword and threw us away when we broke. Grom Hellscream bought our freedom with his life in Ashenvale, and I will never let an orc become their weapon again." } },
     kelthuzad = { { id = "tp_kelthuzad", text = "Kel'Thuzad is the necromancer who spread the plague across Lordaeron. He was killed once, and he returned, and he holds the dead lands in the north for his master now." } },
     stratholme = { { id = "tp_stratholme", text = "Stratholme is where the prince of Lordaeron put his own people to the sword. I have heard the story from Jaina, and I believe it, and I am glad I never met him." } },
     arthas = { { id = "tp_arthas", text = "Arthas was a prince who murdered his father and opened his kingdom to the Scourge. I do not know what became of him in the north, and I hope that I never learn it face to face." } },
     onyxia = { { id = "tp_onyxia", text = "A black dragon has made her lair in Dustwallow Marsh, and my scouts at Brackenwall say she is Deathwing's own daughter. Her father played the Dragonmaw for fools in the Second War, and I will not have the Horde used by his kin again." } },
-    _none = { { id = "tp_none", text = "I don't know, but ask my advisors, and then come and tell me what they said, in plain words." } },
+    _none = { { id = "tp_none", text = "That I cannot tell you, but ask my advisors, and then come and tell me what they said, in plain words." } },
   },
 }
 
@@ -972,7 +972,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Zalazane on the Echo Isles, with his hexed trolls and his madness, and the Kul Tirans at Tiragarde Keep, who never forgave us for walkin' free. Thrall gave us Sen'jin Village, but a gift like that only stay given if somebody be willin' to bleed for it." } },
       choices = {
         { text = "The Darkspear are Horde, Vol'jin. Their fight is mine.", next = "BACK", reply = "The Darkspear remember words like dat, mon. Fight beside us, and you never fight alone again.", fx = { align = { honor = 1 } } },
-        { text = "I'll fight for pay, chieftain, not for old troll feuds.", next = "BACK", reply = "Then I'll pay you, mon, but the Darkspear won't remember you kindly. Feuds be how we stay alive.", fx = { align = { honor = -1 } } },
+        { text = "I'll fight for pay, chieftain, not for old troll feuds.", next = "BACK", reply = "Den I'll pay you, mon, but the Darkspear won't remember you kindly. Feuds be how we stay alive.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1338,10 +1338,10 @@ P:NPC {
     },
     worries = {
       { id = "wy_1", text = "I worry my people be getting soft in Sen'jin Village, waiting for a home they think the orcs will win back for them. The Darkspear should take the Echo Isles with Darkspear spears." },
-      { id = "wy_2", text = "Some of the young trolls be looking at the old empires, Zul'Gurub and the Gurubashi, and thinking dat be greatness. It be blood and madness, and I've seen where it ends." },
+      { id = "wy_2", text = "A few young trolls be looking at the old empires, Zul'Gurub and the Gurubashi, and thinking dat be greatness. It be blood and madness, and I've seen where it ends." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to stand on the Echo Isles again with Zalazane's head on a pole and my people's fires lit on the shore. Dat be the only crown Vol'jin want." },
+      { id = "hp_1", text = "One day I stand on de Echo Isles again, with Zalazane's head on a pole and my people's fires lit on the shore. Dat be the only crown Vol'jin want." },
       { id = "hp_2", text = "I hope the Darkspear be remembered as the trolls who chose to be better. The world has plenty of the other kind." },
     },
     favor = {
@@ -1519,7 +1519,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll trust your watch, and keep my counsel.", next = "BACK", reply = "Then we'll get along famously, you and I. Discretion is the only currency down here that never loses value.", fx = { align = { order = 1 } } },
-        { text = "Watch all you like. I'll go where I please.", next = "BACK", reply = "Then I'll watch you go, friend. I always do.", fx = { align = { order = -1 } } },
+        { text = "Watch all you like. I'll go where I please.", next = "BACK", reply = "And I'll watch you go, friend. I always do.", fx = { align = { order = -1 } } },
         { text = "What do you think of Thrall?", next = "thrall" },
       },
     },
@@ -1664,7 +1664,7 @@ P:NPC {
           text = "Self-taught, from a human primer? Then you already know the best power is the kind you take for yourself. The arcane is a fine start, but do come back when it stops being enough." },
       },
       choices = {
-        { text = "The arcane will be enough for me.", next = "BACK", reply = "I hope it will be, for your sake. The arcane is cleaner than what I teach.", fx = { affinity = -1, align = { light = 1 } } },
+        { text = "The arcane will be enough for me.", next = "BACK", reply = "May it be so, for your sake. The arcane is cleaner than what I teach.", fx = { affinity = -1, align = { light = 1 } } },
         { text = "And when it isn't, I'll know where to come.", next = "BACK", reply = "And I'll be here in the Cleft, waiting, because most of them come down the ramp eventually. I'll have the kettle on.", fx = { affinity = 2, align = { light = -1 } } },
       },
     },
@@ -1698,7 +1698,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     fire_useful = {
-      lines = { { id = "fu_default", text = "Now there's a mind that hasn't been told what to fear. Do come back to the Cleft when you'd like to discuss it further, somewhere more private." } },
+      lines = { { id = "fu_default", text = "Ah, a mind that hasn't been told what to fear. Do come back to the Cleft when you'd like to discuss it further, somewhere more private." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     fire_danger = {
@@ -1782,14 +1782,14 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "You're a great deal more interesting than the cultists I spend my days with, {name}, which I mean as a compliment, though I understand if you don't take it as one." },
+      { id = "rg_1", text = "I find you a great deal more interesting than the cultists I spend my days with, {name}, which I mean as a compliment, though I understand if you don't take it as one." },
       { id = "rg_2", when = { fondness = "tone" }, text = "You speak to me with manners, and almost nobody does that in Orgrimmar. A shadowmaster gets used to scowls, so courtesy rather catches me off guard." },
       { id = "rg_3", when = { class = "WARLOCK" }, text = "You keep your demons on a short chain and your wits about you, which is all I ask of a warlock. Most of my students manage one or the other." },
       { id = "rg_al", when = { alignment = { axis = "light", max = -30 } }, text = "You don't flinch from shadow, and you don't drown in it either. That balance is rarer than talent, and far more useful." },
     },
     confide = {
       { id = "cf_1", text = "The Warchief tolerates the Cleft because I make myself useful to him, and I make myself useful because I know exactly how thin that tolerance is. It's a dance, and I'm rather good at it." },
-      { id = "cf_2", text = "Some of the Searing Blade cultists in Ragefire were my students once. I taught them their first incantations, and they chose to go further than I did." },
+      { id = "cf_2", text = "More than one Searing Blade cultist in Ragefire was my student once. I taught them their first incantations, and they chose to go further than I did." },
     },
     trust = {
       { id = "tr_1", text = "Trust nobody in the Cleft fully, myself included, though I'll be more honest with you than with most. Down here, honesty is a currency, and I don't spend it freely." },
@@ -1804,7 +1804,7 @@ P:NPC {
       { id = "wy_2", text = "The Searing Blade grow bolder every season, and one day they'll do something I can't explain away. On that day, my position here ends." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to prove that an orc can study the fel without becoming its slave. If I can, the Horde will have a weapon the Legion never expected." },
+      { id = "hp_1", text = "I mean to prove that an orc can study the fel without becoming its slave. If I can, the Horde will have a weapon the Legion never expected." },
       { id = "hp_2", text = "I hope the Warchief comes to trust me, though I've no illusions that he ever fully will. I'd settle for being understood." },
     },
     favor = {
@@ -1842,7 +1842,7 @@ P:NPC {
       { id = "tp_knows_warm", when = { disposition = { min = 65 } }, text = "For a friend as capable as you, I'll share everything I know, or nearly everything; one must keep a little back." },
     },
     burning_legion = { { id = "tp_burning_legion", text = "The Legion's fire is a dangerous tool, and the Warchief has rightly cast it aside. I simply make sure that those who still feel its heat are known to him." } },
-    thrall = { { id = "tp_thrall", text = "I am a loyal servant of the Warchief, and his trust is precious to me. It is my place to ensure that he knows what moves in the shadows of his city." } },
+    thrall = { { id = "tp_thrall", text = "The Warchief has no servant more loyal than I, and his trust is precious to me. It is my place to ensure that he knows what moves in the shadows of his city." } },
     forsaken = { { id = "tp_forsaken", text = "The Forsaken are curious creatures, and their apothecaries even more so. I find them fascinating to watch, and I watch them very closely." } },
     dark_portal = { { id = "tp_dark_portal", text = "The Dark Portal stands in the Blasted Lands, silent and broken, and some orcs still dream of the world on the other side. I listen to their dreams, as a loyal servant should." } },
     sylvanas = { { id = "tp_sylvanas", text = "Lady Sylvanas is a valuable ally, and the Warchief has wisely brought her into the Horde. I would never suggest that she has plans of her own, because I have no proof of it yet." } },
@@ -1921,7 +1921,7 @@ P:NPC {
       },
     },
     fl_yes = {
-      lines = { { id = "fly_default", text = "Now that's an answer with some blood in it! Come back off the Valley of Honor with a fresh scar and a good story, and I'll sit with you while you eat, which is something I don't do for just anybody." } },
+      lines = { { id = "fly_default", text = "Hah! There's some blood in that answer! Come back off the Valley of Honor with a fresh scar and a good story, and I'll sit with you while you eat, which is something I don't do for just anybody." } },
       choices = {
         { text = "I'll bring the story, Gryshka.", next = "BACK", reply = "Bring the scar too. The ones with scars always tell it better." },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -2019,7 +2019,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xwarlock_default", text = "I mind, and so does every grunt in this room who remembers what the demon blood did to us. Leave the little horror outside the door, and if it scorches one of my tables, you'll be scrubbing it yourself." },
-        { id = "xwarlock_orc", when = { race = "Orc" }, text = "You're an orc, so you should know better than to ask. Plenty of grunts in this room still dream about the demon blood, so leave the little horror outside, and if it scorches one of my tables you'll be scrubbing it yourself." },
+        { id = "xwarlock_orc", when = { race = "Orc" }, text = "An orc should know better than to ask. Plenty of grunts in this room still dream about the demon blood, so leave the little horror outside, and if it scorches one of my tables you'll be scrubbing it yourself." },
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "I mind, and so does every grunt in this room, and you can see them all watching it over their mugs. Take that horror back out the door you brought it through, and if it scorches one of my tables on the way, you'll be scrubbing it yourself." },
       },
       choices = {
@@ -2391,7 +2391,7 @@ P:NPC {
       lines = { { id = "w2ow_default", text = "I go to the Valley of Honor and fight the sparring posts until my arms shake. The rage has to be burned out before I sleep. Leave any of it, and I wake in the night with my hands already reaching for an axe." } },
       choices = {
         { text = "Does it ever burn out completely?", next = "w2offwatch2" },
-        { text = "That sounds like no way to live.", next = "BACK", reply = "It is the only way I know, and it keeps the doors shut." },
+        { text = "That sounds like no way to live.", next = "BACK", reply = "I know no other way, and it keeps the doors shut." },
         { text = "Let's speak of something else, grunt.", next = "BACK" },
       },
     },

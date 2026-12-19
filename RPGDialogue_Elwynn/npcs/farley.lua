@@ -554,7 +554,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "You're the kind of guest an innkeeper dreams about, friend: you pay, you're polite, and you bring back better stories than you take away. Even Dobbins likes you, and he doesn't like anyone." },
+      { id = "rg_1", text = "Every innkeeper dreams of a guest like you, friend: you pay, you're polite, and you bring back better stories than you take away. Even Dobbins likes you, and he doesn't like anyone." },
       { id = "rg_2", text = "You've got a good heart and a sensible head, which is a rare pairing in this common room after dark. You'd fit right in among the regulars, if you ever stopped adventuring long enough." },
       { id = "rg_town", when = { fondness = "town" }, text = "Everyone in Goldshire's been singing your praises at my bar, friend, and I mean everyone, even old Pestle. When the whole town agrees on something, I take notice." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "There's something bright about you, friend, like the first fire of the evening when the room's still cold. Folk sit a little closer when you come in, and I've noticed it." },
@@ -581,8 +581,8 @@ P:NPC {
       { id = "wy_3", text = "I worry that there'll be a fight in my common room that I can't stop, between the farmers and the Defias sympathisers. There's more of them drinking here than folk realise." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to hand the Lion's Pride to Anna one day, if she wants it, with the roof sound and the cellar empty of tenants. That'd make me the happiest Farley in four generations." },
-      { id = "hp_2", text = "I hope Frandis walks through that door one evening and asks for an ale like nothing happened. I'd give him one, and then I'd give him an earful." },
+      { id = "hp_1", text = "Someday I'd like to hand the Lion's Pride to Anna, if she wants it, with the roof sound and the cellar empty of tenants. That'd make me the happiest Farley in four generations." },
+      { id = "hp_2", text = "Every evening I half expect Frandis to walk through that door and ask for an ale like nothing happened. I'd give him one, and then I'd give him an earful." },
       { id = "hp_3", text = "I'd like a Winter Veil with every room full and nobody fighting, friend, and the Maclures and Stonefields sharing a table. A man can dream." },
     },
     favor = {

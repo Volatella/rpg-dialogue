@@ -173,7 +173,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Less than I should, and mostly at night, when the petitions stop. I pray for King Varian's return and for the strength to carry the boy's crown until then, and some nights I'm not sure which prayer I need more." } },
       choices = {
-        { text = "A tired man's prayer is heard as well as any, Highlord.", next = "BACK", reply = "I hope so, for I've little else to give at that hour. Thank you; I'll remember it tonight.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A tired man's prayer is heard as well as any, Highlord.", next = "BACK", reply = "Light grant it, for I've little else to give at that hour. Thank you; I'll remember it tonight.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers won't bring the king home. Soldiers and searching will.", next = "BACK", reply = "I've sent both, and I'll keep sending them. But I'll keep praying too, because a regent who stops hoping has no business sitting here.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -544,7 +544,7 @@ P:NPC {
       lines = { { id = "ka_default", text = "You shouldn't, not yet, not on my word alone. Your people bled at Mount Hyjal beside ours, and since then we've sent letters to Darnassus and very little else; I'd rather you judged us by what we do in Ashenvale than by anything I say in this hall." } },
       choices = {
         { text = "Then do something in Ashenvale.", next = "kaldorei_ash" },
-        { text = "Hyjal was enough. I'll trust you.", next = "BACK", reply = "Then I'll work to deserve it. Tell your people Stormwind remembers Hyjal, even if our letters have been few.", fx = { affinity = 2, align = { order = 1 } } },
+        { text = "Hyjal was enough. I'll trust you.", next = "BACK", reply = "I'll work to deserve it, then. Tell your people Stormwind remembers Hyjal, even if our letters have been few.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "I'll trust Stormwind when it earns it.", next = "BACK", reply = "That's fair, and I'd say the same in your place. We'll try to earn it, one honest letter at a time.", fx = { align = { order = -1 } } },
       },
     },
@@ -639,7 +639,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "You're the sort of {class} the Alliance was built on, in the days before it was all treaties and tariffs. You do the work in front of you and don't wait to be thanked." },
+      { id = "rg_1", text = "The Alliance was built on your sort of {class}, in the days before it was all treaties and tariffs. You do the work in front of you and don't wait to be thanked." },
       { id = "rg_2", text = "I spend my days among men who speak a great deal and do little, so you'll forgive me if I find you a relief. You've never once asked me for anything you hadn't earned." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've done this city more good than half the lords who sit in the Keep, and I've seen the reports to prove it. I don't forget that, {name}." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "The Light is on you, plain as dawn on a shield. I knew men like that in the Silver Hand, and I trusted every one of them with my life." },
@@ -666,9 +666,9 @@ P:NPC {
       { id = "wy_3", text = "I worry that I've grown too used to the word patience. It's on my lips in every council, and some nights I can't remember when I first started saying it." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to hand Varian his crown back, and then go home to a quiet chapel and pray for a month without anyone asking me to sign a thing." },
+      { id = "hp_1", text = "The day I hand Varian his crown back, I mean to go home to a quiet chapel and pray for a month without anyone asking me to sign a thing." },
       { id = "hp_2", text = "I hope Anduin grows into a better king than any of us deserve. He has his father's courage and his mother's heart, and if the court doesn't spoil him, he'll be remarkable." },
-      { id = "hp_3", text = "I hope to see the Silver Hand stand together again, not as it was, but honest and whole. Uther would have wanted that more than any statue." },
+      { id = "hp_3", text = "Before I die, I'd see the Silver Hand stand together again, not as it was, but honest and whole. Uther would have wanted that more than any statue." },
     },
     favor = {
       { id = "fv_1", text = "Look in on the boy when you're in the Keep. He hears too much and is told too little, and a friendly face who isn't paid to be here would do him good." },
@@ -710,7 +710,7 @@ P:NPC {
     thrall = { { id = "tp_thrall", text = "Thrall leads the orcs in Kalimdor now and speaks of peace with Theramore, and Jaina vouches for him. I've buried too many men to trust an orc on his word, but I'll trust Jaina on hers." } },
     scourge = { { id = "tp_scourge", text = "The Scourge holds Lordaeron, the kingdom I served before this one, and I've seen what they do to a city. If they ever turn their eyes south, Stormwind will need every sword and every prayer it has." } },
     silver_hand = {
-      { id = "tp_silver_hand", text = "I was a knight of the Silver Hand before I was Regent of Stormwind, and I still wear its oath under this armour. The order's scattered now, but I'll not let its name be forgotten while I hold this seat." },
+      { id = "tp_silver_hand", text = "Long before I was Regent of Stormwind, I was a knight of the Silver Hand, and I still wear its oath under this armour. The order's scattered now, but I'll not let its name be forgotten while I hold this seat." },
       { id = "tp_silver_hand2", when = { class = "PALADIN" }, text = "You carry the Light as we did in the Silver Hand, and the order lives as long as people like you do. Remember that Uther's oath was to serve the people, not the crown, and I'll ask nothing more of you." },
     },
     holy_light = { { id = "tp_holy_light", text = "The Light has carried me through two wars and a regency I never wanted, and I trust it more than I trust any council. Pray for this kingdom, if you would, because I have run short of other options." } },

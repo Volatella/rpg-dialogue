@@ -485,7 +485,7 @@ P:NPC {
       { id = "rg_shadow", when = { fondness = "alignment", alignment = { axis = "light", max = -30 } }, text = "You do not fear the dark, outsider, and you do not shrink from what lies in it. The Magram have always known that the dark is only another kind of strength." },
     },
     confide = {
-      { id = "cf_1", text = "Some of the outcast necromancers were my students once. They believed they had learned enough to leave, and I will show them how little they knew." },
+      { id = "cf_1", text = "Among the outcast necromancers are some who were my students once. They believed they had learned enough to leave, and I will show them how little they knew." },
       { id = "cf_2", text = "Khan Jehn was not a wise khan, but he was a strong one, and the clan needs a strong khan. That is why I will raise him, outsider, and why I do not care what he thinks of it." },
     },
     trust = {
@@ -501,7 +501,7 @@ P:NPC {
       { id = "wy_2", text = "The Magram Front is hungry, and hungry warriors do not fight well. I can raise the dead, but I cannot feed the living, and that troubles me more than I would ever admit to Hagiak." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Khan Jehn ride again at the head of the Magram, with the valley's dead marching behind him. Then the Gelkis will learn what it means to kneel." },
+      { id = "hp_1", text = "I will see Khan Jehn ride again at the head of the Magram, with the valley's dead marching behind him. Then the Gelkis will learn what it means to kneel." },
       { id = "hp_2", text = "I hope to bind a spirit so strongly that it no longer needs my voice to obey. Then I will know I have mastered this art, and the Magram's dead will never fail them." },
     },
     favor = {
@@ -717,7 +717,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I am a Magram warrior, I hold the front, and I have not slept dry in a month. That is all the story there is." } },
+    background = { { id = "tp_bg", text = "I fight for the Magram, I hold the front, and I have not slept dry in a month. That is all the story there is." } },
     advice = { { id = "tp_ad", text = "Keep away from the pigs' tunnels unless you want to meet the whole herd at once, and if you go in anyway, burn your boots after." } },
     quilboar = { { id = "tp_quilboar", text = "The Bristleback hold the ground between us and food, and my warriors are hungry. Every quilboar you kill is a meal my warriors can eat." } },
     centaur = { { id = "tp_centaur", text = "The Magram are strong, but strength does not fill a belly. Orgrul talks to bones more than to warriors, and the warriors notice." } },
@@ -893,7 +893,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I am a Gelkis, a child of the earth, and I watch the Magram so my clan does not have to." } },
+    background = { { id = "tp_bg", text = "The Gelkis are children of the earth, and I watch the Magram so my clan does not have to." } },
     advice = { { id = "tp_ad", text = "Never trust a Magram who smiles at you. They only smile when they have already decided what you are worth." } },
     earth_mother = { { id = "tp_earth_mother", text = "The tauren say Earth Mother, and the Gelkis say Theradras, and I think the earth hears us both. She does not want the Magram's dead walking on her." } },
     maraudon = { { id = "tp_maraudon", text = "Maraudon holds our father, and Theradras weeps over him, and the Magram never visit. They are too busy digging up other graves." } },

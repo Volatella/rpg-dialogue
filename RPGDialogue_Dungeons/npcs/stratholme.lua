@@ -311,7 +311,7 @@ P:NPC {
       },
     },
     anthion2 = {
-      lines = { { id = "an2_default", text = "Then I'll go to him. Tell him I'm coming home, and that I kept his ring hidden the whole time. They never found it." } },
+      lines = { { id = "an2_default", text = "I'll go to him now. Tell him I'm coming home, and that I kept his ring hidden the whole time. They never found it." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     captured = {

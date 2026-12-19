@@ -127,7 +127,7 @@ P:NPC {
       choices = { { text = "Regard will do. Something else.", next = "BACK" } },
     },
     quarter = {
-      lines = { { id = "q_default", text = "It is the driest corner of a city built in a sewer, and the mages and warlocks next door are my most particular customers. They ruin a robe a week between them, and they are never the ones who come to replace it." } },
+      lines = { { id = "q_default", text = "This quarter is the driest corner of a city built in a sewer, and the mages and warlocks next door are my most particular customers. They ruin a robe a week between them, and they are never the ones who come to replace it." } },
       choices = { { text = "I had something else on my mind, quartermaster.", next = "BACK" } },
     },
     rf_store = {
@@ -158,6 +158,6 @@ P:NPC {
     lordaeron = { { id = "tp_lordaeron_x", text = "I measured cloth for a king. I measure it now for a queen. The tape hasn't changed." } },
     arthas = { { id = "tp_arthas_x", text = "I stitched his welcome banners. I'll say no more than that." } },
     background = { { id = "tp_bg", text = "I measured and counted cloth when Lordaeron had a king, and I do the same now that it has a queen. The work has changed less than I have." } },
-    _none = { { id = "tp_none", text = "That is not a thing I keep on my shelves, I am afraid. Ask me about cloth, or ask someone else." } },
+    _none = { { id = "tp_none", text = "I am afraid I keep nothing of the sort on my shelves. Ask me about cloth, or ask someone else." } },
   },
 }

@@ -207,7 +207,7 @@ P:NPC {
         { id = "uw_default", text = "I do not know, and I would rather know than guess. The Watchers left to chase their escaped prisoner, and whatever they left unwatched has had years to grow. When someone finally goes down in strength, I hope they go with their eyes open." },
       },
       choices = {
-        { text = "Some doors are better left sealed.", next = "BACK", reply = "That is the counsel of the Wardens who sealed them, and it held for ten thousand years, but a seal nobody watches is only a door left closed.", fx = { align = { order = 1 } } },
+        { text = "Some doors are better left sealed.", next = "BACK", reply = "The Wardens who sealed them gave the same counsel, and it held for ten thousand years, but a seal nobody watches is only a door left closed.", fx = { align = { order = 1 } } },
         { text = "Then someone should go and look.", next = "BACK", reply = "Agreed, and I would go myself if anyone would follow, but go with your eyes open and your blade drawn, because nothing down there is asleep.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -379,7 +379,7 @@ P:NPC {
       { id = "wy_2", text = "I worry that when the Legion comes again, the Sentinels will still be watching me instead of the sky. That would be a foolish way for both of us to die." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to kill the last demon on this mountain and find that I have nothing left to do. I do not know what I would be then, but I would like to find out." },
+      { id = "hp_1", text = "One day I will kill the last demon on this mountain and find that I have nothing left to do. I do not know what I would be then, but I would like to find out." },
       { id = "hp_2", text = "I hope my mother lives long enough, now that she is mortal, to see that I did not become what she feared. That is the only victory I still want for myself." },
     },
     favor = {
@@ -567,6 +567,6 @@ P:NPC {
     scourge = { { id = "tp_scourge", text = "The dead came up the mountain once, and they fed the ground for years after. The ravens remember them as a feast, little one, and the mountain remembers them as a wound." } },
     green_dragons = { { id = "tp_green_dragons", text = "Ysera's children and I have known one another a long time, little one. They have stopped visiting, and I have stopped asking why." } },
     highborne = { { id = "tp_highborne", text = "I remember the Highborne, little one, when they were beautiful and terrible. The songs make them only terrible, which is kinder than they deserve." } },
-    _none = { { id = "tp_none", text = "That is not a thing the wind has carried to me, little one." } },
+    _none = { { id = "tp_none", text = "The wind has not carried that to me, little one." } },
   },
 }

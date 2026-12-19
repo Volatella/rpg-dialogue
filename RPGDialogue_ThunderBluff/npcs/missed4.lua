@@ -110,7 +110,7 @@ P:NPC {
     },
     impress = {
       lines = {
-        { id = "i_default", text = "I am a Ragetotem, {class}, and we were the tribe that stood between the centaur and the calves. I have seen what real need makes of a warrior, and a sparring ring on a safe rise shows me only the beginning of it." },
+        { id = "i_default", text = "My tribe is the Ragetotem, {class}, and we were the ones who stood between the centaur and the calves. I have seen what real need makes of a warrior, and a sparring ring on a safe rise shows me only the beginning of it." },
         { id = "i_war", when = { class = "WARRIOR" }, text = "Then impress me, {class}. Go down to the Barrens, come back with something to tell, and I will listen to all of it." },
       },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
@@ -527,7 +527,7 @@ P:NPC {
   },
   topics = {
     earth_mother = { { id = "tp_em", text = "The Earth Mother holds every name I keep. I only say them aloud so that she knows we remember." } },
-    background = { { id = "tp_bg", text = "I am a Mistrunner who tends the remembering, where my family tends the pots." } },
+    background = { { id = "tp_bg", text = "My family tends the pots, and I am the Mistrunner who tends the remembering." } },
     _none = { { id = "tp_none", text = "The spirits have not spoken of it to me, friend, and I would not put words in their mouths." } },
   },
 }
@@ -592,7 +592,7 @@ P:NPC {
       },
     },
     sz_share = {
-      lines = { { id = "sz_share_d", text = "You sound like my cousins, who are druids and think everything belongs to the whole world. Perhaps they are right, and the Earth Mother's heartbeat is not for the tauren alone. But I sent the Forsaken away all the same, because he wanted a drum to own, not to play." } },
+      lines = { { id = "sz_share_d", text = "My cousins would say the same, and they are druids who think everything belongs to the whole world. Perhaps they are right, and the Earth Mother's heartbeat is not for the tauren alone. But I sent the Forsaken away all the same, because he wanted a drum to own, not to play." } },
       choices = {
         { text = "Then you chose well with that one.", next = "BACK", reply = "Well enough. His gold was cold, and so were his hands." },
         { text = "Let me ask something else.", next = "BACK" },
@@ -785,7 +785,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "I am a hunter of the Ragetotem, and this turn of the season my hunting ground is the bank and the bridges. It is duller game than centaur, but Cairne asks it, so I walk." },
+        { id = "h_default", text = "The Ragetotem send me hunting, and this turn of the season my hunting ground is the bank and the bridges. It is duller game than centaur, but Cairne asks it, so I walk." },
         { id = "h_thrag", when = { heardLine = "thrag_stonehoof.b_default" }, text = "You have been at Karn's fire, I can smell the coal on you. If young Thrag sent you to ask about his spearhead, say so, and I will tell you what I can." },
       },
       again = { { id = "h_again_x", text = "Still walking. Still listening." },
@@ -959,7 +959,7 @@ P:NPC {
         { id = "x7_hunt2_h", when = { class = "HUNTER" }, text = "Then you know the swoops always circle twice before they drop, and that the second circle is when you loose. I take the feathers to the fletchers and the meat to my mother's fire, and the bones I leave for the coyotes." },
       },
       choices = {
-        { text = "A hunt should waste nothing.", next = "BACK", reply = "That is the Sagewind way, and the Earth Mother's too, I think.", fx = { align = { light = 1 } } },
+        { text = "A hunt should waste nothing.", next = "BACK", reply = "Spoken like a Sagewind. The Earth Mother would say the same, I think.", fx = { align = { light = 1 } } },
         { text = "A hunter takes what he needs and leaves the rest.", next = "BACK", reply = "Taking only what you need is not the same as using all that you take, but perhaps you have not lived lean winters.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, then.", next = "BACK" },
       },

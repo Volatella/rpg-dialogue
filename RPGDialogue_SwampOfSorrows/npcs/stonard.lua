@@ -797,7 +797,7 @@ P:NPC {
       { id = "tp_knows", text = "I've watched that temple longer than I care to count, and I've learned more than I wanted. Ask me about any of these." },
     },
     burning_blade = { { id = "tp_blade", text = "The Burning Blade are fools. I walked the same road they did, and I stopped where the Warchief told us to stop, but they didn't." } },
-    background = { { id = "tp_ba", text = "I'm a warlock in the Warchief's service, sent to watch a temple. What I was before I served him isn't worth the telling.", next = "warlock" } },
+    background = { { id = "tp_ba", text = "These days I serve the Warchief, who sent me to watch a temple. What I was before I served him isn't worth the telling.", next = "warlock" } },
     advice = { { id = "tp_ad", text = "If you go into the temple, count your companions on the way down and on the way back up. The Atal'ai have a way of keeping a few." } },
     sunken_temple = { { id = "tp_sunken_temple", text = "Something stirs beneath the Pool of Tears, and the Atal'ai feed it with blood and chanting. I've felt it reach for me in my sleep, and I will not let it find me twice." } },
     thrall = {
@@ -1023,7 +1023,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_ba", text = "I'm a runner, and that's the whole of it. Ask Neeka for the interesting stories; she's lived them.", next = "neeka" } },
+    background = { { id = "tp_ba", text = "I run messages, and that's the whole of it. Ask Neeka for the interesting stories; she's lived them.", next = "neeka" } },
     advice = { { id = "tp_ad", text = "Run on the road, never through the reeds. The reeds are where the things that eat runners wait." } },
     thrall = { { id = "tp_thrall", text = "The Warchief's name on Thrall's Grasp meant something to all of us, and I'm sorry it ended the way it did. I run faster now because of them." } },
     sunken_temple = { { id = "tp_sunken_temple", text = "I've run past the Sunken Temple on the lake road a hundred times, and every time I hear the trolls chanting. I run faster there, I won't lie." } },
@@ -1212,7 +1212,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_ba", text = "I'm a soldier who carried orders south and didn't finish the road. The murlocs kept my boots, if you were wondering.", next = "ambush" } },
+    background = { { id = "tp_ba", text = "I carried orders south as a soldier and didn't finish the road. The murlocs kept my boots, if you were wondering.", next = "ambush" } },
     advice = { { id = "tp_ad", text = "Never walk beside the water in this swamp. The murlocs wait where you can't see them, under the surface, and they don't make a sound until they're on you." } },
     thrall = { { id = "tp_thrall", text = "I carried the Warchief's orders, and I carried them as far as my legs would go. It wasn't far enough." } },
     second_war = { { id = "tp_second_war", text = "I fought in the Second War and lived through it, and I thought that meant I was hard to kill. The murlocs taught me otherwise." } },

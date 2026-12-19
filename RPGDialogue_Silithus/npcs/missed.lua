@@ -16,7 +16,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Correct number of limbs, I count! Splendid, because I've a new tunnel plotted and I'd value your help." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Please step around the crates and not over them, and please be quick about it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah! Careful! Please step around the crates and not over them, and please be quick about it." },
     { id = "g_default", text = "Oh, splendid, a new arrival! Please step around the crates and not over them, since about forty percent of what's in this camp is explosive and I've rather lost track of which forty." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Ironforge Brigade Needs Explosives!") }, text = "Is that my powder? Do say it's my powder, because I've a tunnel plotted out to the inch and nothing whatever to put in it." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, and with the correct number of limbs, which in this desert I count as a successful outing." },
@@ -438,7 +438,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     duty = {
-      lines = { { id = "du_default", text = "I am a ranger of the forest, and I am standing in a hole full of insects under a desert. I do it because the Circle asked and because it matters, but I shall not pretend to you that I enjoy the smell." } },
+      lines = { { id = "du_default", text = "A ranger of the forest should not be standing in a hole full of insects under a desert, and yet here I am. I do it because the Circle asked and because it matters, but I shall not pretend to you that I enjoy the smell." } },
       choices = { { text = "Fair enough. Another question.", next = "BACK" } },
     },
     y_before = {

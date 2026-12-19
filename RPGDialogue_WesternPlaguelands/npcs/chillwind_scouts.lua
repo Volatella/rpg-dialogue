@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_default", text = "Keep your voice down and your back to the camp, if you would. I'd rather the whole of Chillwind didn't know my business." },
     { id = "g_back", when = { metBefore = true }, text = "There you are. Good; I remember faces, and yours is one of the few I don't mind seeing twice." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Eastern Plagues") }, text = "Marris Stead, in the Eastern Plaguelands, west of the road. Bring me what's left of my people, and watch the treeline." },
-    { id = "g_horde", when = { faction = "Horde" }, text = "You're a long way from your own lines, and I'm not the one you want to be seen talking to. Make it quick." },
+    { id = "g_horde", when = { faction = "Horde" }, text = "Your own lines are a long way off, and I'm not the one you want to be seen talking to. Make it quick." },
   },
 
   notice = {

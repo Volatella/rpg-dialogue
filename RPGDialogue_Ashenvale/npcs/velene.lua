@@ -218,7 +218,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I am a Sentinel, {class}. I hold a post and I don't leave it, and that's the whole of my story worth telling." } },
+    background = { { id = "tp_bg", text = "A Sentinel holds her post, {class}, and I don't leave mine. That's the whole of my story worth telling." } },
     advice = { { id = "tp_ad", text = "Don't drink from Mystral Lake, and don't trust anyone who tells you it's safe." } },
     sentinels = { { id = "tp_sentinels", text = "We hold more ground than we have warriors for. It's a habit of ours." } },
     blackfathom = { { id = "tp_blackfathom", text = "Blackfathom's naga fill the coast like crabs, and the Twilight's Hammer feed them. I hold my post and I count every one I see." } },

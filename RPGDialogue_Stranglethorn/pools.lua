@@ -185,7 +185,7 @@ P:Pool {
   greetings = {
     { id = "g_dock", text = "Mind the ropes, friend, the Raiders coil them wherever they drop them. Welcome to the Bay." },
     { id = "g_night", when = { timeOfDay = { "dusk", "night" } }, text = "Evening! The Blackwater lads are ashore tonight, so the tavern's loud and the pier's slippery, and I'd keep clear of both." },
-    { id = "g_helped", when = { questDone = TODO_QUEST("The Bloodsail Buccaneers") }, text = "You're the one who sent Firallon to the bottom! The Raiders have been toasting you all week, and some of them even remembered your name." },
+    { id = "g_helped", when = { questDone = TODO_QUEST("The Bloodsail Buccaneers") }, text = "So it was you who sent Firallon to the bottom! The Raiders have been toasting you all week, and some of them even remembered your name." },
   },
   notice = {
     { id = "n_bloodsail_rep", cat = "status", when = { reputation = { faction = "Bloodsail Buccaneers", min = "neutral" } },

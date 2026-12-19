@@ -640,7 +640,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, hello again! You're the customer who actually reads my weight charts, and you can't imagine how rare that is." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The figures are on the tags, and I'd rather you read them than ask me." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hello again, I suppose. The figures are on the tags, and I'd rather you read them than ask me." },
     { id = "g_default", text = "Welcome to the Fighting Wizard! Everything on this wall is weighted for a caster's arm, and I can give you the exact figures if you'd like them." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, hello again! Has the last one held up, or have you come to tell me about a structural failure?" },
   },
@@ -947,7 +947,7 @@ P:NPC {
   topics = {
     forlorn_cavern = { { id = "tp_cavern", text = "It's dim and damp and nobody asks questions. For a tinker who blows things up now and then, that's ideal." } },
     gnomeregan = { { id = "tp_gnomer", text = "I left with a toolbox and a coat with one sleeve. I've made the other sleeve since, and it has pockets." } },
-    background = { { id = "tp_bg", text = "I was a tinker in Gnomeregan, and now I tinker with blades in the Forlorn Cavern, which is mostly the same work with sharper parts." } },
+    background = { { id = "tp_bg", text = "Back in Gnomeregan I tinkered with gears, and now I tinker with blades in the Forlorn Cavern, which is mostly the same work with sharper parts." } },
     _none = { { id = "tp_none", text = "I don't know anything about that, unless it has moving parts. Does it have moving parts?" } },
   },
 }
@@ -1111,7 +1111,7 @@ P:NPC {
   topics = {
     great_forge = { { id = "tp_forge", text = "There's nae heat in Azeroth like the Great Forge for brass. I'd stand nowhere else in the city." } },
     magni = { { id = "tp_magni", text = "Aye, I hold keys the King himself uses. Nae, I'll nae say which." } },
-    background = { { id = "tp_bg", text = "I was a locksmith's apprentice before I was Keymaster, and I've spent my whole life beside this forge." } },
+    background = { { id = "tp_bg", text = "Before I was Keymaster, I apprenticed to a locksmith, and I've spent my whole life beside this forge." } },
     _none = { { id = "tp_none", text = "If I knew, I'd nae say, and as it happens I do nae know. That's two locks on the one door." } },
   },
 }

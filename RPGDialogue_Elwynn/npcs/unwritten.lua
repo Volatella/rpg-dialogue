@@ -128,7 +128,7 @@ P:NPC {
     },
   },
   topics = {
-    defias = { { id = "yt_defias", text = "Some of the Defias were good men once. I hauled stone beside them, and I'll not hear them all called vermin." } },
+    defias = { { id = "yt_defias", text = "Plenty of the Defias were good men once. I hauled stone beside them, and I'll not hear them all called vermin." } },
     goldshire = { { id = "yt_gold", text = "Goldshire's where I find odd work and Kim sells her eggs. It's a fair town, if you stay out of the inn's back rooms." } },
     background = { { id = "tp_bg", text = "Born in Elwynn and never left it but for the war. I've a wife, two children and a fence that needs mending." } },
     _none = { { id = "tp_none", text = "Couldn't tell you, friend. Ask at the Lion's Pride; somebody there always claims to know." } },
@@ -147,7 +147,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Sit a moment, mind the hens, and I'll keep working while we talk." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Say what you need; I've hens to feed and no time for you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Busy, busy. Say what you need; I've hens to feed and no time for you." },
     { id = "g_default", text = "Hello there. Mind the hens, they've no sense, and the children have less, so watch your feet." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! Sit a moment if you like, though I can't stop working while you do." },
   },
@@ -468,7 +468,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you, friend! Ma set the best of the apples aside, and she says you're to have first pick." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Fruit's priced, and I'll not haggle, especially with someone Ma doesn't like." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Fruit's priced, and I'll not haggle, especially with someone Ma doesn't like." },
     { id = "g_default", text = "Fresh fruit, straight off Stonefield trees, and not a worm in it that I know of. Have a look, {class}." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more? Good, because Ma says I'm to sell this lot before it turns, and she means it." },
   },

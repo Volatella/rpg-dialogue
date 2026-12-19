@@ -29,7 +29,7 @@ P:NPC {
       choices = {
         { text = "A peddler's good name travels farther than his cart.", next = "BACK", reply = "Ah, so true! Every inn from Goldshire to Eastvale knows that Perelli sells honestly.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell and move on; nobody on the road sees you twice.", next = "BACK", reply = "Ha! But I see them every week, friend, and the road has a long memory.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "A wise traveller listens. Tell me everything, Antonio.", next = "BACK", reply = "Now there's a customer after my own heart! Sit a moment and I'll tell you about the murloc, the boot, and the long chase that followed, free of charge.", fx = { align = { order = 1 } } },
+        { text = "A wise traveller listens. Tell me everything, Antonio.", next = "BACK", reply = "Ah, a wise traveller indeed! Sit a moment and I'll tell you about the murloc, the boot, and the long chase that followed, free of charge.", fx = { align = { order = 1 } } },
         { text = "I'll find the dangers myself. That's adventure.", next = "BACK", reply = "Adventure, is it? That's what the last fellow called it, right before he came back without his eyebrows and bought a hat from me.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

@@ -788,14 +788,14 @@ P:NPC {
     },
     watchout = {
       { id = "wo_1", text = "Watch the dwarves at Bael'dun in the south of Mulgore. They dig deeper every season and will not tell my braves what they seek." },
-      { id = "wo_2", text = "Some of the Grimtotem do not walk the same path as the rest of us, and their braves carry our name into places I have not sent them. Be watchful in Stonetalon and the Needles." },
+      { id = "wo_2", text = "Not all the Grimtotem walk the same path as the rest of us, and their braves carry our name into places I have not sent them. Be watchful in Stonetalon and the Needles." },
     },
     worries = {
       { id = "wy_1", text = "I worry that the peace of Mulgore makes my people forget how it was won. The young braves have never been hunted across the plains, and I pray they never will be." },
       { id = "wy_2", text = "The Grimtotem trouble me more than I let the council see. Magatha is an old friend, and I will not accuse her without proof, but the reports keep coming." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see the tauren whole again, every tribe walking the same path under the Earth Mother. We were scattered for so long that some have forgotten we were one herd." },
+      { id = "hp_1", text = "Before I go to the Earth Mother, I would see the tauren whole again, every tribe walking the same path under the Earth Mother. We were scattered for so long that some have forgotten we were one herd." },
       { id = "hp_2", text = "I hope Baine grows into a wiser chieftain than I ever was. He listens more than I did at his age, and that gives an old bull much hope." },
     },
     favor = {
@@ -893,7 +893,7 @@ P:NPC {
     op_night_elves = {
       lines = {
         { id = "one_q", text = "I learned the wild from the kaldorei, and I've never stopped being grateful for it. But every traveller sees them differently, so tell an old druid: what do you make of Malfurion's people?" },
-        { id = "one_q_ne", when = { race = "NightElf" }, text = "You're one of Malfurion's own people, and it's a rare thing to ask one of you this to your face. What do you make of your own kind, young one, now that you've seen how the rest of Kalimdor lives?" },
+        { id = "one_q_ne", when = { race = "NightElf" }, text = "It's a rare thing to ask one of Malfurion's own people this to their face. What do you make of your own kind, young one, now that you've seen how the rest of Kalimdor lives?" },
       },
       choices = {
         { text = "They're the wisest people in Kalimdor, and generous with it.", next = "op_night_elves_r1", fx = { affinity = 1, align = { light = 1 }, opinion = { night_elves = "admire" } } },
@@ -1384,7 +1384,7 @@ P:NPC {
       { id = "wy_2", text = "Magatha has never forgiven me for learning from a night elf, and her voice is loud on Elder Rise. I worry she will turn the young against the Circle before they ever hear its teachings." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see the Barrens green again, with the oases full and the beasts unafraid. Naralex dreamed of that, and I would see it done for him." },
+      { id = "hp_1", text = "I long to see the Barrens green again, with the oases full and the beasts unafraid. Naralex dreamed of that, and I would see it done for him." },
       { id = "hp_2", text = "I hope more young tauren take the druid's path, so that I am not the last of us who remembers how. The land needs many hands to tend it." },
     },
     favor = {
@@ -1422,7 +1422,7 @@ P:NPC {
       { id = "tp_knows", text = "The Circle sends word from Moonglade, and the young druids carry the rest up the lift with them. Ask me of these, and I'll tell you what the wind has told me." },
       { id = "tp_knows_warm", when = { disposition = { min = 65 } }, text = "Sit, sit; you have the patience of someone worth talking to, and I have many seasons of things to say." },
     },
-    cenarion_circle = { { id = "tp_circle", text = "I'm the highest of the tauren in it, which mostly means I'm the one who gets glared at in Darnassus. Remulos is kinder." } },
+    cenarion_circle = { { id = "tp_circle", text = "No tauren stands higher in it than I do, which mostly means I'm the one who gets glared at in Darnassus. Remulos is kinder." } },
     emerald_dream = {
       { id = "tp_emerald_dream", text = "The Emerald Dream is the world as it was meant to be, and the druids walk it in sleep. Something has begun to trouble it, and I fear what that means for the waking world." },
       { id = "tp_emerald_dream2", when = { class = "DRUID" }, text = "You have walked in the Dream yourself, so you know what I mean when I say the green has turned grey at the edges. Watch for it, and tell me if you see it spread." },
@@ -1915,7 +1915,7 @@ P:NPC {
       lines = { { id = "prej_magatha_default", text = "Both, if you want the truth, and I'm too old to waste time on anything else. My people walked these plains a thousand years before the orcs crossed the sea, and Cairne bound us to a Horde that did nothing for us but help one fight with the centaur. Now every orc, troll and walking corpse thinks Mulgore is theirs." } },
       choices = {
         { text = "The Horde stood with you against the centaur. That debt is real.", next = "BACK", reply = "Real, and paid many times over, child, though Cairne still keeps writing promissory notes. A debt that never ends is no longer a debt, it's a chain.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Then the tauren should stand alone, and the Grimtotem lead them.", next = "BACK", reply = "Now there's a voice I don't hear often enough up here. Say it again, child, but quieter, because Cairne's braves have long ears.", fx = { align = { order = -1, honor = -1 }, affinity = 1 } },
+        { text = "Then the tauren should stand alone, and the Grimtotem lead them.", next = "BACK", reply = "There's a voice I don't hear often enough up here. Say it again, child, but quieter, because Cairne's braves have long ears.", fx = { align = { order = -1, honor = -1 }, affinity = 1 } },
         { text = "Pride like yours will split the tauren in two, Crone.", next = "BACK", reply = "Split them? Cairne split them when he knelt to an orc. I only want the tauren to stand up straight again, and pride is what makes a people stand.", fx = { align = { order = 1 }, affinity = -1 } },
         { text = "I'm a guest here. I'll act like one.", next = "prej_magatha_calm", fx = { affinity = 1 } },
         { text = "What did the elders want, if not the Horde?", next = "prej_magatha_why" },
@@ -2341,7 +2341,7 @@ P:NPC {
     },
     confide = {
       { id = "cf_1", text = "The tauren were whole before Thrall came, child, and we will be whole again when he is gone. Not every elder on this bluff agrees with Cairne, and some of them come to me at night." },
-      { id = "cf_2", text = "I was a healer before I was an elder, and I have closed more wounds than any shaman on these rises. The Earth Mother gave me the gift, and I gave it to my people." },
+      { id = "cf_2", text = "Long before I was an elder, I was a healer, and I have closed more wounds than any shaman on these rises. The Earth Mother gave me the gift, and I gave it to my people." },
     },
     trust = {
       { id = "tr_1", text = "Trust the Grimtotem, child, because we have never once pretended to be anything other than what we are. The rest of this bluff wears smiles over their true faces." },
@@ -2356,7 +2356,7 @@ P:NPC {
       { id = "wy_2", text = "The young tauren are learning orc ways and troll ways, and they forget the old songs. If no one keeps them, the herd will forget its own name." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see the tauren stand alone again, child, beholden to no orc and no warchief. We were great before the Horde, and we will be great after it." },
+      { id = "hp_1", text = "I mean to see the tauren stand alone again, child, beholden to no orc and no warchief. We were great before the Horde, and we will be great after it." },
       { id = "hp_2", text = "I hope the Grimtotem are given the respect they are owed on this bluff. We are the oldest clan, and we have waited long enough." },
     },
     favor = {
@@ -2373,7 +2373,7 @@ P:NPC {
     },
     grievance = {
       { id = "gv1", text = "You have been of no use to me, and you have made yourself a nuisance besides. On Elder Rise, that is a short road to being forgotten." },
-      { id = "gv_prej", when = { grudge = "prejudice" }, text = "You are one of Thrall's strays, and Cairne opened our bluff to your kind without asking a single Grimtotem elder. I will be courteous, child, but I will not pretend you belong here." },
+      { id = "gv_prej", when = { grudge = "prejudice" }, text = "Another of Thrall's strays. Cairne opened our bluff to your kind without asking a single Grimtotem elder. I will be courteous, child, but I will not pretend you belong here." },
       { id = "gv_rival", when = { grudge = "rival" }, text = "You have been fetching and carrying for Cairne and his little druid. I can smell Hamuul's incense on you from here." },
       { id = "gv_pers", when = { grudge = "persuade" }, text = "You tried to bend me with clever words, as though an Elder Crone had never heard clever words before. I have heard them all, child, and used most of them." },
     },
@@ -2592,7 +2592,7 @@ P:NPC {
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "Come in, come in, and sit by the fire, for you healers never stop to eat, and you look as if you've been praying on an empty stomach." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "A druid! Sit with the others by the fire, love, because they'll want you on their side the next time the shamans start the old argument." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "Sit down, child, and I'll bring you stew. Whatever's been scratching at my door since you came in can wait outside with the kodos." },
-        { id = "h_cl_wc", tags = { "news" }, when = { cleared = "Wailing Caverns", faction = "Horde" }, text = "Some of the young druids came through the Cat and the Shaman saying a stranger had been down the Wailing Caverns ahead of them. Sit down, because anyone who's breathed that air needs a bowl of something hot." },
+        { id = "h_cl_wc", tags = { "news" }, when = { cleared = "Wailing Caverns", faction = "Horde" }, text = "A pair of young druids came through the Cat and the Shaman saying a stranger had been down the Wailing Caverns ahead of them. Sit down, because anyone who's breathed that air needs a bowl of something hot." },
         { id = "h_dd_auld", tags = { "news" }, when = { questDone = TODO_QUEST("A Vengeful Fate") }, text = "Old Auld Stonespire sat at my fire last night and ate a whole bowl without grumbling once, which I've never once seen before. Word on the Lower Rise is that you brought back Charlga Razorflank's heart, and I think that's the reason." },
         { id = "h_dd_deaths", when = { deaths = { min = 10 } }, text = "You've the look of someone who has walked back from the spirit healer more than once, and recently. Sit by the fire a while; the bluffs will still be here when you've rested." },
       },

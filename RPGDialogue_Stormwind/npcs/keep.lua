@@ -95,7 +95,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll tell them what's happening out there, Bishop.", next = "BACK", reply = "Do, and come to me first if you can, because a story told to me can be made into a petition the court can't ignore.", fx = { align = { light = 1 } } },
-        { text = "The court won't listen. I won't waste my breath.", next = "BACK", reply = "Then I'll waste mine for you, child, as I've done for years. Even a deaf room hears a voice that never stops.", fx = { align = { light = -1 } } },
+        { text = "The court won't listen. I won't waste my breath.", next = "BACK", reply = "Let me waste mine for you, child, as I've done for years. Even a deaf room hears a voice that never stops.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -283,7 +283,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite treasure-hunter, back at last! Come and see the collection, for I've given your last find a case of its very own." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Do mind my cuffs, and do mind the cases, and do please be quick, for I've a lunch I'd rather not miss." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. You. Do mind my cuffs, and do mind the cases, and do please be quick, for I've a lunch I'd rather not miss." },
     { id = "hum_g1", when = { race = "Human" }, priority = 5,
       text = "A fellow citizen of Stormwind! Splendid, because a foreigner sees only treasure in our collection, but a Stormwind eye sees heritage." },
     { id = "g_cuffs", text = "Do mind my cuffs, there's a dear; this outfit is newly tailored." },
@@ -696,7 +696,7 @@ P:NPC {
           text = "You have a furtive look about you, and I'll thank you not to stand behind my chair. The House is full of enough knives as it is." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Excellent, a fighter. When I've found the nest of warlocks I mean to clear out, I'll want stout folk like you to break down the door." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You'll know how to track things to their dens, which is precisely what I need; the dark practitioners in this city are no better than vermin." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Now there's a decent sort of magic, all trees and fresh air and not a whiff of brimstone. I wish the Lamb's lot would take up gardening." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! What a decent sort of magic, all trees and fresh air and not a whiff of brimstone. I wish the Lamb's lot would take up gardening." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Better than the warlocks under the Slaughtered Lamb, I'll give you that. At least your sort fights in daylight." },
       },
       again = {

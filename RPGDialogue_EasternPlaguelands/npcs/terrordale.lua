@@ -210,7 +210,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You're the only one who still visits poor Augustus, and I'll never forget it, even if I forget everything else." },
+      { id = "dp_rg", text = "Nobody else visits poor Augustus anymore, only you, and I'll never forget it, even if I forget everything else." },
     },
     grievance = {
       { id = "dp_gv", text = "You've been rude to Augustus, and Augustus remembers rudeness the way mushrooms remember rain." },

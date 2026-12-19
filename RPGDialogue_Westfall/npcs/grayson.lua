@@ -236,7 +236,7 @@ P:NPC {
       big = true,
       lines = { { id = "pr_default", text = "Rest? Kind of you. But I've a lamp to keep, and I'd not trust the next fellow to keep it. When this coast is safe, ask me again." } },
       choices = {
-        { text = "Then I'll make it safe.", next = "BACK", reply = "Then I'll watch you do it, and I'll be glad of it. Come back and tell me when the last murloc's gone.", fx = { affinity = 2, align = { light = 1 }, trait = { brave = 1 } } },
+        { text = "Then I'll make it safe.", next = "BACK", reply = "I'll be watching you do it, and I'll be glad of it. Come back and tell me when the last murloc's gone.", fx = { affinity = 2, align = { light = 1 }, trait = { brave = 1 } } },
         { text = "Suit yourself. The lamp can keep you company forever.", next = "BACK", reply = "Aye, it can, and it has so far. There are worse companions than a good flame.", fx = { align = { light = -1 } } },
         { text = "Let me at least pray for your crew.", next = "priest_crew" },
       },
@@ -304,7 +304,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "A dead man sees a good deal from the top of a lighthouse, and hears even more in the wind off the water. Ask me about any of this." },
     },
-    background = { { id = "tp_bg", text = "I was a captain once, of a ship that ran this coast, and then came the rocks, and then this. The middle was more fun than the end.", next = "pirate" } },
+    background = { { id = "tp_bg", text = "Once I captained a ship that ran this coast, and then came the rocks, and then this. The middle was more fun than the end.", next = "pirate" } },
     advice = { { id = "tp_ad", text = "Never sail a strange coast at night without a light to steer by. I'd know." } },
     defias = { { id = "tp_defias", text = "I've seen their ships slip along this coast at night, running dark. I know the trick; I used it myself." } },
     westfall = { { id = "tp_westfall", text = "From up here it looks peaceful. That's the trouble with lighthouses. Everything looks peaceful from a height." } },

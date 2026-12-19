@@ -297,7 +297,7 @@ P:NPC {
     w_hard2 = {
       lines = {
         { id = "w_hard2_default", text = "I didn't ask, and he didn't say. He gave me a cup of tea the next morning and told me I'd done well, which is the only praise I've ever had from him. I keep thinking that a teacher who praises you for not answering a voice is a teacher you should listen to." },
-        { id = "w_hard2_w1", when = { class = "MAGE" }, text = "You're a mage. If something ever asks your name across a circle, don't answer. That's all I've learned here, and it might be the most important thing." },
+        { id = "w_hard2_w1", when = { class = "MAGE" }, text = "Listen, since you work the arcane: if something ever asks your name across a circle, don't answer. That's all I've learned here, and it might be the most important thing." },
       },
       choices = {
         { text = "Never give your name.", next = "BACK", fx = { trait = { cautious = 1 } } },

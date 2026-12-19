@@ -32,7 +32,7 @@ P:Pool {
     { id = "l_default", text = "Demons poisoned this forest in the war, and the poison stayed when they left. So do we, for now." },
   },
   choices = {
-    { text = "The forest can be healed. Have faith.", next = "END", reply = "I hope you are right. I will keep standing here, then, and hope with you.", fx = { align = { light = 1 } } },
+    { text = "The forest can be healed. Have faith.", next = "END", reply = "Earth Mother grant you are right. I will keep standing here, then, and hope with you.", fx = { align = { light = 1 } } },
     { text = "Burn the corruption out. Some things can't be saved.", next = "END", reply = "Hard words. But I have thought them too, on the worst nights.", fx = { align = { light = -1 } } },
     { text = "Stay safe.", next = "END", fx = { standing = { bloodvenom_post = 1 } } } },
   topics = {

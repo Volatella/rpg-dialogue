@@ -134,7 +134,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I am a grunt of Stonard, as my father was. I stand where I am told to stand, and today that is over a human." } },
+    background = { { id = "tp_bg", text = "My father was a grunt of Stonard, and so am I. I stand where I am told to stand, and today that is over a human." } },
     stonard = { { id = "tp_st", text = "This place has been the Horde's since the first war in these lands. We are few and far from Orgrimmar, and we hold it still." } },
     _none = { { id = "tp_none", text = "I am a guard, not a seer. Take that to the Dispatch Commander." } },
   },
@@ -300,7 +300,7 @@ P:NPC {
   topics = {
     tharlak = { { id = "ygruntzuul4", text = "Loud, and brave, and he never stops talking. The human fears him." } },
     prisoner = { { id = "ygruntzuul5", text = "A spy from the west. He listens at doors." } },
-    background = { { id = "tp_bg", text = "I am a grunt of Stonard. I was set to watch a prisoner, and so I watch him." } },
+    background = { { id = "tp_bg", text = "Stonard gave me a prisoner to watch, and so I watch him." } },
     _none = { { id = "tp_none", text = "I do not know it. Ask one whose duty is to know." } },
   },
 }

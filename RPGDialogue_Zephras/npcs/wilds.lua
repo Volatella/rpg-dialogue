@@ -222,7 +222,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still no blade drawn! At this rate I'll have to start calling you a friend." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Keep your hands where I can see them, and don't touch the robes." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I remember you. Keep your hands where I can see them, and don't touch the robes." },
     { id = "g_default", text = "Why are you looking at me like that? Expecting lightning?" },
     { id = "g_again", when = { metBefore = true }, text = "Still no blade drawn, I see. We're practically friends." },
   },
@@ -353,7 +353,7 @@ P:NPC {
     },
     trade = {
       lines = {
-        { id = "tr_default", text = "I'm a tailor, and I've more Al'Aketh garments piled up here than the cult has members left to wear them. Windstones will buy you any of them, and whatever you think of the cult's wits, you'll have to admit they dress well." },
+        { id = "tr_default", text = "I sew for a living, and I've more Al'Aketh garments piled up here than the cult has members left to wear them. Windstones will buy you any of them, and whatever you think of the cult's wits, you'll have to admit they dress well." },
       },
       choices = {
         { text = "Show me what you have.", next = "BUSINESS" },
@@ -414,7 +414,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well met, and welcome back to the fire! Pull up a log, friend; it's warmer when there's someone to share it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The fire's warm enough, I suppose, though I'd rather sit at it alone today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm, you. The fire's warm enough, I suppose, though I'd rather sit at it alone today." },
     { id = "g_default", text = "Well met! Pull up a log; the fire's warm." },
     { id = "g_camping", when = { camping = true }, text = "You've got your own fire going, I see. Now you're an adventurer." },
     { id = "g_outdoors", tags = { "news" }, when = { questActive = TODO_QUEST("The Great Outdoors") }, text = "Sit near the fire and soak it in. Give it a few minutes; you'll feel it." },
@@ -826,7 +826,7 @@ P:NPC {
       },
     },
     big = {
-      lines = { { id = "bi_default", text = "Now there's a question every fisher lies about. Mine was a silver-backed thing as long as my arm, caught right at the lip of a fall, with half its body already over the edge." } },
+      lines = { { id = "bi_default", text = "Ah, that's a question every fisher lies about. Mine was a silver-backed thing as long as my arm, caught right at the lip of a fall, with half its body already over the edge." } },
       choices = {
         { text = "How did you land it?", next = "big2" },
         { text = "I had something else on my mind.", next = "BACK" },

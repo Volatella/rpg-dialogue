@@ -72,7 +72,7 @@ P:NPC {
     },
     op_steamwheedle_r3 = {
       lines = {
-        { id = "op_steamwheedle_r3", text = "Now that's a businessman's answer, and I respect it like a good margin. Nobody trusts anybody past the contract, kid; that's what contracts are for." },
+        { id = "op_steamwheedle_r3", text = "Spoken like a businessman, and I respect it like a good margin. Nobody trusts anybody past the contract, kid; that's what contracts are for." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -100,7 +100,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Well, you might shrink, which makes you harder to hit, or you might float, which makes you very hard to reach! The skeleton effect's not much use in a brawl, but I've seen a Wastewanderer run screaming from it, so I'm calling it a feature." } },
       choices = {
         { text = "I'll win my fights with my own strength, not a bottle.", next = "BACK", reply = "Admirable, friend, and very old-fashioned, but when the Wastewanderers outnumber you six to one, you'll wish you'd floated.", fx = { align = { honor = 1 } } },
-        { text = "Any edge in a fight is worth taking, even a strange one.", next = "BACK", reply = "Now there's a customer after my own heart, pal, and if you happen to float off mid-swing, do write down how high you went.", fx = { align = { honor = -1 } } },
+        { text = "Any edge in a fight is worth taking, even a strange one.", next = "BACK", reply = "That's my kind of customer, pal, and if you happen to float off mid-swing, do write down how high you went.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -398,7 +398,7 @@ P:NPC {
       choices = { { text = "Good luck, Baron.", next = "END" } },
     },
     water_pay = {
-      lines = { { id = "wp_default", text = "Now that's arithmetic I like, pal, and it's arithmetic the Cartel likes too, which is either very good news or very bad. I'll send somebody out to the camps with an offer, and I'll send somebody braver to tell Bilgewhizzle." } },
+      lines = { { id = "wp_default", text = "Ooh, I like that arithmetic, pal, and it's arithmetic the Cartel likes too, which is either very good news or very bad. I'll send somebody out to the camps with an offer, and I'll send somebody braver to tell Bilgewhizzle." } },
       choices = { { text = "...", next = "END" } },
     },
     elixir_safe = {
@@ -519,7 +519,7 @@ P:NPC {
         { id = "s2", text = "Friend, you can stand in my shade any time, because talk like that is good for morale and morale is good for output. I'm half tempted to print it on the label." },
       },
       fail = {
-        { id = "f1", text = "I'm an alchemist, pal, I know syrup when I taste it, and that was about nine parts sugar to one part meaning it. It's too hot out here for a sales pitch that isn't mine." },
+        { id = "f1", text = "Alchemy's my trade, pal, so I know syrup when I taste it, and that was about nine parts sugar to one part meaning it. It's too hot out here for a sales pitch that isn't mine." },
         { id = "f2", text = "Everybody loves the goblin who runs the town right up until the bill comes, friend, so I've heard that tune before. What are you really shoppin' for?" },
       },
     },
@@ -556,7 +556,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "You're a good investment, pal, the kind I'd put money on and expect it back with interest. That's high praise from a goblin, so don't spend it all in one place." },
+      { id = "rg_1", text = "Now you, pal, are a good investment, the kind I'd put money on and expect it back with interest. That's high praise from a goblin, so don't spend it all in one place." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've brought me dew glands and run my errands across half this desert without once asking for a cut you didn't earn. On my mother's ledger, pal, you're the best customer I've ever had who wasn't paying me." },
       { id = "rg_al_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "You know how to bend a deal just right, and I've watched you do it to the Bruisers and walk away smiling. If you were a goblin, pal, I'd make you a partner tomorrow." },
       { id = "rg_al_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "You keep your word like it's worth something, which it is, pal, because in Gadgetzan an honest face is rare enough to sell. I'd put you behind my counter and watch the sales double." },
@@ -695,7 +695,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "All of 'em, sweetie, whether they've coin or not, though don't tell Marin, because he thinks I charge, and he'd want his cut. You priests mend the body and the soul and I mend the stomach, and I'd say mine's the hardest job on a water ration." } },
       choices = {
-        { text = "Feeding the hungry is holy work. Keep doing it, Sprinkle.", next = "BACK", reply = "You're a dear to say it, sweetie, and I'll keep on, though if Marin ever asks, I charged everyone double.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Feeding the hungry is holy work. Keep doing it, Sprinkle.", next = "BACK", reply = "Aren't you a dear to say it, sweetie? And I'll keep on, though if Marin ever asks, I charged everyone double.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Charity on a water ration? The desert will punish that kindness.", next = "BACK", reply = "Maybe it will, sweetie, but a hungry town is a dangerous town, and I'd rather be poor and kind than rich and stabbed in the alley.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -762,7 +762,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep mine outside, then. Your biscuits are safe.", next = "BACK", reply = "You're a sweetie for it, and I'll save you a biscuit, though you'll eat it out of reach of those little claws.", fx = { align = { order = 1 } } },
-        { text = "He'll behave. He knows what happens when he doesn't.", next = "BACK", reply = "Then I'll trust you, sweetie, but the bucket stays by the door, and if he so much as looks at my dough, it gets used.", fx = { align = { order = -1 } } },
+        { text = "He'll behave. He knows what happens when he doesn't.", next = "BACK", reply = "Okay, I'll trust you, sweetie, but the bucket stays by the door, and if he so much as looks at my dough, it gets used.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -985,7 +985,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, pal, just in time! The pressure's holdin' steady, which I'm half convinced is your doing." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Take a number, pal, and if your business ain't Water Company business, take it elsewhere." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Great, you. Take a number, pal, and if your business ain't Water Company business, take it elsewhere." },
     { id = "g_water", text = "Water Company business only, please, pal. If you're here about the pressure, take a number, and the numbers cost a copper now, Cartel's orders." },
     { id = "g_away", when = { away = 14 }, text = "Oh, it's you, back after {away}. The pressure dropped twice while you were gone, and each drop cost me a day's profit, so if you've come to complain about the water, you're late, and you'll have to take a number." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Word reached the office that you helped the town while I had my head in a pipe, and I appreciate it, pal. Gadgetzan runs on water and favors, and both are in short supply and very expensive." },
@@ -1205,7 +1205,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "I've a desk full of reports and no time to read them, so I've memorized the important parts, meaning the numbers. Ask, quickly." },
     },
-    background = { { id = "tp_ba", text = "I'm an engineer, a water engineer specifically, which in Tanaris makes me the most important goblin nobody ever thanks, or tips." } },
+    background = { { id = "tp_ba", text = "Water's my engineering specialty, which in Tanaris makes me the most important goblin nobody ever thanks, or tips." } },
     advice = { { id = "tp_ad", text = "Never camp by a water source out there, pal. Somebody already has, and they've got a gun and a price list." } },
     gadgetzan = { { id = "tp_gadgetzan", text = "Gadgetzan lives or dies by that water tower, pal, and every day I keep it running is a day nobody has to kill anybody for a drink. That's not a joke, pal, that's a schedule." } },
     zul_farrak = { { id = "tp_zul_farrak", text = "The trolls in Zul'Farrak curse our wells, pal, and I'm the one who has to clean them out. I'd like somebody to talk to them about it, with an axe preferably." } },
@@ -1228,7 +1228,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back, pal! I've got three new circles on the map and you're the first one I'd trust to check 'em." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Hands off the maps, pal, because they cost the Company a fortune and I don't trust you near them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hands off the maps, pal, because they cost the Company a fortune and I don't trust you near them." },
     { id = "g_maps", text = "Careful with the maps, pal, because they cost the Company a fortune and every one of those circles is a place we used to have water." },
   },
 
@@ -1422,7 +1422,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "Surveyors see a lot of desert, and a lot of what's hiding in it. Ask, and I'll tell you what I've found." },
     },
-    background = { { id = "tp_ba", text = "I'm a surveyor, pal: I go out with a widget, I come back with a map, and in between I try very hard not to be eaten, which isn't covered by the Company." } },
+    background = { { id = "tp_ba", text = "Surveying's simple, pal: I go out with a widget, I come back with a map, and in between I try very hard not to be eaten, which isn't covered by the Company." } },
     advice = { { id = "tp_ad", text = "If the sand moves and there's no wind, walk the other way, buddy, and walk quickly." } },
     gadgetzan = { { id = "tp_gadgetzan", text = "Gadgetzan's the only town in Tanaris with water, pal, and I spend my days making sure it stays that way. Every circle on my map is a well that went dry, and it's a lot of circles." } },
     zul_farrak = { { id = "tp_zul_farrak", text = "The trolls of Zul'Farrak are sitting on the best water in the desert, pal, I'd stake my widget on it. I've never been close enough to check, because I'd like to keep my head." } },
@@ -1445,7 +1445,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my best customer! Your vials are corked and waiting, pal, and I've had the rat keep an eye on them." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Buy something or move along, pal, because I've reagents spoiling in this heat." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Terrific. You. Buy something or move along, pal, because I've reagents spoiling in this heat." },
 
     { id = "g_rep1", when = { rep = { faction = "Gadgetzan", min = "Honored" } }, text = "A respected face in Gadgetzan! Respect means fewer questions about what you want with my reagents." },
     { id = "g_shop", text = "Vials, phials, the good flasks, whatever you're after, pal, priced fair and corked tight. Don't mind the rat; that's Rose, and she's my assistant, unpaid." },
@@ -2160,7 +2160,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep mine on a short leash, then.", next = "BACK", reply = "Much obliged, friend, and the mage at table four will be too, he's still nervous about the last one.", fx = { align = { order = 1 } } },
-        { text = "If the Bruisers try sorting me, they'll regret it briefly.", next = "BACK", reply = "Then I'll warn them, pal, but I'd rather not have to, because broken Bruisers cost more than broken chairs.", fx = { align = { order = -1 } } },
+        { text = "If the Bruisers try sorting me, they'll regret it briefly.", next = "BACK", reply = "I'll warn 'em, pal, but I'd rather not have to, because broken Bruisers cost more than broken chairs.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

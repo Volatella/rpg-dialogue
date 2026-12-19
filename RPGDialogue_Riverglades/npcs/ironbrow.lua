@@ -74,7 +74,7 @@ P:NPC {
     dd_quiet = {
       lines = { { id = "dq_default", text = "Noticed? I've had time tae point the mortar on the east wall properly, which I've been meanin' tae do for six years. It won't last, mind; the Hammer always comes back, so I'm buildin' while I can." } },
       choices = {
-        { text = "Then build it higher. They'll be back.", next = "BACK", reply = "Aye, that's the plan, an' a dull one, but dull walls are the ones that stand.", fx = { align = { order = 1 } } },
+        { text = "Then build it higher. They'll be back.", next = "BACK", reply = "That's the plan, an' a dull one, but dull walls are the ones that stand.", fx = { align = { order = 1 } } },
         { text = "Walls won't end it. Someone should take the fight up the ridge.", next = "BACK", reply = "Ye'd need more riders than Demar's got, but I'll not argue if ye want tae try. I'll keep the wall up behind ye either way.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

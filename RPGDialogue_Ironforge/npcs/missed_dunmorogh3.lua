@@ -195,7 +195,7 @@ P:NPC {
       },
     },
     nsh_light = {
-      lines = { { id = "nsh_light_l", text = "Aye, that's the oath, near enough word fer word. But the Light doesnae send supplies, nor tell ye which hills the Dark Irons are hidin' in. A knight still needs someone tae answer tae on this side o' the grave, an' I've seen the other side today, so I'd ken." } },
+      lines = { { id = "nsh_light_l", text = "Near enough word fer word, that's the oath. But the Light doesnae send supplies, nor tell ye which hills the Dark Irons are hidin' in. A knight still needs someone tae answer tae on this side o' the grave, an' I've seen the other side today, so I'd ken." } },
       choices = {
         { text = "Then answer to both, as best you can.", next = "BACK", reply = "I've been doin' it all along, I suppose. It's good tae hear it said plainly.", fx = { affinity = 1 } },
         { text = "Let's talk of something else.", next = "BACK" },
@@ -293,7 +293,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I'm a paladin o' Ironforge, sworn tae the Silver Hand. Muiredon Battleforge an' I have watched each other's backs fer years." } },
+    background = { { id = "tp_bg", text = "I swore my oath tae the Silver Hand here in Ironforge. Muiredon Battleforge an' I have watched each other's backs fer years." } },
     dark_iron = { { id = "tp_di", text = "They're spyin' on Ironforge from the hills below Helm's Bed Lake. I've the wounds tae prove it, if the Senate wants a look." } },
     _none = { { id = "tp_none", text = "I cannae help ye wi' that, {class}, my wits are still half in the snow. Ask Tiza Battleforge in the Mystic Ward." } },
   },
@@ -470,7 +470,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a good face at the feast! Sit down, {class}, an' take the seat nearest the fireworks, for ye've earned the best view." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. There's food on the table an' a seat for all, but I'll ask ye tae keep yer hands off my crates." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Welcome, I suppose. There's food on the table an' a seat for all, but I'll ask ye tae keep yer hands off my crates." },
     { id = "g_default", text = "A good Harvest Festival tae ye, {class}! Take a seat at the table, an' spare a thought fer those who cannae." },
     { id = "g_active", when = { questActive = TODO_QUEST("Honoring a Hero") }, text = "Have ye been tae the tomb yet? It's a hard road north, I ken, but it's a road worth walkin' at this time o' year." },
     { id = "g_done", when = { questDone = TODO_QUEST("Honoring a Hero") }, text = "Ye went tae Uther's Tomb an' paid yer respects, I hear. That was well done, {class}, an' the Lightbringer would have thought so too." },

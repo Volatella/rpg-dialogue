@@ -55,7 +55,7 @@ P:NPC {
       },
     },
     op_league_1 = {
-      lines = { { id = "op_league_r1", text = "Now there's a League {g:lad|lass} in the makin'! Go tae the Hall o' Explorers an' say that tae Magellas; he'll have ye diggin' by supper." } },
+      lines = { { id = "op_league_r1", text = "Ha! Spoken like a League {g:lad|lass} in the makin'! Go tae the Hall o' Explorers an' say that tae Magellas; he'll have ye diggin' by supper." } },
       choices = { { text = "Let's speak of something else, Brohann.", next = "BACK" } },
     },
     op_league_2 = {
@@ -67,7 +67,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else, Brohann.", next = "BACK" } },
     },
     op_league_4 = {
-      lines = { { id = "op_league_r4", text = "Now there's a true {g:son|daughter} o' Khaz Modan talkin'. The stone remembers us, an' one day we'll read every word o' what it remembers." } },
+      lines = { { id = "op_league_r4", text = "Aye, that's a true {g:son|daughter} o' Khaz Modan talkin'. The stone remembers us, an' one day we'll read every word o' what it remembers." } },
       choices = { { text = "Let me ask you about something else, Brohann.", next = "BACK" } },
     },
     hello = {
@@ -159,7 +159,7 @@ P:NPC {
       lines = { { id = "tb_default", text = "Ye sound like my mother. Aye, some places hold things best left alone, but if nobody looks, nobody learns what's dangerous until it comes lookin' fer us." },
       },
       choices = {
-        { text = "You're right. Knowledge protects us.", next = "BACK", reply = "Aye, that's the Explorers' League creed, near enough, an' I'll drink tae ye fer sayin' it without bein' paid to.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "You're right. Knowledge protects us.", next = "BACK", reply = "Ha! That's the Explorers' League creed, near enough, an' I'll drink tae ye fer sayin' it without bein' paid to.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "And some knowledge is better left with the dead.", next = "BACK", reply = "Ye an' my mother both, then. Maybe the pair o' ye are right, but I've never yet left a door unopened an' I'm too old tae start now.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

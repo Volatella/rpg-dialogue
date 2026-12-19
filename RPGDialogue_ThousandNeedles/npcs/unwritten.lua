@@ -2154,7 +2154,7 @@ P:NPC {
       },
     },
     festival = {
-      lines = { { id = "f_default", text = "It is the turning of the year beneath the moon, when the elders of every people are honoured. In Moonglade the druids keep the great celebration, and Elune lets the old spirits linger near their descendants for a while." } },
+      lines = { { id = "f_default", text = "We mark the turning of the year beneath the moon, when the elders of every people are honoured. In Moonglade the druids keep the great celebration, and Elune lets the old spirits linger near their descendants for a while." } },
       choices = {
         { text = "Is it true the elders gather in Moonglade?", next = "moonglade" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -2348,7 +2348,7 @@ P:NPC {
     },
     xgalak = {
       lines = {
-        { id = "x_xgalak", text = "Some of the elders say we must drive them from the Needles entirely, and others say we must only hold the mesas and let the canyons be. I have not decided which is wiser." },
+        { id = "x_xgalak", text = "Certain elders say we must drive them from the Needles entirely, and others say we must only hold the mesas and let the canyons be. I have not decided which is wiser." },
       },
       choices = {
         { text = "Drive them out. The Needles belong to the tauren.", next = "BACK", reply = "Many braves would cheer you for that. I am not sure I would.", fx = { align = { light = -1 } } },

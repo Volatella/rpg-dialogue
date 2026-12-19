@@ -146,7 +146,7 @@ P:NPC {
   topics = {
     lakeshire = { { id = "tp_xlakeshire", text = "Home. Blue water and green hills, nothing like this." } },
     dreadmaul = { { id = "tp_xdreadmaul", text = "Ogres. Big, angry and hungry. Stay off the north road at night." } },
-    background = { { id = "tp_bg", text = "I'm a soldier of the Nethergarde garrison, and I've stood this wall longer than I care to count." } },
+    background = { { id = "tp_bg", text = "I've stood this wall for the Nethergarde garrison longer than I care to count." } },
     _none = { { id = "tp_none", text = "Couldn't tell you. Ask the quartermaster, he knows everything that passes the gate." } },
   },
 }
@@ -164,7 +164,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a capable face. You're welcome at Nethergarde, and I'll see the north road lads hear your name." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Report to the quartermaster if you must be here, and stay out of my soldiers' way." },
-    { id = "g_default", text = "You're not one of mine, so you must be a volunteer, a merchant or a fool. Which is it, then?" },
+    { id = "g_default", text = "I don't know your face, so you must be a volunteer, a merchant or a fool. Which is it, then?" },
     { id = "g_back", when = { metBefore = true }, text = "Back at the Keep, I see. If you're here to help, report to the quartermaster, and if you're here to talk, be brief." },
   },
   notice = {
@@ -228,7 +228,7 @@ P:NPC {
       },
       choices = {
         { text = "A soldier's word to his commander is worth more than his sword.", next = "BACK", reply = "Well said. Discipline is what keeps the Portal from becoming an open door.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "A clever soldier lies to his officers and lives longer.", next = "BACK", reply = "Then I'll be watching you closely, and so will my sergeants, I assure you.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A clever soldier lies to his officers and lives longer.", next = "BACK", reply = "Noted. I'll be watching you closely, and so will my sergeants, I assure you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -333,7 +333,7 @@ P:NPC {
     lakeshire = { { id = "yblanethergardeofficer4", text = "Home. My father fishes the lake still, I hope." } },
     kirin_tor = { { id = "tp_xkirin_tor", text = "Clever folk who think soldiers are furniture." } },
     dark_portal = { { id = "tp_xdark_portal", text = "Dead and broken. I'll keep watching it anyway." } },
-    background = { { id = "tp_bg", text = "I'm an officer of Stormwind's army, posted to Nethergarde, and I intend to bring every one of my soldiers home." } },
+    background = { { id = "tp_bg", text = "Stormwind's army posted me to Nethergarde, and I intend to bring every one of my soldiers home." } },
     _none = { { id = "tp_none", text = "Not my concern. Take it to the quartermaster." } },
   },
 }
@@ -482,7 +482,7 @@ P:NPC {
   topics = {
     dark_portal = { { id = "tp_xdark_portal", text = "A wound in the world. I pray over it every night." } },
     cathedral_of_light = { { id = "tp_xcathedral_of_light", text = "Home, and a long way from this dust." } },
-    background = { { id = "tp_bg", text = "I'm a cleric of the Church of the Holy Light, sent to tend the garrison at Nethergarde." } },
+    background = { { id = "tp_bg", text = "I tend the garrison at Nethergarde in the name of the Holy Light." } },
     _none = { { id = "tp_none", text = "The Light hasn't shown me that, child. Ask the officers." } },
   },
 }
@@ -628,7 +628,7 @@ P:NPC {
   topics = {
     dreadmaul = { { id = "tp_xdreadmaul", text = "Ogres with clubs and no manners. They think the ore's theirs." } },
     stormwind = { { id = "tp_xstormwind", text = "Late with the pay and short with the timber." } },
-    background = { { id = "tp_bg", text = "I'm the foreman of the Nethergarde mines, and I've been digging since before I could grow a beard." } },
+    background = { { id = "tp_bg", text = "I've been digging since before I could grow a beard, and now I run the Nethergarde mines." } },
     _none = { { id = "tp_none", text = "Don't know, don't care, got carts to move." } },
   },
 }
@@ -645,7 +645,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back to see me! Sit, friend, that gives me a good excuse to set this pick down a while." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Go bother the foreman, friend, because I've a quota to meet and no time for your sort." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Not now. Go bother the foreman, friend, because I've a quota to meet and no time for your sort." },
     { id = "g_default", text = "Oh, a visitor! Talk slow, friend, it gives me a reason to rest my arms." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! Nobody comes back to the mines unless they owe somebody money." },
   },
@@ -758,7 +758,7 @@ P:NPC {
       },
     },
     how = {
-      lines = { { id = "hw_default", text = "I was a miner in the hills above Goldshire until the Defias took the mines, and the army said they'd pay a man to dig here instead. I didn't ask enough questions, I suppose." } },
+      lines = { { id = "hw_default", text = "I dug in the hills above Goldshire until the Defias took the mines, and the army said they'd pay a man to dig here instead. I didn't ask enough questions, I suppose." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     strange = {
@@ -803,7 +803,7 @@ P:NPC {
     mary = { { id = "yblanethergardeminer4", text = "My wife, in Goldshire. She bakes the best bread in Elwynn." } },
     goldshire = { { id = "tp_xgoldshire", text = "Home. I miss the smell of the bakery more than anything." } },
     defias = { { id = "tp_xdefias", text = "They took my old mine. I'll not forgive them for it." } },
-    background = { { id = "tp_bg", text = "I'm a Stormwind miner, far from home, digging for the Keep." } },
+    background = { { id = "tp_bg", text = "Stormwind's a long way off, and here I am digging for the Keep." } },
     _none = { { id = "tp_none", text = "Couldn't say, friend. I only see the inside of a mine." } },
   },
 }

@@ -231,7 +231,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "{name}, you're back! Wonderful, wonderful, I've recalibrated the goggles three times since you left, and I've been longing to show you the results." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the wires, please, and please don't touch the coil, which is only very nearly stable, as you know." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah! Mind the wires, please, and please don't touch the coil, which is only very nearly stable, as you know." },
     { id = "g_default", text = "Ah, hello! Mind the wires, please; that coil is very nearly stable." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, my favourite test subject! Good, good, I've recalibrated twice since you left, so everything should only explode a little." },
     { id = "g_goggles", when = { questActive = TODO_QUEST("Sunken Treasure") }, text = "How are the goggles working? Adjustments can be made if necessary, and I'll need them back when you're done." },
@@ -782,7 +782,7 @@ P:NPC {
     },
   },
   topics = {
-    _none = { { id = "tp_none", text = "I don't know, and I find I don't much care." } },
+    _none = { { id = "tp_none", text = "No answer, and I find I don't much care." } },
   },
 }
 
@@ -1357,7 +1357,7 @@ P:NPC {
     },
     camps = {
       lines = {
-        { id = "cm_default", text = "You are an orc, so you know, or your father knows. They fed us grey porridge from a trough and we were too dull to care, and that is the part that shames me, more than the walls." },
+        { id = "cm_default", text = "An orc. Then you know, or your father knows. They fed us grey porridge from a trough and we were too dull to care, and that is the part that shames me, more than the walls." },
       },
       choices = {
         { text = "The shame belongs to the ones who built the walls.", next = "camps_now" },
@@ -1825,7 +1825,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite customer! I've a fresh load just in over the Thandol Span, and you get first pick." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. You'll pay full price, and I'll not be hearing any haggling." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, are ye? You'll pay full price, and I'll not be hearing any haggling." },
     { id = "g_default", text = "Thread, flux, vials and dye, friend, and every bit of it carried over the Thandol Span on my own mule." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more? I thought you might be, since there's no one else to buy from." },
     { id = "g_craft", when = { profession = { "Tailoring", "Blacksmithing", "Leatherworking", "Alchemy", "Engineering" } }, text = "A craftsman! Then you'll appreciate a tradesman who keeps the right goods dry." },
@@ -2092,7 +2092,7 @@ P:NPC {
       },
     },
     fr_ho_go = {
-      lines = { { id = "fr_ho_go_l", text = "You sound like Merren, and you're both likely right. One more season, I keep saying, until the League holds the Basin. After that I'll take my racks home and cure hides on my own roof, leaks and all." } },
+      lines = { { id = "fr_ho_go_l", text = "Merren says the same, and you're both likely right. One more season, I keep saying, until the League holds the Basin. After that I'll take my racks home and cure hides on my own roof, leaks and all." } },
       choices = {
         { text = "Hold yourself to that season.", next = "BACK", reply = "I'll try, though I've promised it twice already.", fx = { affinity = 1 } },
         { text = "Something else, Androd.", next = "BACK" },

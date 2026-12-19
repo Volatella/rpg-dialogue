@@ -317,7 +317,7 @@ P:NPC {
   topics = {
     cenarius = { { id = "ytp_cenarius", text = "Cenarius is my father, and the father of all the keepers. His spirit walks in the forests still." } },
     charred_vale = { { id = "ytp_charred_vale", text = "The Charred Vale was a forest. The goblins burned it, and the wind still carries the ash." } },
-    background = { { id = "tp_bg", text = "I am a keeper of the grove, and this gate is my charge. I have had no other since the forest was whole." } },
+    background = { { id = "tp_bg", text = "This gate has been my charge since the forest was whole, and I have had no other." } },
     venture_company = { { id = "tp_vc", text = "Goblins who cut and burn for coin. The Windshear Crag is their doing." } },
     _none = { { id = "tp_none", text = "That is not a matter for the gate. Ask Keeper Albagorm within." } },
   },

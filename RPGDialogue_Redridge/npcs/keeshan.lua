@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I spent weeks in a Blackrock cell listening to their warlocks work on the other prisoners. Don't come any closer than you are." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "That smell was in the camp every night before someone started screaming. I'll talk to you, but from here." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've never once given me cause, and I've been waiting for it. Maybe I can stop waiting soon, but not today." },
-    { id = "g_op_warchief", when = { opinion = { topic = "warchief", stance = "trust" } }, text = "You're the one who thinks Thrall's worth talking to. I've been chewing on that since, and I've not decided you're wrong." },
+    { id = "g_op_warchief", when = { opinion = { topic = "warchief", stance = "trust" } }, text = "So you think Thrall's worth talking to. I've been chewing on that since, and I've not decided you're wrong." },
     { id = "g_cell", when = { ["not"] = { questDone = TODO_QUEST("Missing In Action") } }, text = "You took your time, but it doesn't matter now. You're here." },
     { id = "g_after", when = { questDone = TODO_QUEST("Missing In Action") }, text = "There's my escort, still standing, I see. Good, so am I." },
     { id = "g_blackrock_resolved", when = { thread = { id = "blackrock_down", state = "resolved" } }, text = "Word's come down from Morgan's Vigil that the Spire's lost three of its masters and fewer orcs are coming over the passes. I've slept through two nights running since I heard, and I'd forgotten I could." },

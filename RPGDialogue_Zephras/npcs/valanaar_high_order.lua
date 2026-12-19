@@ -279,7 +279,7 @@ P:NPC {
       },
       fail = {
         { id = "f1", text = "I am Supreme Magister, and I'm flattered daily by scholars who want a larger study. You'll have to bring me something more useful than compliments." },
-        { id = "f2", text = "That is the sort of thing people say before they ask for the Order's secrets. I'd advise you to save your breath and earn them instead." },
+        { id = "f2", text = "People say that sort of thing before they ask for the Order's secrets. I'd advise you to save your breath and earn them instead." },
       },
     },
     taunt = {
@@ -398,7 +398,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm so glad! Winds' tidings, friend; you always seem to bring good news with you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Forgive me, I'm very busy with my pages, so please be quick if you can." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, um, hello. Forgive me, I'm very busy with my pages, so please be quick if you can." },
     { id = "g_default", text = "Oh! Forgive me, I was miles away. Winds' tidings." },
     { id = "g_active", tags = { "news" }, when = { questActive = TODO_QUEST("The Missing Scholar") }, text = "Any word? Anything at all? Even a page would help." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Missing Scholar") }, text = "Ah, it's you. Thank you again, for everything you found." },
@@ -764,7 +764,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Label everything. I've seen apprentices drink a reagent they mistook for tea, and it is not a pretty sight." } },
     two_orders = { { id = "tp_orders", text = "The Windshapers ask the leaf's permission. I ask the leaf what it's made of. Draw your own conclusions." } },
     windstones = { { id = "tp_stones", text = "I've tried distilling one, and I've a scar on my wrist to show for it. Don't." } },
-    _none = { { id = "tp_none", text = "I don't know, and I've a batch on the flame. Ask someone with less to do." } },
+    _none = { { id = "tp_none", text = "No idea, and I've a batch on the flame. Ask someone with less to do." } },
   },
 }
 
@@ -877,7 +877,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Othesia Evengale, tailor, and yes, this is my house, and yes, I teach here, because a workshop costs windstones I'd rather spend on thread. What can I do for you?" },
       },
       again = {
-        { id = "h_again", text = "I'm only hemming, so sit and talk." },
+        { id = "h_again", text = "A hem doesn't need my ears, so sit and talk." },
         { id = "h_again2", text = "My needle can listen." },
       },
       choices = {

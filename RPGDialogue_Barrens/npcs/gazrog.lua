@@ -95,7 +95,7 @@ P:NPC {
       lines = { { id = "tr_default", text = "Find the silver first, and the truth will be lying next to it. Thork, who keeps the Crossroads, wants me to write it off and I won't, because the guards would never trust that strongbox again." } },
       choices = {
         { text = "The guards earned that silver. It comes back.", next = "BACK", reply = "Good, because that's the only answer the guards will accept. Bring it back to this strongbox, and I'll count every coin of it in front of them.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let it go. Pay them from somewhere else.", next = "BACK", reply = "You sound like Thork, and I've already told Thork no. Pay a guard from some other purse and he learns that his own pay was never safe.", fx = { align = { order = -1 } } },
+        { text = "Let it go. Pay them from somewhere else.", next = "BACK", reply = "That's Thork's argument, and I've already told Thork no. Pay a guard from some other purse and he learns that his own pay was never safe.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -151,7 +151,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm an orc who keeps a strongbox and a tower. I was good at it until the lizards came." } },
+    background = { { id = "tp_bg", text = "I keep a strongbox and a tower. I was good at it until the lizards came." } },
     advice = { { id = "tp_ad", text = "Lock your valuables in a vault, not a tower. Raptors can climb, as I found out the hard way." } },
     centaur = { { id = "tp_centaur", text = "The Kolkar raid caravans out west, and at least nobody blames them for the silver. I'd still rather fight them than face the unpaid guards again." } },
     quilboar = { { id = "tp_quilboar", text = "The Razormane come up the road and test our walls like they think we won't notice. We notice, and we have arrows enough for all of them." } },

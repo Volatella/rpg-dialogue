@@ -207,7 +207,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I'm the cook at the Lion's Pride. I've been in this back room so long the smoke's in my hair for good." } },
+    background = { { id = "tp_bg", text = "Every meal at the Lion's Pride comes out of this back room, and I've been in it so long the smoke's in my hair for good." } },
     advice = { { id = "tp_ad", text = "Eat before you fight, not after. Hungry folk make bad choices, and dead folk make none." } },
     camping = { { id = "tp_camping", text = "A fire's the heart of any camp, and any cook can build one. Everything else just sits around it.", next = "camp" } },
     lions_pride = { { id = "tp_lions", text = "Farley owns it, Melika runs it, and I feed it. Ask anyone which of us they'd miss first." } },
@@ -265,7 +265,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Once, a boy near the Stonefields grabbed a roll and ran, and I shouted so loud the whole farm came out to see. I didn't chase him, because he looked hungry, and I left a loaf on the fence post the next week as well." } },
       choices = {
-        { text = "That was kind, Kira. He'll remember it.", next = "BACK", reply = "I hope so, and I hope he's eating better now. The farms have hard winters.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That was kind, Kira. He'll remember it.", next = "BACK", reply = "He might, and I hope he's eating better now. The farms have hard winters.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You'll have every boy in Elwynn robbing you now.", next = "BACK", reply = "They'd have to be quicker than that one, and most of them aren't. I'll risk it.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Kira.", next = "BACK" },
       },
@@ -742,7 +742,7 @@ P:NPC {
           text = "Are you a mage? Can you make fish jump out of the water? That would be the best way to fish there is." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You're a warrior! Could you hit the water and make the fish come up stunned? I saw a man do that once, nearly." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Is that your pet, hunter? Can your animal catch fish? Mine can't, because I haven't got one, but if I did it would." },
-        { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "You're a night elf! Can you talk to fish? Because if you can, tell them I've got a worm and it's a good one." },
+        { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf! Can you talk to fish? Because if you can, tell them I've got a worm and it's a good one." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "You look like someone who knows real tricks. You couldn't make the fish bite, could you? I'm not saying I'd want you to, but I'm not saying I wouldn't." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Are you a shaman? Do your water spirits know where the fish are? Because they aren't in Crystal Lake today." },
       },

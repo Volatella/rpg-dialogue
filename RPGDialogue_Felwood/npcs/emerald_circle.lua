@@ -37,7 +37,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr_kk_default", text = "Patience, mostly, and a strong stomach, and a willingness to sit with a furbolg who'd rather bite you than talk. The Emerald Circle doesn't care whether you came from Darnassus or Thunder Bluff, only whether you'll stay when the Deadwood come howling over the ridge." } },
       choices = {
-        { text = "I'll stay. This forest needs druids who stay.", next = "BACK", reply = "You're the third this year to say so, and I'm hoping you'll be the first who means it. There's a bedroll by the east wall.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll stay. This forest needs druids who stay.", next = "BACK", reply = "That makes three this year who've said so, and I'm hoping you'll be the first who means it. There's a bedroll by the east wall.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll help, but I won't die for a lost forest.", next = "BACK", reply = "Honest, at least, and honesty's in short supply out here. Help, then, and leave when you must; the forest won't hold it against you, and neither will I.", fx = { align = { honor = -1 } } },
         { text = "How is it the Circle's cities send so few?", next = "d_circle2" },
         { text = "I had something else on my mind.", next = "BACK" },

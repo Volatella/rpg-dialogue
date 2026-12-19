@@ -178,7 +178,7 @@ P:NPC {
         { id = "il_default", text = "On good days I do. On bad days I think it's simply what I am now, and that there's no cure coming, and I fight anyway. Which do you believe, {class}?" },
       },
       choices = {
-        { text = "It's a sickness, and the Light can ease it.", next = "BACK", reply = "I hope you're right, and I'll pray on the good days that you are. Until then I'll keep fighting and let the Light decide what I am.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "It's a sickness, and the Light can ease it.", next = "BACK", reply = "Light grant you're right, and I'll pray on the good days that you are. Until then I'll keep fighting and let the Light decide what I am.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "It's what we are. No cure, and no shame either.", next = "BACK", reply = "There's a hard sort of peace in that, and on the bad days I find I share it. No shame, then, only the work, and plenty of it.", fx = { align = { light = -1 } } },
       },
     },

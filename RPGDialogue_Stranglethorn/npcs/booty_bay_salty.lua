@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite trouble, back again! Sit down, friend; I'll pour you a drink, and I'll even tell you the truth for once." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Sit if you must, but I've a sharp tongue tonight and I don't intend to blunt it for your sake." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, is it? Sit if you must, but I've a sharp tongue tonight and I don't intend to blunt it for your sake." },
     { id = "g_flirt", when = { flirt = true, chance = 0.4 }, text = "Well, look who washed in on the tide, and looking far better than most of what the tide brings. Sit down before somebody uglier takes the stool." },
     { id = "g_flirt_warm", when = { flirt = true, npcFlagBefore = "flirt_warm" }, text = "There's my favourite trouble! I told Deeg you'd be back, and he bet me a pinch of snuff you'd lost your nerve." },
     { id = "g_flirt_cool", when = { flirt = true, npcFlagBefore = "flirt_declined", chance = 0.5 }, text = "Pull up a stool, friend. I'll mind my tongue tonight, which you should know is a great sacrifice for a pirate." },
@@ -483,7 +483,7 @@ P:NPC {
 
     origin = {
       lines = {
-        { id = "or_default", text = "I was a deckhand on a Menethil cargo ship, and the Bloodsail took her off the Savage Coast. The Blackwater took her back, and they offered me a berth, and I thought it beat swimming home." },
+        { id = "or_default", text = "I crewed a Menethil cargo ship as a deckhand, and the Bloodsail took her off the Savage Coast. The Blackwater took her back, and they offered me a berth, and I thought it beat swimming home." },
         { id = "or_dwarf", when = { race = "Dwarf" }, text = "Same as most of us who go to sea, cousin, which is that I got tired of looking at rock walls. I sailed out of Menethil, got taken by the Bloodsail, got rescued by the Blackwater and never quite found the time to leave." },
       },
       choices = {
@@ -1142,7 +1142,7 @@ P:NPC {
       lines = { { id = "rlwr_default", text = "Wrong? Sweetheart, those relics are just sitting in the dark collecting dust, and I'm giving 'em a second life in a nice collector's case. That's practically charity, and I'm only taking a small fee for my trouble." } },
       choices = {
         { text = "History belongs where it was found.", next = "BACK", reply = "Where it was found, it's just a spider's paperweight, sweetheart. I'll respect history right up until somebody pays me for it.", fx = { align = { honor = 1 } } },
-        { text = "Relics rotting in the dark help nobody. Sell them.", next = "BACK", reply = "Now that's a customer with vision! History's no good to anybody in the dark, and it looks lovely on a velvet cushion.", fx = { align = { honor = -1 } } },
+        { text = "Relics rotting in the dark help nobody. Sell them.", next = "BACK", reply = "Vision! I love a customer with vision! History's no good to anybody in the dark, and it looks lovely on a velvet cushion.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

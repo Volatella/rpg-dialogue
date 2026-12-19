@@ -80,7 +80,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The elders trust slowly and have reason to, but the humans of this city have treated me fairly, and I say so in my letters home. Whether Stormwind remembers us when the orcs push deeper into Ashenvale is another question, and I can't answer it from here." } },
       choices = {
-        { text = "Stormwind will keep its word, Lilyssia. I believe that.", next = "BACK", reply = "I hope you are right. I will write that a druid of the Circle believes it, and my elders will take note.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Stormwind will keep its word, Lilyssia. I believe that.", next = "BACK", reply = "Elune grant you are right. I will write that a druid of the Circle believes it, and my elders will take note.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "We shouldn't wait on human promises. We'll guard Ashenvale ourselves.", next = "BACK", reply = "My sisters say so, and perhaps they are right. Still, I would rather we stood together.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -379,7 +379,7 @@ P:NPC {
     why2 = {
       lines = { { id = "w2_default", text = "More each season, though some of the humans still stare, and some of my own people still wonder why we came at all. I believe we must learn each other, or neither of us will survive what comes next." } },
       choices = {
-        { text = "The alliance makes us both stronger.", next = "BACK", reply = "I hope more of both our peoples come to believe it. There are still elves in Darnassus who think Stormwind smells of smoke.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "The alliance makes us both stronger.", next = "BACK", reply = "Would that more of both our peoples believed it. There are still elves in Darnassus who think Stormwind smells of smoke.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Each people should look after its own first.", next = "BACK", reply = "Some of my people agree with you, and some of yours. I would rather we learned each other.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -469,7 +469,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll sew for protection, not for anything darker.", next = "BACK", reply = "A noble purpose, darling. I'll teach you the stitch with pleasure.", fx = { align = { light = 1 } } },
-        { text = "The purpose is mine, Georgio. The stitch is enough.", next = "BACK", reply = "Then I'll teach you the stitch and not ask, darling. That's the arrangement.", fx = { align = { light = -1 } } },
+        { text = "The purpose is mine, Georgio. The stitch is enough.", next = "BACK", reply = "The stitch it is, darling, and I'll not ask. That's the arrangement.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -595,7 +595,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back for more thread? I've kept a spool of the good silk aside, because I thought you might be." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Thread and dye are on the shelf behind me, so help yourself." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Thread and dye are on the shelf behind me, so help yourself." },
     { id = "g_default", text = "Thread, dye and patterns, all on the shelf behind me. What do you need?" },
     { id = "g_back", when = { metBefore = true }, text = "Back for more thread? I thought you might be." },
   },
@@ -700,7 +700,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "The good ones do, by firelight, and they're very proud of it. The others bring them to Georgio and he lectures them for an hour, so I'd learn, if I were you." } },
       choices = {
-        { text = "Caring for one's own gear is part of the discipline.", next = "BACK", reply = "Now there's a paladin worth the name. Most of your order sends a squire.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Caring for one's own gear is part of the discipline.", next = "BACK", reply = "That's a paladin worth the name. Most of your order sends a squire.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My time's better spent fighting than sewing, Alexandra.", next = "BACK", reply = "Then Georgio will get your custom, and your hour of lecturing. I'd learn to sew.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -943,7 +943,7 @@ P:NPC {
     holy_light = { { id = "tp_holy_light", text = "Life is like a carefully woven cloth, and the Light is the thread that holds it together. I've told that to Georgio, and he said I should save it for a sampler." } },
     scourge = { { id = "tp_scourge", text = "The refugees from Lordaeron bring cloth with them, and some of it is the finest I've ever seen. I've learned more from the scraps they sell than from any book, and I wish it weren't so." } },
     background = { { id = "tp_bg", text = "Born to a family of tailors and apprenticed to Master Bolero. I mean to be an artisan myself, one day." } },
-    _none = { { id = "tp_none", text = "I don't know about that, I'm afraid, but ask me about stitches!" } },
+    _none = { { id = "tp_none", text = "Couldn't tell you, I'm afraid, but ask me about stitches!" } },
   },
 }
 
@@ -959,7 +959,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you! I've a new wand in, frost from tip to grip, and I thought of you straight away." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The wands are on the rack, so take your pick and don't wave them at me." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. The wands are on the rack, so take your pick and don't wave them at me." },
     { id = "g_default", text = "Wands! Fire, frost and shadow, every one made here in Stormwind. Take a look." },
     { id = "g_back", when = { metBefore = true }, text = "Has your wand been behaving itself?" },
   },
@@ -1153,7 +1153,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and the old things seem quieter for it. Come in; something has been waiting for you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Come in quietly, look if you must, and please don't disturb the shelves." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You may come in, quietly, look if you must, and please don't disturb the shelves." },
     { id = "g_default", text = "Come in quietly, please. Some of these old things don't care for noise." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back. Something on my shelves must have called to you." },
   },
@@ -1388,7 +1388,7 @@ P:NPC {
       big = true,
       lines = { { id = "wym_default", text = "Deep sleeves for reagents, a collar that won't catch a spark and a hem they can run in, though they never ask for that last one until they've had to run. The Kirin Tor wore violet so the world would know them, and I always ask a mage whether they want to be known or want to get home." } },
       choices = {
-        { text = "Violet. Let them know a mage is coming.", next = "BACK", reply = "Then I'll cut it bold and line it well, and I'll pray it's fireproof enough for the attention.", fx = { align = { honor = 1 } } },
+        { text = "Violet. Let them know a mage is coming.", next = "BACK", reply = "I'll cut it bold and line it well, and pray it's fireproof enough for the attention.", fx = { align = { honor = 1 } } },
         { text = "Plain cloth. Nobody should see me coming.", next = "BACK", reply = "A sensible choice, and a rogue's one, though I'd never say so in the Sanctum.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Wynne.", next = "BACK" },
       },

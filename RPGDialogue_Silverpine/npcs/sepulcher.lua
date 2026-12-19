@@ -141,7 +141,7 @@ P:NPC {
       },
       choices = {
         { text = "Drive them out of Silverpine. Ambermill and Pyrewood both.", next = "BACK",
-          reply = "That is the order I would give, if I had the deathstalkers to spare. Bring me heads from Ambermill and you'll find the Sepulcher grateful.",
+          reply = "I would give that order myself, if I had the deathstalkers to spare. Bring me heads from Ambermill and you'll find the Sepulcher grateful.",
           fx = { affinity = 1, align = { order = -1 }, opinion = { humans = "hate" } } },
         { text = "Watch them, but don't start a war the Horde can't finish.", next = "BACK",
           reply = "Prudent, and very like a living strategist. I'll watch them, and when the Dark Lady decides the time has come, I'll stop watching.",
@@ -330,7 +330,7 @@ P:NPC {
     },
     confide = {
       { id = "cf_1", text = "I lost more deathstalkers to Shadowfang Keep than I've admitted to the Undercity. The ones I did report, I reported as missing, because missing sounds like something I might yet fix." },
-      { id = "cf_2", text = "I was a forester in Silverpine before the plague, and I walked these roads with a bow and a lantern. I know every trail Arugal's wolves use, because I cut half of them myself." },
+      { id = "cf_2", text = "Long before the plague I worked Silverpine as a forester, and I walked these roads with a bow and a lantern. I know every trail Arugal's wolves use, because I cut half of them myself." },
     },
     trust = {
       { id = "tr_1", text = "Trust Shadow Priest Allister to know things, and Dalar Dawnweaver to know poisons. Trust the deathstalkers when they come back, and worry when they don't." },
@@ -346,8 +346,8 @@ P:NPC {
       { id = "wy_2", text = "Whatever Dalaran's wizards are building at Ambermill. Mages don't guard a village that closely unless they're making something they'll regret." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Arugal's head on a pike over the Sepulcher's gate, and the forest quiet enough to hear the river again." },
-      { id = "hp_2", text = "I hope the Dark Lady sends me enough soldiers to hold Silverpine without spending them faster than they arrive. That's all an Executor hopes for, if he's honest." },
+      { id = "hp_1", text = "I want Arugal's head on a pike over the Sepulcher's gate, and the forest quiet enough to hear the river again." },
+      { id = "hp_2", text = "If the Dark Lady sends me enough soldiers to hold Silverpine without spending them faster than they arrive, I'll be content. That's all an Executor hopes for, if he's honest." },
     },
     favor = {
       { id = "fv_1", text = "Kill worgen wherever you meet them and bring me word of anything that walks out of Shadowfang Keep. I want to know what Arugal is doing before he does it." },
@@ -502,7 +502,7 @@ P:NPC {
           text = "The trail leads to a lich called Thule Ravenclaw. Bethor Iceshard in the Undercity knew him once, so tread carefully." },
         { id = "h_samples", when = { metBefore = true }, text = "The samples spoiled again in the damp. Silverpine rots everything, which is ideal for some studies and infuriating for others." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Leave your spirits at the door. Don't call up any water spirits in here, because the damp is already ruining my samples of the Rot Hide sickness." },
-        { id = "h_druidcl", when = { class = "DRUID" }, text = "You're a druid, how fortunate. The Moonrage worgen and the spiders near Fenris Isle both interest me, and you'll know them better than my errand-runners." },
+        { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid? How fortunate. The Moonrage worgen and the spiders near Fenris Isle both interest me, and you'll know them better than my errand-runners." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "You've a sword on you. Do keep your blade sheathed in here, {class}, because the samples are fragile and I am out of patience with this damp." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "Robes and a holy book. If you've come to bless my work, don't bother, because it does its job very well without anyone's god." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "You glow, and I'll ask you not to. Keep your hands to yourself in here, if you'd be so kind, because the Light and this damp are both ruinous to my reagents, and I can't replace them until the next bat flies in." },
@@ -1171,7 +1171,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back to the crypt, and welcome! Your slab's made up, I mean your bed, and I've kept the chair nearest the fire free for you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. There's a slab free, a bed I mean, and you can find it yourself." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mm. Back again. There's a slab free, a bed I mean, and you can find it yourself." },
     { id = "dp_pt_any", when = { party = true }, text = "You bring company to the Sepulcher. They'll find it quiet here, and I promise the quiet is mostly harmless." },
     { id = "g_inn", text = "Come in out of the pines. There's a chair by the fire, and nothing in here bites, mostly." },
     { id = "g_home", when = { homeInn = { "The Sepulcher" } }, text = "Back to the crypt, are you? Your slab's made up, I mean your bed; it's habit." },

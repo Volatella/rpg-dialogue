@@ -314,7 +314,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I was a soldier, and I am a keeper of small beasts now. Say what you like about it, but say it from over there." } },
+    background = { { id = "tp_bg", text = "I soldiered once, and now I keep small beasts. Say what you like about it, but say it from over there." } },
     zastysh = { { id = "y_tp_zas", text = "Zas'Tysh keeps the stranger beasts. Ask him about the roaches if you have an afternoon." } },
     hillsbrad = { { id = "y_tp_hb", text = "Hillsbrad has green fields and old ghosts. I left some of both there." } },
     _none = { { id = "tp_none", text = "I do not know. Ask Zas'Tysh, though he will likely tell you about his beasts instead." } },
@@ -471,7 +471,7 @@ P:NPC {
         { id = "xwild_default", text = "Some would, and some of these could not live a day out there with a broken wing or a gnawed leg. What do you think, {class}?" },
       },
       choices = {
-        { text = "The strong survive. Coddling them makes them weak.", next = "BACK", reply = "That is the old way, but the weak ones make Orgrimmar smile, and that is worth something.", fx = { align = { light = -1 } } },
+        { text = "The strong survive. Coddling them makes them weak.", next = "BACK", reply = "So says the old way, but the weak ones make Orgrimmar smile, and that is worth something.", fx = { align = { light = -1 } } },
         { text = "Caring for the weak is worthy work.", next = "BACK", reply = "Tell that to Tharl, and watch his face try not to agree.", fx = { align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -767,7 +767,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I am a scout of Orgrimmar. I walk, I watch, and I shout when it is needed." } },
+    background = { { id = "tp_bg", text = "Orgrimmar sends me out to scout. I walk, I watch, and I shout when it is needed." } },
     burning_blade = { { id = "tp_bb", text = "Demon worshippers, hiding among our own. Ask in Grommash Hold if you want to hunt them." } },
     thrall = { { id = "tp_x_thrall", text = "The Warchief walks his own city at night sometimes, and I am the one who pretends not to see him." } },
     _none = { { id = "tp_none", text = "I cannot say, and I cannot stop to think on it. Ask a guard who is standing still." } },
@@ -930,7 +930,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I scouted the Barrens before the city was built, and now I scout the city. The ground is flatter and the company is worse." } },
     advice = { { id = "tp_x_advice", text = "Know two ways out of any street you walk into, {class}. The city taught me that, and so did the war." } },
-    _none = { { id = "tp_none", text = "That is not on my round, {class}. Ask at Grommash Hold." } },
+    _none = { { id = "tp_none", text = "My round doesn't go there, {class}. Ask at Grommash Hold." } },
   },
 }
 
@@ -1061,7 +1061,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I was a soldier until a spear ended my marching. Now I am the Warchief's voice in these streets, and I am heard." } },
+    background = { { id = "tp_bg", text = "A spear ended my marching days. Now I am the Warchief's voice in these streets, and I am heard." } },
     warsong = { { id = "tp_ws", text = "Hellscream's clan, in Ashenvale. They fell the trees that built this city, and the elves hate them for it." } },
     scourge = { { id = "tp_sc", text = "The Lich King's dead walk in the north of the eastern lands. The Forsaken hold them at the Bulwark." } },
     _none = { { id = "tp_none", text = "I carry word of war, {class}, and nothing else. Ask in Grommash Hold if it is not a battle." } },

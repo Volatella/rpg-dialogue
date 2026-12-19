@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite little bee returns! Come closer, come closer, Zenn has missed you terribly, and that's almost the truth." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Zenn remembers your face, little one, and Zenn has a very long memory for those who aren't nice to him." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ahh. Zenn remembers your face, little one, and Zenn has a very long memory for those who aren't nice to him." },
     { id = "g_hello", text = "Ah, a fresh face! Come closer, little one, I don't bite, whatever the Sentinels have told you." },
     { id = "g_bidding", when = { questActive = TODO_QUEST("Zenn's Bidding") }, text = "Fangs, feathers and silk, my busy little bee. Two of each, and quietly, if you please." },
     { id = "g_frog", when = { questDone = TODO_QUEST("Seek Redemption!") }, text = "You! You fed me those cones and smiled while you did it. I will have my vengeance, mark me." },

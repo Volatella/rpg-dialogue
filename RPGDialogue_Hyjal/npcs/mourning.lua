@@ -339,8 +339,8 @@ P:NPC {
       { id = "wy_2", text = "The cycle is out of balance up here, and a vulture notices that before anyone. Too many things refuse to die and too few stay dead, and I am growing thin on the difference." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to circle over Mourning's Rest one morning and find every soldier buried there lying quietly, as they ought to. Then I will take a very long nap." },
-      { id = "hp_2", text = "I hope the mortals on this mountain learn that death is a kindness when it comes properly. It would save me a great deal of explaining." },
+      { id = "hp_1", text = "One fine morning I mean to circle over Mourning's Rest and find every soldier buried there lying quietly, as they ought to. Then I will take a very long nap." },
+      { id = "hp_2", text = "If only the mortals on this mountain would learn that death is a kindness when it comes properly. It would save me a great deal of explaining." },
     },
     favor = {
       { id = "fv_1", text = "If you find a soldier's ring or token in the snow near Mourning's Rest, put it back on the grave you think it came from. The dead rest easier with their things, little meat." },

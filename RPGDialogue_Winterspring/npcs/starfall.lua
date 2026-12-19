@@ -206,7 +206,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a watcher of old stones, and Starfall is where I watch from. Anything more and I'd have to start keeping a diary." } },
+    background = { { id = "tp_bg", text = "Old stones are what I watch, and Starfall is where I watch from. Anything more and I'd have to start keeping a diary." } },
     advice = { { id = "tp_ad", text = "Don't go to Kel'Theril at night, and don't stay longer than you have to. The spirits there don't forgive company." } },
     highborne = { { id = "tp_hb", text = "Our ancestors, or some of them, and the ones who brought the sea down on all of us. Kel'Theril is one small piece of what they did." } },
     furbolgs = { { id = "tp_furb", text = "The Winterfall have gone bad lately, worse than the cold ever made them. Donova Snowden at the hot springs knows more of it than I do." } },

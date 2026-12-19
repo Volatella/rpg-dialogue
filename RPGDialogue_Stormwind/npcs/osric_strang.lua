@@ -368,7 +368,7 @@ P:NPC {
     xelf_listen = {
       big = true,
       lines = {
-        { id = "xh_listen", key = true, text = "Then I'll tell you what I tell nobody: I don't know what to do with that. If they fought for you, then they can fight for something, and if they can do that, then I've spent twenty years and more hating a thing that doesn't hold still. Give me time with it, elf. I've not much else these days." },
+        { id = "xh_listen", key = true, text = "I'll tell you what I tell nobody, then: I don't know what to do with that. If they fought for you, then they can fight for something, and if they can do that, then I've spent twenty years and more hating a thing that doesn't hold still. Give me time with it, elf. I've not much else these days." },
       },
       choices = {
         { text = "Take all the time you need.", next = "BACK", fx = { affinity = 1 } },
@@ -441,7 +441,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "You're the sort who'd hold a line, and I don't say that of many. You look after your kit and you don't whine about the weight." },
+      { id = "rg_1", text = "I'd trust you to hold a line, and I don't say that of many. You look after your kit and you don't whine about the weight." },
       { id = "rg_2", text = "You've got sense, which is rarer than courage, and you've got some of that too. The ones who come through my door with only courage, I fit for a coffin as much as a fight." },
       { id = "rg_earned", when = { fondness = { best = "earned" } }, text = "You've done right by the Militia and right by me, and you never once asked for a discount for it. That's how I know you're honest." },
       { id = "rg_order", when = { alignment = { axis = "order", min = 30 } }, text = "You keep your post and follow your orders, even the daft ones, and that's what wins wars. Lothar's men were like that, and they're the reason any of us are standing." },
@@ -468,7 +468,7 @@ P:NPC {
       { id = "wy_3", text = "I worry this city's forgotten what war costs. They built statues and moved on, and I'm still counting the men who didn't come home." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Blackrock Spire cleared one day, finished properly the way Lothar meant it. I'd close the shop for a week and drink to it with every old soldier left in Old Town." },
+      { id = "hp_1", text = "If I ever see Blackrock Spire cleared, finished properly the way Lothar meant it, I'll close the shop for a week and drink to it with every old soldier left in Old Town." },
       { id = "hp_2", text = "I hope Westfall grows wheat again in my lifetime, and the Militia can go home to their farms and hang my plate on the barn wall. That'd be the best use it could have." },
       { id = "hp_3", text = "I'd like to take on an apprentice who cares about the work, someone who'll still be riveting mail after I'm gone. I've not found one yet." },
     },
@@ -478,7 +478,7 @@ P:NPC {
     },
     friendship = {
       { id = "fr_1", text = "Aye, I do, and I don't count many. Most of the friends I had are under a statue or under the ground, so you've some big boots to fill." },
-      { id = "fr_2", text = "You're a friend, {g:lad|lass}, and a comrade, which is better. I'd fit you out for any war you cared to fight, and I'd stand beside you in it if these knees would let me." },
+      { id = "fr_2", text = "I call you friend, {g:lad|lass}, and comrade, which is better. I'd fit you out for any war you cared to fight, and I'd stand beside you in it if these knees would let me." },
       { id = "fr_order", when = { alignment = { axis = "order", min = 40 } }, text = "Friend and fellow soldier, the both of them. You keep faith with your duty, and an old sergeant can't ask for better than that." },
     },
     never_told = {

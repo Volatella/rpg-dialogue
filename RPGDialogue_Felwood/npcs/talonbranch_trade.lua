@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "There you are, friend! I put a little extra by for you, as usual. Talonbranch is brighter with you about." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You'll pay what everyone pays, and you'll check your own change. That's all I'll say." },
     { id = "g_default", text = "Welcome to Talonbranch, friend. Everything on my table came from outside Felwood, so it's safe to eat." },
-    { id = "g_horde", when = { faction = "Horde" }, text = "You're a long way from Bloodvenom, and the Sentinels here will be watching you. Buy what you need and keep your weapons sheathed." },
+    { id = "g_horde", when = { faction = "Horde" }, text = "Bloodvenom's a long way back, and the Sentinels here will be watching you. Buy what you need and keep your weapons sheathed." },
     { id = "g_away", when = { away = 14 }, text = "Back after {away}, and still breathing. Felwood hasn't had you yet, then." },
   },
 
@@ -68,7 +68,7 @@ P:NPC {
       },
     },
     mn_wa_sell = {
-      lines = { { id = "mnwasell_default", text = "You sound like a goblin, friend, though I'll admit the goblins wouldn't be wrong. Still, I'll not grow rich on the one clean thing left in Felwood, or my grandmother would come back from Elune's side to scold me." } },
+      lines = { { id = "mnwasell_default", text = "That's goblin talk, friend, though I'll admit the goblins wouldn't be wrong. Still, I'll not grow rich on the one clean thing left in Felwood, or my grandmother would come back from Elune's side to scold me." } },
       choices = {
         { text = "A fair price isn't getting rich.", next = "BACK", reply = "No, it isn't, and a fair price is what I charge. Not a copper over." },
         { text = "Can we turn to something else?", next = "BACK" },

@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are. Sit down, pick up a line, and let's see if the fish have missed you as much as I have." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Sit quiet if you're stayin', and don't go scarin' off what little's bitin' today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Shh. Sit quiet if you're stayin', and don't go scarin' off what little's bitin' today." },
     { id = "g_pj_gnome", when = { prejudiced = true }, text = "A gnome, on my dock. Now, I'm not sayin' anythin', but if there's a contraption in that pack that ticks or hums, I'd ask you to leave it ashore, because the last gnome who fished here did it with a bang." },
     { id = "g_pj_over", when = { prejudiced = "overcome" }, text = "I'll admit somethin', since nobody's listenin' but the fish: you've sat a line longer than most dwarves, and I had you down as the type to blow the pond up. Shows what I know." },
     { id = "g_default", text = "Sit down if you're stayin', and hush if you're sittin'. The fish can hear you." },

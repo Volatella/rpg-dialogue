@@ -512,7 +512,7 @@ P:NPC {
     },
     light_self = {
       lines = {
-        { id = "ls_default", text = "I'm a smith an' a king; I follow the anvil. But I've seen what the Light does in steel, once. I'd no' say a word against it." },
+        { id = "ls_default", text = "Anvil first an' crown second, that's how I was made. But I've seen what the Light does in steel, once. I'd no' say a word against it." },
       },
       choices = {
         { text = "What did it do in steel?", next = "blade" },
@@ -661,7 +661,7 @@ P:NPC {
       },
       choices = {
         { text = "Some things should stay buried, Your Majesty.", next = "BACK", reply = "Aye, some should, an' I've lost a few dwarves tae things they woke, but the League will dig carefully, an' Magellas will ask twice.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Better to know what's down there, Your Majesty.", next = "BACK", reply = "Aye, that's the Explorers' League creed, an' I've lived by it, but I'll hear yer kin's fears before we dig any deeper.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
+        { text = "Better to know what's down there, Your Majesty.", next = "BACK", reply = "That's the Explorers' League creed, right enough, an' I've lived by it, but I'll hear yer kin's fears before we dig any deeper.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
       },
     },
     dw_hold = {
@@ -866,7 +866,7 @@ P:NPC {
       { id = "wy_3", text = "I worry that I've lost too many o' my kin tae count. Muradin in the north, Brann off diggin' somewhere, Moira under the mountain, an' I'm the one left mindin' the throne." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope tae see Moira walk back through the gates o' Ironforge on her own two feet, wi' her head high. I'd trade every gem in the royal vaults for it an' count myself rich." },
+      { id = "hp_1", text = "More than anythin', I want tae see Moira walk back through the gates o' Ironforge on her own two feet, wi' her head high. I'd trade every gem in the royal vaults for it an' count myself rich." },
       { id = "hp_2", text = "I hope the Explorers' League finds what we came from, an' that it makes us prouder an' no' smaller. That's a king's hope, {name}, an' a scholar's fear." },
       { id = "hp_3", text = "I'd like tae see Gnomeregan back in gnomish hands, an' Mekkatorque sat on his own throne again instead o' a borrowed stool in Tinker Town. He's earned it twice over." },
     },
@@ -891,7 +891,7 @@ P:NPC {
       { id = "tp_knows", text = "Every report from Dun Morogh tae the Badlands comes up these steps sooner or later, an' I read the lot. Ask me about any o' this." },
       { id = "tp_knows_warm", when = { disposition = { min = 70 } }, text = "For you, I'll set the Senate's papers aside a while. Ask me about any o' this, an' I'll gie ye a straight answer." },
     },
-    background = { { id = "tp_bg", text = "I'm the eldest o' three brothers, born tae the throne, an' I wasnae sure I'd make a decent king. Some mornings I'm still no' sure.", next = "family" } },
+    background = { { id = "tp_bg", text = "Eldest o' three brothers, I was born tae the throne, an' I wasnae sure I'd make a decent king. Some mornings I'm still no' sure.", next = "family" } },
     advice = { { id = "tp_ad", text = "Keep yer word, keep yer axe sharp, an' keep the Senate waitin' just long enough tae be polite." } },
     dark_iron = { { id = "tp_dark_iron", text = "Thaurissan's get. I'll no' waste my breath cursin' them when I've a mountain tae hold against them.", next = "dark" } },
     gnomeregan = { { id = "tp_gnomeregan", text = "A good city, poisoned from inside. Mekkatorque blames himself for it, an' I'd take that off his shoulders if he'd let me." } },

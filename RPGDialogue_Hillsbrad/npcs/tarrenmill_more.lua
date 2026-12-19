@@ -135,7 +135,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "I know the smell of what you serve. The old Horde's warlocks sold us to the demons once, and no orc who remembers the camps has forgotten it, so I'll be watching you." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "At last, a warrior in this town who fights with a blade and still breathes air. Sit, and tell me you've come to help me pay back the Syndicate." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "A hunter of the Horde. The Syndicate hid in the Durnholde ruins like rats, and I'd have given much for someone who could track rats." },
-        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "You are one of the dead, and you call on the Light like the human knights who guarded the camps. I do not know what to make of that, but I have seen stranger things since I came to these hills." },
+        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "So the dead call on the Light now, like the human knights who guarded the camps. I do not know what to make of that, but I have seen stranger things since I came to these hills." },
         { id = "h_dd_battle", tags = { "news" }, when = { questDone = TODO_QUEST("Battle of Hillsbrad") },
           text = "The Forsaken tell me you broke the Hillsbrad farms for Darthalia. They fight cold, these dead ones, but I hear you fought with fire in your blood, and that is how it should be done." },
       },
@@ -220,7 +220,7 @@ P:NPC {
     thrall = { { id = "tp_thrall", text = "The Warchief sent me here, and I came, and my companions fell at Durnholde for it. I'd follow him into the sea, but I'd rather he'd sent me somewhere with fewer dead." } },
     forsaken = { { id = "tp_forsaken", text = "The Forsaken fight the Scourge, and they fight the humans, and they smell like both. I share a town with them because the Warchief asks it, and that's all I'll say." } },
     internment = { { id = "tp_internment", text = "Durnholde was my prison once, before the Warchief broke it open. Going back there with my companions and losing them in its shadow was the worst thing I've ever done." } },
-    _none = { { id = "tp_none", text = "I'm a warrior, not a scholar of this land. Ask one of the dead; they've been here longer." } },
+    _none = { { id = "tp_none", text = "My axe knows this land better than my head does. Ask one of the dead; they've been here longer." } },
   },
 }
 

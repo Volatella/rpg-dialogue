@@ -77,7 +77,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "A stinger the size of a wagon, out in the dunes, buddy, and I'd only stopped to pick one herb worth maybe two silver. If you see any of them out there, take their venom sacs, and maybe I'll cure myself before Beetix finishes worrying me to death or invoicing me to death." } },
       choices = {
-        { text = "I'll get those sacs. You'll be fine.", next = "BACK", reply = "You're a pal, buddy, and when I'm on my feet I'll give you first pick of whatever's on my cart, at a family discount, maybe.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll get those sacs. You'll be fine.", next = "BACK", reply = "Buddy, you're aces, and when I'm on my feet I'll give you first pick of whatever's on my cart, at a family discount, maybe.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You should have watched your step.", next = "BACK", reply = "I was watchin' my step, pal, I was watchin' the herb, which is a different thing, and the scorpid didn't care about the difference.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "Rest easy, Noggle.", next = "BACK" },
       },
@@ -566,7 +566,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Plenty, more than I'd like to admit, and more than Krug admits for his own side. The druids do what they can, but they're stretched thin coaxing grass out of poisoned sand, so a priest who'll sit up with the wounded is worth a dozen fresh swords to me." } },
       choices = {
         { text = "I'll tend the wounded tonight, Horde and Alliance alike.", next = "BACK", reply = "Best thing anyone's said to me all week, and I'll see the sentries let you through to every cot.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I'll tend our own first. The Horde can see to theirs.", next = "BACK", reply = "Then I'll take what I can get, and thank you for it, though Krug's lads bled beside mine, and I won't forget it.", fx = { align = { light = -1 } } },
+        { text = "I'll tend our own first. The Horde can see to theirs.", next = "BACK", reply = "I'll take what I can get, and thank you for it, though Krug's lads bled beside mine, and I won't forget it.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

@@ -35,7 +35,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Tigor Skychaser, and the Skychaser tribe has kept the spirits' ways on this rise since the Bluff was raised. If you would speak with earth, fire, water and air, you must first learn to listen to them." },
-        { id = "h_notsham", when = { ["not"] = { class = "SHAMAN" } }, text = "You are not of the spirit-speakers, but you may stand here. Only don't shout on Spirit Rise; the spirits dislike it, and so do I." },
+        { id = "h_notsham", when = { ["not"] = { class = "SHAMAN" } }, text = "The spirits did not call you, but you may stand here. Only don't shout on Spirit Rise; the spirits dislike it, and so do I." },
       },
       again = { { id = "h_again", text = "Something more? Ask it plainly, as the earth answers." } },
       choices = {
@@ -331,7 +331,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Siln Skychaser, and I teach young shaman with Tigor and Beram, though they'd tell you I'm still learning myself. They're not wrong, but I don't think a shaman ever stops." },
-        { id = "h_notsham", when = { ["not"] = { class = "SHAMAN" } }, text = "You're not a shaman, but that's fine, I like talking to people who aren't. They ask better questions." },
+        { id = "h_notsham", when = { ["not"] = { class = "SHAMAN" } }, text = "Not a shaman? That's fine, I like talking to people who aren't. They ask better questions." },
       },
       again = { { id = "h_again", text = "I've time, the wind's settled, and the earth spirits are dozing." } },
       choices = {
@@ -693,7 +693,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Ursyn Ghull, and I teach the arcane here with Archmage Shymm and Thurston Xane. It's a quiet place to study, and the tauren bring us bread sometimes, which none of us can eat now but all of us remember the taste of." },
-        { id = "h_notmage", when = { ["not"] = { class = "MAGE" } }, text = "You're not a mage, but you're welcome to sit. Most people who come down here are lost, and I don't mind the company." },
+        { id = "h_notmage", when = { ["not"] = { class = "MAGE" } }, text = "No mage, then, but you're welcome to sit. Most people who come down here are lost, and I don't mind the company." },
       },
       again = { { id = "h_again", text = "Something else? Take your time; the grave left me plenty of it." } },
       choices = {
@@ -813,7 +813,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I was a student of Dalaran before the plague, and now I teach in the Pools of Vision, which is quieter and has fewer committees." } },
+    background = { { id = "tp_bg", text = "Dalaran schooled me before the plague, and now I teach in the Pools of Vision, which is quieter and has fewer committees." } },
     advice = { { id = "tp_ad", text = "Write everything down. Memory rots like everything else, especially after death." } },
     _none = { { id = "tp_none", text = "I'm afraid I don't know. I'll make a note to find out, as I did in Dalaran, back when I had a heartbeat to hurry me." } },
   },
@@ -1296,7 +1296,7 @@ P:NPC {
     sylvanas = { { id = "tp_syl", text = "The Dark Lady freed us from the Lich King's chains. Whatever else I believe, I believe that much." } },
     background = { { id = "tp_bg", text = "I serve the Dark Lady. That's all the story I need." } },
     advice = { { id = "tp_ad", text = "Trust no faith that has ever tried to burn you." } },
-    _none = { { id = "tp_none", text = "I don't know, and I don't care to. Ask a living fool; they have opinions on everything." } },
+    _none = { { id = "tp_none", text = "No idea, and no wish to learn. Ask a living fool; they have opinions on everything." } },
   },
 }
 
@@ -1585,7 +1585,7 @@ P:NPC {
       lines = { { id = "bf2_default", text = "No, but I could have asked, and I didn't. The Light does not ask me to forgive myself, friend, only to do better with what I have left. Some of my brothers in the Undercity would say guilt is a living man's luxury, and the dead should shed it." } },
       choices = {
         { text = "Carry it. Guilt keeps a paladin honest.", next = "BACK", reply = "Honest, and humble, which is harder. Thank you for not pretending it away.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Shed it. Lordaeron is gone and guilt won't bring it back.", next = "BACK", reply = "You sound like the apothecaries, and perhaps you are wiser than I am. I find I cannot put it down all the same.", fx = { align = { light = -1 } } },
+        { text = "Shed it. Lordaeron is gone and guilt won't bring it back.", next = "BACK", reply = "That's what the apothecaries say, and perhaps you are wiser than I am. I find I cannot put it down all the same.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1629,7 +1629,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I was a paladin in Lordaeron, then I was dead, and now I am a paladin again, though the second time has been much harder than the first." } },
+    background = { { id = "tp_bg", text = "In Lordaeron I served as a paladin, then I was dead, and now I am a paladin again, though the second time has been much harder than the first." } },
     advice = { { id = "tp_ad", text = "Whatever you are, ask the Light for help anyway. The worst it can do is refuse, and in my experience it rarely does." } },
     scarlet_crusade = { { id = "tp_scarlet", text = "They wear the Light like a butcher's apron, and they would burn me for daring to touch it. I pray for them, which they would find far more insulting than any sword." } },
     sylvanas = { { id = "tp_sylvanas", text = "The Dark Lady gave us back our wills, and for that I owe her my loyalty. She has not asked for my prayers, but she has them all the same." } },

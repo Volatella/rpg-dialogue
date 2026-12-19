@@ -291,7 +291,7 @@ P:NPC {
       lines = { { id = "xma_default", text = "A blizzard? I'd pay good money to see it, if I had any, since the Shadowhide like the cold no better than I do. Just warn me first, so I'm not standing in the middle of my own count." } },
       choices = {
         { text = "Careful aim, Deputy. You'll be well clear.", next = "BACK", reply = "That's all I ask. I'll stand well back and enjoy it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Gnolls don't wait for warnings, and neither will I.", next = "BACK", reply = "Then I'll stand very far back, if it's all the same to you. Warn the gnolls for me.", fx = { align = { order = -1 } } },
+        { text = "Gnolls don't wait for warnings, and neither will I.", next = "BACK", reply = "I'll stand very far back, then, if it's all the same to you. Warn the gnolls for me.", fx = { align = { order = -1 } } },
         { text = "What do you need from me, Deputy?", next = "need" },
       },
     },
@@ -433,7 +433,7 @@ P:NPC {
     blackrock_spire = { { id = "tp_blackrock_spire", text = "The gnolls answer to the orcs, the orcs answer to that mountain, and the mountain answers to nobody, as far as I can tell. I'd like to count what's inside it, but I'd need a bigger ledger." } },
     second_war = { { id = "tp_second_war", text = "Every old man in Lakeshire fought in the Second War, and each of them will tell you about it whether you ask or not. I've learned to count gnolls while they talk, which is the only skill the war gave me." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "I went to the Darkmoon Faire on my one leave last year and lost to a gnome at a shooting gallery. I've told everyone it was a rigged gun, and I've half convinced myself." } },
-    background = { { id = "tp_bg", text = "I'm a deputy at the south end of the bridge, and I count." } },
+    background = { { id = "tp_bg", text = "They made me deputy at the south end of the bridge, and I count." } },
     advice = { { id = "tp_ad", text = "Stay on the road after dark. If the road's not safe, stay in town. If the town's not safe, tell me first." } },
     redridge_gnolls = { { id = "tp_gnolls", text = "Redridge clans, mostly, bigger than the Riverpaw in Westfall and meaner than the Elwynn ones, and they've started building camps of their own." } },
     blackrock = { { id = "tp_blackrock", text = "The gnolls do the raiding, but I think the orcs are giving the orders. Don't tell anyone I said so until I can prove it." } },
@@ -650,7 +650,7 @@ P:NPC {
     night_watch = { { id = "tp_night_watch", text = "The Night Watch in Darkshire are farmers and old soldiers holding a town with lanterns. I've a lot of time for them, because I'm one man on a road holding nothing at all." } },
     shadowfang = { { id = "tp_shadowfang", text = "A wizard in Silverpine let loose the same sort of beast that walks Duskwood now, or so the merchants say, and he's holed up in a keep there called Shadowfang. I'd like to have a word with any mage who thinks wolves need help." } },
     scourge = { { id = "tp_scourge", text = "The dead walk in the north, I'm told, and I've stood on this road at midnight enough to imagine what that's like. I'd take a hundred gnolls over one of those, because a gnoll at least stays down." } },
-    background = { { id = "tp_bg", text = "I'm a Stormwind guard. They gave me a road and told me to watch it, and I'm watching it." } },
+    background = { { id = "tp_bg", text = "Stormwind gave me a uniform and a road and told me to watch it, and I'm watching it." } },
     advice = { { id = "tp_ad", text = "Keep your eye on the job, because everything else is how you get jumped." } },
     redridge_gnolls = { { id = "tp_gnolls", text = "They move at dusk and they're getting bolder. Last week one came right down to the road and just looked at me." } },
     worgen = { { id = "tp_worgen", text = "I've heard them past the line, but never seen one, and I'd like to keep it that way." } },
@@ -729,7 +729,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Oh, the usual, love: who's courting who, who's been caught asleep on watch, and whether the orcs will come across the lake this year. The nice parts are mostly about the courting, and I keep the rest to myself." } },
       choices = {
         { text = "Then I'll give them something brave to gossip about.", next = "BACK", reply = "Oh, would you, love? I'd love a bit of brave gossip for a change. Off you go, then.", fx = { align = { honor = 1 } } },
-        { text = "I'm only passing through. Let them gossip about someone else.", next = "BACK", reply = "Then I'll gossip about you as you pass, love, and only the nice parts. I promise.", fx = { align = { honor = -1 } } },
+        { text = "I'm only passing through. Let them gossip about someone else.", next = "BACK", reply = "Oh, I'll gossip about you as you pass, love, and only the nice parts. I promise.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Darcy.", next = "BACK" },
       },
     },
@@ -833,7 +833,7 @@ P:NPC {
     },
     xorig_lake = {
       lines = {
-        { id = "xol_default", text = "You're a Lakeshire child? Oh, love, then you've missed the worst and the best of it, because half the families who fled the orcs never came back, and the half who did married each other. Have you still got people here, then?" },
+        { id = "xol_default", text = "A Lakeshire child, are you? Oh, love, then you've missed the worst and the best of it, because half the families who fled the orcs never came back, and the half who did married each other. Have you still got people here, then?" },
       },
       choices = {
         { text = "Some. I don't visit as often as I should.", next = "xorig_lake2", fx = { trait = { kind = 1 } } },
@@ -1161,7 +1161,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Plant early, weed young, and never let a soldier name your boar." } },
     blackrock = { { id = "tp_blackrock", text = "They burned a farm last month, and the smoke went on all day; you could smell it over the lake." } },
     redridge_gnolls = { { id = "tp_gnolls", text = "They've never come for the garden, small mercies, but the boar's worse." } },
-    _none = { { id = "tp_none", text = "I'm only a gardener, dear, so you'd best ask the Magistrate." } },
+    _none = { { id = "tp_none", text = "Gardens are all I know, dear, so you'd best ask the Magistrate." } },
   },
 }
 
@@ -1220,7 +1220,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Tarantula legs, goretusk flank and condor, and don't make that face, because it's the best stew in Redridge. Your {pet} will want a bowl of its own, {class}, and it can have one when you bring me back enough for the soldiers." },
       },
       choices = {
-        { text = "I'll bring what you need. The soldiers come first.", next = "BACK", reply = "You're a treasure, and the soldiers will eat well tonight. Bring it to the back door.", fx = { align = { honor = 1 } } },
+        { text = "I'll bring what you need. The soldiers come first.", next = "BACK", reply = "Bless you, that's a treasure. The soldiers will eat well tonight. Bring it to the back door.", fx = { align = { honor = 1 } } },
         { text = "I'll bring enough for me and my pet first.", next = "BACK", reply = "A hunter's got to eat, I suppose. Bring the extra if you've any.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Chef.", next = "BACK" },
       },
@@ -1357,7 +1357,7 @@ P:NPC {
   },
 
   topics = {
-    second_war = { { id = "tp_second_war", text = "I was a cook in the army in the Second War, and I fed men who went out and didn't come back to eat. I swore then I'd never let a soldier go out hungry, and I haven't." } },
+    second_war = { { id = "tp_second_war", text = "In the Second War I cooked for the army, and I fed men who went out and didn't come back to eat. I swore then I'd never let a soldier go out hungry, and I haven't." } },
     bolvar = { { id = "tp_bolvar", text = "Tell the Highlord I'm feeding a garrison on what a garrison half this size would eat. That's not a complaint, it's a sum, and he can check it himself." } },
     booty_bay = { { id = "tp_booty_bay", text = "I'd trade my best knife for a crate of Booty Bay spice, because half my soldiers have forgotten what pepper tastes like. The orcs on the road aren't interested in my menu." } },
     holy_light = { { id = "tp_holy_light", text = "I say grace over every pot that leaves this kitchen, loud enough for the soldiers to hear. The Light doesn't fill bellies, but it does make thin soup go down easier." } },

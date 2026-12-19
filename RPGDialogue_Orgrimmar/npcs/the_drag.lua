@@ -19,7 +19,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's you, my favourite browser! Come in, pal, I got new stock, and some of it isn't even stolen, which I'll swear to." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look quick, pal, buy quicker, and don't touch anything you can't afford, which from here looks like most of it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Swell, you. Look quick, pal, buy quicker, and don't touch anything you can't afford, which from here looks like most of it." },
     { id = "g_hi", text = "If you're buyin', come in, and if you're browsin', browse faster." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you again, the customer who thinks about it. Think quicker this time, pal, I got overhead." },
     { id = "g_necklace", when = { questActive = TODO_QUEST("Necklace Recovery") }, text = "You got my necklace yet? No? Then why are you standin' in my shop instead of Uldaman?" },
@@ -159,10 +159,10 @@ P:NPC {
     },
     jarkal_sell = {
       big = true,
-      lines = { { id = "js_default", text = "Then I'll curse your name for a week and do business with you on the eighth day, because a grudge never paid anybody's rent. But I'll remember, pal, and I'll charge you a little extra for the rest of your life." } },
+      lines = { { id = "js_default", text = "Well, I'll curse your name for a week and do business with you on the eighth day, because a grudge never paid anybody's rent. But I'll remember, pal, and I'll charge you a little extra for the rest of your life." } },
       choices = {
         { text = "I'll keep my word to you, Dran.", next = "BACK", reply = "A customer with a memory, pal, my favourite kind. Keep your word and I'll keep my prices.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "I'll sell to whoever pays most.", next = "BACK", reply = "Then I'll curse your name for a week, pal, like I said. And on the eighth day we'll talk.", fx = { align = { honor = -1 } } },
+        { text = "I'll sell to whoever pays most.", next = "BACK", reply = "You get a week of me cursing your name, pal, like I said. And on the eighth day we'll talk.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -242,7 +242,7 @@ P:NPC {
       big = true,
       lines = { { id = "si_default", text = "Not yet, and I'd appreciate it if you didn't tell him. A little honesty's good for business, but a little secrecy's good for family, as long as it's the right kind." } },
       choices = {
-        { text = "Your secret's safe. Family deserves some patience.", next = "BACK", reply = "You're a real friend, pal, and I owe you one. Dran's a pain, but he's my pain.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Your secret's safe. Family deserves some patience.", next = "BACK", reply = "That's a real friend talkin', pal, and I owe you one. Dran's a pain, but he's my pain.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I might tell him, if the price is right.", next = "BACK", reply = "The price is right, is it? Pal, you're a Droffers at heart, and I mean that as a warning.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

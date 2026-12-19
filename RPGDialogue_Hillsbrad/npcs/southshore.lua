@@ -328,7 +328,7 @@ P:NPC {
           text = "Night's when the horses go missing, so I keep a lantern lit by the stables, not that the dead need the light." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "You've the look of someone who knows the Syndicate's tricks from the inside, and that's worth more to me on my side of the river than on theirs, so welcome to Southshore." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "Emissary Jacques will want a word with a mage, because the Kirin Tor seem to need every friend they can find these days." },
-        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I was a boy when the Horde burned Hillsbrad, and I remember the green fire their warlocks threw at the mill. I'll hear you, but I'll not trust you." },
+        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "When the Horde burned Hillsbrad I was only a boy, and I remember the green fire their warlocks threw at the mill. I'll hear you, but I'll not trust you." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You've done right by Southshore more than once, and I'll say so. I still don't like what you carry." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "You've a shadow that doesn't sit right. I'll not turn you away, because I've turned away too many already, but the folk here lost their homes to things very like whatever follows you, so keep it on a short leash." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Syndicate", min = 30 } }, text = "The patrols tell me the Syndicate's camps in the hills have gone quiet, and that the trampled ashes are full of boot prints about your size. Southshore owes you for that, and I won't forget it." },
@@ -614,7 +614,7 @@ P:NPC {
         { id = "s2", text = "I'll take that kindly. It's good to know someone from outside sees what this town's worth." },
       },
       fail = {
-        { id = "f1", text = "I was a headman before I was a marshal, and I've had every fishmonger in town try to sweeten me. Tell me straight what you're after." },
+        { id = "f1", text = "Before I was a marshal I was headman here, and I've had every fishmonger in town try to sweeten me. Tell me straight what you're after." },
         { id = "f2", text = "Fine words don't hold a line. If you think well of Southshore, there's a watch tonight that's short of men." },
       },
     },
@@ -666,7 +666,7 @@ P:NPC {
       { id = "wy_3", text = "I'm getting old, and there's nobody ready to take this wall when I'm done with it. I worry about that more than any ogre." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see the Hillsbrad farms planted right across the valley again, with no poison in the wells and no dead in the fields." },
+      { id = "hp_1", text = "Before I'm done I want the Hillsbrad farms planted right across the valley again, with no poison in the wells and no dead in the fields." },
       { id = "hp_2", text = "I hope one day a boy can grow up in Southshore without ever learning to bar a door at night. I never had that, and I'd like someone to." },
     },
     favor = {
@@ -693,7 +693,7 @@ P:NPC {
         text = "Ask me anything you like. You've done right by this town, and I don't hold much back from people who have." },
     },
     alterac = { { id = "tp_alterac", text = "There are ogres in the old capital now, and their next step is my front door.", next = "crushridge" } },
-    silver_hand = { { id = "tp_hand", text = "Some of the old knights live here still, quieter than they were." } },
+    silver_hand = { { id = "tp_hand", text = "A handful of the old knights live here still, quieter than they were." } },
     new_plague = { { id = "tp_plague", text = "Across the valley they're brewing something, and I don't need a scholar to tell me what." } },
     background = { { id = "tp_bg", text = "First headman, then marshal: the same town and the same people, only a bigger sword.", next = "boats" } },
     advice = { { id = "tp_ad", text = "Stay off the hill roads after dark. Between the ogres, the Syndicate and the dead, somebody up there's always awake." } },
@@ -701,7 +701,7 @@ P:NPC {
     seven_kingdoms = { { id = "tp_seven", text = "Alterac was one of the seven, until Lord Perenolde sold the Alliance to the Horde. Its nobles have been thieves ever since, and some of them were before." } },
     scourge = { { id = "tp_scourge", text = "The dead took everything north of the Alterac hills, and they'll take Hillsbrad too if we let them. We won't, and that's the whole of Southshore's policy on the matter." } },
     forsaken = { { id = "tp_forsaken", text = "The dead up the hill in Tarren Mill call themselves free, and maybe they are, but they're still pushing my lines back one field at a time. I'll take free over Scourge, but I'll not take it as a neighbour." }, { id = "tp_forsaken2", when = { race = "Scourge" }, text = "I don't know what you are, exactly, and I'm not sure you do either. Mind yourself in my town, for my folk lost too many to the plague to be gentle." } },
-    lordaeron = { { id = "tp_lordaeron", text = "I was a young man when Lordaeron was the greatest kingdom in the world, and I saw it fall in a single season. Southshore's what's left of it on this side of the mountains, and we mean to keep it." } },
+    lordaeron = { { id = "tp_lordaeron", text = "In my youth Lordaeron was the greatest kingdom in the world, and I saw it fall in a single season. Southshore's what's left of it on this side of the mountains, and we mean to keep it." } },
     thrall = { { id = "tp_thrall", text = "The orc warchief broke out of Durnholde not ten miles from here, and Southshore remembers that night. He's built a kingdom across the sea now, and I'll thank him to stay there." } },
     stratholme = { { id = "tp_stratholme", text = "Stratholme was the jewel of the north, and Prince Arthas burned it to the ground. I've heard the Argent Dawn's tales of what's there now, and I'll not repeat them in front of children." } },
     sylvanas = { { id = "tp_sylvanas", text = "The Dark Lady, they call her up the hill, and she's turned the Undercity into a nest of the walking dead. I'd not trust her as far as I could throw her, and I'd not want to touch her to try." } },
@@ -867,7 +867,7 @@ P:NPC {
       },
       choices = {
         { text = "Beasts that raid farms should be culled. The town comes first.", next = "BACK", reply = "The farmers say so, and they're louder than I am. I'll draft the bounty in the morning.", fx = { align = { order = 1 } } },
-        { text = "Lions don't know the law. Drive them off, don't bounty them.", next = "BACK", reply = "You're a kinder soul than most in this town. I'll see if the farmers will settle for driving them off.", fx = { align = { order = -1 } } },
+        { text = "Lions don't know the law. Drive them off, don't bounty them.", next = "BACK", reply = "That's kinder than most in this town would say. I'll see if the farmers will settle for driving them off.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1524,7 +1524,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "We didn't think, we knew: the Light was the one true thing, an' orc shamans were the enemy, hic. Then the Hand broke an' I found out I'd been sure about a lot o' things I'd never tasted, so if a dwarf can hear the earth, who am I to tell the earth it's wrong?" } },
       choices = {
         { text = "The Hand was right about one thing: faith needs rules.", next = "BACK", reply = "Rules, aye, an' I kept 'em all, an' look where they got me. Still, ye might be right, hic.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Certainty was the Hand's problem. Taste everything, I say.", next = "BACK", reply = "Now that's a philosophy I can drink to! Pour ye one an' we'll taste the whole cellar together.", fx = { align = { order = -1 } } },
+        { text = "Certainty was the Hand's problem. Taste everything, I say.", next = "BACK", reply = "Hah! A philosophy I can drink to! Pour ye one an' we'll taste the whole cellar together.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1562,7 +1562,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Trust is a strong word, {g:lad|lass}, but cold ale is a stronger one, an' I've had worse in me cellar than a mage. When the Hand broke up, I swore I'd never take another oath, but I'll swear by a cold mug any day o' the week." } },
       choices = {
-        { text = "You've earned a cold drink, old knight. I'll chill the keg.", next = "BACK", reply = "Now that's a kindness I'll not forget! I'll drink it slow, an' think of ye with every mouthful.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You've earned a cold drink, old knight. I'll chill the keg.", next = "BACK", reply = "Och, that's a kindness I'll not forget! I'll drink it slow, an' think of ye with every mouthful.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A broken oath is still broken. Drink won't fix it.", next = "BACK", reply = "No, it won't, but it makes the breakin' easier to bear, hic. Ye've a hard tongue for one so young.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Bilger?", next = "BACK" },
       },
@@ -2156,7 +2156,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "The stew's hot and the chairs are dry, mostly." },
-        { id = "h_again2", text = "I'm only wiping the same mug." },
+        { id = "h_again2", text = "This mug's been wiped three times already, so go on." },
       },
       choices = {
         { text = "Make this my home.", next = "BUSINESS" },

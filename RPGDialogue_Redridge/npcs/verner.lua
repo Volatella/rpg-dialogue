@@ -110,7 +110,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "You can, if you think it'll reach them, though I'd sooner you prayed the gnolls choke. I named every foal until the third one went up the hill, and since then I just call them all lad." } },
       choices = {
         { text = "Every creature deserves a prayer. I'll say one for them.", next = "BACK", reply = "Kinder than I've managed lately. Say one for the foals, and I'll say one for the gnolls, and we'll see whose is answered.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Better to pray the gnolls choke, as you say.", next = "BACK", reply = "Now there's a prayer I can get behind. Put a word in for my fences while you're at it.", fx = { align = { light = -1 } } },
+        { text = "Better to pray the gnolls choke, as you say.", next = "BACK", reply = "Amen to that prayer. Put a word in for my fences while you're at it.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Verner.", next = "BACK" },
       },
     },

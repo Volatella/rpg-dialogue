@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back to the Gallina Winery! For you I'll even let Roberto pour from the good barrel, though he'll count it twice." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the barrels, mind my brother's tickets, and mind that I'll be tallying everything you drink." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the barrels, mind my brother's tickets, and mind that I'll be tallying everything you drink." },
     { id = "g_winery", text = "Welcome to the Gallina Winery. Mind the barrels by the door; Roberto counts them." },
     { id = "g_ticket", when = { questActive = TODO_QUEST("Wine Shop Advert") }, text = "Let me guess: my brother gave you a ticket. Of course he did." },
   },
@@ -78,7 +78,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Every blasted week, because the casks don't roll themselves up from Roberto's cellar. But I'll not pay a sword's wage for porter's work, so if you're here for coin, try the Barracks instead." } },
       choices = {
         { text = "An honest day's lifting never shamed anyone.", next = "BACK", reply = "There's a sensible soul. Grab the other end of this cask, then.", fx = { align = { order = 1 } } },
-        { text = "I swing a sword. I don't roll barrels.", next = "BACK", reply = "Then I'll find someone who does, and I'll not pay a sword's wage for it.", fx = { align = { order = -1 } } },
+        { text = "I swing a sword. I don't roll barrels.", next = "BACK", reply = "Fine. I'll find someone who does, and I'll not pay a sword's wage for it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -210,7 +210,7 @@ P:NPC {
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay buys our wine by the barrel and sells it to pirates by the cup, and the markup would make a goblin blush. Renato says it's good for the name, and the name's not paying the rent." } },
     dalaran = { { id = "tp_dalaran", text = "Before the plague, Dalaran's mages were our best customers, and they paid on time, which I miss more than I can say. I'd send them a case if they'd open their gates again." } },
     knows = { { id = "tp_knows", text = "A woman who keeps the books hears where the money goes, and money goes everywhere. Ask what you like." } },
-    background = { { id = "tp_bg", text = "I'm a Gallina, and I'm the one who counts. Every family business needs one of us, or it's only a family." } },
+    background = { { id = "tp_bg", text = "Gallina by blood, and the one who counts by trade. Every family business needs one of us, or it's only a family." } },
     advice = { { id = "tp_ad", text = "Never let the loudest one in the family keep the money. Ours shouts in the square, and I keep the purse." } },
     _none = { { id = "tp_none", text = "Not in my ledger, I'm afraid. Try Renato; he'll make something up." } },
   },
@@ -501,7 +501,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, dear, and welcome back! Mind the pins on the floor, and pull up a stool, for I'm always glad to see you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the pins and say what you need, for I've linen to cut and Corbett's lost the bolt again." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Good day to you, I suppose. Mind the pins and say what you need, for I've linen to cut and Corbett's lost the bolt again." },
     { id = "g_shop", text = "Come in, dear, and mind the pins on the floor. Corbett, where's that bolt of linen?" },
   },
 
@@ -577,7 +577,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Bandage linen by the bolt, more every month, and that's what frightens me. When the healers start buying cloth by the bolt, somebody somewhere expects a great many people to bleed." } },
       choices = {
-        { text = "Whatever's coming, we'll meet it with faith, Rema.", next = "BACK", reply = "I hope so, dear, and I'll pray for it. I'll keep sewing in the meantime.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Whatever's coming, we'll meet it with faith, Rema.", next = "BACK", reply = "Light willing, dear, and I'll pray for it. I'll keep sewing in the meantime.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers won't stop it. Sell them the linen and save your coin.", next = "BACK", reply = "Prayers won't, but linen might. I'll sell it, dear, and I'll worry about it too.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -586,7 +586,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Merchants, nobles' stewards and the guard, and not one of them will tell me why. If the House of Nobles knows something's coming, it would be a fine thing if they told the people who'll be wearing the trousers." } },
       choices = {
-        { text = "The crown has its reasons. Trust it to warn us in time.", next = "BACK", reply = "I hope so, dear. I'd like to think the crown's listening.", fx = { align = { order = 1 } } },
+        { text = "The crown has its reasons. Trust it to warn us in time.", next = "BACK", reply = "Let's hope so, dear. I'd like to think the crown's listening.", fx = { align = { order = 1 } } },
         { text = "The nobles hoard what they know. Folk deserve the truth.", next = "BACK", reply = "Always have, dear. I'll keep my ears open.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -661,7 +661,7 @@ P:NPC {
       lines = { { id = "tt_default", text = "He has good hands and no patience, and patience can be learned, I tell myself. If the Larsons can't teach it to him, nobody can." } },
       choices = {
         { text = "Let the boy find his own trade.", next = "BACK", reply = "I'd let him, dear, if I thought he knew what it was. He's still looking.", fx = { align = { order = -1 } } },
-        { text = "A trade's a gift, and he'll thank you.", next = "BACK", reply = "I hope he will, dear. He hasn't yet, but he will.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "A trade's a gift, and he'll thank you.", next = "BACK", reply = "He will, dear, I'm sure of it. He hasn't yet, but he will.", fx = { align = { order = 1 }, affinity = 1 } },
       },
     },
 
@@ -704,7 +704,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are again. Pull up a crate by the water; the canal's been quiet all morning, and I've missed the company." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The water's free and so's the bank, but I'll fish my own end of it, thank you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm. You. The water's free and so's the bank, but I'll fish my own end of it, thank you." },
     { id = "g_fish", text = "Now then. You've the look of somebody who needs to sit by the water awhile." },
   },
 
@@ -1014,7 +1014,7 @@ P:NPC {
           text = "Now don't look at me like that, guv, because I can see ye've the same trade as me, only ye're better paid for it." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "Ye've a whiff of the Lamb's cellar on ye, guv, sulphur an' candle wax. I won't tell nobody, if ye've a copper to help me forget." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Now there's a suit of armor that wants polishin', an' I'm just the man, rates very reasonable, payment Tuesday at the latest." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Cor, that's a suit of armor that wants polishin', an' I'm just the man, rates very reasonable, payment Tuesday at the latest." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Pelts, is it, guv? I know a man who knows a man who buys pelts an' asks no questions, which is the best kind of man." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Well, a druid, guv, an' one o' the tall ones. I've a story about a farm an' a wolf ye might like, if ye've a copper for the tellin'." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Spare a copper for an old farmer, or spare a little bread, if you're the conjuring sort." },

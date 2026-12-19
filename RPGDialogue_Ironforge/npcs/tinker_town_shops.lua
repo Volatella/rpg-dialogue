@@ -69,7 +69,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "A good one will, if it's mounted straight, and a cheap one will throw your shot a hand's width to the left. And keep your {pet} away from the flux, please, for it smells sweet and it isn't." },
       },
       choices = {
-        { text = "I'll pay for good parts, mounted straight.", next = "BACK", reply = "Now that's a customer after my own heart, and I'll sell you the parts and send you to a good engineer, so the bear stays where it belongs.", fx = { align = { order = 1 } } },
+        { text = "I'll pay for good parts, mounted straight.", next = "BACK", reply = "Finally, a customer with standards, and I'll sell you the parts and send you to a good engineer, so the bear stays where it belongs.", fx = { align = { order = 1 } } },
         { text = "A cheap scope and a good eye will do.", next = "BACK", reply = "A good eye compensates for roughly four percent of a bad scope, by my figures, so do let me know how the bear takes the other ninety-six.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

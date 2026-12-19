@@ -292,7 +292,7 @@ P:NPC {
       },
       choices = {
         { text = "Judge me by what I do in Jaedenar.", next = "BACK", reply = "I will, and I'll try to be fair about it. Bring my friends home, and I'll believe you.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Believe what you like. Power is power.", next = "BACK", reply = "Then I'll believe what I see, and nothing more. I hope you prove me wrong about you.", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "Believe what you like. Power is power.", next = "BACK", reply = "I believe what I see, and nothing more. I hope you prove me wrong about you.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

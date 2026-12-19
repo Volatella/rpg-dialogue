@@ -403,7 +403,7 @@ P:NPC {
       lines = { { id = "xdm_default", text = "Oh, aye, they always come back, like weeds and tax collectors. But every time, we send fewer of them home, and one day there'll be none left to come." } },
       choices = {
         { text = "March on Grim Batol and end them.", next = "BACK", reply = "Grand idea, and I'll bring the stout. Grugelm can bring his scowl.", fx = { align = { order = -1 } } },
-        { text = "Hold the pass. That's the job.", next = "BACK", reply = "Aye, that's the job, and we do it well. No need to go lookin' for trouble.", fx = { align = { order = 1 } } },
+        { text = "Hold the pass. That's the job.", next = "BACK", reply = "The job it is, and we do it well. No need to go lookin' for trouble.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -744,6 +744,6 @@ P:NPC {
 
     explorers_league = { { id = "xtp_league", text = "Eager diggers with lamps and maps. They seek what their own stone has not told them." } },
     wetlands = { { id = "xtp_wet", text = "The waters rose here long ago, and they will fall again. The stone does not mind." } },
-    _none = { { id = "xtp_none", text = "That is not a thing the stones have told me, small one." } },
+    _none = { { id = "xtp_none", text = "The stones have not spoken of that, small one." } },
   },
 }

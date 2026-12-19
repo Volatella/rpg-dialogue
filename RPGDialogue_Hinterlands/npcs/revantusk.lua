@@ -227,7 +227,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Some of the old ones do, and they spit when a mage walk by. But the Revantusk stand with the Horde now, and the Horde take whoever fight, so Torntusk say a fireball be a fireball, so long as it land on a Vilebranch." } },
+      lines = { { id = "xmage_default", text = "De old ones do, some of dem, and they spit when a mage walk by. But the Revantusk stand with the Horde now, and the Horde take whoever fight, so Torntusk say a fireball be a fireball, so long as it land on a Vilebranch." } },
       choices = {
         { text = "Old grudges should stay buried. The Vilebranch are the enemy.", next = "BACK", reply = "Dey should, but old troll grudges sleep with one eye open. I keep dem off you, mon.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The old ones are right. Never forget a wound.", next = "BACK", reply = "Ha, de old ones will love you, mon. But de Vilebranch come first, ya?", fx = { align = { light = -1 } } },
@@ -430,7 +430,7 @@ P:NPC {
       { id = "wy_2", text = "Dat de Revantusk be too few to hold dis beach if de Vilebranch come for us in force. De Horde be far away, and de Wildhammer be close." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see my mate walk free from Jintha'Alor and come home to dis beach. After dat, I hope to burn every Vilebranch altar in de Hinterlands." },
+      { id = "hp_1", text = "Loa willing, I see my mate walk free from Jintha'Alor and come home to dis beach. After dat, I hope to burn every Vilebranch altar in de Hinterlands." },
       { id = "hp_2", text = "I hope de Revantusk grow strong enough dat no troll tribe ever call us weaklings again. We kept faith wit' de Horde, mon, and dat should count for somethin'." },
     },
     favor = {
@@ -1341,7 +1341,7 @@ P:NPC {
           text = "Lard like mages, because one time a mage make Lard bread out of nothing. You can do that? Lard is very hungry." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" },
           text = "Lard see you sneakin', little one, because Lard is tall and see over everything. No stealin' from the inn, or Lard sit on you." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "You are a warrior! Lard can tell, because you are all metal and clanking. Please do not clank on the tables, because Lard just fixed them." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "Lard see a warrior! Lard can tell, because you are all metal and clanking. Please do not clank on the tables, because Lard just fixed them." },
         { id = "h_druidcl", when = { race = "Tauren", class = "DRUID", faction = "Horde" }, text = "Lard see a tauren druid. Lard like tauren, because tauren big like Lard, and tauren not cause trouble in Lard's inn." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "You dead, and you shiny. Lard never see dead and shiny at the same time, and Lard think it look very uncomfortable, but you be welcome at the inn." },
         { id = "h_dd_elder", tags = { "news" }, when = { questDone = TODO_QUEST("Return to Primal Torntusk") },
@@ -1962,7 +1962,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Take it and mount it on my wall, aye, and then everyone in Revantusk will know who caught it. The sea has plenty of grouper, and she won't miss one, even a big one." } },
       choices = {
         { text = "Catch it. Pride's a fine reason to fish.", next = "BACK", reply = "Aye, it is, and every orc in Revantusk will hear about it for a year. I'll catch it yet.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Let it live. The old ones keep the sea strong.", next = "BACK", reply = "You sound like Katoom, and maybe you're both right. I'll let it go if I ever catch it.", fx = { align = { honor = -1 } } },
+        { text = "Let it live. The old ones keep the sea strong.", next = "BACK", reply = "Katoom be sayin' dat too, and maybe you're both right. I'll let it go if I ever catch it.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

@@ -117,7 +117,7 @@ P:NPC {
     },
     why2 = {
       big = true,
-      lines = { { id = "wh2_default", text = "I'm a deckhand, and I can barely spot the next wave coming, never mind a secret. Northwatch fires on anything that sails too near, Horde or neutral, and if they let me go they'd have to admit they sank a Ratchet ship for nothing." } },
+      lines = { { id = "wh2_default", text = "A deckhand can barely spot the next wave coming, never mind a secret. Northwatch fires on anything that sails too near, Horde or neutral, and if they let me go they'd have to admit they sank a Ratchet ship for nothing." } },
       choices = {
         { text = "Northwatch has every right to guard its own coast.", next = "BACK", reply = "A right to guard it, yes, but not to sink every hull that drifts within range of their guns. I hope you never find yourself on the wrong end of that right, friend.", fx = { align = { order = 1 } } },
         { text = "Sinking a neutral ship is piracy, whatever the banner.", next = "BACK", reply = "At last, someone says it out loud, because nobody in this place will. Piracy in a tabard is still piracy, and someday someone from Theramore will have to admit it.", fx = { affinity = 1, align = { order = -1 } } },
@@ -260,7 +260,7 @@ P:NPC {
       },
     },
     orb2b = {
-      lines = { { id = "or2b_default", text = "I'm not as young as I was, and a man who studies the Legion's tools for as long as I have learns where his nerve runs out. Mine runs out somewhere around Arugal's front gate, and I'm not ashamed to say so." } },
+      lines = { { id = "or2b_default", text = "The years have caught up with me, and a man who studies the Legion's tools for as long as I have learns where his nerve runs out. Mine runs out somewhere around Arugal's front gate, and I'm not ashamed to say so." } },
       choices = { { text = "That's honest of you. Something else, then.", next = "BACK", fx = { affinity = 1 } } },
     },
     orb3 = {

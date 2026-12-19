@@ -68,7 +68,7 @@ P:NPC {
     },
     x5_ask2 = {
       lines = {
-        { id = "x5_ask2_default", text = "Then I'll say no more, except that a good look is worth the time it takes, the same as good boots. Come back when you've an hour, and we'll see what can be done." },
+        { id = "x5_ask2_default", text = "I'll say no more, except that a good look is worth the time it takes, the same as good boots. Come back when you've an hour, and we'll see what can be done." },
       },
       choices = {
         { text = "Maybe after the next long road.", next = "BACK" },

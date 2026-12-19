@@ -167,8 +167,8 @@ P:NPC {
     twilights_hammer = { { id = "tp_th", text = "There are more of them than anyone at Farholde wants to believe. It's all in the log, every wagon of it." } },
     holy_light = { { id = "tp_holy_light", text = "Light keep me. I'm too far gone for prayers to mend, but say one for Abigail, if you would." } },
     bolvar = { { id = "tp_bolvar", text = "Tell Stormwind the Marshal held his post. Tell them that, and tell Abigail I'm sorry." } },
-    second_war = { { id = "tp_second_war", text = "I was a boy when the orcs came, and I swore I'd never let the glades fall again. I held them as long as I could." } },
-    _none = { { id = "tp_none", text = "I don't know, and I won't be finding out now. Ask Demar." } },
+    second_war = { { id = "tp_second_war", text = "When the orcs came, I was just a boy, and I swore I'd never let the glades fall again. I held them as long as I could." } },
+    _none = { { id = "tp_none", text = "That's one for Demar; I won't be finding out now." } },
   },
 }
 
@@ -185,7 +185,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite helper's back, chum! The future's lookin' bright, and it looks even brighter with you in it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The future's still takin' investors, chum, but I ain't takin' chatter today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. Swell. The future's still takin' investors, chum, but I ain't takin' chatter today." },
     { id = "g_default", text = "Hey, chum! You look like somebody who appreciates the future, and the future's takin' investors right now." },
     { id = "g_back", when = { metBefore = true }, text = "My favourite investor's back! Well, my favourite helper, chum, since you haven't actually invested yet, but the door's open." },
   },

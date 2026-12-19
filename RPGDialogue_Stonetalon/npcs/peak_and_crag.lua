@@ -167,7 +167,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I kept the stores at Astranaar before the Keeper asked for someone up here. The view is better, and the work is the same." } },
     advice = { { id = "tp_ad", text = "Carry water from the Peak. The springs below taste of ash." } },
     sentinels = { { id = "tp_sent", text = "They keep the Peak safe and pay for their bread on time, which is more than the druids manage." } },
-    _none = { { id = "tp_none", text = "I don't know. Ask Faralia; everyone tells the innkeeper things they'd never tell a trader." } },
+    _none = { { id = "tp_none", text = "No idea. Ask Faralia; everyone tells the innkeeper things they'd never tell a trader." } },
   },
 }
 
@@ -250,7 +250,7 @@ P:NPC {
       },
     },
     il_so_open = {
-      lines = { { id = "il_so_open_l1", text = "You sound like the captain of the Peak, and perhaps you're both right. If the Sentinels go down in daylight with their glaives drawn, the goblins will at least know who came for them and why. I only wish they would go before my stock turns the colour of ash." } },
+      lines = { { id = "il_so_open_l1", text = "The captain of the Peak says much the same, and perhaps you're both right. If the Sentinels go down in daylight with their glaives drawn, the goblins will at least know who came for them and why. I only wish they would go before my stock turns the colour of ash." } },
       choices = {
         { text = "Your silk will be white again.", next = "BACK", reply = "From your mouth to Elune's ear, then.", fx = { affinity = 1 } },
         { text = "Something else, then.", next = "BACK" },
@@ -1034,7 +1034,7 @@ P:NPC {
     goblins = { { id = "ytp_goblins", text = "The goblins are a fire that walks. I do not hate them, but I will not let them pass." } },
     mirkfallon = { { id = "tp_xmirkfallon", text = "Mirkfallon Lake is the heart of these woods. I will not let it be poisoned." } },
     cenarius = { { id = "tp_xcenarius", text = "Cenarius is our father, and we keep his woods as he would wish." } },
-    background = { { id = "tp_bg", text = "I am a dryad of Mirkfallon. The lake and the trees are all the history I need." } },
+    background = { { id = "tp_bg", text = "Mirkfallon is my home, and the lake and the trees are all the history I need." } },
     _none = { { id = "tp_none", text = "That is a mortal's concern, not a dryad's." } },
   },
 }

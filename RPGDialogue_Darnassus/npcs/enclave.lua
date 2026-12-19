@@ -130,7 +130,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Now there's a calling, priest, though I've always thought I'd make a fine priest myself, if the Temple ever stopped looking at me like that." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A fine calling, priest, though I've always thought I'd make a fine priest myself, if the Temple ever stopped looking at me like that." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "I've always said the Circle should have knights of its own, paladin, and here you are, proving me right." },
         { id = "h_default", key = true,
           text = "Jenal, at your service, though not for long, I hope. I'm a dreamer, you see, a visionary, and until the world sees it I help the Cenarion Circle by moving these piles of dirt about." },
@@ -887,7 +887,7 @@ P:NPC {
     op_ask = {
       big = true,
       lines = {
-        { id = "op_ask_default", text = "That is the question young druids ask in whispers. It stands without the blessing the Aspects gave Nordrassil, and the forests at its feet sicken here and there, and yet our people live in its branches and sleep soundly. What do you think of the tree, {class}?" },
+        { id = "op_ask_default", text = "Young druids ask that question in whispers. It stands without the blessing the Aspects gave Nordrassil, and the forests at its feet sicken here and there, and yet our people live in its branches and sleep soundly. What do you think of the tree, {class}?" },
       },
       choices = {
         { text = "It's a marvel, and the Archdruid was right to grow it.", next = "op_r1", fx = { affinity = 1, align = { order = 1 }, opinion = { teldrassil_tree = "admire", fandral = "admire" } } },
@@ -997,7 +997,7 @@ P:NPC {
     },
     forms2 = {
       lines = {
-        { id = "fm2_default", text = "You're not the first to ask. Mathrengyl tests the heart and not only the body for that very worry. Come back to yourself every evening, even when it would be easier to stay four-footed, and you'll be fine." },
+        { id = "fm2_default", text = "Many have asked that before you. Mathrengyl tests the heart and not only the body for that very worry. Come back to yourself every evening, even when it would be easier to stay four-footed, and you'll be fine." },
       },
       choices = { { text = "I'll remember that. Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
     },

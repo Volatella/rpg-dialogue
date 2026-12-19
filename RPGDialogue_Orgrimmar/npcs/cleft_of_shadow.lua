@@ -582,7 +582,7 @@ P:NPC {
   },
   topics = {
     burning_legion = { { id = "tp_legion", text = "Every demon I've ever trained came from the Legion's kennels first. I like to think mine are happier, though they'd never say so." } },
-    _none = { { id = "tp_none", text = "I don't know anything about that, but I'll ask my imp. It lies, but sometimes it lies interestingly." } },
+    _none = { { id = "tp_none", text = "That's beyond me, but I'll ask my imp. It lies, but sometimes it lies interestingly." } },
   },
 }
 

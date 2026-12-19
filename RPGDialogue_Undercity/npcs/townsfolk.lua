@@ -417,7 +417,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "Every one of you, if you ask me, because the Scourge doesn't wait for you to finish your prayer. A staff or a mace, properly held, and you'll live long enough to say amen, or whatever the Forsaken say now." } },
       choices = {
         { text = "Then teach me, Archibald. I'll not rely on prayer alone.", next = "BACK", reply = "Good. Prayer and a mace, and you'll see the end of the fight.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "My prayers will serve me better than your racks.", next = "BACK", reply = "I hope the Scourge waits for you to finish. It never waited for me.", fx = { align = { order = -1 } } },
+        { text = "My prayers will serve me better than your racks.", next = "BACK", reply = "Pray the Scourge waits for you to finish. It never waited for me.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -554,7 +554,7 @@ P:NPC {
     scarlet_crusade = { { id = "tp_scarlet", text = "Former comrades, some of them, and fanatics now. They'd kill me again without blinking, so I'll return the favour." } },
     forsaken = { { id = "tp_forsaken", text = "The Forsaken fight with whatever their bodies will still do, and some days that isn't much. I teach them to make the most of it, and I expect them to listen." } },
     scourge = { { id = "tp_scourge", text = "The Scourge comes at you without fear, so a good soldier must meet it without fear too. Anything less and you'll be marching in its ranks before nightfall." } },
-    lordaeron = { { id = "tp_lordaeron", text = "I was a weapons master for the king's guard, and I trained some of the soldiers who now serve the Crusade. They were good boys, and now they're my enemies." } },
+    lordaeron = { { id = "tp_lordaeron", text = "The king's guard had me as weapons master, and I trained some of the soldiers who now serve the Crusade. They were good boys, and now they're my enemies." } },
     second_war = { { id = "tp_second_war", text = "I drilled the infantry that stood against the orcs at Lordaeron's walls. Now I share a war with them, and I've learned to keep my old opinions behind my teeth." } },
     _none = { { id = "tp_none", text = "Not my field, soldier. I teach steel, so ask a scholar for the rest." } },
   },
@@ -923,7 +923,7 @@ P:NPC {
     forsaken = { { id = "tp_forsaken", text = "The Forsaken dig better than the living, because we don't need air and we never tire. There are tunnels under this city that go deeper than anyone alive has ever been." } },
     lordaeron = { { id = "tp_lordaeron", text = "Lordaeron's capital was built over old mines and crypts, and most people never knew it. I knew it, and I'm the happiest dead man in the Undercity for knowing it." } },
     dark_iron = { { id = "tp_dark_iron", text = "The Dark Iron dwarves dig deep, I'll give them that, deeper than anyone. I'd love to see their tunnels, though I'd want to be dead first, and I already am." } },
-    _none = { { id = "tp_none", text = "I don't know. I'm only good with rocks; ask someone who still has the eyes for books." } },
+    _none = { { id = "tp_none", text = "Beats me. I'm only good with rocks; ask someone who still has the eyes for books." } },
   },
 }
 
@@ -1107,7 +1107,7 @@ P:NPC {
     dalaran = { { id = "tp_dalaran", text = "Dalaran's enchanters were the finest in the world, and they knew it, and they made sure everyone else knew it too. They're rebuilding behind closed gates now, and I don't miss their lectures." } },
     kirin_tor = { { id = "tp_kirin_tor", text = "The Kirin Tor taught me my trade, and I'll grant them that much. They also taught me that a mage who won't share his secrets is a very lonely mage." } },
     forsaken = { { id = "tp_forsaken", text = "The Forsaken make fine enchanters, because the arcane doesn't care whether your hands are warm. Precision is what matters, and death has made me very precise." } },
-    _none = { { id = "tp_none", text = "I don't know, and I won't guess. Ask in the Magic Quarter; someone there will pretend to." } },
+    _none = { { id = "tp_none", text = "Not a clue, and I won't guess. Ask in the Magic Quarter; someone there will pretend to." } },
   },
 }
 
@@ -1327,7 +1327,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "Often enough, because a shadow priest's spells and a good poison share a certain philosophy about the body. I'd never sell to one who meant to use it on the Dark Lady's people, of course, and I've a very good memory for faces." } },
       choices = {
-        { text = "Poison has no place in a priest's hands.", next = "BACK", reply = "Then I'll sell to the ones who think otherwise. There are more than you'd guess.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Poison has no place in a priest's hands.", next = "BACK", reply = "Fine. I'll sell to the ones who think otherwise. There are more than you'd guess.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Every tool has its use. Show me your stock.", next = "BACK", reply = "Splendid. Mind the green ones; they bite.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1407,7 +1407,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Oh, I should hope so, because a poison a totem can wash away isn't much of a poison. I've been working on a blend the totems can't seem to touch, and I'd be delighted if you'd stand near it while I test the theory." } },
       choices = {
-        { text = "Poison is a coward's tool. I'll cleanse it wherever I find it.", next = "BACK", reply = "Then I'll keep working on one you can't find, shaman. I do love a challenge.", fx = { align = { honor = 1 } } },
+        { text = "Poison is a coward's tool. I'll cleanse it wherever I find it.", next = "BACK", reply = "I'll just have to brew one you can't find, then, shaman. I do love a challenge.", fx = { align = { honor = 1 } } },
         { text = "Show me your blend. A weapon is a weapon.", next = "BACK", reply = "Splendid! Stand there, and don't breathe, and tell me if your totem flickers.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1532,7 +1532,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "You're the first one the enemy goes for, being soft and throwing fire at them, and you'll run out of mana long before they run out of arrows. Learn linen bandages first, then wool, and do it properly. Sloppy work kills." },
+        { id = "xmage_default", text = "The enemy goes for mages first, being soft and throwing fire at them, and you'll run out of mana long before they run out of arrows. Learn linen bandages first, then wool, and do it properly. Sloppy work kills." },
       },
       choices = {
         { text = "I'll learn it properly, Mary.", next = "BACK", reply = "Good. Linen first, then wool, and you'll keep your skin on.", fx = { align = { order = 1 } } },
@@ -1642,7 +1642,7 @@ P:NPC {
     forsaken = { { id = "tp_forsaken", text = "The Forsaken can't feel how badly we're hurt, so we walk about with half our ribs broken and wonder why we fall over. You need me, whether you like it or not." } },
     scourge = { { id = "tp_scourge", text = "The Scourge never bandaged anything in its existence. When I see one of our soldiers come back in pieces, I think of that, and I stitch faster." } },
     lordaeron = { { id = "tp_lordaeron", text = "I bandaged soldiers in Lordaeron's field hospitals before the plague came. Now I bandage the same sort of soldiers, except they complain less." } },
-    _none = { { id = "tp_none", text = "I don't know, love. I only know how to keep people in one piece, and with the dead that's work enough." } },
+    _none = { { id = "tp_none", text = "Can't say I know, love. I only know how to keep people in one piece, and with the dead that's work enough." } },
   },
 }
 
@@ -1763,7 +1763,7 @@ P:NPC {
       },
     },
     where_canal = {
-      lines = { { id = "wc_default", text = "I don't know, and I've decided not to find out. The apothecaries say the green is just runoff from their work, which is exactly what I'd say if it weren't." } },
+      lines = { { id = "wc_default", text = "Couldn't say, and I've decided not to find out. The apothecaries say the green is just runoff from their work, which is exactly what I'd say if it weren't." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     why = {

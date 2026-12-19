@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey hey, my most loyal flyer! You've ridden this tower so often I oughta name a ballast bag after ya." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Ticket, tower, zeppelin, pal, in that order, and no chit-chat on the way up." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yeah, yeah. Ticket, tower, zeppelin, pal, in that order, and no chit-chat on the way up." },
     { id = "g_default", text = "The zeppelin to Orgrimmar leaves soon, or late, or soon-ish anyway, pal, so stay near the tower and keep your ticket where you can find it!" },
     { id = "g_back", when = { metBefore = true }, text = "Hiya, pal! You're a regular now, and regulars get my best smile, which is free." },
   },
@@ -180,7 +180,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_ba", text = "I'm a goblin with a good job, a nice view, a steady wage and a tower all my own. Not much else to say, pal." } },
+    background = { { id = "tp_ba", text = "Good job, nice view, steady wage and a tower all my own; what more does a goblin need? Not much else to say, pal." } },
     advice = { { id = "tp_ad", text = "Don't lean over the rail, pal. The ones who do always find out how far down it is." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's a good town, pal, but the zeppelin here is better, and it gets you out of Booty Bay faster. That's my sales pitch, and it hasn't failed yet." } },
     ratchet = { { id = "tp_ratchet", text = "Ratchet's where a lot of zeppelin engineers got their start, pal, and most of them still have all their limbs. That's what I call a good school." } },

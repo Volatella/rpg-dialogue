@@ -249,7 +249,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You're a good sort, friend, and you came back for a broken man. I'll not forget that." },
+      { id = "dp_rg", text = "You came back for a broken man, friend, and only a good sort does that. I'll not forget that." },
     },
     grievance = {
       { id = "dp_gv", text = "You've been cruel to a man who can't get up, and that's a coward's sport." },

@@ -221,7 +221,7 @@ P:NPC {
       big = true,
       lines = { { id = "jh2_default", text = "Not always, and the young ones never believe me. A hunter can learn the hawk by watching it for a season, but the Barrens are short of seasons and long on Kolkar, so I send you after the old ones, who have lived long enough and taught us much." } },
       choices = {
-        { text = "Then I'll take only the old ones, and give thanks.", next = "hunter", reply = "That is the way of Taurajo, and you walk it well. The Earth Mother sees.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll take only the old ones, and give thanks.", next = "hunter", reply = "You speak the way of Taurajo, and you walk it well. The Earth Mother sees.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A lesson that kills nothing is soon forgotten.", next = "hunter", reply = "Sometimes, young one, and that is why I send you. But I hope you remember the watching too.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, teacher.", next = "hunter" },
       },
@@ -287,7 +287,7 @@ P:NPC {
   },
 
   topics = {
-    _none = { { id = "tp_none", text = "I don't know. The plains might; ask them quietly, and the Earth Mother may let the grass answer." } },
+    _none = { { id = "tp_none", text = "The spirits have not said. The plains might; ask them quietly, and the Earth Mother may let the grass answer." } },
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother is in the stillness, and so a hunter must learn it first. Sit long enough and you will feel her breathing under the grass." } },
     centaur = { { id = "tp_centaur", text = "The centaur ride too loud to be good hunters, and they are always running from something or toward it. I have watched the Kolkar for years and never once seen them sit still." } },
     quilboar = { { id = "tp_quilboar", text = "Bristleback, Razormane, it is the same boar with a different temper. They hunt badly too, but they are clever when they are cornered, and every young hunter learns that once." } },
@@ -564,7 +564,7 @@ P:NPC {
         { id = "xrogue_default", text = "They tell me you'd rather end a fight than win one, which is a different thing entirely. Plenty of orcs once called the dagger a coward's weapon, but I've seen what the Shattered Hand did with them, and nobody who saw that called them cowards twice." },
       },
       choices = {
-        { text = "Ending a fight fast is the only victory that matters.", next = "BACK", reply = "You sound like the Shattered Hand, and they had a point. I'll write it down, though I'd still not want to meet you in a dark camp.", fx = { align = { honor = -1 } } },
+        { text = "Ending a fight fast is the only victory that matters.", next = "BACK", reply = "That's Shattered Hand talk, and they had a point. I'll write it down, though I'd still not want to meet you in a dark camp.", fx = { align = { honor = -1 } } },
         { text = "I'd still rather win it to their faces.", next = "BACK", reply = "More warrior than rogue at heart, and that's rarer than you'd think. I'll note it, and I'll keep an eye on your hands all the same.", fx = { align = { honor = 1 } } },
         { text = "What have you learned so far out here?", next = "learned" },
       },

@@ -76,7 +76,7 @@ P:NPC {
       },
       choices = {
         { text = "Those eggs should have been burned in Shadowglen.", next = "BACK", reply = "They should have, and I have said so to the owner, at length. The smell lingered for a week.", fx = { align = { order = 1 } } },
-        { text = "I'd have tried it too. Spider eggs fetch good coin.", next = "BACK", reply = "I hope you have a better vault than mine to keep them in. I am still finding webs in the corners.", fx = { align = { order = -1 } } },
+        { text = "I'd have tried it too. Spider eggs fetch good coin.", next = "BACK", reply = "You'll want a better vault than mine to keep them in. I am still finding webs in the corners.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
@@ -150,7 +150,7 @@ P:NPC {
     },
     temple = {
       lines = {
-        { id = "te_default", text = "It is the safest ground in the city, and a bank should stand on the safest ground there is. No thief in Darnassus wants to explain himself to the Sisters of Elune, and the Sentinels on the Temple steps never sleep at the same time." },
+        { id = "te_default", text = "No ground in the city is safer, and a bank should stand on the safest ground there is. No thief in Darnassus wants to explain himself to the Sisters of Elune, and the Sentinels on the Temple steps never sleep at the same time." },
       },
       choices = {
         { text = "Sensible. Fear keeps the honest honest.", next = "BACK", reply = "I would not want to rely on anything less. The Sisters are very persuasive.", fx = { align = { order = 1 } } },
@@ -426,7 +426,7 @@ P:NPC {
     warsong = { { id = "tp_warsong", text = "I held a line against the Warsong in Ashenvale, and I'm here now, so I suppose I held it well enough. They swing hard and they don't plan, so plan." } },
     centaur = { { id = "tp_centaur", text = "Centaur are all strength and charge, so make them turn, and make them turn again, and they'll tire before you do." } },
     burning_legion = { { id = "tp_burning_legion", text = "I carried arrows for the Sentinels at Hyjal, and I saw the demons come over the hill, and I'm still teaching because of that day." } },
-    _none = { { id = "tp_none", text = "I don't know, and I won't guess. Ask someone who isn't busy shouting at recruits who think a few decades of practice is a lifetime." } },
+    _none = { { id = "tp_none", text = "Couldn't tell you, and I won't guess. Ask someone who isn't busy shouting at recruits who think a few decades of practice is a lifetime." } },
   },
 }
 
@@ -584,7 +584,7 @@ P:NPC {
     },
     choose2 = {
       lines = {
-        { id = "ch2_default", text = "Then I'll sell it to you, because it's your arm, not mine. But I'll remember your face, and if you come back limping, I'll say I told you so." },
+        { id = "ch2_default", text = "Fine. I'll sell it to you, because it's your arm, not mine. But I'll remember your face, and if you come back limping, I'll say I told you so." },
       },
       choices = {
         { text = "A warrior should carry whatever frightens the enemy most.", next = "BACK", reply = "Whatever frightens them most, warrior, I will sell you. Just do not let it frighten you too.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
@@ -797,7 +797,7 @@ P:NPC {
         { id = "tr_default", text = "You start before their eyes open, so the first thing they ever smell is the one who'll ride them. After that it's years of patience, and if you ever strike one, you lose it for good." },
       },
       choices = {
-        { text = "Then the rider owes the saber as much as it owes them.", next = "BACK", reply = "That is the whole of the bond. Neither one is ever finished paying.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Then the rider owes the saber as much as it owes them.", next = "BACK", reply = "There you have the whole of the bond. Neither one is ever finished paying.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Years of work for a mount seems wasteful.", next = "BACK", reply = "It would be, if she were only a mount. She is a companion, and the years are the point.", fx = { align = { light = -1 }, affinity = -1 } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1420,7 +1420,7 @@ P:NPC {
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Faire's tents are the brightest cloth I've ever seen, dyed in colours I can't name. I'd love to know where they get them." } },
     theramore = { { id = "tp_theramore", text = "Theramore's tabards are blue and gold, very neat, and very human. My aunt would have liked them." } },
     sentinels = { { id = "tp_sentinels", text = "My aunt wove the Sentinels' banners for years, and I still use her patterns. Every owl on those banners has her stitch in the eye." } },
-    _none = { { id = "tp_none", text = "I don't know anything about that, I'm afraid. Ask me about dyes and I'll talk until dusk." } },
+    _none = { { id = "tp_none", text = "That's well outside my loom, I'm afraid. Ask me about dyes and I'll talk until dusk." } },
   },
 }
 
@@ -1513,8 +1513,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "I don't know and I've no wish to find out, though the hunters say the felhounds in Felwood eat everything they find. Buy what you like, but keep it from licking the counter, because I've got to sell to the Sentinels after you." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I don't know and I've no wish to find out, though by the way yours is staring at the venison, I'd guess they do. Buy what you like, but keep it back from the counter, because I've got to sell to the Sentinels after you." },
+        { id = "xlock_default", text = "Couldn't say, and I've no wish to find out, though the hunters say the felhounds in Felwood eat everything they find. Buy what you like, but keep it from licking the counter, because I've got to sell to the Sentinels after you." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Couldn't say, and I've no wish to find out, though by the way yours is staring at the venison, I'd guess they do. Buy what you like, but keep it back from the counter, because I've got to sell to the Sentinels after you." },
       },
       choices = {
         { text = "I'll keep it well away from your counter.", next = "BACK", reply = "My other customers will be grateful. It smells of sulphur.", fx = { align = { light = 1 } } },
@@ -1837,7 +1837,7 @@ P:NPC {
     scourge = { { id = "tp_scourge", text = "The human priests who come here talk about plague wounds that won't close. I've taught bandaging for a hundred years, and I've nothing for that." } },
     warsong = { { id = "tp_warsong", text = "I bandaged Sentinels after Warsong raids for longer than I want to remember. Axe wounds are deep, so press hard and press long." } },
     blackfathom = { { id = "tp_blackfathom", text = "Bring extra linen to the Deeps, because everything gets wet and then everything gets worse. I've seen it more than once." } },
-    _none = { { id = "tp_none", text = "I'm only a healer of small hurts, so I couldn't say. Ask someone wiser, perhaps a priestess of the Temple." } },
+    _none = { { id = "tp_none", text = "Small hurts are all I know how to heal, so I couldn't say. Ask someone wiser, perhaps a priestess of the Temple." } },
   },
 }
 
@@ -1946,7 +1946,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "I pick exactly what I need and not a leaf more, and I measure it, unlike the young herbalists who come up from Dolanaar and strip a patch bare. If the Circle thinks Teldrassil's earthroot is suffering, I'd welcome a druid's word on it." } },
       choices = {
         { text = "The tree needs rest, so pick less than you need.", next = "BACK", reply = "Perhaps it does, and perhaps you are right. I will think on it.", fx = { align = { honor = 1 } } },
-        { text = "Careful measure is enough, and the tree can spare that much.", next = "BACK", reply = "I hope you are right, druid. I measure everything twice.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Careful measure is enough, and the tree can spare that much.", next = "BACK", reply = "You may be right, druid. I measure everything twice.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

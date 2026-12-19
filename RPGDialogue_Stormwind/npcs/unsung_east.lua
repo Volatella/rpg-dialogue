@@ -258,7 +258,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The last warlock who bought one wore it to a sermon and nearly made a deacon faint, and he hadn't even brought anything like your demon along. I sell to anyone with honest coin, but I've learned to keep the colours apart, so I'd ask it to keep well away from the white vestments." },
       },
       choices = {
-        { text = "Wearing it to a sermon was cruel. I'd never do that.", next = "BACK", reply = "You're a dear. The deacon has never quite forgiven me, but I appreciate the thought.", fx = { align = { light = 1 } } },
+        { text = "Wearing it to a sermon was cruel. I'd never do that.", next = "BACK", reply = "That's sweet of you. The deacon has never quite forgiven me, but I appreciate the thought.", fx = { align = { light = 1 } } },
         { text = "The deacon's fright was his own affair. It's only a robe.", next = "BACK", reply = "It is only a robe, dear, but it was my robe, and the deacon was my customer. Do be careful.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -390,7 +390,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Better than most people, I'd say. Animals listen to the earth too, in their way. That's why they're calm around you." } },
       choices = {
-        { text = "Respect the beasts and they'll respect you, Jenova.", next = "BACK", reply = "Aye, that's the truth of it, an' ye'd be surprised how few know it. Come round the stalls any time.", fx = { align = { honor = 1 } } },
+        { text = "Respect the beasts and they'll respect you, Jenova.", next = "BACK", reply = "Right ye are, an' ye'd be surprised how few know it. Come round the stalls any time.", fx = { align = { honor = 1 } } },
         { text = "Beasts are beasts. Feed them and move on.", next = "BACK", reply = "Then ye'll never have a beast that follows ye anywhere but tae the trough. Suit yerself.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -503,7 +503,7 @@ P:NPC {
       lines = { { id = "s_default", text = "A night elf brought me a nightsaber once, and it wouldn't eat for a week until I sang to it. Don't ye dare tell anyone in the district that I sing." } },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK", reply = "Good. I'd hate tae have tae set a ram on ye.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "I can't promise that. It's too good a story.", next = "BACK", reply = "Then I'll deny every word, an' I'll make sure yer mount's saddle is loose. Choose wisely.", fx = { align = { honor = -1 } } },
+        { text = "I can't promise that. It's too good a story.", next = "BACK", reply = "I'll deny every word o' it, an' I'll make sure yer mount's saddle is loose. Choose wisely.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

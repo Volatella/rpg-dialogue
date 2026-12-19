@@ -33,7 +33,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Brock, and I'm the oldest here, so I'm in charge upstairs when Paige is cooking. When I'm grown I'm going to be in the Kirin Tor, and then I'll fix the whole city myself." },
-        { id = "h_mage", when = { class = "MAGE" }, text = "You're a mage! A real one! Did you have to study for years and years, like Paige says, or did you just know how?" },
+        { id = "h_mage", when = { class = "MAGE" }, text = "A mage! A real one! Did you have to study for years and years, like Paige says, or did you just know how?" },
       },
       again = { { id = "h_again", text = "I'm meant to be watching Dallas, but he's only with the rabbits." } },
       choices = {
@@ -1124,7 +1124,7 @@ P:NPC {
     { id = "ra_dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, I thought it might be him! It's all right, I'm glad it's you instead, nearly." },
     { id = "ra_dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'm waiting for somebody, and it isn't you, so please don't stand in the doorway." },
     { id = "ra_g_default", text = "Sorry, I can't stop walking, because if I sit down it takes longer." },
-    { id = "ra_g_dwarf", when = { race = "Dwarf" }, text = "You're a dwarf! Do you build things? Please say you build things." },
+    { id = "ra_g_dwarf", when = { race = "Dwarf" }, text = "A dwarf! Do you build things? Please say you build things." },
   },
 
   notice = {

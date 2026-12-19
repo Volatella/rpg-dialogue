@@ -321,7 +321,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Would I? I've fought three guards an' a gnome wi' a wrench in one night, so a bear's only a bigger drunk wi' worse manners. Change right here an' we'll find out, unless ye're scared o' losin' in front o' Old Town." } },
       choices = {
         { text = "A druid's shapes aren't for tavern brawls, Fist.", next = "BACK", reply = "Spoilsport. Still, I'd nae fancy a bear sittin' on me while the guards watched.", fx = { align = { honor = 1 } } },
-        { text = "Name the night, Fist, and bring your friends.", next = "BACK", reply = "Now that's a night I'll be lookin' forward to. Bring yer biggest friend, an' I'll bring my biggest fist.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Name the night, Fist, and bring your friends.", next = "BACK", reply = "Aye, that'll be a night I'll be lookin' forward to. Bring yer biggest friend, an' I'll bring my biggest fist.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -616,7 +616,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "I've mended more robes than ye'd think, for armour won't stop a dagger if the priest inside it won't wear any." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Now there's a set o' plate I'd like a look at, because I can tell ye've been hit, an' I can tell ye didnae fall over." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Let me have a look at that plate o' yers, because I can tell ye've been hit, an' I can tell ye didnae fall over." },
         { id = "h_default", text = "Furen Longbeard, maker o' shields an' armour. I learned from Grimand Elmore, an' I'm still learnin', which he tells me daily." },
         { id = "h_elmore", when = { heardLine = "elmore.h_default" },
           text = "Ye've met the master, then. Did he say anything about me? No? That means he's pleased, because when he's not pleased, he'll talk yer ear off till supper." },
@@ -664,7 +664,7 @@ P:NPC {
       big = true,
       lines = { { id = "ys_default", text = "Och, he would say that, an' he's right, curse his barley. I owe Yorus for a night in Lakeshire I'll no' describe, so ye'll have yer shield, but tell me first what ye want it for, because I make a shield different for a {g:lad|lass} who means tae hide behind it." } },
       choices = {
-        { text = "To stand in front of my friends.", next = "BACK", reply = "Then I'll make the face broad an' the rim thick, an' ye'll take a troll's axe on it.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "To stand in front of my friends.", next = "BACK", reply = "Och, then the face'll be broad an' the rim thick, an' ye'll take a troll's axe on it.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "To keep myself alive. That's all.", next = "BACK", reply = "Honest, an' I'll make it light enough tae move wi'. Nae shame in livin'.", fx = { align = { honor = -1 } } },
         { text = "Let me think on it, Furen.", next = "BACK" },
       },

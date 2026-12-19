@@ -17,7 +17,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's my favourite visitor! Come in, come in, I've had a new piece put up since ye were here, an' I'd love tae show ye." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The museum's free tae all, so look at what ye like, but please dinnae touch the glass this time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. You again. Well, the museum's free tae all, so look at what ye like, but please dinnae touch the glass this time." },
     { id = "g_tour", text = "Why, hello there! Would ye like a tour o' the museum? It's free, an' it's very educational." },
     { id = "g_grief", when = { questDone = TODO_QUEST("Suntara Stones") }, text = "Ah, it's you. Come in, come in; the museum's quiet today, an' I'm glad o' the company." },
   },
@@ -429,7 +429,7 @@ P:NPC {
       },
       choices = {
         { text = "Some old secrets are best left unread.", next = "BACK", reply = "Mebbe so. I'd still rather know which ones before the League digs them up an' reads them anyway.", fx = { align = { light = 1 }, trait = { cautious = 1 } } },
-        { text = "Every secret is worth reading.", next = "BACK", reply = "Now there's a librarian's heart, an' I'm glad tae hear it, though I'll admit some o' them have kept me up at night.", fx = { align = { light = -1 }, trait = { curious = 1 } } },
+        { text = "Every secret is worth reading.", next = "BACK", reply = "Ha! A librarian's heart, that, an' I'm glad tae hear it, though I'll admit some o' them have kept me up at night.", fx = { align = { light = -1 }, trait = { curious = 1 } } },
       },
     },
 
@@ -838,7 +838,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "I've books on most things an' opinions on the rest. Be quick; here's what I know." } },
-    background = { { id = "tp_bg", text = "I'm a historian o' the Explorers' League. My work's Uldaman, an' my partner in it was Hammertoe Grez, an' that's all I'll say about myself." } },
+    background = { { id = "tp_bg", text = "The Explorers' League pays me tae write its history. My work's Uldaman, an' my partner in it was Hammertoe Grez, an' that's all I'll say about myself." } },
     advice = { { id = "tp_ad", text = "If it's written down somewhere, read it before ye ask me, an' if it isnae, then ask me." } },
     uldaman = { { id = "tp_uldaman", text = "The old titan vaults in the Badlands, where Hammertoe an' I spent our best years.", next = "work" } },
     dark_iron = { { id = "tp_dark_iron", text = "The Shadowforge clan is diggin' in Uldaman, an' they answer tae somethin' worse than themselves.", next = "shadowforge" } },
@@ -940,7 +940,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "It tolerates them because they're trained in this city an' watched in this city, an' I see ye've brought yer {pet} intae the King's own hall tae make the point. The King has no love for yer craft, but he has less for the Dark Irons, so point that thing the right way an' ye'll find work." },
       },
       choices = {
-        { text = "Point me at the Dark Irons, and I'll prove my worth.", next = "BACK", reply = "Then I'll point, an' gladly, for the Dark Irons have been walkin' our halls in plain coats, an' I'd like them found.", fx = { align = { light = 1 } } },
+        { text = "Point me at the Dark Irons, and I'll prove my worth.", next = "BACK", reply = "Point I will, an' gladly, for the Dark Irons have been walkin' our halls in plain coats, an' I'd like them found.", fx = { align = { light = 1 } } },
         { text = "The King will need my craft long before I need his love.", next = "BACK", reply = "Mebbe, but the King's love is what keeps ye in the city, so I'd no' be too quick tae test how much he can spare.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1087,7 +1087,7 @@ P:NPC {
           text = "Ye'd know better than most what the House o' Nobles says about us when we're no' in the room. Tell them, if ye ever sit down wi' them, that the Senate keeps a ledger as well." },
       },
       choices = {
-        { text = "Stormwind will honor its debts, Advisor.", next = "BACK", reply = "I hope so, an' I'll take yer word for it, for the Senate's patience is no' what it was, an' neither is the King's.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Stormwind will honor its debts, Advisor.", next = "BACK", reply = "Here's hopin', an' I'll take yer word for it, for the Senate's patience is no' what it was, an' neither is the King's.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Stormwind's court honors nothing it can avoid.", next = "BACK", reply = "Hard words tae hear from one o' its own, an' I'll keep them tae myself, for the Senate would only use them as a club.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1150,7 +1150,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite stone-hauler! Come an' see the memorial, for it's comin' along handsomely, an' I've been savin' the best bits for ye tae see." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the granite an' mind the chisels, an' if ye've nae stone tae bring me, please mind yer own business." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. You. Mind the granite an' mind the chisels, an' if ye've nae stone tae bring me, please mind yer own business." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human in the Commons! Mind ye dinnae lean on my granite, {g:lad|lass}; it came all the way from Alterac, an' yer kin have done enough damage up there already." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "marblesten_human_soft" }, priority = 10,
@@ -1399,7 +1399,7 @@ P:NPC {
       },
       choices = {
         { text = "Peace has to be fought for.", next = "BACK", reply = "Aye, it does. I'd still like tae spend a year carvin' somethin' that's no' a grave.", fx = { align = { honor = 1 } } },
-        { text = "Peace comes when people stop fighting.", next = "BACK", reply = "Then I'll be waitin' a long while, by the look o' things, but I'll keep a fountain sketch in my pocket for the day it comes.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Peace comes when people stop fighting.", next = "BACK", reply = "Och, I'll be waitin' a long while, by the look o' things, but I'll keep a fountain sketch in my pocket for the day it comes.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1653,7 +1653,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, one o' my favourites, back from the dark! Come in an' shut the door, an' check it's shut, for the guards have big ears." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Keep yer voice down an' yer fingers tae yerself, for I know a pickpocket when I see one, an' ye've the look." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ach, it's yerself. Keep yer voice down an' yer fingers tae yerself, for I know a pickpocket when I see one, an' ye've the look." },
     { id = "g_voice", text = "Quietly, now, for the guards have big ears. Wut is it?" },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Ah, one o' Blackbeard's chosen few! Come in, an' shut the door, an' check it's shut." },
   },

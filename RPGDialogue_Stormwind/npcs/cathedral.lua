@@ -107,7 +107,7 @@ P:NPC {
       },
       choices = {
         { text = "The wild has its own holiness, Archbishop.", next = "BACK", reply = "I'll say so in the next sermon, though I'll expect some letters about it.", fx = { align = { light = 1 } } },
-        { text = "The forest is just meat and timber. The Light is for people.", next = "BACK", reply = "Then I'll pray for the forest too, child, since you won't. It's no trouble.", fx = { align = { light = -1 } } },
+        { text = "The forest is just meat and timber. The Light is for people.", next = "BACK", reply = "Very well, child; I'll pray for the forest too, since you won't. It's no trouble.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -322,7 +322,7 @@ P:NPC {
       },
     },
     crusade_road2 = {
-      lines = { { id = "cr2_default", text = "Then I'll stop pretending not to know. I won't close the doors; that isn't who we are. But no one goes down those stairs again without praying with me first." } },
+      lines = { { id = "cr2_default", text = "Very well. I'll stop pretending not to know. I won't close the doors; that isn't who we are. But no one goes down those stairs again without praying with me first." } },
       choices = {
         { text = "That's something.", next = "BACK", reply = "It's a beginning, and a small one. I'll pray it's enough.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "It isn't enough.", next = "BACK", reply = "It isn't, and I know it. But it's what I can do without becoming what I fear.", fx = { align = { light = -1 }, affinity = -1, trait = { stern = 1 } } },
@@ -502,7 +502,7 @@ P:NPC {
   confides = {
     { id = "cnf_1", text = "The side door of the Cathedral by the orphanage is never barred, by my order, so that anyone in trouble may come in at any hour. The guards know it, and most of them pretend they don't." },
     { id = "cnf_2", text = "Brother Crowley's letters to the Scarlet Monastery go out with the Westfall grain carts on the first of every month. Whatever the Crusade knows of Stormwind, it learns from him." },
-    { id = "cnf_3", text = "Some of the poorest families in the Canals will not come to the Cathedral because a noble's steward sits in our front pews counting heads. The orphanage kitchen will feed them at its back door without asking anyone's name." },
+    { id = "cnf_3", text = "There are poor families in the Canals who will not come to the Cathedral because a noble's steward sits in our front pews counting heads. The orphanage kitchen will feed them at its back door without asking anyone's name." },
   },
   topics = {
     regard = {
@@ -513,7 +513,7 @@ P:NPC {
       { id = "rg_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "I am fond of you, child, and that is why I worry, for there is a shadow you keep near you. The Light has not let go of you, whatever you may think." },
     },
     confide = {
-      { id = "cf_1", text = "I was a poor student at Northshire, you know, and would rather have been fishing in the stream below the Abbey. Archbishop Faol caught me at it once and sat down beside me, and that was my first real lesson." },
+      { id = "cf_1", text = "At Northshire I made a poor student, you know, and would rather have been fishing in the stream below the Abbey. Archbishop Faol caught me at it once and sat down beside me, and that was my first real lesson." },
       { id = "cf_2", text = "The Cathedral's coffers are nearly empty, for we have given more to Westfall than the House of Nobles ever has. If the roof leaks this winter, I'll be praying under a bucket." },
       { id = "cf_3", text = "Not every priest in this house still feels the Light when they pray. Some lost it at Andorhal or Stratholme, and they keep the candles lit because it's what they have left." },
     },
@@ -533,9 +533,9 @@ P:NPC {
       { id = "wy_3", text = "I am growing old, child, and I worry about who will hold this house after me. The young ones are faithful, but faith without patience turns hard very quickly." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see the orphanage empty one day, because every child has a home and not because we've run out of room. That is the miracle I pray for most." },
+      { id = "hp_1", text = "Light willing, I'll see the orphanage empty one day, because every child has a home and not because we've run out of room. That is the miracle I pray for most." },
       { id = "hp_2", text = "I hope the Church remembers Alonsus Faol, who gave everything away and was never poorer for it. If we lose that, we'll have marble and no Light." },
-      { id = "hp_3", text = "I hope to retire to Northshire and sit by the stream where I first learned to pray. I'd like to fish badly again, and not be blessed for it." },
+      { id = "hp_3", text = "One day I mean to retire to Northshire and sit by the stream where I first learned to pray. I'd like to fish badly again, and not be blessed for it." },
     },
     favor = {
       { id = "fv_1", text = "Visit the orphanage when you can, child, and tell the children what you've seen. They need heroes they can touch, not only statues in the Valley." },
@@ -822,7 +822,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, love! Sit down a moment and have something to eat, for you're always welcome here, even when I'm rushed." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm in a hurry, as always, and thirty children won't wait for anyone, so be quick, if you please." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Not now, dear. I'm in a hurry, as always, and thirty children won't wait for anyone, so be quick, if you please." },
     { id = "g_busy", text = "Sorry, love, I'm in a hurry, as always; children don't wait." },
     { id = "g_tome", when = { questActive = TODO_QUEST("The Tome of Divinity") }, text = "Did Duthorian send you? He does that, bless him." },
   },
@@ -1134,7 +1134,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Would you really? She'd be Sir Whiskers, then, and my dad couldn't say no to a knight, could he, because that would be against the law." } },
       choices = {
-        { text = "Knighthood is a solemn oath, Timmy, even for kittens.", next = "BACK", reply = "Then I'll make her take it seriously. She'll be the best knight.", fx = { align = { order = 1 } } },
+        { text = "Knighthood is a solemn oath, Timmy, even for kittens.", next = "BACK", reply = "Okay! I'll make her take it seriously. She'll be the best knight.", fx = { align = { order = 1 } } },
         { text = "Kneel, Sir Whiskers, and never mind the rules.", next = "BACK", reply = "Arise, Sir Whiskers! Dad can't say no now, it's the law!", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1278,7 +1278,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "The Light is not jealous, whatever some of my brothers argue. But I have seen what spirits did for the orcs, and I am slow to trust them." } },
       choices = {
-        { text = "The Light and the spirits both shelter the living. I believe that.", next = "BACK", reply = "I'm not so sure, but I'll grant you've seen more of it than I have. Prove it to me in time.", fx = { align = { light = 1 } } },
+        { text = "The Light and the spirits both shelter the living. I believe that.", next = "BACK", reply = "I cannot say the same yet, but I'll grant you've seen more of it than I have. Prove it to me in time.", fx = { align = { light = 1 } } },
         { text = "The Light alone is enough. I'll not pretend otherwise here.", next = "BACK", reply = "Good. Then you'll find the Cathedral a comfortable home.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1290,7 +1290,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll try to give it less to be patient with.", next = "BACK", reply = "That would be a kindness to both of you, and to my healers. Thank you.", fx = { align = { light = 1 } } },
-        { text = "Patience suits me. I'll keep working in the dark.", next = "BACK", reply = "Then I'll keep healing you when you come in at night, and I'll not ask why.", fx = { align = { light = -1 } } },
+        { text = "Patience suits me. I'll keep working in the dark.", next = "BACK", reply = "And I'll keep healing you when you come in at night, and I'll not ask why.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, High Priestess.", next = "BACK" },
       },
     },
@@ -1488,7 +1488,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Heal first and ask questions after. The questions will still be there. The wounded may not be." } },
     northshire_abbey = { { id = "tp_abbey", text = "Northshire Abbey is where the Light learns your name; the Cathedral only learns what you've done with it." } },
     scarlet_crusade = { { id = "tp_scarlet", text = "The Scarlet Crusade heals no one, and I've never trusted a faith that only burns." } },
-    _none = { { id = "tp_none", text = "I don't know. Ask the library, and if the library doesn't know, ask the Light. It's better at waiting for an answer than I am." } },
+    _none = { { id = "tp_none", text = "That's past my knowing. Ask the library, and if the library doesn't know, ask the Light. It's better at waiting for an answer than I am." } },
   },
 }
 
@@ -1535,7 +1535,7 @@ P:NPC {
     },
     dd_joshua_d2 = {
       lines = {
-        { id = "dd_joshua_d2a", text = "Then I'll pray for you either way, because both kinds need it. Come and sit in the Cathedral some evening when you're not bleeding, and let the quiet do what the healers can't." },
+        { id = "dd_joshua_d2a", text = "Either way, I'll pray for you, because both kinds need it. Come and sit in the Cathedral some evening when you're not bleeding, and let the quiet do what the healers can't." },
       },
       choices = { { text = "I'll try, Brother. Something else.", next = "BACK" } },
     },
@@ -1841,7 +1841,7 @@ P:NPC {
     elune = { { id = "tp_elune", text = "The night elves pray to Elune by moonlight, and I've learned to love the quiet of their prayers. I've told them our Light comes with the morning, and they smiled, as if they knew something I didn't." } },
     background = { { id = "tp_bg", text = "A brother of the Cathedral, and nothing else I'd want to be." } },
     advice = { { id = "tp_ad", text = "When you heal someone, look at their face, not the wound. The wound is the easy part." } },
-    _none = { { id = "tp_none", text = "I don't know. I'll pray on it, if you'd like." } },
+    _none = { { id = "tp_none", text = "I haven't an answer for that. I'll pray on it, if you'd like." } },
   },
 }
 
@@ -1879,7 +1879,7 @@ P:NPC {
       choices = {
         { text = "Respect the spirits as they are, Brother, and they'll respect you.", next = "BACK", reply = "Well said! I'll try to remember that the next time I pester one with questions.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Spirits can be bargained with, Brother, like anything else.", next = "BACK", reply = "Bargained with? I'd sooner ask than haggle, but I suppose you know them better.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "They do, Brother, and so should we. Faith can be joyful.", next = "BACK", reply = "Then I'll take heart from that. A little joy wouldn't hurt this Cathedral.", fx = { align = { light = 1 } } },
+        { text = "They do, Brother, and so should we. Faith can be joyful.", next = "BACK", reply = "That gives me heart. A little joy wouldn't hurt this Cathedral.", fx = { align = { light = 1 } } },
         { text = "Spirits are wild things. Better to keep your faith quiet.", next = "BACK", reply = "Perhaps, but I'd like to hear one laugh before I die. Brother Joshua says I'm hopeless.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1891,7 +1891,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Does it hurt, for a start, and does the demon talk back, and since yours is right here watching me, does it ever say anything true? Brother Joshua says curiosity is how Morbent Fel and his like began, but a priest who won't ask questions can't answer them either, so I'll keep my eyes on it and keep asking." },
       },
       choices = {
-        { text = "It hurts, Brother, and what whispers back rarely tells the truth.", next = "BACK", reply = "Then I'll pray for you twice, and I'll stop asking. That's terrible.", fx = { align = { light = 1 } } },
+        { text = "It hurts, Brother, and what whispers back rarely tells the truth.", next = "BACK", reply = "Oh. I'll pray for you twice, then, and stop asking. That's terrible.", fx = { align = { light = 1 } } },
         { text = "It tells truths you'd rather not hear, Brother.", next = "BACK", reply = "Those are the worst kind, aren't they? I'll not ask more.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Brother.", next = "BACK" },
       },

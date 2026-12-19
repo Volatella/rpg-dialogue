@@ -128,7 +128,7 @@ P:NPC {
     },
     xjoin = {
       lines = {
-        { id = "xj1", text = "I was a mason in Corin's Crossing, and when the dead came I ran with my tools and nothing else. The Dawn gave me a sword and a reason, and I've kept both. The Crossing is Scourge now, all of it. I can see the smoke from the watchtower on a clear day." },
+        { id = "xj1", text = "I laid stone in Corin's Crossing, and when the dead came I ran with my tools and nothing else. The Dawn gave me a sword and a reason, and I've kept both. The Crossing is Scourge now, all of it. I can see the smoke from the watchtower on a clear day." },
       },
       choices = {
         { text = "You should take the Crossing back.", next = "BACK", reply = "One day. Not with the numbers we have now.", fx = { align = { order = -1 } } },
@@ -147,7 +147,7 @@ P:NPC {
   topics = {
     stratholme = { { id = "xtp_st", text = "A city of the dead. Its gates are open, and nobody walks in by choice." } },
     corins_crossing = { { id = "xtp_cc", text = "My home. The Scourge hold it now." } },
-    background = { { id = "tp_bg", text = "I'm a sentry of the Argent Dawn, and Light's Hope is my post." } },
+    background = { { id = "tp_bg", text = "Light's Hope is my post, and the Argent Dawn is my order." } },
     _none = { { id = "tp_none", text = "Couldn't say, traveller. Ask Lord Tyrosus." } },
   },
 }
@@ -296,7 +296,7 @@ P:NPC {
   topics = {
     tyrosus = { { id = "xtp_ty", text = "Lord Maxwell Tyrosus commands the Dawn here. A hard man, and a fair one." } },
     naxxramas = { { id = "xtp_nx", text = "A shadow over Stratholme that we dare not name too loudly." } },
-    background = { { id = "tp_bg", text = "I'm a soldier of the Argent Dawn, and I've fought the Scourge since the first plague." } },
+    background = { { id = "tp_bg", text = "Since the first plague I've fought the Scourge, these last years under the Argent Dawn's banner." } },
     _none = { { id = "tp_none", text = "Not my concern. Ask the quartermaster." } },
   },
 }
@@ -463,7 +463,7 @@ P:NPC {
   topics = {
     cenarion = { { id = "xtp_ce", text = "The Cenarion Circle. We guard the balance, even here." } },
     plague = { { id = "xtp_pl", text = "A poison in the roots. It will take many lifetimes to draw out." } },
-    background = { { id = "tp_bg", text = "I am a druid of the Cenarion Circle, sent to help the Argent Dawn against the plague." } },
+    background = { { id = "tp_bg", text = "The Cenarion Circle sent me to help the Argent Dawn against the plague." } },
     _none = { { id = "tp_none", text = "The Dream holds no answer to that, traveller." } },
   },
 }
@@ -599,7 +599,7 @@ P:NPC {
   topics = {
     brotherhood = { { id = "xtp_bh", text = "The Brotherhood o' the Light. Hammer an' prayer, as I said." } },
     scourge = { { id = "xtp_sc", text = "Good for bones, bad for business. Mostly bad." } },
-    background = { { id = "tp_bg", text = "I'm a dwarf smith o' the Brotherhood o' the Light, an' I've forged against the Scourge for years." } },
+    background = { { id = "tp_bg", text = "Years I've forged against the Scourge, for the Brotherhood o' the Light." } },
     _none = { { id = "tp_none", text = "Cannae help ye, {g:lad|lass}. Ask the Dawn's folk." } },
   },
 }
@@ -854,7 +854,7 @@ P:NPC {
     regard = {
       { id = "rg_1", text = "You stand where you are needed, and you do not ask how many of you there are. The Brotherhood respects that above all things." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You have brought me proof from the field more times than I can count, and you never once asked for a reward. That is how a soldier of the Light behaves." },
-      { id = "rg_paladin", when = { class = "PALADIN" }, text = "You are a {g:brother|sister} of the Light, and you carry it as Mograine did, steadily and without fear. I am glad to have you in this chapel." },
+      { id = "rg_paladin", when = { class = "PALADIN" }, text = "The Light names you {g:brother|sister}, and you carry it as Mograine did, steadily and without fear. I am glad to have you in this chapel." },
       { id = "rg_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "The Light is strong in you, and it shows in how you fight and how you speak. The Brotherhood could use a hundred more like you." },
       { id = "rg_al_dark", when = { alignment = { axis = "light", max = -30 } }, text = "There is a shadow on you, and I will not pretend I do not see it. Still, you fight the Scourge, and the Brotherhood takes any blade that does." },
     },
@@ -875,7 +875,7 @@ P:NPC {
       { id = "wy_2", text = "The face that my scouts swear they saw among Kel'Thuzad's death knights. I pray they are wrong, and I fear they are not." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Naxxramas fall from the sky and the Brotherhood standing in its ruins. Mograine would have wanted to see that." },
+      { id = "hp_1", text = "I pray to see Naxxramas fall from the sky and the Brotherhood standing in its ruins. Mograine would have wanted to see that." },
       { id = "hp_2", text = "I hope to see this land green again, with towns and fields and people in them. That is what the Light is for, in the end." },
     },
     favor = {
@@ -965,7 +965,7 @@ P:NPC {
       },
     },
     yfear = {
-      lines = { { id = "yfear_x", text = "I am an elder spirit, child. The Scourge cannot touch me. But I fear for the living who walk these roads, and for the druids who would try to heal this land. The dead do not forgive the living for living." } },
+      lines = { { id = "yfear_x", text = "The Scourge cannot touch an elder spirit, child. But I fear for the living who walk these roads, and for the druids who would try to heal this land. The dead do not forgive the living for living." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     ycoin = {
@@ -1003,7 +1003,7 @@ P:NPC {
     w9_see2 = {
       lines = { { id = "w9_see2_d", text = "Roots are patient, child, more patient even than elders, and they have waited out fire and flood before this. If the living drive the Scourge back, the forests will come again, though none of us who stand here now may live to see them." } },
       choices = {
-        { text = "Then we'll fight for them.", next = "BACK", reply = "That is the finest gift you could bring an elder, child." },
+        { text = "Then we'll fight for them.", next = "BACK", reply = "You could bring an elder no finer gift, child." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1115,7 +1115,7 @@ P:NPC {
     },
 
     w9_wait = {
-      lines = { { id = "w9_wait_d", text = "I am a warrior made into a messenger, and a warrior who waits is a blade left to rust. The Warchief sent me to speak for the Horde, so I speak, but every day I stand in this chapel the towers are held by someone else's banner." } },
+      lines = { { id = "w9_wait_d", text = "They made a messenger of a warrior, and a warrior who waits is a blade left to rust. The Warchief sent me to speak for the Horde, so I speak, but every day I stand in this chapel the towers are held by someone else's banner." } },
       choices = {
         { text = "Couldn't you go and take one yourself?", next = "w9_wait2" },
         { text = "Talking is also a kind of battle.", next = "BACK", reply = "So the Warchief tells me, and so I fight it, badly." },
@@ -1164,7 +1164,7 @@ P:NPC {
     thrall = { { id = "ytp_thrall", text = "Thrall freed us from the camps. I would follow him anywhere, even here." } },
     hyjal = { { id = "ytp_hyjal", text = "I fought at Hyjal. The Legion burned, and so did many of us. I remember." } },
     background = { { id = "tp_bg", text = "I fought in the Warchief's wars and now I fight with words, mostly. I do not like it as much." } },
-    _none = { { id = "tp_none", text = "I don't know. Ask the Argent Dawn; they know everything here." } },
+    _none = { { id = "tp_none", text = "Not my concern. Ask the Argent Dawn; they know everything here." } },
   },
 }
 
@@ -1412,7 +1412,7 @@ P:NPC {
     brotherhood = { { id = "ytp_bro", text = "The Brotherhood of the Light makes armor for those who fight the dead. I was their best. I hope I still am." } },
     light_hope = { { id = "ytp_lh", text = "Light's Hope Chapel. I'd give anything to see it again." } },
     background = { { id = "tp_bg", text = "A craftsman of the Brotherhood, and a prisoner of Naxxramas. That's the whole of it now." } },
-    _none = { { id = "tp_none", text = "I don't know, and I haven't time to guess." } },
+    _none = { { id = "tp_none", text = "Couldn't say, and I haven't time to guess." } },
   },
 }
 
@@ -1577,7 +1577,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "I'm a medic of the Argent Dawn. If the Dawn trusts ye, I'll cure what the Scourge has put in yer blood." },
+        { id = "h_default", text = "I patch folk up for the Argent Dawn. If the Dawn trusts ye, I'll cure what the Scourge has put in yer blood." },
         { id = "yh_dwarf", when = { race = "Dwarf" }, text = "A fellow dwarf! Sit down, laddie, let me look at ye. Ye've a bit of ghoul on yer boot, but otherwise ye're as fit as a Dun Morogh ram." },
       },
       again = { { id = "h_again", text = "Anything else ailing ye?" } },
@@ -1685,7 +1685,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you again! Good, I've been lying here too long, and a friendly face makes the bandages itch less." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm resting, friend, and I'd rather not have company while I do it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ugh, not now. I'm resting, friend, and I'd rather not have company while I do it." },
     { id = "g_default", text = "Don't mind me. Just resting a bit before I go back out there." },
   },
   start = "hello",
@@ -1811,7 +1811,7 @@ P:NPC {
     corins_crossing = { { id = "ytp_cc", text = "Corin's Crossing is a ghoul nest. Avoid the cellars." } },
     scarlet = { { id = "xtp_sc", text = "My brother's one of them. I don't know whether to hate them or pity them." } },
     plaguewood = { { id = "xtp_pw", text = "Where I got this. Don't go there alone." } },
-    _none = { { id = "tp_none", text = "I don't know, friend. Ask one of the officers." } },
+    _none = { { id = "tp_none", text = "Couldn't tell you, friend. Ask one of the officers." } },
   },
 }
 

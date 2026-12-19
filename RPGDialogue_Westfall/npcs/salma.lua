@@ -78,7 +78,7 @@ P:NPC {
       choices = { { text = "Let me take this another way, Salma.", next = "BACK" } },
     },
     op_leave_3 = {
-      lines = { { id = "op_leave_r3", text = "Now that's an answer I can cook to. Sit down, then, because the pot's on and nobody leaves my kitchen hungry, staying or going." } },
+      lines = { { id = "op_leave_r3", text = "Good, an answer I can cook to. Sit down, then, because the pot's on and nobody leaves my kitchen hungry, staying or going." } },
       choices = { { text = "Let me take this another way, Salma.", next = "BACK" } },
     },
     op_leave_4 = {
@@ -470,7 +470,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "Half of Westfall eats at my table sooner or later, and they all talk with their mouths full. Ask me about any of this while I stir." },
     },
-    background = { { id = "tp_bg", text = "I'm a farmer's wife with a big pot and a long table. That's all anyone needs to know about me." } },
+    background = { { id = "tp_bg", text = "A big pot, a long table and a farmer for a husband. That's all anyone needs to know about me." } },
     advice = { { id = "tp_ad", text = "Eat before you fight, not after. And never trust a cook who won't taste her own stew." } },
     trade = { { id = "tp_tr", text = "I cook for whoever comes, and they can pay me in boar livers and stories.", next = "help" } },
     defias = { { id = "tp_defias", text = "Some of them have come to my door, you know, hungry, and I fed them. I'd do it again." } },

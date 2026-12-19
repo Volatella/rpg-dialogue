@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_op_worgen_cursed", when = { opinion = { topic = "worgen", stance = "cursed" } }, text = "You're the one who thinks the worgen are cursed men. A watcher sat there last night and said the same, sober as a judge, and the whole room went quiet." },
+    { id = "g_op_worgen_cursed", when = { opinion = { topic = "worgen", stance = "cursed" } }, text = "So you think the worgen are cursed men. A watcher sat there last night and said the same, sober as a judge, and the whole room went quiet." },
     { id = "g_raven", text = "Welcome to the Scarlet Raven, friend, the warmest room in Duskwood, which isn't saying much." },
     { id = "g_back", when = { metBefore = true }, text = "Back in out of the fog, are you? Your stool's free." },
     { id = "g_home", when = { homeInn = { "Darkshire", "Scarlet Raven Tavern" } }, text = "Home from the woods! Put your boots by the fire and they'll be dry by midnight." },
@@ -76,7 +76,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "The ones who didn't come back, mostly, and the ones who might not tomorrow. I keep a record of every name, because somebody should, and a warrior who drinks with them might keep a few names off my list." } },
       choices = {
-        { text = "Then I'll patrol with them, and keep your list short.", next = "BACK", reply = "Then I'll raise a cup tonight and drink to an empty list. That'd be a sight worth seeing in this tavern.", fx = { align = { light = 1 } } },
+        { text = "Then I'll patrol with them, and keep your list short.", next = "BACK", reply = "I'll raise a cup to that tonight and drink to an empty list. That'd be a sight worth seeing in this tavern.", fx = { align = { light = 1 } } },
         { text = "I drink to forget, Smitts. Not to remember.", next = "BACK", reply = "You're in the wrong town for that, friend. Duskwood remembers whether you want it to or not.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Smitts.", next = "BACK" },
       },
@@ -104,7 +104,7 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "Morbent Fel's name gets whispered at the bar more nights than not, and I pour a little faster when it does. If you're asking because you mean to stop him, I'll tell you what I hear, and if you're asking for another reason, I'll pour you a juice." } },
       choices = {
-        { text = "To stop him. Fel's work ends here.", next = "BACK", reply = "Then I'll tell you everything I've heard, and pour it neat. Fel's name has been spoken too long at this bar.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "To stop him. Fel's work ends here.", next = "BACK", reply = "Sit down, and I'll tell you everything I've heard, and pour it neat. Fel's name has been spoken too long at this bar.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "To learn from him, before he's gone.", next = "BACK", reply = "I'll pour you a juice, then, and I'll not say another word. Some knowledge stays in Duskwood for good reason.", fx = { align = { light = -1 } } },
         { text = "What rumours are going round?", next = "rumors" },
       },
@@ -478,7 +478,7 @@ P:NPC {
       { id = "wy_3", text = "I worry that the Scarlet Raven will be the last warm room in Duskwood one day. It nearly is now, and I'm not sure I'm the man to keep the fire going." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to close the Mistmantle case before I'm too old to remember the details. Just to write the last line in the ledger, friend, and put it to rest." },
+      { id = "hp_1", text = "Before I'm too old to remember the details, I'd like to close the Mistmantle case. Just to write the last line in the ledger, friend, and put it to rest." },
       { id = "hp_2", text = "I hope Darkshire sees a proper harvest festival again, with lanterns in the square and nobody looking over their shoulder at the trees. I'd pour for free that night, if I could afford it." },
       { id = "hp_3", text = "I'd like to write a history of Duskwood, from the Brightwood days to now. I've the notes for it in a dozen boxes, and the regulars think I'm mad." },
     },

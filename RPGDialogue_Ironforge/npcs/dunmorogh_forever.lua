@@ -18,7 +18,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a friend o' Gozwin's, an' o' mine too! Come in by the fire, for ye're always welcome in this wee hall." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the draught an' keep yer voice low, for I've a patient here, an' I'll no' have him disturbed." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Shh, it's yerself. Mind the draught an' keep yer voice low, for I've a patient here, an' I'll no' have him disturbed." },
     { id = "g_default", text = "Mind the draught, an' shut the door behind ye if ye've come in. I've a patient here." },
     { id = "g_back", when = { metBefore = true }, text = "There ye are! Gozwin's colour's better today, an' he asked after ye, near enough." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Grund and Gozwin") }, text = "Any luck fetchin' what Gozwin needs? The lad's not gettin' warmer on wishes alone." },
@@ -332,7 +332,7 @@ P:NPC {
     },
     gun_pocket = {
       lines = {
-        { id = "gp_default", text = "That is the barrel problem, yes, and I'm working on it. Grund suggests not putting it in the pocket you're standing next to, which is a very dwarven solution." },
+        { id = "gp_default", text = "Ah, the barrel problem! Yes, and I'm working on it. Grund suggests not putting it in the pocket you're standing next to, which is a very dwarven solution." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
@@ -367,7 +367,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "Gnomeregan, a workshop on the fourth level, ten years of good work, and then the alarms. That's everything, really, so let's talk about barrels instead." } },
     advice = { { id = "tp_ad", text = "Always carry your toolbag, even when you're running for your life. Especially then." } },
-    _none = { { id = "tp_none", text = "I don't know, sorry, my head's still half frozen. Ask Grund, he knows everything that isn't engineering." } },
+    _none = { { id = "tp_none", text = "No idea, sorry, my head's still half frozen. Ask Grund, he knows everything that isn't engineering." } },
   },
 }
 
@@ -488,7 +488,7 @@ P:NPC {
       },
       choices = {
         { text = "The clans should stand together. Old wars are over.", next = "BACK", reply = "Aye, an' I'll drink to it at the King's table, but there's grudges in that city older than me granddad.", fx = { align = { order = 1 } } },
-        { text = "Every clan should go its own way.", next = "BACK", reply = "Now there's a Wildhammer thought, an' maybe ye've a bit o' the sky in ye after all, because it's the stone-bound lot who cannae bear to let us go.", fx = { align = { order = -1 } } },
+        { text = "Every clan should go its own way.", next = "BACK", reply = "Hah, that's a Wildhammer thought, an' maybe ye've a bit o' the sky in ye after all, because it's the stone-bound lot who cannae bear to let us go.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

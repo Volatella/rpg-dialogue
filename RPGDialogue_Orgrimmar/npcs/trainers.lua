@@ -579,7 +579,7 @@ P:NPC {
       lines = { { id = "osk_default", text = "So I hear, and the Bluff vouches for you, which is good enough for this hall. I'd like to know what beasts hunt on the winds where your people came from, though I don't suppose many of them could be coaxed down to a stable in Orgrimmar." } },
       choices = {
         { text = "Some could. We'd have to ask the wind first.", next = "o_road", fx = { trait = { witty = 1 } } },
-        { text = "I'd rather not speak of the old places, Ormak.", next = "o_road", reply = "Then I'll not ask again. A hunter's past is his own trail to walk.", fx = { affinity = 1 } },
+        { text = "I'd rather not speak of the old places, Ormak.", next = "o_road", reply = "Fair enough. I'll not ask again. A hunter's past is his own trail to walk.", fx = { affinity = 1 } },
       },
     },
     xorig_raptor = {
@@ -683,7 +683,7 @@ P:NPC {
       choices = { { text = "I see. Let me answer you, then.", next = "prej_kardris" }, { text = "I have another question for you.", next = "BACK" } },
     },
     prej_kardris_calm = {
-      lines = { { id = "prej_kardris_calm_default", text = "Then I'll watch, and listen, and the spirits will tell me the rest. They have a way of knowing which hands are only borrowing a thing and which hands mean to keep it." } },
+      lines = { { id = "prej_kardris_calm_default", text = "I will watch, then, and listen, and the spirits will tell me the rest. They have a way of knowing which hands are only borrowing a thing and which hands mean to keep it." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xpt_kardris = {

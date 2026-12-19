@@ -24,7 +24,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "From the ridges on the north side, mostly, where the ground's high and the sun's at their backs. And keep {pet} away from the kodos' heels, friend, because a kodo spooked by a beast can kick a wagon over, and I've the bills to prove it." },
       },
       choices = {
-        { text = "I'll warn you first and fight second. The caravan comes first.", next = "BACK", reply = "Now that's a caravan hand talking, friend, because a warning on time saves more kodos than any arrow ever has.", fx = { align = { honor = 1 } } },
+        { text = "I'll warn you first and fight second. The caravan comes first.", next = "BACK", reply = "Spoken like a caravan hand, friend, because a warning on time saves more kodos than any arrow ever has.", fx = { align = { honor = 1 } } },
         { text = "I'd rather pick off centaurs than mind your wagons.", next = "BACK", reply = "Pick off all you like, friend, but if the wagons burn while you're up on the ridge, you'll walk to Feralas.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -68,7 +68,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "I'd say a caravan's as worthy as anything else, because there's grain and cloth and medicine on these kodos, and half of it's going to folk who've got nothing else. Not that I'm asking you for anything, mind, I just want it said." } },
       choices = {
-        { text = "I'll stand between your drivers and the centaur, and gladly.", next = "BACK", reply = "You're a better soul than most who walk this road, and the drivers will be glad to see you riding with them.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll stand between your drivers and the centaur, and gladly.", next = "BACK", reply = "Few who walk this road have a soul as good as yours, and the drivers will be glad to see you riding with them.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Make it worth my while, and I'll think about it.", next = "BACK", reply = "Can't argue, friend. I'll have Rigger look at what we can spare, which won't be much, but it'll be honest.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -149,7 +149,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Every trip, without fail, because the Kolkar hit us on one stretch of road and the Magram on the next, and we're stuck in the middle with the freight. The kodos feel the ground shake before the centaurs come over the hill, so I trust a twitchy kodo over any scout." } },
       choices = {
         { text = "Pay the clans for safe passage. Fair dealing saves lives.", next = "BACK", reply = "I've tried, friend, but the Kolkar and the Magram each want to be paid to keep the other off, and that's no bargain.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Set a trap ahead of them and end it for good.", next = "BACK", reply = "Now there's a plan, and if you set it, I'll be right behind you with every guard I've got.", fx = { align = { honor = -1 } } },
+        { text = "Set a trap ahead of them and end it for good.", next = "BACK", reply = "That's a plan I like, and if you set it, I'll be right behind you with every guard I've got.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -404,7 +404,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Discreet folk, pal, and they stay discreet because I don't spread their names around Desolace. Let's just say a kodo fetches a better price in Booty Bay than it does here, and the Cartel's cut is a lot friendlier than the tax at Nijel's Point." } },
       choices = {
-        { text = "I don't care who buys. Show me the coin.", next = "BACK", reply = "Now there's a partner I can work with, pal, and I'll see your share comes in a nice heavy pouch.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "I don't care who buys. Show me the coin.", next = "BACK", reply = "Heh, my kind of partner, pal, and I'll see your share comes in a nice heavy pouch.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd want to know where the beasts end up first.", next = "BACK", reply = "Want to know, eh? Pal, knowing costs extra, and my buyers pay a premium for not being known.", fx = { align = { honor = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -691,7 +691,7 @@ P:NPC {
     centaur = { { id = "tp_centaur", text = "The centaur harried us on the road before the cultists ever took me, so I've no kind word for them either. Desolace has a great many things that want you dead." } },
     theramore = { { id = "tp_theramore", text = "I'd like to go to Theramore, someday, where the walls are high and there's a lady who keeps the peace. That sounds like the most restful place in the world to me." } },
     holy_light = { { id = "tp_holy_light", text = "I prayed to the Light every night in that fortress, and every morning I was still there. Then you came, so perhaps the Light just took its time." } },
-    _none = { { id = "tp_none", text = "I don't know, and I've had a long time in here to think about everything." } },
+    _none = { { id = "tp_none", text = "I've no answer, and I've had a long time in here to think about everything." } },
   },
 }
 
@@ -762,7 +762,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "What they always do, which is drink it dry and leave the husk. Their warlocks draw on fel power in the fortress and the Mannoroc Coven, nothing green grows near either, and they still hold Dalinda Malem inside those walls." } },
       choices = {
-        { text = "Free their captives first. Dalinda matters more than revenge.", next = "BACK", reply = "That is the wiser path, and I know it, though my heart wants the other more than I care to admit.", fx = { align = { honor = 1 } } },
+        { text = "Free their captives first. Dalinda matters more than revenge.", next = "BACK", reply = "You choose the wiser path, and I know it, though my heart wants the other more than I care to admit.", fx = { align = { honor = 1 } } },
         { text = "Kill every warlock. Demon-servants deserve no quarter.", next = "BACK", reply = "I will not argue, but Dalinda comes out first, and then we finish them.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -789,7 +789,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "They break them slowly, with fear and fel magic, until the prisoner forgets there was ever a world outside Thunder Axe Fortress. I have seen what comes out of those halls, and it is not always the person who went in." } },
       choices = {
-        { text = "The Light can mend even that, given time. I believe it.", next = "BACK", reply = "I hope you are right, and I hope you are there when the captives need you.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The Light can mend even that, given time. I believe it.", next = "BACK", reply = "Elune grant you are right, and that you are there when the captives need you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some wounds don't close. Kill the cultists and be done.", next = "BACK", reply = "Some do not, and I have seen them, but I would not give up on the captives yet.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -959,7 +959,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "That every creature here kills only what it must, and leaves the rest alone. The cities are full of people who stab for coin and call it cunning, and I trust Misha's instincts over theirs every day." } },
       choices = {
-        { text = "I strike only when there's need. That's the hunter's way.", next = "BACK", reply = "That is the hunter's way. Walk with us a while, and Misha will decide if she agrees.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I strike only when there's need. That's the hunter's way.", next = "BACK", reply = "Spoken like a hunter. Walk with us a while, and Misha will decide if she agrees.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Coin is need enough. The wilds aren't my home.", next = "BACK", reply = "The wilds will never be your home, then, and you will never understand why I left the cities.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1354,7 +1354,7 @@ P:NPC {
     earth_mother = { { id = "tp_earth_mother", text = "The tauren speak of the Earth Mother, and out here in the wilds, I think I've heard her once or twice. She doesn't say much, which I like." } },
     sylvanas = { { id = "tp_sylvanas", text = "The Banshee Queen's people joined the Horde after I left it. I've met dead men I liked, but I haven't met her." } },
     forsaken = { { id = "tp_forsaken", text = "The Forsaken smell like the grave and talk like scholars, and I don't know what they want. That's enough for me to keep my distance." } },
-    _none = { { id = "tp_none", text = "I don't know that, and I don't much care to. Misha cares even less." } },
+    _none = { { id = "tp_none", text = "Can't say, and I don't much care to. Misha cares even less." } },
     regard = {
       { id = "rg_1", text = "You don't talk much, and you don't pretend to be more than you are. Misha likes you, and hers is the only opinion I really trust." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've helped me without asking what you'd get for it. That's rare on these roads, and I don't forget it." },
@@ -1378,8 +1378,8 @@ P:NPC {
       { id = "wy_2", text = "I don't know if any of my father's people are left anywhere in this world. If I'm the last, there'll be nobody to remember them, and that weighs on me more than I let on." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to find a place where Misha and I can sleep without one eye open. I don't expect to, but it's a good thing to hope for." },
-      { id = "hp_2", text = "I hope the peace Thrall and the Proudmoore girl made holds, at least long enough for me to stop worrying about it." },
+      { id = "hp_1", text = "I'd like to find a place where Misha and I can sleep without one eye open. I don't expect to, but it's a good thing to hope for." },
+      { id = "hp_2", text = "Let the peace Thrall and the Proudmoore girl made hold, at least long enough for me to stop worrying about it." },
     },
     favor = {
       { id = "fv_1", text = "If you travel through Dustwallow, see whether the peace still holds on the Theramore road and tell me. I fought for it once, and I'd like to know it's still standing." },

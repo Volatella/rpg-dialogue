@@ -252,7 +252,7 @@ P:NPC {
       lines = { { id = "w5_murloc2_l", text = "My brother Jorn would say they should be culled, as any pest. I see them as part of the tide. When there are too many, the sharks feed well, and when the sharks have fed, there are fewer. The sea keeps its own balance, if we let it." } },
       choices = {
         { text = "Let the sea keep its balance. We take only what we need.", next = "BACK", reply = "The shore teaches that, if you listen. Jorn would argue, but he is far inland.", fx = { align = { light = 1 } } },
-        { text = "Cull them. They prey on fishers, and that's enough.", next = "BACK", reply = "You sound like my brother. Come back when one has nearly drowned you, and we will speak again.", fx = { align = { light = -1 } } },
+        { text = "Cull them. They prey on fishers, and that's enough.", next = "BACK", reply = "My brother says the same. Come back when one has nearly drowned you, and we will speak again.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -323,6 +323,6 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "Jorn and I were raised by a hunter who taught us both, and we each went where our prey led us." } },
     advice = { { id = "tp_ad", text = "Never turn your back on the sea, {class}, because it never takes its eyes off you." } },
-    _none = { { id = "tp_none", text = "I don't know. Ask Jorn, he likes answering questions more than I do." } },
+    _none = { { id = "tp_none", text = "I'm not the one to answer that. Ask Jorn, he likes answering questions more than I do." } },
   },
 }

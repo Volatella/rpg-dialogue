@@ -437,7 +437,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "The fire elementals, mostly, wanderin' about an' hissin' at the walls. Then there's the Dark Iron down the hill, an' the dragons over in the Steppes, an' Lolo's singin', though I'd never tell him that last one." } },
       choices = {
         { text = "Meet them on the wall, and sleep after.", next = "BACK", reply = "That's Lolo's way too, an' I'll no' argue. I'll sleep after, then.", fx = { align = { honor = 1 } } },
-        { text = "Set a few traps, and let them find those instead.", next = "BACK", reply = "Now there's a plan I can get behind. Ye'll help me dig them, aye?", fx = { align = { honor = -1 } } },
+        { text = "Set a few traps, and let them find those instead.", next = "BACK", reply = "Aye, that's a plan I can get behind. Ye'll help me dig them, aye?", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -455,7 +455,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Water's kind o' ye, though I'd still rather the chair. Down in the mountain we worked till we dropped, so a mage who thinks of a tired dwarf's comfort is a rare thing, an' I'll drink tae it." } },
       choices = {
         { text = "You've earned your rest, Hansel. Drink up.", next = "BACK", reply = "I'll drink tae ye, then, an' tae the chair. Thank ye.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Freedom's wasted on a dwarf who only sits.", next = "BACK", reply = "Then I'll waste it gladly, friend, for I've earned every minute.", fx = { align = { light = -1 } } },
+        { text = "Freedom's wasted on a dwarf who only sits.", next = "BACK", reply = "Oh, I'll waste it gladly, friend, for I've earned every minute.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, then.", next = "BACK" },
       },
     },
@@ -731,7 +731,7 @@ P:NPC {
       lines = { { id = "xpriest_default", text = "Faith, mostly, which smells o' candle smoke an' clean linen whatever god it's pointed at, an' under it whatever the priest's been up tae lately. Ye'd be amazed how many holy folk smell o' brandy, an' I'd know, since I smell o' it myself most days." } },
       choices = {
         { text = "A priest should keep clear of the bottle, Captain.", next = "BACK", reply = "Aye, they should, an' I'll no' tell ye which ones don't. Keep yer own clear, an' we'll get on.", fx = { align = { order = 1 } } },
-        { text = "A drop of brandy never hurt anyone's faith.", next = "BACK", reply = "Now there's a priest after my own heart! I'll pour ye one, if ye've a cup.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "A drop of brandy never hurt anyone's faith.", next = "BACK", reply = "Ha! A priest after my own heart! I'll pour ye one, if ye've a cup.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Can we turn to something else, Captain?", next = "BACK" },
       },
     },
@@ -850,7 +850,7 @@ P:NPC {
       lines = { { id = "et_default", text = "The true story is that I'm captain o' the lookouts, an' nobody's got past me yet. What I lost doesnae matter half as much as what I kept, so that's the only story I tell sober." },
       },
       choices = {
-        { text = "Nobody's taken your wall. That's the only test that counts.", next = "BACK", reply = "Aye, that's the only test I'll take. Have a drink, if ye've time.", fx = { align = { order = -1 }, affinity = 2 } },
+        { text = "Nobody's taken your wall. That's the only test that counts.", next = "BACK", reply = "Ha! That's the only test I'll take. Have a drink, if ye've time.", fx = { align = { order = -1 }, affinity = 2 } },
         { text = "The Point still deserves a lookout who can see.", next = "BACK", reply = "Maybe it does, an' maybe one day it'll get one. Until then, I'm still standin' here.", fx = { align = { order = 1 }, affinity = -2 } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -888,7 +888,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_ba", text = "I was a lookout since before I lost my eyes, an' I kept the job after, for nobody's dared take it off me." } },
+    background = { { id = "tp_ba", text = "I've been a lookout since before I lost my eyes, an' I kept the job after, for nobody's dared take it off me." } },
     advice = { { id = "tp_ad", text = "Listen more than ye look, because eyes lie an' the wind doesnae." } },
     dark_iron = { { id = "tp_dark_iron", text = "I can smell a Dark Iron from the far side o' the Gorge, an' the ones up on the ridge smell like trouble. The ones here at the Point smell like ale, which I prefer." } },
     blackrock_depths = { { id = "tp_blackrock_depths", text = "The Shadowforge folk under the mountain smell o' brimstone an' bad intentions. I've smelled them comin' for years." } },
@@ -984,7 +984,7 @@ P:NPC {
       },
       choices = {
         { text = "No apology needed. Fire is fire.", next = "BACK", reply = "Precisely, and I'm glad someone understands it. Help me finish it.", fx = { align = { light = -1 } } },
-        { text = "Fire that hot burns the hand that holds it.", next = "BACK", reply = "Then I'll be careful, warlock. But some hands are better suited to the heat than you'd think.", fx = { align = { light = 1 } } },
+        { text = "Fire that hot burns the hand that holds it.", next = "BACK", reply = "I'll be careful, warlock. But some hands are better suited to the heat than you'd think.", fx = { align = { light = 1 } } },
         { text = "Let's leave the fire for now.", next = "BACK" },
       },
     },

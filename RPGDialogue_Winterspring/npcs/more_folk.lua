@@ -98,7 +98,7 @@ P:NPC {
       big = true,
       lines = { { id = "fo_default", text = "Course it is, everything's for sale, and forgiveness is a lot cheaper than a feud. You pay, we forget, everybody goes back to business, and nobody gets stabbed in an alley. What's wrong with that?" } },
       choices = {
-        { text = "Nothing. Paying your debts is how it should work.", next = "BACK", reply = "Now there's a customer with sense! Bring me the goods and we'll call it square.", fx = { align = { honor = 1 } } },
+        { text = "Nothing. Paying your debts is how it should work.", next = "BACK", reply = "Music to my ears! Bring me the goods and we'll call it square.", fx = { align = { honor = 1 } } },
         { text = "Bought forgiveness isn't worth much. I'll keep my grudge.", next = "BACK", reply = "Suit yourself, pal, but grudges don't buy you a bed in Everlook. Offer stands when you get cold.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -771,7 +771,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you thought of going south again?", next = "x8_home2" },
-        { text = "An honest scale is a fine sort of home.", next = "BACK", reply = "It is the only one I have left, and I keep it well." },
+        { text = "An honest scale is a fine sort of home.", next = "BACK", reply = "It's the only home I have left, and I keep it well." },
       },
     },
     x8_home2 = {
@@ -897,7 +897,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_background", text = "I was a factor for a trading house of Silvermoon. The house is gone, and the trade is what I have left." } },
+    background = { { id = "tp_background", text = "A trading house of Silvermoon employed me as its factor. The house is gone, and the trade is what I have left." } },
     advice = { { id = "tp_advice", text = "Buy your coal by weight, and watch the scale. Mine you need not watch, but form the habit." } },
     everlook = { { id = "tp_everlook", text = "It is a cold little town of thieves with excellent manners. I have grown quite attached to it." } },
     scourge = { { id = "tp_scourge", text = "I do not discuss them. You may draw your own conclusions from that." } },
@@ -1234,7 +1234,7 @@ P:NPC {
         { id = "wh_default", text = "From Stormwind! Then sit, and tell me what your people eat there, all of it, and whether it's true you put meat inside bread and bake it. I have wanted to know since I was a novice cook in Darnassus." },
       },
       choices = {
-        { text = "It's true. Meat pies are a Stormwind treasure.", next = "BACK", reply = "Then I'll make one this winter and see what the Sentinels say. Wynd will disapprove, and eat two.", fx = { affinity = 1 } },
+        { text = "It's true. Meat pies are a Stormwind treasure.", next = "BACK", reply = "Is it? I'll make one this winter and see what the Sentinels say. Wynd will disapprove, and eat two.", fx = { affinity = 1 } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

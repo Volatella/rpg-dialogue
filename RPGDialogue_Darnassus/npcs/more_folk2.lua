@@ -194,7 +194,7 @@ P:NPC {
     explorers_league = { { id = "tp_explorers_league", text = "The dwarves bid on every old kaldorei thing that crosses my counter. I ask the sellers twice before I let one go." } },
     warsong = { { id = "tp_warsong", text = "I can tell how the fighting in Ashenvale goes by what is bid on here. Of late it has been bandages and enchanted steel." } },
     advice = { { id = "tp_advice", text = "Read your bid before you hand it to me. One nought too many has ruined more evenings than wine." } },
-    _none = { { id = "tp_none", text = "That is not on the house's books. Garryeth at the bank may know, or the innkeeper." } },
+    _none = { { id = "tp_none", text = "The house's books say nothing of that. Garryeth at the bank may know, or the innkeeper." } },
   },
 }
 
@@ -654,7 +654,7 @@ P:NPC {
         { id = "why_default", text = "Swing one and you will feel it: a great blade is a promise to stand in one place and be struck at. If you mean to dart and harry, it will get you killed, and I should have helped. I have turned buyers away to Merelyssa before now, and she has sent a few to me." },
       },
       choices = {
-        { text = "A merchant should care who she arms.", next = "BACK", reply = "I was a Sentinel before I was a merchant. I have not learned to stop.", fx = { align = { order = 1 } } },
+        { text = "A merchant should care who she arms.", next = "BACK", reply = "Before I was a merchant, I was a Sentinel. I have not learned to stop.", fx = { align = { order = 1 } } },
         { text = "My coin, my choice. Just name the price.", next = "BACK", reply = "As you wish. I shall name it, and I shall tell you what I think as well.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -823,7 +823,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Hurry, before Ealyshia comes over to interrupt." },
         { id = "h_again2", text = "Be quick, as a blade should be." },
-        { id = "h_again3", text = "I am only sharpening, so talk as long as you like." },
+        { id = "h_again3", text = "A whetstone keeps its own pace, so talk as long as you like." },
       },
       choices = {
         { text = "A blade should be kept sharp and clean.", next = "BACK", reply = "It should. A dull edge in a sheath is a lie you tell yourself until the day you need it.", fx = { align = { order = 1 } } },
@@ -911,7 +911,7 @@ P:NPC {
     },
     w_once = {
       lines = {
-        { id = "w_once_default", text = "I was a Sentinel for a long age, and a quick one, and I liked it rather too much. A captain told me that I fought like someone trying to win an argument, and she was right, and she sent me home before it got me killed." },
+        { id = "w_once_default", text = "For a long age I served as a Sentinel, and a quick one, and I liked it rather too much. A captain told me that I fought like someone trying to win an argument, and she was right, and she sent me home before it got me killed." },
       },
       choices = {
         { text = "Do you resent her for it?", next = "w_once2" },
@@ -1602,7 +1602,7 @@ P:NPC {
       },
       choices = {
         { text = "A custom that bends is the wiser for it.", next = "BACK", reply = "So the High Priestess has shown us, by her own example.", fx = { align = { order = -1 } } },
-        { text = "A custom ought to hold for everyone.", next = "BACK", reply = "Some of the older Sisters think so too. They do not say it in her hearing.", fx = { align = { order = 1 } } },
+        { text = "A custom ought to hold for everyone.", next = "BACK", reply = "Several of the older Sisters agree with you. They do not say it in her hearing.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1659,7 +1659,7 @@ P:NPC {
     w_saw2 = {
       lines = {
         { id = "w_saw2_default", text = "Every one, and she was weeping the whole while, because the dead she fought had once been her own people. She came back to my stall a year later to have the grip rewrapped, and she would not speak of it, and she did not need to." },
-        { id = "w_saw2_w1", when = { class = "PRIEST" }, text = "You are a healer yourself, so you may know what it costs to strike when every part of you was made to mend. I think of her when I sell to your kind." },
+        { id = "w_saw2_w1", when = { class = "PRIEST" }, text = "Healer that you are, you may know what it costs to strike when every part of you was made to mend. I think of her when I sell to your kind." },
       },
       choices = {
         { text = "Courage often comes with tears.", next = "BACK", fx = { trait = { kind = 1 } } },
@@ -2105,7 +2105,7 @@ P:NPC {
     },
     x5_ask2 = {
       lines = {
-        { id = "x5_ask2_default", text = "Then I'll fit you snug at the collar and leave a little room at the waist, for the padding you'll want once you've been struck once. Come back after your first season and tell me where it chafed, as the Sentinels always did." },
+        { id = "x5_ask2_default", text = "Snug at the collar it is, with a little room left at the waist, for the padding you'll want once you've been struck once. Come back after your first season and tell me where it chafed, as the Sentinels always did." },
       },
       choices = {
         { text = "I'll take that offer.", next = "BACK" },
@@ -2248,7 +2248,7 @@ P:NPC {
     warsong = { { id = "tp_warsong", text = "The Warsong aim at the join of the neck. I learned it from the shirts that came back, and I changed mine." } },
     burning_legion = { { id = "tp_burning_legion", text = "I kept the count at Hyjal, and I can recite it still. I do not, unless I am asked by someone who was there." } },
     advice = { { id = "tp_advice", text = "Jump before you leave the armorer. If your mail rings in the shop, it will ring in the forest." } },
-    _none = { { id = "tp_none", text = "That is not in my stores. Ask at the Warrior's Terrace, where the Sentinels report." } },
+    _none = { { id = "tp_none", text = "My stores hold nothing of the kind. Ask at the Warrior's Terrace, where the Sentinels report." } },
   },
 }
 
@@ -2616,7 +2616,7 @@ P:NPC {
     teldrassil = { { id = "tp_teldrassil", text = "We made a robe for the forest and now we live in a city. I sell the old cut in the hope that we shall go back." } },
     elune = { { id = "tp_elune", text = "The collar falls open to the moon. That part of the robe is a prayer, and I will not close it lightly." } },
     advice = { { id = "tp_advice", text = "Belt it at the hip, and lift the hem with your left hand on a stair. Everything else about a robe is patience." } },
-    _none = { { id = "tp_none", text = "That is not a matter of cloth. Ask at the Temple, where they answer such things." } },
+    _none = { { id = "tp_none", text = "Cloth has no answer for that. Ask at the Temple, where they answer such things." } },
   },
 }
 
@@ -2933,7 +2933,7 @@ P:NPC {
         { id = "pass2_default", text = "The young ones in new mail, going down to the boats. They buy bread for three days and tell me that they will be back in a week. Some of them are. I have started putting an extra loaf in and not saying so, for I can think of nothing else to do about it." },
       },
       choices = {
-        { text = "That's a kindness they'll remember.", next = "BACK", reply = "I hope they do not notice it, to be honest. It would only embarrass us both.", fx = { trait = { kind = 1 } } },
+        { text = "That's a kindness they'll remember.", next = "BACK", reply = "Truthfully, I would rather they did not notice it. It would only embarrass us both.", fx = { trait = { kind = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -2984,7 +2984,7 @@ P:NPC {
     w_strange2 = {
       lines = {
         { id = "w_strange2_default", text = "Not that anyone would admit to. The Enclave would think it impertinent and the Temple would think it unnecessary, which means he is probably measuring it now. I hope he comes back and tells me, though I shall never tell Fandral I asked." },
-        { id = "w_strange2_w1", when = { race = "Gnome" }, text = "You are one of his people, so perhaps you can tell me why he walked backwards. I have thought about it all week." },
+        { id = "w_strange2_w1", when = { race = "Gnome" }, text = "Perhaps a gnome can tell me why he walked backwards. I have thought about it all week." },
       },
       choices = {
         { text = "Some questions are worth asking.", next = "BACK", fx = { trait = { curious = 1 } } },

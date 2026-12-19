@@ -100,7 +100,7 @@ P:NPC {
     after_cairne = {
       lines = { { id = "after_cairne_d", text = "Then I'll ask to stand before him, if they'll let me. My brother always said Cairne was too kind to the Grimtotem because they are still tauren, and maybe if he hears what they did to us, he'll be a little less kind." } },
       choices = {
-        { text = "He'll listen. He's a fair chieftain.", next = "BACK", reply = "I hope so. I've heard he listens to everyone, even the ones who've lost everything." },
+        { text = "He'll listen. He's a fair chieftain.", next = "BACK", reply = "I pray he will. I've heard he listens to everyone, even the ones who've lost everything." },
         { text = "Another question, then.", next = "BACK" },
       },
     },
@@ -162,7 +162,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a tauren of Thunder Bluff, and a prisoner, for now. I'll tell you the rest when we're somewhere safe." } },
+    background = { { id = "tp_bg", text = "Thunder Bluff is my home, though for now I'm a prisoner. I'll tell you the rest when we're somewhere safe." } },
     advice = { { id = "tp_ad", text = "If someone won't take no for an answer, don't wait for them to change. Get away, and get help." } },
     grimtotem = { { id = "tp_grim", text = "They're still tauren, but they've forgotten what that means. Arnak certainly has." } },
     cairne = { { id = "tp_cairne", text = "Cairne would never allow what Arnak has done to me, if he knew. But the Grimtotem hide their crimes well, and Cairne is far away." } },

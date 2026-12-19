@@ -91,7 +91,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Fight the bears, and then cut the wood, if you've an arm left, because the order's due and my lads are scared. I'd pay you for one and thank you for the other." } },
       choices = {
-        { text = "I'll clear the bears and help with the wood.", next = "BACK", reply = "Then I'll pay you for the first and be grateful for the second. The bears are north of the camp.", fx = { align = { honor = 1 } } },
+        { text = "I'll clear the bears and help with the wood.", next = "BACK", reply = "Now that's an offer. I'll pay you for the first and be grateful for the second. The bears are north of the camp.", fx = { align = { honor = 1 } } },
         { text = "I'll fight the bears. Your lads can cut their own wood.", next = "BACK", reply = "Suits me, and I'll pay you for that much. My lads will cut once the bears are gone.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

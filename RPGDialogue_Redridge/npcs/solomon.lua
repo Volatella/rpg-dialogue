@@ -126,7 +126,7 @@ P:NPC {
     druid_talk = {
       lines = { { id = "dt_default", text = "Lakeshire has noticed, I assure you, though Stormwind has yet to read my letters about it. The Blackrock clan cuts what it needs for its war machines and burns the rest. If you can slow them, I will put it in writing to the Keep." } },
       choices = {
-        { text = "Then I'll drive them off the slopes myself.", next = "BACK", reply = "Then I'll write to the Keep about you, and gladly. That will make a nice change from asking.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll drive them off the slopes myself.", next = "BACK", reply = "I shall write to the Keep about you, and gladly. That will make a nice change from asking.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Your letters won't save a single tree.", next = "BACK", reply = "No, but they'll remember the trees were cut, and who was asked to stop it. Records matter, even when they don't.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -618,7 +618,7 @@ P:NPC {
         { text = "Take me to them.", next = "BACK", reply = "Bless you, then, and go quickly, because some of them won't last the night without help. Ask any guard for the wounded, and they'll walk you there themselves.", fx = { affinity = 3, standing = { lakeshire = 2 }, align = { light = 1 } },
           journal = { first = "Magistrate Solomon told me Lakeshire has no priest of its own. I said I'd see to the wounded.",
                       third = "{name} offered to tend Lakeshire's wounded." } },
-        { text = "I'm not here to nurse anyone, Magistrate.", next = "BACK", reply = "Then I'll not ask you to, and the wounded will lie where they are. The guards will keep you posted, should you change your mind.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "I'm not here to nurse anyone, Magistrate.", next = "BACK", reply = "Very well; I'll not ask you to, and the wounded will lie where they are. The guards will keep you posted, should you change your mind.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'd have thought the Church would send someone.", next = "priest_church" },
       },
     },
@@ -848,8 +848,8 @@ P:NPC {
     },
     hopes = {
       { id = "hp_1", text = "I hope to see Stonewatch Keep in our hands again and the Blackrock driven back over the mountains. I would hold court on its walls for a day, just to say I had." },
-      { id = "hp_2", text = "I hope to receive a single letter from Stormwind that answers what I asked. I am not a man who hopes for much, so I hope for that." },
-      { id = "hp_3", text = "I hope Lakeshire's fishermen can go out on the lake again without an archer in every boat. It's a small thing, {name}, but it was the town's whole life once." },
+      { id = "hp_2", text = "Just once, I should like a letter from Stormwind that answers what I asked. I am not a man who hopes for much, so I hope for that." },
+      { id = "hp_3", text = "If only Lakeshire's fishermen could go out on the lake again without an archer in every boat. It's a small thing, {name}, but it was the town's whole life once." },
     },
     favor = {
       { id = "fv_1", text = "If you go to Stormwind, put my letters into the Regent's own hands, not his clerks'. I've begun to think that's the only way he'll ever see one." },

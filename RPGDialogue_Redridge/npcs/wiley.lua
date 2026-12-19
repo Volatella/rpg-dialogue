@@ -17,7 +17,7 @@ P:NPC {
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You. Sit; I've a drink and a story, and you're the only one I'd tell it to." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Keep talking loudly, and I'll keep listening, and neither of us will like it." },
-    { id = "g_op_militia", when = { opinion = { topic = "peoples_militia", stance = "doomed" } }, text = "You're the one who thinks Gryan's farmers are finished. Keep saying that, loudly, in every inn you pass; it'll do the Brotherhood's overconfidence a world of good." },
+    { id = "g_op_militia", when = { opinion = { topic = "peoples_militia", stance = "doomed" } }, text = "Gryan's farmers are finished, you say. Keep saying that, loudly, in every inn you pass; it'll do the Brotherhood's overconfidence a world of good." },
     { id = "g_corner", text = "You're in my light." },
     { id = "g_gryan", when = { questActive = TODO_QUEST("The Defias Brotherhood") }, text = "Stoutmantle sent you; I can smell Westfall on you." },
     { id = "g_back", when = { metBefore = true }, text = "Hm, you. Sit, if you're staying, and stand somewhere else if you're not." },

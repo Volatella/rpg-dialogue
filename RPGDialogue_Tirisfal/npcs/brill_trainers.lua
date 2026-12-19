@@ -223,7 +223,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my best student, and you've not singed Renee's tablecloth once. Sit, sit; I've a lesson I've been saving for you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, the impatient one. Stand back from the table, keep your fire to yourself, and listen without interrupting me." },
     { id = "g_mage", when = { class = "MAGE" }, text = "Ah, a mage! Sit down, sit down, and mind Innkeeper Renee's tablecloth, she's very particular after last time." },
-    { id = "g_other", when = { ["not"] = { class = "MAGE" } }, text = "You're not one of mine, but you may watch, provided you stand well back. My students have enthusiasm, and not all of it aims where they mean it to." },
+    { id = "g_other", when = { ["not"] = { class = "MAGE" } }, text = "Not a mage? You may watch, then, provided you stand well back. My students have enthusiasm, and not all of it aims where they mean it to." },
     { id = "g_anastasia", when = { questActive = TODO_QUEST("Speak with Anastasia") }, text = "Anastasia Hartwell is waiting in the Undercity's Magic Quarter, so go, and give her my regards, and don't tell her about the tablecloth." },
   },
   notice = {

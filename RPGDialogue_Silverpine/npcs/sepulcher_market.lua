@@ -515,7 +515,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! You're the only crafter in the Sepulcher who ever remembers to bring a list, and I've missed that terribly." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The thread, flux and vials are where they always are, and I'm sure you'll find them without me." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm. Still breathing, I see. The thread, flux and vials are where they always are, and I'm sure you'll find them without me." },
     { id = "g_default", text = "Thread, flux, vials, salt, dye! Whatever your trade is, I've the little things it runs out of." },
     { id = "g_craft", when = { profession = { "Tailoring", "Leatherworking", "Blacksmithing", "Alchemy" } }, text = "A crafter, wonderful. You'll be needing something small and essential that you forgot to bring, I can always tell." },
   },
@@ -656,7 +656,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again, and hello to whoever you've brought along. The beasts settle when you come in, you know, and that's rare." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Slowly, please, and quietly. The beasts remember you, and I'm afraid I do as well." },
     { id = "g_default", text = "Slowly, please. The beasts don't like sudden movements, and they like the dead even less." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "You're a hunter, with a companion, I hope. Bring them in and let me have a look." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter! With a companion, I hope. Bring them in and let me have a look." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "And who's this? {pet}, is it? Hello, {pet}, aren't you a fine one." },
   },
   notice = {

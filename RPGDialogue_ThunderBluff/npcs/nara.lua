@@ -71,7 +71,7 @@ P:NPC {
       lines = { { id = "x7_zamah2_l", text = "I know what she is. She's dead, she doesn't pretend otherwise, and she smells of the Undercity's alchemy. But serpentbloom grows only in the caverns where the nightmare is strongest, and she's the one who sees what it does to living things." } },
       choices = {
         { text = "The tribes are right to welcome her learning.", next = "BACK", reply = "The tribes have that much right. The Earth Mother never asked whether the hands that study her are warm.", fx = { align = { light = -1 } } },
-        { text = "She should study her poisons in her own city.", next = "BACK", reply = "Some of the elders would say the same. I only know she has never once lied to me, which is more than the Druids of the Fang can claim.", fx = { align = { light = 1 } } },
+        { text = "She should study her poisons in her own city.", next = "BACK", reply = "Many elders would say the same. I only know she has never once lied to me, which is more than the Druids of the Fang can claim.", fx = { align = { light = 1 } } },
         { text = "Let's talk of other things.", next = "BACK" },
       },
     },
@@ -139,7 +139,7 @@ P:NPC {
     },
     saved = {
       big = true,
-      lines = { { id = "s_default", text = "Some of the lesser ones, maybe, if Naralex wakes. The four leaders, Cobrahn and Anacondra and Pythas and Serpentis, carry the nightmare in their dream gems, and I don't think anything is left in them to save." } },
+      lines = { { id = "s_default", text = "Perhaps the lesser ones can be saved, if Naralex wakes. The four leaders, Cobrahn and Anacondra and Pythas and Serpentis, carry the nightmare in their dream gems, and I don't think anything is left in them to save." } },
       choices = {
         { text = "Then end the four, and spare the rest if we can.", next = "BACK", reply = "Then we think alike, and I'm glad of it. Cut the nightmare out at its root, and maybe the ones it only brushed will wake and find their way home.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They chose this. End them all.", next = "BACK", reply = "You sound like the dreams sound at their worst, and I don't like hearing it in daylight. Kill the four, yes, but leave me some hope for the rest.", fx = { align = { light = -1 } } },

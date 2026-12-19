@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_default", text = "Make it quick. I've a patrol to walk and the gnolls don't wait." },
     { id = "g_paladin", when = { class = "PALADIN", race = "Scourge" }, text = "Another paladin. Your lot are getting to be a habit around here." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it's you. Still alive, in our sense of the word?" },
-    { id = "g_saved", when = { questDone = TODO_QUEST("The Windshaper's Wrath") }, text = "You're the paladin who found that elf on Fenris Isle. I'd never have bet on it, and I'm glad I didn't." },
+    { id = "g_saved", when = { questDone = TODO_QUEST("The Windshaper's Wrath") }, text = "So you're the one who found that elf on Fenris Isle. I'd never have bet on it, and I'm glad I didn't." },
   },
 
   notice = {
@@ -264,7 +264,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there something else, dear? I've the stones to finish." },
-        { id = "h_again2", text = "I'm not going anywhere, dear." },
+        { id = "h_again2", text = "Still here, dear, and going nowhere." },
       },
       choices = {
         { text = "Tell me about Edward.", next = "edward" },
@@ -781,7 +781,7 @@ P:NPC {
         { id = "d_default", text = "He knew what would happen and he shielded me anyway. We Windshapers always pay our debts, and I owe him one, so if such a thing is possible I'll see the creature that doomed him dead, so it can never do this to another living thing. Do you understand that, or does it sound like vengeance to you?" },
       },
       choices = {
-        { text = "A debt is a debt. Pay it.", next = "BACK", reply = "Then I'll pay it, and the winds will see it done. Banon would have done the same for me.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A debt is a debt. Pay it.", next = "BACK", reply = "Paid it will be, and the winds will see it done. Banon would have done the same for me.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Vengeance, and that's fine. Just make it hurt.", next = "BACK", reply = "Pain, yes, but clean pain. The Windshapers do not linger over cruelty.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -803,7 +803,7 @@ P:NPC {
           text = "Kinder than I was warned, starting with you. On the isle we scatter our dead to the wind, and here you are, standing and walking and arguing with me, and I can't decide yet whether that's a horror or a courage I don't have a word for. Which is it, from where you stand?" },
       },
       choices = {
-        { text = "Courage. We chose to keep going.", next = "BACK", reply = "Then I'll tell my people so, though it's not the story they expect. They think you're all bitterness.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Courage. We chose to keep going.", next = "BACK", reply = "I'll tell my people so, though it's not the story they expect. They think you're all bitterness.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Neither. We simply refuse to lie down.", next = "BACK", reply = "I can see it in every face here. Back on the isle, we'd call that a storm that won't blow itself out.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -832,6 +832,6 @@ P:NPC {
     worgen = { { id = "tp_worgen", text = "A curse that walks on four legs and then on two. I've seen what it does from the inside, and I'll be glad never to see it again." } },
     background = { { id = "tp_bg", text = "A Windshaper of Zephras Isle who passed her trials and came down to learn. The ground teaches faster than the winds did, and much more rudely." } },
     advice = { { id = "tp_ad", text = "Pay your debts, all of them. The ones you forget are the ones that come back to collect." } },
-    _none = { { id = "tp_none", text = "I don't know; I've only been below the clouds a little while. Ask Trevan; he knows everything, or says he does." } },
+    _none = { { id = "tp_none", text = "Who's to say? I've only been below the clouds a little while. Ask Trevan; he knows everything, or says he does." } },
   },
 }

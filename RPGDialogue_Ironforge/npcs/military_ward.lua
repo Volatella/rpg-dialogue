@@ -257,7 +257,7 @@ P:NPC {
     },
     soldier_nobody = {
       lines = {
-        { id = "sn_default", text = "Then I'll wait for ye a wee bit, alongside Sully, for I'm doin' it anyway. Come back through the Ward an' let me see ye're still in one piece." },
+        { id = "sn_default", text = "I'll wait for ye a wee bit, then, alongside Sully, for I'm doin' it anyway. Come back through the Ward an' let me see ye're still in one piece." },
       },
       choices = { { text = "I will, Sara.", next = "BACK", fx = { affinity = 3 } } },
     },
@@ -343,7 +343,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Plenty, for the day yer beast falls an' the bear's still standin', ye'll want tae know how tae take a blow. Mind, that {pet} o' yours has more fight in its eyes than half my recruits." },
       },
       choices = {
-        { text = "I'll take the training. Every hunter should stand firm.", next = "BACK", reply = "Then I'll knock ye down gentle the first time, an' a wee bit less gentle every time after. That's how it's learned.", fx = { align = { order = 1 } } },
+        { text = "I'll take the training. Every hunter should stand firm.", next = "BACK", reply = "Right, then. I'll knock ye down gentle the first time, an' a wee bit less gentle every time after. That's how it's learned.", fx = { align = { order = 1 } } },
         { text = "A good hunter never lets the bear get that close.", next = "BACK", reply = "They all say so, right up until it does, an' then they're in my yard learnin' tae stand up again, so come anyway.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

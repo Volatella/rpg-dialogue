@@ -169,7 +169,7 @@ P:NPC {
       },
       choices = {
         { text = "Ironforge will always stand first. That won't change.", next = "BACK", reply = "Maybe it will, an' maybe it won't, but we'll see whose anvil's still ringin' when the Firelord's gone. Come back in ten years.", fx = { align = { order = 1 }, affinity = -1 } },
-        { text = "Forget the clans. Let the steel decide.", next = "BACK", reply = "Now that's a fair-minded thing tae hear from a stranger. Let the steel speak, an' I'll stand by mine.", fx = { align = { order = -1 }, affinity = 2 } },
+        { text = "Forget the clans. Let the steel decide.", next = "BACK", reply = "Well, there's a fair-minded thing tae hear from a stranger. Let the steel speak, an' I'll stand by mine.", fx = { align = { order = -1 }, affinity = 2 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

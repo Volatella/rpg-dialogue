@@ -175,6 +175,6 @@ P:NPC {
     quilboar = { { id = "tp_quilboar", text = "The Bristleback are a threat to the south of Mulgore, and the young braves must learn to face them. I would rather they learned from me first." } },
     cairne = { { id = "tp_cairne", text = "Cairne is the greatest warrior of our people, and the wisest. He taught me that strength is for protecting the herd, and I have never forgotten it." } },
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother gives us strength, and it is our duty to use it well. A warrior who fights for no reason is no warrior at all." } },
-    _none = { { id = "tp_none", text = "I don't know of that. Ask in Thunder Bluff; my brother hears more than I do, and the elders more than both of us." } },
+    _none = { { id = "tp_none", text = "That's news to me. Ask in Thunder Bluff; my brother hears more than I do, and the elders more than both of us." } },
   },
 }

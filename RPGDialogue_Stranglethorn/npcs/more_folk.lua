@@ -1093,7 +1093,7 @@ P:NPC {
   },
   topics = {
     kurzen = { { id = "tp_y_kurzen", text = "The human deserters in the hills wear good Stormwind steel. When the grunts bring some back, I reforge it into something with honour." } },
-    background = { { id = "tp_background", text = "I was a grunt before I was a merchant. A spear through the knee ended one trade and began the other." } },
+    background = { { id = "tp_background", text = "I carried a spear for the Horde before I sold anything. A spear through the knee ended one trade and began the other." } },
     gromgol = { { id = "tp_gromgol", text = "A wall of logs and a hundred warriors. I have armoured most of them, and I know which ones listened." } },
     rumors = { { id = "tp_rumors", text = "The zeppelin brought word that the humans are strengthening their camp to the north. Let them. Better armour will be needed, and I sell it." } },
     advice = { { id = "tp_advice", text = "Buy the helm first. A warrior can fight with a wounded arm, but not with a split head." } },
@@ -1308,7 +1308,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite student, eyebrows and all! Come round the bench, pal; the green one's calmed down, and I think it likes you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Lessons by the hour, breakages by the item, and with you I'm keepin' a very close count." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Great. Lessons by the hour, breakages by the item, and with you I'm keepin' a very close count." },
     { id = "g_default", text = "Don't touch that, or that either! Sorry, pal, it's a reflex. Jaxin Chong, alchemy, lessons by the hour and breakages by the item." },
     { id = "g_2", when = { metBefore = true }, text = "Back at the cauldron! Good, good, you've still got both eyebrows, so something I said stuck." },
     { id = "g_3", when = { profession = "Alchemy" }, text = "A practitioner, finally! Come round this side of the bench, friend, and mind the green one, it's in a mood." },
@@ -1876,7 +1876,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, thank goodness, it's you, my favourite customer! Come in, come in, quickly, and stand between me and the bosun if you would." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll sell to you, I'll sell to anybody, but please don't stand behind me while you do it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah! Oh. You again. I'll sell to you, I'll sell to anybody, but please don't stand behind me while you do it." },
     { id = "g_default", text = "Don't shoot! I'm a trader, an independent trader, I'm with nobody at all. Oh, you're a customer. Good, good, come closer, but not quickly." },
     { id = "g_2", when = { metBefore = true }, text = "Oh, thank goodness, it's only you. I thought you were the bosun wanting his shirt." },
     { id = "g_3", when = { class = "ROGUE" }, text = "I didn't see you there, which I'm sure is the point. I've nothing worth stealing, friend, only thread, and I'll sell it to you very cheaply." },

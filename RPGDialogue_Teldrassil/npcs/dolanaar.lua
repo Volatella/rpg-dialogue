@@ -180,7 +180,7 @@ P:NPC {
         { text = "Have the beasts near the moonwells changed, Corithras?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do you think I had a hand in fouling the moonwells?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Were the moonwells born from the Well of Eternity?", next = "ne_origin", when = { race = "NightElf" } },
-        { text = "Wells go stale, and I doubt the tree's in any danger.", next = "END", reply = "I hope you are right, and I would sleep easier if you were. Go, then, and may the Light keep you all the same.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "Wells go stale, and I doubt the tree's in any danger.", next = "END", reply = "Elune grant you are right, and I would sleep easier if you were. Go, then, and may the Light keep you all the same.", fx = { affinity = -1, align = { light = -1 } } },
       },
     },
     wells = {
@@ -519,16 +519,16 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "I keep watch on Teldrassil's troubles from this village, and there are more of them than I would like. Ask me of any of these." },
     },
-    background = { { id = "tp_bg", text = "I'm a druid of Dolanaar, and the Gnarlpine are my charge now, whether I wanted it or not." } },
+    background = { { id = "tp_bg", text = "Dolanaar's druids watch over the Gnarlpine, and that charge fell to me, whether I wanted it or not." } },
     advice = { { id = "tp_ad", text = "Don't fight a furbolg in its own hills. Draw it out where you can see the trees, and stand upwind, because they reek of wet fur and fel moss." } },
-    fel_moss = { { id = "tp_moss", text = "It is the Gnarlpine's ruin, for wherever it grows, they turn." } },
+    fel_moss = { { id = "tp_moss", text = "Fel moss is the Gnarlpine's ruin, for wherever it grows, they turn." } },
     furbolgs = { { id = "tp_furbolgs", text = "They were peaceful, once. Ask me again when Ursal is dead." } },
     cenarion_circle = { { id = "tp_circle", text = "I serve the Circle as best I can from Dolanaar. They have bigger worries than furbolgs. Somebody has to have this one." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw of Felwood are what the Gnarlpine were before the corruption took them, proud and clear-eyed. I think of them when I put down another of our own furbolgs, and it doesn't help." } },
     emerald_dream = { { id = "tp_emerald_dream", text = "The druids say the Dream shows the world as it should be. I'd like it to show me Teldrassil before the Gnarlpine went mad." } },
     burning_legion = { { id = "tp_burning_legion", text = "The fel in the Gnarlpine smells of the Legion, and I fought the Legion at Hyjal. I'd hoped never to smell it again, and certainly not on our own tree." } },
     nordrassil = { { id = "tp_nordrassil", text = "Nordrassil was blessed and this tree was not, and the Gnarlpine are suffering for the difference. I won't say more than that inside Dolanaar." } },
-    _none = { { id = "tp_none", text = "That is not my concern, friend. The Gnarlpine are, and they will be until this is ended." } },
+    _none = { { id = "tp_none", text = "That concerns me little, friend. The Gnarlpine are, and they will be until this is ended." } },
   },
 }
 
@@ -833,7 +833,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     op_r2 = {
-      lines = { { id = "op_r2_default", text = "That is the Council's answer as well, more or less, and it is the reason I keep a scout within sight of his glade." } },
+      lines = { { id = "op_r2_default", text = "The Council would say much the same, and it is the reason I keep a scout within sight of his glade." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     op_r3 = {
@@ -1111,7 +1111,7 @@ P:NPC {
     xmage = {
       lines = {
         { id = "xma_default", text = "You are welcome to a bed, of course; I turn no traveler away. I ask only that you leave your spells at the door, for the old tree hears more than you would think, and Dolanaar remembers what spellcraft cost our people." },
-        { id = "xma_gnome", when = { race = "Gnome" }, text = "You are a long way from your mountain, and you are welcome to a bed. I ask only what I ask of every mage, that you leave your spells at the door, for Dolanaar remembers what spellcraft cost our people." },
+        { id = "xma_gnome", when = { race = "Gnome" }, text = "Your mountain is a long way off, and you are welcome to a bed. I ask only what I ask of every mage, that you leave your spells at the door, for Dolanaar remembers what spellcraft cost our people." },
       },
       choices = {
         { text = "Of course. Your house, your rules.", next = "BACK", reply = "I appreciate it, mage. The last one set a pillow alight showing off, and the druid in the next room has not forgiven either of us.", fx = { affinity = 1, align = { order = 1 } } },
@@ -1268,7 +1268,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! The fire's small, but there's room for two, and I'd rather share it with you than with anyone else on this road." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. You can sit by the fire if you like, but I'm not in the mood for talk tonight." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "I remember you. You can sit by the fire if you like, but I'm not in the mood for talk tonight." },
     { id = "g_fire", text = "Come and sit down. The fire's small, but it's honest, and there's room for one more." },
   },
 
@@ -1482,6 +1482,6 @@ P:NPC {
     timbermaw = { { id = "tp_timbermaw", text = "I've camped near Timbermaw ground in Felwood, and they knew I was there before I'd lit a fire. They let me sleep, which is a kind of welcome." } },
     centaur = { { id = "tp_centaur", text = "Centaur don't camp, from what the scouts say; they just ride until the beasts drop. I like a good night's sleep too much to respect that." } },
     everlook = { { id = "tp_everlook", text = "Winterspring's beautiful and Everlook is the only roof for miles. I've slept outside it in the snow, and I don't recommend it, though the stars were very good." } },
-    _none = { { id = "tp_none", text = "I am only passing through, as my people have passed through forests since long before the maps were drawn, so ask in the village." } },
+    _none = { { id = "tp_none", text = "I pass through, nothing more, as my people have passed through forests since long before the maps were drawn, so ask in the village." } },
   },
 }

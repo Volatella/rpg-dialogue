@@ -81,7 +81,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind, then.", next = "BACK" } },
     },
     op_tithe_3 = {
-      lines = { { id = "op_tithe_r3", text = "Now that's a thought I hadn't had, and I've had most of them, sitting here. The Militia eat what they're given and say thank you, which is more than Stormwind Keep ever did." } },
+      lines = { { id = "op_tithe_r3", text = "You've found a thought I hadn't had, and I've had most of them, sitting here. The Militia eat what they're given and say thank you, which is more than Stormwind Keep ever did." } },
       choices = { { text = "Let me take this another way, then.", next = "BACK" } },
     },
     xdsham = {
@@ -374,7 +374,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "I've farmed this land all my life, and there's not much happens on it I don't hear about. Ask me about any of this." },
     },
-    background = { { id = "tp_bg", text = "I'm a farmer on the land my grandfather cleared. That's the whole of it, and it isn't finished yet.", next = "stay" } },
+    background = { { id = "tp_bg", text = "My grandfather cleared this land, and I farm it. That's the whole of it, and it isn't finished yet.", next = "stay" } },
     advice = { { id = "tp_ad", text = "Don't stand still in a field after dark. The watchers don't see well, but they don't need to." } },
     harvest_watchers = {
       { id = "tp_watchers", text = "There were twenty in my field alone, last I counted, and then I stopped counting." },

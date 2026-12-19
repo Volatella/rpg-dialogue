@@ -145,7 +145,7 @@ P:NPC {
   },
   topics = {
     amie = { { id = "ymikalpierce5", text = "My wife, and the one who keeps this house together." } },
-    carpentry = { { id = "ymikalpierce6", text = "I was a carpenter in Lordaeron. Here, I mend whatever needs mending." } },
+    carpentry = { { id = "ymikalpierce6", text = "In Lordaeron I worked as a carpenter. Here, I mend whatever needs mending." } },
     background = { { id = "tp_bg", text = "Lordaeron born, like most here. I work where the town needs hands, and I go home to my family at night." } },
     _none = { { id = "tp_none", text = "I couldn't tell you. Ask one of the guards, or up at the citadel." } },
   },
@@ -297,7 +297,7 @@ P:NPC {
   topics = {
     shady_rest = { { id = "yamiepierce5", text = "The Hyals kept a good house on the north road. I can't walk past the north gate now without thinking of them." } },
     lordaeron = { { id = "yamiepierce6", text = "I was born there and married there, and I'll not see it again. I've made my peace with that, mostly." } },
-    background = { { id = "tp_bg", text = "I was a farmer's daughter in Lordaeron, a long time ago now. Here I'm a mother, and that's work enough." } },
+    background = { { id = "tp_bg", text = "Long ago now, I grew up a farmer's daughter in Lordaeron. Here I'm a mother, and that's work enough." } },
     _none = { { id = "tp_none", text = "I'm sure I don't know, dear. Mikal might, or the guards." } },
   },
 }
@@ -763,7 +763,7 @@ P:NPC {
     fire = { { id = "ybsmilingjim3", text = "There was smoke, I said. I'd rather not talk of it." } },
     lynn = { { id = "ysmilingjim4", text = "My wife, and the real head of the house. She'll be along directly." } },
     vincent = { { id = "ysmilingjim5", text = "My brother, in Menethil. I ought to write." } },
-    background = { { id = "tp_bg", text = "I'm an innkeeper, friend, and so was my father. My brother went to sea and I stayed by the hearth." } },
+    background = { { id = "tp_bg", text = "Innkeeping runs in the family, friend, for my father did it too. My brother went to sea and I stayed by the hearth." } },
     _none = { { id = "tp_none", text = "I couldn't say, friend. Ask Lynn when she comes in; she'll know." } },
   },
 }
@@ -858,7 +858,7 @@ P:NPC {
         { id = "yingowoolybush2", text = "Out by the Quagmire, half sunk in the peat. I could dig it out for the League, or leave it where it's sat for ten thousand years. The tauren who pass say it should be left." },
       },
       choices = {
-        { text = "Dig it out. Knowledge belongs to everyone.", next = "BACK", reply = "Aye, that's the League's creed. I'll need a bigger shovel and more courage.", fx = { align = { order = 1 } } },
+        { text = "Dig it out. Knowledge belongs to everyone.", next = "BACK", reply = "Och, that's the League's creed. I'll need a bigger shovel and more courage.", fx = { align = { order = 1 } } },
         { text = "Leave it. Some things should stay where they lie.", next = "BACK", reply = "Ye sound like my grandmother. Still, I'll sketch it and let it be, for now.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1049,7 +1049,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Now's your chance, while I've a fletching between my teeth and can't argue back." },
-        { id = "h_again2", text = "I'm only fletching, so talk away." },
+        { id = "h_again2", text = "Fletching leaves the mouth free, so talk away." },
       },
       choices = {
         { text = "What do the guard's archers shoot at?", next = "guard" },
@@ -1185,7 +1185,7 @@ P:NPC {
       lines = { { id = "x7_ships2_l", text = "Once, for water, and the sailors wouldn't come further than the end of the pier. One of them asked me whether I was ashamed to be living here, and I told him the tide doesn't care whose daughter I am." } },
       choices = {
         { text = "Kul Tiras should forgive Theramore.", next = "BACK", reply = "Perhaps one day, though not this year, and perhaps not in my lifetime.", fx = { align = { order = -1 } } },
-        { text = "A daughter of Kul Tiras owes her loyalty there.", next = "BACK", reply = "You sound like the sailor. I'll give you the same answer I gave him.", fx = { align = { order = 1 } } },
+        { text = "A daughter of Kul Tiras owes her loyalty there.", next = "BACK", reply = "The sailor said the same. I'll give you the same answer I gave him.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
@@ -1633,7 +1633,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I was a harbour clerk in Lordaeron. I kept the fleet's manifest on the crossing, and I've simply never been told to stop." } },
+    background = { { id = "tp_bg", text = "I clerked at the harbour in Lordaeron. I kept the fleet's manifest on the crossing, and I've simply never been told to stop." } },
     _none = { { id = "tp_none", text = "I've no entry for that, I'm afraid. If you learn the answer, do come back so I can write it down." } },
   },
 }

@@ -220,7 +220,7 @@ P:NPC {
       },
     },
     jw_fi_soft = {
-      lines = { { id = "jw_fi_soft_l", text = "Some of the younger tauren say the same, and since the Horde came I hear it more. But the braves never go out unwatched, whatever they believe; an elder always follows at a distance. We simply never tell them until they return." } },
+      lines = { { id = "jw_fi_soft_l", text = "The younger tauren often say the same, and since the Horde came I hear it more. But the braves never go out unwatched, whatever they believe; an elder always follows at a distance. We simply never tell them until they return." } },
       choices = {
         { text = "So the elders watch in secret. That's kind.", next = "BACK", reply = "The oldest kindness we have. Only don't tell the calves.", fx = { affinity = 1 } },
         { text = "Let's talk about something else, Jahan.", next = "BACK" },
@@ -912,7 +912,7 @@ P:NPC {
       },
     },
     hc_ra_hunt = {
-      lines = { { id = "hc_ra_hunt_l", narr = "She snorts.", text = "You sound like half the grunts on the wall. Sergra sends patrols, the Kolkar scatter, and they come back the moment the patrol turns round. I'll sell you arrows for the hunt, though, at a fair price." } },
+      lines = { { id = "hc_ra_hunt_l", narr = "She snorts.", text = "Half the grunts on the wall say the same. Sergra sends patrols, the Kolkar scatter, and they come back the moment the patrol turns round. I'll sell you arrows for the hunt, though, at a fair price." } },
       choices = {
         { text = "A fair price, you say.", next = "BACK", reply = "Fair. I'm always fair. Ask anyone at the Crossroads." },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1098,7 +1098,7 @@ P:NPC {
       },
     },
     le_en_buy = {
-      lines = { { id = "le_en_buy_l", text = "Now that's a customer after my own heart! Coin talks and the blade listens, that's what I always say. You want 'Destroyer of Worlds' on a copper dagger, pal, then you get it on a copper dagger, and I won't even laugh until you've gone." } },
+      lines = { { id = "le_en_buy_l", text = "Ha! A customer after my own heart! Coin talks and the blade listens, that's what I always say. You want 'Destroyer of Worlds' on a copper dagger, pal, then you get it on a copper dagger, and I won't even laugh until you've gone." } },
       choices = {
         { text = "I'll take that as a compliment, I think.", next = "BACK", reply = "Take it however you like, pal, so long as you take it to the counter.", fx = { affinity = 1 } },
         { text = "Something else, Lizzarik.", next = "BACK" },
@@ -1179,7 +1179,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     ra_fight = {
-      lines = { { id = "rf_default", text = "Now that's a customer after my own heart, because the fightin' kind always comes back for a second blade. Head south past the Crossroads if you want trouble, and the Kolkar and the quilboar have plenty to share." } },
+      lines = { { id = "rf_default", text = "See, that's the kind of talk I like, because the fightin' kind always comes back for a second blade. Head south past the Crossroads if you want trouble, and the Kolkar and the quilboar have plenty to share." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     ra_private = {

@@ -229,7 +229,7 @@ P:NPC {
     },
     y_hist = {
       lines = {
-        { id = "y_y_hist", text = "I was a weaver in Darnassus, once, and a good one. Then I came south to rest, and Onu asked me to stay. I opened a shop because I could not sit idle, and I have been here a hundred years. It does not feel like it." },
+        { id = "y_y_hist", text = "In Darnassus I was a weaver, once, and a good one. Then I came south to rest, and Onu asked me to stay. I opened a shop because I could not sit idle, and I have been here a hundred years. It does not feel like it." },
       },
       choices = {
         { text = "Onu deserves our quiet and our respect.", next = "BACK", reply = "Yes. He is very old, and very wise. Thank you for understanding.", fx = { align = { order = 1 } } },

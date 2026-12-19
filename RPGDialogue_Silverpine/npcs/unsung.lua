@@ -83,7 +83,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "I'm Gwyn Farrow, and I sell mushrooms to the Sepulcher. They grow well in the dark and the damp, which is the only thing this forest has more of than worgen." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Oh, you carry totems! You'll know which mushrooms the spirits like, I expect, and I'd love to know, because I've three here I can't put a name to." },
-        { id = "h_druidcl", when = { class = "DRUID" }, text = "You're a druid, come to see my mushrooms! I keep them in the dark under the stairs, and they grow better here than anything I tried to grow in life." },
+        { id = "h_druidcl", when = { class = "DRUID" }, text = "Oh, has a druid come to see my mushrooms? I keep them in the dark under the stairs, and they grow better here than anything I tried to grow in life." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "You've a fighter's appetite, I'd wager! You'll be hungry after the worgen, I'd wager, and I've a few mushrooms that won't hurt you even if you're still breathing." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "You've a hunter's eyes! You'll walk past more mushrooms in a day than I find in a week, so look down now and then, would you?" },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest, how lovely! Mind the purple caps at the end of the table, dear, because they'd have you seeing visions you never prayed for." },
@@ -162,7 +162,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep it off your stall, Gwyn.", next = "BACK", reply = "Much obliged, dear. The bats are very particular about their brimstone.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "My imp goes where it likes, Gwyn. I find that amusing.", next = "BACK", reply = "Then I'll charge it for whatever it eats, dear, and the imp can explain it to you.", fx = { align = { order = -1 } } },
+        { text = "My imp goes where it likes, Gwyn. I find that amusing.", next = "BACK", reply = "I'll charge it for whatever it eats, dear, and the imp can explain it to you.", fx = { align = { order = -1 } } },
         { text = "How did you come to grow mushrooms?", next = "why" },
       },
     },
@@ -207,7 +207,7 @@ P:NPC {
       choices = {
         { text = "A clothier should own up when one of her seams gives way.", next = "BACK", reply = "She should, and I do, which is exactly why so few of mine ever give way.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the moth-eaten robes first. Mages never look closely.", next = "BACK", reply = "They dress in the dark, but they aren't blind, and I've a reputation to keep, even in a crypt.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "I'll wear the old colours and mean them.", next = "BACK", reply = "Then I'll stitch them with my best thread, dear, and pray you don't meet a Scarlet on the road.", fx = { align = { honor = 1 } } },
+        { text = "I'll wear the old colours and mean them.", next = "BACK", reply = "I'll stitch them with my best thread for that, dear, and pray you don't meet a Scarlet on the road.", fx = { align = { honor = 1 } } },
         { text = "New colours, Andrea. The old order is dead.", next = "BACK", reply = "Dead, yes, and so are we all, dear. New colours it is, and I'll make them handsome.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -259,7 +259,7 @@ P:NPC {
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman, in mail and furs with totems knocking about your belt? Come here and let me at least fix how all that's tied on." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "I hear druids change shape! You change shape, I'm told, so tell me, what happens to the robe?" },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "You've a soldier's look. I don't sell anything you'd wear, {class}, but I'll say this much: that tabard needs mending, and badly." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "You're a hunter, tracking mud across my floor. Your lot are always the worst, because you've been crawling through the undergrowth for days." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "Another hunter, tracking mud across my floor. Your lot are always the worst, because you've been crawling through the undergrowth for days." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "You're a priest, and in robes that have seen far too many roads. Come here and let me look at that hem before it drags you into a bog." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "Leathers and daggers! Dark leather, I suppose, and all of it buckled wrong. Stand still and let me look at you." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin, in plate over dead shoulders! Come here and let me see how that tabard sits, because the Silver Hand always wore theirs crooked and I'll not have you carrying on the tradition." },

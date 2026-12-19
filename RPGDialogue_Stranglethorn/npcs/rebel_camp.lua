@@ -95,7 +95,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Something did, and it took his men down with him, so I'll not rule anything out. If your spirits can tell the jungle's voice from whatever's whispering to Kurzen, you'd be worth more to us than a squad." } },
       choices = {
-        { text = "They were good men once. Some of them can still be saved.", next = "BACK", reply = "I hope you're right, and I want to believe it, so I'll hold you to that. If your spirits can find the way back for them, I'll follow it.", fx = { align = { light = 1 } } },
+        { text = "They were good men once. Some of them can still be saved.", next = "BACK", reply = "I want to believe you're right, so I'll hold you to that. If your spirits can find the way back for them, I'll follow it.", fx = { align = { light = 1 } } },
         { text = "Mad or not, Kurzen's men need putting down.", next = "BACK", reply = "You'd not be the first to tell me so, and maybe you're right. I'll still give them the chance to lay down their arms before it comes to that.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -260,7 +260,7 @@ P:NPC {
         { id = "l_default", text = "With what? Most of the expedition went with him. We'd have been killing our own friends in the dark, and losing." },
       },
       choices = {
-        { text = "You did the right thing.", next = "left_stormwind", reply = "I hope so, and I hope Stormwind sees it the same way.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You did the right thing.", next = "left_stormwind", reply = "Maybe so. I only wish Stormwind saw it the same way.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Stormwind will call it desertion.", next = "left_stormwind", reply = "It might, so I've tried to tell the city our side of it.", fx = { affinity = -1, align = { order = 2 } } },
         { text = "Does Stormwind even know?", next = "left_stormwind", fx = { trait = { curious = 1 } } },
       },
@@ -500,7 +500,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "You're one of the few who've come into this clearing and done what they said they would. After Kurzen, I don't give that sort of trust easily, so take it for what it's worth." },
+      { id = "rg_1", text = "Few who come into this clearing do what they said they would, and you're one of them. After Kurzen, I don't give that sort of trust easily, so take it for what it's worth." },
       { id = "rg_town", when = { fondness = "town" }, text = "My men speak well of you around the fire, and they've been through too much to be easy to impress. I listen to them, so I listen to that." },
       { id = "rg_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "You keep to your duty and respect a chain of command, even out here where there's barely one left. That's the first thing the Colonel lost, and it's the first thing I look for now." },
       { id = "rg_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "There's something steady in you, something the Brother would call the Light. I don't know much about that, but I know I sleep better when you're in camp." },
@@ -948,7 +948,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "That they're orc witches, and that the jungle trolls' witch doctors are worse. Most of them say a good deal crazier things now, so I wouldn't take it to heart." } },
       choices = {
-        { text = "I'll prove them wrong by fighting beside you.", next = "BACK", reply = "Then I'll be glad of you, and they'll learn to be glad of you too. Fighting side by side changes minds faster than any sermon.", fx = { align = { honor = 1 } } },
+        { text = "I'll prove them wrong by fighting beside you.", next = "BACK", reply = "That I'd like to see. I'll be glad of you, and they'll learn to be glad of you too. Fighting side by side changes minds faster than any sermon.", fx = { align = { honor = 1 } } },
         { text = "Let them fear me. Fear makes men careless.", next = "BACK", reply = "They'll fear you plenty without trying, I think. Just don't give them a reason to shoot first.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

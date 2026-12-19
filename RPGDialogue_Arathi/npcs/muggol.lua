@@ -109,7 +109,7 @@ P:NPC {
       },
       choices = {
         { text = "A clan ought to make what it needs, Muggol.", next = "BACK", reply = "Aye, an' so it should, in a better year. When the Aerie's forges catch up wi' the spears, I'll tell Falstad ye said so.", fx = { align = { order = 1 } } },
-        { text = "Buy from whoever does it best. That's just sense.", next = "BACK", reply = "Now that's a sensible head on ye! Gold's gold, an' when a writ brings good iron home tae the Aerie, nobody there asks whose hands shaped it.", fx = { align = { order = -1 } } },
+        { text = "Buy from whoever does it best. That's just sense.", next = "BACK", reply = "Hah, aye, a sensible head on ye! Gold's gold, an' when a writ brings good iron home tae the Aerie, nobody there asks whose hands shaped it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

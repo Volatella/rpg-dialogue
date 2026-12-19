@@ -122,7 +122,7 @@ P:NPC {
     },
     ga_axe_wall = {
       lines = {
-        { id = "gaaw_default", narr = "His jaw works for a moment.", text = "You sound like the Warchief. Maybe you're both right. But there's a lot of my brothers in that steel, and I won't have it forgotten just because peace is easier to sell." },
+        { id = "gaaw_default", narr = "His jaw works for a moment.", text = "Spoken like the Warchief. Maybe you're both right. But there's a lot of my brothers in that steel, and I won't have it forgotten just because peace is easier to sell." },
       },
       choices = {
         { text = "I meant no disrespect.", next = "BACK", fx = { affinity = 1 } },
@@ -416,7 +416,7 @@ P:NPC {
       { id = "wy_2", text = "I worry the young grunts think the Alliance has forgotten us. I sat behind their walls for years, and they haven't forgotten a single orc." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see a war fought for something worth winning before I'm too old to carry an axe to it. Doomhammer gave us one, and I'd like another." },
+      { id = "hp_1", text = "Give me one more war fought for something worth winning before I'm too old to carry an axe to it. Doomhammer gave us one, and I'd like another." },
       { id = "hp_2", text = "I hope my stall outlasts me, and some grunt I've never met is still swinging one of my axes when I'm under the stones." },
     },
     favor = {

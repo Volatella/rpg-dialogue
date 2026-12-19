@@ -136,7 +136,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xwarlock_default", text = "Only if that thing at your heel forgets whose road this is. The Warchief allows your kind under watch, and I'll keep that watch myself, so keep it leashed and away from the tauren caravans, who've heard enough about the Burning Blade to reach for their spears." },
-        { id = "xwarlock_orc", when = { race = "Orc" }, text = "You're an orc, so you know what that power cost our people the first time. The Warchief allows it under watch, and I'll be the watch here, so keep whatever you've bound leashed and away from the tauren caravans." },
+        { id = "xwarlock_orc", when = { race = "Orc" }, text = "An orc knows what that power cost our people the first time. The Warchief allows it under watch, and I'll be the watch here, so keep whatever you've bound leashed and away from the tauren caravans." },
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Only if your demon forgets whose road this is, and it's already eyeing the tauren caravans like it's counting them. The Warchief allows your kind under watch, so call it back to your heel, because I'm watching it and so are the spears behind me." },
       },
       choices = {
@@ -326,10 +326,10 @@ P:NPC {
     centaur = { { id = "tp_centaur", fx = { learn = { "razorfen" } }, text = "The Kolkar raid the roads from their camps out west and south, and they'd raid my gates too if they thought they'd live through it. Regthar Deathgate deals with them for the Horde, and he deals with them hard." } },
     quilboar = { { id = "tp_quilboar", fx = { learn = { "razorfen" } }, text = "The Razormane are thick around the Crossroads, and every season they get bolder. Their warrens lie south at Razorfen, and if half of what the scouts say is true, something worse than a quilboar is giving the orders down there." } },
     theramore = { { id = "tp_theramore", text = "Jaina Proudmoore keeps her peace with the Warchief, and I respect the Warchief's word. But Theramore's soldiers built Northwatch Hold on our southern coast, and a fort full of human guns is not what I'd call peace." } },
-    second_war = { { id = "tp_second_war", text = "I was a grunt in the Second War, and I spent the years after it in a camp with the rest of the lost. I don't talk about either much, and the Crossroads is the first thing I've built that I'm proud of." } },
+    second_war = { { id = "tp_second_war", text = "In the Second War I was a grunt, and I spent the years after it in a camp with the rest of the lost. I don't talk about either much, and the Crossroads is the first thing I've built that I'm proud of." } },
     forsaken = {
       { id = "tp_forsaken", text = "The Warchief made a pact with the dead of Lordaeron, and I'll keep it. Their apothecaries work out of my town now, and I watch them the way I'd watch any guest who brings their own poisons." },
-      { id = "tp_forsaken2", when = { race = "Scourge" }, text = "You're one of the Dark Lady's, so I'll say it to your face. The Warchief's word protects you here, and as long as you keep it, so will mine." },
+      { id = "tp_forsaken2", when = { race = "Scourge" }, text = "You serve the Dark Lady, so I'll say it to your face. The Warchief's word protects you here, and as long as you keep it, so will mine." },
     },
     ratchet = { { id = "tp_ratchet", text = "Ratchet is the goblins' port on the coast to the east, and it's Gazlowe's town. Everything that comes into the Barrens by sea comes through Ratchet, and Gazlowe makes sure he's paid for it." } },
     _none = { { id = "tp_none", text = "That's not my concern. My concern is the walls, and keeping them standing for the Horde." } },
@@ -864,13 +864,13 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "I don't know much beyond the quilboar and this wall. Ask about these, if you must." },
+      { id = "tp_knows", text = "I know little beyond the quilboar and this wall. Ask about these, if you must." },
     },
     centaur = { { id = "tp_centaur", text = "Kolkar or quilboar, it was one of them that caught Olgra on the road south, and I'll know which before I'm done. I've killed enough of both to stop caring which is which." } },
     quilboar = { { id = "tp_quilboar", text = "The Razormane run their raiders down the roads at dusk, and that's when the caravans burn. If you see their banners, kill the one carrying it first." } },
     thrall = { { id = "tp_thrall", text = "The Warchief is a good chieftain and a better orc than me. He'd tell me to let Olgra go, and I'd tell him no, and neither of us would be wrong." } },
     second_war = { { id = "tp_second_war", text = "I fought for the old Horde, and I was proud of it then. I came home to Olgra after the camps, and she was the only good thing that came out of all those years." } },
-    _none = { { id = "tp_none", text = "I don't know and I don't care, grunt. Ask me about quilboar." } },
+    _none = { { id = "tp_none", text = "That's not my concern, grunt. Ask me about quilboar." } },
   },
 }
 
@@ -939,7 +939,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "To a tauren, yes. The Earth Mother gives life, and the Light is a stranger to us, and you are a stranger still: death that carries the Light. Yet you do not feel like the poison in the oases, and I am curious what you are instead." } },
       choices = {
-        { text = "Something that heals, I hope. Watch and judge.", next = "BACK", reply = "Then I'll watch, and I'll hope to be surprised. The Earth Mother has made stranger things than you.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Something that heals, I hope. Watch and judge.", next = "BACK", reply = "Very well, I'll watch, and I'll hope to be surprised. The Earth Mother has made stranger things than you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'm a weapon, Tonga. Point me at the poison.", next = "BACK", reply = "A weapon is useful, but it does not heal. Still, I'll point you, and perhaps the poison will teach you the difference.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1167,7 +1167,7 @@ P:NPC {
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother made us, and she is in every root and stone of the Barrens. When the oases sicken, I feel it the way you might feel a fever in a friend." } },
     green_dragons = { { id = "tp_green_dragons", text = "Ysera's flight guards the Dream and the great trees where its doors open. They are not cruel, but they are old, and they do not always remember that small things like us can be hurt." } },
     cairne = { { id = "tp_cairne", text = "High Chieftain Cairne sent me here to learn what is poisoning the land, and I will not go home until I can tell him. He is the wisest of us and the most patient, and patience like his should not be spent on me." } },
-    _none = { { id = "tp_none", text = "I don't know, friend, but the land might. Listen to it a while, and walk with the Earth Mother." } },
+    _none = { { id = "tp_none", text = "That is beyond my knowing, friend, but the land might know. Listen to it a while, and walk with the Earth Mother." } },
   },
 }
 
@@ -1313,7 +1313,7 @@ P:NPC {
       },
       choices = {
         { text = "Every power needs a master, and I hold my chain tightly.", next = "BACK", reply = "Good, then you'll get on admirably with the Society. Remember who holds the chain, and who holds yours.", fx = { align = { order = 1 } } },
-        { text = "Chains are for the weak. What I keep needs none.", next = "BACK", reply = "Then I'll be watching with considerable interest to see who's holding whom. Do let me know how it ends, if you're able.", fx = { align = { order = -1 } } },
+        { text = "Chains are for the weak. What I keep needs none.", next = "BACK", reply = "Oh, I'll be watching with considerable interest to see who's holding whom. Do let me know how it ends, if you're able.", fx = { align = { order = -1 } } },
         { text = "Does the Society send you word from Undercity?", next = "forsaken" },
       },
     },
@@ -1468,7 +1468,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha! My favourite errand-runner returns, and looking almost as dangerous as me. Almost, mind you, so don't let it go to your head." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Unless you've feathers for me, move along; I've a reputation to keep, and standing near you isn't helping it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again? Unless you've feathers for me, move along; I've a reputation to keep, and standing near you isn't helping it." },
     { id = "g_blade", text = "Need someone dead? I'm the best there is. Need someone dead quietly? That's still me, and I'm cheaper, too." },
     { id = "g_back", when = { metBefore = true }, text = "Ha, my favourite errand-runner. How many feathers today?" },
     { id = "g_fl", when = { flirt = true, chance = 0.4, ["not"] = { npcFlagBefore = "dar_fl_no" } }, text = "Well, well, the Crossroads just got a good deal prettier, and I'd know, because I've watched every road into it for years. Need someone dead, or just someone dashing?" },
@@ -1901,7 +1901,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Fear it? No. We simply never needed it; the Earth Mother gives what we need. I'm curious, though, because the orcs go quiet when your kind come in, and the trolls watch your hands. I'd like to know what the Light feels like, if you'll tell me over stew." } },
       choices = {
-        { text = "It burns, but it's right. I'll tell you over stew.", next = "BACK", reply = "Then I'll hold you to that, and I'll keep the stew warm while you think of the words. The orcs can listen if they like.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "It burns, but it's right. I'll tell you over stew.", next = "BACK", reply = "Good, I'll hold you to that, and I'll keep the stew warm while you think of the words. The orcs can listen if they like.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "It's power, Boorand, and nothing more than that.", next = "BACK", reply = "Power with a light in it, then, which is a strange thing to carry. Come by the fire some night and tell me if you change your mind.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

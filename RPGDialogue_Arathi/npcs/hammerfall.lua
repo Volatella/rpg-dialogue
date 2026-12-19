@@ -507,7 +507,7 @@ P:NPC {
       choices = { { text = "I'll remember.", next = "BACK", fx = { affinity = 2, trait = { curious = 1 } } } },
     },
     forsaken = {
-      lines = { { id = "fs_default", text = "I don't know, friend, and I'd be a fool to guess. The spirits don't speak of your kind to me, but they don't turn away from you either, and that be somethin'." } },
+      lines = { { id = "fs_default", text = "Dat be past my knowin', friend, and I'd be a fool to guess. The spirits don't speak of your kind to me, but they don't turn away from you either, and that be somethin'." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
   },

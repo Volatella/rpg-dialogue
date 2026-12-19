@@ -309,7 +309,7 @@ P:NPC {
       },
       choices = {
         { text = "Fine. I'm afraid. I'll admit that much.", next = "BACK", reply = "Good. That's more than most learn in a year, and I'll teach you the rest.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Fear is for those who lack power.", next = "BACK", reply = "Then I'll have your name ready for the furnace, and I'll be sorry to use it.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "Fear is for those who lack power.", next = "BACK", reply = "Brave words. I'll have your name ready for the furnace, and I'll be sorry to use it.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -378,7 +378,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Lower your voice, and keep your lesson brief, because I've no wish to linger with you." },
     { id = "g_default", text = "Lower your voice, please; sound carries down here, and so do names." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Ah, a student. Come closer to the light, such as it is, and let me see how far you've come." },
-    { id = "g_other", when = { ["not"] = { class = "WARLOCK" } }, text = "You're not one of ours, which means you're either lost or very curious, and curiosity is the more dangerous of the two." },
+    { id = "g_other", when = { ["not"] = { class = "WARLOCK" } }, text = "Not one of ours, are you? That means you're either lost or very curious, and curiosity is the more dangerous of the two." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, a familiar step. Sit, if you like; I'll be counting shards while you talk, so don't take offence." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear you told someone upstairs a lie and they believed it. Well done, though you might try not to be caught in the telling of it." },
   },
@@ -977,7 +977,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Anything else, friend? Your cup's still half full." },
         { id = "h_again2", text = "Another question, or another drink?" },
-        { id = "h_again3", text = "I'm only polishing cups, so talk away." },
+        { id = "h_again3", text = "Cups don't need my full attention, so talk away." },
       },
       choices = {
         { text = "What do the ones downstairs say about Morganth?", next = "dd_jarel_m", when = { killed = { name = "Morganth" } } },
@@ -1250,7 +1250,7 @@ P:NPC {
 
     self = {
       lines = {
-        { id = "sf_default", text = "I was a footman in the Second War, and I came home with two good arms and a head that didn't want any more marching. A barman sees as much of the world as a soldier, friend, only it comes to him, and it pays for its own drinks." },
+        { id = "sf_default", text = "I marched as a footman in the Second War, and I came home with two good arms and a head that didn't want any more marching. A barman sees as much of the world as a soldier, friend, only it comes to him, and it pays for its own drinks." },
       },
       choices = {
         { text = "Where did you serve?", next = "self_war" },
@@ -1316,7 +1316,7 @@ P:NPC {
         { id = "xc_default", text = "I know you have, friend, and I've never said a word about it, and I'll not start now. Just tell me one thing: is it worth it, whatever it is they do down there?" },
       },
       choices = {
-        { text = "It's worth it. Power has a price.", next = "BACK", reply = "I hope it's worth it to you. It never seemed worth it to the ones who didn't come back.", fx = { align = { light = -1 } } },
+        { text = "It's worth it. Power has a price.", next = "BACK", reply = "Let's hope it's worth it to you. It never seemed worth it to the ones who didn't come back.", fx = { align = { light = -1 } } },
         { text = "I don't know anymore. Sometimes I wonder.", next = "BACK", reply = "Most honest thing anyone's said in here this year. Have a drink.", fx = { affinity = 1, align = { light = 1 } } },
       },
     },
@@ -1576,7 +1576,7 @@ P:NPC {
         { id = "xl_default", text = "Plain enough, and I'll not lie to you in this house. But I've been wrong about people before, and if you give me reason to be wrong about you, I'll be glad of it." },
       },
       choices = {
-        { text = "Then I'll give you reason.", next = "BACK", reply = "I hope so, warlock. I'll be watching.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll give you reason.", next = "BACK", reply = "We shall see, warlock. I'll be watching.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I don't need your approval, paladin.", next = "BACK", reply = "No, you don't, but you'll have my eye on you all the same. Good day.", fx = { affinity = -1, align = { light = -1 } } },
       },
     },
@@ -1595,7 +1595,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Renew your seals, and keep your shield arm up. Everything else follows." } },
     silver_hand = { { id = "tp_silver_hand", text = "My order, scattered but not broken, and being rebuilt in this very room.", next = "silverhand" } },
     scarlet_crusade = { { id = "tp_scarlet_crusade", text = "Some of them were my brothers once, and what they've become is not a thing I discuss in this hall.", next = "scarlet" } },
-    _none = { { id = "tp_none", text = "I don't know, and I'll not guess in the Light's house. Ask Brother Joshua; he reads more than I do." } },
+    _none = { { id = "tp_none", text = "That's not mine to answer, and I'll not guess in the Light's house. Ask Brother Joshua; he reads more than I do." } },
   },
 }
 
@@ -1787,7 +1787,7 @@ P:NPC {
       },
       choices = {
         { text = "It went with me, every step.", next = "BACK", reply = "Oh, I'm so glad to hear it. I prayed it would, every morning you were gone.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I had to find my own way, apart from it.", next = "BACK", reply = "Then I'll pray it finds you again, wherever you're walking. It usually does.", fx = { align = { light = -1 } } },
+        { text = "I had to find my own way, apart from it.", next = "BACK", reply = "May it find you again, wherever you're walking. It usually does.", fx = { align = { light = -1 } } },
       },
     },
     xrogue = {
@@ -1819,7 +1819,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a candle-seller's son who delivered a box to the Cathedral and never left.", next = "vow" } },
+    background = { { id = "tp_bg", text = "My father sold candles, and I delivered a box of them to the Cathedral and never left.", next = "vow" } },
     trade = { { id = "tp_tr", text = "I sell reagents, blessed and counted. Ask me about any of them, and I'll tell you more than you wanted.", next = "wares" } },
     _none = { { id = "tp_none", text = "Oh, I wouldn't know that, I'm afraid. I hardly leave this room except for prayers." } },
   },
@@ -2050,7 +2050,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a younger son who preferred cards to court. The rest you'll have to steal.", next = "lord" } },
+    background = { { id = "tp_bg", text = "Younger sons may choose cards over court, and I did. The rest you'll have to steal.", next = "lord" } },
     advice = { { id = "tp_ad", text = "Never play fair, and never tell anyone you didn't." } },
     defias = { { id = "tp_defias", text = "Someone's paying them, friend, and it isn't Westfall's farmers.", next = "defias" } },
     _none = { { id = "tp_none", text = "Couldn't say, friend. Ask me again when you've something to trade for it." } },
@@ -2071,7 +2071,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and I'm glad of it! You're one of the few hunters who brings my bows back still in one piece." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Bows on the left and guns on the right; take your pick and don't point either at me." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Shop's open. Bows on the left and guns on the right; take your pick and don't point either at me." },
     { id = "g_default", text = "Welcome to the Empty Quiver! Bows on the left, guns on the right, and don't point either at my brother, however tempting." },
     { id = "g_back", when = { metBefore = true }, text = "Did the last one shoot straight, or have you come to complain?" },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "You've the look of someone who's been sleeping in ditches. What are you shooting with these days?" },
@@ -2474,7 +2474,7 @@ P:NPC {
         { id = "xd_default", text = "I'll speak ill of nae dwarf's home, cousin, so long as he speaks none of mine. We're all of the same stone, whatever the old wars say, and the Dark Irons are enemy enough for both of us." },
       },
       choices = {
-        { text = "Agreed. Let the old feud lie.", next = "BACK", reply = "Aye, that's the way. Ironforge an' Aerie Peak, side by side, as it should be.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Agreed. Let the old feud lie.", next = "BACK", reply = "Good on ye. Ironforge an' Aerie Peak, side by side, as it should be.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Some grudges are worth keeping, Wildhammer.", next = "BACK", reply = "Maybe they are, but no' between cousins. Leave it at the door, friend.", fx = { align = { honor = -1 } } },
       },
     },
@@ -2738,7 +2738,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I was a shield-boy in the old garrison, a refugee after, and a merchant since the rebuilding.", next = "war" } },
+    background = { { id = "tp_bg", text = "I started as a shield-boy in the old garrison, became a refugee after, and I've been a merchant since the rebuilding.", next = "war" } },
     trade = { { id = "tp_tr", text = "Shields, friend. Keep it up and you'll keep breathing.", next = "shields" } },
     the_stockade = { { id = "tp_the_stockade", text = "The Stockade's over the canal and full of Defias, and one bad day from a riot. I sell the guards there their shields.", next = "oldtown_stockade" } },
     _none = { { id = "tp_none", text = "Couldn't say. Ask at the barracks; somebody there always thinks they know." } },
@@ -2759,7 +2759,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back for more, and I'm glad of it! I've a new rocket in, and I've tested it twice, which is twice more than most." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the red crate, please, and don't buy anything you'll set off indoors." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Careful. Mind the red crate, please, and don't buy anything you'll set off indoors." },
     { id = "g_default", text = "Welcome, welcome! Mind the red crate, please; it's not dangerous, but it's sensitive." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more, are you? I knew it. Nobody buys just one rocket." },
     { id = "g_gnome", when = { race = "Gnome" }, text = "A gnome! Please don't touch anything until we've discussed it, and please do tell me afterwards what you'd have improved." },
@@ -3483,7 +3483,7 @@ P:NPC {
     },
     nefdone_stance = {
       lines = {
-        { id = "ns_default", text = "That is the fourth plan, and the Highlord says the army can't spare the soldiers. You've given us the chance, and I hate to see a chance wasted, but I'll not send men up a mountain without enough of them." },
+        { id = "ns_default", text = "That makes the fourth plan, and the Highlord says the army can't spare the soldiers. You've given us the chance, and I hate to see a chance wasted, but I'll not send men up a mountain without enough of them." },
       },
       choices = {
         { text = "Wait, then. A careless strike wastes the victory.", next = "BACK", reply = "Wise. I'll draft a plan for when the time's right.", fx = { align = { light = 1 } } },
@@ -3530,7 +3530,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a career officer with a fondness for maps, plans and steam. The rest is in my file, which is very well organised." , next = "plans" } },
+    background = { { id = "tp_bg", text = "The army's been my career, and maps, plans and steam my fondness. The rest is in my file, which is very well organised." , next = "plans" } },
     advice = { { id = "tp_ad", text = "Read the plan, then read it again, and then stand well behind the steam engine." } },
     blackrock = { { id = "tp_blackrock", text = "Blackrock is a fortress on a fortress, with dragons on top, and I have a folder on it whose folders have folders.", next = "spire" } },
     _none = { { id = "tp_none", text = "That's not in any report I've seen, and I've seen most of them. Put it in writing and I'll look into it." } },

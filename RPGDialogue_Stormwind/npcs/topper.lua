@@ -86,7 +86,7 @@ P:NPC {
         { id = "h_dwarf", when = { race = "Dwarf" }, text = "A dwarf, and you've come all the way down the tram to see me! I'm touched, friend, I'm truly touched, and I'll be more touched if you've a copper about you." },
         { id = "h_gnome", when = { race = "Gnome" }, text = "Well, hello down there! Mind the canal, little friend, because it's deeper than it looks and the guards fish things out of it slowly." },
         { id = "h_nelf", when = { race = "NightElf" }, text = "One of the tall folk from over the sea! You'll forgive me staring, friend, because I'd not seen one of you until last spring, and now I can't stop seeing you everywhere." },
-        { id = "h_sky", when = { race = "Skyborne" }, text = "Now there's a sight I didn't have on my list for today. You're very welcome, friend, whatever you are, and I hope your people tip." },
+        { id = "h_sky", when = { race = "Skyborne" }, text = "Well! That's a sight I didn't have on my list for today. You're very welcome, friend, whatever you are, and I hope your people tip." },
         { id = "h_horde", when = { faction = "Horde" }, text = "I ran from your sort once with a pitchfork in my hand, friend, and here we both are in Stormwind, older and poorer. If you're not here to burn anything, I'll talk to you." },
         { id = "h_forsaken", when = { race = "Scourge" }, text = "Oh, you poor thing, you look worse off than I do, and I sleep under a bridge. Sit, sit, before somebody with a sword notices you." },
         { id = "h_vancleef", when = { cleared = "The Deadmines" }, text = "It's you! They're saying in the Trade District that somebody went down into the Deadmines and came back without the Defias, and I've been telling people I know you." },
@@ -207,7 +207,7 @@ P:NPC {
     f_dragon2 = {
       lines = { { id = "fd2_default", text = "Well, it was a very small barn, and the dragon might have been a lightning storm, and the cows might have wandered off to the Saldeans' on their own. But you've got to admit, friend, it's a better story with a dragon in it." } },
       choices = {
-        { text = "A good lie beats a dull truth. I'll allow it.", next = "BACK", reply = "You're a generous soul, friend, and a rare one in this square. The cows thank you too, wherever they wandered.", fx = { align = { honor = -1 } } },
+        { text = "A good lie beats a dull truth. I'll allow it.", next = "BACK", reply = "Generous of you, friend, and rare in this square. The cows thank you too, wherever they wandered.", fx = { align = { honor = -1 } } },
         { text = "A story told for coin should be an honest one.", next = "BACK", reply = "Honest? In the Trade District? You'd have me starve by Thursday, friend, but I'll give you a truer one next time for your trouble.", fx = { align = { honor = 1 } } },
         { text = "Let me ask you about something else, Topper.", next = "BACK" },
       },
@@ -1145,7 +1145,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Owe me? Nothing, friend, though I'd take a little rain on my old fields if they're handing it out. The war took the men and the bandits took the land, and here I am in the Trade District, and still there's always someone kind passing by." } },
       choices = {
-        { text = "The spirits give to those who honour them.", next = "BACK", reply = "Then I'll honour them, friend, if they'll tell me how. A little rain on Westfall would make an old farmer weep.", fx = { align = { light = 1 } } },
+        { text = "The spirits give to those who honour them.", next = "BACK", reply = "I'd honour them gladly, friend, if they'll tell me how. A little rain on Westfall would make an old farmer weep.", fx = { align = { light = 1 } } },
         { text = "The spirits owe no one anything. Neither does the city.", next = "BACK", reply = "No, I suppose they don't, and the city's taught me that well enough. Still, a man can ask the sky for rain.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1323,7 +1323,7 @@ P:NPC {
       { id = "rg_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "You've got a dark edge to you, friend, like a field after the burn. But I've seen good wheat come up out of burnt ground, and I've not given up on you." },
     },
     confide = {
-      { id = "cf_1", text = "I'm not blind, friend, and never was, though I'll thank you not to shout it down the Trade District. The squint's an act, and it pays better than honest begging by a good three coppers a day." },
+      { id = "cf_1", text = "These eyes see fine, friend, and always have, though I'll thank you not to shout it down the Trade District. The squint's an act, and it pays better than honest begging by a good three coppers a day." },
       { id = "cf_2", text = "I've only got nine toes, on account of a Goldshire carthorse outside the Lion's Pride, the very day I went courting my Elsie. She married me anyway, which tells you all you need about her judgement and her heart." },
       { id = "cf_3", text = "The orphans steal my hat every Monday and bring it back with something in it, a bun or a button or a copper. They think I don't know it's them, and I'd sooner lose the other nine toes than spoil it." },
     },
@@ -1343,7 +1343,7 @@ P:NPC {
       { id = "wy_3", text = "I worry about the Duchess, friend, for she's an old cat and the canal's cold of a winter. I give her the best of the burnt bread, and she still looks at me like it's my fault." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to farm again, friend, a little patch anywhere with good dirt and a gate that shuts. I'd grow pumpkins, and I'd win a ribbon at the Goldshire fair, and then I'd send for Elsie." },
+      { id = "hp_1", text = "Someday I'll farm again, friend, a little patch anywhere with good dirt and a gate that shuts. I'd grow pumpkins, and I'd win a ribbon at the Goldshire fair, and then I'd send for Elsie." },
       { id = "hp_2", text = "I hope the Militia clears Westfall, so some other farmer gets his acres back even if I never do. That would be enough, nearly." },
       { id = "hp_3", text = "I'd like to see the Darkmoon Faire from the inside just once, with a copper to spend on a roasted nut. It's a small dream, friend, but I've had bigger ones cost me more." },
     },
@@ -1381,7 +1381,7 @@ P:NPC {
     holy_light = { { id = "tp_holy_light", text = "The Light's been kind to me, friend, even if the world hasn't. I get soup from the Cathedral, and a smile from the priests, and I'll take both." } },
     deadmines = { { id = "tp_deadmines", text = "The Defias took my farm, and now they're hiding in the old Moonbrook mines, they say. I'd go and ask for it back if I thought they'd listen." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Darkmoon Faire comes to Goldshire every so often, and I go and watch the lights from the road. I've never had the copper to go in, but the lights are free." } },
-    second_war = { { id = "tp_second_war", text = "I was a farmer before the Second War and a farmer after it, and then the Defias came and I wasn't a farmer at all. The orcs never managed that, and I'll not forgive the Defias for doing what the orcs couldn't." } },
+    second_war = { { id = "tp_second_war", text = "Before the Second War I farmed, and after it I farmed, and then the Defias came and I wasn't a farmer at all. The orcs never managed that, and I'll not forgive the Defias for doing what the orcs couldn't." } },
     background = { { id = "tp_bg", text = "Farmer, then not. The middle bit changes depending on who's listening and what they've got in their purse.", next = "farm" } },
     advice = { { id = "tp_ad", text = "Never farm in front of an army's guard tower; that one's free. The rest costs a copper." } },
     defias = { { id = "tp_defias", text = "They asked me to join, once, and I said I'd think about it. I'm still thinking, and it's very restful, thinking." } },

@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "Ah, one of the little warlocks who learned our art without our leave. Come closer, warlock; you smell of Xoroth already, or you wish you did." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Lord Banehollow") }, text = "You'll be Gorzeeki's errand-runner, I presume, and that goblin sends me the most polite murderers in Azeroth." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and still wearing our shadow. Either you are very brave or you have learned nothing, and both amuse me." },
-    { id = "g_arko", when = { questDone = TODO_QUEST("Rescue From Jaedenar") }, text = "You are the one who emptied a cage in my hold. Rakaiah, my succubus, was furious, and I confess I laughed. Sit down." },
+    { id = "g_arko", when = { questDone = TODO_QUEST("Rescue From Jaedenar") }, text = "Ah, the one who emptied a cage in my hold. Rakaiah, my succubus, was furious, and I confess I laughed. Sit down." },
   },
 
   notice = {
@@ -140,7 +140,7 @@ P:NPC {
     disguise = {
       lines = {
         { id = "d_default", text = "Do you know how few visitors survive the walk to my door? Killing is cheap, and customers are rare. Everyone who drinks that potion and walks into my hold is a fool, a thief or a buyer, and I find it amusing to wait and learn which you are." },
-        { id = "d_lock", when = { class = "WARLOCK" }, text = "You are a warlock, and every warlock becomes a customer, sooner or later. Even the ones who arrive hating us end up bargaining for our stardust. I do so enjoy watching them do it." },
+        { id = "d_lock", when = { class = "WARLOCK" }, text = "A warlock. Every warlock becomes a customer, sooner or later. Even the ones who arrive hating us end up bargaining for our stardust. I do so enjoy watching them do it." },
       },
       choices = {
         { text = "And if I'm a thief?", next = "disguise_thief" },
@@ -172,7 +172,7 @@ P:NPC {
         { id = "al_default", text = "I let you believe you escaped, which is not quite the same thing. She will tell the Sentinels what she saw, and they will come, and they will die in this forest, and the forest will be all the richer for it." },
       },
       choices = {
-        { text = "Or they'll burn Jaedenar to the ground.", next = "BACK", reply = "Then I'll find another forest, and you'll have helped me move house. Either way I'm grateful.", fx = { trait = { brave = 1 } } },
+        { text = "Or they'll burn Jaedenar to the ground.", next = "BACK", reply = "If so, I'll find another forest, and you'll have helped me move house. Either way I'm grateful.", fx = { trait = { brave = 1 } } },
         { text = "Let's leave that there.", next = "BACK" },
       },
     },

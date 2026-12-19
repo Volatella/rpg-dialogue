@@ -187,7 +187,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! Have you seen any dragons since you were here? Sit down and tell me, and I'll pretend I'm still hemming." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm doing hems, and Mistress Larson's watching, so unless you need a robe, I can't really stop." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Can't stop, sorry. I'm doing hems, and Mistress Larson's watching, so unless you need a robe, I can't really stop." },
     { id = "g_default", text = "Hello. Are you here for a robe, because Mistress Larson does the robes, and I only do the hems and get told off." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you again! Have you been anywhere good since, or just Stormwind?" },
     { id = "g_package", tags = { "news" }, when = { questActive = TODO_QUEST("Package for Thurman") }, text = "Is that from my mother? Oh no, it's my sewing kit, isn't it, and I'd only just told Mistress Larson I'd lost it." },
@@ -250,7 +250,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", text = "I'm Thurman Schneider, and I'm Mistress Larson's apprentice, which means I thread needles all day. My mother has the tailor's shop on the canal, and she says I'm to learn the trade properly somewhere I can't talk my way out of it." },
-        { id = "h_done", when = { questDone = TODO_QUEST("Package for Thurman") }, text = "You're the one who brought my kit, so now I've got to use it, and I haven't quite forgiven you. Mistress Larson says my stitching was straight today, though, so I suppose it isn't all your fault." },
+        { id = "h_done", when = { questDone = TODO_QUEST("Package for Thurman") }, text = "You brought my kit, so now I've got to use it, and I haven't quite forgiven you. Mistress Larson says my stitching was straight today, though, so I suppose it isn't all your fault." },
       },
       again = {
         { id = "h_again", text = "Talk quietly, or she'll notice I've stopped." },
@@ -321,7 +321,7 @@ P:NPC {
   },
   topics = {
     background = { { id = "tp_bg", text = "I'm a Schneider, and Schneiders sew, and nobody asked me whether I wanted to." } },
-    _none = { { id = "tp_none", text = "I don't know about that. I only know about hems, and I wish I didn't." } },
+    _none = { { id = "tp_none", text = "Haven't a clue about that. I only know about hems, and I wish I didn't." } },
   },
 }
 
@@ -507,7 +507,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you back! I've a hauberk on the rack that'd sit on your shoulders like it was made for them." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The mail's on the rack, and Osric's plate is across the way, if you'd rather bother him." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Right. The mail's on the rack, and Osric's plate is across the way, if you'd rather bother him." },
     { id = "g_default", text = "Limited Immunity. The mail's with me and the plate's with Osric, and you're welcome to try the weight of either." },
     { id = "g_back", when = { metBefore = true }, text = "Good to see you back. Any broken links since last time, or have you been lucky?" },
   },

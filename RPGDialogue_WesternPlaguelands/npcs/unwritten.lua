@@ -161,7 +161,7 @@ P:NPC {
   topics = {
     barov = { { id = "xtp_ba", text = "The Barov family rule Caer Darrow. Fine people, generous with the harvest." } },
     scholomance = { { id = "xtp_sc", text = "Scholars in the keep? I've not been inside in some time, now that you ask." } },
-    background = { { id = "tp_bg", text = "I'm a guardsman of Caer Darrow, sworn to Lord Barov." } },
+    background = { { id = "tp_bg", text = "I wear Caer Darrow's colours, and I'm sworn to Lord Barov." } },
     _none = { { id = "tp_none", text = "I couldn't say, traveller. Ask at the keep." } },
   },
 }
@@ -297,7 +297,7 @@ P:NPC {
   topics = {
     terenas = { { id = "xtp_te", text = "Long live the king! He sent us these guns himself, or his quartermaster did." } },
     lake = { { id = "xtp_lk", text = "Darrowmere. Calm as glass, always. Too calm, some days." } },
-    background = { { id = "tp_bg", text = "I'm a cannoneer of Caer Darrow, and the guns are my charge." } },
+    background = { { id = "tp_bg", text = "The guns of Caer Darrow are my charge, and I keep them loaded." } },
     _none = { { id = "tp_none", text = "Don't know anything about that, friend. Just the guns." } },
   },
 }
@@ -447,7 +447,7 @@ P:NPC {
     barov = { { id = "xtp_ba", text = "The family pays us and feeds the horses. Or they did." } },
     bramble = { { id = "xtp_br", text = "My horse. Best mare in Caer Darrow." } },
     background = { { id = "tp_bg", text = "I'm a horseman of the Barov guard, and I've ridden this patrol longer than I can remember." } },
-    _none = { { id = "tp_none", text = "I don't know, traveller. I only know the patrol." } },
+    _none = { { id = "tp_none", text = "Not mine to know, traveller. I only know the patrol." } },
   },
 }
 
@@ -1377,7 +1377,7 @@ P:NPC {
   
     ylife = {
       lines = {
-        { id = "yelderm_ylife_d", text = "I was a priestess of Elune, and a teacher of young healers in Ashenvale. I trained hundreds over the centuries. I keep vigil at a school of death because I could not bear to watch another school go unwatched." },
+        { id = "yelderm_ylife_d", text = "In Ashenvale I served as a priestess of Elune and a teacher of young healers. I trained hundreds over the centuries. I keep vigil at a school of death because I could not bear to watch another school go unwatched." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },

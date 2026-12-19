@@ -633,7 +633,7 @@ P:NPC {
     },
     isles = {
       lines = {
-        { id = "isles_default", text = "I was a girl. De murlocs came up out of de sea by de thousand, and de island was goin' under, and den de orcs were dere with deir ships. We ran for de boats with what we had in our hands. I had my mother's weavin' comb and nothin' else." },
+        { id = "isles_default", text = "Just a little girl, I was. De murlocs came up out of de sea by de thousand, and de island was goin' under, and den de orcs were dere with deir ships. We ran for de boats with what we had in our hands. I had my mother's weavin' comb and nothin' else." },
       },
       choices = {
         { text = "You still have the comb?", next = "isles2" },
@@ -2087,7 +2087,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome to Gotri's. Buy something, if you like. I'll not ask where you've been." },
     { id = "g_default", text = "Welcome to Gotri's! Tell me, friend, where have you come from, and what did you carry it all in?" },
     { id = "g_back", when = { metBefore = true }, text = "Well now, you've been somewhere new since I saw you, because that's fresh mud on your pack and it's the wrong color for Durotar." },
-    { id = "g_far", when = { minLevel = 40 }, text = "Now there's a pack that's been across the sea and back. Sit down a moment, and don't leave anything out." },
+    { id = "g_far", when = { minLevel = 40 }, text = "Well, look at that: a pack that's been across the sea and back. Sit down a moment, and don't leave anything out." },
   },
   notice = {
     { id = "n_far", cat = "wonder", when = { minLevel = 45 },

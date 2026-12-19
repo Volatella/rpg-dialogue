@@ -99,7 +99,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "My people have sung her to the Earth Mother already, but a prayer from a stranger would honour her too, because she always said the Horde would teach us new ways of honouring the dead. Say it standing straight, and she will hear it." } },
       choices = {
         { text = "I'll say it gladly, Chief, standing straight.", next = "BACK", reply = "Stand straight, then, stranger, and she hears you too, I think. The Horde has already taught us one new way, and it sounds like yours.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Your rites are enough. She has no need of mine.", next = "BACK", reply = "Then I'll not press you, and she'll not miss it. Our songs carried her well enough, though I would have welcomed yours.", fx = { align = { light = -1 } } },
+        { text = "Your rites are enough. She has no need of mine.", next = "BACK", reply = "I'll not press you, then, and she'll not miss it. Our songs carried her well enough, though I would have welcomed yours.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Chief?", next = "BACK" },
       },
     },
@@ -308,7 +308,7 @@ P:NPC {
         { id = "s2", text = "You speak with respect, and it does you credit. The braves who learn that early are the ones the Earth Mother favors." },
       },
       fail = {
-        { id = "f1", text = "I'm an old chief of a small camp, and I know what I'm worth without being told. Keep your praise for the ancestors, who've earned it." },
+        { id = "f1", text = "An old chief of a small camp knows what he's worth without being told. Keep your praise for the ancestors, who've earned it." },
         { id = "f2", text = "Soft words don't drive the Bristleback from our lands. Show me your worth with your hands, young one." },
       },
     },
@@ -367,7 +367,7 @@ P:NPC {
       { id = "wy_2", text = "I worry for Grull, who is braver than he is wise, and for the young who follow him into the ravine. If I lose them, I lose Narache." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see the young of Narache grow strong and wise, and go out into the world to make the tauren proud. That is all my mother ever wanted." },
+      { id = "hp_1", text = "Let me see the young of Narache grow strong and wise, and go out into the world to make the tauren proud. That is all my mother ever wanted." },
       { id = "hp_2", text = "I hope to earn the elders' trust before the next season turns, and to lead Narache the way my mother did." },
     },
     favor = {
@@ -568,7 +568,7 @@ P:NPC {
       },
     },
     hunter_braves = {
-      lines = { { id = "hb_default", text = "Some of the old ones do, and my father was one of them until Lanka took a prairie wolf down to the battleboar pens and came back with more meat than six braves. Now he says a beast is a brave who never complains, and he says it as if he thought of it himself." } },
+      lines = { { id = "hb_default", text = "Lots of the old ones do, and my father was one of them until Lanka took a prairie wolf down to the battleboar pens and came back with more meat than six braves. Now he says a beast is a brave who never complains, and he says it as if he thought of it himself." } },
       choices = {
         { text = "A beast is a brave who never complains. I like that.", next = "BACK", reply = "So do I, though don't tell my father it was Lanka's idea first. Let him have it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Braves with spears are the old way, and the old way isn't enough.", next = "BACK", reply = "Careful, he'll hear you, and he still has a strong arm. But I think you're right, a little.", fx = { align = { honor = -1 } } },

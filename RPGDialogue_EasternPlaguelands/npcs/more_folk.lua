@@ -93,7 +93,7 @@ P:NPC {
         { id = "yp_default", text = "Don't promise me. I promised her the same, and look at me. Just go, and bring her out if the Light allows it." },
       },
       choices = {
-        { text = "I promise anyway. Some promises are worth making.", next = "BACK", reply = "Then I'll hold you to it, from wherever I end up.", fx = { align = { honor = 1 } } },
+        { text = "I promise anyway. Some promises are worth making.", next = "BACK", reply = "Mind, I'll hold you to it, from wherever I end up.", fx = { align = { honor = 1 } } },
         { text = "No promises, then. Only a good try.", next = "BACK", reply = "That's honest. It's more than most of the living give a ghost.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -237,7 +237,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Peace to you, and this time I greet you properly. I am glad you came back, for I have few friends in this dead forest." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still you come. Say what you want of me, and then let me return to my prayers; I have little to offer you." },
     { id = "g_default", text = "You have come a long way to stand in a dead forest. Say what you want of me, and then let me return to my prayers." },
-    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. Forgive me, I am out of the habit of visitors, and I greeted you poorly the first time." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, you have returned. Forgive me, I am out of the habit of visitors, and I greeted you poorly the first time." },
     { id = "g_writings", when = { questActive = TODO_QUEST("Fragments of the Past") }, text = "It is only in the pages of the sacred writings that I shall be able to tell whether I can help you. Have you been to the temple?" },
     { id = "g_crystal", when = { questActive = TODO_QUEST("Tormented By the Past") }, text = "The crystal is whole. Take it to Lake Kel'Theril, and find a spirit there who understands what was done." },
   },

@@ -491,7 +491,7 @@ P:NPC {
       { id = "wy_2", text = "Those black dragons are getting bolder, and whatever's feeding them in the Wyrmbog isn't a beast. If it turns its eye on Brackenwall, we'll need more than axes." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to find whoever burned Shady Rest and drag them to the Warchief in chains. Then nobody can say the Horde broke the peace." },
+      { id = "hp_1", text = "I want to find whoever burned Shady Rest and drag them to the Warchief in chains. Then nobody can say the Horde broke the peace." },
       { id = "hp_2", text = "I'd like to see Brackenwall become a real village one day, with families and fires instead of just grunts and mud. A man can hope." },
     },
     favor = {
@@ -780,7 +780,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "I watch Theramore, and I know more about it than the humans would like. Ask, and keep your voice low." },
     },
-    background = { { id = "tp_ba", text = "I'm the Horde's spymaster in this marsh, and a spymaster's story is the one thing he never tells, not even to his own clan." } },
+    background = { { id = "tp_ba", text = "The Horde keeps me as its spymaster in this marsh, and a spymaster's story is the one thing he never tells, not even to his own clan." } },
     advice = { { id = "tp_ad", text = "Keep a copy of every report in your head as well as in your pack. Marg's report came home in his hand, and his head came home separately." } },
     theramore = { { id = "tp_theramore", text = "Theramore has more soldiers than a peace needs and fewer than a war needs, which tells me they have not decided yet. I count their boats when they come in." } },
     jaina = { { id = "tp_jaina", text = "The Lady smiles at the Warchief and means it, I think, but she is not the only human in Theramore. The ones behind her smile less." } },

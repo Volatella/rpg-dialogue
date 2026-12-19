@@ -291,7 +291,7 @@ P:NPC {
       narr = "He sets his mug down very carefully and doesn't pick it up again.",
       lines = { { id = "bgsp_default", text = "You've walked over the ground where my squad died, and you came out, which is more than they managed. I don't need to know what's in there now, only whether the orcs still hold it, and whether you made them pay for it." } },
       choices = {
-        { text = "They paid, Harry. For your lads and for mine.", next = "BACK", reply = "Then I'll drink to that, tonight and every night. Thank you, {class}.", fx = { affinity = 3, align = { honor = 1 } } },
+        { text = "They paid, Harry. For your lads and for mine.", next = "BACK", reply = "I'll drink to that, tonight and every night. Thank you, {class}.", fx = { affinity = 3, align = { honor = 1 } } },
         { text = "I went for the gold, not for revenge.", next = "BACK", reply = "Honest, at least, and the dead don't care why you went. I'll drink to them anyway.", fx = { align = { honor = -1 } } },
         { text = "Let's not talk about it here.", next = "BACK" },
       },
@@ -333,9 +333,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha, it's you! Sit down, friend, sit down, for I've never had a better fight than ours and never will, I'd wager." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Don't look at my mug, don't touch my mug, and don't think we're friends just because we've scrapped before." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Don't look at my mug, don't touch my mug, and don't think we're friends just because we've scrapped before." },
     { id = "g_mug", text = "What're you looking at? It's my mug, and you can't have it." },
-    { id = "g_beaten", when = { questDone = TODO_QUEST("Beat Bartleby") }, text = "Oh, it's you. Fair fight, that was, I'll give you that, but you're still not having it again." },
+    { id = "g_beaten", when = { questDone = TODO_QUEST("Beat Bartleby") }, text = "The one who beat me. Fair fight, that was, I'll give you that, but you're still not having it again." },
   },
 
   notice = {
@@ -427,7 +427,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Pray for the mug, it's been through more than I have. No, go on, say one if you like, and I won't tell anyone, but don't expect me to stand up for it." } },
       choices = {
         { text = "Then I'll pray for you both, Bartleby, sitting or standing.", next = "BACK", reply = "Bless you. The mug thanks you too. Don't tell anyone I said that.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "No prayers for you while you're clutching that mug.", next = "BACK", reply = "Then I'll keep holding it, and you'll keep not praying. Suits us both.", fx = { align = { light = -1 } } },
+        { text = "No prayers for you while you're clutching that mug.", next = "BACK", reply = "I'll keep holding it, and you'll keep not praying. Suits us both.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -641,7 +641,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Old Town's quiet folk drink either here or at the Lamb, and I'd not say which lot is better company. The SI:7 lads tip well and never say where they've been, so I like them fine." } },
       choices = {
         { text = "I'll pay my tab and tip well, Elly. Count on it.", next = "BACK", reply = "Good. That's all I ask, love, and you'll always have a seat.", fx = { align = { honor = 1 } } },
-        { text = "I'll pay when you catch me, Elly.", next = "BACK", reply = "Then I'll catch you, love. I always do, and I've a long memory for faces.", fx = { align = { honor = -1 } } },
+        { text = "I'll pay when you catch me, Elly.", next = "BACK", reply = "Oh, I'll catch you, love. I always do, and I've a long memory for faces.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -825,7 +825,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I'm a cook. That's all you need to know. But I've seen orc shamans in battle, and you don't look like them, which is good for my appetite." } },
+      lines = { { id = "xdsham_default", text = "Cooking's my trade, and that's all you need to know. But I've seen orc shamans in battle, and you don't look like them, which is good for my appetite." } },
       choices = {
         { text = "A cook learns by burning a few dishes and trying again.", next = "BACK", reply = "Exactly how I learned, and I've the scars on my hands to show it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Buy a pie from the baker and pretend you made it.", next = "BACK", reply = "The soldiers will know, {class}. A bought pie never fooled a hungry man.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -1033,7 +1033,7 @@ P:NPC {
       },
       choices = {
         { text = "Then line mine from the start, Simon. I'll pay for it.", next = "BACK", reply = "A sensible customer. I'll line them well, and you'll not scorch your fingers.", fx = { align = { honor = 1 } } },
-        { text = "I'll just burn through them and buy more.", next = "BACK", reply = "Then I'll be seeing a lot of you, and I'll not complain.", fx = { align = { honor = -1 } } },
+        { text = "I'll just burn through them and buy more.", next = "BACK", reply = "Suits me. I'll be seeing a lot of you, and I'll not complain.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Simon.", next = "BACK" },
       },
     },
@@ -1051,7 +1051,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "A creak at the wrong moment has killed more of your kind than any guard's sword, or so the SI:7 lads tell me when they come in for repairs. They're very particular about their boots, and I like that in a customer." } },
       choices = {
         { text = "A quiet boot is for scouting, not for burglary.", next = "BACK", reply = "Exactly. I'll fit you for scouting, and I'll not ask what else you do in them.", fx = { align = { honor = 1 } } },
-        { text = "A quiet boot is for whatever I need it for.", next = "BACK", reply = "Then I'll make them quiet, and I'll not ask. That's the trade.", fx = { align = { honor = -1 } } },
+        { text = "A quiet boot is for whatever I need it for.", next = "BACK", reply = "Quiet they'll be, and I'll not ask. That's the trade.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1299,7 +1299,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "One of the Lamb's cellar crowd, two streets from my door. You lot and SI:7 have an understanding, and I'd like it to stay understood." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Either you're lost, or someone sent you, and I'd like to know which before you say another word." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You're a quiet one, which I appreciate. You know how to wait and watch, and that's most of my trade too." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Quiet, aren't you? I appreciate that. You know how to wait and watch, and that's most of my trade too." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid in Old Town after dark. I hear your people can walk as a cat and nobody hears a thing, which makes you competition." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Keep your hands where I can see them and your spirits quiet. Rogues don't care much for things that whisper." },
       },
@@ -1525,7 +1525,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep it that way. The city needs its balance.", next = "BACK", reply = "Oh, I'll keep it. Balance is good for business, and business is good for me.", fx = { align = { order = 1 } } },
-        { text = "When they ask you to choose, choose the Lamb.", next = "BACK", reply = "Then I'll never be asked, if I'm lucky. Choosing's bad for trade.", fx = { align = { order = -1 } } },
+        { text = "When they ask you to choose, choose the Lamb.", next = "BACK", reply = "If I'm lucky, I'll never be asked. Choosing's bad for trade.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1584,7 +1584,7 @@ P:NPC {
           text = "A mage at my stall, which is rare, because your people buy their tricks upstairs in the Sanctum. Still, a bit of flash powder never hurt anyone who threw it the right way." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "One of the Lamb's people, and you'll want something for your shadows, I expect. I don't sell soul shards, mind; you'll have to gather your own." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You're not my usual customer, friend, but your coin's as good as anyone's." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Not my usual customer, are you, friend? Still, your coin's as good as anyone's." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "I've a little poison for the arrows, if you've a mind to make them bite deeper, though I'd never call it that out loud." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid at my stall. Your people know every plant in the forest that kills, I imagine, though you'd likely never admit it." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "I know your business already, more or less. Do you need anything for your blades, or are your spirits enough?" },

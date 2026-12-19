@@ -78,7 +78,7 @@ P:NPC {
       lines = { { id = "xro_default", text = "A barrel lifted is a barrel missed, and a Thunderbrew never forgets his list! I've counted them twice since the Defias came by, so mind your fingers and keep your thirst dry." } },
       choices = {
         { text = "I'll pay for my drink, honest as stone.", next = "BACK", reply = "An honest drinker, as rare as a dry day in Westfall, and I'll pour with a smile for the coin when ye call!", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'll take one the next time you look away.", next = "BACK", reply = "Then I'll count my barrels with both of my eyes, and ye'll find the old dwarf is more watchful than wise!", fx = { align = { honor = -1 } } },
+        { text = "I'll take one the next time you look away.", next = "BACK", reply = "Ha! I'll count my barrels with both of my eyes, and ye'll find the old dwarf is more watchful than wise!", fx = { align = { honor = -1 } } },
         { text = "What brought a brewer all the way out here?", next = "why" },
       },
     },
@@ -95,7 +95,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Ye can bless it, and welcome, for it's gone without prayer since I hauled it up here and set it down there. But I'll warn ye that blessings and lager don't mix, for the last one who tried went home in a fix!" } },
       choices = {
         { text = "Honest work deserves a blessing. May your still be blessed, Grimbooze.", next = "BACK", reply = "Ye've blessed it, and blessed it, and now it'll shine, though I'll taste it to check that it's still mostly mine!", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Your still's no business of any god's. Brew on.", next = "BACK", reply = "Now there's a creed that a brewer can toast, for the barley's my god and the still is my host!", fx = { align = { light = -1 } } },
+        { text = "Your still's no business of any god's. Brew on.", next = "BACK", reply = "Here's a creed that a brewer can toast, for the barley's my god and the still is my host!", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Grimbooze.", next = "BACK" },
       },
     },

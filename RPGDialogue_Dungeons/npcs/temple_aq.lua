@@ -249,7 +249,7 @@ P:NPC {
     },
     hopes = {
       { id = "hp_1", text = "That the Old God below never stirs again, and that no mortal after you ever has to see the inside of these chambers." },
-      { id = "hp_2", text = "I hope to see the blue flight whole again over the northern seas, as it was before Deathwing's betrayal. It is a small hope, as dragons count them, but it is mine." },
+      { id = "hp_2", text = "I would see the blue flight whole again over the northern seas, as it was before Deathwing's betrayal. It is a small hope, as dragons count them, but it is mine." },
     },
     favor = {
       { id = "fv_1", text = "Carry what you learn here to the Cenarion Circle, so that the young races remember. Memory is the one thing the bronze cannot keep for you." },
@@ -419,7 +419,7 @@ P:NPC {
       lines = { { id = "f_default", text = "In the war, yes. Bronze, red and green alike. Some of them fell to the qiraji, and some to the whispers of the Old God, which is worse. I have not forgiven this place." } },
       choices = {
         { text = "Vengeance is a fair reason to fight.", next = "BACK", reply = "Fair or not, it is mine. I will not pretend otherwise.", fx = { align = { light = -1 } } },
-        { text = "Fight to protect the living, not avenge the dead.", next = "BACK", reply = "You sound like Andorgos. Perhaps you are both right, and I am only tired.", fx = { align = { light = 1 } } },
+        { text = "Fight to protect the living, not avenge the dead.", next = "BACK", reply = "Andorgos has told me as much. Perhaps you are both right, and I am only tired.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

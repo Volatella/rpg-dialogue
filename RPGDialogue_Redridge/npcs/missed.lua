@@ -145,7 +145,7 @@ P:NPC {
   topics = {
     oslow = { { id = "yt_oslow", text = "Foreman Oslow shouts and works harder than any of us. I'd lay stone for him anywhere." } },
     defias = { { id = "yt_defias", text = "Some of my old guild went to Westfall and took up the red mask. I don't hold with it, but I understand it." } },
-    background = { { id = "tp_bg", text = "I'm a mason on the bridge crew. I lay the stone and see that it's straight, and there isn't much more to tell." } },
+    background = { { id = "tp_bg", text = "I lay stone for the bridge crew and see that it's straight, and there isn't much more to tell." } },
     everstill_bridge = { { id = "tp_eb", text = "The orcs burned it, and we're building it back in stone. It'll be done when it's right, and not before, if I've any say." } },
     _none = { { id = "tp_none", text = "I wouldn't know, I'm afraid. Dmitri hears more than I do." } },
   },
@@ -322,7 +322,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, well, my favourite repeat bidder! Step right up, pal, because you're the kind of customer who keeps my Bruisers bored." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Fees are fees, pal, posted and final, and the Bruisers have your description." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Fees are fees, pal, posted and final, and the Bruisers have your description." },
     { id = "g_default", text = "Step right up, friend, bids open, fees modest, and the Bruisers don't bite unless you do." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more, pal? I like a customer with a habit." },
   },
@@ -472,9 +472,9 @@ P:NPC {
   temper = { "harried" }, values = { "diligent" },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's my favourite sender! Got a parcel for me, pal? I'll squeeze ya in between the Goldshire run and the Darkshire one." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Send somethin' or move along, pal, 'cause every minute you stand there costs me copper." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Tick tock. Send somethin' or move along, pal, 'cause every minute you stand there costs me copper." },
     { id = "g_default", text = "Mail! Parcels! Letters to your sweetheart in Goldshire, no questions asked, small fee." },
-    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. Send somethin' or move along, pal, I got a schedule." },
+    { id = "g_back", when = { metBefore = true }, text = "You again? Send somethin' or move along, pal, I got a schedule." },
   },
   start = "hello",
   nodes = {

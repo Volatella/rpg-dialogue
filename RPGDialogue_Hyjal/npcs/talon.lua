@@ -18,7 +18,7 @@ P:NPC {
     { id = "g_default", text = "Keep your voice down near the nests, and keep walking if you've nothing to say." },
     { id = "g_back", when = { metBefore = true }, text = "Still in one piece, I see. The mountain hasn't eaten you yet, then." },
     { id = "g_warm", when = { metBefore = true, disposition = { min = 70 } }, text = "There you are! I was hoping you'd come back up this way; I've got opinions to share and nobody worth sharing them with." },
-    { id = "g_cold", when = { disposition = { max = 34 } }, text = "Oh, it's you. Say your piece, and then let me get back to work." },
+    { id = "g_cold", when = { disposition = { max = 34 } }, text = "Back already? Say your piece, and then let me get back to work." },
     { id = "g_initiate", when = { origin = "nightelf_druid_initiate" }, text = "Oh, you're one of the ones who slept through everything, aren't you? Don't look like that, I'm not cross, only you've a lot of catching up to do, and the mountain won't wait while you yawn." },
     { id = "g_hyjal", when = { origin = "nightelf_hyjal_survivor" }, text = "You were up here for the battle, weren't you? I was too young to stand on the line, and I've been trying to make up for it ever since, so tell me what you saw when you've a moment, because the elders never will." },
     { id = "g_away", when = { away = 14 }, text = "I'd started to think the mountain had eaten you after all, {away} without a word. Don't just stand there; tell me what you saw." },
@@ -482,7 +482,7 @@ P:NPC {
         { id = "s3", when = { class = "DRUID" }, text = "From another druid, that actually counts for something, because you know how hard the flying is. Don't tell Nighthaven I said so, but you're the best of them I've met." },
       },
       fail = {
-        { id = "f1", text = "You sound like a trader working up to a price, and I've got crates to count. If you want something off the Talon, just ask me straight." },
+        { id = "f1", text = "That's a trader working up to a price, and I've got crates to count. If you want something off the Talon, just ask me straight." },
         { id = "f2", text = "Don't do that. The owls can tell when somebody's laying it on, and they've all turned to look at you." },
       },
     },
@@ -574,7 +574,7 @@ P:NPC {
       { id = "wy_2", text = "The owls are leaving the southern valley earlier every year, and owls don't leave a place they love without a reason. I don't know the reason yet, and I hate not knowing." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Aviana's shrine full of Talon again, with feathers on every branch and nobody asking the Circle's leave to fly. That's how it was in the old stories, and I want to see it for real." },
+      { id = "hp_1", text = "I want Aviana's shrine full of Talon again, with feathers on every branch and nobody asking the Circle's leave to fly. That's how it was in the old stories, and I want to see it for real." },
       { id = "hp_2", text = "I hope Nordrassil heals while I'm still young enough to fly to the top of it. The Skylord says that's centuries away, and I say he was never any good at counting." },
     },
     favor = {

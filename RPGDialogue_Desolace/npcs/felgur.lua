@@ -185,6 +185,6 @@ P:NPC {
     thrall = { { id = "tp_thrall", text = "The Warchief needs this coast held, so it is held. Do you have more questions, or ears?" } },
     maraudon = { { id = "tp_maraudon", text = "The centaur call Maraudon holy, and they defend it like rabid wolves, so no orc goes there. Good, there is enough to kill out here." } },
     burning_legion = { { id = "tp_burning_legion", text = "Takata Steelblade hunts the demon-lovers and I hunt centaur, and both of us have more work than hands, so if you want work, ask either of us and stop talking." } },
-    _none = { { id = "tp_none", text = "I don't know, and I don't much care, so ask me something useful, something with blood in it." } },
+    _none = { { id = "tp_none", text = "Never heard of it, and I don't much care, so ask me something useful, something with blood in it." } },
   },
 }

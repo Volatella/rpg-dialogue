@@ -76,7 +76,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Not in words, but I listen all the same, and I hear when a vein's run thin or a seam's about to crack. The troggs dig without listening, and Uldaman's full of things better left buried, so you might tell the spirits not everyone down here is so careless." } },
       choices = {
-        { text = "Then work gently, Martek. The earth rewards those who listen.", next = "BACK", reply = "You're one of the few who'd know it. I'll keep listening, and I'll keep it gentle.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then work gently, Martek. The earth rewards those who listen.", next = "BACK", reply = "Not many would know that. I'll keep listening, and I'll keep it gentle.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Metal's metal. Take what the earth won't defend.", next = "BACK", reply = "Metal's metal, until the seam collapses on your head. The earth defends itself, friend, just slower than you'd think.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -222,7 +222,7 @@ P:NPC {
     magni = { { id = "tp_magni", text = "The dwarf king? I've never met him, and his rangers would hang me if I did. I'll say no more than that." } },
     uldaman = { { id = "tp_uldaman", text = "The diggers at Uldaman are pulling old stone and older secrets out of the Badlands, and I hear the stone fights back. I'd stay clear of that hole if I were you." } },
     firegut = { { id = "tp_firegut", text = "The Firegut ogres up in the Steppes are buying iron from somebody, and it's not me. I've a fair guess who, and I'm not saying it aloud." } },
-    _none = { { id = "tp_none", text = "I don't know, and I don't much care. Ask someone with a city." } },
+    _none = { { id = "tp_none", text = "Can't help you, and I don't much care. Ask someone with a city." } },
   },
 }
 

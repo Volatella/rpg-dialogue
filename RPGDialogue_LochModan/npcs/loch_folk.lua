@@ -24,7 +24,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you again, an' I'm right glad! The gully's no' half so frightenin' when ye're about, friend, so stay a while." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the barrels, an' please dinnae sneak up on me like that, for I'm nervous enough already." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Gah, it's you. Mind the barrels, an' please dinnae sneak up on me like that, for I'm nervous enough already." },
     { id = "g_road", text = "Oh! Sorry, I thought ye were... never mind what I thought. Hello, friend, an' mind the barrels." },
     { id = "g_back", when = { metBefore = true }, text = "It's ye again, an' I'm glad of it, for the gully's no' half so frightenin' when there's two of us lookin' at it." },
     { id = "g_done", when = { questDone = Q_SHIPMENT }, text = "My escort! Ironband still talks about the day the powder came through, though he gives most o' the credit tae the powder." },
@@ -179,7 +179,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "I know the south road, the weight o' a barrel, an' that I'll never trust a smile again. Ask me anythin'." } },
-    background = { { id = "tp_bg", text = "I'm a Kharanos lad an' a hauler for the League, an' a lot jumpier than I was a month ago.", next = "why" } },
+    background = { { id = "tp_bg", text = "Born in Kharanos, I haul for the League now, an' I'm a lot jumpier than I was a month ago.", next = "why" } },
     _none = { { id = "tp_none", text = "I couldnae tell ye, friend, I only know the road an' the barrels." } },
   },
 }

@@ -446,7 +446,7 @@ P:NPC {
     },
     sh_soon = {
       lines = {
-        { id = "sh_soon_1", text = "I hope so, and I hope the Gnarlpine wait for me. Corithras Moonrage in Dolanaar says they will not, and he is likely right, so I keep my good arm ready." },
+        { id = "sh_soon_1", text = "Elune willing, the Gnarlpine will wait for me. Corithras Moonrage in Dolanaar says they will not, and he is likely right, so I keep my good arm ready." },
       },
       choices = {
         { text = "One good arm is enough.", next = "BACK", fx = { affinity = 1 } },
@@ -640,7 +640,7 @@ P:NPC {
     tree = {
       lines = { { id = "tr_default", text = "Hush, the priestesses would say, and Fandral would say it louder. But I've walked these roads for years, and the shadows on Teldrassil are darker than they were when it was planted." } },
       choices = {
-        { text = "The Archdruid knows what he's doing.", next = "BACK", reply = "I hope so, because none of the rest of us do.", fx = { align = { order = 1 } } },
+        { text = "The Archdruid knows what he's doing.", next = "BACK", reply = "He had better, because none of the rest of us do.", fx = { align = { order = 1 } } },
         { text = "Someone should make the Archdruid answer for this.", next = "BACK", reply = "Say that quietly in Darnassus, and say it to no one in Dolanaar.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -784,7 +784,7 @@ P:NPC {
     sisters = {
       lines = { { id = "si_default", text = "No, there were others with me, and I do not know where they are now. I pray they reached the Oracle Glade, or Dolanaar, or anywhere that is not this road." } },
       choices = {
-        { text = "They'll be safe. Sentinels are hard to kill.", next = "BACK", reply = "You sound like my instructors. I hope you are right.", fx = { affinity = 1 } },
+        { text = "They'll be safe. Sentinels are hard to kill.", next = "BACK", reply = "My instructors said the same. I hope you are right.", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

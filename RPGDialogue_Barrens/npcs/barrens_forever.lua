@@ -211,7 +211,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I fought for Thrall, and now I fight for this post. That's all the story anybody needs." } },
     advice = { { id = "tp_ad", text = "Never turn your back on a quilboar, even a dead one. Sometimes they're not finished." } },
-    _none = { { id = "tp_none", text = "I don't know and I don't care. Ask Thork, he likes talking." } },
+    _none = { { id = "tp_none", text = "Couldn't tell you, and wouldn't bother if I could. Ask Thork, he likes talking." } },
   },
 }
 
@@ -346,7 +346,7 @@ P:NPC {
       choices = { { text = "Break it again. How kind. Something else.", next = "BACK" } },
     },
     before = {
-      lines = { { id = "bf_default", text = "I was a barber-surgeon in a market town north of Andorhal, as far as I can piece it together. I pulled teeth, I let blood, I set the legs of farmers who fell off their own carts. Then the grain came, and I died in my own shop with a patient on the table." } },
+      lines = { { id = "bf_default", text = "As far as I can piece it together, I was a barber-surgeon in a market town north of Andorhal. I pulled teeth, I let blood, I set the legs of farmers who fell off their own carts. Then the grain came, and I died in my own shop with a patient on the table." } },
       choices = {
         { text = "Do you remember the patient?", next = "before2" },
         { text = "The plagued grain took a great many.", next = "BACK", reply = "It took me with it, and the patient too, I expect. The grain was never particular about whom it killed." },
@@ -364,7 +364,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I set bones in life and I set them in death. The work hasn't changed much; the patients have." } },
     advice = { { id = "tp_ad", text = "Keep your knees bent when you land and your head tucked when you fall. Most of the breaks I see come from forgetting one or the other." } },
-    _none = { { id = "tp_none", text = "I don't know, I'm afraid. Bones I understand; most other things baffle me." } },
+    _none = { { id = "tp_none", text = "That's past my knowing, I'm afraid. Bones I understand; most other things baffle me." } },
   },
 }
 
@@ -384,7 +384,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, friend! Seeing you down there makes this old tree feel a lot less lonely. Have you been keeping the beasts busy?" },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Well, I'm still up here, and you're still down there, and I don't see that you've done much about it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, are you? Well, I'm still up here, and you're still down there, and I don't see that you've done much about it." },
     { id = "g_default", text = "Hey! Up here!" },
     { id = "g_active", when = { questActive = QSU }, text = "I can still see them down there, friend. Keep at it, and I'll keep my hooves off the ground." },
     { id = "g_done", when = { questDone = QSU }, text = "I'm still up here out of habit, friend, but it's quieter now, and that's your doing." },
@@ -560,7 +560,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I'm from Taurajo, and I walk the plains looking for good grazing, usually from the ground." } },
     advice = { { id = "tp_ad", text = "Never walk through long grass alone. Trust me on this one." } },
-    _none = { { id = "tp_none", text = "I don't know, friend. I've been up a tree; the news hasn't reached me." } },
+    _none = { { id = "tp_none", text = "Couldn't say, friend. I've been up a tree; the news hasn't reached me." } },
   },
 }
 
@@ -703,7 +703,7 @@ P:NPC {
   topics = {
     zalazane = { { id = "tp_zalazane", text = "He took de Echo Isles and my mother's pot. I want de pot back most of all." } },
     pepper = { { id = "tp_pepper", text = "More pepper fix most tings, mon. Not scorpid. Nothin' fix scorpid." } },
-    _none = { { id = "tp_none", text = "I don't know dat, mon, but I know de stew be ready in an hour." } },
+    _none = { { id = "tp_none", text = "Dat one be past me, mon, but I know de stew be ready in an hour." } },
   },
 }
 
@@ -1004,7 +1004,7 @@ P:NPC {
   topics = {
     putress = { { id = "tp_putress", text = "The Grand Apothecary. Ambitious, brilliant, and someone I'd rather write to than stand beside." } },
     antivenom = { { id = "tp_antivenom", text = "Every snake in the Barrens wants a kodo driver. I sell the answer by the vial." } },
-    _none = { { id = "tp_none", text = "I don't know, and I don't intend to find out. Was there anything else?" } },
+    _none = { { id = "tp_none", text = "Neither do I, and I don't intend to find out. Was there anything else?" } },
   },
 }
 
@@ -1444,7 +1444,7 @@ P:NPC {
     },
     routes_stance = {
       big = true,
-      lines = { { id = "rs_default", text = "I am a kodo handler, and I believe in strong legs and short roads. But tell me what you think, since you walk those roads too." } },
+      lines = { { id = "rs_default", text = "Kodo handlers believe in strong legs and short roads, and so do I. But tell me what you think, since you walk those roads too." } },
       choices = {
         { text = "Guard the caravans, but leave the centaur camps be.", next = "BACK", reply = "The patient road, then. The elders would like you.", fx = { align = { light = 1 } } },
         { text = "Burn them out. The roads must be safe.", next = "BACK", reply = "The grunts would like you, then. I hope the Earth Mother agrees with you, for all our sakes.", fx = { align = { light = -1 } } },
@@ -1513,7 +1513,7 @@ P:NPC {
         { id = "x4_oka2_1", text = "He is, because the kodo trust him, and a kodo does not trust easily. When one of his beasts went lame last season, he walked beside it the whole way to Taurajo so it would not be alone, and his drivers carried the packs themselves." },
       },
       choices = {
-        { text = "That's a good master.", next = "BACK", reply = "It is the tauren way. The kodo carry us, and so we carry them when they cannot." },
+        { text = "That's a good master.", next = "BACK", reply = "We tauren live that way. The kodo carry us, and so we carry them when they cannot." },
         { text = "His drivers must have grumbled.", next = "BACK", reply = "They did. They also stopped mending their own boots for a month." },
       },
     },
@@ -1577,7 +1577,7 @@ P:NPC {
     hides = {
       lines = { { id = "hi_default", text = "Zhevra, thunder lizard and plainstrider, mostly, and the odd raptor when the hunters are brave. Every hide was a life, so I say a word for each before the blade goes in, and I make sure none of it is wasted." } },
       choices = {
-        { text = "That's the right way to treat the hunt.", next = "BACK", reply = "That is the only way I know. I am glad you see it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's the right way to treat the hunt.", next = "BACK", reply = "I was never taught another. I am glad you see it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A hide is a hide. The beast doesn't care anymore.", next = "BACK", reply = "Perhaps not, but I do, and the hide is better for it. Careless hands make careless leather.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

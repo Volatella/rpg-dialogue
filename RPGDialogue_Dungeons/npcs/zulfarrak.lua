@@ -127,7 +127,7 @@ P:NPC {
       lines = { { id = "ro_default", text = "Takes one to know one, huh? Then you know the rule: everybody gets out alive first, and the split comes later. I'd hate for us to disagree about the split." } },
       choices = {
         { text = "Fair shares for everyone who bled for it.", next = "BACK", reply = "Fair shares, sure, and we'll see who's still bleeding at the end.", fx = { align = { order = 1 } } },
-        { text = "Whoever's quickest keeps the loot.", next = "BACK", reply = "Now that's a philosophy I respect. Just don't turn your back on me, and I won't turn mine on you.", fx = { align = { order = -1 } } },
+        { text = "Whoever's quickest keeps the loot.", next = "BACK", reply = "There's a philosophy I respect. Just don't turn your back on me, and I won't turn mine on you.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -175,7 +175,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ooh, you're back! Did you bring blasting powder this time? Never mind, I've still got plenty in my boot." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm a little busy plannin' a big boom, so don't stand too close." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Whoa, hey, you. I'm a little busy plannin' a big boom, so don't stand too close." },
     { id = "g_default", text = "Ooh, rescuers! Did you bring any blasting powder? No? That's fine, I've got plenty hidden in my boot." },
   },
   notice = {
@@ -269,7 +269,7 @@ P:NPC {
       lines = { { id = "da_default", text = "Dangerous? Only if you're standing in the wrong place, and I'll yell first. Usually. Probably." } },
       choices = {
         { text = "Rules exist for good reasons.", next = "BACK", reply = "Oh, sure, rules are lovely! I just think they look better from a safe distance after the boom.", fx = { align = { order = 1 } } },
-        { text = "Ha! Blow it all sky-high.", next = "BACK", reply = "Now there's a friend! You and me are going to get along just fine.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Ha! Blow it all sky-high.", next = "BACK", reply = "Hee! There's a friend! You and me are going to get along just fine.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

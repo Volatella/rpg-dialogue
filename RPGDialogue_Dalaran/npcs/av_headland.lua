@@ -402,7 +402,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you make of the dwarves, Warmaster?", next = "opn_dwarves" },
-        { text = "Drive them out. No terms until they go.", next = "BACK", reply = "That is the Frostwolf answer, and mine. Go and show the Stormpike what it means when an orc stops talking.", fx = { align = { order = -1 } } },
+        { text = "Drive them out. No terms until they go.", next = "BACK", reply = "A Frostwolf would say the same, and so do I. Go and show the Stormpike what it means when an orc stops talking.", fx = { align = { order = -1 } } },
         { text = "Talk is cheaper than war. Offer terms.", next = "BACK", reply = "You speak like a diplomat, and Thrall might even agree, but the Stormpike came with picks and cannons, not with words, and I have not heard them offer any.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

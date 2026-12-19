@@ -187,7 +187,7 @@ P:NPC {
   },
   topics = {
     knows = { { id = "tp_knows", text = "I know this wood, what ails it, and the little that we have learned of mending it. Ask, and I shall share whatever may help." } },
-    background = { { id = "tp_background", text = "I am a gatherer of the Emerald Circle. My brother Tenell and I came here together, and neither of us will leave before the other." } },
+    background = { { id = "tp_background", text = "I gather for the Emerald Circle. My brother Tenell and I came here together, and neither of us will leave before the other." } },
     cenarion_circle = { { id = "tp_cenarion_circle", text = "We are their hands in Felwood. They send us seeds and counsel, and we send them back what we have learned." } },
     timbermaw = { { id = "tp_timbermaw", text = "They are the last furbolgs here who are still themselves. Earn their trust if you can, for the road north runs through their halls." } },
     satyrs = { { id = "tp_satyrs", text = "They were kaldorei once, and they chose this. I have less pity for them than I have for the trees." } },
@@ -387,7 +387,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_background", text = "I was a hunter in Ashenvale before the Circle called for hands. I came because Ivy came, and I have stayed because the work is worth doing." } },
+    background = { { id = "tp_background", text = "Before the Circle called for hands, I hunted in Ashenvale. I came because Ivy came, and I have stayed because the work is worth doing." } },
     advice = { { id = "tp_advice", text = "Do not drink from anything here that you did not carry in with you." } },
     furbolgs = { { id = "tp_furbolgs", text = "The Deadwood were our neighbours once. I take no joy in shooting them, and I shoot them all the same." } },
     burning_legion = { { id = "tp_burning_legion", text = "They did this, and they are doing it still at Jaedenar. Whatever we heal, they would foul again if they could reach it." } },

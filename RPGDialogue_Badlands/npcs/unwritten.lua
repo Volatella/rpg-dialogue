@@ -158,7 +158,7 @@ P:NPC {
   topics = {
     lethlor_ravine = { { id = "ytp_lr", text = "The ravine is where the black dragons nest. Go carefully, or not at all." } },
     internment_camps = { { id = "ytp_ic", text = "The camps taught me leather and patience. I keep the leather." } },
-    background = { { id = "tp_bg", text = "I am an orc of the Horde, and I have worked hides since the internment camps, where it was the only work they let us do with knives." } },
+    background = { { id = "tp_bg", text = "I have worked hides since the internment camps, where it was the only work they let us do with knives." } },
     _none = { { id = "tp_none", text = "I know leather and dragons, stranger. Ask someone in Kargath about the rest." } },
   },
 }
@@ -219,7 +219,7 @@ P:NPC {
       },
     },
     yold = {
-      lines = { { id = "yold_x", text = "I was a grunt under Kargath Bladefist himself, in the days of the Second War. He wore a blade where his hand had been. We named this place for him. Some say he went back through the Dark Portal before it closed, and no word has come since. His name on our gate reminds us who we were." } },
+      lines = { { id = "yold_x", text = "I served as a grunt under Kargath Bladefist himself, in the days of the Second War. He wore a blade where his hand had been. We named this place for him. Some say he went back through the Dark Portal before it closed, and no word has come since. His name on our gate reminds us who we were." } },
       choices = {
         { text = "The Warlord's justice is harsh, but Kargath needs it.", next = "BACK", reply = "Kargath needs it. Without the axe, this outpost would be overrun by its own grunts within a season.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "A true orc settles his quarrels himself, not by your block.", next = "BACK", reply = "So did the old Horde, and we buried half of it. Bring your quarrels to me.", fx = { align = { order = -1 } } }, -- dp_stance
@@ -274,7 +274,7 @@ P:NPC {
       lines = { { id = "w9_names_d", text = "I cut a mark into the axe's haft for each one, and I say the name aloud as I cut it. The haft has been replaced twice, and I kept the old ones, wrapped in hide, under my bed." } },
       choices = {
         { text = "Why keep them?", next = "w9_names2" },
-        { text = "That's a heavy burden.", next = "BACK", reply = "It is the executioner's burden, {class}, and I carry it gladly. Their names deserve to be spoken aloud, and mine is the voice that still remembers them all." },
+        { text = "That's a heavy burden.", next = "BACK", reply = "Every executioner carries it, {class}, and I carry it gladly. Their names deserve to be spoken aloud, and mine is the voice that still remembers them all." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -332,6 +332,6 @@ P:NPC {
     badlands = { { id = "ytp_bl", text = "The Badlands are dry and cruel, like the Blackrock. We hold them anyway." } },
     dark_irons = { { id = "tp_xdark_irons", text = "They live below the mountain and serve a fire lord. They will answer for it." } },
     blackrock = { { id = "tp_xblackrock", text = "Orcs who chose the dragon over the Horde." } },
-    _none = { { id = "tp_none", text = "I am an executioner, not a scholar. Ask someone with softer hands." } },
+    _none = { { id = "tp_none", text = "My work is with the axe, not with books. Ask someone with softer hands." } },
   },
 }

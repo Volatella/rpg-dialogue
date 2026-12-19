@@ -503,7 +503,7 @@ P:NPC {
     },
     x_sham = {
       big = true,
-      lines = { { id = "xs_default", text = "I'm no shaman, but our shamans at the mill say the spirits there are restless and that we owe them offerings for every tree we take. Some of my clan listen, and some say the spirits forgot the orcs long ago and we owe them nothing." } },
+      lines = { { id = "xs_default", text = "Spirits are not my business, but our shamans at the mill say the spirits there are restless and that we owe them offerings for every tree we take. Some of my clan listen, and some say the spirits forgot the orcs long ago and we owe them nothing." } },
       choices = {
         { text = "Make the offerings. The spirits keep the balance.", next = "BACK", reply = "Our shamans will be glad to hear you say it, and I confess I sleep easier when they make them. If the spirits are restless, it costs us little to keep them calm.", fx = { opinion = { the_elements = "respect" }, align = { order = 1 } } },
         { text = "The spirits don't feed the Horde. Cut what you need.", next = "BACK", reply = "A warrior's answer, and many in the Horde would agree with you. Still, I would not want to be the orc the spirits remember when they finally decide to answer.", fx = { opinion = { the_elements = "useful" }, align = { order = -1 } } },
@@ -529,6 +529,6 @@ P:NPC {
 
   topics = {
     ashenvale = { { id = "tp_ash", text = "More trees than a whole clan could cut in a lifetime, and the night elves guard each trunk as if it were their own child." } },
-    _none = { { id = "tp_none", text = "I'm a soldier of the Warsong, not a scholar. Ask me about the Gulch, and you'll get a straight answer." } },
+    _none = { { id = "tp_none", text = "The Warsong gave me an axe, not a library. Ask me about the Gulch, and you'll get a straight answer." } },
   },
 }

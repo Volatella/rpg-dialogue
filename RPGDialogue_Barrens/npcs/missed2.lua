@@ -695,7 +695,7 @@ P:NPC {
       lines = { { id = "w5_tauren2_l", text = "I keep the diggers alive, {class}. I don't decide where they dig. But I've stood on this wall and watched that tauren sit on the ridge above us every evening since, just sitting, and I'll tell ye, I'd sleep easier if he'd shout." } },
       choices = {
         { text = "The dig should stop. Those hills are their graves.", next = "BACK", reply = "Ye'll not find many on this wall who'd say it, but ye'll find a few who'd not argue.", fx = { align = { light = 1 } } },
-        { text = "Ironforge needs what's under Bael Modan. The dig goes on.", next = "BACK", reply = "Aye, that's the General's view, and it's my orders. I'll hold the wall.", fx = { align = { light = -1 } } },
+        { text = "Ironforge needs what's under Bael Modan. The dig goes on.", next = "BACK", reply = "That's the General's view, aye, and it's my orders. I'll hold the wall.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -707,7 +707,7 @@ P:NPC {
       },
     },
     agree = {
-      lines = { { id = "ag_default", text = "I'm a soldier and nae a prospector, and I wasn't asked where to dig. There was blood spilled here early on that should never have been, on both sides, and now every tauren in the Barrens knows the name Bael Modan and spits when he says it." } },
+      lines = { { id = "ag_default", text = "Soldierin's my trade, nae prospectin', and nobody asked me where to dig. There was blood spilled here early on that should never have been, on both sides, and now every tauren in the Barrens knows the name Bael Modan and spits when he says it." } },
       choices = { { text = "That's a heavy thing to guard. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     guards = {

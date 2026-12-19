@@ -73,7 +73,7 @@ P:NPC {
     },
     op_reg_prestor = {
       lines = {
-        { id = "oprp_default", text = "You're not the first to say it, and you won't be the last, and they all end up posted somewhere very far from Stormwind. Keep it out of your reports and keep your eyes open." },
+        { id = "oprp_default", text = "Plenty have said it before you, and plenty will after, and they all end up posted somewhere very far from Stormwind. Keep it out of your reports and keep your eyes open." },
       },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
@@ -489,7 +489,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "You're the best help this camp has had since Windsor was taken, deputy, and I don't hand out praise in the Steppes. There's not enough of anything up here to waste it." },
+      { id = "rg_1", text = "This camp hasn't had help like yours since Windsor was taken, deputy, and I don't hand out praise in the Steppes. There's not enough of anything up here to waste it." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've gone down into those camps for us again and again, and you've never once asked for a medal. Windsor would have liked you, and that's the best thing I know how to say." },
       { id = "rg_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "You follow orders and you see them through, even when nobody's watching but the ash. That's a soldier, and I've had too few of them lately." },
       { id = "rg_paladin", when = { class = "PALADIN" }, text = "You carry the Light into a place that's forgotten what it looks like, and the men stand straighter when you walk through camp. I've noticed, even if they won't say it." },
@@ -698,7 +698,7 @@ P:NPC {
     },
     op_ne_glad = {
       lines = {
-        { id = "opng_default", text = "Then I'll take that gladness north with me, when I go. The black flight learned its tricks here on people who had no one to warn them, and I mean to be the warning." },
+        { id = "opng_default", text = "I'll take that gladness north with me, when I go. The black flight learned its tricks here on people who had no one to warn them, and I mean to be the warning." },
       },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
@@ -1891,7 +1891,7 @@ P:NPC {
         { id = "dw_nerve_default", text = "Nerve, or a short memory, kin. Every flight over the mountain, I look down at Blackrock and think of the Dark Irons inside, Thaurissan's folk, still sore about a war we won two hundred years ago." },
       },
       choices = {
-        { text = "Let them be sore. We'll win the next war too.", next = "BACK", reply = "Aye, that's the spirit, and I'll fly ye to it. Just don't shout it while we're over their chimneys.", fx = { align = { light = -1 } } },
+        { text = "Let them be sore. We'll win the next war too.", next = "BACK", reply = "Ha, that's the spirit, and I'll fly ye to it. Just don't shout it while we're over their chimneys.", fx = { align = { light = -1 } } },
         { text = "Someday the clans will have to make peace.", next = "BACK", reply = "Peace with the Dark Irons? The Brotherhood at Thorium Point might drink to that. I'll believe it when they stop shooting at my birds.", fx = { align = { light = 1 } } },
         { text = "I have another question for you, Borgus.", next = "BACK" },
       },

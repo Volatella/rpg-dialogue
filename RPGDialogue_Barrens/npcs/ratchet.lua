@@ -62,7 +62,7 @@ P:NPC {
       choices = { { text = "I see. Let me answer you, then.", next = "prej_gazlowe" }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
     prej_gazlowe_calm = {
-      lines = { { id = "prej_gazlowe_calm_default", text = "Now that's a sentence I'd frame, pal. Spread that one around Darnassus for me and I'll owe you one, which is a sentence I don't say to many folks." } },
+      lines = { { id = "prej_gazlowe_calm_default", text = "Ha! I'd frame that one, pal. Spread that one around Darnassus for me and I'll owe you one, which is a sentence I don't say to many folks." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xpt_gazlowe = {
@@ -130,7 +130,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "He talked to 'em plenty, sure, but the walls went up because my crews worked double shifts, and he paid us the overtime, which I respect more than any spirit. He said the earth there was willing, whatever that means, and I'll take willing earth over a lazy goblin any day, because willing earth never asks for a raise." } },
       choices = {
-        { text = "A spirit's blessing holds a city up better than mortar.", next = "BACK", reply = "You sound like the Warchief, friend, and I won't argue with a satisfied customer. I'll just note that the spirits never once asked for overtime.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A spirit's blessing holds a city up better than mortar.", next = "BACK", reply = "Spoken like the Warchief himself, friend, and I won't argue with a satisfied customer. I'll just note that the spirits never once asked for overtime.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Walls are walls, and coin and labor built them.", next = "BACK", reply = "Now you're talkin' sense, pal, and I'd put that on a plaque if plaques were cheaper. Spirits are fine, but mortar's what holds the roof on.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -625,7 +625,7 @@ P:NPC {
     },
     grievance = {
       { id = "gv1", text = "You're bad for business, pal, and in Ratchet that's the only crime I really care about." },
-      { id = "gv_prejud", when = { grudge = { worst = "prejudice" } }, text = "You're a night elf, pal. Your people gripe about my smoke, haggle over my prices and never buy a thing, so it's nothing personal, it's just the books." },
+      { id = "gv_prejud", when = { grudge = { worst = "prejudice" } }, text = "Night elf, huh, pal? Your people gripe about my smoke, haggle over my prices and never buy a thing, so it's nothing personal, it's just the books." },
       { id = "gv_wronge", when = { grudge = "wronged" }, text = "I gave you a fair shake and you treated me like some Venture Company stooge. A goblin keeps a ledger on that sort of thing, pal." },
       { id = "gv_persua", when = { grudge = "persuade" }, text = "You tried to lean on me in my own port. I've had trolls try that, pal, and the bruisers threw 'em off the dock." },
     },
@@ -648,7 +648,7 @@ P:NPC {
     },
     thrall = {
       { id = "tp_thrall", text = "Thrall? Me and Thrall go way back, pal, because I built his whole city for him, Orgrimmar, every stone and every beam, and he paid me in Ratchet. Best deal I ever made, and I'll tell you the same thing tomorrow." },
-      { id = "tp_thrall2", when = { race = "Orc" }, text = "You're one of Thrall's own, so let me say it plain: that orc paid on time, every time, and the Cartel still owes me for the cranes I built at Booty Bay. Tell him Gazlowe says hi, and that the port's still standing." },
+      { id = "tp_thrall2", when = { race = "Orc" }, text = "Ah, one of Thrall's own, so let me say it plain: that orc paid on time, every time, and the Cartel still owes me for the cranes I built at Booty Bay. Tell him Gazlowe says hi, and that the port's still standing." },
     },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's our sister port across the sea, and the boats run between us twice a day if the pirates don't get frisky. Baron Revilgaz runs it tight, and I'd say tighter than me, but I'd be lying." } },
     bloodsail = { { id = "tp_bloodsail", text = "The Southsea pirates on my coast are bad enough, but the Bloodsail are worse, and they don't even pay to dock. Every ship they sink is a hole in my ledger the size of a cannonball." } },
@@ -829,7 +829,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite customer! Step right up, friend, because I've a new bottle you'll love, and I'll not even tell you what's in it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Well, my bottles are for sale like always, but don't come complaining to me if they disagree with you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. You again. Well, my bottles are for sale like always, but don't come complaining to me if they disagree with you." },
     { id = "g_hi", text = "Step right up, friend, step right up, because Mebok Mizzyrix has exactly what you need, even if you don't know it yet, and the price is a steal, mostly for me." },
   },
   notice = {
@@ -1112,7 +1112,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "A demon that watches crates? Yours is already eyeing my dockhands, pal, and I don't have a claim form for whatever it does next. My shipments go missing on the coast south of town where the Southsea pirates camp, so take {pet} there and leave my docks alone." },
       },
       choices = {
-        { text = "I'll get your shipments back, wharfmaster.", next = "BACK", reply = "You're a real help, pal, a real help, and I'll put it in the ledger. Mind the pirates, and mind the sharks even more.", fx = { align = { honor = 1 } } },
+        { text = "I'll get your shipments back, wharfmaster.", next = "BACK", reply = "Oh, that's a real help, pal, a real help, and I'll put it in the ledger. Mind the pirates, and mind the sharks even more.", fx = { align = { honor = 1 } } },
         { text = "I'll get them back, for a share of what's inside.", next = "BACK", reply = "A share, sure, the usual salvage rate, which I'll calculate fair. Fair by goblin standards, anyway, so don't expect much.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

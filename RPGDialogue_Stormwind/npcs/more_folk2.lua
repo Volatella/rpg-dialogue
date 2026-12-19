@@ -193,7 +193,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Carryin' one o' mine, I see! Come in, {g:lad|lass}, an' let's hear what it's brought down." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's yerself. I'll sell ye a gun, since that's my trade, but I'll nae be wishin' ye good huntin' with it." },
-    { id = "g_x1", when = { class = "HUNTER" }, text = "Now there's a body who appreciates a good barrel! Come in, come in, and tell me what ye've been shooting with, so I can tell ye what's wrong with it." },
+    { id = "g_x1", when = { class = "HUNTER" }, text = "Ha! A body who appreciates a good barrel! Come in, come in, and tell me what ye've been shooting with, so I can tell ye what's wrong with it." },
     { id = "g_default", text = "Come in, come in! Every gun on this wall was made by a dwarf or checked by one, and that's the only promise worth making." },
     { id = "g_back", when = { metBefore = true }, text = "Back for another look? I knew it. Once ye've held a proper rifle, a bow feels like a twig." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter! Now there's someone who knows the value of a good barrel. Let's see what ye're carrying." },
@@ -830,7 +830,7 @@ P:NPC {
     },
     short = {
       lines = {
-        { id = "short_1", text = "I'm a sword man, and I'll not pretend otherwise. But I keep a few long knives under the counter for sailors and such, and I don't ask what such means. For anything finer you'd want the folk who trade behind the barracks, and you didn't hear of them from me." },
+        { id = "short_1", text = "Swords are my trade, and I'll not pretend otherwise. But I keep a few long knives under the counter for sailors and such, and I don't ask what such means. For anything finer you'd want the folk who trade behind the barracks, and you didn't hear of them from me." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -943,7 +943,7 @@ P:NPC {
       again = {
         { id = "h_x_again1", text = "Something else? I've only the shelf to dust." },
         { id = "h_again", text = "Quickly, then! I've a bottle open, and Suzetta's not looking." },
-        { id = "h_again2", text = "I'm only dusting the bottles, so ask away." },
+        { id = "h_again2", text = "The bottles can wait for their dusting, so ask away." },
       },
       choices = {
         { text = "A vintner should never pass off cheap wine as good vintage.", next = "BACK", reply = "Never, and Father would turn me out of the winery if I tried it.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1104,7 +1104,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Evenin', friend, and bless you for comin' round again. You've a kind hand, and Old Town's short of those." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Keep your copper, then, friend; I'll find a softer heart down the lane." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you. Keep your copper, then, friend; I'll find a softer heart down the lane." },
     { id = "g_x1", when = { timeOfDay = "night" }, text = "Evenin', friend. Mind how you go round the back of the barracks at this hour, there's folk about who don't beg for their coin." },
     { id = "g_x2", when = { money = { min = 500000 } }, text = "That's a heavy purse you're walking with, friend. I'd not ask for much of it, only that you tie it tighter in Old Town." },
     { id = "g_default", text = "Spare a copper for an old man, friend? I'll not ask twice, and I'll thank you either way." },
@@ -2365,7 +2365,7 @@ P:NPC {
     rumors = { { id = "tp_rumors", text = "An officer told me the Horde keeps a hall like ours. I asked what their door guards were like, and he'd never noticed, which I thought was telling." } },
     advice = { { id = "tp_advice", text = "Ask people where they've been. Nearly everyone wants to tell someone, and nearly no one asks." } },
     stormwind = { { id = "tp_stormwind", text = "I know Old Town stone by stone, and the rest by hearsay. That's a strange thing to say about your own city." } },
-    _none = { { id = "tp_none", text = "I don't know that one. Might I write it down, and ask the next officer?" } },
+    _none = { { id = "tp_none", text = "That one's beyond my beat. Might I write it down, and ask the next officer?" } },
   },
 }
 
@@ -3122,7 +3122,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my best customer! I've a coat of rings in your size, and I've hidden it where Lara won't drape a jerkin over it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mail's on this end of the counter, and so am I, but I'd sooner you asked Lara." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mm. Mail's on this end of the counter, and so am I, but I'd sooner you asked Lara." },
     { id = "g_default", text = "Good day to you! If it's rings and rivets you're after, you've come to the right end of the counter." },
     { id = "g_2", when = { metBefore = true }, text = "Still in one piece, which I'll take as praise for the mail." },
     { id = "g_3", when = { class = { "PALADIN", "WARRIOR" } }, text = "Now here's someone who knows what a coat of rings is for. Step up, {class}, and let's find you a fit." },
@@ -3320,7 +3320,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! I knew you'd come back to the leather end, and I've a jerkin that'll fit you like a second skin." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look all you like, but don't come asking me to sell against Aldric for your sake." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well, look who it is. Look all you like, but don't come asking me to sell against Aldric for your sake." },
     { id = "g_default", text = "Hello there! Leather's at this end, and don't let Aldric catch your eye on the way past." },
     { id = "g_2", when = { metBefore = true }, text = "You came back to the right counter, I see. Good." },
     { id = "g_3", when = { class = { "ROGUE", "HUNTER", "DRUID" } }, text = "Now you look like someone who moves for a living. Come and feel this jerkin." },
@@ -3684,7 +3684,7 @@ P:NPC {
   },
   topics = {
     rumors = { { id = "tp_rumors", text = "The Cathedral has ordered twice the usual number of plain travelling robes. Priests are being sent somewhere, and nobody has said where." } },
-    background = { { id = "tp_background", text = "I was a seamstress before I was a shopkeeper. I found I had more patience for selling a robe than for sewing forty of them." } },
+    background = { { id = "tp_background", text = "I sewed for a living before I ever kept a shop. I found I had more patience for selling a robe than for sewing forty of them." } },
     advice = { { id = "tp_advice", text = "Buy the darker colour. It hides the road, and the blood, and it does not show at night." } },
     _none = { { id = "tp_none", text = "I have no opinion on that. I have a great many on cloth." } },
   },
@@ -3702,7 +3702,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello, dear! I've kept a spool of the good thread behind the counter, since you crafters always want more than you buy." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Everything's in its drawer and priced, so you can help yourself without me." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yes, yes. Everything's in its drawer and priced, so you can help yourself without me." },
     { id = "g_default", text = "Good day! Thread, flux, vials, salt, dye; if a craft needs it, I've a drawer for it." },
     { id = "g_2", when = { metBefore = true }, text = "Back for more? You crafters never buy enough the first time, and I've stopped saying so." },
     { id = "g_3", when = { timeOfDay = "dawn" }, text = "You're early, and that's sensible. The good thread is gone by noon." },
@@ -3889,7 +3889,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's {name}! You're the sort I'd put at the front of a column, and I'll tell Malagan so to his face." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll still sign you up if you like, but I'll put you on night watch at the Stockade." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well, look what the gate let in. I'll still sign you up if you like, but I'll put you on night watch at the Stockade." },
     { id = "g_default", text = "Oy, you there! You've two arms and two legs, and that's more than half my list can say. Come 'ere a moment." },
     { id = "g_2", when = { metBefore = true }, text = "There's {name}! I told Malagan you'd be back, and he owes me a copper." },
     { id = "g_3", when = { class = { "WARRIOR", "PALADIN" } }, text = "Now that's what I like to see walk across my square. Tell me you're not already spoken for, {class}." },
@@ -4122,7 +4122,7 @@ P:NPC {
     },
     oneday = {
       lines = {
-        { id = "oneday_1", text = "I hope so. She let me age a wheel of cheddar by myself this spring, and when she tasted it she didn't say anything at all, which my father tells me is the highest praise she gives." },
+        { id = "oneday_1", text = "Here's hoping. She let me age a wheel of cheddar by myself this spring, and when she tasted it she didn't say anything at all, which my father tells me is the highest praise she gives." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -4203,7 +4203,7 @@ P:NPC {
     rumors = { { id = "tp_rumors", text = "A man asked my father yesterday if the cheddar was \"ready to travel\", and my father said \"not before Tuesday\". We haven't any cheddar that needs to wait for Tuesday." } },
     background = { { id = "tp_background", text = "Born above the shop, and I could tell a brie from a bleu before I could read. I've never wanted to do anything else, though I did want a pony." } },
     advice = { { id = "tp_advice", text = "Never store a strong cheese beside a mild one. The mild one learns bad habits." } },
-    _none = { { id = "tp_none", text = "I don't know anything about that, I'm sorry. I know rather a lot about cheese." } },
+    _none = { { id = "tp_none", text = "That's not my field, I'm sorry. I know rather a lot about cheese." } },
   },
 }
 
@@ -4384,7 +4384,7 @@ P:NPC {
     rumors = { { id = "tp_rumors", text = "A novice told me the Archbishop keeps to his chambers more than he used to. I told her that old men tire, and I hope it's only that." } },
     background = { { id = "tp_background", text = "My father turned staves for the old abbey's brothers. I can't turn wood as he did, but I learned what an honest haft feels like." } },
     advice = { { id = "tp_advice", text = "Check the haft before the head. I've never seen a mace-head break, and I've seen a hundred handles go." } },
-    light = { { id = "tp_light", text = "I'm no priest, but I open the shop with a prayer and close it with one. It seems the least a man can do who sells what I sell." } },
+    light = { { id = "tp_light", text = "The cloth was never for me, but I open the shop with a prayer and close it with one. It seems the least a man can do who sells what I sell." } },
     _none = { { id = "tp_none", text = "That is beyond me, friend. Ask one of the brothers across the square." } },
   },
 }
@@ -4401,7 +4401,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again, and nobody's been poisoned, so you must be cooking it right. Take what you need from the slate." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The price is on the slate, and the slate doesn't haggle, so pay and be off." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yes? The price is on the slate, and the slate doesn't haggle, so pay and be off." },
     { id = "g_default", text = "Afternoon. Spices, flour, salt and oil, all at the price on the slate. The slate doesn't argue, and neither do I." },
     { id = "g_2", when = { metBefore = true }, text = "Back again? Then the last lot can't have poisoned anyone. What do you need?" },
     { id = "g_3", when = { timeOfDay = "night" }, text = "The kitchen's still hot and so am I, so buy quickly or sit down and eat." },
@@ -4422,7 +4422,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "The slate's got all day, and so have I, while the stew's on." },
-        { id = "hello_again2", text = "I'm only weighing pepper, so talk." },
+        { id = "hello_again2", text = "This pepper won't mind waiting, so talk." },
         { id = "hello_again3", text = "Well?" },
       },
       choices = {
@@ -4587,7 +4587,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and still wearing my stitching, I see. Come in; I've a jerkin I'd like your opinion on." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Pull on any seam you like, but don't expect me to make conversation while you do." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Come in, if you must. Pull on any seam you like, but don't expect me to make conversation while you do." },
     { id = "g_default", text = "Good day. Have a look, and pull on any seam you like." },
     { id = "g_2", when = { metBefore = true }, text = "You've come back, so tell me, did the stitching hold?" },
     { id = "g_3", when = { class = { "ROGUE", "HUNTER", "DRUID" } }, text = "You'll know good leather when you handle it, I think. Go ahead." },
@@ -4772,7 +4772,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and I'll bet those heels are worn through already! Sit down, and let me have a look at them." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The boots are on the shelf, and you can try them on yourself." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. The boots are on the shelf, and you can try them on yourself." },
     { id = "g_default", text = "Come in, come in, and let me see what you're walking on. Oh dear, you had better sit down." },
     { id = "g_2", when = { metBefore = true }, text = "There you are, and how are the heels? Lift one up and show me." },
     { id = "g_3", when = { class = { "WARRIOR", "PALADIN" } }, text = "A soldier's feet, flat and sore, I'll wager. Sit yourself down before you fall down, {class}." },
@@ -4793,7 +4793,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Want to know more, love?" },
-        { id = "hello_again2", text = "I'm only waxing. Ask." },
+        { id = "hello_again2", text = "The wax can set while you ask." },
         { id = "hello_again3", text = "Yes, dear?" },
       },
       choices = {
@@ -5124,7 +5124,7 @@ P:NPC {
     background = { { id = "tp_background", text = "The canals, an apothecary's back room, and then here. The middle part I'd tell you over a drink, if I ever drank with anyone." } },
     advice = { { id = "tp_advice", text = "Label everything, and believe your own labels. The day you trust your memory over the bottle is your last day in this trade." } },
     si7 = { { id = "tp_si7", text = "You're standing in it. That's as much as anyone gets told." } },
-    _none = { { id = "tp_none", text = "I don't know. And if I did, you'd not be the one I told." } },
+    _none = { { id = "tp_none", text = "No idea. And if I had one, you'd not be the one I told." } },
   },
 }
 
@@ -5161,7 +5161,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Mind telling me honestly if my collar's straight? Ask what you like while I buff." },
-        { id = "hello_again2", text = "I'm only buffing. Talk." },
+        { id = "hello_again2", text = "Buffing's quiet work, so talk away." },
         { id = "hello_again3", text = "Yes?" },
       },
       choices = {
@@ -5529,7 +5529,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back! You're the best advertisement I've got, so wear those robes well and tell everyone where you got them." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The racks are open, and I'll stand behind my stitching, if not behind you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Welcome, I'm obliged to say. The racks are open, and I'll stand behind my stitching, if not behind you." },
     { id = "g_default", text = "Welcome to Duncan's Textiles. Everything on these racks was made under this roof, and I'll stand behind every stitch." },
     { id = "g_2", when = { metBefore = true }, text = "A returning customer is the best advertisement. Welcome back." },
     { id = "g_3", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, text = "Robes for a {class}, I expect. You've come to the proper house." },
@@ -5695,7 +5695,7 @@ P:NPC {
   },
   topics = {
     rumors = { { id = "tp_rumors", text = "The Keep ordered mourning cloth by the bolt last month and then cancelled the order. I've wondered ever since who it was that didn't die." } },
-    background = { { id = "tp_background", text = "I was a draper's clerk in the old city, and I carried his ledgers out when it burned. I came back with the ledgers and no draper." } },
+    background = { { id = "tp_background", text = "In the old city I clerked for a draper, and I carried his ledgers out when it burned. I came back with the ledgers and no draper." } },
     advice = { { id = "tp_advice", text = "Buy one good garment and not three poor ones. It's cheaper within the year, and you'll look like someone worth extending credit to." } },
     _none = { { id = "tp_none", text = "That isn't something I could speak to. I keep to cloth." } },
   },
@@ -6154,7 +6154,7 @@ P:NPC {
     },
     humans = {
       lines = {
-        { id = "humans_1", text = "You are the great puzzle of this age. You live eighty years and build a city like this one twice. Maria explains you to me. She says that you hurry because you must, and that it is not rude to say so." },
+        { id = "humans_1", text = "Your kind is the great puzzle of this age. You live eighty years and build a city like this one twice. Maria explains you to me. She says that you hurry because you must, and that it is not rude to say so." },
       },
       choices = {
         { text = "What puzzles you most?", next = "puzzle" },
@@ -6263,7 +6263,7 @@ P:NPC {
   },
   topics = {
     rumors = { { id = "tp_rumors", text = "A herb-gatherer says the plants in the wood your people call Duskwood are growing wrong, pale and too quickly. I would like to see one, and I would like more to know why." } },
-    background = { { id = "tp_background", text = "I was a gatherer under Teldrassil's boughs, and before that in Ashenvale. I came here because Lilyssia asked, and because I had never seen a people in such a hurry." } },
+    background = { { id = "tp_background", text = "Under Teldrassil's boughs I gathered herbs, and before that in Ashenvale. I came here because Lilyssia asked, and because I had never seen a people in such a hurry." } },
     advice = { { id = "tp_advice", text = "Smell it first. Your nose is older than any recipe." } },
     _none = { { id = "tp_none", text = "I do not know. I will add it to my questions." } },
   },
@@ -6370,7 +6370,7 @@ P:NPC {
       },
       choices = {
         { text = "Beauty is worth the hours it takes.", next = "BACK", reply = "You understand why I unpick. Few here do, and I do not blame them.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "The young mage was right. People need robes now.", next = "BACK", reply = "That is the human answer, and this is a human city. I give them the robe, and I grieve a little over the seam.", fx = { align = { order = -1 } } },
+        { text = "The young mage was right. People need robes now.", next = "BACK", reply = "Spoken like a human, and this is a human city. I give them the robe, and I grieve a little over the seam.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

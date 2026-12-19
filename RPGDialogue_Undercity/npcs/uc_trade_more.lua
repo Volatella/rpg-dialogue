@@ -181,7 +181,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. You did right by my wife's memory, and I'll not forget it, though I've forgotten most things." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm no cook any longer, and I'm in no mood to talk, so say what you came to say." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'm no cook any longer, and I'm in no mood to talk, so say what you came to say." },
     { id = "g_hi", text = "If you're looking for a cook, I'm no longer one. Try the inn." },
     { id = "g_ring", when = { questActive = TODO_QUEST("Raleigh and the Undercity") }, text = "That ring you're carrying, let me see it. Yes, I know it, because I gave it to my wife." },
   },
@@ -319,7 +319,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Eat well while you still can, and trust no one who praises your cooking too much." } },
     lordaeron = { { id = "tp_lord", text = "I knew it by its kitchens. The great houses ate well right up until the grain came in from Andorhal." } },
     scourge = { { id = "tp_scourge", text = "I remember very little of being theirs, and I'm told that's a mercy. I only know that I never cooked for them." } },
-    _none = { { id = "tp_none", text = "I don't know, and I find I don't much care, which is how most questions go with me now." } },
+    _none = { { id = "tp_none", text = "Can't say, and I find I don't much care, which is how most questions go with me now." } },
   },
 }
 

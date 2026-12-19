@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again, {class}! The garrison's ledger looks a good deal healthier whenever you're about." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. State your business, if you please, because the Captain wants these numbers by dusk." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yes? State your business, if you please, because the Captain wants these numbers by dusk." },
     { id = "g_default", text = "I'm Corporal Melkins of the Nijel's Point garrison. If you're here about the bounty, I've the ledger right here." },
     { id = "g_active", when = { questActive = TODO_QUEST("Centaur Bounty") }, text = "I need fifteen ears, {class}, from any clan. I'm not fussy, only thorough." },
     { id = "g_done", when = { questDone = TODO_QUEST("Centaur Bounty") }, text = "Your name's in the ledger with a good number beside it. Captain Pentigast reads it every week, you know." },
@@ -284,7 +284,7 @@ P:NPC {
     satyr_saved = {
       big = true,
       lines = {
-        { id = "ss_default", text = "Some of the priestesses say Elune's mercy reaches even them, and I have never seen it reach one. Vyletongue has had ten thousand years to repent, and he has spent them poisoning caves." },
+        { id = "ss_default", text = "There are priestesses who say Elune's mercy reaches even them, and I have never seen it reach one. Vyletongue has had ten thousand years to repent, and he has spent them poisoning caves." },
       },
       choices = {
         { text = "Then show him no mercy. Destroy him.", next = "BACK", reply = "I wish it too, and I would see it done, though the priestesses would frown at me for saying so.", fx = { align = { light = -1 } } },
@@ -405,7 +405,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I came to Desolace with Keeper Marandis and his people. I stayed because Maraudon would not let me forget it." } },
     advice = { { id = "tp_ad", text = "In Maraudon, trust the glow of the crystals to guide you, but never touch them." } },
     cenarion_circle = { { id = "tp_cc", text = "The Circle sends its keepers where the land is sick. Desolace is very sick." } },
-    _none = { { id = "tp_none", text = "I don't know that, and I don't care to guess." } },
+    _none = { { id = "tp_none", text = "That's past my knowing, and I don't care to guess." } },
   },
 }
 

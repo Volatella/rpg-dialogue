@@ -370,7 +370,7 @@ P:NPC {
       { id = "wy_2", text = "The Forsaken in the Pools of Vision are watching us as closely as we watch them, and I don't think their reasons are as innocent as ours." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to bring the Compendium of the Fallen back to Thunder Bluff and learn what the tauren have forgotten. Our history is scattered across the world, and I'd like to gather it." },
+      { id = "hp_1", text = "Some day I mean to bring the Compendium of the Fallen back to Thunder Bluff and learn what the tauren have forgotten. Our history is scattered across the world, and I'd like to gather it." },
       { id = "hp_2", text = "I hope that someday the High Chieftain thanks me for being suspicious, and that I'm wrong about everything. I'd rather be wrong than right about Magatha." },
     },
     favor = {
@@ -378,7 +378,7 @@ P:NPC {
       { id = "fv_2", text = "If you ever go into the Scarlet Monastery's library, look for the Compendium of the Fallen. I'd be in your debt for the rest of my life." },
     },
     friendship = {
-      { id = "fr_1", text = "You're one of very few, {name}, and I don't say that lightly. I trust almost no one, and I trust you." },
+      { id = "fr_1", text = "Very few people earn this from me, {name}, and I don't say that lightly. I trust almost no one, and I trust you." },
       { id = "fr_2", when = { fondness = { best = "earned" } }, text = "You've helped me when I needed it and asked for nothing, which is what a friend does. I'm grateful, more than I usually say." },
     },
     never_told = {
@@ -647,7 +647,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep paying that debt, Auld.", next = "BACK", reply = "And don't let anyone on Elder Rise tell you to stop. They didn't watch the thorns grow over our camps.", fx = { align = { light = -1 } } },
-        { text = "Killing them won't bring your people back, Auld.", next = "BACK", reply = "You sound like the elders, and I've had my fill of them. I know it won't, young one, but it lets me sleep, and that's something.", fx = { align = { light = 1 } } },
+        { text = "Killing them won't bring your people back, Auld.", next = "BACK", reply = "The elders say the same, and I've had my fill of them. I know it won't, young one, but it lets me sleep, and that's something.", fx = { align = { light = 1 } } },
         { text = "Let me take this another way, Auld.", next = "BACK" },
       },
     },

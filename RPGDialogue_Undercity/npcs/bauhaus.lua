@@ -50,7 +50,7 @@ P:NPC {
       choices = { { text = "I see. Let me answer you, then.", next = "prej_bauhaus" }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     prej_bauhaus_calm = {
-      lines = { { id = "prej_bauhaus_calm_default", text = "Now there's a question nobody asks. Most of the missing are from Andorhal and Stratholme, and I'll want them in triplicate, but the thought is very nearly touching." } },
+      lines = { { id = "prej_bauhaus_calm_default", text = "How novel: a question nobody asks. Most of the missing are from Andorhal and Stratholme, and I'll want them in triplicate, but the thought is very nearly touching." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     op_forsaken = {
@@ -66,7 +66,7 @@ P:NPC {
       },
     },
     op_forsaken_r1 = {
-      lines = { { id = "opfk_r1", text = "That is the view my ledgers take as well, since I keep the old names beside the new ones. Not everyone in the Royal Quarter thanks me for it." } },
+      lines = { { id = "opfk_r1", text = "My ledgers take precisely that view, since I keep the old names beside the new ones. Not everyone in the Royal Quarter thanks me for it." } },
       choices = { { text = "I have another question for you, Overseer.", next = "BACK" } },
     },
     op_forsaken_r2 = {

@@ -286,7 +286,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xwarlock_default", text = "I don't know and I don't want to know, but I know you do, because those things don't carry packs. Buy your own water and bread, and keep that thing out of my sacks, because the last imp in here got into the flour and I'm still finding sooty handprints." },
-        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "I don't know and I don't want to know, but I see it's already got its nose in my sacks. Buy your own water and bread and call that thing off, because the last demon in here got into the flour and I'm still finding sooty handprints." },
+        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Whatever it is, I don't want to know, but I see it's already got its nose in my sacks. Buy your own water and bread and call that thing off, because the last demon in here got into the flour and I'm still finding sooty handprints." },
       },
       choices = {
         { text = "I'll keep it out of your sacks.", next = "BACK", reply = "Appreciated, because I'm still sweeping flour out of the corners. Keep it out, and you'll always be welcome here.", fx = { align = { order = 1 } } },
@@ -956,7 +956,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They'd say no, and then hire you anyway. The Southsea pirates come up the beach often enough, and the bruisers can't be everywhere, so a warrior who stops by Ratchet can always find a fight, and usually some coin with it." } },
       choices = {
-        { text = "I'll fight for the town, Bragok, not just the coin.", next = "BACK", reply = "Now there's a warrior I can respect. Ratchet's goblins will pay you anyway, so you might as well feel good about it.", fx = { align = { honor = 1 } } },
+        { text = "I'll fight for the town, Bragok, not just the coin.", next = "BACK", reply = "That's a warrior's answer, and I respect it. Ratchet's goblins will pay you anyway, so you might as well feel good about it.", fx = { align = { honor = 1 } } },
         { text = "The coin's the only reason I'd fight for goblins.", next = "BACK", reply = "Honest, at least, and the goblins would agree with you. They don't fight for anything but coin either.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

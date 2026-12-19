@@ -54,7 +54,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Stay a little. It helps, a little, to talk." },
-        { id = "h_again2", text = "I'm not going anywhere, as you can see." },
+        { id = "h_again2", text = "As you can see, I'm staying right here." },
       },
       choices = {
         { text = "What happened to Ban'aethal?", next = "banaethal" },
@@ -575,7 +575,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The winds have blown you back to me! Come in, come in, I've a new crab recipe and I'm dying to share it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you're here to cook, wash your hands, and if you're not, I'm rather busy." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's you. If you're here to cook, wash your hands, and if you're not, I'm rather busy." },
     { id = "g_default", text = "The winds have blown you my way! Are you hungry, or here to learn?" },
     { id = "g_cook", when = { profession = { "Cooking" } }, text = "A fellow cook! I can smell the smoke on you, and I mean that as praise." },
   },

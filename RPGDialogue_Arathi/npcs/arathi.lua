@@ -576,7 +576,7 @@ P:NPC {
     },
     hopes = {
       { id = "hp_1", text = "To raise Stromgarde's banner over the keep again and hand it back to a kingdom that still has people in it. That's all I've wanted since the day it fell." },
-      { id = "hp_2", text = "I hope to see Arathor's old fields ploughed again from Refuge Pointe to the Thandol Span. My grandfather farmed there, and I'd like to see wheat where he did." },
+      { id = "hp_2", text = "Give me Arathor's old fields ploughed again from Refuge Pointe to the Thandol Span. My grandfather farmed there, and I'd like to see wheat where he did." },
     },
     favor = {
       { id = "fv_1", text = "If you take Stromgarde badges off the Syndicate's dead, bring them here. They belonged to my soldiers, and their families deserve to have them back." },
@@ -615,7 +615,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "My scouts report everything they see in the highlands, and I listen to all of it. Ask, and keep it short." },
     },
-    background = { { id = "tp_ba", text = "I'm a soldier of Stromgarde and captain of what's left of it, and that's the whole of my story until the keep is ours again.", next = "keep" } },
+    background = { { id = "tp_ba", text = "Stromgarde made me a soldier, and what's left of it made me captain, and that's the whole of my story until the keep is ours again.", next = "keep" } },
     advice = { { id = "tp_ad", text = "Never sleep in the open up here. Ogres, trolls or Syndicate, one of them is always awake and looking for a fire." } },
     stromgarde = { { id = "tp_stromgarde", text = "Stromgarde was the strongest of the human kingdoms once, and it held the line against the Horde when others ran. Now ogres sit in our halls and the Syndicate picks through our dead, and I mean to take it back stone by stone." } },
     scourge = { { id = "tp_scourge", text = "The dead haven't reached the Highlands yet, and I thank the Light for it, because I haven't the soldiers for both them and the ogres. If they come, Refuge Pointe will be the first to know and the last to fall." } },
@@ -839,7 +839,7 @@ P:NPC {
     },
     df_ba_take = {
       lines = {
-        { id = "dfbt_default", narr = "He nods sharply.", text = "Now that's a Hammerfall answer. Get yourself to the battlemaster and sign on. The basin always needs another axe, and the League never runs out of farmers with swords." },
+        { id = "dfbt_default", narr = "He nods sharply.", text = "Good. That is a Hammerfall answer. Get yourself to the battlemaster and sign on. The basin always needs another axe, and the League never runs out of farmers with swords." },
       },
       choices = {
         { text = "I'll do that.", next = "BACK", fx = { affinity = 1 } },
@@ -1039,7 +1039,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "You are a strong {class}, and you fight for the Horde without asking what it pays. Hammerfall needs more like you." },
+      { id = "rg_1", text = "You fight hard, {class}, and you fight for the Horde without asking what it pays. Hammerfall needs more like you." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You have bled against the Witherbark and the Boulderfist for Hammerfall, and my grunts speak your name with respect. That is worth more than any medal." },
       { id = "rg_orc", when = { race = "Orc" }, text = "You are of my blood, and you carry yourself like an orc who remembers the camps. Hammerfall is your home whenever you need it." },
       { id = "rg_al_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "You fight with honor and you keep your word, as the Warchief taught us. Doomhammer would have been proud to have you in his ranks." },
@@ -1047,7 +1047,7 @@ P:NPC {
     },
     confide = {
       { id = "cf_1", text = "I beat Or'Kalar in single combat, years ago, and he has never forgiven me for it. Sometimes I think every ogre in these highlands knows my name because of that one fight." },
-      { id = "cf_2", text = "I was a grunt in this camp when it was still a camp, with human guards on the walls and our people in chains. I sleep in the room where the warden slept, and I chose it on purpose." },
+      { id = "cf_2", text = "Back when this was still a camp, I was a grunt in it, with human guards on the walls and our people in chains. I sleep in the room where the warden slept, and I chose it on purpose." },
     },
     trust = {
       { id = "tr_1", text = "Trust Korin, my mate, who sees further than I do and says less. Trust Tor'gan and any grunt who has bled on these walls." },
@@ -1063,7 +1063,7 @@ P:NPC {
       { id = "wy_2", text = "That Korin hides things from me to keep me from rushing into a fight. She is usually right to, and I hate that she is usually right." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see Hammerfall grow into the strongest Horde city in the east, with markets and forges and children who have never seen a chain." },
+      { id = "hp_1", text = "I want to see Hammerfall grow into the strongest Horde city in the east, with markets and forges and children who have never seen a chain." },
       { id = "hp_2", text = "I hope to clear these highlands of ogres and trolls before my arms grow too weak to swing an axe. After that, I will rest, and not before." },
     },
     favor = {
@@ -1441,7 +1441,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They come in angry and they leave tired, which I count as rest. The orcs here fight with a fury the Earth Mother would not recognise, and I think some of them no longer know how to stop." } },
       choices = {
-        { text = "A warrior has to master his fury, or it masters him.", next = "BACK", reply = "That is the old wisdom, and you speak it well. I will tell it to the next young grunt who breaks a table in my common room.", fx = { align = { order = 1 } } },
+        { text = "A warrior has to master his fury, or it masters him.", next = "BACK", reply = "You have the old wisdom on your tongue, and you speak it well. I will tell it to the next young grunt who breaks a table in my common room.", fx = { align = { order = 1 } } },
         { text = "Fury is strength, and the Highlands need strength more than calm.", next = "BACK", reply = "Perhaps, for a while, but fury is a fire that eats the grass it stands on. I hope it serves you better than it served the orcs.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Adegwa?", next = "BACK" },
       },
@@ -1540,9 +1540,9 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Some of the elders frown on it, for the Earth Mother gives freely and the arcane, they say, takes without asking. I keep my own counsel, since a fire is warm whether a shaman or a mage kindles it, and the cold does not care." } },
+      lines = { { id = "xmage_default", text = "Certain elders frown on it, for the Earth Mother gives freely and the arcane, they say, takes without asking. I keep my own counsel, since a fire is warm whether a shaman or a mage kindles it, and the cold does not care." } },
       choices = {
-        { text = "Taking without asking worries me too.", next = "BACK", reply = "You are not alone in that, and I am glad. The Earth Mother gives; we should give back.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Taking without asking worries me too.", next = "BACK", reply = "Then we share the worry, and I am glad of it. The Earth Mother gives; we should give back.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power is there to be used. The elders are wrong.", next = "BACK", reply = "They may be, and they may not. I am only an innkeeper, child, but I have seen what happens to a fire that is fed and fed and never banked.", fx = { align = { light = -1 } } },
         { text = "Let's talk of something gentler.", next = "BACK" },
       },

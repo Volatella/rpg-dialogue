@@ -146,7 +146,7 @@ P:NPC {
         { id = "wy_default", text = "The Warchief asked for shamans who could hear what the mountain hides, and Cairne said my ears were the best he knew. I did not want to leave Mulgore. But the Horde helped give us back our lands, and a debt like that is paid in walking." },
       },
       choices = {
-        { text = "The Horde is stronger for your coming.", next = "BACK", reply = "I hope so. I would rather sweat on this rock beside the orcs than sit in Thunder Bluff wishing I had come.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "The Horde is stronger for your coming.", next = "BACK", reply = "May it be so. I would rather sweat on this rock beside the orcs than sit in Thunder Bluff wishing I had come.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "The tauren owe the orcs nothing now.", next = "BACK", reply = "Owe? The tauren do not count debts like goblins, my friend. The orcs helped us when the centaur pressed, and we remember.", fx = { align = { honor = -1 } } },
         { text = "Do you miss Mulgore?", next = "why_home" },
       },
@@ -416,7 +416,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "I know what moves on that mountain, and when. Ask." } },
-    background = { { id = "tp_bg", text = "I'm a hunter of Mulgore, sent to Kargath because I could see further than the orcs." } },
+    background = { { id = "tp_bg", text = "Mulgore raised me a hunter, and Kargath took me because I could see further than the orcs." } },
     advice = { { id = "tp_ad", text = "Count your enemy before you fight him, then count him again." } },
     blackrock_spire = { { id = "tp_brs", text = "Blackrock Spire is the top of the mountain, where the Blackrock orcs and their worgs live under a black dragon's wing." } },
     _none = { { id = "tp_none", text = "Not something I've seen from this ridge. Ask Warlord Goretooth; he hears more than I see." } },
@@ -850,7 +850,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I went from an internment camp to the Warchief's army to here. I've carried a shield the whole way." } },
     advice = { { id = "tp_ad", text = "Keep your shield up. Your arm gets tired before your enemy does, so train the arm." } },
-    _none = { { id = "tp_none", text = "I don't know that. Ask someone who talks more than I do." } },
+    _none = { { id = "tp_none", text = "Not my concern. Ask someone who talks more than I do." } },
   },
 }
 

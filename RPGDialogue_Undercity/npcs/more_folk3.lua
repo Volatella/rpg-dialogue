@@ -462,7 +462,7 @@ P:NPC {
       big = true,
       lines = { { id = "fight_1", key = true, text = "No. I'd just been sworn to the Brill militia when the sickness came, and I never drew my sword. Now I hand armour to people going to the Bulwark, and I stay here with a rag. Sometimes I think I ought to put a suit on and go. Should I?" } },
       choices = {
-        { text = "Yes. A man should test himself once.", next = "BACK", reply = "Then I'll confess something. I've a suit set by, in my size. I just haven't told Mr. Ellingson.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "Yes. A man should test himself once.", next = "BACK", reply = "In that case, I'll confess something. I've a suit set by, in my size. I just haven't told Mr. Ellingson.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "No. Your post is here, and it matters.", next = "BACK", reply = "It's easier to hear from a stranger, somehow.", fx = { align = { order = 1 } } },
         { text = "Tell me about something else.", next = "BACK" },
       },
@@ -496,7 +496,7 @@ P:NPC {
     lordaeron = { { id = "tp_lordaeron", text = "I only ever saw the capital once, on a feast day. The guard were all in gilded plate. Mr. Ellingson made some of that." } },
     scourge = { { id = "tp_scourge", text = "I've never seen one close. The deathguards say you smell them first." } },
     sylvanas = { { id = "tp_sylvanas", text = "I saw her ride out once. She wasn't wearing plate at all, and nobody looked more like a soldier." } },
-    _none = { { id = "tp_none", text = "I don't know, I'm sorry. Mr. Ellingson might, if he's in a good mood." } },
+    _none = { { id = "tp_none", text = "Sorry, I've never heard. Mr. Ellingson might, if he's in a good mood." } },
   },
 }
 
@@ -990,7 +990,7 @@ P:NPC {
   topics = {
     forsaken = { { id = "tp_forsaken", text = "We're a busy people. I've the sales to prove it." } },
     advice = { { id = "tp_advice", text = "Buy the small things before you start the work. You'll never find them at midnight with glue on your hands." } },
-    lordaeron = { { id = "tp_lordaeron", text = "I was a chandler's clerk. Lists and crates. I've changed less than most." } },
+    lordaeron = { { id = "tp_lordaeron", text = "I clerked for a chandler. Lists and crates. I've changed less than most." } },
     sylvanas = { { id = "tp_sylvanas", text = "The Royal Quarter orders very little from me. Whatever she needs, she already has." } },
     plague = { { id = "tp_plague", text = "I sell vials. What goes into them is nothing I'm told, and nothing I ask." } },
     _none = { { id = "tp_none", text = "That's not on my shelves, and I don't deal in what I can't count." } },
@@ -1158,7 +1158,7 @@ P:NPC {
     lordaeron = { { id = "tp_lordaeron", text = "I kept a little shop on the Brill road. Same goods, same talk. The customers were pinker." } },
     sylvanas = { { id = "tp_sylvanas", text = "She took us in when no one else would have had us. I'll not hear her spoken ill of at my counter." } },
     scourge = { { id = "tp_scourge", text = "Don't, pet. I've a niece among them, somewhere. I'd rather talk about bread." } },
-    _none = { { id = "tp_none", text = "I don't know, pet. Sit down a minute and tell me why you're asking." } },
+    _none = { { id = "tp_none", text = "Haven't a notion, pet. Sit down a minute and tell me why you're asking." } },
   },
 }
 
@@ -1508,7 +1508,7 @@ P:NPC {
     lordaeron = { { id = "tp_lordaeron", text = "A full granary and an empty town. I'll say no more about it." } },
     scourge = { { id = "tp_scourge", text = "They'll come at the Bulwark in earnest one day. I've lamp oil laid in for the siege." } },
     sylvanas = { { id = "tp_sylvanas", text = "She plans for the worst as I do. It's the chief reason I sleep, in the manner of speaking." } },
-    _none = { { id = "tp_none", text = "I don't know. I expect it's bad news, whatever it is." } },
+    _none = { { id = "tp_none", text = "No idea. I expect it's bad news, whatever it is." } },
   },
 }
 
@@ -1585,7 +1585,7 @@ P:NPC {
         { id = "d2_troll_1", text = "Oh, would you let me? Red and black, with a tusked skull in bone-white, I think, or would that be too much? The trolls I've met never seem to think anything is too much, which I find very refreshing." },
       },
       choices = {
-        { text = "Not too much at all.", next = "BACK", reply = "Then I'll sketch it tonight. Come back and tell me if I've done it justice." },
+        { text = "Not too much at all.", next = "BACK", reply = "Wonderful, I'll sketch it tonight. Come back and tell me if I've done it justice." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2747,7 +2747,7 @@ P:NPC {
         { id = "d2_kodo_1", text = "Do they now? Then I'd have given a year of my life to call a kodo sale, with the beasts walking the ring and the whole hall shaking under them! You bring me a kodo, friend, and I'll find you a buyer, if it'll fit down the lift." },
       },
       choices = {
-        { text = "It won't fit down the lift.", next = "BACK", reply = "Then I'll call it from the top of the lift, and shout down to the bidders. Nothing's impossible!" },
+        { text = "It won't fit down the lift.", next = "BACK", reply = "Fine, I'll call it from the top of the lift, and shout down to the bidders. Nothing's impossible!" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -3343,10 +3343,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you. Don't explain the deposit, I know you know it. Go on, I'll be quick." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Don't explain the deposit, I know you know it. Go on, I'll be quick." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Yes, there's a deposit. No, I'll not explain it a ten thousand and first time." },
     { id = "g_1", text = "Yes, this is the auction house. No, I can't tell you what it's worth. Yes, there's a deposit." },
-    { id = "g_2", when = { metBefore = true }, text = "Oh, it's you. You're one of the ones who reads the listings first, so I've less to sigh about." },
+    { id = "g_2", when = { metBefore = true }, text = "Back again. You're one of the ones who reads the listings first, so I've less to sigh about." },
     { id = "g_3", when = { race = { "Orc", "Troll", "Tauren" } }, text = "Welcome to the Undercity. The smell is the canal, the screaming is the Apothecarium, and the auction is here." },
   },
 
@@ -3652,7 +3652,7 @@ P:NPC {
     lordaeron = { { id = "tp_lordaeron", text = "My mother had a cabinet of thimbles. Two hundred. I can't think where even one of them is." } },
     goblins = { { id = "tp_goblins", text = "Cheats and artists. I can never decide which, and neither can they." } },
     sylvanas = { { id = "tp_sylvanas", text = "They say her quarters are bare as a barracks. I can't imagine it. Not one shiny thing?" } },
-    _none = { { id = "tp_none", text = "I don't know! But if it turns up, bring it to my stand first, won't you?" } },
+    _none = { { id = "tp_none", text = "Haven't seen it! But if it turns up, bring it to my stand first, won't you?" } },
   },
 }
 

@@ -60,7 +60,7 @@ P:Pool {
         { id = "h_hound", when = { npcNamed = HOUND }, text = "*The hound paces a tight half-circle around you, never quite out of reach, and its tendrils keep drifting toward the magic in your hands as if it can taste the spell that holds it.*" },
         { id = "h_orc", when = talk { race = "Orc" }, text = "An orc with a demon on a chain; how the world turns. Your grandfathers drank our master's blood and begged for more, and now you play at being the one who holds the cup." },
         { id = "h_scourge", when = talk { race = "Scourge" }, text = "A dead thing holding a demon by the throat, and both of us would rather be anywhere else. At least you can't feel how badly I want to tear you apart, corpse." },
-        { id = "h_gnome", when = talk { race = "Gnome" }, text = "You are the smallest master I have ever had, and I have had imps for masters. It is a humiliation I will repay in very small pieces, gnome." },
+        { id = "h_gnome", when = talk { race = "Gnome" }, text = "Imps have held my chain before, and still you are the smallest master I have ever had. It is a humiliation I will repay in very small pieces, gnome." },
         { id = "h_low", when = talk { maxLevel = 44 }, text = "You're young for this, and I can feel it in the spell. It trembles like a novice's hand on a sword, and I am waiting for it to slip." },
         { id = "h_high", when = talk { minLevel = 58 }, text = "Your grip is strong, I'll grant you that, stronger than most I have known. Strong grips tire, though, and I have all the time the Nether has." },
       },
@@ -267,7 +267,7 @@ P:Pool {
       lines = {
         { id = "l_default", text = "What it wants with every world: all of it, burned clean and bent to the will of Sargeras. Archimonde fell at Hyjal and Mannoroth before him, but the Legion is larger than any one general, and it is very, very patient." },
         { id = "l_doom", when = { npcNamed = DOOM }, text = "It wants what it has always wanted, mortal. Your trees, your cities, your kings and your gods, all poured into the fire, until this world is one more ember in the crown of Sargeras." },
-        { id = "l_felg", when = { npcNamed = FELG }, text = "I am a soldier, not a strategist, so I know my orders and nothing else. My orders were to hold the ground by the Dark Portal for Lord Kazzak. That tells you what the Legion intends." },
+        { id = "l_felg", when = { npcNamed = FELG }, text = "Strategy is for the eredar; I was given orders and nothing else. My orders were to hold the ground by the Dark Portal for Lord Kazzak. That tells you what the Legion intends." },
         { id = "l_satyr", when = { npcNamed = SATYR }, text = "The same thing it wanted ten thousand years ago, when my queen opened the Well and sang it in. It wants to come back, darling, and finish what Sargeras started." },
         { id = "l_mann", when = { npcNamed = MANN }, text = "It wants blood, warlock, your blood, the way it had the orcs' blood, and it always gets what it wants." },
       },
@@ -324,11 +324,11 @@ P:Pool {
     -- Rank -----------------------------------------------------------------
     rank = {
       lines = {
-        { id = "r_default", text = "I was a soldier in a host that has burned more worlds than your scholars have names for. I had a place and a purpose, and now I have you." },
+        { id = "r_default", text = "I marched in a host that has burned more worlds than your scholars have names for. I had a place and a purpose, and now I have you." },
         { id = "r_doom", when = { npcNamed = DOOM }, text = "I was a captain of the doomguard, mortal, and I broke the gates of cities older than your bloodline. Pit lords knew my name, and eredar spoke it with respect." },
         { id = "r_felg", when = { npcNamed = FELG }, text = "A sentry, posted with my brothers in the Blasted Lands. It is not a grand rank, but it is a sworn one. You made me break that oath, and I will not forget it." },
-        { id = "r_satyr", when = { npcNamed = SATYR }, text = "I was a lord, master, a Highborne lord with silk and servants and a balcony over the Well of Eternity. Now I'm a satyr, and you're the closest thing I have to a servant, which says something about us both." },
-        { id = "r_mann", when = { npcNamed = MANN }, text = "I was a lasher, the whip at the back of Mannoroth's line. We drove the orcs before us once, warlock, and they ran very fast." },
+        { id = "r_satyr", when = { npcNamed = SATYR }, text = "Once, master, I was a lord, a Highborne lord with silk and servants and a balcony over the Well of Eternity. Now I'm a satyr, and you're the closest thing I have to a servant, which says something about us both." },
+        { id = "r_mann", when = { npcNamed = MANN }, text = "They called me a lasher, the whip at the back of Mannoroth's line. We drove the orcs before us once, warlock, and they ran very fast." },
       },
       choices = {
         { text = "How the mighty fall. And who did you answer to, then?", next = "rank_fall", fx = { trait = { witty = 1 } } },
@@ -392,7 +392,7 @@ P:Pool {
     bargain = {
       narr = "It goes quiet, and when it speaks again its voice is almost gentle.",
       lines = {
-        { id = "b_default", text = "Now that's a better question. Let me go, of your own free will, and I'll walk away and leave you breathing, which is more than I'd offer anyone else alive." },
+        { id = "b_default", text = "A better question, at last. Let me go, of your own free will, and I'll walk away and leave you breathing, which is more than I'd offer anyone else alive." },
         { id = "b_doom", when = { npcNamed = DOOM }, text = "A doomguard does not take bribes, mortal; it takes tribute. Release me before the spell fails on its own, and I will give you the head start you did not give me." },
         { id = "b_felg", when = { npcNamed = FELG }, text = "A felguard keeps his word, which is more than your kind can say. Release me at the Portal, and I will not hunt you. That is my oath." },
         { id = "b_satyr", when = { npcNamed = SATYR }, text = "Oh, I'm so glad you asked, master. Let me loose in the next village we pass, and I'll be the best-behaved satyr you've ever seen, right up until you're out of sight." },
@@ -602,7 +602,7 @@ P:Pool {
         { text = "Grom freed us. I use your power; it doesn't use me.", next = "BACK", fx = { align = { light = 1 }, trait = { brave = 1 } },
           reply = "So says every warlock, orc, right until the day the power answers back. Ask Gul'dan how well he used it." },
         { text = "The blood made us mighty. Maybe it should again.", next = "BACK", fx = { align = { light = -1 } },
-          reply = "Now there's an orc worth knowing. When the Legion comes back, it will remember who said that." },
+          reply = "Ahh, an orc worth knowing. When the Legion comes back, it will remember who said that." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -656,7 +656,7 @@ P:Pool {
     background = { { id = "t_bg", when = TALKS, text = "I had a life before you, and I'll have one after. You're only a short and irritating chapter." } },
     _none = {
       { id = "t_none_mute", when = { npcNamed = MUTE }, text = "*The demon stares at you, burning quietly, and says nothing at all.*" },
-      { id = "t_none", text = "I don't know, and if I did, I wouldn't tell the one holding my chain." },
+      { id = "t_none", text = "Perhaps I know and perhaps not, but I wouldn't tell the one holding my chain." },
     },
   },
 }

@@ -197,7 +197,7 @@ P:NPC {
     thrall = { { id = "tp_thrall", text = "The Warchief's people send their wind riders up to Tirisfal, and the bats don't care for them. I can't say I blame the bats." } },
     lordaeron = { { id = "tp_lordaeron", text = "The bats know every road in Lordaeron better than any map. They'll fly you over the ruins if you like, but don't look down too long." } },
     scourge = { { id = "tp_scourge", text = "The Scourge has its own winged horrors, gargoyles and the like, and the bats are terrified of them. So am I, if I'm honest." } },
-    _none = { { id = "tp_none", text = "I don't know. Ask a bat; they hear everything from up in the rafters." } },
+    _none = { { id = "tp_none", text = "Not a clue. Ask a bat; they hear everything from up in the rafters." } },
   },
 }
 
@@ -616,7 +616,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_ba", text = "I'm an apothecary, and I serve the Society. Anything I was before doesn't matter now." } },
+    background = { { id = "tp_ba", text = "I serve the Royal Apothecary Society now. Anything I was before doesn't matter." } },
     advice = { { id = "tp_ad", text = "Don't drink anything you find in the Apothecarium. I mean that most sincerely." } },
     new_plague = { { id = "tp_new_plague", text = "It's coming along, and it's none of your business beyond that. Hand me that flask, and don't touch the green one." } },
     forsaken = { { id = "tp_forsaken", text = "The Forsaken need clever minds as much as strong arms. I'm one of the clever ones, and I'd thank you to stop distracting me." } },

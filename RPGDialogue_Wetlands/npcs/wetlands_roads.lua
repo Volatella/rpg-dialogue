@@ -309,7 +309,7 @@ P:NPC {
         { id = "dw_clan_default", text = "Old enough, kin, and stubborn enough to settle the Wetlands when everyone said we'd drown. Rhag's my brother, and between us we've buried more Garmasons than I like to count, every one of them on the wrong side of a Dark Iron blade." },
       },
       choices = {
-        { text = "Then they'll be avenged. I'll see to it.", next = "BACK", reply = "Aye, that's the Garmason way, and you've got the blood for it. Bring me the Dark Iron dead, and I'll name you in the tally.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then they'll be avenged. I'll see to it.", next = "BACK", reply = "Now that's the Garmason way, and you've got the blood for it. Bring me the Dark Iron dead, and I'll name you in the tally.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Revenge has already cost your family plenty.", next = "BACK", reply = "Plenty, an' Rhag says the same when he's had a drink. But I don't know how to stop, and I'm no' sure I want to.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Motley.", next = "BACK" },
       },
@@ -336,7 +336,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "With anythin' that works. They blew the Span tae cut us off from Arathi, an' they laugh about it in Dun Modr. If yer earth an' fire can shake them out o' their holes, I'll no' ask where it comes from, an' I'll no' let anyone else ask either." } },
       choices = {
         { text = "Even Dark Irons deserve mercy if they yield.", next = "BACK", reply = "Mercy, for them? They'll get what they gave my cousin, an' he got none. Talk tae Longbraid about mercy; he's the patient one, no' me.", fx = { align = { light = 1 } } },
-        { text = "No quarter. They broke the Span.", next = "BACK", reply = "Now there's a voice I like tae hear. Shake them out o' their holes, an' I'll be waitin' at the bottom wi' my axe.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "No quarter. They broke the Span.", next = "BACK", reply = "That's a voice I like tae hear. Shake them out o' their holes, an' I'll be waitin' at the bottom wi' my axe.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

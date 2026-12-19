@@ -99,7 +99,7 @@ P:Views { topic = "rumors", views = {
   } },
   { id = "gossip", text = "People talk too much, and most of it's nonsense.", fx = { align = { order = 1 }, trait = { skeptical = 1 } }, replies = {
     { id = "a", text = "Most of it, aye, but not all of it. The day you stop listening is the day the true one walks right past you." },
-    { id = "b", text = "Then I'll keep the next one to myself, {class}, and save my breath for somebody who wants it.", fx = { affinity = -1 } },
+    { id = "b", text = "Fine, I'll keep the next one to myself, {class}, and save my breath for somebody who wants it.", fx = { affinity = -1 } },
   } },
   { id = "trouble", text = "Sounds like trouble. Good; I could use the work.", fx = { align = { honor = -1, order = -1 }, trait = { brave = 1 } }, replies = {
     { id = "a", text = "Ha! There's always trouble for those who go looking, {class}, so mind it doesn't come looking for you first." },

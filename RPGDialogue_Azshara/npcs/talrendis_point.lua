@@ -73,7 +73,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "When something goes wrong in a camp, the stranger is the first to be looked at, and here I am the stranger. I do not hold it against them; they have lost much to the satyrs. But I would ask you not to give them a reason to look at me again." } },
       choices = {
         { text = "I'll walk openly, then, for your sake.", next = "BACK", reply = "That is a kindness, friend, to me and to them both.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "They'll never know I was here. That's the point.", next = "BACK", reply = "That is the point, I know, and it is what worries them. I would ask you to be seen, here.", fx = { align = { honor = -1 } } },
+        { text = "They'll never know I was here. That's the point.", next = "BACK", reply = "I know that is the point, and it is what worries them. I would ask you to be seen, here.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -359,7 +359,7 @@ P:NPC {
     priest = {
       big = true,
       lines = {
-        { id = "pr_default", text = "You are an answer to a promise I made, friend. The spirits at the shrine are not wicked, only lost and hungry, and I think the Light would reach them more gently than my staff does." },
+        { id = "pr_default", text = "A promise I made has been answered in you, friend. The spirits at the shrine are not wicked, only lost and hungry, and I think the Light would reach them more gently than my staff does." },
       },
       choices = {
         { text = "I'll pray over each one as I release it.", next = "BACK", reply = "That is a gift to them, friend. Your prayers will reach them where my words cannot.", fx = { affinity = 3, align = { light = 2 }, standing = { talrendis_point = 1 } },
@@ -416,7 +416,7 @@ P:NPC {
       },
       fail = {
         { id = "f1", text = "You are generous, friend, but I have lived long enough among watchful people to know when words are being spent to buy something. Ask plainly, and I will answer you plainly." },
-        { id = "f2", text = "I am a guest here, and I own nothing worth flattering me for. Let us speak as honest travellers do, and leave the sweet grass off the top." },
+        { id = "f2", text = "A guest owns nothing worth flattering, friend, and I am only a guest here. Let us speak as honest travellers do, and leave the sweet grass off the top." },
       },
     },
     taunt = {
@@ -435,7 +435,7 @@ P:NPC {
         { id = "s2", text = "You stand very heavily on the earth just now, and I feel it. I will give way, because I promised these people no trouble, though I hope you will set that weight down before you go among them." },
       },
       fail = {
-        { id = "f1", text = "I am a guest among archers who watch my every step, friend, and I have learned not to startle easily. Put your anger away, before the Sentinels decide it is their business." },
+        { id = "f1", text = "Archers watch my every step here, friend, and I have learned not to startle easily. Put your anger away, before the Sentinels decide it is their business." },
         { id = "f2", text = "The Earthmother's children are slow to anger and slower to fear, and I am older than I look. Sit, and breathe, and tell me what truly troubles you." },
       },
     },
@@ -452,7 +452,7 @@ P:NPC {
   },
   topics = {
     grievance = {
-      { id = "gv1", text = "I am a guest here, and you have made trouble for my hosts. A guest's anger is a quiet thing, but it is anger all the same." },
+      { id = "gv1", text = "You have made trouble for my hosts, and I am their guest. A guest's anger is a quiet thing, but it is anger all the same." },
       { id = "gv_values", when = { grudge = "values" }, text = "You speak of this land as something to be taken. The Earth Mother gave it to no one, and least of all to you." },
       { id = "gv_town", when = { grudge = "town" }, text = "The Sentinels speak of you with narrowed eyes, and I have learned to trust what they see in the dark." },
     },
@@ -516,8 +516,8 @@ P:NPC {
       { id = "wy_2", text = "I worry for the furbolgs, struck down by a sickness they did nothing to earn. The land weeps for them, and I hear it every night." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see a tauren and a Sentinel share a fire without anyone counting arrows afterward. If it can happen here, perhaps one day it can happen in Ashenvale." },
-      { id = "hp_2", text = "I hope to walk home to Mulgore one day and tell the elders that the elves were good hosts. I would like that to be the whole of my story." },
+      { id = "hp_1", text = "Earth Mother willing, I will see a tauren and a Sentinel share a fire without anyone counting arrows afterward. If it can happen here, perhaps one day it can happen in Ashenvale." },
+      { id = "hp_2", text = "When I walk home to Mulgore, I want to tell the elders that the elves were good hosts. I would like that to be the whole of my story." },
     },
     favor = {
       { id = "fv_1", text = "Speak kindly of the Sentinels wherever you go, friend, even if they were short with you. Their name travels further than their arrows, and I would like it to travel well." },
@@ -636,7 +636,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Bitter enough, because Valormok sits on land my people have mourned for ten thousand years, and the orcs walk it as if it were empty. Still, the Sentinels say the orcs at least fight in the open, which is more than the naga do." } },
       choices = {
         { text = "Then meet them in the open, with honour, as they do.", next = "BACK", reply = "You speak the Sentinels' way, and I am glad you see it. Honour is all we have left here.", fx = { align = { honor = 1 } } },
-        { text = "Then strike first, before they ever see you coming.", next = "BACK", reply = "That is not our way, but I will not pretend I have never thought it. The ruins make bitter hearts.", fx = { align = { honor = -1 } } },
+        { text = "Then strike first, before they ever see you coming.", next = "BACK", reply = "Sentinels do not fight so, but I will not pretend I have never thought it. The ruins make bitter hearts.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

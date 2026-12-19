@@ -709,7 +709,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Never tell a buyer what you paid. Never tell a sister what you worry about, either; they only use it against you." } },
     feralas = { { id = "tp_feralas", text = "Great dripping forests and canyons full of hyenas, by Kristy's letters. Thalanaar sits on the eastern edge of it, and that's where she is." } },
     the_park = { { id = "tp_park", text = "Pretty enough, and full of elves, and the well is where my sister and I have all our rows. People seem to enjoy listening." } },
-    _none = { { id = "tp_none", text = "I don't know and I haven't time to find out. If it doesn't have fur or a price, it isn't my business." } },
+    _none = { { id = "tp_none", text = "Can't say, and I haven't time to find out. If it doesn't have fur or a price, it isn't my business." } },
   },
 }
 
@@ -729,7 +729,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. Hello. I'm supposed to be counting pelts, so I can't really talk, and Kimberly's watching, anyway." },
     { id = "g_default", text = "Oh, hello! Don't tell Kimberly you saw me; I'm supposed to be counting pelts." },
     { id = "g_nelf", when = { race = "NightElf" }, text = "Ishnu-alah! Did I say that right? Shailiea says I'm getting better." },
-    { id = "g_done", when = { questDone = Q_PELTS }, text = "You're the one who brought Kristy's parcel! Was she well? Was it beautiful there?" },
+    { id = "g_done", when = { questDone = Q_PELTS }, text = "You brought Kristy's parcel! Was she well? Was it beautiful there?" },
   },
 
   notice = {
@@ -839,7 +839,7 @@ P:NPC {
       big = true,
       lines = { { id = "rs_default", text = "Kimberly, and the business, and Father's name on the sign. Everyone tells me family comes first, but nobody ever tells Kristy that, so what do you think I ought to do?" } },
       choices = {
-        { text = "Stay and help your sister. Your turn will come.", next = "BACK", reply = "You sound like Kimberly, and she'll be thrilled to hear it. I just wish my turn had a date on it, that's all.", fx = { align = { order = 1 } } },
+        { text = "Stay and help your sister. Your turn will come.", next = "BACK", reply = "Kimberly would say just the same, and she'll be thrilled to hear it. I just wish my turn had a date on it, that's all.", fx = { align = { order = 1 } } },
         { text = "Go, Kelly. The world won't wait for your turn.", next = "BACK", reply = "You really think so? Don't tell Kimberly I asked you, because she'll go pale and start counting hides at me.", fx = { align = { order = -1 } } },
         { text = "That's not my choice to make.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
@@ -907,7 +907,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Learn a greeting in every language you can. Even if you say it badly, people smile." } },
     darnassus = { { id = "tp_darnassus", text = "The night elves' city, high up in the branches of Teldrassil. I'm going to see it one day, whatever Kimberly says." } },
     the_park = { { id = "tp_park", text = "The best part of Stormwind, because it's the only part that doesn't feel like Stormwind." } },
-    _none = { { id = "tp_none", text = "I don't know that one, but I'd love to! Ask Shailiea; she knows everything, she just won't say it." } },
+    _none = { { id = "tp_none", text = "Haven't a notion, but I'd love to know! Ask Shailiea; she knows everything, she just won't say it." } },
   },
 }
 

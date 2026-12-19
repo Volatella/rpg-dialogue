@@ -599,7 +599,7 @@ P:NPC {
     darkspear = { { id = "tp_darkspear", text = "We be few, mon, and far from da Isles. Every one we lose be a song nobody sing no more." } },
     background = { { id = "tp_bg", text = "I keep da quiet watch at Zoram'gar, mon, and I wait for my kin's charms to come home." } },
     furbolgs = { { id = "tp_furbolgs", text = "Da Thistlefur be sick in da head, mon, and dey kill what come near. I hate dem and I pity dem, and I don't know which be heavier." } },
-    _none = { { id = "tp_none", text = "I don't know, mon. Ask Je'neu, who know many things, or Marukai, who think she do." } },
+    _none = { { id = "tp_none", text = "De spirits not be tellin' me, mon. Ask Je'neu, who know many things, or Marukai, who think she do." } },
   },
 }
 
@@ -840,7 +840,7 @@ P:NPC {
     },
     x5_ask2 = {
       lines = {
-        { id = "x5_ask2_default", text = "Then I'll put you down in my head under useful, which is a short list. When the next wagon goes missing, I'll know who to send." },
+        { id = "x5_ask2_default", text = "Hah. I'll put you down in my head under useful, which is a short list. When the next wagon goes missing, I'll know who to send." },
       },
       choices = {
         { text = "I'll be ready.", next = "BACK" },
@@ -1196,7 +1196,7 @@ P:NPC {
     },
     x5_ask2 = {
       lines = {
-        { id = "x5_ask2_default", text = "Then I'll give you a steady bird, not a fast one, because the winds over the Barrens are rough and the steady ones don't panic. Thunder's too old for that run, but his daughter's ready." },
+        { id = "x5_ask2_default", text = "A steady bird for you, then, not a fast one, because the winds over the Barrens are rough and the steady ones don't panic. Thunder's too old for that run, but his daughter's ready." },
       },
       choices = {
         { text = "Thank you, Vhulgra.", next = "BACK" },
@@ -1312,7 +1312,7 @@ P:NPC {
     w_names2 = {
       lines = {
         { id = "w_names2_default", text = "Two winters back, when the Sentinels came in the night and fired the storehouses. I flew the wounded out until dawn, with Ashes still in her shell in the nest. She hatched in the smoke, and she's never been afraid of anything since." },
-        { id = "w_names2_w1", when = { class = "HUNTER" }, text = "You're a hunter; you'll know how a beast's first day shapes it. Ashes was born to fly through fire, and she does." },
+        { id = "w_names2_w1", when = { class = "HUNTER" }, text = "A hunter, then. You'll know how a beast's first day shapes it. Ashes was born to fly through fire, and she does." },
       },
       choices = {
         { text = "A brave beast for a brave keeper.", next = "BACK", fx = { trait = { brave = 1 } } },

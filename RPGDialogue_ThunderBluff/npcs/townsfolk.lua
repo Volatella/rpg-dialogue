@@ -172,7 +172,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Totems wrapped in old hide, mostly, and a few sacred stones the elders won't let anyone else touch. When we wandered, a shaman carried the tribe's whole wealth on her back, and now I carry it in iron, which my back is grateful for." } },
       choices = {
         { text = "Sacred things belong in safe hands, and your vault serves the tribe.", next = "BACK", reply = "Spoken like one of the herd, and the elders who trusted me would say the same. Iron is a poor home for sacred things, but a safe one.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Sacred things belong on the road with the people, not locked away.", next = "BACK", reply = "Some of the shaman agree, and they come for their totems every season to take them walking. The vault keeps them safe between journeys, no more.", fx = { align = { order = -1 } } },
+        { text = "Sacred things belong on the road with the people, not locked away.", next = "BACK", reply = "Plenty of shaman agree, and they come for their totems every season to take them walking. The vault keeps them safe between journeys, no more.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -183,7 +183,7 @@ P:NPC {
     cairne = { { id = "tp_cairne", text = "Cairne trusts me with the wealth of the bluff, and I keep it as carefully as I kept the herds. Gold is easier to count than kodo, but harder to love." } },
     thrall = { { id = "tp_thrall", text = "The Warchief taught the tauren to keep coin, and we learned. I still count wealth in friends first, though, and Thrall is a good one to count." } },
     booty_bay = { { id = "tp_booty_bay", text = "The goblins of Booty Bay keep a bank too, and they count every copper three times. I admire their care, if not their manners." } },
-    _none = { { id = "tp_none", text = "I don't know, friend. Ask Innkeeper Pala; everyone talks to her, as the whole herd drinks at one river." } },
+    _none = { { id = "tp_none", text = "Can't help you there, friend. Ask Innkeeper Pala; everyone talks to her, as the whole herd drinks at one river." } },
   },
 }
 
@@ -337,7 +337,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll trust the wind rider and keep my eyes shut.", next = "BACK", reply = "Many do, and they all land in one piece. Open them over the Barrens, at least, because the view is worth a little fear.", fx = { align = { order = 1 } } },
-        { text = "Fear passes. I'll be jumping off the bluffs again by spring.", next = "BACK", reply = "Then I'll see you at the spirit healer's, I expect. Jump if you must, but jump into the lake, not onto the rocks.", fx = { align = { order = -1 } } },
+        { text = "Fear passes. I'll be jumping off the bluffs again by spring.", next = "BACK", reply = "I'll see you at the spirit healer's, I expect. Jump if you must, but jump into the lake, not onto the rocks.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Tal.", next = "BACK" },
       },
     },
@@ -736,7 +736,7 @@ P:NPC {
   },
 
   topics = {
-    _none = { { id = "tp_none", text = "I don't know, friend. Ask Holt; he's tracked more of the plains than I have, and knows more about most things." } },
+    _none = { { id = "tp_none", text = "Ask Holt, friend; he's tracked more of the plains than I have, and knows more about most things." } },
     centaur = { { id = "tp_centaur", text = "The centaur make bows from the Barrens' thornwood, and they are poor bows. My family's bows are better, and they last longer." } },
     quilboar = { { id = "tp_quilboar", text = "The quilboar make no bows at all, and that is part of why they lose. A hunter needs a good bow, and I make the best." } },
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother gives us the wood, and I thank her for every bow I make. A bow made without thanks will always miss." } },
@@ -1049,7 +1049,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair point. I'll take your advice.", next = "BACK", reply = "Good, a warm belly never gave anyone away yet. A pinch of salt and a slow fire, and you'll be gone before the smoke.", fx = { align = { order = 1 } } },
-        { text = "I'll keep my cold camps, thank you.", next = "BACK", reply = "Then I'll hope your shadows keep you warm, because a cold camp won't. Come back hungry, and I'll have the pot on.", fx = { align = { order = -1 } } },
+        { text = "I'll keep my cold camps, thank you.", next = "BACK", reply = "May your shadows keep you warm, then, because a cold camp won't. Come back hungry, and I'll have the pot on.", fx = { align = { order = -1 } } },
         { text = "Does cooking really matter so much?", next = "why" },
       },
     },
@@ -1139,7 +1139,7 @@ P:NPC {
   },
 
   topics = {
-    _none = { { id = "tp_none", text = "I don't know, dear. Have something to eat and think about it; that always helps." } },
+    _none = { { id = "tp_none", text = "Haven't the slightest, dear. Have something to eat and think about it; that always helps." } },
     cairne = { { id = "tp_cairne", text = "Cairne eats like a calf, and he never says no to seconds. I cook for him whenever he asks, and he asks often." } },
     thrall = { { id = "tp_thrall", text = "The Warchief is too thin for an orc, and I told him so when he visited the bluff. Cairne laughed for a good long while, and Thrall ate a second bowl to make me stop." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "When the Faire comes to Mulgore, I cook for the whole crowd, and they eat like they've never seen food. It is the happiest week of my year." } },
@@ -1222,7 +1222,7 @@ P:NPC {
     },
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "I hope so. They make poisons from the Earth Mother's herbs; you carry a Light that heals, the orcs say, even if it burns you. If you use it to mend, you're closer to an alchemist than they'll ever be." } },
+      lines = { { id = "xfpala_default", text = "It may be so. They make poisons from the Earth Mother's herbs; you carry a Light that heals, the orcs say, even if it burns you. If you use it to mend, you're closer to an alchemist than they'll ever be." } },
       choices = {
         { text = "I use it to mend. Always.", next = "BACK", reply = "You're closer to my craft than to theirs, and I'm glad of it. A healing hand is welcome on my bench any day.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I use it to burn, too, when needed.", next = "BACK", reply = "So does fire, and the Earth Mother allows it. Only make sure the burning is to save something, and not just because you can.", fx = { align = { light = -1 } } },
@@ -1546,7 +1546,7 @@ P:NPC {
   },
 
   topics = {
-    _none = { { id = "tp_none", text = "I don't know, friend. Perhaps the Earth Mother will tell you, if you listen." } },
+    _none = { { id = "tp_none", text = "The earth hasn't told me, friend. Perhaps the Earth Mother will tell you, if you listen." } },
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother gives us every herb, and every herb must be thanked. I thank them as I gather them, and they grow back stronger." } },
     emerald_dream = { { id = "tp_emerald_dream", text = "The druids say the Dream is greener than this world, and I believe them. I dream of the herbs there sometimes, and wake up hungry." } },
     forsaken = { { id = "tp_forsaken", text = "The Forsaken's apothecaries buy my herbs and never thank me. I sell to them anyway, because Cairne says they are our allies." } },
@@ -1643,7 +1643,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Some of the young ones do, until they spend a winter in the high country and come back asking for a hide cloak. The old druids understand that the plains give and take, and so long as I waste nothing, Hamuul has never said a word against me." } },
+      lines = { { id = "xdruid_default", text = "A few young ones do, until they spend a winter in the high country and come back asking for a hide cloak. The old druids understand that the plains give and take, and so long as I waste nothing, Hamuul has never said a word against me." } },
       choices = {
         { text = "The old balance of giving and taking is the right one.", next = "BACK", reply = "It has served the tauren well for longer than any of us can remember. I'm glad to see a young druid keep it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Each druid should judge that alone, not by the elders' say.", next = "BACK", reply = "Judge it alone, then, but judge it honestly. The old ones have seen more winters than you have, and they've earned some trust.", fx = { align = { order = -1 } } },
@@ -1722,7 +1722,7 @@ P:NPC {
   },
 
   topics = {
-    _none = { { id = "tp_none", text = "I don't know. Ask someone who doesn't spend all day with hides, and give my thanks to the ancestors on your way." } },
+    _none = { { id = "tp_none", text = "Out of my depth there. Ask someone who doesn't spend all day with hides, and give my thanks to the ancestors on your way." } },
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother gives us the beasts, and the beasts give us their hides. I thank them both for every piece I make." } },
     centaur = { { id = "tp_centaur", text = "The centaur wear hides poorly, all ragged edges and no care. I would teach them better, if they would stop raiding long enough to learn." } },
     cairne = { { id = "tp_cairne", text = "Cairne wears a hide I made for him, and he wears it well. I am prouder of that than of anything else I have made." } },

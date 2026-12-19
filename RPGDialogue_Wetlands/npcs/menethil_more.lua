@@ -95,7 +95,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Aye, if ye can stand the Algaz road. The Dragonmaw come down in packs from the hills, an' a mage who can freeze a pack in the open would save me writin' a good many names on the casualty list." } },
       choices = {
-        { text = "Send me to Algaz. I'll meet them in the open.", next = "BACK", reply = "Then I'll write ye down for the Algaz road an' pray I'm no' writin' ye down again in the other book. Go careful.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Send me to Algaz. I'll meet them in the open.", next = "BACK", reply = "Brave choice. I'll write ye down for the Algaz road an' pray I'm no' writin' ye down again in the other book. Go careful.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll strike from the walls. Let them come to me.", next = "BACK", reply = "The walls, then, an' I'll no' argue, for the walls need holdin' too. Mind ye dinnae freeze the sentries by mistake.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Ironjaw.", next = "BACK" },
       },
@@ -430,11 +430,11 @@ P:NPC {
         { id = "h_warcl", when = { ["not"] = { questDone = TODO_QUEST("In Search of The Excavation Team") }, class = "WARRIOR", faction = "Alliance" }, text = "A warrior? Would ye go east, to Whelgar's dig? I know it's a lot to ask, but I cannae go myself, an' Merrin's out there." },
         { id = "h_huntcl", when = { ["not"] = { questDone = TODO_QUEST("In Search of The Excavation Team") }, class = "HUNTER", faction = "Alliance" }, text = "A hunter! Ye'd know how to read a road, then, an' I need somebody to read the east road for me." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Ye've the wild about ye! Ye'll know the beasts o' this marsh, then, an' I'd give a lot tae know if the raptors have gone mad or were always like this." },
-        { id = "h_lockcl", when = { ["not"] = { questDone = TODO_QUEST("In Search of The Excavation Team") }, class = "WARLOCK", faction = "Alliance" }, text = "I'm a simple weaver, an' I'll no' pretend I understand whatever it is ye carry about ye, but ye look like ye could walk the east road an' come back." },
+        { id = "h_lockcl", when = { ["not"] = { questDone = TODO_QUEST("In Search of The Excavation Team") }, class = "WARLOCK", faction = "Alliance" }, text = "I only weave, an' I'll no' pretend I understand whatever it is ye carry about ye, but ye look like ye could walk the east road an' come back." },
         { id = "h_dshaman", when = { ["not"] = { questDone = TODO_QUEST("In Search of The Excavation Team") }, class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Ye might be able tae help. My Merrin's at Whelgar's dig, an' she's no' written in near two weeks. Could the earth tell ye if she's well?" },
       },
       again = {
-        { id = "h_again", text = "I'm not goin' anywhere till there's a letter." },
+        { id = "h_again", text = "I'll be right here till there's a letter." },
         { id = "h_again2", text = "Talkin' keeps me from countin' the days." },
       },
       choices = {
@@ -1170,7 +1170,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and I've been saving a spot on the pier for you! The bay's in a giving mood, and so am I." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll teach you, but I won't be sharing my best spot today." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Morning. I'll teach you, but I won't be sharing my best spot today." },
     { id = "g_default", text = "Come for a lesson? The bay's in a giving mood today, mostly." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Caught anything worth bragging about?" },
   },
@@ -1397,7 +1397,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I would, but I'd have to make you the villain, I'm afraid, and with {pet} glowering at your elbow the verse practically writes itself. Unless you went and did something brave, like taking the Dragonmaw warlord Nek'rosh's head, and then I'd have no choice but to make you the hero and your demon the comic relief." },
       },
       choices = {
-        { text = "Then I'll earn the hero's verse, Camerick.", next = "BACK", reply = "Then I'll wait for it, with my lute tuned and my quill sharp. Do something heroic, and I'll make the tavern weep.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll earn the hero's verse, Camerick.", next = "BACK", reply = "I'll be waiting, with my lute tuned and my quill sharp. Do something heroic, and I'll make the tavern weep.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Villains get the best lines anyway. Keep them.", next = "BACK", reply = "Don't they just? Very well, you'll be the villain, and I'll give you a sneer they'll remember for years.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Camerick.", next = "BACK" },
       },
@@ -1419,7 +1419,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell you the truth of it, mottled brown and all.", next = "BACK", reply = "Mottled brown it is, then, and I'll change the verse tonight. You've saved me a great deal of embarrassment.", fx = { align = { honor = 1 } } },
-        { text = "Make them green and twice as big. Nobody will check.", next = "BACK", reply = "You're a bard at heart, friend! Green and enormous, then, and every child in the harbour will scream at the chorus.", fx = { align = { honor = -1 } } },
+        { text = "Make them green and twice as big. Nobody will check.", next = "BACK", reply = "Spoken like a bard, friend! Green and enormous, then, and every child in the harbour will scream at the chorus.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

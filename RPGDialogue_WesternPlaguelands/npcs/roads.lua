@@ -237,7 +237,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "He died defending Darrowshire, and that part is simple. What came after is more complicated, because the Scourge took him and made him something else. I'd like to think a man is remembered for the stand he made and not for what was done to him later." } },
       choices = {
-        { text = "Then remember the stand. His honour is still his.", next = "BACK", reply = "I hope so, too. The stand was his, whatever came after.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then remember the stand. His honour is still his.", next = "BACK", reply = "I'd like to think so, too. The stand was his, whatever came after.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "What he became matters too. Truth over comfort.", next = "BACK", reply = "I won't pretend otherwise. But the stand came first, and I'd like that remembered too.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -268,7 +268,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my bargains in check, Chromie. I promise.", next = "BACK", reply = "Good! I'd very much like your story to end well, and I'm usually right about these things.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "My story is mine to write, ending and all.", next = "BACK", reply = "Then I'll be interested to see how it goes. Do be careful with the ending.", fx = { align = { light = -1 } } },
+        { text = "My story is mine to write, ending and all.", next = "BACK", reply = "How exciting. I'll be interested to see how it goes. Do be careful with the ending.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Chromie.", next = "BACK" },
       },
     },

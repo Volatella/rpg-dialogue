@@ -85,7 +85,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Anything the orcs down there say to their spirits, if they say anything at all, for I've watched one of them walk the fences at dusk and I've no idea what he's asking for. Phin would give his last silver to know, and I'd give mine to know whether it's about us." } },
       choices = {
-        { text = "Spying on a shaman's prayers is wrong, Quae. I won't.", next = "BACK", reply = "You're a better person than I am, then, and I'll not ask again. I'll keep my eyes on the wagons instead.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Spying on a shaman's prayers is wrong, Quae. I won't.", next = "BACK", reply = "Then you're better than I am, and I'll not ask again. I'll keep my eyes on the wagons instead.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll listen in and tell you everything. War is war.", next = "BACK", reply = "Good, though I hope there's nothing to tell. If there is, Phin will want every word.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -95,7 +95,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Phin wants to know what they're doing, not merely stop it, and there are more orcs down there than either of us could fight. Kinelory has a plan for the courier, and she'll need someone loud when it goes wrong, so stay close to her." } },
       choices = {
         { text = "I'll protect Kinelory. She shouldn't face this alone.", next = "BACK", reply = "Thank you. She'd never admit she needs it, but she does, and I'll rest easier knowing you're there.", fx = { align = { honor = 1 } } },
-        { text = "Kinelory's plan is her own. I'll look after myself.", next = "BACK", reply = "Then I'll look after her myself, from up here, and hope my arrows are faster than her feet.", fx = { align = { honor = -1 } } },
+        { text = "Kinelory's plan is her own. I'll look after myself.", next = "BACK", reply = "Fine. I'll look after her myself, from up here, and hope my arrows are faster than her feet.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Quae.", next = "BACK" },
       },
     },
@@ -114,7 +114,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Farming, they say, though nothing I'd eat grows in that soil anymore. Kinelory swears they're bringing their plague into the highlands one barrel at a time." } },
       choices = {
-        { text = "Not every Forsaken brews plague. Learn the truth first.", next = "BACK", reply = "You sound like Phin, and he'd agree with you. I'll keep watching until I'm sure.", fx = { align = { light = 1 } } },
+        { text = "Not every Forsaken brews plague. Learn the truth first.", next = "BACK", reply = "That's Phin's view exactly, and he'd agree with you. I'll keep watching until I'm sure.", fx = { align = { light = 1 } } },
         { text = "Burn the farm. No plague is worth the risk.", next = "BACK", reply = "Tempting, and Kinelory would light the first torch. But if we're wrong, we've started a war for nothing.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -307,7 +307,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Would you? I'll still be the one walking up to him, but if I know you and {pet} are watching from the trees, I might stop shaking long enough to grab the papers." },
       },
       choices = {
-        { text = "I'll stay close and keep you safe. I promise.", next = "BACK", reply = "Then I'll walk up to him a little taller. Thank you, truly.", fx = { align = { honor = 1 } } },
+        { text = "I'll stay close and keep you safe. I promise.", next = "BACK", reply = "Now I'll walk up to him a little taller. Thank you for that.", fx = { align = { honor = 1 } } },
         { text = "I'll cover you, but if it goes wrong, I'm leaving.", next = "BACK", reply = "That's fair, and honest, which is more than most people bother with. I'll try very hard not to give you a reason.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Kinelory.", next = "BACK" },
       },
@@ -446,7 +446,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "A rescuer, and the very same one! Welcome back, welcome back, my odds of survival have just risen by a delightful sixty percent." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll take any weapon I can get, of course, though my odds of survival don't rise quite as much as they might." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh! Er, hello. I'll take any weapon I can get, of course, though my odds of survival don't rise quite as much as they might." },
     { id = "g_gorge", text = "A rescuer! Or at least a person with a weapon, which at this point raises my odds of survival by a good forty percent, and I'll gladly take it." },
   },
 

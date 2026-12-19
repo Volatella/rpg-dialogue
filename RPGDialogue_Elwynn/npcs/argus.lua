@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back! Bring that armor here, friend; I've been wondering how my rivets held up." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. My prices are chalked by the door, and I'll not haggle with you over good Goldshire steel." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. You. My prices are chalked by the door, and I'll not haggle with you over good Goldshire steel." },
     { id = "g_anvil", text = "Careful there, the anvil's still hot." },
     { id = "g_begging", when = { durability = { max = 0.35 } }, text = "That armor's begging. I can hear it from here." },
     { id = "g_smith", when = { profession = "Blacksmithing" }, text = "Come to see how it's done?" },
@@ -107,7 +107,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "I don't, because the Defias carry knives just like yours, and I'd sooner not learn I've put an edge on one that ended up in a farmer. A smith can't choose who buys from him, but he can choose what he listens to." } },
       choices = {
         { text = "My blades won't touch an honest farmer, Argus.", next = "BACK", reply = "I'll take you at your word, and I'll put a good edge on it. Mind you keep it that way.", fx = { align = { honor = 1 } } },
-        { text = "A blade's a blade, and who it cuts is my business.", next = "BACK", reply = "Then I'll sharpen it and not ask, and if the Marshal ever comes asking, I'll not have heard a thing.", fx = { align = { honor = -1 } } },
+        { text = "A blade's a blade, and who it cuts is my business.", next = "BACK", reply = "Fair enough. I'll sharpen it and not ask, and if the Marshal ever comes asking, I'll not have heard a thing.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

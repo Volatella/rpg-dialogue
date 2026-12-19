@@ -567,7 +567,7 @@ P:NPC {
     },
     x_wa = {
       lines = {
-        { id = "xw1", text = "It is the best. Heavy, balanced and old. You cannot buy one like it in Thunder Bluff. You would have to earn it in the Grimtotem way, and you would not like the way." },
+        { id = "xw1", text = "There is none better. Heavy, balanced and old. You cannot buy one like it in Thunder Bluff. You would have to earn it in the Grimtotem way, and you would not like the way." },
       },
       choices = {
         { text = "I'll pass. Something else.", next = "BACK" },
@@ -578,7 +578,7 @@ P:NPC {
     stonetalon = { { id = "ytp_st", text = "Stonetalon is where the Grimtotem are strong. The goblins have scarred it." } },
     magatha = { { id = "ytp_mag", text = "Magatha is our elder. I guard her lodges, and I do not question her." } },
     grimtotem = { { id = "tp_grim", text = "We are the Grimtotem. We were here before Cairne's city, and we will be here after it." } },
-    _none = { { id = "tp_none", text = "I don't know. Ask someone else." } },
+    _none = { { id = "tp_none", text = "Nothing I'd tell you. Ask someone else." } },
   },
 }
 
@@ -1114,7 +1114,7 @@ P:NPC {
     w5_hard2 = {
       lines = { { id = "w5_hard2_l", text = "Fyr Mistrunner's bread, mostly, which she brings to the bridges at dusk. The fire on the Elder Rise. My mother's tent, before there was a city. By the time I have thought of all three, the next watch is coming up the bridge, and I can go and stand by a real fire." } },
       choices = {
-        { text = "Bread, fire and home. That's a good list.", next = "BACK", reply = "It is the only list a Bluffwatcher needs. Walk carefully near the edge, traveller." },
+        { text = "Bread, fire and home. That's a good list.", next = "BACK", reply = "A Bluffwatcher needs no longer list. Walk carefully near the edge, traveller." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

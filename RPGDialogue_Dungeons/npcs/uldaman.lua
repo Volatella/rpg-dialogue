@@ -137,7 +137,7 @@ P:NPC {
       lines = { { id = "xti_default", text = "That's their theory, and they're welcome to it. I only know that the stone here takes an enchantment better than any I've ever worked, and that whoever carved it understood magic better than any of us do now." } },
       choices = {
         { text = "Then the League is right to dig.", next = "BACK", reply = "Perhaps, though I'd rather they dug quietly.", fx = { align = { light = 1 } } },
-        { text = "Some doors are better left sealed.", next = "BACK", reply = "Now there's a sensible thought, and you won't hear many of those in Uldaman.", fx = { align = { light = -1 } } },
+        { text = "Some doors are better left sealed.", next = "BACK", reply = "A sensible thought, for once, and you won't hear many of those in Uldaman.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

@@ -91,7 +91,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Rarely, and never with enough, so I'm courteous but desperate, and a shaman's help would be very welcome." } },
       choices = {
-        { text = "Then I'll help Darkshire, my lord. Count on it.", next = "BACK", reply = "Then I'll count on it, shaman, and gladly. Darkshire has precious few friends it can count on these days.", fx = { align = { order = 1 } } },
+        { text = "Then I'll help Darkshire, my lord. Count on it.", next = "BACK", reply = "I will count on it, shaman, and gladly. Darkshire has precious few friends it can count on these days.", fx = { align = { order = 1 } } },
         { text = "Stop waiting on Stormwind. Rule Darkshire yourself.", next = "BACK", reply = "I'd not insult my king by declaring myself his rival, however long he takes to answer. Darkshire is Stormwind's, and so am I.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -531,7 +531,7 @@ P:NPC {
         { id = "s2", text = "At last, a visitor with discernment! The Ebonlockes have kept Darkshire's lamps lit through its worst years, and it warms me to hear that said aloud." },
       },
       fail = {
-        { id = "f1", text = "I am the mayor of Darkshire, and I have been courted by better tongues than yours at council. Fine words will not move me, though soldiers might." },
+        { id = "f1", text = "As mayor of Darkshire, I have been courted by better tongues than yours at council. Fine words will not move me, though soldiers might." },
         { id = "f2", text = "You flatter, and I have no leisure for it. If you admired this town as much as that, you would be out in the fog defending it and not standing in my hall." },
       },
     },
@@ -590,7 +590,7 @@ P:NPC {
       { id = "wy_3", text = "I worry for the Commander, though she'd have my head for saying so. She takes every death on herself, and one day the weight of it will be too much." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see a company of the Stormwind Army march into Darkshire square with banners flying. I'd host a feast the like of which this town hasn't seen in thirty years, if we had the food." },
+      { id = "hp_1", text = "Let a company of the Stormwind Army march into Darkshire square with banners flying, and I'd host a feast the like of which this town hasn't seen in thirty years, if we had the food." },
       { id = "hp_2", text = "I hope to restore the Ebonlocke name to what it was in Brightwood's day, when lords from Stormwind came here to hunt and stayed for the summer. Darkshire was a fine town once." },
       { id = "hp_3", text = "I'd like the Commander and me to agree on something, just once, in front of the whole council. It would cause a sensation, and the minutes would be fascinating." },
     },
@@ -615,7 +615,7 @@ P:NPC {
       { id = "tp_knows", text = "The council hears everything that goes bump in Duskwood, usually at great length and in the middle of the night. Ask me about any of this." },
       { id = "tp_knows_warm", when = { disposition = { min = 70 } }, text = "For a friend of Darkshire, the council's knowledge is entirely at your disposal, minutes and all. Ask away." },
     },
-    background = { { id = "tp_bg", text = "I'm the mayor of Darkshire, head of its council, and the author of more letters to the Crown than any man living. The town is my story, and it's a long one." } },
+    background = { { id = "tp_bg", text = "I serve as mayor of Darkshire and head of its council, and I have written more letters to the Crown than any man living. The town is my story, and it's a long one." } },
     advice = { { id = "tp_ad", text = "Keep to the road and inside the lamplight. If you must die in Duskwood, do it in Darkshire, where we still bury people properly." } },
     night_watch = { { id = "tp_watch", text = "They're brave, underpaid and outnumbered. My kinswoman runs it, and I'll admit she runs it better than I would." } },
     worgen = { { id = "tp_worgen", text = "They're in the woods every night, and closer every season. The council does not discuss them after dark." } },
@@ -639,7 +639,7 @@ P:NPC {
     holy_light = { { id = "tp_holy_light", text = "Darkshire's chapel lights its candles every evening, and the Light has kept us better than the Crown has. I say that as a loyal man, and I have the tax receipts to prove it." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "I once petitioned the Darkmoon Faire to come to Darkshire and lift the town's spirits. They sent a most courteous letter declining, which I filed beside the Keep's." } },
     grievance = {
-      { id = "gv_1", text = "I am the mayor of a loyal town, and I am owed some courtesy for it. You have shown me precious little." },
+      { id = "gv_1", text = "Darkshire has been loyal, and its mayor is owed some courtesy for it. You have shown me precious little." },
       { id = "gv_wr", when = { grudge = { worst = "wronged" } }, text = "You spoke to me as though I were a clerk who'd forgotten his place. I am a lord of Stormwind, and I've not forgotten what you said." },
       { id = "gv_rival", when = { grudge = "rival" }, text = "You've been running errands for the Commander, I'm told. Althea has her watchers, and she seems to believe that makes her the town." },
       { id = "gv_town", when = { grudge = "town" }, text = "The council talks, and none of it about you is flattering. I can't be seen to favour someone Darkshire distrusts." },

@@ -79,7 +79,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Every morning, though not in any words your elders would know. I throw back the first fish I catch, because my father did and his father before him, and I haven't drowned yet." } },
       choices = {
-        { text = "That's an old way worth keeping, Heming.", next = "BACK", reply = "You're the first who's said so without laughing. My father would've liked you, and he didn't like anybody.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "That's an old way worth keeping, Heming.", next = "BACK", reply = "First time anybody's said so without laughing. My father would've liked you, and he didn't like anybody.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Throwing back a good fish sounds like a wasted supper.", next = "BACK", reply = "Wasted, maybe, but I've eaten every day for sixty years, so the sea must think the deal's fair. Keep your supper and I'll keep my luck.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -230,7 +230,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_ba", text = "I'm an old fisherman, and that's all I ever wanted to be. Some men chase gold; I chase snappers, and I sleep better for it." } },
+    background = { { id = "tp_ba", text = "A line in the water is all I ever wanted, and I've had one most of my life. Some men chase gold; I chase snappers, and I sleep better for it." } },
     advice = { { id = "tp_ad", text = "Be patient, youngster. The fish don't care how busy you are, and neither do the sharks." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's got the best fishing in the South Seas, and nobody here ever bothers an old man with a line in the water. That's all I've ever asked of a town." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Darkmoon Faire comes through sometimes and sets up a fishing contest, and the youngsters always think they can beat old Heming. They never do." } },
@@ -253,7 +253,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite repeat shooter, back for more! Pal, you go through shot like a Bloodsail goes through rum, and I love you for it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Buy your powder, pal, pay in full, and keep your trigger finger where I can see it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yeah, yeah, I see ya. Buy your powder, pal, pay in full, and keep your trigger finger where I can see it." },
     { id = "g_default", text = "Guns, shot, powder, everything that goes bang, all priced to move! Step right up, pal, and don't touch the hair triggers, because those are a deposit." },
     { id = "g_back", when = { metBefore = true }, text = "My favorite customer's back! You always need more shot, pal, so let's see what you're short of." },
   },
@@ -343,7 +343,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Sometimes the trouble's across the room, pal, and a dagger only works up close. That's when you want something that goes bang. I've sold pistols to Bloodsail captains up and down this coast, and to the Blackwater captains who shoot at them. Everybody wins, except whoever gets shot." } },
       choices = {
         { text = "I'd sell to Booty Bay, not the Bloodsail. Pick a side.", next = "BACK", reply = "Pick a side? Pal, that's the dumbest thing a merchant could do, the side you pick loses half your customers. I'll stay neutral and stay rich.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Gold's gold. Sell to whoever has it.", next = "BACK", reply = "You're a rogue after my own heart, pal. Gold's the only side that never surrenders.", fx = { align = { honor = -1 } } },
+        { text = "Gold's gold. Sell to whoever has it.", next = "BACK", reply = "Heh, that's rogue talk I like, pal. Gold's the only side that never surrenders.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Mazk.", next = "BACK" },
       },
     },

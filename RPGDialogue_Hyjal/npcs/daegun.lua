@@ -394,8 +394,8 @@ P:NPC {
       { id = "wy_2", text = "I grow older, and the demons in Dae'gun do not. I do not fear dying, but I fear dying before the last of them is gone." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to find stillness one day without drawing my blade to reach it. My master found it at the end, and I would like to know what he saw." },
-      { id = "hp_2", text = "I hope that one day an orc and a night elf will stand on this mountain and remember only that they were allies here. That would be a greater victory than any of mine." },
+      { id = "hp_1", text = "I would like to find stillness one day without drawing my blade to reach it. My master found it at the end, and I would like to know what he saw." },
+      { id = "hp_2", text = "Let an orc and a night elf stand on this mountain one day and remember only that they were allies here. That would be a greater victory than any of mine." },
     },
     favor = {
       { id = "fv_1", text = "If you go to Demon Fall Canyon, stand a moment at Grom Hellscream's monument and drive off any satyr you find near it. It shames me that they gather there while I keep my watch here." },

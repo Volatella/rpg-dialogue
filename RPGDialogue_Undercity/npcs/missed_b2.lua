@@ -348,7 +348,7 @@ P:NPC {
         { id = "x3_odds_1", text = "Against the captives, even money, since you've the look of someone who's killed a man before and didn't enjoy it. Against the ghoul, two to one in your favour, and against the abomination I'd want to see you move first, so step back three paces and turn round, would you?" },
       },
       choices = {
-        { text = "I'll do no such thing, Riley.", next = "BACK", reply = "Then I'll put you at evens against the abomination and keep my coppers in my pocket, which is the safe bet.", fx = { trait = { proud = 1 } } },
+        { text = "I'll do no such thing, Riley.", next = "BACK", reply = "Evens against the abomination, then, and I'll keep my coppers in my pocket, which is the safe bet.", fx = { trait = { proud = 1 } } },
         { text = "Like this?", next = "BACK", reply = "Hm. Light on the left foot, heavy on the right. Three to one against, but I'd put a copper on you for the spirit of it.", fx = { trait = { witty = 1 } } },
         { text = "How do you work out odds on a stranger?", next = "x3_odds2" },
       },
@@ -628,7 +628,7 @@ P:NPC {
   topics = {
     scarlet_crusade = { { id = "tp_scarlet_crusade_x", text = "Fanatics, and my brother's among them. I'd shout for them to lose, if I could bear to watch." } },
     forsaken = { { id = "tp_forsaken_x", text = "We're loud, we're dead, and we pick our side. I picked Tyler's." } },
-    background = { { id = "tp_bg", text = "I was a carter in life and a corpse in the Scourge after. These days I stand here and shout for Tyler, and it's the best of the three." } },
+    background = { { id = "tp_bg", text = "In life I drove a cart, and in the Scourge I was a corpse. These days I stand here and shout for Tyler, and it's the best of the three." } },
     _none = { { id = "tp_none", text = "Couldn't tell you, friend. Ask me who's winning; that I know." } },
   },
 }
@@ -734,7 +734,7 @@ P:NPC {
       choices = { { text = "Their loss. Something else.", next = "BACK" } },
     },
     gutter = {
-      lines = { { id = "g2_default", text = "It is the one thing we made for ourselves after we woke, patched together from the Common we were raised in and whatever else lay to hand. I find I'm more exact in it, and I'd sooner be exact than understood by passers-by." } },
+      lines = { { id = "g2_default", text = "Gutterspeak is the one thing we made for ourselves after we woke, patched together from the Common we were raised in and whatever else lay to hand. I find I'm more exact in it, and I'd sooner be exact than understood by passers-by." } },
       choices = {
         { text = "Even by your allies?", next = "allies" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -773,7 +773,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are. Come, Reginald's halfway through a speech, so you may tell me all your news." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I've heard about you, and I'll keep my own business to myself today." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm. You've come again. I've heard about you, and I'll keep my own business to myself today." },
     { id = "g_default", text = "Don't mind Reginald, he's only clearing his throat for the next speech. You may talk to me while he does it." },
     { id = "g_back", when = { metBefore = true }, text = "I remember you. You came in by the lift and went to the bank first, which tells me most of what I wanted to know." },
   },

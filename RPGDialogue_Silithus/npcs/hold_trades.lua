@@ -58,7 +58,7 @@ P:NPC {
       },
       choices = {
         { text = "A hunter's own skill matters more than any enchantment.", next = "BACK", reply = "True enough, and I'd never claim otherwise, but even the best hand trembles in this heat, and a little help steadies it.", fx = { align = { honor = 1 } } },
-        { text = "I'll take every enchantment that gives me an edge.", next = "BACK", reply = "Then I'll make you a list, though it will be a long one and a costly one, so I hope your edge is a profitable one.", fx = { align = { honor = -1 } } },
+        { text = "I'll take every enchantment that gives me an edge.", next = "BACK", reply = "Very well, I'll make you a list, though it will be a long one and a costly one, so I hope your edge is a profitable one.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -106,7 +106,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Every day, and then I sell them anyway. Magic has to come from somewhere, and I'll take it from a broken trinket before I take it from the land, though I know some druids see little difference between the two." } },
       choices = {
         { text = "You choose the gentler source. That counts for something.", next = "BACK", reply = "I think so, and it lets me sleep, though I know the druids still wince a little when I open a new crate.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Magic is a tool. Where it comes from hardly matters.", next = "BACK", reply = "You sound like the mages of Dalaran, and they're very successful, so I won't argue, though I'll keep my gentler habits.", fx = { align = { light = -1 } } },
+        { text = "Magic is a tool. Where it comes from hardly matters.", next = "BACK", reply = "That's how the mages of Dalaran talk, and they're very successful, so I won't argue, though I'll keep my gentler habits.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -387,7 +387,7 @@ P:NPC {
     silithid_hives = { { id = "tp_silithid_hives", text = "The hives give me the best venoms in Kalimdor, and the bugs don't give them up willingly. I sell what the hunters bring, and I tell them to wash their hands." } },
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother made poison as well as medicine, and she made them both for a reason. I only sell what she made." } },
     cairne = { { id = "tp_cairne", text = "Cairne would not approve of poison, I think, but he would approve of a tauren who sells honestly. That will have to do." } },
-    _none = { { id = "tp_none", text = "I don't know that, friend, but Commander Mar'alith might. Walk with the Earth Mother." } },
+    _none = { { id = "tp_none", text = "That is beyond my knowing, friend, but Commander Mar'alith might. Walk with the Earth Mother." } },
   },
 }
 
@@ -570,6 +570,6 @@ P:NPC {
     holy_light = { { id = "tp_holy_light", text = "I'm kaldorei, so I pray to Elune and not the Light, but I still dream of being a knight someday. Then I'll ride out to the hives and burn them myself." } },
     bolvar = { { id = "tp_bolvar", text = "Highlord Bolvar is the greatest knight in Stormwind, and I'd give anything to squire for him. Someday, perhaps, when I'm older." } },
     silver_hand = { { id = "tp_silver_hand", text = "The Knights of the Silver Hand are what every squire dreams of becoming, and I'm no different. I hear they're scattered now, but there must still be room for a few more." } },
-    _none = { { id = "tp_none", text = "I don't know, I'm sorry. Ask Captain Kozus; he knows everything that happens in the Hold, and has for longer than I've been alive." } },
+    _none = { { id = "tp_none", text = "I wish I knew, I'm sorry. Ask Captain Kozus; he knows everything that happens in the Hold, and has for longer than I've been alive." } },
   },
 }

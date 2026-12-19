@@ -269,7 +269,7 @@ P:NPC {
         { id = "lp_default", text = "At night, with our eyes on the moon, and mostly we listen rather than ask. Your Church kneels and speaks; we stand and wait. I've tried it your way, once, and my knees forgave me eventually." },
       },
       choices = {
-        { text = "I'll try it your way tonight.", next = "BACK", reply = "I hope your knees fare better than mine did. Stand by the pool and listen, and see what you hear.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I'll try it your way tonight.", next = "BACK", reply = "May your knees fare better than mine did. Stand by the pool and listen, and see what you hear.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "I'll keep to my Church's way.", next = "BACK", reply = "Of course, and Elune will not be offended in the least. A prayer said in any shape is still a prayer.", fx = { align = { light = -1 }, affinity = 1 } },
       },
     },
@@ -493,7 +493,7 @@ P:NPC {
       { id = "rg_light", when = { fondness = "alignment", alignment = { axis = "light", min = 30 } }, text = "Elune's light sits easily on you, {name}, and I have taught long enough to know the difference between those who wear it and those who carry it." },
     },
     confide = {
-      { id = "cf_1", text = "I was a novice when the Well was destroyed, and I lost my voice for a year afterward. The High Priestess taught me the hymns again one word at a time, and I teach them the same way now." },
+      { id = "cf_1", text = "When the Well was destroyed, I was still a novice, and I lost my voice for a year afterward. The High Priestess taught me the hymns again one word at a time, and I teach them the same way now." },
       { id = "cf_2", text = "Laurena's human priests are better at comforting the dying than mine are, because their own lives are short and they understand. I send my students to watch them, though I never tell them why." },
     },
     trust = {
@@ -505,12 +505,12 @@ P:NPC {
       { id = "wo_2", text = "Beware of anyone in the city who offers to sell you a trinket from the Highborne ruins. Such things are never as dead as the seller promises." },
     },
     worries = {
-      { id = "wy_1", text = "Some of the young priestesses have never known a world where we did not live forever, and they do not truly believe they will die. I worry that I have not taught them well enough to be ready." },
+      { id = "wy_1", text = "Our youngest priestesses have never known a world where we did not live forever, and they do not truly believe they will die. I worry that I have not taught them well enough to be ready." },
       { id = "wy_2", text = "The human priests come to me less often since the plague took the north, and the ones who come look older than their years. I pray for their Cathedral, though I do not know whether Elune hears prayers for the Light." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to see a priestess of Elune and a priest of the Light kneel together at the moonwell and find they are praying for the same thing. I have very nearly seen it twice." },
-      { id = "hp_2", text = "I hope Teldrassil proves me wrong about its roots, and that I live long enough to apologise to the Arch Druid. He would enjoy that a great deal." },
+      { id = "hp_1", text = "One day I would like to see a priestess of Elune and a priest of the Light kneel together at the moonwell and find they are praying for the same thing. I have very nearly seen it twice." },
+      { id = "hp_2", text = "Let Teldrassil prove me wrong about its roots, and let me live long enough to apologise to the Arch Druid. He would enjoy that a great deal." },
     },
     favor = {
       { id = "fv_1", text = "If you pass through Stormwind, give Laurena my regards at the Cathedral and ask how her students fare. She writes to me less than she should." },
@@ -735,7 +735,7 @@ P:NPC {
         { id = "li_default", text = "They tell me about the boats, and about the war in Ashenvale, and how the branches creak in the wind. More than one has told me the tree doesn't feel finished yet, and I tell them neither are we." },
       },
       choices = {
-        { text = "That's a kind answer.", next = "BACK", reply = "It is the only answer I have, and it seems to help. The tree and the people grow together.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "That's a kind answer.", next = "BACK", reply = "I have no other answer, and it seems to help. The tree and the people grow together.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "They'd sleep better with plain facts.", next = "BACK", reply = "Perhaps they would, but the facts are not very comforting. A kind word does no harm at night.", fx = { align = { order = 1 }, trait = { skeptical = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1168,7 +1168,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Look longer than you think you need to. Most people miss things by being in a hurry." } },
     elune = { { id = "tp_elune", text = "Elune's light falls on the pool every night, and I watch it. Sometimes it's all the prayer I need to make." } },
     nordrassil = { { id = "tp_nordrassil", text = "The old tree on Hyjal is ours, and Teldrassil is ours too. I try not to choose between them, because a mother shouldn't." } },
-    darkmoon_faire = { { id = "tp_darkmoon_faire", text = "Some of the novices slipped away to the Faire once, when it came close. They came back with painted faces and a long list of things to confess." } },
+    darkmoon_faire = { { id = "tp_darkmoon_faire", text = "A handful of novices slipped away to the Faire once, when it came close. They came back with painted faces and a long list of things to confess." } },
     _none = { { id = "tp_none", text = "The pool hasn't shown me anything about that, and I have watched it a long while. Try Alathea." } },
   },
 }
@@ -1187,7 +1187,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! I'm so glad; I've been reading about Lady Sathrah, and I've been dying to tell somebody who'd listen." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm trying to study, so please keep your voice down; the garden is supposed to be quiet." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hush, please. I'm trying to study, so please keep your voice down; the garden is supposed to be quiet." },
     { id = "g_garden", text = "Oh, hello! Isn't the garden lovely tonight? I come here to study where it's quiet." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! I was hoping you'd come by; I've been thinking about what you said." },
     { id = "g_novice", when = { origin = "nightelf_priestess" }, text = "Oh, it's you! We sat the same lessons, do you remember, and you were the only novice who admitted you couldn't hear Elune at all yet. I've been so glad of that ever since, because I couldn't either." },
@@ -1435,7 +1435,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I'm only a sister, but I listen to everything the priestesses say in the halls. Ask, and I'll tell you what I've picked up." } },
+    knows = { { id = "tp_knows", text = "Nobody minds a sister in the halls, so I hear everything the priestesses say. Ask, and I'll tell you what I've picked up." } },
     background = { { id = "tp_bg", text = "I'm a sister of the Temple, studying to be a priestess. I'm not very far along yet, but I'm trying." } },
     advice = { { id = "tp_ad", text = "Be kind to anyone who is hurting, even if it's a spider. Especially if it's a spider, A'moora would say." } },
     sisterhood_of_elune = { { id = "tp_sister", text = "We've guided and healed our people since before the Sundering. I'm the newest and least of us, but I'm part of it." } },
@@ -1569,7 +1569,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Some of the Temple's own keep their things with us, priest, so you needn't worry that your relics will be treated without respect." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Several of the Temple's own keep their things with us, priest, so you needn't worry that your relics will be treated without respect." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Your order's things are usually heavy, {class}, but I'll find a box for them, and nobody will touch them but you." },
         { id = "h_default", text = "I'm Idriana, and I keep accounts and safety deposit boxes for anyone with valuables they'd rather not carry through Ashenvale. Everything here is guarded, recorded and returned on request." },
         { id = "h_voucher", tags = { "news" }, when = { questActive = TODO_QUEST("Calm Before the Storm") },
@@ -1637,7 +1637,7 @@ P:NPC {
     booty_bay = { { id = "tp_booty_bay", text = "The goblin bank in Booty Bay is very efficient, I'm told, and charges for the privilege of telling you so. We do not charge for honesty here." } },
     theramore = { { id = "tp_theramore", text = "Theramore's merchants send letters of credit on the Auberdine boat. They are always correct, which I appreciate more than they know." } },
     steamwheedle = { { id = "tp_steamwheedle", text = "A goblin cartel, very organised and very expensive. Their ledgers are a marvel, though I'd never tell them that." } },
-    _none = { { id = "tp_none", text = "That is not a banking matter, and the bank has kept to banking for a very long time." } },
+    _none = { { id = "tp_none", text = "That falls outside banking, and the bank has kept to banking for a very long time." } },
   },
 }
 
@@ -1708,7 +1708,7 @@ P:NPC {
     },
     join_stance = {
       big = true,
-      lines = { { id = "js_default", text = "That is the Council's question and the High Priestess's, not a guard's. Still, you asked, so I will ask you in turn: what would you do?" } },
+      lines = { { id = "js_default", text = "The Council should answer that, and the High Priestess, not a guard. Still, you asked, so I will ask you in turn: what would you do?" } },
       choices = {
         { text = "Hold the line. The forest must be defended.", next = "BACK", reply = "So my sisters believe, and so they bleed. Elune keep them.", fx = { align = { honor = 1 } } },
         { text = "Seek terms. Endless war will cost more trees than axes.", next = "BACK", reply = "A strange counsel, and not one many of my people would welcome. I will think on it.", fx = { align = { honor = -1 } } },

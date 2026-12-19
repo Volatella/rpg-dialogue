@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again, my best supplier of thieves' laundry! Come and see what I've made from the last lot, for it came out lovely." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the warp thread, and if you've brought bandanas, only the red ones are any use to me, mind." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Mind the warp thread, and if you've brought bandanas, only the red ones are any use to me, mind." },
     { id = "g_loom", text = "Careful, that's a warp thread you're standing on." },
     { id = "g_bandanas", when = { questActive = TODO_QUEST("Red Linen Goods") }, text = "Have you brought me bandanas? Only the red ones are any use to me, mind." },
     { id = "g_after", when = { questDone = TODO_QUEST("Red Linen Goods") }, text = "Hello again, my best supplier of thieves' laundry!" },
@@ -271,7 +271,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My water-bringer's back! Come on over, friend, for I've a basket of apples waiting, and they're the best on the vine this year." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Got any water? No? Then there's not much for us to talk about, is there." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Got any water? No? Then there's not much for us to talk about, is there." },
     { id = "g_thirst", text = "Got any water on you, friend? Farming's thirsty work out here." },
     { id = "g_again", when = { questDone = TODO_QUEST("Give Gerard a Drink") }, text = "My water-bringer! Have you got any more? I've got apples." },
   },
@@ -493,7 +493,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a vine-hand on Maclure vines for Maclure wages, and that's me, top to bottom." } },
+    background = { { id = "tp_bg", text = "Maclure vines, Maclure wages and my two hands between them; that's me, top to bottom." } },
     advice = { { id = "tp_ad", text = "Carry water, more than you think you'll need, and then a bit more." } },
     maybell_tommy = { { id = "tp_lovers", text = "I see things from the vines, but I don't say things, and that's how a vine-hand keeps his job." } },
     _none = { { id = "tp_none", text = "Couldn't say, friend. Have you got any water?" } },

@@ -1109,7 +1109,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     xdemon = {
-      lines = { { id = "xde_default", text = "I am a provisioner, and I know what everything costs. The demon's gift keeps us alive, and some of us pay for it with more than coin, and I have stopped adding up the account." } },
+      lines = { { id = "xde_default", text = "A provisioner knows what everything costs. The demon's gift keeps us alive, and some of us pay for it with more than coin, and I have stopped adding up the account." } },
       choices = {
         { text = "No life is worth that price.", next = "BACK", reply = "Easily said by someone with a life of {g:his|her} own to keep.", fx = { align = { light = 1 } } },
         { text = "Survival comes first. Everything else after.", next = "BACK", reply = "That is the Shen'dralar creed, near enough, though we would never write it down.", fx = { align = { light = -1 } } },
@@ -1441,7 +1441,7 @@ P:NPC {
     yleave = {
       lines = { { id = "ylv_default", text = "Here's a puzzle for you. The books here hold more of the Highborne's lost charms than any library in Kalimdor, and the elves who might guard them would only lock them away. Should knowledge like that be kept safe, or put to use?" } },
       choices = {
-        { text = "Lock it away. Highborne magic ruined the world.", next = "BACK", reply = "You sound like a Darnassian. I'll not argue, but I'll not stop.", fx = { align = { order = 1 } } },
+        { text = "Lock it away. Highborne magic ruined the world.", next = "BACK", reply = "That's Darnassian talk. I'll not argue, but I'll not stop.", fx = { align = { order = 1 } } },
         { text = "Use it. Knowledge locked up is wasted.", next = "BACK", reply = "Exactly what I tell myself, every night, in this damp room.", fx = { align = { order = -1 } } },
       },
     },
@@ -1537,7 +1537,7 @@ P:NPC {
       },
     },
     festival = {
-      lines = { { id = "f_default", text = "It is the time when we honour the elders and the ancestors who guide us, and when the Moonglade opens to all who come in peace. Those who seek us out carry the blessings of their kin into the new year." } },
+      lines = { { id = "f_default", text = "Now comes the time when we honour the elders and the ancestors who guide us, and when the Moonglade opens to all who come in peace. Those who seek us out carry the blessings of their kin into the new year." } },
       choices = {
         { text = "What blessings do the elders give?", next = "festival2" },
         { text = "Let me ask you about something else.", next = "BACK" },

@@ -494,7 +494,7 @@ P:NPC {
     },
     gloomy = {
       lines = {
-        { id = "gl_default", text = "I'm not unhappy, only patient, which looks much the same from outside. A mining trainer on a tree has a lot of time to wait, and very little stone to wait with." },
+        { id = "gl_default", text = "Don't mistake patience for unhappiness; they look much the same from outside. A mining trainer on a tree has a lot of time to wait, and very little stone to wait with." },
       },
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
@@ -698,6 +698,6 @@ P:NPC {
   topics = {
     advice = { { id = "tp_ad", text = "Salt your hides before they spoil, and keep your knife clean. Both are kinder than they sound." } },
     fel_moss = { { id = "tp_fel_moss", text = "The grells carry it out of the Fel Rock, and the beasts that eat near it go wrong. I can see it in their coats." } },
-    _none = { { id = "tp_none", text = "I don't know, I'm afraid. Ask someone who spends less time with hides." } },
+    _none = { { id = "tp_none", text = "That's past me, I'm afraid. Ask someone who spends less time with hides." } },
   },
 }

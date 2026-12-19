@@ -136,7 +136,7 @@ P:NPC {
       },
     },
     delgren_mind = {
-      lines = { { id = "dm_default", text = "Some of the elder ones think I've forgotten Elune, and they say so, usually when I'm in earshot. I haven't forgotten her at all, but Delgren speaks to me as an equal, and the elders never once have." } },
+      lines = { { id = "dm_default", text = "More than one elder thinks I've forgotten Elune, and they say so, usually when I'm in earshot. I haven't forgotten her at all, but Delgren speaks to me as an equal, and the elders never once have." } },
       choices = {
         { text = "Good teachers earn loyalty. You chose well.", next = "BACK", reply = "I would choose him again a hundred times. He taught me more in one season than my elders did in a century.", fx = { align = { honor = 1 } } },
         { text = "Your elders have a point. Remember who you are.", next = "BACK", reply = "I suppose, and I have never truly forgotten. But my elders never sat up with me through a fever, and he did.", fx = { align = { honor = -1 } } },

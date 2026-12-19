@@ -369,7 +369,7 @@ P:NPC {
       { id = "wy_2", text = "The Venture Company keeps digging further into Mulgore, and the High Chieftain keeps saying he'll handle it. I hope he does before they reach the plains my family hunts." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope my son's leg heals well enough that he can run with the herd again. That's all I want, and I pray to the Earth Mother for it every night." },
+      { id = "hp_1", text = "Let my son's leg heal well enough that he can run with the herd again. That's all I want, and I pray to the Earth Mother for it every night." },
       { id = "hp_2", text = "I'd like to see the Venture Company chased out of Mulgore for good, and their mine filled in with stones. Let the land heal over what they did." },
     },
     favor = {

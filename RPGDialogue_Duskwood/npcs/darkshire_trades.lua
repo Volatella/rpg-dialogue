@@ -310,7 +310,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more?" },
-        { id = "h_again2", text = "I'm only grinding an edge." },
+        { id = "h_again2", text = "This edge can wait a moment." },
       },
       choices = {
         { text = "Show me your weapons.", next = "BUSINESS" },

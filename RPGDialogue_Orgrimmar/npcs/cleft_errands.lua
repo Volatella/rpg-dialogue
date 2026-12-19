@@ -173,7 +173,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "Born in Draenor, raised in a camp, freed by Thrall, and walking ever since. It isn't much of a story, but it keeps me moving." } },
     advice = { { id = "tp_ad", text = "Keep your voice down in the Cleft, and keep your feet moving. Nobody stabs a man who isn't where they expected him to be." } },
-    _none = { { id = "tp_none", text = "I don't know that one, friend, and I've walked past nearly every conversation in this city." } },
+    _none = { { id = "tp_none", text = "That one's new to me, friend, and I've walked past nearly every conversation in this city." } },
   },
 }
 
@@ -336,7 +336,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I was a scribe for a shaman in the camps, which taught me to read human letters. I've found it more useful than any spell." } },
+    background = { { id = "tp_bg", text = "In the camps I scribed for a shaman, which taught me to read human letters. I've found it more useful than any spell." } },
     advice = { { id = "tp_ad", text = "Learn what your enemy fears about you, {class}, and then make sure there's nothing behind it." } },
     _none = { { id = "tp_none", text = "That's outside what I study. Ask a shaman, or a scout, or someone with more patience for rumour than I have." } },
   },
@@ -451,7 +451,7 @@ P:NPC {
       big = true,
       lines = { { id = "pr_default", text = "The old Horde conquered a world, recruit, and it was the demon blood that ruined us, not the strength. Take the demons away and keep the strength, and you have something the humans would never dare to cage again." } },
       choices = {
-        { text = "Then let the Horde be conquerors again.", next = "BACK", reply = "Now that's a recruit after my own heart. The Shattered Hand will remember you.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Then let the Horde be conquerors again.", next = "BACK", reply = "There speaks a recruit after my own heart. The Shattered Hand will remember you.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Thrall's caution kept us alive. I'll keep it.", next = "BACK", reply = "Kept us alive, aye, and kept us small. Keep it if you like, recruit, but don't come crying when the humans return.", fx = { align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

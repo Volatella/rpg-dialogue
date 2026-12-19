@@ -93,7 +93,7 @@ P:NPC {
       lines = { { id = "yrecog_x", text = "Now and then. The miller's son came up last week, and he didn't know me, and I didn't tell him. Should I have? Some of them are better off starting fresh." } },
       choices = {
         { text = "Tell them. They deserve their own past.", next = "BACK", reply = "Maybe so. I'll think on it, next time.", fx = { align = { order = -1 } } },
-        { text = "Say nothing. The Dark Lady needs soldiers, not mourners.", next = "BACK", reply = "Aye, that's the Executor's view. I suppose it's mine too.", fx = { align = { order = 1 } } },
+        { text = "Say nothing. The Dark Lady needs soldiers, not mourners.", next = "BACK", reply = "That's the Executor's view. I suppose it's mine too.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -473,7 +473,7 @@ P:NPC {
   topics = {
     executor_arren = { { id = "ytp_arren", text = "Executor Arren has the patience of a gravestone. I have less." } },
     pikes = { { id = "ytp_pikes", text = "A pike keeps a Scarlet horse at bay. A sword doesn't. I wish more recruits learned that." } },
-    background = { { id = "tp_bg", text = "I was a soldier before the plague and I am a soldier after it. Very little else about me is worth your time." } },
+    background = { { id = "tp_bg", text = "Before the plague I was a soldier, and after it I am a soldier still. Very little else about me is worth your time." } },
     scarlet_crusade = { { id = "tp_sc", text = "Zealots who would burn every one of us and call it mercy. Kill them when you find them." } },
     _none = { { id = "tp_none", text = "That isn't a matter for the watch. Take it to the Executor." } },
   },
@@ -866,7 +866,7 @@ P:NPC {
       },
       choices = {
         { text = "The shopkeepers say he signs their ledgers.", next = "w3_ledgers" },
-        { text = "Late is better than never, out here.", next = "BACK", reply = "Aye, that's the trouble. He's late enough that I start to think it's never, and then he turns up whistling." },
+        { text = "Late is better than never, out here.", next = "BACK", reply = "That's just the trouble. He's late enough that I start to think it's never, and then he turns up whistling." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1364,7 +1364,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "I'm a mountaineer of Ironforge, and that's all the name ye'll have from me. They took me on the road and chained me down here among the ale barrels, and nae a drop of it have they let me taste." },
+        { id = "h_default", text = "Mountaineer of Ironforge is all the name ye'll have from me. They took me on the road and chained me down here among the ale barrels, and nae a drop of it have they let me taste." },
         { id = "h_dwarf", when = { race = "Dwarf" }, text = "A dwarf, down here, and walking free! I'll nae ask how ye managed it, but if ye see Ironforge again, tell them a mountaineer held his tongue in Brill." },
       },
       again = {

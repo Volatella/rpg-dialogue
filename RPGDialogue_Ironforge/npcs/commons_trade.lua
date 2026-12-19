@@ -562,7 +562,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I couldnae say, but yer demon's starin' at my bread right now, an' I've seen an imp make off wi' a whole loaf from this counter, so somethin' must happen tae it. Buy yerself some proper food an' keep it in yer own pack, for ye look like ye need it more than that thing does." },
       },
       choices = {
-        { text = "Thank you. I'll look after myself better.", next = "BACK", reply = "Then I'll find ye a loaf too heavy for a wee thief tae carry. I've learned that lesson the hard way.", fx = { align = { light = 1 } } },
+        { text = "Thank you. I'll look after myself better.", next = "BACK", reply = "Good. I'll find ye a loaf too heavy for a wee thief tae carry. I've learned that lesson the hard way.", fx = { align = { light = 1 } } },
         { text = "My little companion eats what it likes, Bryllia.", next = "BACK", reply = "Then it'll eat it from yer pack an' no' my counter, love, or I'll be chargin' ye for every loaf that walks off on its own.", fx = { align = { light = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -964,7 +964,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Skulls I'll do, an' flames, but I'll no' stitch a demon's sigil onto good Ironforge cloth, so tell yer {pet} tae keep its eyes off my bolts, for it's lookin' like it's choosin' one. A lass asked me once, an' she couldnae tell me what the sigil meant, an' I'd wager that thing could, which is worse." },
       },
       choices = {
-        { text = "Then I'll ask for nothing you'd be ashamed of.", next = "BACK", reply = "Then I'll stitch ye somethin' fine. Good taste in yer line o' work is rarer than ye'd think in this city.", fx = { align = { light = 1 } } },
+        { text = "Then I'll ask for nothing you'd be ashamed of.", next = "BACK", reply = "In that case, I'll stitch ye somethin' fine. Good taste in yer line o' work is rarer than ye'd think in this city.", fx = { align = { light = 1 } } },
         { text = "The sigil was only thread, Lyesa. You'd be well paid for it.", next = "BACK", reply = "Paid or no', it's my thread an' my name on the hem, an' I'll no' have it on anythin' that makes good folk cross the street.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1248,7 +1248,7 @@ P:NPC {
       },
       choices = {
         { text = "Spies deserve whatever they get.", next = "BACK", reply = "Maybe they do. I'll no' ask, though, for a banker who knows too much soon finds she's no longer trusted.", fx = { align = { light = -1 }, learn = { "dark_iron" } } },
-        { text = "I hope they're treated justly, spies or not.", next = "BACK", reply = "I hope so too, an' I'll say so tae the guards if I'm asked, for even a spy deserves a fair hearin' before the quiet rooms.", fx = { align = { light = 1 }, learn = { "dark_iron" } } },
+        { text = "I hope they're treated justly, spies or not.", next = "BACK", reply = "As do I, an' I'll say so tae the guards if I'm asked, for even a spy deserves a fair hearin' before the quiet rooms.", fx = { align = { light = 1 }, learn = { "dark_iron" } } },
       },
     },
 

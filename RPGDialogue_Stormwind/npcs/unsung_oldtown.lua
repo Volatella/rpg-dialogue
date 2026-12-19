@@ -16,7 +16,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Soldier! I've a new greatsword in that's just your weight, and I'd love to see you swing it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Lift what you like, pay for what you take, and don't swing it near the window." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Right, then. Lift what you like, pay for what you take, and don't swing it near the window." },
     { id = "g_default", text = "Welcome! If you can lift it, I'll sell it to you, and if you can't, I'll sell it to you anyway." },
     { id = "g_back", when = { metBefore = true }, text = "Still swinging that blade with both hands, I hope." },
   },
@@ -88,7 +88,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "If you like, though most of my customers would rather have them sharpened than blessed. Still, a blessing can't hurt, and a soldier going into Westfall needs all the help he can get." } },
       choices = {
         { text = "Every blade that protects the innocent deserves a blessing.", next = "BACK", reply = "A fine thought, and I'll ask a priest to bless the next lot. Good for business, too.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A sharp edge does more than any blessing, Gerik.", next = "BACK", reply = "You sound like my customers, and I agree with you. Still, I'll take a blessing if it's free.", fx = { align = { light = -1 } } },
+        { text = "A sharp edge does more than any blessing, Gerik.", next = "BACK", reply = "Half my customers say the same, and I agree with them. Still, I'll take a blessing if it's free.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -351,7 +351,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "If it was already dead and nobody claimed it, yes, because leaving a good hide to rot is a waste, whatever your goddess says. If it was alive and you asked me nicely, I'd think about it, which is more than most would." } },
       choices = {
         { text = "Waste nothing. A hide put to use is the sensible way.", next = "BACK", reply = "There's a druid with sense. I'll show you how to take a hide clean.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Some beasts should go back to the soil whole, Maris.", next = "BACK", reply = "Then I'll not teach you, love, and you'll not stop me. We'll each keep our own way.", fx = { align = { order = -1 } } },
+        { text = "Some beasts should go back to the soil whole, Maris.", next = "BACK", reply = "I'll not teach you, love, and you'll not stop me. We'll each keep our own way.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -472,7 +472,7 @@ P:NPC {
     booty_bay = { { id = "tp_booty_bay", text = "The raptor hides that come up from Booty Bay are the toughest I've ever worked. I've no time for tourists, but I've time for anyone who brings me a raptor hide." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Darkmoon Faire's beast-keeper asked me to skin a dead bear once, and I did it for nothing, because it was the finest pelt I'd ever seen. I've not told anyone that till now." } },
     background = { { id = "tp_bg", text = "I've skinned since I was a girl on a farm in Elwynn. Now I teach it in the city, which pays better and smells worse." } },
-    _none = { { id = "tp_none", text = "I don't know and I don't much care, so is there anything else?" } },
+    _none = { { id = "tp_none", text = "No idea, and I don't much care, so is there anything else?" } },
   },
 }
 
@@ -955,7 +955,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back up the stairs again! I've a new recipe from a kitchen in Lakeshire, and I've been saving it for you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The recipes are on the shelf, and you can read them yourself without my help." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Up the stairs again, are you? The recipes are on the shelf, and you can read them yourself without my help." },
     { id = "g_default", text = "Up the stairs and you've found me! Recipes, friend, from every kitchen between here and Westfall." },
     { id = "g_back", when = { metBefore = true }, text = "Hungry again? Did you cook the last one, or are you still working up the courage?" },
   },
@@ -985,7 +985,7 @@ P:NPC {
       },
       choices = {
         { text = "Then sell me the Westfall recipe, Kendor, at your price.", next = "BACK", reply = "For you, my friend, a fair price, and a warning about the garlic.", fx = { align = { honor = 1 } } },
-        { text = "I'll just take what I need from the kitchen.", next = "BACK", reply = "Then I'll be watching my kitchen, my friend. Recipes taste better when they're bought.", fx = { align = { honor = -1 } } },
+        { text = "I'll just take what I need from the kitchen.", next = "BACK", reply = "I'll be watching my kitchen, my friend. Recipes taste better when they're bought.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Kendor.", next = "BACK" },
       },
     },
@@ -994,7 +994,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Nobody here has ever seen a moonberry, and the sailors who bring the juice drink it before they dock! I'd write a whole chapter on the things if I could only taste one fresh." } },
       choices = {
         { text = "I'll bring you some fresh moonberries next time I'm home.", next = "BACK", reply = "Would you? Splendid, my friend! I'll write the whole chapter in your honour.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Some flavours belong to Darnassus alone, Kendor.", next = "BACK", reply = "Then I'll dream about them, my friend, and keep the chapter blank.", fx = { align = { honor = -1 } } },
+        { text = "Some flavours belong to Darnassus alone, Kendor.", next = "BACK", reply = "Ah, I'll dream about them, my friend, and keep the chapter blank.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

@@ -18,7 +18,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Hail, friend! Come in, mind the step, and I'll show you my newest enchantment." },
-    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the step, and mind your manners." },
+    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. Hello, then. Mind the step, and mind your manners." },
     { id = "g_default", text = "Hail, traveler! What brings you to my doorstep? Mind the step; it's the one Lucan keeps meaning to fix." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you again! Come up, come up. Nothing's on fire today, which I'm counting as a good sign." },
     { id = "g_ench", when = { profession = "Enchanting" }, text = "You've got dust on your cuffs, the shimmery sort. A fellow enchanter! Sit down before you fall over from all that unmaking." },

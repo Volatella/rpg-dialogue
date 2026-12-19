@@ -198,7 +198,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, and your seams are holding nicely, I see. Do come in; I've a new dye I think you'll appreciate." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, my careless customer. Take your thread and your needles, and try not to bleed on them, as I've asked before." },
     { id = "g_default", text = "Thread, needles, dye. Do try not to bleed on any of it." },
-    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. I'd hoped someone in this town would learn to sew." },
+    { id = "g_back", when = { metBefore = true }, text = "Mm. You. I'd hoped someone in this town would learn to sew." },
     { id = "g_tailor", when = { profession = "Tailoring" }, text = "A tailor! Finally, someone who will appreciate the good thread." },
     { id = "g_scourge", when = { race = "Scourge" }, text = "One of ours. Hold still a moment and let me look at that seam along your jaw; I'd not have let it leave my table." },
   },
@@ -853,7 +853,7 @@ P:NPC {
     apple = {
       lines = { { id = "a_default", text = "Sour apple. Hm. There's a tree gone wild behind the church that nobody picks. I'd not thought of it, because I've been cooking from memory, and my memory's all salt and fat. Would it stand up to bear?" } },
       choices = {
-        { text = "Bear especially. It cuts the grease.", next = "BACK", reply = "Then I'll try it tonight on Krusk. If he's got nothing to complain of, I'll know you were right.", fx = { affinity = 1 } },
+        { text = "Bear especially. It cuts the grease.", next = "BACK", reply = "Bear, eh? I'll try it tonight on Krusk. If he's got nothing to complain of, I'll know you were right.", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1566,7 +1566,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again, love! You're still in one piece, so the rope and lamp oil must have done you right. What'll it be today?" },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Rope's on the left and oil's on the right, so I'll let you see yourself round." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. Yes. Welcome, I suppose. Rope's on the left and oil's on the right, so I'll let you see yourself round." },
     { id = "g_default", text = "Hello, love. Rope, lamp oil, waterskins, whatever you're short of. Have a look round." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, hello again! You're still in one piece, so the last lot must have done you." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Oh. Well. You're here, and you've a purse, and I'll serve you. But please be quick, because it frightens the children." },
@@ -2204,7 +2204,7 @@ P:NPC {
       big = true,
       lines = { { id = "quel2_1", text = "Return to what? The ones I served are dead, and those who live are hungry in a way that frightens me. Here I have a place, and a use, and no one asks what I mourn. You will have a view on whether a man owes his ruined country his return, so tell me." } },
       choices = {
-        { text = "He does. A people needs every hand to rebuild.", next = "BACK", reply = "That is the voice of duty, and I hear it most nights. I have not yet obeyed it.", fx = { align = { order = 1 } } },
+        { text = "He does. A people needs every hand to rebuild.", next = "BACK", reply = "Duty speaks with that voice, and I hear it most nights. I have not yet obeyed it.", fx = { align = { order = 1 } } },
         { text = "No. You owe the dead nothing but memory.", next = "BACK", reply = "So I have told myself. It is a relief, and a small shame, to hear it agreed with.", fx = { align = { order = -1 } } },
         { text = "Tell me about something else.", next = "BACK" },
       },
@@ -2219,7 +2219,7 @@ P:NPC {
     work2 = {
       lines = { { id = "work2_1", text = "I have not been. If I were, the house would say it had never heard my name, and that is correct and I agreed to it. Carlo Aurelius would be sent for me, or to finish what I had begun, and I should not know which until he arrived." } },
       choices = {
-        { text = "You speak of it calmly.", next = "BACK", reply = "It is the arrangement. One does not resent the terms one signed." },
+        { text = "You speak of it calmly.", next = "BACK", reply = "Such is the arrangement. One does not resent the terms one signed." },
         { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
@@ -2332,7 +2332,7 @@ P:NPC {
       },
       again = {
         { id = "hello_a1", text = "Mind yer elbow, friend." },
-        { id = "hello_a2", text = "I'm only stirrin', so talk away." },
+        { id = "hello_a2", text = "This pot only wants stirrin', so talk away." },
         { id = "hello_a3", text = "Aye?" },
       },
       choices = {
@@ -2426,7 +2426,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you, it's you, and you didn't step on anything! Come in, come in, I've reworked the third gear and you're the only one who'll appreciate it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Stay exactly where you are, please, because I've no wish to explain the third gear to you again." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Not you again. Stay exactly where you are, please, because I've no wish to explain the third gear to you again." },
     { id = "g_1", text = "Don't step there, that's armed, and don't step there either, that's drying, so really it's best if you stay exactly where you are and I come to you." },
     { id = "g_2", when = { profession = "Engineering" }, text = "An engineer! Finally, somebody who'll understand why the third gear is offset, because I've explained it to Smudge nine times and he only nods and offers me cheese." },
     { id = "g_3", when = { metBefore = true }, text = "Oh, it's you, good, you didn't set anything off last time, which puts you in the top third of visitors." },
@@ -2692,13 +2692,13 @@ P:NPC {
     teach2 = {
       lines = { { id = "teach2_1", text = "Then one cut, the same cut, a thousand times. They hate it. In the camps I watched warriors who had known a hundred techniques sit in the mud and forget every one. The single thing a body keeps is what it has done a thousand times. I give them that." } },
       choices = {
-        { text = "That is hard teaching, and good.", next = "BACK", reply = "It is the only kind that is still there on the worst day.", fx = { affinity = 1 } },
+        { text = "That is hard teaching, and good.", next = "BACK", reply = "Only that kind is still there on the worst day.", fx = { affinity = 1 } },
         { text = "Drill makes soldiers dull.", next = "BACK", reply = "Dull, and alive. I have met the other kind, briefly." },
         { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     orc = {
-      lines = { { id = "orc_1", text = "I was a blademaster's student before the Dark Portal, and a prisoner after the war. When the camps were broken I went north instead of west. I had no wish to be a soldier again. Lord Ravenholdt found me breaking horses in Strahnbrad, and asked what else I could break." } },
+      lines = { { id = "orc_1", text = "Before the Dark Portal I was a blademaster's student, and after the war a prisoner. When the camps were broken I went north instead of west. I had no wish to be a soldier again. Lord Ravenholdt found me breaking horses in Strahnbrad, and asked what else I could break." } },
       choices = {
         { text = "And you trust a lord of thieves?", next = "orc2" },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -3038,7 +3038,7 @@ P:NPC {
     garden2 = {
       lines = { { id = "garden2_1", text = "They walk a long while, and arrive where they started, somewhat scratched and much less sure of themselves. I do not build to kill. A confused intruder who goes home has a tale that keeps ten others away. Winstone has his own methods, at the second bend, and I do not ask." } },
       choices = {
-        { text = "A garden that teaches fear without blood.", next = "BACK", reply = "That is the design. I am glad it reads so clearly.", fx = { affinity = 1 } },
+        { text = "A garden that teaches fear without blood.", next = "BACK", reply = "That was the whole design. I am glad it reads so clearly.", fx = { affinity = 1 } },
         { text = "Thorns alone won't stop the Syndicate.", next = "BACK", reply = "No. They are only the first sentence. The house finishes the thought." },
         { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
@@ -3388,7 +3388,7 @@ P:NPC {
     },
     hide2 = {
       big = true,
-      lines = { { id = "hide2_1", text = "I'm a leather merchant. I was one alive, and I didn't rise from the grave to become a clerk in somebody's war. I'm loyal enough. I just do it from a distance. You'll say whether that's fair, I can see you want to." } },
+      lines = { { id = "hide2_1", text = "Leather's my trade. It was my trade alive, and I didn't rise from the grave to become a clerk in somebody's war. I'm loyal enough. I just do it from a distance. You'll say whether that's fair, I can see you want to." } },
       choices = {
         { text = "It's fair. No one owes their death to a cause.", next = "BACK", reply = "That's my view. I'd shake your hand, but two fingers are loose.", fx = { align = { order = -1 } } },
         { text = "It isn't. The Forsaken stand together or fall.", next = "BACK", reply = "So Darthalia would say. She's welcome to walk out here and say it.", fx = { align = { order = 1 } } },
@@ -3666,7 +3666,7 @@ P:NPC {
     x7_hears = {
       lines = {
         { id = "x7_hears_l", text = "I've been asking that since I rose, and you'd be the first to give me an answer. So go on: do you think anything hears them?" },
-        { id = "x7_hears_p", when = { class = "PRIEST" }, text = "You're a priest, so you're supposed to know, though I've found the priests know the least. Tell me honestly, then, not as the Undercity teaches it: does anything hear?" },
+        { id = "x7_hears_p", when = { class = "PRIEST" }, text = "Ah, a priest. You're supposed to know, then, though I've found the priests know the least. Tell me honestly, then, not as the Undercity teaches it: does anything hear?" },
       },
       choices = {
         { text = "Yes. I have to believe something does.", next = "x7_hears2", fx = { trait = { pious = 1 } } },
@@ -4095,7 +4095,7 @@ P:NPC {
       big = true,
       lines = { { id = "road3_1", text = "It's the watch I owe. Six, in the rain. I don't tire and I don't sleep, so I've no excuse to look away. Humbert says a sentry who never rests makes mistakes. I say the dead can't afford a second one. Which of us would you post on this road?" } },
       choices = {
-        { text = "You. Vigilance paid in full is no fault.", next = "BACK", reply = "Then I'll stay where I am.", fx = { align = { order = 1 } } },
+        { text = "You. Vigilance paid in full is no fault.", next = "BACK", reply = "Good. I'll stay where I am.", fx = { align = { order = 1 } } },
         { text = "Him. Even the dead need to stand down.", next = "BACK", reply = "Hm. I'll walk to the inn tonight, for an hour, and see if the road's still there after.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Let me ask about something else.", next = "BACK" },
       },

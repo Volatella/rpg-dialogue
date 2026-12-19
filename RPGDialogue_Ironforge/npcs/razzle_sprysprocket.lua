@@ -212,7 +212,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You're a great help, really great, and Ozzie says so too, when he's not on fire." },
+      { id = "dp_rg", text = "What a great help you are, really great, and Ozzie says so too, when he's not on fire." },
     },
     grievance = {
       { id = "dp_gv", text = "You've been unkind, and the gadgets don't like unkind people. Neither do I." },

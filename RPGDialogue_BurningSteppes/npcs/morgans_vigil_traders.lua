@@ -21,7 +21,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and back from the Steppes again! I've put your stool by the window, the one that isn't scorched." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll pour you a drink, since I pour for everyone, but I'll not keep count of whether you come back." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Evening. I'll pour you a drink, since I pour for everyone, but I'll not keep count of whether you come back." },
     { id = "g_default", text = "Sit, if you can find a stool that isn't scorched, and have something to drink before the ash gets in your throat." },
     { id = "g_back", when = { metBefore = true }, text = "You made it back! I always keep count of who comes back from the Steppes, and I'm glad to put another mark by your name." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "You can see the mountain glowing from here at night, so I keep my back to it and my lantern lit." },

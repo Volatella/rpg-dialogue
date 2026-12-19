@@ -468,7 +468,7 @@ P:NPC {
     },
     background = {
       { id = "tp_bg", text = "Stormwind sent me to count things, and I've been counting them here longer than I care to admit. Somebody has to, and the mages certainly won't.", next = "supplies" },
-      { id = "tp_bg2", text = "I'm a quartermaster, friend, and the story of a quartermaster is a list of what arrived and what didn't." },
+      { id = "tp_bg2", text = "The story of a quartermaster, friend, is a list of what arrived and what didn't." },
     },
     advice = { { id = "tp_ad", text = "Carry your own water in the Blasted Lands and twice what you think you'll need. Nothing out there is fit to drink, and the nights will take whatever warmth you've got left." } },
     nethergarde = { { id = "tp_nether", text = "The last Alliance roof between Stormwind and the Dark Portal, and I keep it standing one crate at a time.", next = "keep" } },
@@ -601,7 +601,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "The Portal itself is quiet, but the Dreadmaul ogres and the Shadowsworn cultists come and go around it at all hours, and nobody knows who sends them. A quiet pair of eyes on the cultists' camps would tell me more than another month of readings from this tower." } },
       choices = {
         { text = "I'll watch and report exactly what I see, Watcher.", next = "BACK", reply = "That's all I ask, and more than most give me. You'd be amazed how many soldiers come back from the Scar with a story about a demon the size of the keep.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll watch, and decide myself what's worth reporting.", next = "BACK", reply = "Then I'll weigh your reports accordingly, and you'll forgive me if I double-check them. Decisions are my job.", fx = { align = { order = -1 } } },
+        { text = "I'll watch, and decide myself what's worth reporting.", next = "BACK", reply = "Your reports will be weighed accordingly, and you'll forgive me if I double-check them. Decisions are my job.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Watcher.", next = "BACK" },
       },
     },
@@ -829,7 +829,7 @@ P:NPC {
           text = "Your people healed the land after the Legion's first war, the books say, and that was a war beside which this is a scratch. If anyone could, I'd wager on a druid of the Cenarion Circle, though I'd still wager small." },
       },
       choices = {
-        { text = "Any land can heal, given time.", next = "BACK", reply = "I hope so. If you ever plant that grove, I'll ride out every season and measure the saplings myself.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Any land can heal, given time.", next = "BACK", reply = "It's a fine thought. If you ever plant that grove, I'll ride out every season and measure the saplings myself.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Some wounds are meant to stay open, as warnings.", next = "BACK", reply = "Perhaps they are, and this one's a warning if ever there was. We watch it so nobody forgets.", fx = { align = { light = -1 } } },
       },
     },
@@ -878,7 +878,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "You're the most interesting person to come up these stairs in a year, and I've been taking notes, I'm afraid. Don't be alarmed; I take notes on everything I like." },
+      { id = "rg_1", text = "Nobody more interesting has come up these stairs in a year, and I've been taking notes, I'm afraid. Don't be alarmed; I take notes on everything I like." },
       { id = "rg_tone", when = { fondness = "tone" }, text = "You speak to me as if a scholar's time were worth something, and after years of soldiers rolling their eyes, I can't tell you what that means to me." },
       { id = "rg_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "There's a brightness about you that I feel in my scrying glass even when you're on the other side of the Keep. Khadgar wrote that the Light leaves its mark on the faithful, and I think I finally understand what he meant." },
       { id = "rg_mage", when = { class = "MAGE" }, text = "You handle the arcane with care and you don't show off, which is more than I can say for half the Kirin Tor. I'd have been glad of you as a study partner in Dalaran." },
@@ -1034,7 +1034,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Aye, we fight frae the sky, wi' a storm hammer thrown off a gryphon's back, an' the Bronzebeards fight frae behind a wall o' shields an' call it discipline. Both'll kill an orc, mind, but only one o' them has ever seen the orc's face frae above." } },
       choices = {
         { text = "Drill them till they hate you. A shield wall that hates you still holds.", next = "BACK", reply = "Ha! That's how the Bronzebeards do it, an' I'll no' argue it works. But ye'll never catch me in a shield wall.", fx = { align = { order = 1 } } },
-        { text = "Give me the sky and the hammer, and nobody's orders.", next = "BACK", reply = "Now that's a Wildhammer answer, an' I'd buy ye an ale for it if this keep had any worth drinkin'. The sky an' the hammer, aye.", fx = { align = { order = -1 } } },
+        { text = "Give me the sky and the hammer, and nobody's orders.", next = "BACK", reply = "Spoken like a Wildhammer, an' I'd buy ye an ale for it if this keep had any worth drinkin'. The sky an' the hammer, aye.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1430,7 +1430,7 @@ P:NPC {
     },
     op_alli_failed = {
       lines = {
-        { id = "opaf_default", text = "You're the first in this keep to say it without blushing. Shame is cheap, of course, and it rebuilds nothing, but I'll take it as a beginning." },
+        { id = "opaf_default", text = "No one else in this keep has said it without blushing. Shame is cheap, of course, and it rebuilds nothing, but I'll take it as a beginning." },
       },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
@@ -1864,7 +1864,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Oh, the Thunderbrews mind everythin', {g:lad|lass}. They'd say the stone's for minin', the ale's for drinkin' an' spirits are for orcs, but I'm stuck here starin' at the Portal, so I've stopped mindin' much." } },
       choices = {
         { text = "Khaz Modan's stone speaks to me. I'll not hide that.", next = "BACK", reply = "Ha! Then don't hide it, {g:lad|lass}, an' let the Thunderbrews grumble into their mugs. The stone's big enough for both of us.", fx = { align = { order = -1 } } },
-        { text = "I honour the old ways too. The spirits only add to them.", next = "BACK", reply = "Now that's a dwarf wi' sense, an' my uncle would stop grumblin' tae hear it. Mebbe.", fx = { align = { order = 1 } } },
+        { text = "I honour the old ways too. The spirits only add to them.", next = "BACK", reply = "That's dwarf sense, that is, an' my uncle would stop grumblin' tae hear it. Mebbe.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -2667,7 +2667,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a dwarf wi' a hammer, sore feet an' a pay chit three months late. Nothin' more to tell." } },
+    background = { { id = "tp_bg", text = "A hammer, sore feet an' a pay chit three months late; that's my whole story." } },
     advice = { { id = "tp_ad", text = "Oil yer buckles every night out here, or the dust will seize them by morning." } },
     dreadmaul = { { id = "tp_dreadmaul", text = "Ogres break things, an' I fix them. That's the Dreadmaul an' me, in one sentence." } },
     magni = { { id = "tp_magni", text = "The king's a good king. He'd know my pay's late, if anybody told him." } },

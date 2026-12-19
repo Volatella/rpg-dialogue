@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ach, it's you, an' welcome back. I was rough wi' ye once, but ye've more than earned a kind word from me since." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Aye, what? I'm busy, an' if Malin sent ye, ye can wait yer turn, same as last time, an' the time before that." },
     { id = "g_default", text = "Aye, what? I'm busy, an' if Malin sent ye, ye can still wait yer turn." },
-    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. I was rough wi' ye last time, an' I'll own it, so let's start again." },
+    { id = "g_back", when = { metBefore = true }, text = "Ach, it's ye again. I was rough wi' ye last time, an' I'll own it, so let's start again." },
     { id = "g_away", when = { away = 14 }, text = "Och, ye've been gone {away}, an' Malin's had me runnin' about the whole while. Sit, then, an' tell me ye're here tae help." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear somebody at the Pointe caught ye tellin' tales. I'll speak plain wi' ye, as I'd like ye tae speak wi' me, an' say that sort o' thing travels fast in a camp this size." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Word is ye talked someone round tae yer way o' thinkin'. Try it on me if ye like, but I'm a harder nut than most." },

@@ -65,7 +65,7 @@ P:Pool {
     { id = "yguardhammerfall4", when = { race = "Tauren" }, text = "A tauren this far east! Brumn Winterhoof camps on the hill to the north. He'll be glad to hear a voice from home." },
     { id = "yguardhammerfall5", when = { race = "Troll" }, text = "Darkspear, eh? The Witherbark in the hills are no kin of yours, I hope. They've been drumming every night." },
     { id = "xl_human", when = { race = "Human" }, text = "A human, inside Hammerfall. Mind your feet, and remember whose walls these are." },
-    { id = "xl_camps", text = "Some of the older warriors here wore chains in this very yard, so you'll forgive them if they don't smile at visitors." },
+    { id = "xl_camps", text = "More than a few of the warriors here wore chains in this very yard, so you'll forgive them if they don't smile at visitors." },
     { id = "l_default", text = "Thrall and Doomhammer broke this camp open and set our people free, and Doomhammer died for it, so we hold it in his name." },
   },
   choices = {

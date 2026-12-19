@@ -457,7 +457,7 @@ P:NPC {
     earth_mother = { { id = "tp_em", text = "Every hide is her gift, given through the beast. I thank them both when I cut." } },
     background = { { id = "tp_bg", text = "My mother tanned hides at Bloodhoof, and I learned at her side before I could walk properly." } },
     advice = { { id = "tp_ad", text = "Oil your leather before the rains, not after. Everyone learns that one the wet way." } },
-    _none = { { id = "tp_none", text = "I don't know, friend. I mostly know hides, and which hunters lie about them." } },
+    _none = { { id = "tp_none", text = "That's beyond me, friend. I mostly know hides, and which hunters lie about them." } },
   },
 }
 
@@ -547,7 +547,7 @@ P:NPC {
     w5_hardest2 = {
       lines = { { id = "w5_hardest2_l", text = "I sang to it. The low song, the one we sing to kodo calves in a storm. It did not understand the words, but it understood the slow breath. On the fourth day it put its head on my knee and slept. Its troll still sends me fish." } },
       choices = {
-        { text = "A song for every beast. That's your gift.", next = "BACK", reply = "It is the only gift I have, and the beasts seem to like it." },
+        { text = "A song for every beast. That's your gift.", next = "BACK", reply = "I have no other gift, and the beasts seem to like it." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -609,6 +609,6 @@ P:NPC {
     centaur = { { id = "tp_ce", text = "The Kolkar have taken more than one hunter from these stables. The beasts remember, even when we try not to." } },
     earth_mother = { { id = "tp_em", text = "She made the beasts gentle and the wind kind, and between the two of them my work is easy." } },
     background = { { id = "tp_bg", text = "I herded kodo for the Bloodhoof before Cairne brought us up here. The stables are only a smaller herd." } },
-    _none = { { id = "tp_none", text = "I don't know, but the kodo might. Ask her, if you're brave." } },
+    _none = { { id = "tp_none", text = "Not me, but the kodo might. Ask her, if you're brave." } },
   },
 }

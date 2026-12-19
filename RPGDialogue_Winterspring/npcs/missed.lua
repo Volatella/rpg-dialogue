@@ -320,7 +320,7 @@ P:NPC {
     everlook = { { id = "ytp_everlook", text = "Everlook's a goblin town with a goblin's prices. The ale is good, at least." } },
     lakeshire = { { id = "ytp_lakeshire", text = "Lakeshire's a pretty town on a lake. I'd give my boots to be there now." } },
     booty_bay = { { id = "ytp_booty_bay", text = "Booty Bay's where I made my first mistake. It's a good place for mistakes." } },
-    background = { { id = "tp_bg", text = "I'm a southerner who came north after easy money, and found it wasn't easy and wasn't much." } },
+    background = { { id = "tp_bg", text = "Easy money brought me north, and found it wasn't easy and wasn't much." } },
     _none = { { id = "tp_none", text = "You've got me there. Ask one of the goblins; they'll know, and they'll charge you." } },
   },
 }
@@ -436,7 +436,7 @@ P:NPC {
       choices = { { text = "May I ask you something else?", next = "BACK" } },
     },
     ride = {
-      lines = { { id = "r_default", text = "That is not mine to grant. Go to Rivern Frostwind at Frostsaber Rock, north of here, and expect to labour a long while for the sabers before one of them will carry you." } },
+      lines = { { id = "r_default", text = "A saber is not mine to grant. Go to Rivern Frostwind at Frostsaber Rock, north of here, and expect to labour a long while for the sabers before one of them will carry you." } },
       choices = { { text = "I'll seek Rivern out. Another question.", next = "BACK" } },
     },
     umbranse = {
@@ -651,7 +651,7 @@ P:NPC {
   topics = {
     thunder_bluff = { { id = "ytp_thunder_bluff", text = "Thunder Bluff is home. I will go back when I have learned what the snow has to teach." } },
     rilan = { { id = "ytp_rilan", text = "The Forsaken is a strange friend. He does not breathe, and he does not complain, and that is restful." } },
-    background = { { id = "tp_bg", text = "I am a hunter of Thunder Bluff, come to look upon beasts the plains never showed me." } },
+    background = { { id = "tp_bg", text = "I left Thunder Bluff to hunt, and to look upon beasts the plains never showed me." } },
     _none = { { id = "tp_none", text = "The wind has carried me no word of that. Perhaps they know in Everlook." } },
   },
 }

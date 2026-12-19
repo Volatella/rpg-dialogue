@@ -898,7 +898,7 @@ P:NPC {
     yhome = {
       lines = {
         { id = "yswguchiejinglepocket1", text = "Once every few seasons, if the company pays for the zeppelin. My mother runs a pawnshop on the docks there, and she still asks when I'm gonna get a real job. I tell her this is a real job, and she laughs." },
-        { id = "yswguchiejinglepocket2", when = { faction = "Horde" }, text = "You're a long way from Orgrimmar, pal. Don't worry, we sell to everyone, so long as the coin's good." },
+        { id = "yswguchiejinglepocket2", when = { faction = "Horde" }, text = "Long way from Orgrimmar, ain'tcha, pal? Don't worry, we sell to everyone, so long as the coin's good." },
       },
       choices = {
         { text = "Does she approve of Khole?", next = "ykhole" },
@@ -1058,7 +1058,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on my side of the stall again! Guchie owes me another silver, and you're my lucky charm, pal." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Bargains are still bargains, but don't expect me to throw in the bow for free." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's the tightwad. Bargains are still bargains, but don't expect me to throw in the bow for free." },
     { id = "g_default", text = "Hey, hey, Winter Veil bargains right here, pal! Guchie's got the fancy stuff, but I've got the stuff people actually buy." },
     { id = "g_back", when = { metBefore = true }, text = "You came back to my side of the stall! Guchie owes me a silver, she said you wouldn't." },
   },
@@ -1070,7 +1070,7 @@ P:NPC {
         { id = "ybswkholejinglepocket2", when = { class = "MAGE" }, text = "Don't you go makin' your own, pal. Frostbolt snowballs are bad for business." },
       },
       choices = {
-        { text = "A cheap gift sold honest is better than a dear one sold crooked.", next = "BACK", reply = "Now that's a philosophy I can sell, pal, and on a very tight margin too.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A cheap gift sold honest is better than a dear one sold crooked.", next = "BACK", reply = "Ha! A philosophy I can sell, pal, and on a very tight margin too.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Slip a broken toy into the pile; kids never complain.", next = "BACK", reply = "Kids always complain, buddy, and their mothers complain louder, and that's bad for business.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1172,7 +1172,7 @@ P:NPC {
     },
     e3_snow2 = {
       lines = {
-        { id = "e3_snow2_l0", text = "Now there's a valued customer thinkin' like a goblin! Guchie says nobody buys water, but I've a bucket marked \"Genuine Dun Morogh Meltwater\" goin' at a copper a cup, and the gnomes love it." },
+        { id = "e3_snow2_l0", text = "That's my valued customer, thinkin' like a goblin! Guchie says nobody buys water, but I've a bucket marked \"Genuine Dun Morogh Meltwater\" goin' at a copper a cup, and the gnomes love it." },
       },
       choices = {
         { text = "You'll be a trade prince yet. Something else.", next = "BACK" },
@@ -1615,7 +1615,7 @@ P:NPC {
     },
     ynever = {
       lines = {
-        { id = "yswsquirerowe3", text = "Then I'll keep waiting. Or I'll ride to Blackrock myself. The guards say a squire has no business going alone, and they're probably right. But someone should go." },
+        { id = "yswsquirerowe3", text = "I'll keep waiting, I suppose. Or I'll ride to Blackrock myself. The guards say a squire has no business going alone, and they're probably right. But someone should go." },
       },
       choices = {
         { text = "Go. Loyalty means not waiting forever.", next = "BACK", reply = "You understand. I'll ask the guard captain for leave tomorrow.", fx = { align = { honor = 1 } } },
@@ -1738,7 +1738,7 @@ P:NPC {
     windsor = { { id = "yswsquirerowe5", text = "The finest knight in Stormwind. He'll come home." } },
     blackrock = { { id = "yswsquirerowe6", text = "Where the marshal rode and never came back. A place of fire and dark iron." } },
     background = { { id = "tp_bg", text = "I've served the marshal since I was twelve. He taught me to ride, to fight and to keep my mouth shut in the keep." } },
-    _none = { { id = "tp_none", text = "I don't know, I'm sorry. The marshal would have known." } },
+    _none = { { id = "tp_none", text = "I couldn't say, I'm sorry. The marshal would have known." } },
   },
 }
 
@@ -2087,7 +2087,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I was a clerk in the Mage Quarter once. The circle offered more interesting work." } },
+    background = { { id = "tp_bg", text = "I clerked in the Mage Quarter once. The circle offered more interesting work." } },
     _none = { { id = "tp_none", text = "That isn't something we study down here. Try the library upstairs, in the Mage Quarter." } },
   },
 }
@@ -2582,7 +2582,7 @@ P:NPC {
       },
       choices = {
         { text = "They're defending their home. Honour that, even in battle.", next = "BACK", reply = "Aye, that's Brannoc talkin' through ye. I'll drink to him tonight.", fx = { align = { honor = 1 } } },
-        { text = "The Horde is the enemy. Show them no mercy.", next = "BACK", reply = "Aye, that's the soldier's creed. Brannoc'd have laughed at ye, but he'd have agreed.", fx = { align = { honor = -1 } } },
+        { text = "The Horde is the enemy. Show them no mercy.", next = "BACK", reply = "That's the soldier's creed, right enough. Brannoc'd have laughed at ye, but he'd have agreed.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

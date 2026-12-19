@@ -161,6 +161,6 @@ P:NPC {
     internment = { { id = "tp_internment", text = "The Darkspear never sat in the human camps, mon, but the orcs here did, and they don't talk about it. I see what the chains took from them, and it make me want a song even more." } },
     second_war = { { id = "tp_second_war", text = "The old orcs talk about the Second War like it was a feast, mon, and then they stop talking all at once. I think they lose more than they say." } },
     centaur = { { id = "tp_centaur", text = "The Kolkar centaur ride the western ridge, mon, and Lar Prowltusk, the scout down by Sen'jin, say they be planning something. If I live through this scorpid, I want to be there when he stop them." } },
-    _none = { { id = "tp_none", text = "I don't know that one, mon. Ask me about scorpids, because now I be an expert." } },
+    _none = { { id = "tp_none", text = "Never heard of dat, mon. Ask me about scorpids, because now I be an expert." } },
   },
 }

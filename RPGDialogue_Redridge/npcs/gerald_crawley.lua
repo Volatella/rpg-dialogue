@@ -149,6 +149,6 @@ P:NPC {
     magistrate_solomon = { { id = "tp_solomon", text = "He knows what I sell, in the way a magistrate knows things he'd rather not write down." } },
     gnolls = { { id = "tp_gnolls", text = "They've taken the hills, and my gatherers come home fewer every season." } },
     advice = { { id = "tp_ad", text = "Always wipe your blade before you sheathe it. You'd be surprised how many lose a finger to that." } },
-    _none = { { id = "tp_none", text = "I don't know, and if I did I'd charge you for it." } },
+    _none = { { id = "tp_none", text = "Wish I did, and if I did I'd charge you for it." } },
   },
 }

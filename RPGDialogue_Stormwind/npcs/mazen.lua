@@ -471,7 +471,7 @@ P:NPC {
     },
     xdone_tired = {
       lines = {
-        { id = "xdt_default", text = "Then I'll write him tonight, and I'll send a book he didn't ask for, something with no portals in it at all, perhaps a nice history of Lordaeron's orchards. A man needs something to read that isn't the end of the world." },
+        { id = "xdt_default", text = "I'll write him tonight, then, and I'll send a book he didn't ask for, something with no portals in it at all, perhaps a nice history of Lordaeron's orchards. A man needs something to read that isn't the end of the world." },
       },
       choices = {
         { text = "He'd like that.", next = "BACK" },
@@ -488,7 +488,7 @@ P:NPC {
       },
       fail = {
         { id = "f1", text = "That's most generous, but I've read enough courtly letters to recognise the form, and it's generally followed by a request to borrow something. Nothing leaves this room, I'm afraid." },
-        { id = "f2", text = "I'm a polite man, so I'll say thank you, but I'd be happier with an honest question about the books. Compliments make me lose my place." },
+        { id = "f2", text = "Politeness obliges me to say thank you, but I'd be happier with an honest question about the books. Compliments make me lose my place." },
       },
     },
     taunt = {
@@ -504,7 +504,7 @@ P:NPC {
     intimidate = {
       success = {
         { id = "s1", text = "Oh dear, please, there's no call for that, and do mind the stack by the door. I'll tell you what you want to know, only kindly step back from the folios." },
-        { id = "s2", text = "I'm a scholar, you understand, and I've never claimed to be brave. Ask your question, and I'll answer it as fully as I can, if you'll stop looking at me like that." },
+        { id = "s2", text = "Scholarship has never required bravery, you understand, and I've never claimed any. Ask your question, and I'll answer it as fully as I can, if you'll stop looking at me like that." },
       },
       fail = {
         { id = "f1", text = "I catalogue works on the Burning Legion before breakfast, so I'm afraid a raised voice doesn't trouble me as it once might have. Sit down, please, before you knock something over." },
@@ -524,7 +524,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "You're the first person in months who's asked me a question and stayed for the whole answer, which, as you've noticed, can be quite a long time. That alone puts you very high in my estimation." },
+      { id = "rg_1", text = "It's been months since anyone asked me a question and stayed for the whole answer, which, as you've noticed, can be quite a long time. That alone puts you very high in my estimation." },
       { id = "rg_2", text = "Reliable, {name}, that's what you are, and in my experience it's far rarer than brilliance. Brilliant people lose essays in swamps, and reliable people bring them back." },
       { id = "rg_mage", when = { class = "MAGE" }, text = "I think you've a proper respect for what's written down, which is more than I can say for half the Academy. Khadgar always said a mage who won't read is just a candle with ambitions." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "There's a sort of calm about you that I don't often meet among people who carry swords. I find I stop fretting for nearly a whole minute when you're in the library." },
@@ -551,7 +551,7 @@ P:NPC {
       { id = "wy_3", text = "I worry about the Dark Portal, honestly, more than anyone in the Keep seems to. Khadgar wrote that a door once opened is never truly shut, and he was right about nearly everything." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to meet Khadgar one day, though I know it's a foolish hope and he's very likely gone for good. I'd just like to tell him his essays were safe with me, eventually, after a small incident with some swamp plants." },
+      { id = "hp_1", text = "I'd love to meet Khadgar one day, though I know it's a foolish hope and he's very likely gone for good. I'd just like to tell him his essays were safe with me, eventually, after a small incident with some swamp plants." },
       { id = "hp_2", text = "I hope to see the Academy's library properly catalogued before I die, every book in its place and every dangerous one in a box with three locks. I estimate I need another forty years." },
       { id = "hp_3", text = "I'd like the Academy to open its doors to ordinary children who want to read, not only to nobles' sons. I learned my letters above a bookbinder's shop, and look how I turned out, which is to say, harried but happy." },
     },
@@ -569,7 +569,7 @@ P:NPC {
       { id = "nt_2", text = "I opened one of the forbidden books once, as a young man, just to see. I read a single line, and I've never forgotten it, and I've never told anyone what it said, and I never will." },
     },
     grievance = {
-      { id = "gv1", text = "I'm a polite man, and I'm being polite about this, but I'd rather you didn't touch the books. Any of them. Ever again, if possible." },
+      { id = "gv1", text = "Do forgive me, and I say this politely, but I'd rather you didn't touch the books. Any of them. Ever again, if possible." },
       { id = "gv_wronged", when = { grudge = "wronged" }, text = "You called the Academy a dusty attic for frightened clerks. Some of us are frightened, yes, but only because we've read what's in here." },
       { id = "gv_values", when = { grudge = "values" }, text = "You want knowledge for what it can do for you, and you don't care what it costs. Khadgar warned about people like that, and I copied out every word." },
       { id = "gv_tone", when = { grudge = "tone" }, text = "You speak to me as though I were a shopkeeper who'd misplaced your order. I am the keeper of this library, and I'd like to be treated as one." },

@@ -290,7 +290,7 @@ P:NPC {
       lines = { { id = "ca_default", text = "I once saw a warlock lose his voice for a year over a single misplaced syllable. Every spell we cast is a contract, you see, and the other party reads the small print far more closely than we do." } },
       choices = {
         { text = "Then the rules are worth keeping exactly.", next = "BACK", reply = "Exactly, and I'll make a warlock of you yet. Read every syllable twice.", fx = { align = { order = 1 } } },
-        { text = "Rules are for those without the will to bend them.", next = "BACK", reply = "Then I'll remember your name when you lose your voice, and I'll write it on my list of cautionary tales.", fx = { align = { order = -1 } } },
+        { text = "Rules are for those without the will to bend them.", next = "BACK", reply = "I'll remember your name, then, the day you lose your voice, and I'll write it on my list of cautionary tales.", fx = { align = { order = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -338,7 +338,7 @@ P:NPC {
     },
 
     before = {
-      lines = { { id = "be_default", text = "I was a tutor to a merchant's children in the capital, teaching letters and sums. The work hasn't changed much, except that my current pupils are more likely to set the room on fire." } },
+      lines = { { id = "be_default", text = "Before all this, I tutored a merchant's children in the capital, teaching letters and sums. The work hasn't changed much, except that my current pupils are more likely to set the room on fire." } },
       choices = {
         { text = "Do you miss the children?", next = "before_miss" },
         { text = "Let's talk about something else.", next = "BACK" },
@@ -410,7 +410,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I was a tutor to a merchant's children, teaching letters and sums. I still teach letters, though the sums have grown darker." } },
+    background = { { id = "tp_bg", text = "In life I taught a merchant's children their letters and sums. I still teach letters, though the sums have grown darker." } },
     advice = { { id = "tp_ad", text = "Read every word twice and say it once, because the Nether doesn't take corrections." } },
     _none = { { id = "tp_none", text = "I don't teach that, and I make a point of not guessing about what I don't teach." } },
   },
@@ -1034,7 +1034,7 @@ P:NPC {
       },
     },
     lake_now = {
-      lines = { { id = "ln_default", fx = { learn = { "dalaran" } }, text = "I don't know, and I've not been brave enough to go and look. I'm told the citadel's behind a great violet dome now, and I like to imagine the school's still there with its door locked, waiting for the spring term." } },
+      lines = { { id = "ln_default", fx = { learn = { "dalaran" } }, text = "I couldn't say, and I've not been brave enough to go and look. I'm told the citadel's behind a great violet dome now, and I like to imagine the school's still there with its door locked, waiting for the spring term." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     kaelystia = {

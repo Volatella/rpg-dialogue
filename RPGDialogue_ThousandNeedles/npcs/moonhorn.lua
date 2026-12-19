@@ -149,7 +149,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a brave of Freewind Post, posted to the lift. It isn't glorious, but every caravan that comes up safely passes me first, and I count that for something." } },
+    background = { { id = "tp_bg", text = "Freewind Post sets its braves to many tasks, and mine is the lift. It isn't glorious, but every caravan that comes up safely passes me first, and I count that for something." } },
     advice = { { id = "tp_ad", text = "Never stand with your back to a canyon in the Needles. Something's always climbing up it, and it's rarely friendly." } },
     grimtotem = { { id = "tp_grim", text = "Tauren who'd rather we weren't here. Watch them, and don't let them get behind you." } },
     centaur = { { id = "tp_centaur", text = "The Galak raid from the south, and they grow bolder every season. I warn every traveller who comes up the lift, and I hope they listen." } },

@@ -327,7 +327,7 @@ P:NPC {
       },
       choices = {
         { text = "Then digging up Uldaman is the dwarves' birthright.", next = "BACK", reply = "Aye, an' Ironband an' the League would cheer ye for sayin' so. Just remember it's my gate the birthright comes crawlin' through.", fx = { align = { order = 1 } } },
-        { text = "Some vaults are sealed for good reason.", next = "BACK", reply = "Now there's a thought I've had on a dark night or two. Don't let Prospector Ironband hear ye say it, though, or ye'll get a lecture.", fx = { align = { order = -1 } } },
+        { text = "Some vaults are sealed for good reason.", next = "BACK", reply = "Aye, a thought I've had on a dark night or two. Don't let Prospector Ironband hear ye say it, though, or ye'll get a lecture.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Cobbleflint.", next = "BACK" },
       },
     },

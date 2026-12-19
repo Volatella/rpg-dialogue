@@ -374,7 +374,7 @@ P:NPC {
         { id = "xs_default", text = "So you saw what I only read about, and I'll not ask you to tell it. If the Citadel ever opens its doors again, I hope you're first through them, and if it doesn't, there's a chair here." },
       },
       choices = {
-        { text = "I'll go back. Dalaran was home.", next = "BACK", reply = "I hope you do, and I hope they deserve you when you get there. Dalaran was home to a great many of us once.", fx = { align = { honor = 1 } } },
+        { text = "I'll go back. Dalaran was home.", next = "BACK", reply = "Do go, and I hope they deserve you when you get there. Dalaran was home to a great many of us once.", fx = { align = { honor = 1 } } },
         { text = "I won't. Dalaran shut me out; I'll build elsewhere.", next = "BACK", reply = "I can't blame you for that, though it grieves me. Build well, then, and build somewhere they'll be glad of you.", fx = { align = { honor = -1 } } },
       },
     },

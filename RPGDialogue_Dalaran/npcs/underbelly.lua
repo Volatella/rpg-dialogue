@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Neighbour! Great to see ya! For you, I've got the good stuff under the counter, and I mean the really good stuff." },
-    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Shop's open, prices are up, and no, that's not a coincidence." },
+    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Tch. You. Shop's open, prices are up, and no, that's not a coincidence." },
     { id = "g_default", text = "Hey there, neighbour! Lotta ruckus today, huh? Great day for business, though, if you know where the good stuff landed." },
     { id = "g_back", when = { metBefore = true }, text = "Hey, pal, you're back! Still lookin' around, or lookin' for me? 'Cause only one of those does anything for my margins." },
     { id = "g_away", when = { away = 14 }, text = "Hey, neighbour, back after {away} away! I've rescued a whole lotta stuff since you left, and some of it's even for sale, at a very reasonable markup." },

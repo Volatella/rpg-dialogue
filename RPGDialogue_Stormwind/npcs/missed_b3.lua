@@ -191,7 +191,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello! You're nice, and you're not poking me, so you can walk with us if you like." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. You're nearly as annoying as Twain, and he's very annoying." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ugh, you. You're nearly as annoying as Twain, and he's very annoying." },
     { id = "g_default", text = "Hello. We've been walking forever, and Twain keeps poking me, and Miss Danna won't do anything about it." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, hi! We're still walking, and he's still poking me." },
   },
@@ -566,7 +566,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again! You're the only person who understands about the Mage Tower." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. You never took me to see the tower, so I'm not talking to you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. You never took me to see the tower, so I'm not talking to you." },
     { id = "g_default", text = "Hello. Do you know when we're going to see the sparkly Mage Tower, because Miss Danna won't say?" },
     { id = "g_back", when = { metBefore = true }, text = "Hello again. We still haven't been to the tower." },
   },
@@ -1059,7 +1059,7 @@ P:NPC {
   },
   topics = {
     background = { { id = "tp_bg", text = "I live near the canals, and I fish with Justin and Brandon whenever we're let out." } },
-    _none = { { id = "tp_none", text = "I don't know. Ask Justin; he'll make something up." } },
+    _none = { { id = "tp_none", text = "Dunno. Ask Justin; he'll make something up." } },
   },
 }
 

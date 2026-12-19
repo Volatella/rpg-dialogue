@@ -196,7 +196,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite customer! I've a tin o' the bright lures put by, an' Warg's no' allowed tae see them." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Pay for the bait this time before ye go wanderin' off down the shore wi' it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ach, you. Pay for the bait this time before ye go wanderin' off down the shore wi' it." },
     { id = "g_default", text = "I'm Khara Deepwater, an' I sell fishin' supplies, but I've a lot o' chores today, so what can I get ye?" },
     { id = "g_back", when = { metBefore = true }, text = "Lost another lure tae the big one, have ye? Everyone does." },
     { id = "g_clip", when = { questActive = TODO_QUEST("Silver of the Waves") }, text = "Ye've somethin' in yer hand that's glintin' like a fish scale, an' I'd know that glint anywhere." },
@@ -607,9 +607,9 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "I know this gate, an' what's behind it, an' who's tried tae get through. That's enough for anyone." } },
-    background = { { id = "tp_bg", text = "I'm a Thelsamar Mountaineer, an' the gate's been mine since I came back from the Gorge without my axe." } },
+    background = { { id = "tp_bg", text = "The gate's been mine since I came back from the Gorge without my axe." } },
     advice = { { id = "tp_ad", text = "Go round through the Badlands. Ye'll get there slower, but ye'll get there." } },
     dark_iron = { { id = "tp_di", text = "The Dark Irons would come up this pass in a heartbeat if I let them, so I don't." } },
-    _none = { { id = "tp_none", text = "I'm a gate guard, friend, no' a scholar. Ask me about the gate, an' I'll still say no." } },
+    _none = { { id = "tp_none", text = "That's a scholar's question, friend, an' I guard a gate. Ask me about the gate, an' I'll still say no." } },
   },
 }

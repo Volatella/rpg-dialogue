@@ -235,7 +235,7 @@ P:NPC {
     xjustice = {
       lines = { { id = "xjustice_default", text = "It is the only kind the glade can afford. If we judged who struck first, we would become a court, and then a side. Some of my fellows think we should judge. What do you think?" } },
       choices = {
-        { text = "Hold both alike. Neutrality must be blind.", next = "BACK", reply = "That is the Circle's way, and mine.", fx = { align = { order = 1 } } },
+        { text = "Hold both alike. Neutrality must be blind.", next = "BACK", reply = "So the Circle holds, and so do I.", fx = { align = { order = 1 } } },
         { text = "Judge them. The guilty should answer for it.", next = "BACK", reply = "A fair heart, but a dangerous road for the glade.", fx = { align = { order = -1 } } },
       },
     },
@@ -253,7 +253,7 @@ P:NPC {
     },
 
     hello = {
-      lines = { { id = "h_default", text = "I am a warden of the Cenarion Circle, and Moonglade is under the Circle's protection. Whoever draws a blade on a guest here answers to us, whatever banner they march under." } },
+      lines = { { id = "h_default", text = "Moonglade is under the Cenarion Circle's protection, and I am one of its wardens. Whoever draws a blade on a guest here answers to us, whatever banner they march under." } },
       again = { { id = "h_again", text = "Something more? Speak; I am listening, and I am watching." } },
       choices = {
         { text = "Have you ever had to stop a fight?", next = "xfight" },

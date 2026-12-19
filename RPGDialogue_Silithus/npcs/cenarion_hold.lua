@@ -560,12 +560,12 @@ P:NPC {
     emerald_dream = { { id = "tp_emerald_dream", text = "The druids of the Circle walk in the Dream, and some of them say the Dream is uneasy. I have no time for dreams, not while my wife is missing." } },
     thrall = { { id = "tp_thrall", text = "The Horde sends its warriors here as the Alliance does, and they fight beside us against the swarm. I am grateful, and I keep them on opposite sides of the Hold." } },
     _gated = {
-      { id = "gt1", text = "That is not a matter I will speak of with one I scarcely know, and I ask that you not press me. Perhaps in time." },
+      { id = "gt1", text = "I will not speak of that with one I scarcely know, and I ask that you not press me. Perhaps in time." },
       { id = "gt2", text = "Forgive me, but I keep that to myself, and to those who have earned this Hold's trust. You have not yet had the chance." },
     },
     _none = { { id = "tp_none", text = "That lies outside my reports. Larksbane or the Wildmanes might know, Elune willing." } },
     regard = {
-      { id = "rg_1", text = "You are one of the few who come back from the desert still themselves, {name}, and I have learned to value that above any sword." },
+      { id = "rg_1", text = "Few come back from the desert still themselves, {name}, but you do, and I have learned to value that above any sword." },
       { id = "rg_2", text = "You listen when I speak of the hives, and you do not look away when I speak of my wife. Few in the Hold can manage both, and I am grateful for it." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You have gone where I could not send my own Sentinels and come back with the truth, however hard it was. I do not forget a debt like that, and I do not intend to." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "There is something of Elune's light about you, and in this desert I notice it the way a thirsty man notices water. Natalia would have seen it in you at once." },
@@ -588,7 +588,7 @@ P:NPC {
       { id = "wy_2", text = "That Darnassus will not see what is gathering here until it is too late. I have written to the Arch Druid until my ink ran dry, and the answers grow shorter each time." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to bring her home, whatever is left of her, and lay her somewhere green beneath the moon. After that I would be content to hold this wall until I fall." },
+      { id = "hp_1", text = "Elune willing, I will bring her home, whatever is left of her, and lay her somewhere green beneath the moon. After that I would be content to hold this wall until I fall." },
       { id = "hp_2", text = "That the Scarab Wall holds for another thousand years, and that no one in this Hold ever has to learn what lies behind it." },
     },
     favor = {
@@ -685,7 +685,7 @@ P:NPC {
     },
     op_magni_r4 = {
       lines = {
-        { id = "op_magni_r4", text = "Now that's a Bronzebeard talkin'! I'll raise my next mug to him, and to ye." },
+        { id = "op_magni_r4", text = "Spoken like a Bronzebeard! I'll raise my next mug to him, and to ye." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -704,7 +704,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Not to yer arm, but maybe to yer head, because I've watched silithid fight like they'd gone mad around them, and I'd not like to learn what that hum does to a body standing too close. If ye're holding a line near the crystals, keep yer wits about ye and yer shield up." } },
       choices = {
-        { text = "A clear head holds the line. I'll keep my discipline.", next = "BACK", reply = "Aye, that's the way, an' if ye feel the hum in your teeth, step back, because that's when the madness starts.", fx = { align = { order = 1 } } },
+        { text = "A clear head holds the line. I'll keep my discipline.", next = "BACK", reply = "Just so, an' if ye feel the hum in your teeth, step back, because that's when the madness starts.", fx = { align = { order = 1 } } },
         { text = "Let the madness come. Fury's served me well enough.", next = "BACK", reply = "It might serve ye well against an orc, but against the crystals it'll serve ye up tae the bugs on a plate.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -997,7 +997,7 @@ P:NPC {
   },
   topics = {
     grievance = {
-      { id = "gv1", text = "I'm a patient dwarf, friend, and ye've worn that patience down to the bedrock. I'll say no more than that." },
+      { id = "gv1", text = "Patience is a dwarf's whole trade, friend, an' ye've worn mine down to the bedrock. I'll say no more than that." },
       { id = "gv_wronged", when = { grudge = "wronged" }, text = "Ye laughed at the hum like I was a daft old woman talkin' to rocks. I am talkin' to rocks, but I'm not daft, an' ye might have listened." },
       { id = "gv_values", when = { grudge = "values" }, text = "Ye smash things to see what's inside them, an' then ye leave the pieces lying. That's no way to treat a desert, nor a dig site." },
       { id = "gv_tone", when = { grudge = "tone" }, text = "Ye talk to me like I'm a hired digger with a pick. I've a doctorate from the Hall of Explorers, if it matters to ye, an' it should." },
@@ -1053,7 +1053,7 @@ P:NPC {
       { id = "wy_2", text = "That Natalia heard somethin' in the stones I taught her to listen to. If I started her down that road, I'll carry it to my grave." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to go home to Ironforge wi' a book under my arm the Explorers' League cannae ignore. An' then I hope to sleep for a month somewhere wi' proper stone overhead." },
+      { id = "hp_1", text = "Someday I'll walk home to Ironforge wi' a book under my arm the Explorers' League cannae ignore. An' then I hope to sleep for a month somewhere wi' proper stone overhead." },
       { id = "hp_2", text = "That one day the hum stops, an' I can say I was wrong about all of it. I'd be glad to be wrong, an' that's no' a thing a scholar says lightly." },
     },
     favor = {
@@ -1557,7 +1557,7 @@ P:NPC {
       },
     },
     cmd_worry = {
-      lines = { { id = "cw_default", text = "I'm the Captain of his guard; worry is the job. The rest is none of your business, and mostly none of mine." } },
+      lines = { { id = "cw_default", text = "Worry is the job when you captain a man's guard. The rest is none of your business, and mostly none of mine." } },
       choices = {
         { text = "What are you really guarding him from, Captain?", tag = "Persuade", next = "vish_cmd",
           check = { pass = { any = { { disposition = { min = 65 } }, { questDone = TODO_QUEST("Into The Maw of Madness") }, { class = "ROGUE" } } } },
@@ -1623,7 +1623,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "I know who comes and goes, and what they say when they think the tower's empty. Ask." } },
-    background = { { id = "tp_bg", text = "I'm the Captain of the Guard, and I've served the kaldorei long enough to lose my eyes to it. That's all the story you need." } },
+    background = { { id = "tp_bg", text = "I've captained the guard here, and served the kaldorei long enough to lose my eyes to it. That's all the story you need." } },
     advice = { { id = "tp_ad", text = "Bring proof. Everyone at this fort has heard enough stories to last a thousand years." } },
     natalia = { { id = "tp_natalia", text = "The Commander's wife. Don't bring her up with him unless you've news.", next = "cmd" } },
     silithid = { { id = "tp_silithid", text = "They don't sleep, they don't retreat, and they don't stop. Neither do we." } },
@@ -1681,7 +1681,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep it outside. Your kitchen deserves some peace.", next = "BACK", reply = "Bless you, dear, and I'll save you a honey cake, which you can eat outside with your little friend if you like.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "It has a mind of its own. I can't promise anything.", next = "BACK", reply = "Then I'll keep a bucket of water by the stove, dear, and a very close eye on the honey cakes.", fx = { align = { order = -1 } } },
+        { text = "It has a mind of its own. I can't promise anything.", next = "BACK", reply = "Well, I'll keep a bucket of water by the stove, dear, and a very close eye on the honey cakes.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1928,7 +1928,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's you, pal! Noggle's sleepin' like a baby, so you're still my favourite customer by a mile." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Noggle's still breathin', no thanks to you, pal, so what are ya after this time?" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well, well, look who it is. Noggle's still breathin', no thanks to you, pal, so what are ya after this time?" },
     { id = "g_default", text = "Beetix Ficklespragg, at your service, pal, and if you've got a strong stomach, I've got work that pays. It's mostly venom sacs, so don't wear your good gloves, because I don't cover laundry." },
     { id = "g_back", when = { metBefore = true }, text = "Hey, it's you, pal! Noggle's still breathing, so you're still my favourite customer." },
     { id = "g_saved", when = { questDone = TODO_QUEST("Noggle's Last Hope") }, text = "Look at him, sleeping like a baby, pal. A baby who owes me a fortune in antidotes, but still." },
@@ -1982,7 +1982,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Only if you start charging, pal, and then we'd have to talk about splitting the market. Between you and me, the venom out of those stingers is nasty stuff, and if your Light or your loa can ease Noggle where my potions can't, I'll call it a fair trade and a cheap one." } },
       choices = {
-        { text = "I'll tend Noggle for nothing. Keep your potions for others.", next = "BACK", reply = "You're a better person than I am, pal, and I'll tell Noggle that, though he'll probably try to bill you.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll tend Noggle for nothing. Keep your potions for others.", next = "BACK", reply = "You're a better person than me, pal, and I'll tell Noggle that, though he'll probably try to bill you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My healing has a price too, Beetix. Name your cut.", next = "BACK", reply = "Ha, a fellow professional, and I respect that, pal, so let's call it ten percent and a free bandage.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -2009,7 +2009,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xlock_default", text = "I don't know, pal, so I'm askin', and I'm desperate enough to try anything that won't kill him faster. And if your trick costs extra, it's going on Noggle's tab." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I don't know, pal, so I'm askin', and I'm desperate enough to try anything that won't kill him faster, even with your demon breathin' on the back of my neck. And if your trick costs extra, it's going on Noggle's tab, and so does anything that thing knocks over." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Beats me, pal, so I'm askin', and I'm desperate enough to try anything that won't kill him faster, even with your demon breathin' on the back of my neck. And if your trick costs extra, it's going on Noggle's tab, and so does anything that thing knocks over." },
       },
       choices = {
         { text = "I won't experiment on your cousin. It's too risky.", next = "BACK", reply = "That's sensible, pal, and probably right, though I was hoping someone would say yes so I didn't have to.", fx = { affinity = 1, align = { light = 1 } } },

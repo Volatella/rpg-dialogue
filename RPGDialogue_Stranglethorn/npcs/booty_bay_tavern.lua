@@ -409,7 +409,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpriest_default", text = "Every week or so, usually the night before a job and never the morning after. I tell them to go and see a priest, and now one's come to see me, so you can tell me whether the Light keeps a separate ledger for rogues." } },
       choices = {
-        { text = "The Light forgives anyone who asks in earnest.", next = "BACK", reply = "I hope you're right, and I send them to you with that hope. They usually come back lighter in the pocket and the conscience.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "The Light forgives anyone who asks in earnest.", next = "BACK", reply = "Pray you're right, because I send them to you with that hope. They usually come back lighter in the pocket and the conscience.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "The Light doesn't trouble itself with tavern sins.", next = "BACK", reply = "You'd be surprised what the Light troubles itself with, from what my students tell me. They come back looking haunted.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -419,7 +419,7 @@ P:NPC {
       lines = { { id = "xwar_default", text = "Where to stand, mostly, which is never where the enemy expects you to be. A warrior who learns to watch the doors as well as the blade lives twice as long, and that lesson I'll give away for nothing." } },
       choices = {
         { text = "I'll face my enemy where he can see me.", next = "BACK", reply = "Brave, and I've buried braver, friend. Learn the doors anyway, for the day he brings friends.", fx = { align = { honor = 1 } } },
-        { text = "Watching the doors is just sense. I'll learn it.", next = "BACK", reply = "Now there's a warrior I like to train, one who knows the doors matter. You'll live longer than most of your sergeants.", fx = { align = { honor = -1 } } },
+        { text = "Watching the doors is just sense. I'll learn it.", next = "BACK", reply = "That's the kind of warrior I like to train, one who knows the doors matter. You'll live longer than most of your sergeants.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -514,7 +514,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Say it quickly, then, because I'm not here for the company, and certainly not for yours." },
     { id = "g_corner", text = "Something you want? Say it quickly, then, because an orc doesn't sit in a goblin tavern for the company." },
     { id = "g_back", when = { metBefore = true }, text = "Back, then. Sit down if you're sitting, and keep your voice low." },
-    { id = "g_alliance", when = { faction = "Alliance" }, text = "You're not riding with that marshal out of Desolace, are you? No, you haven't got the boots for it." },
+    { id = "g_alliance", when = { faction = "Alliance" }, text = "Don't tell me you ride with that marshal out of Desolace. No, you haven't got the boots for it." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde colors. Don't salute me, because I stopped saluting when I struck my sergeant, and I haven't missed it." },
   },
 
@@ -608,7 +608,7 @@ P:NPC {
     },
 
     who = {
-      lines = { { id = "wh_default", text = "I'm an orc with an axe and no clan worth naming, who rode with a crew in Desolace until the crew stopped existing. Now I'm a customer of the Salty Sailor, and as long as I keep paying, Skindle calls me his favorite." } },
+      lines = { { id = "wh_default", text = "An axe and no clan worth naming, that's all I've got. I rode with a crew in Desolace until the crew stopped existing. Now I'm a customer of the Salty Sailor, and as long as I keep paying, Skindle calls me his favorite." } },
       choices = {
         { text = "Tell me about the crew.", next = "who_crew" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1115,7 +1115,7 @@ P:NPC {
       choices = {
         { text = "Will you teach me a prayer to Elune?", next = "moon_prayer" },
         { text = "The night holds a goddess, not just shadows.", next = "BACK", reply = "Someone else sees it, then. The night is Elune's gift, and she shares it with anyone who looks up.", fx = { align = { light = 1 }, learn = { "sisterhood_of_elune" } } },
-        { text = "Faith is fine for those who need it. I don't.", next = "BACK", reply = "Then I'll keep faith enough for us both. The moon doesn't mind, she shines on the doubters too.", fx = { align = { light = -1 } } },
+        { text = "Faith is fine for those who need it. I don't.", next = "BACK", reply = "I've faith enough for us both. The moon doesn't mind, she shines on the doubters too.", fx = { align = { light = -1 } } },
       },
     },
     moon_prayer = {

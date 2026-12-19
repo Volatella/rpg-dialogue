@@ -90,7 +90,7 @@ P:NPC {
         { id = "wg_default", text = "They attack, and they do not stop until one of you is dead. Some in the Circle say we should leave the Vale to burn itself out, and others say we must go in and cleanse it, whatever the cost." },
       },
       choices = {
-        { text = "Leave the Vale alone. Some wounds must close on their own.", next = "BACK", reply = "That is the patient way, and the Earth Mother often favors it. Still, I fear this wound will spread before it closes.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Leave the Vale alone. Some wounds must close on their own.", next = "BACK", reply = "Patience often finds favor with the Earth Mother. Still, I fear this wound will spread before it closes.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Go in and cleanse it. Waiting only lets the rot grow.", next = "BACK", reply = "You speak like a young bull, and perhaps the forest needs one now. I only hope we do not trample what we came to save.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -377,6 +377,6 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Watch your pet's nose. If it won't drink, neither should you." } },
     sentinels = { { id = "tp_sent", text = "I train their scouts. They come to me green and leave knowing which bushes bite." } },
     burning_legion = { { id = "tp_bl", text = "They've been gone for years, and the water still tastes of them. That's all I need to know of demons." } },
-    _none = { { id = "tp_none", text = "I don't know. Ask Shi'alune, and she'll tell you just as much." } },
+    _none = { { id = "tp_none", text = "Who can say? Ask Shi'alune, and she'll tell you just as much." } },
   },
 }

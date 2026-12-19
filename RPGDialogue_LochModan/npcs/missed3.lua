@@ -60,7 +60,7 @@ P:NPC {
       choices = {
         { text = "I'm hunting Dragonmaw. Nobody needs telling.", next = "x6_biz_hunt", fx = { trait = { brave = 1 } } },
         { text = "Write my name down. My kin will ask after me.", next = "x6_biz_kin", fx = { trait = { cautious = 1 } } },
-        { text = "That's my own affair, Mountaineer.", next = "BACK", reply = "Then I'll write ye down as 'kept their own counsel', an' that's what yer kin will read.", fx = { trait = { reserved = 1 } } },
+        { text = "That's my own affair, Mountaineer.", next = "BACK", reply = "Suit yerself. I'll write ye down as 'kept their own counsel', an' that's what yer kin will read.", fx = { trait = { reserved = 1 } } },
       },
     },
     x6_biz_hunt = {
@@ -185,7 +185,7 @@ P:NPC {
   topics = {
     dun_algaz = { { id = "tp_ydun_algaz", text = "The tunnel north tae the Wetlands. Keep tae the main way an' keep a light burnin'." } },
     wetlands = { { id = "tp_ywetlands", text = "Menethil's at the far end, if ye get there. Tell the harbourmaster Hammerfall sent ye." } },
-    background = { { id = "tp_bg", text = "I'm a Hammerfall o' Dun Morogh, smiths an' soldiers both. I keep the gate here." } },
+    background = { { id = "tp_bg", text = "The Hammerfalls o' Dun Morogh are smiths an' soldiers both, an' I keep the gate here." } },
     dragonmaw = { { id = "tp_dm", text = "Orcs in the side tunnels o' Dun Algaz. Keep tae the main way an' keep movin'." } },
     _none = { { id = "tp_none", text = "That's no' gate business. Ask Rockgar." } },
   },
@@ -339,7 +339,7 @@ P:NPC {
       },
       choices = {
         { text = "Sparing a child was right, orc or not.", next = "BACK", reply = "Aye. I'd do it again, an' that worries me less than it should.", fx = { align = { light = 1 } } },
-        { text = "Every orc grows up. That boy will kill dwarves.", next = "BACK", reply = "Aye, that's the fear. It's what I think on, some nights.", fx = { align = { light = -1 } } },
+        { text = "Every orc grows up. That boy will kill dwarves.", next = "BACK", reply = "That's the fear, right enough. It's what I think on, some nights.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -452,7 +452,7 @@ P:NPC {
       },
       choices = {
         { text = "Good records keep a station honest and its people safe.", next = "BACK", reply = "Exactly so! Wi'out the tally, we'd no' even know who tae go lookin' for.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "Nobody needs to know where I'm going or coming from.", next = "BACK", reply = "Then I'll write ye down as a stranger who wouldnae say, an' that's no' a kind note.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "Nobody needs to know where I'm going or coming from.", next = "BACK", reply = "In that case ye go in the book as a stranger who wouldnae say, an' that's no' a kind note.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "What do you do with the names that don't return?", next = "ymor_names" },
         { text = "I'll take a message to Dun Modr if you like.", next = "ymor_message", when = { minLevel = 20 } },
         { text = "What's Menethil Harbor like?", next = "ymor_menethil" },
@@ -528,7 +528,7 @@ P:NPC {
   topics = {
     dun_modr = { { id = "tp_ydun_modr", text = "The Dark Irons took it, an' Longbraid's folk are camped outside. Everythin' I send north goes there." } },
     menethil_harbor = { { id = "tp_ymenethil_harbor", text = "The far end o' the road an' the only harbour we've got. Ships, salt an' trouble." } },
-    background = { { id = "tp_bg", text = "I'm a Mountaineer who can add, which makes me the station's clerk whether I like it or no'." } },
+    background = { { id = "tp_bg", text = "I can add, which makes me the station's clerk whether I like it or no'." } },
     dark_iron = { { id = "tp_di", text = "They've Dun Modr, by all accounts. I see it in what the north keeps askin' for." } },
     _none = { { id = "tp_none", text = "It's no' in my book, so I couldnae tell ye." } },
   },
@@ -887,7 +887,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's yerself, an' ye always bring the best news! Out wi' it, for I'm starvin' for a story." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Keep yer news, for I'll get it from somebody friendlier." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph, yerself. Keep yer news, for I'll get it from somebody friendlier." },
     { id = "g_default", text = "Well met on the road! Which way have ye come, an' what's the word from there?" },
     { id = "g_back", when = { metBefore = true }, text = "It's yerself! Ye'll have fresh news by now, I hope, for I've used up the last lot." },
   },
@@ -904,7 +904,7 @@ P:NPC {
       choices = {
         { text = "Thelsamar. The Magistrate's worried about the troggs again.", next = "x6_news_trogg" },
         { text = "From the Wetlands. Menethil's crowded and wet.", next = "x6_news_wet" },
-        { text = "Nowhere worth repeating, I'm afraid.", next = "BACK", reply = "Then I'll tell them a quiet traveller came by, which is news of a sort." },
+        { text = "Nowhere worth repeating, I'm afraid.", next = "BACK", reply = "I'll tell them a quiet traveller came by, then, which is news of a sort." },
       },
     },
     x6_news_trogg = {
@@ -1316,7 +1316,7 @@ P:NPC {
       },
       choices = {
         { text = "In the dark, everyone should follow the one who knows the way.", next = "BACK", reply = "Aye, softly an' in order, an' that's how folk come out the other end.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "I'd rather trust my own feet than any guide's lantern.", next = "BACK", reply = "I hope yer feet can hear, for the tunnel doesnae warn ye twice.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "I'd rather trust my own feet than any guide's lantern.", next = "BACK", reply = "Yer feet had better hear well, for the tunnel doesnae warn ye twice.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "How did you come to the tunnel patrol?", next = "ydok_how" },
         { text = "Do the orcs ever hear you first?", next = "ydok_orc", when = { race = "Orc" } },
         { text = "Tell me about your lantern.", next = "ydok_lantern" },
@@ -1345,7 +1345,7 @@ P:NPC {
     },
     ydok_how = {
       lines = {
-        { id = "yydok_how_d", text = "I was a miner at the Ironband dig before the troggs, an' a miner learns tae listen tae the rock before it falls on him. When Rockgar asked who could walk the dark wi'out a lantern blazin', I was the only one who didnae laugh." },
+        { id = "yydok_how_d", text = "Before the troggs, I mined at the Ironband dig, an' a miner learns tae listen tae the rock before it falls on him. When Rockgar asked who could walk the dark wi'out a lantern blazin', I was the only one who didnae laugh." },
       },
       choices = {
         { text = "You worked at Ironband's dig?", next = "ydok_dig" },
@@ -1581,7 +1581,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's yerself, thank the stone! I've been bored half tae death, so give me some news before I start talkin' tae the statues." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'd sooner be bored wi' the statues than talk wi' ye." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Not you. I'd sooner be bored wi' the statues than talk wi' ye." },
     { id = "g_default", text = "Somebody new, thank the stone! Ye've come up from Dun Morogh, I hope, wi' a bit o' news on ye?" },
     { id = "g_back", when = { metBefore = true }, text = "It's yerself! Sit a moment, or stand a moment anyway, an' tell me somethin'." },
   },
@@ -1835,7 +1835,7 @@ P:NPC {
         { id = "h_again2", text = "Keep tae the stones while ye talk; ye're near the prints." },
       },
       choices = {
-        { text = "A tracker reports what she finds and lets the captain decide.", next = "BACK", reply = "Aye, that's the right way of it. I read the ground, an' he reads the war.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "A tracker reports what she finds and lets the captain decide.", next = "BACK", reply = "Right ye are, that's the way of it. I read the ground, an' he reads the war.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "If you've found the trogg's trail, follow it yourself.", next = "BACK", reply = "An' if I did, there'd be one less tracker an' one well-fed trogg.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "You gave up Dun Morogh's boar for this?", next = "ykal_why" },
         { text = "A hunter wants to know the valley's game.", next = "ykal_hunter", when = { class = "HUNTER" } },

@@ -423,8 +423,8 @@ P:NPC {
         { id = "sac_after", when = { questDone = TODO_QUEST("The Deathstalkers") }, text = "You already know what was in the last one, so don't play the innocent with me. Somebody wore my name to a meeting and learned what my friends wanted, and I've been explaining it ever since." },
       },
       choices = {
-        { text = "I'll be telling the deathstalkers about you.", next = "END", reply = "Then I'll be gone before they arrive, and you'll have a very dull story to tell them. Good day.", fx = { affinity = -2, align = { order = 1 }, learn = { "syndicate" } } },
-        { text = "Your secret's safe. Everyone needs to earn a living.", next = "BACK", reply = "You're a reasonable person, and I'll remember it, whoever I'm carrying for.", fx = { affinity = 1, align = { order = -1 }, learn = { "syndicate" } } },
+        { text = "I'll be telling the deathstalkers about you.", next = "END", reply = "I'll be long gone before they arrive, and you'll have a very dull story to tell them. Good day.", fx = { affinity = -2, align = { order = 1 }, learn = { "syndicate" } } },
+        { text = "Your secret's safe. Everyone needs to earn a living.", next = "BACK", reply = "That's reasonable of you, and I'll remember it, whoever I'm carrying for.", fx = { affinity = 1, align = { order = -1 }, learn = { "syndicate" } } },
         { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "syndicate" } } },
       },
     },

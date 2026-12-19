@@ -47,7 +47,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "A handful, and every one o' them a legend in this inn, at least until they sobered up. The sport is runnin' through gnoll country with Barleybrew in yer belly, and the gnolls can smell it, so they come runnin' too." } },
       choices = {
         { text = "I'll run it sober, or not at all.", next = "BACK", reply = "Sober? Then ye've missed the whole point o' the thing, but I'll not stop ye. The gnolls'll be disappointed, mind.", fx = { align = { order = 1 } } },
-        { text = "Pour it strong. I'll run it the proper dwarven way.", next = "BACK", reply = "Now there's a runner after my own heart! Drink it down and run like yer beard's on fire, because it might well be.", fx = { align = { order = -1 } } },
+        { text = "Pour it strong. I'll run it the proper dwarven way.", next = "BACK", reply = "Hah, aye, that's the way! Drink it down and run like yer beard's on fire, because it might well be.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Yorus.", next = "BACK" },
       },
     },
@@ -91,7 +91,7 @@ P:NPC {
           text = "Ye made it back inside the hour, and still standin', near enough! I'll be tellin' that one in Ironforge till my beard's white." },
         { id = "h_shield", when = { questDone = TODO_QUEST("The Shieldsmith") },
           text = "Did Furen Longbeard make ye a good shield in Stormwind? He'd better have, because he owes me more favours than I can count, and I've counted." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Now there's a warrior if ever I saw one! Ye'll be wantin' to hear about my challenge, I'd wager, and ye'll be wantin' a mug before ye do." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "By my beard, a warrior if ever I saw one! Ye'll be wantin' to hear about my challenge, I'd wager, and ye'll be wantin' a mug before ye do." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, eh? Ye've the look o' someone who'd rather shoot a gnoll than drink a pint, which is a sad thing, and I'll try to fix it." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest at the bar! Ye'll be wantin' to bless the Scalder, I'd wager, an' I'll warn ye now it's beyond savin'." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin at my table! I'd not ask ye to drink, but I'd wager ye'd run the gauntlet faster than any warrior." },
@@ -299,7 +299,7 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "Not the same things, friend. I work in shadows, and you work with the things that live in them, which is a different trade entirely. Mine leaves a man missing a purse, and yours leaves him missing a good deal more." } },
       choices = {
-        { text = "Shadows are shadows. Don't be squeamish.", next = "BACK", reply = "I'm not squeamish, friend, I'm careful, which keeps me alive. Keep your friends away from my lads.", fx = { align = { light = -1 } } },
+        { text = "Shadows are shadows. Don't be squeamish.", next = "BACK", reply = "Squeamish has nothing to do with it, friend. Careful keeps me alive. Keep your friends away from my lads.", fx = { align = { light = -1 } } },
         { text = "I'll keep what I practise well away from Lakeshire's folk.", next = "BACK", reply = "Good, because I'd have to do something about it if you did. We understand each other.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "What do you teach down here?", next = "teach" },
       },
@@ -444,7 +444,7 @@ P:NPC {
     the_stockade = { { id = "tp_the_stockade", text = "A good half of my old students have done a spell in the Stockade, and a few of them are running it now, from what I hear. I'm proud and ashamed in about equal measure." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay's the only port in the world where a rogue can walk down the street with his hood down. The goblins don't care what you've done, just what you're spending." } },
     knows = { { id = "tp_knows", text = "I know locks, boats and who's been where they shouldn't, and that last list is longer than the Magistrate would like, so choose." } },
-    background = { { id = "tp_bg", text = "I'm a dwarf on a dock, and that's as much as anyone gets, friend." } },
+    background = { { id = "tp_bg", text = "You see a dwarf on a dock, and that's as much as anyone gets, friend." } },
     advice = { { id = "tp_ad", text = "Never pick a lock you haven't looked at twice, and never trust a door that's already open." } },
     si7 = { { id = "tp_si7", text = "Never heard of it, and you didn't hear me say that." } },
     _none = { { id = "tp_none", text = "Not my business, and I like to keep it that way." } },
@@ -514,7 +514,7 @@ P:NPC {
     xrogue = {
       lines = { { id = "xro_default", text = "Really? Hilary says I'm the loudest boy in Lakeshire, so you'd have your work cut out. But if I could sneak, I'd creep up on the murlocs and get her necklace back myself!" } },
       choices = {
-        { text = "Heroes don't sneak, Shawn. They stand tall.", next = "BACK", reply = "Then I'll stand tall, really tall, and maybe I'll grow a bit. Thank you!", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Heroes don't sneak, Shawn. They stand tall.", next = "BACK", reply = "Okay! I'll stand tall, really tall, and maybe I'll grow a bit. Thank you!", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Sneaking is how you win, Shawn.", next = "BACK", reply = "Is it? Then maybe I'll learn to sneak, and then I can get the necklace myself. Hilary won't believe it.", fx = { align = { honor = -1 } } },
         { text = "What happened to the necklace?", next = "necklace" },
       },
@@ -535,7 +535,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Mostly, except when I fall asleep in the middle, which is a lot. I prayed for Hilary's necklace, and for Effsee not to fall in the lake, and for the orcs to go back where they came from, and only the cat one's come true so far." } },
       choices = {
         { text = "Keep praying, Shawn. Prayers get answered in their own time.", next = "BACK", reply = "Then I'll keep praying, and maybe the necklace one will come true next. Thank you!", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Prayers don't find necklaces, Shawn. Looking does.", next = "BACK", reply = "Then I'll look, but the lake's ever so big. Maybe you could look too?", fx = { align = { light = -1 } } },
+        { text = "Prayers don't find necklaces, Shawn. Looking does.", next = "BACK", reply = "I'll look, but the lake's ever so big. Maybe you could look too?", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Shawn.", next = "BACK" },
       },
     },
@@ -612,7 +612,7 @@ P:NPC {
         { id = "he_default", text = "Oh, I want to be one! Heroes fight orcs and find necklaces and everybody cheers. What do heroes do when nobody's cheering, though? Do they still do it?" },
       },
       choices = {
-        { text = "They do. Heroes keep their word, cheers or not.", next = "BACK", reply = "Then I'll keep my word, too, even when nobody's watching. That's what I'll do.", fx = { align = { honor = 1 }, affinity = 2 } },
+        { text = "They do. Heroes keep their word, cheers or not.", next = "BACK", reply = "I'm going to keep my word too, even when nobody's watching. That's what I'll do.", fx = { align = { honor = 1 }, affinity = 2 } },
         { text = "Mostly they get paid. Remember that.", next = "BACK", reply = "Paid? Heroes get paid? Then I'll be a hero and buy Hilary a new necklace.", fx = { align = { honor = -1 } } },
         { text = "Be a good friend first. That's a start.", next = "hero_friend" },
       },
@@ -903,7 +903,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Not much, because a man still wants his bread fresh from the oven, whatever he can conjure. Mind, a mage once filled my water barrels during a dry spell and wouldn't take a copper for it, and I've thought kindly of your kind ever since." } },
       choices = {
-        { text = "I'd fill your barrels gladly, Wental.", next = "BACK", reply = "Then I'll hold you to it come the next dry spell, and I'll think kindly of you every time I knead the bread.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'd fill your barrels gladly, Wental.", next = "BACK", reply = "I'll hold you to that come the next dry spell, and I'll think kindly of you every time I knead the bread.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "My water isn't for giving away.", next = "BACK", reply = "That's fair, and I'll not ask again. Bread and cheese, then?", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Wental.", next = "BACK" },
       },
@@ -1049,7 +1049,7 @@ P:NPC {
     booty_bay = { { id = "tp_booty_bay", text = "Half my customers ask if I've got Booty Bay rum, and I don't, and I've got milk, which somehow disappoints them more. The road from the south has orcs on it, and milk doesn't sail." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Darkmoon Faire sells a cheese that's been aged in a cave somewhere in Kalimdor, and I tasted it once. I've been ashamed of my own cheese ever since, though nobody else seems to mind." } },
     dark_iron = { { id = "tp_dark_iron", text = "I was asked for Dark Iron ale three times this morning by a dwarf, and I told him I had milk. He looked at me the way an orc looks at a gnoll, and I've decided to take it as a compliment." } },
-    holy_light = { { id = "tp_holy_light", text = "I'm not much of a churchman, but I bless the bread before I set it out, the way my mother did. It's a habit more than a prayer, though the Light can take it either way." } },
+    holy_light = { { id = "tp_holy_light", text = "Churchgoing was never my strength, but I bless the bread before I set it out, the way my mother did. It's a habit more than a prayer, though the Light can take it either way." } },
     knows = { { id = "tp_knows", text = "Everyone talks at a bar, even one with no ale, so I hear a fair bit. What would you like to know?" } },
     background = { { id = "tp_bg", text = "I'm the bartender who doesn't serve drink, which is the only interesting thing about me." } },
     advice = { { id = "tp_ad", text = "Eat before you go into the hills; a hungry fighter makes mistakes, and gnolls don't." } },
@@ -1263,7 +1263,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are. Grab the end of a beam if you like; you're the only one who ever offers." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Stay off the scaffold, and stay out of my way while you're at it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stay off the scaffold, and stay out of my way while you're at it." },
     { id = "g_default", text = "Mind your feet, there's stone everywhere and it all wants to land on someone." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the bridge? Grab the other end of this, then, if you're going to stand there." },
   },

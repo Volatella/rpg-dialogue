@@ -147,7 +147,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I came to the Academy as a boy to learn spells, and found I liked the books better than the casting. Master Mazen took me on, and I've been up these stairs ever since." } },
     rumors = { { id = "tp_rumors_x", text = "They say a man in a good coat has been asking at every library in the city for the same old summoning texts. I only hope he's a scholar." } },
-    _none = { { id = "tp_none", text = "I don't know, I'm afraid, but if it's written down anywhere, Master Mazen will know which shelf." } },
+    _none = { { id = "tp_none", text = "I'm afraid I can't say, but if it's written down anywhere, Master Mazen will know which shelf." } },
   },
 }
 
@@ -206,7 +206,7 @@ P:NPC {
         { id = "h_default", text = "I'm Adam, and that's Billy, and he says there's a fish under the bridge as big as a boat. There isn't, because I've looked, and all I ever saw was an old boot." },
       },
       again = {
-        { id = "h_again", text = "I'm not busy, the fish aren't biting. Ask me something." },
+        { id = "h_again", text = "The fish aren't biting, so I'm not busy. Ask me something." },
         { id = "h_again2", text = "You can ask me another one if you like." },
       },
       choices = {
@@ -346,7 +346,7 @@ P:NPC {
       },
     },
     ab_fi_proud = {
-      lines = { { id = "abfp_default", text = "Aye, that's the way o' it! Every scar's a story, and every story's worth a round, so I've drunk on these two fingers for thirty years and hardly paid once. Ye'd make a fine dwarf, {g:lad|lass}, if ye grew the beard for it." } },
+      lines = { { id = "abfp_default", text = "Right ye are, that's the way o' it! Every scar's a story, and every story's worth a round, so I've drunk on these two fingers for thirty years and hardly paid once. Ye'd make a fine dwarf, {g:lad|lass}, if ye grew the beard for it." } },
       choices = {
         { text = "I'll work on the beard.", next = "BACK", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -820,7 +820,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you again! Tell me what you fought this time, and don't leave out the blood." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I don't want to hold your weapon any more, so you can keep walking." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. You. I don't want to hold your weapon any more, so you can keep walking." },
     { id = "g_default", text = "Hey! Is that a real weapon? Can I hold it? Miss Danna's not looking." },
     { id = "g_back", when = { metBefore = true }, text = "Hey, hero! Did you fight anything since I saw you?" },
   },

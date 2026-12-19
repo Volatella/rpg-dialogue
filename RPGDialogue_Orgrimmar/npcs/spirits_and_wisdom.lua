@@ -625,7 +625,7 @@ P:NPC {
     },
   },
   topics = {
-    _none = { { id = "tp_none", text = "I don't know about that, and I've no time to find out between grunts. I know blood and bandages, and that's enough for one orc." } },
+    _none = { { id = "tp_none", text = "Couldn't tell you, and I've no time to find out between grunts. I know blood and bandages, and that's enough for one orc." } },
   },
 }
 

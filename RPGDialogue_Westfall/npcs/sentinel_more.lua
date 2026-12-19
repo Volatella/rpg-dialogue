@@ -81,7 +81,7 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "The darkest I've got is a black from Duskwood that stains your hands for a week, and I'll not ask what it's for. Folk on this hill have enough to fear without me selling the cloth to make them fear it more." } },
       choices = {
-        { text = "It's for robes, nothing more. Rest easy.", next = "BACK", reply = "Then I'll rest easy, and so will the hill. Black robes are in fashion with your sort, I hear.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "It's for robes, nothing more. Rest easy.", next = "BACK", reply = "Good, I'll rest easy, and so will the hill. Black robes are in fashion with your sort, I hear.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fear keeps the Defias off this hill too.", next = "BACK", reply = "Maybe, but it keeps the farmers awake too. I'll sell you the dye and say no more about it.", fx = { align = { light = -1 } } },
         { text = "Do the wagons still get through?", next = "wagons" },
       },
@@ -632,7 +632,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Peace on the roads, and farmers who'd dare to plant without wondering who'll harvest. The Defias, the gnolls and the walking scarecrows all need clearing first, and I'm a baker, so I'll leave that to you." } },
       choices = {
-        { text = "Then I'll clear them, field by field.", next = "BACK", reply = "Then I'll bake with your wheat someday. Go careful, friend.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll clear them, field by field.", next = "BACK", reply = "Someday I'll bake with your wheat, then. Go careful, friend.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The farms are lost. Bake with Elwynn flour and be glad.", next = "BACK", reply = "Glad, aye, and grateful. But I'll miss our own wheat until I'm gone.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Mike.", next = "BACK" },
       },
@@ -656,7 +656,7 @@ P:NPC {
         { id = "h_skyborne", when = { race = "Skyborne" },
           text = "Do your folk eat bread, where you come from? Try a roll and tell me. If it's terrible, tell me kindly." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "I suppose you'll want bread, and I'll sell you a loaf, though I wish I'd baked it from Westfall wheat." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "I hope you'll be bringing in meat, so the militia have something to put between my bread." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Bring in some meat, will you, so the militia have something to put between my bread." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Bless the bread if you like, Light knows it could use the help after coming all that way from Elwynn." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Bread for the road is what you need, and a fair bit of it, by the size of that armor." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "I don't suppose you could make wheat grow in Westfall again, could you, because I'd write that song myself." },
@@ -924,7 +924,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep your distance from the prisoner, and from me. I don't trust your hands near either." },
     { id = "g_default", text = "Stand back from the prisoner, if you please. You can talk to him, but you'll do it where I can see your hands." },
     { id = "g_2", when = { metBefore = true }, text = "You again. He's still here, and so am I." },
-    { id = "g_3", when = { questActive = TODO_QUEST("The Defias Brotherhood") }, text = "You're the one Stoutmantle's sending out with him. Then listen; he walks in front, always, and you don't turn your back." },
+    { id = "g_3", when = { questActive = TODO_QUEST("The Defias Brotherhood") }, text = "So Stoutmantle's sending you out with him. Then listen; he walks in front, always, and you don't turn your back." },
   },
   notice = {
     { id = "n_1", cat = "soldier", when = { class = { "WARRIOR", "PALADIN" } },
@@ -1654,7 +1654,7 @@ P:NPC {
     advice = { { id = "tp_advice", text = "Watch what people do while they wait. Nobody thinks to guard that." } },
     rumors = { { id = "tp_rumors", text = "Moonbrook's full of strangers who pay in Stormwind silver and ask no directions. They know the town better than I do, and I was born there." } },
     moonbrook = { { id = "tp_moonbrook", text = "It was a good town. There was a school, and a smithy, and a market on fourth-days. I'll not go and look at it now." } },
-    _none = { { id = "tp_none", text = "I don't know, and I don't guess. Ask inside." } },
+    _none = { { id = "tp_none", text = "Not my place to guess. Ask inside." } },
   },
 }
 
@@ -1681,7 +1681,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and I'm so glad! You've kept every vial upright so far, which makes you the best assistant I've ever had." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the vials, please, for I've not forgotten the sample you knocked over the last time you were here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Careful. Mind the vials, please, for I've not forgotten the sample you knocked over the last time you were here." },
     { id = "g1", text = "Mind the vials on the table, please. Each one is a different farm, and I'd rather not have to walk to them all again." },
     { id = "g2", when = { timeOfDay = "night" }, text = "Still awake? So am I. The samples don't care what hour it is, and neither, it seems, do I." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back. Good; I've more questions than hands, and you've been useful to both." },

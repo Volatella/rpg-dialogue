@@ -62,7 +62,7 @@ P:NPC {
       },
     },
     hb_bo_cause = {
-      lines = { { id = "hb_bo_cause_l", text = "I'm no sailor, but I've seen the bite marks, and they're not from any shark. Something with a jaw as wide as a cart has been hunting in the deep water, or else the poor creatures were sick before they ever came ashore. Either way, I'd not swim off Auberdine at night for all the gold in Ironforge." } },
+      lines = { { id = "hb_bo_cause_l", text = "I've never sailed a day in my life, but I've seen the bite marks, and they're not from any shark. Something with a jaw as wide as a cart has been hunting in the deep water, or else the poor creatures were sick before they ever came ashore. Either way, I'd not swim off Auberdine at night for all the gold in Ironforge." } },
       choices = {
         { text = "Then I'll keep to the shallows.", next = "BACK", reply = "Keep to the shore, more like, and keep your boots dry while you're at it.", fx = { affinity = 1 } },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -403,7 +403,7 @@ P:NPC {
       big = true,
       lines = { { id = "kh_d", text = "I do not think it, I know it; the old texts are plain. Xavius, the Queen's own counsellor, was the first to take the horns as a gift from the Legion, and those of his followers who survived the Sundering wear them still in Ashenvale and Felwood, so every satyr you put down was once one of us." } },
       choices = {
-        { text = "Then killing them is a kind of mercy.", next = "BACK", reply = "That is the kindest way to say it, and I let my students say it. I am not sure I believe it, for nothing in my jars looks grateful.", fx = { align = { light = 1 } } },
+        { text = "Then killing them is a kind of mercy.", next = "BACK", reply = "You've found the kindest way to say it, and I let my students say it. I am not sure I believe it, for nothing in my jars looks grateful.", fx = { align = { light = 1 } } },
         { text = "They chose the horns. I owe them nothing.", next = "BACK", reply = "Then keep that hardness, for you will need it in Felwood. I only ask that you remember they chose because they were hungry, and hunger is not so rare among us.", fx = { align = { light = -1 } } },
         { text = "Could it happen to us again?", next = "kal_again" },
       },
@@ -866,7 +866,7 @@ P:NPC {
       },
     },
     ore_trees = {
-      lines = { { id = "ot_default", text = "Aye, that's the trick of it, and the rule I give every student. Some of them listen and some of them get a Sentinel's arrow in the dirt between their boots." } },
+      lines = { { id = "ot_default", text = "Ye've found the trick of it, and the rule I give every student. Some of them listen and some of them get a Sentinel's arrow in the dirt between their boots." } },
       choices = {
         { text = "Their forest, their rules. I'll mind the trees.", next = "BACK", reply = "Good on ye, and ye'll keep yer hide that way. The Sentinels shoot first and ask the tree how it's feeling after.", fx = { align = { order = 1 } } },
         { text = "Ore is ore. A tree can grow back.", next = "BACK", reply = "Aye, in a hundred years, and the Sentinels will put an arrow in ye before then. Mind the trees, friend.", fx = { align = { order = -1 } } },

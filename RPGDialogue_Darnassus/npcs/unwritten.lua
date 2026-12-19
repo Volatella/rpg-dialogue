@@ -169,7 +169,7 @@ P:NPC {
     w_choose2 = {
       lines = {
         { id = "w_choose2_default", text = "Not the bravest, whatever the songs say. The gulch is won by those who keep the others standing, and a flag runner who knows where her priestess is will run further than one who only knows where the enemy is." },
-        { id = "w_choose2_w1", when = { class = "PRIEST" }, text = "You are a healer, so you will be asked for more than you can give in there. Give it anyway, and let the Sentinels guard your back." },
+        { id = "w_choose2_w1", when = { class = "PRIEST" }, text = "In there, they will ask a healer for more than you can give. Give it anyway, and let the Sentinels guard your back." },
       },
       choices = {
         { text = "I'll remember where the healers stand.", next = "BACK", fx = { trait = { cautious = 1 } } },
@@ -532,7 +532,7 @@ P:NPC {
   },
   topics = {
     forsaken = { { id = "tp_fs", text = "The Forsaken were our neighbours once. Now they're the Defilers, and they mean to keep the basin." } },
-    _none = { { id = "tp_none", text = "I don't know, friend. I'm a soldier, and soldiers mostly know where the enemy is." } },
+    _none = { { id = "tp_none", text = "Beats me, friend. I'm a soldier, and soldiers mostly know where the enemy is." } },
   },
 }
 
@@ -764,7 +764,7 @@ P:NPC {
       },
     },
     mo_al_counsel = {
-      lines = { { id = "moalcounsel_default", text = "That is the elders' view, and I understand it, for allies change and kaldorei memory is long. But a sergeant who holds back half the crates is no ally at all. I will give the full measure, and let the elders keep the counsel." } },
+      lines = { { id = "moalcounsel_default", text = "The elders see it that way, and I understand it, for allies change and kaldorei memory is long. But a sergeant who holds back half the crates is no ally at all. I will give the full measure, and let the elders keep the counsel." } },
       choices = {
         { text = "Fair enough. The elders can do the brooding.", next = "BACK", reply = "They have had ten thousand years of practice, and they are very good at it.", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -920,7 +920,7 @@ P:NPC {
     },
     yjoin = {
       lines = {
-        { id = "ydarselgorm1", text = "I was a priest in Andorhal before the plague. I watched my congregation die and rise again, and I swore that day I'd never stop fighting the thing that did it. The Dawn found me in a refugee camp in Hillsbrad." },
+        { id = "ydarselgorm1", text = "Before the plague, I was a priest in Andorhal. I watched my congregation die and rise again, and I swore that day I'd never stop fighting the thing that did it. The Dawn found me in a refugee camp in Hillsbrad." },
       },
       choices = {
         { text = "Do you miss Lordaeron?", next = "ymiss" },
@@ -1018,7 +1018,7 @@ P:NPC {
     },
     se_wh_peace = {
       lines = {
-        { id = "sewp_default", text = "You sound like the priestesses. And maybe you're right. Somebody has to live without fear, or what are we fighting for? I'll do the worrying, then, so they don't have to." },
+        { id = "sewp_default", text = "The priestesses say the same. And maybe you're right. Somebody has to live without fear, or what are we fighting for? I'll do the worrying, then, so they don't have to." },
       },
       choices = {
         { text = "That's a kind burden to carry.", next = "BACK" },
@@ -1074,7 +1074,7 @@ P:NPC {
     },
   },
   topics = {
-    andorhal = { { id = "ydarselgorm5", text = "I was a priest there. My congregation died and rose again." } },
+    andorhal = { { id = "ydarselgorm5", text = "I served as a priest there. My congregation died and rose again." } },
     twilights_hammer = { { id = "ydarselgorm6", text = "A cult that worships something that sleeps. They are in Blackfathom Deeps." } },
     kelris = { { id = "ydarselgorm7", text = "Lord Kelris. A night elf who leads the cult in the Deeps." } },
   },
@@ -1271,7 +1271,7 @@ P:NPC {
   nodes = {
     hello = {
       narr = "The harbinger bows, horns low, and the lantern at his belt sways.",
-      lines = { { id = "h_default", text = "I am a harbinger of the Lunar Festival, and I come to the great cities to remind their people that the elders are waiting. The druids of the Cenarion Circle keep the festival in Moonglade, and all who come in peace are welcome there." } },
+      lines = { { id = "h_default", text = "Each year the Lunar Festival sends me to the great cities to remind their people that the elders are waiting. The druids of the Cenarion Circle keep the festival in Moonglade, and all who come in peace are welcome there." } },
       again = { { id = "h_again_x", text = "The moon is patient, and so am I. Ask, friend." }, { id = "h_again", text = "The moon will not set while we talk, friend." } },
       choices = {
         { text = "What is the Lunar Festival?", next = "festival" },
@@ -1286,7 +1286,7 @@ P:NPC {
       },
     },
     festival = {
-      lines = { { id = "f_default", text = "It is the turning of the year beneath the full moon, when every people honours its ancestors. The spirits of the elders return to the places they loved, and those who seek them out receive the blessing of their line." } },
+      lines = { { id = "f_default", text = "The festival marks the turning of the year beneath the full moon, when every people honours its ancestors. The spirits of the elders return to the places they loved, and those who seek them out receive the blessing of their line." } },
       choices = {
         { text = "Where can the elders be found?", next = "elders" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -1390,7 +1390,7 @@ P:NPC {
   },
   topics = {
     cenarion_circle = { { id = "tp_cc", text = "The Cenarion Circle keeps Moonglade, and they open its gates for the festival. Tauren and kaldorei sit there together, as they should." } },
-    _none = { { id = "tp_none", text = "That is not my message to carry, friend. Mine is only the moon and the festival." } },
+    _none = { { id = "tp_none", text = "I carry no message about that, friend. Mine is only the moon and the festival." } },
   },
 }
 
@@ -1884,7 +1884,7 @@ P:NPC {
   },
   topics = {
     cenarion_circle = { { id = "tp_cc", text = "The Circle keeps the festival, and the festival keeps us all a little kinder." } },
-    _none = { { id = "tp_none", text = "I don't know, I'm afraid. Ask me about the festival, though, and I'll talk all night." } },
+    _none = { { id = "tp_none", text = "Oh, that's not one I know, I'm afraid. Ask me about the festival, though, and I'll talk all night." } },
   },
 }
 

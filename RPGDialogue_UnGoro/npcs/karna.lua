@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, {g:lad|lass}! Come here, I've been dying to show you A-Me's new shoulder joint, by my forge I have." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm rather busy with A-Me's repairs, so please don't stand on my tools." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm? Oh, you. I'm rather busy with A-Me's repairs, so please don't stand on my tools." },
     { id = "g_default", text = "Oh, hello, {g:lad|lass}! Isn't this crater wonderful? Mind the tracks, though, because something big came through last night, and it wasnae a mountain goat." },
     { id = "g_chase", when = { questActive = TODO_QUEST("Chasing A-Me 01") }, text = "Any sign of her? Fungal Rock, just east of here, and please be gentle with her." },
     { id = "g_done", when = { questDone = TODO_QUEST("Chasing A-Me 01") }, text = "A-Me's resting now, and so am I, which is a first. Thank you again; I mean it." },

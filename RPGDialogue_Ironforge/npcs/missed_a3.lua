@@ -166,7 +166,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I'm an Ironforge dwarf, born and bred, and my family has kept the feast the old way for as long as there's been a hearth to keep it by." } },
+    background = { { id = "tp_bg", text = "Ironforge born and bred, that's me, and my family has kept the feast the old way for as long as there's been a hearth to keep it by." } },
     winter_veil = { { id = "tp_wv", text = "Ask Historian Karnik about Winter Veil. He has the old tale written down, and none of it mentions Smokywood Pastures." } },
     _none = { { id = "tp_none", text = "I've nae a notion, and I'm too cross to guess. Ask me about the feast instead." } },
   },
@@ -300,7 +300,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I'm a Finespindle, so it was always going to be leather. I was small when we left Gnomeregan, and I've learned the whole craft here by the Great Forge." } },
+    background = { { id = "tp_bg", text = "With a name like Finespindle, it was always going to be leather. I was small when we left Gnomeregan, and I've learned the whole craft here by the Great Forge." } },
     camping = { { id = "tp_camp", text = "A waterskin, a groundsheet and good straps: that's a leatherworker's share of a camp, and the waterskin is the tricky one." } },
     _none = { { id = "tp_none", text = "I don't know that, I'm sorry! I'm still only an apprentice, but Fimble might." } },
   },

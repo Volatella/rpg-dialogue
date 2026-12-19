@@ -105,7 +105,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "They blame the axes, and the axes are ours, so I suppose they blame us all. The Earth Mother teaches that we take only what we need, and I have watched the Warsong take far more than that, and I grieve for it." } },
       choices = {
-        { text = "Then the Horde must take less and make peace with the forest.", next = "BACK", reply = "I hope for the same, and I'll keep praying for it. The Earth Mother is patient with her children.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then the Horde must take less and make peace with the forest.", next = "BACK", reply = "I want the same, and I'll keep praying for it. The Earth Mother is patient with her children.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Horde needs timber to survive. The forest will grow back.", next = "BACK", reply = "It will, in time, if we let it. I only ask that we let it.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -229,7 +229,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "This forest teaches anyone who is quiet enough to learn, and I have been very quiet here. Ask what you wish." },
     },
-    background = { { id = "tp_bg", text = "I'm a hunter who came for the Hunt and never quite left." } },
+    background = { { id = "tp_bg", text = "I came for the Hunt and never quite left." } },
     advice = { { id = "tp_ad", text = "When you hunt, learn your quarry first; the kill is the smallest part of it." } },
     warsong = { { id = "tp_warsong", text = "They cut what they need, and a little more. I tell them so, and they don't listen." } },
     cenarion_circle = { { id = "tp_circle", text = "The druids would weep to see this war, and some of them do. I've met a few under the trees, where neither side was looking." } },
@@ -241,7 +241,7 @@ P:NPC {
     thrall = { { id = "tp_thrall", text = "Thrall gave my people a place in the Horde, and he honours the Earth Mother in his own way. I follow him gladly, though I wish his orcs cut fewer trees." } },
     elune = { { id = "tp_elune", text = "The elves call the moon Elune, and we call her Mu'sha, the Earth Mother's left eye. I think we see the same light." } },
     centaur = { { id = "tp_centaur", text = "The centaur are cruel to my people in the Barrens, and they always have been. I hunt them without regret." } },
-    _none = { { id = "tp_none", text = "I don't know. But walk out under those trees a while, and the Earth Mother may tell you herself." } },
+    _none = { { id = "tp_none", text = "The spirits have not told me. But walk out under those trees a while, and the Earth Mother may tell you herself." } },
   },
 }
 
@@ -259,7 +259,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and that's a relief. You're one of the few who doesn't waste my time, so say what you need." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "What is it? I'm counting wagons, grunt, and you're not one of them, so speak fast or speak elsewhere." },
     { id = "g_gruff", text = "What is it? I'm counting wagons, so speak fast or speak elsewhere, grunt." },
-    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. Fine; you're one of the few who doesn't waste my time." },
+    { id = "g_back", when = { metBefore = true }, text = "You. Fine; you're one of the few who doesn't waste my time." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, were you? I counted every wagon that came through while you were away, and I'll tell you now that most of them arrived in pieces." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've put on some real weight in the shoulders since I last saw you, the useful kind. Maybe now you could ride beside a wagon and make sure it gets where it's going." },
     { id = "g_word_threat", when = { word = "intimidated" }, text = "I hear you leaned on somebody here until they folded, and I've written that down too. Lean on the Sentinels next time, because they're the ones burning my wagons." },

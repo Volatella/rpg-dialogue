@@ -17,7 +17,7 @@ P:NPC {
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend! Come, grab a hammer, an' let's go teach those troggs some manners." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'm short o' arms, but I'm not that short. Go on, then." },
-    { id = "g_post", text = "I hope ye're here tae lend us a hand, for we're short o' strong arms an' long on troggs." },
+    { id = "g_post", text = "Tell me ye're here tae lend us a hand, for we're short o' strong arms an' long on troggs." },
     { id = "g_back", when = { metBefore = true }, text = "Ye're here again. Any sign o' them in the hills on yer way in?" },
     { id = "g_threat", when = { questActive = TODO_QUEST("A New Threat") }, text = "Tenacious wee buggers, these troggs, aren't they? Keep at it." },
     { id = "g_after", when = { questDone = TODO_QUEST("A New Threat") }, text = "The hills have been quieter since ye went through them. Quieter, I said, no' quiet." },
@@ -141,10 +141,10 @@ P:NPC {
       },
     },
     king = {
-      lines = { { id = "k_default", text = "I hope so. I've sent word, an' Envoy Grelin up by the troll caves has sent his own reports, so I can only pray the King an' the Senate are takin' steps." },
+      lines = { { id = "k_default", text = "By my beard, I'd like tae think so. I've sent word, an' Envoy Grelin up by the troll caves has sent his own reports, so I can only pray the King an' the Senate are takin' steps." },
       },
       choices = {
-        { text = "The Senate will act. Trust in the proper channels.", next = "BACK", reply = "I hope ye're right, I truly do, but the Senate has a way o' takin' steps so slow ye'd think they were climbin' the mountain backwards.", fx = { align = { order = 1 } } },
+        { text = "The Senate will act. Trust in the proper channels.", next = "BACK", reply = "Ye may be right, an' I'd dearly like tae believe it, but the Senate has a way o' takin' steps so slow ye'd think they were climbin' the mountain backwards.", fx = { align = { order = 1 } } },
         { text = "Don't wait on the Senate. Act now, on your own.", next = "BACK", reply = "Dinnae tempt me, because I've half a mind tae do just that, an' Grelin would have my beard for it, but the troggs dinnae wait on anybody's leave.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

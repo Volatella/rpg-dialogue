@@ -332,7 +332,7 @@ P:NPC {
       { id = "wy_2", text = "I worry the tauren will tire of us if we stay strangers too long. Hospitality is a gift, and gifts can be taken back." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope my people come to love this land as the tauren do, and that our children never long for the sky. That would be the truest homecoming." },
+      { id = "hp_1", text = "May my people come to love this land as the tauren do, and may our children never long for the sky. That would be the truest homecoming." },
       { id = "hp_2", text = "I hope to see our debt to the winds paid in full, so that the Windshapers can sing again without fear. The elements have been patient with us." },
     },
     favor = {

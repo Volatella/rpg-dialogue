@@ -40,7 +40,7 @@ P:NPC {
     op_undeath = {
       lines = {
         { id = "opu_q", text = "I've spent my life easing the dead to rest, and now the Forsaken walk the world and say they want no rest at all. You've seen them, and you've seen the spirits of the Sentinels in the Southwind ruins. What do you think the dead are owed?" },
-        { id = "opu_q_sc", when = { race = "Scourge" }, text = "You're one of the Forsaken, and I'll ask you gently, because I've never had the chance before. What do you think the dead are owed?" },
+        { id = "opu_q_sc", when = { race = "Scourge" }, text = "Forsaken, are you? I'll ask you gently, then, because I've never had the chance before. What do you think the dead are owed?" },
       },
       choices = {
         { text = "Rest. Nobody should be dragged back into the world.", next = "op_undeath_r1", fx = { affinity = 2, align = { light = 1 }, opinion = { undeath = "wrong" } } },
@@ -441,7 +441,7 @@ P:NPC {
     },
     hopes = {
       { id = "hp_1", text = "That every spirit in Southwind will rest one day, kaldorei or not, and that I will be here to feel the quiet when it comes." },
-      { id = "hp_2", text = "I hope the shell from the tower holds a journal, and that Umber can read it. A single page from those who fell here would be worth a lifetime of tending graves." },
+      { id = "hp_2", text = "Perhaps the shell from the tower holds a journal, and Umber can read it. A single page from those who fell here would be worth a lifetime of tending graves." },
     },
     favor = {
       { id = "fv_1", text = "When you pass Valor's Rest, stop a moment and say one name over the graves, any name you know. The dead do not care whose it is, only that it is said." },
@@ -864,9 +864,9 @@ P:NPC {
     },
     _none = { { id = "tp_none", text = "Never heard of it, and I make a point of hearing about everything." } },
     regard = {
-      { id = "rg_1", text = "You're the first person in months I haven't wanted to hide from, and I mean that as high praise. I hide from almost everyone." },
+      { id = "rg_1", text = "Nobody in months has made me want to stop hiding, except you, and I mean that as high praise. I hide from almost everyone." },
       { id = "rg_2", text = "You're clever, and you know how to keep your mouth shut, which are the two things I value most in this world. Possibly the only two, if I'm honest." },
-      { id = "rg_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "You're a schemer, aren't you? I can always tell, because I am one, and I'll admit it's rather comforting to have one on my side for a change." },
+      { id = "rg_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "A schemer, aren't you? I can always tell, because I am one, and I'll admit it's rather comforting to have one on my side for a change." },
       { id = "rg_rival", when = { fondness = "rival" }, text = "You've been killing the cultists who hunt me, and I sleep better for every one of them. That seems a fine basis for a friendship, I think." },
     },
     confide = {
@@ -886,7 +886,7 @@ P:NPC {
       { id = "wy_2", text = "That I'll die in this cave with all I know still in my head and nobody will ever read it. I've started writing it down, but I keep hiding the pages from myself." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope the Hammer burns, every camp and every stone, so I can walk down to Cenarion Hold in daylight and order a hot meal like an ordinary man." },
+      { id = "hp_1", text = "Let the Hammer burn, every camp and every stone, so I can walk down to Cenarion Hold in daylight and order a hot meal like an ordinary man." },
       { id = "hp_2", text = "That Dalaran takes me back one day, even as a clerk sweeping the library floors. I'd settle for that, truly, and I'd never complain about anything again." },
     },
     favor = {
@@ -917,7 +917,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome, friend! Grab a crate an' mind the monkey, for I've a new glyph tae show ye." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Brann's still missin' an' I'm still busy, so tell me what ye want an' be quick." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Aye, you. Brann's still missin' an' I'm still busy, so tell me what ye want an' be quick." },
     { id = "o_mag_distant", when = { gossip = { topic = "magni", stance = "distant" } }, text = "Larksbane tells me ye think the king forgets his dwarves out here. Aye, well, I'd not say it in Ironforge, but I'll not argue with ye in this desert." },
     { id = "g_default", text = "Brann Bronzebeard's gone missing again, if ye're looking for him, and if ye're not, welcome." },
     { id = "g_back", when = { metBefore = true }, text = "Hullo! Grab a crate, mind the monkey." },
@@ -1006,7 +1006,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Scorpids, worms, and once a silithid scout that looked at our tents like it was taking notes. Yer {pet} can sleep by the cook fire if it likes, mind, but if it digs up any of our finds I'll be writing to Ironforge about it." },
       },
       choices = {
-        { text = "Set a watch and keep to it. That keeps a camp alive.", next = "BACK", reply = "Aye, that's the dwarven way, an' my diggers will sleep sounder knowing someone's watching the dunes.", fx = { align = { order = 1 } } },
+        { text = "Set a watch and keep to it. That keeps a camp alive.", next = "BACK", reply = "Spoken like a proper dwarf, an' my diggers will sleep sounder knowing someone's watching the dunes.", fx = { align = { order = 1 } } },
         { text = "Strike first, before the scouts report back to the hive.", next = "BACK", reply = "By my beard, that's a bolder plan than mine, an' if ye can catch one o' those scouts, I'd dearly like tae see its notes.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1224,7 +1224,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are, friend! Look up, look up, there's a bird I've been wantin' tae show ye, an' ye've come just in time." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Sit down if ye must, an' don't block my view o' the sky while ye're at it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hrm. Sit down if ye must, an' don't block my view o' the sky while ye're at it." },
     { id = "o_el_distrust", when = { gossip = { topic = "explorers_league", stance = "distrust" } }, text = "Rutgar says ye called us treasure-hunters, friend! Well, we are, a bit, but don't tell him I said so, because he's awful touchy about it." },
     { id = "g_default", text = "Look up there, friend, higher than that, over the dunes! Ah, ye've gone and missed it." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you again. Sit down, then, before I start shouting at the sky." },
@@ -1325,7 +1325,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Dragons dinnae waste their time on nothin', friend, so somethin' here is worth watchin'. I've seen bronze scales catch the sun over the Scarab Wall, an' I'd give a year's pay tae know what they're guardin'." } },
       choices = {
-        { text = "Then we stand watch with them. Kalimdor is ours to defend.", next = "BACK", reply = "Aye, that's the spirit, though I'd ask the dragons first, because they look like they've been watching longer.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then we stand watch with them. Kalimdor is ours to defend.", next = "BACK", reply = "Good on ye, though I'd ask the dragons first, because they look like they've been watching longer.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let the dragons worry about their own wall.", next = "BACK", reply = "Easy to say, friend, but if the wall falls, it won't just be their trouble, it'll be everybody's.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

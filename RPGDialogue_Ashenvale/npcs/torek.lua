@@ -209,7 +209,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I'm a raider of the Horde, born in the camps and freed by Thrall. Since then I've been looking for a good fight, and Ashenvale's full of them." } },
+    background = { { id = "tp_bg", text = "The camps bore me and Thrall freed me. Since then I've been looking for a good fight, and Ashenvale's full of them." } },
     advice = { { id = "tp_ad", text = "In these woods, the arrow comes before the sound. Keep your shield up even when it's quiet." } },
     warsong = { { id = "tp_warsong", text = "Hellscream's own clan, out there cutting timber for the Horde. I fought beside Grom's warriors once, and I'll not see them cut down while they cut trees." } },
     sentinels = { { id = "tp_sentinels", text = "Good fighters, every one, and quieter than any orc. I like them better than I should." } },

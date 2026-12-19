@@ -176,7 +176,7 @@ P:NPC {
     dark_irons = { { id = "tp_xdark_irons", text = "Our kin, lost to fire. I pray for them, though they'd laugh at it." } },
     explorers_league = { { id = "tp_xexplorers_league", text = "Fine folk, if a bit too eager to dig where they shouldnae." } },
     background = { { id = "tp_bg", text = "Ironforge raised me an' the Light called me, an' the expedition sent me somewhere hot." } },
-    _none = { { id = "tp_none", text = "I'm a healer, not a scholar, friend. Ask the diggers, they never stop talkin'." } },
+    _none = { { id = "tp_none", text = "Healin's my work, no' scholarship, friend. Ask the diggers, they never stop talkin'." } },
   },
 }
 
@@ -291,7 +291,7 @@ P:NPC {
       },
     },
     festival = {
-      lines = { { id = "f_default", text = "It is the turning of the year under the full moon, when every people honours its elders. The living give us their respect, and we give them a little luck and the coin of our line." } },
+      lines = { { id = "f_default", text = "The festival comes at the turning of the year under the full moon, when every people honours its elders. The living give us their respect, and we give them a little luck and the coin of our line." } },
       choices = {
         { text = "What draws the elders to Moonglade?", next = "moonglade" },
         { text = "I would rather hear about something else.", next = "BACK" },

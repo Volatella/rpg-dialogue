@@ -68,9 +68,9 @@ P:Pool {
       lines = {
         { id = "h_default", text = "I was called out of the Twisting Nether and bound here, and here I stay until the one who called me says otherwise. I don't care for it, but I've been patient for longer than your kingdoms have stood, and I can be patient a while longer." },
         { id = "h_imp", when = { npcNamed = IMP }, text = "I'm an imp, obviously, and I'm on an errand, and the errand is standing here looking menacing while my master does something important somewhere else. I'm very good at it, as you can see, so don't spoil it for me." },
-        { id = "h_void", when = { npcNamed = VOID }, text = "I am a piece of the emptiness between worlds, given a shape and a chain. I was told to wait here, and so I wait, because waiting is the one thing the void does better than you." },
-        { id = "h_succ", when = { npcNamed = SUCC }, text = "I'm a servant, darling, though you'd never guess it to look at me. Someone clever called me up out of the Nether and gave me orders, and for the moment I'm in the mood to follow them." },
-        { id = "h_doom", when = { npcNamed = DOOM }, text = "I am a captain of the Legion's armies, held to a mortal's will by a circle of chalk and blood. Do not mistake my stillness for peace, because it is only obedience, and obedience ends." },
+        { id = "h_void", when = { npcNamed = VOID }, text = "The emptiness between worlds made me, and a warlock gave me a shape and a chain. I was told to wait here, and so I wait, because waiting is the one thing the void does better than you." },
+        { id = "h_succ", when = { npcNamed = SUCC }, text = "Believe it or not, darling, I'm only a servant here, though you'd never guess it to look at me. Someone clever called me up out of the Nether and gave me orders, and for the moment I'm in the mood to follow them." },
+        { id = "h_doom", when = { npcNamed = DOOM }, text = "Legions once marched at my word, and now a circle of chalk and blood holds me to a mortal's will. Do not mistake my stillness for peace, because it is only obedience, and obedience ends." },
         { id = "h_satyr", when = { npcNamed = SATYR }, text = "Once I walked the marble halls of Zin-Azshari with silk on my back, and now I have hooves and horns and very few friends. I've made my peace with the hooves, but I'm still bitter about the friends." },
         { id = "h_lock", when = { class = "WARLOCK" }, text = "You know what I am, binder, so I won't trouble you with the pretty lies I'd tell anyone else. I serve because I must, and I'm watching for the day I don't have to." },
         { id = "h_lock_imp", when = { class = "WARLOCK", npcNamed = IMP }, text = "You're a warlock, so you already know the arrangement: somebody else holds my leash, I do all the work, and I complain about it to anyone who'll stand still. You're standing still, so here we are." },
@@ -217,7 +217,7 @@ P:Pool {
       lines = {
         { id = "mf2_default", text = "No, I can see that, and it's rather sweet. The brave ones are always the most interesting to watch, because they walk so much further into the dark before they notice where they are." },
         { id = "mf2_imp", when = { npcNamed = IMP }, text = "I'm a foot and a half tall and on fire, so I suppose I can see why. Come back when I've got a bigger master, and we'll find out how brave you really are." },
-        { id = "mf2_void", when = { npcNamed = VOID }, text = "I am not trying to frighten you. You will be frightened later, alone, in the dark, and you will think of me, and that will be enough." },
+        { id = "mf2_void", when = { npcNamed = VOID }, text = "Frightening you is not my purpose. You will be frightened later, alone, in the dark, and you will think of me, and that will be enough." },
         { id = "mf2_doom", when = { npcNamed = DOOM }, text = "That is because a circle stands between us, insect. Take it away, and you will learn what fear is before you learn anything else." },
       },
       choices = {

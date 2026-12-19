@@ -145,7 +145,7 @@ P:NPC {
     },
     x_st = {
       lines = {
-        { id = "xs1", text = "Some of the old ones say so, that we were made to wander. But I remember the centaur, and I know a city of stone and wood keeps our calves safe. What do you think?" },
+        { id = "xs1", text = "Many of the old ones say so, that we were made to wander. But I remember the centaur, and I know a city of stone and wood keeps our calves safe. What do you think?" },
       },
       choices = {
         { text = "Safety matters more than wandering.", next = "BACK", reply = "So I believe, though my legs disagree.", fx = { align = { order = 1 } } },

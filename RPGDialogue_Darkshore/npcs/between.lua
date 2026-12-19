@@ -111,7 +111,7 @@ P:NPC {
         { id = "h_cond", when = { race = "NightElf" }, text = "One of the kaldorei, and how strange that your face should comfort me. I was Highborne, and your people have little cause to love mine, yet you have not run from my shade." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You carry a blade, I see. I cannot lift a blade against the Deth'ryll from inside these pillars, but you could, and I would be glad to watch." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Listen well, hunter. The satyrs of Bashal'Aran leave tracks like goats and a stink like the Legion, and you will know them when you find them." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "You are a priest, and you have come to a ghost. Then perhaps you can feel what still haunts Bashal'Aran, besides myself." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, come to a ghost. Then perhaps you can feel what still haunts Bashal'Aran, besides myself." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "So, a paladin at Bashal'Aran. I did not think to see one of your order speak kindly to a Highborne shade, but I will not refuse the help." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "You came up through the ruins without stirring a single satyr, and I did not hear you until you stood beside me. Bashal'Aran could use someone who walks as quietly as you." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "You speak with spirits, shaman. I am one of them now, I suppose, so tell me, can your spirits still hear the old city?" },
@@ -851,7 +851,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I am an Ancient of Lore, and the memory of this forest lives in my roots." } },
+    background = { { id = "tp_bg", text = "The memory of this forest lives in my roots, for I am an Ancient of Lore." } },
     nordrassil = { { id = "tp_nordrassil", text = "Nordrassil is the root of all our forests' memories, young one. I was a sapling when it was young, and I remember the songs it taught." } },
     emerald_dream = { { id = "tp_emerald_dream", text = "The Dream is the world as Cenarius and the Ancients first knew it, before anything was broken. I visit it in my long thoughts, and come back slowly." } },
     burning_legion = { { id = "tp_burning_legion", text = "The Legion came at the Well and again at Hyjal, and both times the forest bled. My roots remember, and they will not forget." } },
@@ -1047,7 +1047,7 @@ P:NPC {
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw are what the Blackwood were, before the corruption. I'd give a lot to see a furbolg with sense again, after what the Blackwood did to me." } },
     blackfathom = { { id = "tp_blackfathom", text = "I've scouted near Blackfathom, and the Twilight's Hammer guard it well. Don't go in alone, and don't go in tired." } },
     elune = { { id = "tp_elune", text = "I prayed to Elune when the Blackwood had me, and I'm here, so I'll keep praying." } },
-    _none = { { id = "tp_none", text = "I don't know, and I haven't time to wonder about it just now. Elune willing, I'll have centuries to wonder later." } },
+    _none = { { id = "tp_none", text = "The answer escapes me, and I haven't time to wonder about it just now. Elune willing, I'll have centuries to wonder later." } },
   },
 }
 

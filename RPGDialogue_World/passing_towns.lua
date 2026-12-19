@@ -33,7 +33,7 @@ P:Pool {
     { id = "b_goldshire_g6", when = { ghost = true }, text = "By the Light, you're a ghost! The Spirit Healer can help you; I certainly can't." },
     { id = "b_goldshire_g7", when = { mounted = true }, text = "Mind the speed through town, rider; there's a stable for that beast behind the inn." },
     { id = "b_goldshire_g8", when = { word = "helped" }, text = "You've done good work for the Watch, {name}, and the marshal knows it." },
-    { id = "b_goldshire_g9", when = { faction = "Horde" }, text = "You're a long way from home, stranger, so keep your blade sheathed and your business quick." },
+    { id = "b_goldshire_g9", when = { faction = "Horde" }, text = "Long way from home, aren't you, stranger? Keep your blade sheathed and your business quick." },
     { id = "b_goldshire_g10", text = "Stormwind Guard, Elwynn detachment, keeping the peace whether the peace wants keeping or not." },
   },
 }
@@ -136,7 +136,7 @@ P:Pool {
     { id = "b_sentinel_hill_4", text = "Moonbrook belongs to the Defias now, and folks say there's something worse under the old mines." },
     { id = "b_sentinel_hill_5", when = { timeOfDay = "dusk" }, text = "The dust storms come in with dusk, {class}, so keep your mouth shut and your eyes squinted." },
     { id = "b_sentinel_hill_6", when = { timeOfDay = "night" }, text = "The People's Militia keep watch at night, but the Defias have always been bold in the dark." },
-    { id = "b_sentinel_hill_7", when = { class = "ROGUE" }, text = "I hope you're not one of those red-bandana sorts, {class}, because we've no patience for them here." },
+    { id = "b_sentinel_hill_7", when = { class = "ROGUE" }, text = "You'd better not be one of those red-bandana sorts, {class}, because we've no patience for them here." },
     { id = "b_sentinel_hill_8", when = { maxLevel = 15 }, text = "The Dead Acre's crawling with gnolls, {g:lad|lass}, so stay off the eastern roads if you're green." },
     { id = "b_sentinel_hill_9", when = { ghost = true }, text = "Another poor soul lost to Westfall's troubles. The Light keep you, spirit." },
     { id = "b_sentinel_hill_10", when = { pet = { type = "Beast" } }, text = "Watch {pet} around the harvest watchers; they'll swat a hound as soon as look at it." },

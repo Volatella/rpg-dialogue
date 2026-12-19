@@ -123,7 +123,7 @@ P:NPC {
       },
       choices = {
         { text = "Some old things are better left buried.", next = "BACK", reply = "Ye sound like my mother, an' she was wiser than the whole League. Still, we've dug this far, an' I'd no' stop now if the King himself asked.", fx = { align = { order = -1 } } },
-        { text = "A people should know where they came from.", next = "BACK", reply = "Aye, that's the League's whole heart in one breath. I've spent forty years in the dirt for that, an' I'd spend forty more.", fx = { affinity = 1, align = { order = 1 }, learn = { "explorers_league" } } },
+        { text = "A people should know where they came from.", next = "BACK", reply = "Och, ye've put the League's whole heart in one breath. I've spent forty years in the dirt for that, an' I'd spend forty more.", fx = { affinity = 1, align = { order = 1 }, learn = { "explorers_league" } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -237,7 +237,7 @@ P:NPC {
       { id = "dp_gv", text = "Ye've been careless with the League's work, an' we don't forget careless." },
     },
     knows = { { id = "tp_knows", text = "Everythin' the League sends or receives in Loch Modan crosses this table, so I know a fair bit. Ask away." } },
-    background = { { id = "tp_bg", text = "I'm a clerk o' the Explorers' League, an' proud o' it. Somebody has tae write it all down, or the diggin' never happened." } },
+    background = { { id = "tp_bg", text = "I clerk for the Explorers' League, an' proud o' it. Somebody has tae write it all down, or the diggin' never happened." } },
     advice = { { id = "tp_ad", text = "Count everythin' twice, friend, an' trust the count over the face." } },
     explorers_league = { { id = "tp_league", text = "The League's the finest body o' dwarves under the mountain, an' the worst at sendin' their paperwork on time." } },
     dark_iron = { { id = "tp_di", text = "The Dark Irons want our powder, an' I'd give a year's wages tae know what for.", next = "powder" } },

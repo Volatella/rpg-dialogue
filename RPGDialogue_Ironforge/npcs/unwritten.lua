@@ -1259,7 +1259,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my most faithful donor! I've a whole column of the ledger with your name in it, and the children in the workshops sleep warmer for it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you've wool, I'll weigh it and write it down, and if not, please don't lean on the ledger." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yes, yes, you. If you've wool, I'll weigh it and write it down, and if not, please don't lean on the ledger." },
     { id = "g_default", text = "Welcome, welcome! Are you carrying any wool by chance?" },
     { id = "g_back", when = { metBefore = true }, text = "Ah, a returning donor! Or a prospective one, which is nearly as good." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("A Donation of Wool") }, text = "Wool is wonderfully warm, and we're still short. Every bolt counts, really." },
@@ -1570,7 +1570,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a face I'm glad to see! You've stacked more iron here than half the dwarves in the ward, and don't think I haven't noticed." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Bars on the stack if you've got them, and if you haven't, there's no point standing in my light." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Right. Bars on the stack if you've got them, and if you haven't, there's no point standing in my light." },
     { id = "g_default", text = "Iron, friend! The army runs on it, so do you have any?" },
     { id = "g_back", when = { metBefore = true }, text = "Good to see you again. The stack's taller, thanks to folk like you." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Alliance Needs Iron Bars!") }, text = "Still gathering those bars? The smiths will melt down every one you bring." },
@@ -1665,7 +1665,7 @@ P:NPC {
     march = {
       lines = { { id = "march_default", text = "If they call me, aye, and I expect they will. I'd rather go with good iron on my chest, which is why I'm so particular about this stack." } },
       choices = {
-        { text = "The Alliance must stand together for this.", next = "BACK", reply = "Aye, that's the spirit the Marshal wants to hear.", fx = { align = { honor = 1 } } },
+        { text = "The Alliance must stand together for this.", next = "BACK", reply = "Now that's the spirit the Marshal wants to hear.", fx = { align = { honor = 1 } } },
         { text = "Let the elves fight their own war in Kalimdor.", next = "BACK", reply = "Plenty say that, but the bugs won't stop at Kalimdor.", fx = { align = { honor = -1 } } },
         { text = "One more thing, then.", next = "BACK" },
       },
@@ -1736,7 +1736,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, if it isnae my favourite Faire-goer! Step right up, friend, for the Darkmoon Faire's been missin' ye somethin' terrible." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The Faire's open tae all, so off ye go, but dinnae expect me tae shout yer name from the rooftops." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oi, you again. The Faire's open tae all, so off ye go, but dinnae expect me tae shout yer name from the rooftops." },
     { id = "g_default", text = "Step right up, step right up! The Darkmoon Faire has come to town!" },
     { id = "g_back", when = { metBefore = true }, text = "Ah, a familiar face! Have ye seen the Faire yet, or are ye savin' it?" },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Darkmoon Faire") }, text = "Off to the Faire with ye! Silas Darkmoon is waitin', and so are the games." },
@@ -1782,7 +1782,7 @@ P:NPC {
     },
     w2_how = {
       lines = {
-        { id = "w2_how_l0", text = "I was a foreman in the mines o' Dun Morogh, shoutin' over drills for thirty years. The Faire came through Kharanos, an' Silas heard me call a shift change from across the valley, an' hired me on the spot." },
+        { id = "w2_how_l0", text = "Thirty years I was a foreman in the mines o' Dun Morogh, shoutin' over drills. The Faire came through Kharanos, an' Silas heard me call a shift change from across the valley, an' hired me on the spot." },
       },
       choices = {
         { text = "Do you miss the mines?", next = "w2_how_miss" },
@@ -2033,7 +2033,7 @@ P:NPC {
     },
     ylog = {
       lines = {
-        { id = "yfizzle_ylog_d", text = "I was a pipe-fitter in Gnomeregan, until the pipes went under the radiation. A gnome who can count fittings can count anything, it turns out, and the Field Marshal needed someone who enjoyed counting. I do, enormously." },
+        { id = "yfizzle_ylog_d", text = "In Gnomeregan I fitted pipes, until the pipes went under the radiation. A gnome who can count fittings can count anything, it turns out, and the Field Marshal needed someone who enjoyed counting. I do, enormously." },
         { id = "yfizzle_ylog_v0", when = { race = "Dwarf" }, text = "I was a pipe-fitter in Gnomeregan. Your Field Marshal took me on because I enjoy counting, which, I'm told, is rare even among dwarves." },
       },
       choices = {
@@ -2111,7 +2111,7 @@ P:NPC {
     horde = {
       lines = { { id = "horde_default", text = "Course we do, cheer doesn't care what colour your tabard is, and neither does gold. Orgrimmar's got a stall just like this one, and the snow there's mostly sand." } },
       choices = {
-        { text = "Goods should be sold to anyone who can pay.", next = "BACK", reply = "Now that's a customer after my own heart!", fx = { align = { order = -1 } } },
+        { text = "Goods should be sold to anyone who can pay.", next = "BACK", reply = "Ha! My kinda customer!", fx = { align = { order = -1 } } },
         { text = "You shouldn't be trading with the enemy.", next = "BACK", reply = "Enemy? Pal, they're just customers who smell different.", fx = { align = { order = 1 } } },
         { text = "Back to what we were saying.", next = "BACK" },
       },
@@ -2206,7 +2206,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My best customer, back in time for the season! Come here, friend, I've set aside the good wrapping paper just for you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Specials are on the board, prices are what they are, and I don't haggle in the season, pal." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ugh. You again, pal. Specials are on the board, prices are what they are, and I don't haggle in the season, pal." },
     { id = "g_default", text = "Season's greetings, friend! Greatfather Winter's here, and so are my specials!" },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you're back! Did you meet the big man yet?" },
     { id = "g_qactive", when = { questActive = TODO_QUEST("Greatfather Winter is Here!") }, text = "Go on, go see him! The big fellow's by the tree, and he's got presents for good kids, and I'm told for you." },
@@ -2598,7 +2598,7 @@ P:NPC {
     differently = {
       lines = { { id = "differently_default", text = "Perhaps, if the younger races bring as many bandages as they do bravado. I have hope, which is more than I had a thousand years ago." } },
       choices = {
-        { text = "The younger races will prove themselves.", next = "BACK", reply = "I hope you are right, little one.", fx = { align = { honor = 1 } } },
+        { text = "The younger races will prove themselves.", next = "BACK", reply = "May Elune prove you right, little one.", fx = { align = { honor = 1 } } },
         { text = "Wars are won by strength, not hope.", next = "BACK", reply = "Strength without hope breaks first, in my experience.", fx = { align = { honor = -1 } } },
         { text = "One more thing, then.", next = "BACK" },
       },
@@ -2653,7 +2653,7 @@ P:NPC {
     cenarion = { { id = "ykeeper_tp_cenarion", text = "The Cenarion Circle is the bridge between my people and the world. Its druids are why the alarm was raised at all." } },
     scarab_wall = { { id = "ykeeper_tp_scarab_wall", text = "The Scarab Wall has held for a thousand years. I helped raise it, a little, with my hands and my prayers." } },
 
-    _none = { { id = "tp_none", text = "That is not something I can help you with. The Field Marshal may know." } },
+    _none = { { id = "tp_none", text = "That I cannot help you with. The Field Marshal may know." } },
   },
 }
 
@@ -3772,7 +3772,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are! I measured a bolt twice this mornin' and thought of ye both times, for ye're the one donor I never have tae chase." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If ye've cloth, set it on the table, and if ye haven't, the Forge has others waitin' for my attention." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Aye, I see ye. If ye've cloth, set it on the table, and if ye haven't, the Forge has others waitin' for my attention." },
     { id = "g_default", text = "Good day, {g:lad|lass}! Any wool or silk to spare for the city?" },
     { id = "g_back", when = { metBefore = true }, text = "Here again? Ye're becomin' one of my best donors." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("A Donation of Wool") }, text = "Still gatherin' wool? It keeps comin' off every gnoll and bandit in the Eastern Kingdoms, so ye'll find plenty." },
@@ -3894,7 +3894,7 @@ P:NPC {
   
     ypast = {
       lines = {
-        { id = "ymistin_ypast_d", text = "I was a seamstress in Thelsamar till the troggs drove us out of the hills. I came to Ironforge with a needle and a grudge, and the Thane's office made me quartermaster within a year." },
+        { id = "ymistin_ypast_d", text = "I sewed for a living in Thelsamar till the troggs drove us out of the hills. I came to Ironforge with a needle and a grudge, and the Thane's office made me quartermaster within a year." },
         { id = "ymistin_ypast_v0", when = { race = "Dwarf" }, text = "A seamstress in Thelsamar till the troggs drove us out. Ye'll know the story, {g:lad|lass}, half of Loch Modan has the same one." },
       },
       choices = {
@@ -3939,7 +3939,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my best digger! Look at that pile, would ye, an' a good half o' it's yer copper, so stand by it proud!" },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Copper on the pile if ye've got it, an' if no', stop starin' at it an' get back tae diggin'." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. You again. Copper on the pile if ye've got it, an' if no', stop starin' at it an' get back tae diggin'." },
     { id = "g_default", text = "Copper! Bring me copper, and plenty of it!" },
     { id = "g_back", when = { metBefore = true }, text = "Look at that pile, would ye, just look at it!" },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Alliance Needs Copper Bars!") }, text = "Still diggin'? Good, there's copper in every hill from here to Loch Modan." },
@@ -4271,7 +4271,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are, {g:lad|lass}! I've kept a spot on the stack just for yer leather, for ye always bring the best-skinned bundles in the ward." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Leather on the stack, if ye've any, an' mind ye bring it clean this time, no' half the beast with it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Och, you. Leather on the stack, if ye've any, an' mind ye bring it clean this time, no' half the beast with it." },
     { id = "g_default", text = "Hello there, {g:lad|lass}! Got any leather for me?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again! I'll take whatever ye've brought." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Alliance Needs Light Leather!") }, text = "Light leather's easy enough to come by, just skin anythin' with fur from Dun Morogh to Westfall." },
@@ -4824,7 +4824,7 @@ P:NPC {
       },
     },
     hello = {
-      lines = { { id = "h_default", text = "I'm a loremaster of the Midsummer Fire Festival, and it's my duty to keep the old tales of the flame from being forgotten. Every people in this world lights fires on the longest day, ye know, even the Horde in their dusty cities." } },
+      lines = { { id = "h_default", text = "Keeping the old tales of the flame from being forgotten is my duty as a loremaster of the Midsummer Fire Festival. Every people in this world lights fires on the longest day, ye know, even the Horde in their dusty cities." } },
       again = { { id = "h_again", text = "The fire's hot, an' I've tales enough for the whole night. What would ye know?" } },
       choices = {
         { text = "What are the midsummer fires for?", next = "why" },
@@ -5110,7 +5110,7 @@ P:NPC {
         { id = "q4_tree2_l", text = "The gnomes say it's the clockwork, and the children say it's the tree singing, and I've never decided which is truer. On the morning of the Feast there are gifts beneath it for everyone who comes, and that is the best sound of all, ho ho, the sound of paper." },
       },
       choices = {
-        { text = "I'll be there that morning.", next = "BACK", reply = "Then I'll be sure there's something for you, little one." },
+        { text = "I'll be there that morning.", next = "BACK", reply = "Ho ho! I'll be sure there's something for you, little one." },
         { text = "I think the tree sings too.", next = "BACK", reply = "The children say so too, so the gnomes may keep their clockwork." },
       },
     },
@@ -5377,7 +5377,7 @@ P:NPC {
         { id = "yironfo_yagent_d", text = "He's in the Stonevault cells, and the King's not decided what to do with him. Some of the lads say hang him from the Gates. Others say trade him back to Thaurissan for one of ours." },
       },
       choices = {
-        { text = "Try him by the King's law and let it decide.", next = "BACK", reply = "Aye, that's the proper way, and Magni will see it done right.", fx = { align = { order = 1 } } },
+        { text = "Try him by the King's law and let it decide.", next = "BACK", reply = "By the law's the proper way, and Magni will see it done right.", fx = { align = { order = 1 } } },
         { text = "Trade him back if it saves one of our own.", next = "BACK", reply = "There's sense in that, and I'll nae pretend I haven't thought it myself.", fx = { align = { order = -1 } } },
       },
     },

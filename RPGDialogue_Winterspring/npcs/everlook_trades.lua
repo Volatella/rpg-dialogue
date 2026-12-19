@@ -239,7 +239,7 @@ P:NPC {
       lines = { { id = "pj_wixx_default", text = "Against their mouths, sure. Every dwarf who comes through Everlook tells me the Ironforge stock is better, the Ironforge powder's drier and the Ironforge barrels are straighter, and then they walk out with my rifle anyway and tell their friends they got robbed." } },
       choices = {
         { text = "Is Ironforge powder really better?", next = "pj_wixx2" },
-        { text = "Your guns speak for themselves. I won't run them down.", next = "BACK", reply = "Now that's a customer with taste, pal, and somebody who knows quality when it's pointed at a yeti. You'll go far, and probably come back for more shot.", fx = { align = { honor = 1 } } },
+        { text = "Your guns speak for themselves. I won't run them down.", next = "BACK", reply = "Finally, a customer with taste, pal, and somebody who knows quality when it's pointed at a yeti. You'll go far, and probably come back for more shot.", fx = { align = { honor = 1 } } },
         { text = "I'll say whatever gets me a better price, Wixxrak.", next = "BACK", reply = "Ha! Honest about bein' dishonest, I like that, chum. But I know every trick in the bartering book, because I wrote half the chapters myself.", fx = { align = { honor = -1 } } },
         { text = "Show me what you've got, and I'll judge the steel.", next = "BACK", fx = { affinity = 1 } },
       },
@@ -692,7 +692,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Some do, the ones from the Barrens and the jungles, who were never meant for snow. I keep them warm and fed, and the frostsabers sniff at their stalls like they're laughing at them, which I suppose they are." } },
       choices = {
-        { text = "Then I'll bless the ones from the warm lands.", next = "BACK", reply = "You're a kind one, pal, and they'll take any warmth they can get. That raptor in the corner hasn't stopped shivering since he got off the boat.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll bless the ones from the warm lands.", next = "BACK", reply = "Kind of ya, pal, and they'll take any warmth they can get. That raptor in the corner hasn't stopped shivering since he got off the boat.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A beast that can't stand the cold shouldn't be here.", next = "BACK", reply = "Then where should they be, pal, frozen in the pass? Their owners brought them here, so I keep them alive until they go home.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -902,7 +902,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Well, it glows a little, and it keeps its cold even in a warm hand, so it's either holy or very stubborn. A troll priest told me once that every herb has a little loa in it, and I can't prove her wrong, so I've started thanking mine." } },
       choices = {
         { text = "Thank them, then. Respect keeps the world in balance.", next = "BACK", reply = "I'll do that, love, and I'll mention you to them too. A little thank you never cost an alchemist anything.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Herbs are herbs. Grind them and stop wondering.", next = "BACK", reply = "You sound like my cousin, love, and he once ground up something that ground him back. I'll keep wondering, it's safer.", fx = { align = { order = -1 } } },
+        { text = "Herbs are herbs. Grind them and stop wondering.", next = "BACK", reply = "My cousin said the same, love, and he once ground up something that ground him back. I'll keep wondering, it's safer.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

@@ -95,7 +95,7 @@ P:NPC {
       },
     },
     hp_return = {
-      lines = { { id = "hpr_default", text = "I hope so, and I hope the isle's still in one piece when you do. Whatever banner you choose below, come back and tell me what the beasts there sound like, because I'll never hear them myself." } },
+      lines = { { id = "hpr_default", text = "You'd better, and I hope the isle's still in one piece when you do. Whatever banner you choose below, come back and tell me what the beasts there sound like, because I'll never hear them myself." } },
       choices = {
         { text = "I'll come back and tell you everything.", next = "BACK", reply = "Then I'll listen for your step, and I'll know it.", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
@@ -622,7 +622,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and I'm glad of it. Sit, if you like; I'm still not getting up, but I'll talk all you want." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm in no shape for company, so say what you need and let a wounded man rest." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ugh. You. I'm in no shape for company, so say what you need and let a wounded man rest." },
     { id = "g_default", text = "<Alvarion winces as he turns his head toward you, bandages showing under his shirt.>" },
     { id = "g_again", when = { metBefore = true }, text = "Afternoon, and no, I'm not getting up." },
     { id = "g_news", tags = { "news" }, when = { questActive = TODO_QUEST("Deliver the News") }, text = "You've come from the orchard? From Aamelia? Tell me, quickly." },
@@ -1072,7 +1072,7 @@ P:NPC {
     },
     past3 = {
       big = true,
-      lines = { { id = "p3_default", text = "That is the question every student of mine must answer. I hold that his crime was cruelty, not curiosity, though there are those in this very hall who say the power itself was the poison." } },
+      lines = { { id = "p3_default", text = "Every student of mine must answer that question. I hold that his crime was cruelty, not curiosity, though there are those in this very hall who say the power itself was the poison." } },
       choices = {
         { text = "Power drawn like that is tainted, whoever holds it.", next = "BACK", reply = "A principled answer. I disagree, but I respect that you said it to my face.", fx = { align = { honor = 1 } } },
         { text = "Knowledge is only a tool. The fault lies in the hand.", next = "BACK", reply = "Precisely. Remember that when someone tells you to fear what you study.", fx = { align = { honor = -1 }, affinity = 1 } },
@@ -1235,7 +1235,7 @@ P:NPC {
       lines = { { id = "xd_default", text = "Easy, is it? Then you'll not mind my asking: how deep do your people dig before you stop? I've wondered for years how far is too far, and nobody here has ever dug deep enough to know." } },
       choices = {
         { text = "We stop when we hit something that bites back.", next = "BACK", reply = "Sensible. Here, I'd stop well before that, because there's only sky underneath.", fx = { affinity = 1 } },
-        { text = "A dwarf never stops, lad. That's the trouble.", next = "BACK", reply = "Then I'll keep you well away from the underside, friend, with all respect.", fx = { trait = { witty = 1 } } },
+        { text = "A dwarf never stops, lad. That's the trouble.", next = "BACK", reply = "Best keep you well away from the underside, friend, with all respect.", fx = { trait = { witty = 1 } } },
       },
     },
     xshaman = {

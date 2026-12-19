@@ -33,7 +33,7 @@ P:NPC {
   start = "hello",
   nodes = {
     w8_spy = {
-      lines = { { id = "w8_spy_a", text = "I was a clerk in the Stormwind Keep, copying letters for men who couldn't spell, and one of them noticed I remembered everything I copied. A month later I was in a ditch in Duskwood with a notebook, and I've been in one ditch or another ever since." } },
+      lines = { { id = "w8_spy_a", text = "Once, I clerked in Stormwind Keep, copying letters for men who couldn't spell, and one of them noticed I remembered everything I copied. A month later I was in a ditch in Duskwood with a notebook, and I've been in one ditch or another ever since." } },
       choices = {
         { text = "Do you regret it?", next = "w8_spy2" },
         { text = "A clerk with a good memory. Dangerous.", next = "BACK", reply = "Dangerous to me, mostly. I regret it every day, but I've seen things no clerk ever saw, and if I live I'll be very grateful for the dullness." },
@@ -206,7 +206,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You're the only one who listens to a prisoner. I'll remember that." },
+      { id = "dp_rg", text = "Nobody else listens to a prisoner, but you do. I'll remember that." },
     },
     grievance = {
       { id = "dp_gv", text = "You've been rough with me, and I'm already a prisoner." },

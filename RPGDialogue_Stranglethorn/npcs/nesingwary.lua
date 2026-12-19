@@ -58,7 +58,7 @@ P:NPC {
     },
     op_all_broken = {
       lines = {
-        { id = "opab_default", text = "You're a harder sort than I took you for, and maybe you're right. Still, a name's worth something, the way a trophy is, because it reminds you of what you once did." },
+        { id = "opab_default", text = "There's more flint in you than I took you for, and maybe you're right. Still, a name's worth something, the way a trophy is, because it reminds you of what you once did." },
       },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
@@ -105,7 +105,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Aye, when the beast turns, which a great cat sometimes does, and then you want someone who'll stand and take the charge while the rest of us reload. I lost a bearer to a panther once because nobody would hold the line, so I'll not mock a stout shield." } },
       choices = {
-        { text = "I'd hold the line so the hunters can take their shot.", next = "BACK", reply = "You're the warrior I want when the cat turns, and I'll buy you a drink for it. Stand fast, and the rifles will do the rest.", fx = { align = { order = 1 } } },
+        { text = "I'd hold the line so the hunters can take their shot.", next = "BACK", reply = "That's the warrior I want beside me when the cat turns, and I'll buy you a drink for it. Stand fast, and the rifles will do the rest.", fx = { align = { order = 1 } } },
         { text = "I'd charge the beast first and finish it myself.", next = "BACK", reply = "Ha! Brave, and maybe a little bit daft, but I've seen worse. Just don't spoil the hide, or Barnil will have words.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -114,7 +114,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "It's use, aye, but it's no sport. I watched a mage freeze a tiger once and then stroll up to it like it was a statue, and there's no glory in that, only a cold cat and a smug mage." } },
       choices = {
-        { text = "A fair fight's the only fight worth having.", next = "BACK", reply = "Now that's a hunter's creed, and I'm proud to hear it. The tiger deserves its chance, and so do you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A fair fight's the only fight worth having.", next = "BACK", reply = "That's the hunter's creed, and I'm proud to hear it. The tiger deserves its chance, and so do you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A dead tiger's a dead tiger. Glory doesn't skin it.", next = "BACK", reply = "No, but it makes a poor story in the book, and the book's what lasts. Skin it if you like, I'll not be writing it down.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -124,7 +124,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Every beast I've taken was a fair fight, and I've a chewed ear to prove it, so if their spirits want a word, they know where to find me. I reckon a tiger respects a hunter more than a farmer, and I'll settle for that." } },
       choices = {
         { text = "A fair fight honors the beast. I can respect that.", next = "BACK", reply = "Good, then we understand each other. A chewed ear's the price of respect, and I paid it gladly.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Trophies are trophies. Spirits don't enter into it.", next = "BACK", reply = "You sound like a Venture man, and that's not a compliment in this camp. The trophy's only worth something if the fight was.", fx = { align = { honor = -1 } } },
+        { text = "Trophies are trophies. Spirits don't enter into it.", next = "BACK", reply = "That's Venture Company talk, and it's no compliment in this camp. The trophy's only worth something if the fight was.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -181,7 +181,7 @@ P:NPC {
         { id = "h_rivalfoe", when = { rivalFavor = { max = -2 } },
           text = "Kebok has been running my name down at the bar, I'm told, and yours along with it. A man who sells false trophies should be careful whom he calls a cheat." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Well now, a priest, and a quiet one I hope, for the game in this jungle hears a footfall from a hundred paces and a hymn from twice that." },
-        { id = "h_apaladin", when = { class = "PALADIN", faction = "Alliance" }, text = "Now there's a fine sight in this camp, for I've hunted with warriors and rangers, but I've never had one of the Silver Hand stalk a tiger with me." },
+        { id = "h_apaladin", when = { class = "PALADIN", faction = "Alliance" }, text = "What a fine sight for this camp, for I've hunted with warriors and rangers, but I've never had one of the Silver Hand stalk a tiger with me." },
         { id = "h_shamancl", when = { ["not"] = { questDone = TODO_QUEST("Big Game Hunter") }, class = "SHAMAN", faction = "Horde" }, text = "You shamans talk to the spirits of beasts, I hear, so you can tell the great cat I'm coming for him." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest of the Horde in my camp. Pray all you like, so long as you do it quiet, for the game hears everything." },
         { id = "h_hlock", when = { class = "WARLOCK", race = { "Orc", "Scourge" } }, text = "I'll hunt beside near anybody, but not beside a demon, so keep your little beastie well away from my trophies." },
@@ -472,7 +472,7 @@ P:NPC {
   },
   topics = {
     regard = {
-      { id = "rg_1", text = "You're a hunter, whatever your trade says. I can see it in the way you stand still, and most folk never learn to stand still." },
+      { id = "rg_1", text = "Whatever your trade says, there's a hunter in you. I can see it in the way you stand still, and most folk never learn to stand still." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You've brought back clean kills, taken fair, and you never once bragged about them at my fire. That's how I knew you were worth my time." },
       { id = "rg_al_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "You hunt fair. You don't shoot a beast at the water or in its sleep, and you don't lie about the size of it afterwards, and that's rarer than a white tiger." },
       { id = "rg_hunter", when = { class = "HUNTER" }, text = "You and that beast of yours move like one animal, and I've watched a good many hunters try for that and fail. Aye, I like you, and I don't like many." },
@@ -603,7 +603,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "He doesnae say much, for he's a hunter first an' a politician never. He'll look at ye long an' hard, the way he looks at a cat he hasnae made up his mind about, an' then he'll decide." } },
       choices = {
-        { text = "I'll earn his trust the proper way, Barnil.", next = "BACK", reply = "Aye, that's the way, an' he'll see it in time. The master trusts what he watches, no' what he's told.", fx = { align = { order = 1 } } },
+        { text = "I'll earn his trust the proper way, Barnil.", next = "BACK", reply = "Right ye are, an' he'll see it in time. The master trusts what he watches, no' what he's told.", fx = { align = { order = 1 } } },
         { text = "His trust doesn't matter. I know what I am.", next = "BACK", reply = "A proud answer, an' maybe a true one. Still, he'll look at ye long an' hard, so stand straight while he does.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -919,7 +919,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my demon well away from your trail.", next = "BACK", reply = "I'd be grateful, friend. He's slipped me three times already, and I'd hate a fourth to be your imp's fault.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "My demon goes where I go. Track around it.", next = "BACK", reply = "Then I'll track around it, and curse you every step of the way. Keep it downwind, at least.", fx = { align = { order = -1 } } },
+        { text = "My demon goes where I go. Track around it.", next = "BACK", reply = "Have it your way. I'll track around it, and curse you every step of the way. Keep it downwind, at least.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -1374,7 +1374,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I was a count once, and I'm a hunter now, which is the only title I ever earned.", next = "nobles" } },
+    background = { { id = "tp_bg", text = "Once I was a count, and now I'm a hunter, which is the only title I ever earned.", next = "nobles" } },
     advice = { { id = "tp_ad", text = "Read who's paying for something before you do it. It's the only question that matters, here or in Stormwind." } },
     defias = { { id = "tp_defias", text = "Cheated men, turned thieves. I'd hang the thieves, but I'd want the cheats hanged first." } },
     varian = { { id = "tp_varian", text = "I knew the king when he was a boy, before I left court, and he was a fine one. Whatever happened to him on that road, it was no accident, I'd stake my old title on it." } },

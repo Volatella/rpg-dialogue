@@ -65,7 +65,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Bread and water, officially, and a modest selection of the vintage for our guests, also officially. The recruits who survive the kobolds sometimes earn a cup, and I see that they get one." } },
       choices = {
-        { text = "A cup earned is a cup I'll take gladly.", next = "BACK", reply = "Then I'll see that you get one, and I'll note it in the tally. Come back from the kobolds first.", fx = { align = { order = 1 } } },
+        { text = "A cup earned is a cup I'll take gladly.", next = "BACK", reply = "Done. I'll see that you get one, and I'll note it in the tally. Come back from the kobolds first.", fx = { align = { order = 1 } } },
         { text = "Pour it now, Brother. I'll earn it later.", next = "BACK", reply = "Ha, the recruits all say that, and half of them never come back to earn it. Survive first, friend.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Brother.", next = "BACK" },
       },

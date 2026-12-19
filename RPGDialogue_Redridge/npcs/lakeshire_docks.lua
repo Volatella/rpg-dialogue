@@ -180,7 +180,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "A kaldorei of Ravenholdt. That is all you need." } },
     advice = { { id = "tp_ad", text = "Never stand in the moonlight on a dock, because the water shows your shape to anyone watching." } },
     blackrock = { { id = "tp_br", text = "Thieves who don't know what they stole. That makes them easier to rob back." } },
-    _none = { { id = "tp_none", text = "I don't know, and if I did, I wouldn't say." } },
+    _none = { { id = "tp_none", text = "Not a clue, and if I had one, I wouldn't say." } },
   },
 }
 
