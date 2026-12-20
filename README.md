@@ -62,27 +62,28 @@ Or, from a copy of this repository, copy these folders into `World of Warcraft/<
 - `RPGDialogue_Hyjal`: Mount Hyjal
 - `RPGDialogue_Shendralas`: Shen'dralas
 
-Content packs load by zone, so only the dialogue for where you are is in memory.
+The shared World pack loads at login. Zone packs load as you travel and stay in memory until you reload the UI or log out. Use `/rpgd mem` to check memory use.
 
 **Back up your `WTF` folder now and then.** RPG Dialogue keeps everything NPCs remember about each character in SavedVariables there. `/rpgd export` also gives you a copyable backup of one character's story.
 
 ## Using it
 
-- Right-click NPCs as usual. The conversation box opens in front of the normal window, with the NPC's line and your replies, then the NPC's own quests ("Quest: ...", "Hand in: ...") and services (vendor, training, flights...). Picking one of those hands you straight to the normal window for it. **"Get on with it"** (or Escape) always takes you to the normal window.
+- Right-click an NPC to talk. Quests and services follow your replies. In the built-in window, choose **More options** to cycle through a long list. DialogueUI shows the full list in its own window.
+- **Get on with it** skips ahead to the NPC's menu or opens a service directly. In the built-in window, **Escape** or **B** ends the visit.
 - People with no menu of their own (Melika Isenstrider at the Lion's Pride Inn, for one) open the box when you right-click them, if RPG Dialogue has something for them to say.
 - Prefer less? Settings > "When you talk to someone": a short line with the box only when there's news, or straight to business.
 - **Ask about...** lets you ask people about topics you've picked up. You pick topics up by hearing them: names of people, places and troubles are highlighted in what people say, and clicking one asks about it. Anyone can be asked about their story, their work, for a little advice, or for the latest rumors. **The journal** (`/rpgd journal`, or its keybinding) keeps your chronicle, the people you've met, your character sheet and origin, topics, deeds and your own notes.
 - Keybindings (Key Bindings > AddOns): **Talk to Target** talks to an NPC who has no gossip; **Open Journal**; **Ask About...** during a conversation.
-- **The journal**: click the book on your screen (drag it anywhere; it can be hidden in settings), or `/rpgd journal`. Four pages: your diary by day and place, the people you've met, where you stand (alignment, beliefs, what you've heard and done), and your own notes.
+- Click the book on your screen to open the journal. You can drag the book or hide it in settings. Search **People** or **Heard of** for a quote you remember, even if you've since logged in somewhere else. Quotes saved before 0.136.0 may still need the speaker's zone pack to load.
 - `/rpgd` lists every command. `/rpgd settings` opens the settings.
 
 ### Keyboard and gamepad
 
 | | Keyboard | Gamepad (client gamepad mode) |
 |---|---|---|
-| Pick a reply | 1–9, or Up/Down/Tab then Enter | D-pad, then A |
+| Pick a reply, quest or service | 1–9 and 0, or Up/Down/Tab then Enter | D-pad, then A |
 | Finish the text | Space or Enter | A |
-| Get on with it | Escape | B |
+| End the visit in the built-in window | Escape | B |
 | Ask about... | the Ask About keybinding (set it in Key Bindings), then Up/Down/Enter | X, then D-pad and A |
 | Journal tabs | Left/Right, Escape closes | D-pad left/right, B closes |
 

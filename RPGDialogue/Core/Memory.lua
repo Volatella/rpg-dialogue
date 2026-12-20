@@ -28,13 +28,25 @@ function Memory.Begin(key, info)
   return rec
 end
 
-function Memory.End(rec, lastLine)
+-- Keep a plain, bounded quote even when the speaker's pack isn't loaded next login.
+function Memory.Quote(text, limit)
+  if type(text) ~= "string" or text == "" then return nil end
+  text = text:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
+  if #text <= limit then return text end
+  local cut = limit - 2
+  while cut > 1 and text:byte(cut) >= 128 and text:byte(cut) < 192 do cut = cut - 1 end
+  return text:sub(1, cut - 1) .. "..."
+end
+
+function Memory.End(rec, lastLine, lastText)
   local now = C.Now()
   rec.first = rec.first or now
   rec.last = now
   rec.times = (rec.times or 0) + 1
   rec.lvl = C.Level("player") or rec.lvl     -- 0.67.0: your level when you last spoke
-  if lastLine then rec.lastLine = lastLine end
+  if lastLine or lastText then
+    rec.lastLine, rec.lastText = lastLine, Memory.Quote(lastText, 160)
+  end
 end
 
 function Memory.MarkSeen(gid, line)
@@ -45,6 +57,9 @@ function Memory.MarkSeen(gid, line)
   rec.n = rec.n + 1
   rec.c = ns.char.conversations
   if line and line.key then ns.char.heard[gid] = rec.t end
+  if line and (line.once or (line._slot == "notice" and not line.repeatable)) then
+    ns.char.onceSeen[gid] = true
+  end
 end
 
 function Memory.Seen(gid)

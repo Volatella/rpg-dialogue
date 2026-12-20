@@ -165,9 +165,21 @@ ns.Listen("QUEST_ACCEPTED", function(questID)
   store().quests[questID] = q
 end)
 
-ns.Listen("QUEST_TURNED_IN", function(questID)
+local function savedTitle(rec)
+  if type(rec) == "table" and type(rec.title) == "string" and rec.title ~= "" then return rec.title end
+end
+
+function Cap.QuestTitleByID(questID)
+  local title = C.QuestTitle(questID) or savedTitle(store().quests[questID]) or savedTitle(store().questText[questID])
+  if title then return title end
+  for name, id in pairs(C.QuestLogByTitle()) do
+    if id == questID then return name end
+  end
+end
+
+ns.Listen("QUEST_TURNED_IN", function(questID, title)
   local q = store().quests[questID] or {}
-  q.title = q.title or C.QuestTitle(questID)
+  q.title = title or q.title
   q.turnin = currentNPC() or q.turnin
   q.turnedIn = C.Now()
   store().quests[questID] = q

@@ -1316,7 +1316,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xdwarf = {
-      lines = { { id = "xw_default", text = "I don't doubt it for a moment, and I'd listen to every word. Tell me, do your smiths really temper steel in a mountain's own heat, or is that a story the High Order brought back to impress us?" } },
+      lines = { { id = "xdwarf_default", text = "I don't doubt it for a moment, and I'd listen to every word. Tell me, do your smiths really temper steel in a mountain's own heat, or is that a story the High Order brought back to impress us?" } },
       choices = {
         { text = "Aye, in Ironforge the Great Forge never goes cold.", next = "BACK", reply = "A forge that never goes cold. I'd give my best anvil to stand in front of it for an hour.", fx = { affinity = 1 } },
         { text = "Mostly it's ale and stubbornness.", next = "BACK", reply = "Ha! Then we're closer kin than I thought.", fx = { affinity = 1, trait = { witty = 1 } } },

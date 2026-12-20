@@ -1454,7 +1454,7 @@ P:NPC {
       },
     },
     garithos = {
-      lines = { { id = "g_default", text = "Grand Marshal Othmar Garithos, the tallest, most statuesque hero you've ever laid eyes on, and you'll know him the moment you see him. He went into the ruins to finish the fight, and he ordered me to stay." } },
+      lines = { { id = "garithos_default", text = "Grand Marshal Othmar Garithos, the tallest, most statuesque hero you've ever laid eyes on, and you'll know him the moment you see him. He went into the ruins to finish the fight, and he ordered me to stay." } },
       choices = {
         { text = "I could go and find him for you.", next = "quest" },
         { text = "I'd like to talk about something else.", next = "BACK" },

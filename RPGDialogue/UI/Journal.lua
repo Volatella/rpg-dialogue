@@ -259,14 +259,17 @@ local function lastSaid(gid, ctx)
   if type(text) ~= "string" or text == "" then return nil end
   local ok, out = pcall(ns.Tokens.Render, text, ctx, {})
   out = ok and out or text
-  out = out:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
-  if #out > 160 then out = out:sub(1, 157) .. "..." end
-  return out
+  return ns.Memory.Quote(out, 160)
 end
 
 -- People, grouped by the zone where you last spoke with them (most recent zone first).
 local function people(add, c, search)
   local needle = search and search ~= "" and search:lower()
+  -- Only standard topics depend on the speaker. Count the rest once per page.
+  local known, total = {}, 0
+  for _, t in ipairs(ns.Topics.Known(false)) do
+    if not t.standard then known[t.id], total = true, total + 1 end
+  end
   local groups, order = {}, {}
   for key, m in pairs(c.npc) do
     if (m.times or 0) > 0 then
@@ -274,7 +277,7 @@ local function people(add, c, search)
       local name = m.name or (def and def.name) or key
       local title = def and def.title
       local place = m.zone or L.J_ELSEWHERE
-      if matches(needle, name, title, place) then
+      if matches(needle, name, title, place, m.lastText) then
         if not groups[place] then groups[place] = { last = 0, list = {} }; order[#order + 1] = place end
         local g = groups[place]
         g.list[#g.list + 1] = { key = key, m = m, def = def, name = name, title = title }
@@ -313,19 +316,13 @@ local function people(add, c, search)
       local told = topicNames(p.m.topics)
       if #told > 0 then add(L.J_ASKED_ABOUT:format(table.concat(told, ", ")), "dim") end
       -- Topics you know but haven't put to them yet (standard ones aside).
-      if ns.Topics and ns.Topics.Known then
-        local okK, known = pcall(ns.Topics.Known, false, p.key, d)
-        local left = 0
-        if okK and type(known) == "table" then
-          local asked = p.m.topics or {}
-          for _, t in ipairs(known) do
-            if not t.standard and not asked[t.id] then left = left + 1 end
-          end
-        end
-        if left > 0 then add(L.J_UNASKED:format(left), "dim") end
+      local left = total
+      for id, asked in pairs(p.m.topics or {}) do
+        if asked and known[id] then left = left - 1 end
       end
+      if left > 0 then add(L.J_UNASKED:format(left), "dim") end
       -- The last thing they said to you.
-      local said = lastSaid(p.m.lastLine, ctx)
+      local said = p.m.lastText or lastSaid(p.m.lastLine, ctx)
       if said then add(L.J_LAST_SAID:format(said), "note") end
     end
   end
@@ -381,8 +378,8 @@ local function heard(add, c, search)
       local def = ns.Data.topics[t.id]
       local blob = {}
       for _, a in ipairs(rec.said or {}) do
-        local line = ns.Data.Line(a.gid)
-        if line and line.text then blob[#blob + 1] = line.text end
+        local line = not a.text and ns.Data.Line(a.gid)
+        blob[#blob + 1] = a.text or (line and line.text)
       end
       if matches(needle, t.name, table.concat(blob, " "), def and def.learned) then
         local cat = t.category or "other"
@@ -406,11 +403,12 @@ local function heard(add, c, search)
       else
         for i = #said, 1, -1 do
           local a = said[i]
-          local line = ns.Data.Line(a.gid)
-          if line and line.text then
+          local line = not a.text and ns.Data.Line(a.gid)
+          if a.text or (line and line.text) then
             local who = a.name or (c.npc[a.who] and c.npc[a.who].name) or a.who
             local doubt = c.claims.doubted and c.claims.doubted[a.gid] and (" " .. L.J_DOUBTED) or ""
-            add(L.J_SAID:format(who, ns.Tokens.Render(line.text, ctx, { info = { name = who } })) .. doubt, "note")
+            local quote = a.text or ns.Tokens.Render(line.text, ctx, { info = { name = who } })
+            add(L.J_SAID:format(who, quote) .. doubt, "note")
           end
         end
       end

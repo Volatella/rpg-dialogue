@@ -175,9 +175,9 @@ function Topics.StillGated(id, npcKey, disp)
 end
 
 -- What people said when asked about it, for the journal's "Heard of" page: one answer per
--- person (the latest), at most MAX_ANSWERS people per topic. Stored as line ids.
+-- person (the latest), at most MAX_ANSWERS people per topic. Keep the ID for claim checks.
 Topics.MAX_ANSWERS = 8
-function Topics.RecordAnswer(id, npcKey, name, gid)
+function Topics.RecordAnswer(id, npcKey, name, gid, text)
   local rec = ns.char.topics[id]
   if not rec or not gid then return end
   rec.said = rec.said or {}
@@ -185,7 +185,7 @@ function Topics.RecordAnswer(id, npcKey, name, gid)
   for i, a in ipairs(rec.said) do
     if a.who == who then table.remove(rec.said, i); break end
   end
-  table.insert(rec.said, { who = who, name = name, gid = gid, t = C.Now() })
+  table.insert(rec.said, { who = who, name = name, gid = gid, t = C.Now(), text = ns.Memory.Quote(text, 512) })
   while #rec.said > Topics.MAX_ANSWERS do table.remove(rec.said, 1) end
 end
 

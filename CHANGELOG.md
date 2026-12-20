@@ -2,6 +2,14 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.136.0 (2026-12-20): A Longer Memory
+
+- **More options** lets you reach every quest and service in the built-in window with the mouse, keyboard or gamepad. DialogueUI gets the full list in its own window.
+- Turning in a quest checks your log at most once for town standing. One quest can still help several towns.
+- Hearing an earlier clue keeps the story at the furthest point you've reached. One-time lines stay heard when your recent history fills up, even if you log out in another zone.
+- New quotes in **People** and **Heard of** stay readable and searchable away from the speaker's zone. The first zone you enter can write its diary entry at login, and folding older entries preserves the unread count.
+- Loaded packs use less memory, and the People page opens faster on characters who've met many people. Beneris, Captain Truman and Fevrath Skyhammer now have distinct IDs for lines that used to share one.
+
 ## 0.135.0 (2026-12-19): Words in Their Own Mouths
 
 - About 2,280 NPC answers no longer echo the player's question and hinge on "and" or "but" ("They did, and...", "Perhaps, but...", "No, and..."). Each speaker answers their own way: "Not a wink.", "Hardly, little one.", "Let them stare.", "Not one bit.", or straight to the point. Only text inside existing files changed; /reload is enough.

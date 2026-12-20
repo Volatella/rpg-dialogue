@@ -139,6 +139,8 @@ end
 ---------------------------------------------------------------------------
 -- Apply an fx table. env: { info, mem, now, conv }
 ---------------------------------------------------------------------------
+local threadStage = { dormant = 0, stirring = 1, unfolding = 2, resolved = 3, soured = 3, faded = 3 }
+
 function Effects.Apply(fx, env)
   if type(fx) ~= "table" then return end
   local c = ns.char
@@ -193,7 +195,12 @@ function Effects.Apply(fx, env)
     local t = c.threads[id] or { state = "dormant", beats = {}, choices = {} }
     c.threads[id] = t
     if fx.thread.beat then t.beats[fx.thread.beat] = now end
-    if fx.thread.state then t.state = fx.thread.state end
+    -- Clues can arrive in any order. Keep every beat without undoing a later stage or ending.
+    local stage = fx.thread.state
+    local current = threadStage[t.state] or -1
+    if stage and (threadStage[stage] or threadStage.resolved) > current then
+      t.state = stage
+    end
     if fx.thread.choice then t.choices[#t.choices + 1] = { id = fx.thread.choice, t = now } end
     t.t = now
   end

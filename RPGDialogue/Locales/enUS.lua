@@ -89,6 +89,7 @@ L.COMBAT_LATER = "Not during combat."
 L.FALLBACK_LINE = "They look at you, waiting for you to speak first."
 L.FAREWELL = "Farewell."
 L.MORE_REPLIES = "There's something else I wanted to ask."   -- the next page of replies
+L.MORE_OPTIONS = "More options (page %d of %d)"
 L.GOODBYE = "Goodbye."
 L.CLOSE = "Close"
 L.GET_ON_WITH_IT = "Get on with it."
