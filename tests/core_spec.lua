@@ -75,6 +75,23 @@ describe("Compat", function()
   it("maps interaction types by enum name", function()
     eq(C.InteractionName(5), "Merchant")
   end)
+
+  it("picks quest icons without populating the world map's quest cache", function()
+    local compat = Loader.Boot().Compat
+    Mock.state.questClasses = { [7] = Enum.QuestClassification.Campaign }
+    Mock.state.gossipAvailable = { { questID = 7 }, { questID = 8, frequency = 1 } }
+    Mock.state.gossipActive = { { questID = 9 }, { questID = 10, isComplete = true } }
+    Mock.state.questLog[9] = { frequency = 1 }
+    local quests = compat.GossipQuests()
+    local offer, daily = compat.QuestIcon(quests[1]), compat.QuestIcon(quests[2])
+    local active, done = compat.QuestIcon(quests[3]), compat.QuestIcon(quests[4])
+    ok(not Mock.state.questCacheTouched, "quest ID helpers can taint later map pin refreshes")
+    eq(offer.atlas, "CampaignAvailableQuestIcon")
+    eq(daily.atlas, "Recurringavailablequesticon")
+    eq(active.atlas, "RepeatableInProgressquesticon")
+    eq(done.file, "Interface/GossipFrame/ActiveQuestIcon")
+    eq(done.quest, "complete")
+  end)
 end)
 
 describe("SavedData", function()
@@ -289,6 +306,42 @@ describe("Capture", function()
 end)
 
 describe("Slash", function()
+  it("warns once for a burst of blocked pins and keeps both call sites with counts", function()
+    local ns = Loader.Boot()
+    Mock.state.combat = true
+    Mock.chat = {}
+    local function pin(line)
+      Mock.state.stack = "MapCanvas_DataProviderBase.lua:" .. line
+      Mock.Fire("ADDON_ACTION_BLOCKED", "RPGDialogue", "Button:SetPassThroughButtons()")
+    end
+    for i = 1, 12 do
+      pin(290)
+      pin(300)
+      Mock.state.clock = Mock.state.clock + 0.1
+    end
+    eq(#Mock.chat, 1)
+    contains(Mock.chat[1], "Button:SetPassThroughButtons()")
+    ns.Slash.Handle("blocked")
+    eq(#Mock.chat, 5)
+    contains(Mock.chat[2], "(in combat) x12")
+    contains(Mock.chat[3], "MapCanvas_DataProviderBase.lua:300")
+    contains(Mock.chat[4], "(in combat) x12")
+    contains(Mock.chat[5], "MapCanvas_DataProviderBase.lua:290")
+
+    Mock.Fire("ADDON_ACTION_BLOCKED", "OtherAddon", "Button:Hide()")
+    Mock.Fire("ADDON_ACTION_BLOCKED", "RPGDialogue", "Button:Hide()")
+    Mock.Fire("ADDON_ACTION_FORBIDDEN", "RPGDialogue", "Button:Hide()")
+    eq(#Mock.chat, 7)
+    Mock.state.clock = Mock.state.clock + 10
+    pin(290)
+    eq(#Mock.chat, 8, "a later burst warns again")
+    ns.Slash.Handle("blocked clear")
+    ns.Slash.Handle("blocked")
+    contains(Mock.chat[#Mock.chat], "Nothing blocked")
+    pin(290)
+    contains(Mock.chat[#Mock.chat], "Button:SetPassThroughButtons()")
+  end)
+
   it("dispatches commands and reports unknown ones", function()
     local ns = Loader.Boot()
     ns.Slash.Handle("dev on")

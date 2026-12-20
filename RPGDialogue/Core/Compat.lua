@@ -105,7 +105,8 @@ C.PROBE_LIST = {
   "C_GossipInfo.SelectAvailableQuest", "C_GossipInfo.SelectActiveQuest", "SelectAvailableQuest", "GetActiveTitle",
   "C_GamePad.IsEnabled", "TooltipDataProcessor.AddTooltipPostCall",
   "NineSliceUtil.ApplyLayoutByName", "C_Texture.GetAtlasInfo", "SetPortraitTexture",
-  "GetMaterialTextColors", "QuestUtil.GetQuestIconOfferForQuestID",
+  "GetMaterialTextColors", "C_QuestInfoSystem.GetQuestClassification",
+  "QuestUtil.GetQuestIconOffer", "QuestUtil.GetQuestIconActive",
 }
 
 -- Old functions kept only as fallbacks; a modern client is expected not to have them.
@@ -433,18 +434,34 @@ function C.QuestIcon(q)
   return icon
 end
 
+-- The ForQuestID helpers call QuestCache:Get. Creating or refreshing an entry from
+-- addon code can taint Blizzard's next quest pin refresh, even if combat starts later.
+-- Read the same inputs directly and use only the helpers that select art from flags.
+local function questIconArgs(q)
+  local frequency = q.frequency
+  if frequency == nil and q.active then
+    local index = call("C_QuestLog.GetLogIndexForQuestID", q.questID)
+    local info = index and call("C_QuestLog.GetInfo", index)
+    if info then frequency = info.frequency end
+  end
+  local kinds = resolve("Enum.QuestClassification")
+  local kind = kinds and clean(call("C_QuestInfoSystem.GetQuestClassification", q.questID, q.questInfoID))
+  if kind == nil then return nil, frequency end
+  return kind == kinds.Legendary, frequency, kind == kinds.Recurring, kind == kinds.Campaign,
+    kind == kinds.Calling, kind == kinds.Important, kind == kinds.Meta
+end
+
 function C.QuestIconAsset(q)
   if q.questID then
-    local path = q.active and "QuestUtil.GetQuestIconActiveForQuestID" or "QuestUtil.GetQuestIconOfferForQuestID"
-    local fn = resolve(path)
-    if type(fn) == "function" then
-      local ok, asset, isAtlas
-      if q.active then ok, asset, isAtlas = pcall(fn, q.questID, q.complete == true)
-      else ok, asset, isAtlas = pcall(fn, q.questID) end
-      if ok and type(asset) == "string" and asset ~= "" then
-        if not isAtlas then return { file = asset } end
-        if C.HasAtlas(asset) then return { atlas = asset } end
-      end
+    local asset, isAtlas
+    if q.active then
+      asset, isAtlas = call("QuestUtil.GetQuestIconActive", q.complete == true, questIconArgs(q))
+    else
+      asset, isAtlas = call("QuestUtil.GetQuestIconOffer", questIconArgs(q))
+    end
+    if type(asset) == "string" and asset ~= "" then
+      if not isAtlas then return { file = asset } end
+      if C.HasAtlas(asset) then return { atlas = asset } end
     end
   end
   if not q.active then return { file = "Interface\\GossipFrame\\AvailableQuestIcon" } end
@@ -1058,7 +1075,7 @@ function C.GossipQuests()
       for i = 1, #list do
         local q = list[i]
         out[#out + 1] = { title = q.title, questID = q.questID, active = which == "GetActiveQuests",
-                          complete = q.isComplete == true }
+                          complete = q.isComplete == true, frequency = q.frequency, questInfoID = q.questInfoID }
       end
     end
   end

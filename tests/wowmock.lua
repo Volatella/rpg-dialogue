@@ -223,10 +223,19 @@ function GetCVarNumberOrDefault(name)
   if name == "questTextContrast" then return S().questTextContrast end
 end
 QuestTextContrast = { GetDefaultBackgroundAtlas = function() return "QuestBG-Parchment" end }
+-- The ForQuestID helpers can populate Blizzard's shared quest cache even outside combat.
+local function cachedIcon() S().questCacheTouched = true end
 QuestUtil = {
-  GetQuestIconOfferForQuestID = function() return "Interface/GossipFrame/AvailableQuestIcon", false end,
-  GetQuestIconActiveForQuestID = function(_, complete)
+  GetQuestIconOfferForQuestID = cachedIcon,
+  GetQuestIconActiveForQuestID = cachedIcon,
+  GetQuestIconOffer = function(_, frequency, _, campaign)
+    if campaign then return "CampaignAvailableQuestIcon", true end
+    if frequency == 1 then return "Recurringavailablequesticon", true end
+    return "Interface/GossipFrame/AvailableQuestIcon", false
+  end,
+  GetQuestIconActive = function(complete, _, frequency)
     if complete then return "Interface/GossipFrame/ActiveQuestIcon", false end
+    if frequency == 1 then return "RepeatableInProgressquesticon", true end
     return "SideInProgressquesticon", true
   end,
 }
@@ -259,6 +268,7 @@ end
 ---------------------------------------------------------------------------
 function GetServerTime() return S().now end
 function GetTime() return S().clock end
+function debugstack() return S().stack or "" end
 function GetGameTime() return S().hour, S().minute end
 function InCombatLockdown() return S().combat end
 function GetBuildInfo() return "1.60.1", "99999", "Nov 1 2026", 16001 end
@@ -366,6 +376,12 @@ C_TooltipInfo = {
 ---------------------------------------------------------------------------
 -- Quests and gossip
 ---------------------------------------------------------------------------
+Enum.QuestClassification = { Important = 0, Legendary = 1, Campaign = 2, Calling = 3, Meta = 4, Recurring = 5, Normal = 7 }
+C_QuestInfoSystem = {
+  GetQuestClassification = function(id)
+    return S().questClasses and S().questClasses[id] or Enum.QuestClassification.Normal
+  end,
+}
 C_QuestLog = {}
 function C_QuestLog.IsQuestFlaggedCompleted(id) return S().questsDone[id] == true end
 function C_QuestLog.GetLogIndexForQuestID(id) if S().questLog[id] then return 1 end end
@@ -386,7 +402,7 @@ function C_QuestLog.GetInfo(i)
   for id in pairs(S().questLog) do ids[#ids + 1] = id end
   table.sort(ids)
   local id = ids[i]
-  if id then return { title = S().questLog[id].title, questID = id, isHeader = false } end
+  if id then return { title = S().questLog[id].title, questID = id, isHeader = false, frequency = S().questLog[id].frequency } end
 end
 
 C_GossipInfo = {
