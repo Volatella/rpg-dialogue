@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.39.0 (2026-12-20): A Longer Memory
+- Fevrath Skyhammer's question about dwarven smiths now has its own line ID.
+
 ## 1.38.0 (2026-12-19): Words in Their Own Mouths
 - NPC answers no longer echo the player's question in one stock shape.
 

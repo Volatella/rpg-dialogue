@@ -141,7 +141,7 @@ function Engine.Pick(slot, cands, ctx, env, opts)
     local once = line.once or (opts.defaultOnce and not line.repeatable)
     if not pass then
       trace.fails[#trace.fails + 1] = { gid, why }
-    elseif once and seen then
+    elseif once and (seen or ns.char.onceSeen[gid]) then
       trace.fails[#trace.fails + 1] = { gid, "once: already seen" }
     elseif Pacing.OnCooldown(line, gid, env) then
       trace.fails[#trace.fails + 1] = { gid, "cooldown " .. tostring(line.cooldown) }
@@ -302,7 +302,7 @@ function Engine.HasNews(info, ctx, env)
   for _, line in ipairs(node.lines or {}) do
     local isNews = false
     for _, tag in ipairs(line.tags or {}) do if tag == "news" then isNews = true end end
-    if isNews and not ns.char.seen[line._gid or ""] then
+    if isNews and not ns.char.seen[line._gid or ""] and not (line.once and ns.char.onceSeen[line._gid]) then
       local pass, score = Cond.Eval(line.when, ctx, env)
       if pass and Engine.BASE.own + score + (line.priority or 0) >= Engine.NEWS_THRESHOLD then
         local blocked = false

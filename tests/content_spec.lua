@@ -35,9 +35,9 @@ describe("Content packs", function()
         end
       end
     end
-    for _, rec in pairs(ns.Data.lines) do
-      walk(rec.line.when)
-      for k in pairs(rec.line.fx or {}) do ok(ns.Effects.KEYS[k], "unknown effect " .. k) end
+    for _, line in pairs(ns.Data.lines) do
+      walk(line.when)
+      for k in pairs(line.fx or {}) do ok(ns.Effects.KEYS[k], "unknown effect " .. k) end
     end
   end)
 

@@ -667,7 +667,7 @@ function Conv.Business(hint)
       C.SelectGossip(opt.id)
       return
     end
-    if #Conv.GameOptions(s, true) == 0 then return Conv.End() end
+    if #Conv.GameOptions(s) == 0 then return Conv.End() end
   end
   Conv.ShowGamePage(kind)
 end
@@ -700,7 +700,7 @@ function Conv.Finish()
   if not s or s.ended then Conv.session = nil; return end
   s.ended = true
   if s.ticker then s.ticker:Cancel() end
-  if s.mem then Memory.End(s.mem, s.lastLine) end
+  if s.mem then Memory.End(s.mem, s.lastLine, s.lastText) end
   if s.memKey and ns.Kin then ns.Kin.Met(s.memKey); ns.Kin.Stamp() end
   restoreBlizzard(s)
   View(s).Hide()
@@ -1056,6 +1056,7 @@ end
 function Conv.Log(who, text)
   local s = Conv.session
   if not s or not text or text == "" then return end
+  if who == "npc" then s.lastText = text end
   s.log = s.log or {}
   s.log[#s.log + 1] = { who = who, text = text }
   if #s.log > 400 then table.remove(s.log, 1) end
@@ -1453,7 +1454,7 @@ function Conv.Ask(topic)
     s.lastLine = w.gid
     text = Tokens.Render(w.line.text, s.ctx, s.env, w.line.when)
   end
-  if w and not brushoff then ns.Topics.RecordAnswer(topic, s.memKey, s.info and s.info.name, w.gid) end
+  if w and not brushoff then ns.Topics.RecordAnswer(topic, s.memKey, s.info and s.info.name, w.gid, text) end
   local tdef = ns.Data.topics[topic]
   local blurt = tdef and tdef.blurts and not brushoff and Conv.Blurt(s, tdef.blurts)
   if blurt then text = text .. " " .. blurt end
@@ -1689,9 +1690,10 @@ function Conv.OpenCompact()
   if notice then Engine.UseNotice(notice, info, env) end
   Conv.Shown(winner)
   s.lastLine = winner.gid
+  s.lastText = Tokens.Render(winner.line.text, ctx, env, winner.line.when)
   local anchor = otherAddonMode() == "normal" and Conv.BlizzardFrame(s) or nil
   ns.UI.Compact.Show({
-    name = info.name, text = Tokens.Render(winner.line.text, ctx, env, winner.line.when), anchor = anchor,
+    name = info.name, text = s.lastText, anchor = anchor,
     autoHide = anchor == nil and 12 or nil,
   })
 end
@@ -1828,8 +1830,6 @@ ns.On("QUEST_COMPLETE", function() questStage = "complete"; Conv.questStage = qu
 -- options (vendor, training, flights, "make this inn your home"...). Picking one hands
 -- over to the game's window, exactly as if it had been clicked there.
 ---------------------------------------------------------------------------
-Conv.MAX_GAME_OPTIONS = 5
-
 local function questRank(q) return q.active and (q.complete and 1 or 3) or 2 end
 -- The words say what kind of entry it is; the icon (the game's own quest marks, the
 -- gossip window's option icons) is drawn by the window.
@@ -1838,7 +1838,9 @@ local function questLabel(q)
   return fmt:format(q.title or "?")
 end
 
-function Conv.GameOptions(s, all)
+-- Keep the full list and its IDs. DialogueUI scrolls it and the built-in
+-- window pages it after counting the space used by the conversation replies.
+function Conv.GameOptions(s)
   local out = {}
   if not s or s.kind == "talk" then return out end
   local function add(text, game, icon) out[#out + 1] = { choice = { text = text, icon = icon }, game = game } end
@@ -1885,7 +1887,6 @@ function Conv.GameOptions(s, all)
       end
     end
   end
-  while not all and #out > Conv.MAX_GAME_OPTIONS do table.remove(out) end
   return out
 end
 
@@ -2052,7 +2053,7 @@ local function buildPage(s, kind)
   end
   if kind == "gossip" or questStage == "greeting" then
     text = kind == "gossip" and (C.GossipText() or "") or (C.QuestFrameText().greeting or "")
-    for _, e in ipairs(Conv.GameOptions(s, true)) do entries[#entries + 1] = e end
+    entries = Conv.GameOptions(s)
     return text, entries, subtitle, text
   end
   local q, info = C.QuestFrameText(), C.QuestPageInfo()
@@ -2124,7 +2125,7 @@ function Conv.RefreshItems()
   s.choiceEntries = entries
   s.itemsPending = itemsLoading()
   ns.UI.Dialogue.UpdateText(stripLinks(text), text)
-  ns.UI.Dialogue.SetChoices(toChoices(entries))
+  ns.UI.Dialogue.SetChoices(toChoices(entries), nil, true)
 end
 
 local function queueRefresh()

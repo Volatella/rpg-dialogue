@@ -16,7 +16,7 @@ local Data = {
   directions = {}, -- town id -> list of "Where is...?" entries (several packs may add to one town)
   arrivals = {},  -- zone name -> list of diary entries for a first arrival (first match wins)
   persuade = {},  -- reply sets for Admire / Taunt / Intimidate (0.85.0)
-  lines = {},     -- global line id -> { line = , owner = , slot = }
+  lines = {},     -- global line id -> the indexed line itself
 }
 ns.Data = Data
 
@@ -44,7 +44,7 @@ local function indexLine(line, gid, owner, slot)
   line._gid = gid
   line._owner = owner
   line._slot = slot
-  Data.lines[gid] = { line = line, owner = owner, slot = slot }
+  Data.lines[gid] = line
 end
 
 local function indexList(list, prefix, owner, slot)
@@ -256,7 +256,11 @@ kinds.Topic = simpleKind("topics")
 kinds.Book = simpleKind("books")
 kinds.Errand = simpleKind("errands")
 kinds.Letter = simpleKind("letters")
-kinds.Town = simpleKind("towns")
+local registerTown = simpleKind("towns")
+function kinds.Town(pack, def)
+  registerTown(pack, def)
+  Data.townQuests = nil   -- a later zone pack may add or replace a town
+end
 kinds.Origin = simpleKind("origins")
 -- Gut feelings (Systems/Insight.lua): note pools by tell, with class-flavored variants.
 function kinds.GutNotes(pack, def)
@@ -670,6 +674,5 @@ end
 
 -- Global line ids referenced by the "this line is wrong" button and heardLine.
 function Data.Line(gid)
-  local rec = Data.lines[gid]
-  return rec and rec.line
+  return Data.lines[gid]
 end

@@ -1,8 +1,8 @@
--- The conversation box: portrait, name, text, up to 4 replies, then the game's
+-- The conversation box: portrait, name, text, replies, then the game's
 -- own options for this NPC (quests, vendor, training...), "Get on with it" (always), and a
 -- flag button for wrong lines. Keys: 1-9 and 0 pick, Up/Down/Tab move a selection, Enter takes it,
--- Escape = Get on with it. Gamepad (client gamepad mode): D-pad moves, A confirms,
--- B = Get on with it, X = Ask about. Nothing relies on color alone: the selection also
+-- Escape closes the visit. Gamepad (client gamepad mode): D-pad moves, A confirms,
+-- B closes the visit, X = Ask about. Nothing relies on color alone: the selection also
 -- shows a ">" marker, and locked options say so in words.
 local _, ns = ...
 
@@ -24,6 +24,8 @@ local GAME_HEADER, GAME_BAR = 60, 26
 local GAME_TEXT_X, GAME_TEXT_Y, GAME_TEXT_W = 18, -75, 270
 local GAME_ROW_X, GAME_ROW_W, GAME_ROW_TEXT, GAME_SPACER = 8, 300, 20, 15
 local MAX_BUTTONS = 10
+local PAGE_SIZE = MAX_BUTTONS - 2  -- leave room for More options and the exit
+local choicePage = 1
 
 -- Icons the game's gossip window uses: a speech bubble for talking, a bullet otherwise.
 local ICON_TALK = { file = "Interface\\GossipFrame\\GossipGossipIcon" }
@@ -763,11 +765,22 @@ function D.Show(v)
   if settings().sounds then C.PlaySound("IG_QUEST_LIST_OPEN") end
 end
 
-function D.RenderChoices(choices)
-  local n = 0
-  for i, c in ipairs(choices or {}) do
-    if i > MAX_BUTTONS - 1 then break end
+-- The controller keeps all choices in order. Only the button numbers are local
+-- to this page, so paging never replays a line or changes a quest selection.
+function D.RenderChoices(choices, page)
+  choices = choices or {}
+  local pages = #choices < MAX_BUTTONS and 1 or math.ceil(#choices / PAGE_SIZE)
+  choicePage = math.min(page or 1, pages)
+  local offset = (choicePage - 1) * PAGE_SIZE
+  local n = pages == 1 and #choices or math.min(PAGE_SIZE, #choices - offset)
+  local nextPage = choicePage % pages + 1
+  if pages > 1 then n = n + 1 end
+  for i = 1, n do
     local b = frame.buttons[i]
+    b.morePage = pages > 1 and i == n and nextPage or nil
+    b.choiceIndex = offset + i
+    local c = b.morePage and { text = L.MORE_OPTIONS:format(nextPage, pages), game = true }
+      or choices[b.choiceIndex]
     b.locked = c.locked
     b.gap = c.gap
     b.game = c.game
@@ -781,10 +794,10 @@ function D.RenderChoices(choices)
     -- replies get the gossip window's speech bubble, like any talk option there.
     D.SetRowIcon(b, c.icon or (isGame() and not c.game and ICON_TALK) or nil, c.locked)
     b:Show()
-    n = i
   end
   local getOn = frame.buttons[n + 1]
   getOn.locked = false
+  getOn.morePage, getOn.choiceIndex = nil, nil
   getOn.tooltip = nil
   getOn.gap = n > 0
   getOn.game = nil
@@ -857,11 +870,13 @@ end
 
 -- Replace the choices in place (after an errand step, a reward picked). focus: the row a
 -- keyboard or gamepad selection moves to (the next step, such as "Complete quest").
-function D.SetChoices(choices, focus)
+function D.SetChoices(choices, focus, keepPage)
   if not frame or not frame:IsShown() then return end
   if view then view.choices = choices end
-  D.RenderChoices(choices)
-  if navMode and focus and frame.buttons[focus] and frame.buttons[focus]:IsShown() then D.Select(focus) end
+  local page = keepPage and choicePage or 1
+  if focus and #choices >= MAX_BUTTONS then page = math.ceil(focus / PAGE_SIZE) end
+  D.RenderChoices(choices, page)
+  if navMode and focus and choices[focus] then D.Select(focus - (choicePage - 1) * PAGE_SIZE) end
   D.Style()
   D.Layout()
 end
@@ -869,7 +884,7 @@ end
 -- After a settings change (look, fonts, sizes): draw everything again in place.
 function D.Restyle()
   if not frame then return end
-  if frame:IsShown() and view then D.RenderChoices(view.choices) end
+  if frame:IsShown() and view then D.RenderChoices(view.choices, choicePage) end
   D.Style()
   local portrait = Theme.GamePart(frame, "portrait")
   if portrait and view and not C.SetPortrait(portrait, view.unit) then portrait:SetTexture(PORTRAIT_FALLBACK) end
@@ -1072,8 +1087,12 @@ function D.Click(i)
   if autoTimer then autoTimer.cancelled = true end
   if b.isGetOn then
     ns.Conversation.Business()
+  elseif b.morePage then
+    D.RenderChoices(view.choices, b.morePage)
+    D.Style()
+    D.Layout()
   elseif not b.locked then
-    ns.Conversation.Choose(i)
+    ns.Conversation.Choose(b.choiceIndex)
   end
 end
 

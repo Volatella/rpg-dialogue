@@ -1003,7 +1003,7 @@ end
 function C.QuestTitle(questID)
   -- Classic Era's C_QuestLog.GetQuestInfo(questID) also returns just the title.
   local title = call({ "C_QuestLog.GetTitleForQuestID", "C_QuestLog.GetQuestInfo" }, questID)
-  if type(title) == "string" then return title end
+  if type(title) == "string" and not C.IsSecret(title) and title ~= "" then return title end
   return nil
 end
 

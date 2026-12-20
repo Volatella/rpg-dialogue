@@ -1,8 +1,8 @@
 ## Interface: 16001, 16002
-## Title: RPG Dialogue: Undercity |cff8a8a8a1.55.0|r
+## Title: RPG Dialogue: Undercity |cff8a8a8a1.56.0|r
 ## Notes: The Forsaken capital under Lordaeron's ruins: the Dark Lady, her dreadlord, her apothecaries, and a mage whose old friend became a lich.
 ## Author: RPG Dialogue
-## Version: 1.55.0
+## Version: 1.56.0
 ## Dependencies: RPGDialogue
 ## LoadOnDemand: 1
 ## X-RPGD-Pack: rpgd.undercity

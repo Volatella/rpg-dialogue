@@ -25,6 +25,22 @@ end
 local function text(ns) return plain(ns.UI.Dialogue.Frame().text:GetText()) end
 
 describe("Throughlines", function()
+  it("keeps Westfall unfolding in either visit order and preserves the ending", function()
+    local ns = bootReal()
+    local early = ns.Data.Line("thread:westfall_left.b1_dughan").fx
+    local late = ns.Data.Line("thread:westfall_left.b3_danuvin").fx
+    for _, order in ipairs({ { early, late }, { late, early } }) do
+      ns.char.threads.westfall_left = nil
+      for _, fx in ipairs(order) do ns.Effects.Apply(fx, {}) end
+      local t = ns.char.threads.westfall_left
+      eq(t.state, "unfolding")
+      ok(t.beats.b1_dughan and t.beats.b3_danuvin)
+      ns.Effects.Apply({ thread = { id = "westfall_left", state = "resolved" } }, {})
+      ns.Effects.Apply(early, {})
+      eq(t.state, "resolved")
+    end
+  end)
+
   it("offers a beat, records it, and holds the next one back for pacing", function()
     local ns = bootReal()
     talkTo('Remy "Two Times"', 501, "Goldshire")
@@ -155,6 +171,43 @@ describe("Rumors and town standing", function()
     eq(ns.char.towns.goldshire.value, 15)
     ok(ns.char.towns.northshire.value > 0, "spread to Northshire")
     eq(ns.Towns.TierName("goldshire"), "Known")
+  end)
+
+  it("looks up each quest title at most once and still awards local and shared standing", function()
+    local ns = bootReal({ setup = function(s) s.subzone = "Goldshire" end })
+    local scans = 0
+    ns.Compat.QuestLogByTitle = function()
+      scans = scans + 1
+      return { ["Gold Dust Exchange"] = 7001 }
+    end
+    Mock.Fire("QUEST_TURNED_IN", 7000)
+    eq(scans, 1)
+    eq(ns.char.towns.goldshire.value, ns.Towns.QUEST_DEFAULT)
+    Mock.Fire("QUEST_TURNED_IN", 7001)
+    eq(scans, 2)
+    eq(ns.db.capture.quests[7001].title, "Gold Dust Exchange")
+    eq(ns.char.towns.goldshire.value, ns.Towns.QUEST_DEFAULT + 2)
+    local before = ns.char.towns.goldshire.value
+    Mock.state.questTitles[7002] = "  FURTHER   Concerns! "
+    Mock.Fire("QUEST_TURNED_IN", 7002)
+    eq(ns.char.towns.eastvale.value, 3)
+    eq(ns.char.towns.goldshire.value, before + 4 + 3 * 0.15, "includes Eastvale's share")
+    Mock.state.questTitles[7003] = ""
+    ns.db.capture.quests[7003] = { title = "" }
+    ns.db.capture.questText[7003] = { title = "The Jasperlode Mine" }
+    Mock.Fire("QUEST_TURNED_IN", 7003)
+    eq(ns.db.capture.quests[7003].title, "The Jasperlode Mine")
+    eq(scans, 2, "known titles never scan the quest log")
+  end)
+
+  it("rebuilds standing rewards for later packs and counts an exact match only once", function()
+    local ns = bootReal()
+    Mock.Fire("QUEST_TURNED_IN", 7100)
+    local pack = RPGDialogueAPI:Pack("rpgd.world")
+    pack:Town({ id = "late", quests = { { 7101, 9 }, { pack.TODO_QUEST("A Local Favor"), 4 } } })
+    Mock.state.questTitles[7101] = "A Local Favor"
+    Mock.Fire("QUEST_TURNED_IN", 7101)
+    eq(ns.char.towns.late.value, 9)
   end)
 
   it("long absences soften extreme standing, but not all the way", function()

@@ -67,7 +67,7 @@ local questIDs = {}
 for _, id in pairs(titles) do questIDs[#questIDs + 1] = id end
 
 local keyLines = {}
-for gid, rec in pairs(ns.Data.lines) do if rec.line.key then keyLines[#keyLines + 1] = gid end end
+for gid, line in pairs(ns.Data.lines) do if line.key then keyLines[#keyLines + 1] = gid end end
 table.sort(keyLines)
 
 for gid in pairs(ns.Data.lines) do out("line", gid) end
@@ -101,7 +101,7 @@ local function randomCharacter(i)
 
   -- History
   local c = ns.char
-  U.Wipe(c.npc); U.Wipe(c.seen); U.Wipe(c.heard); U.Wipe(c.threads); U.Wipe(c.towns); U.Wipe(c.traits)
+  U.Wipe(c.npc); U.Wipe(c.seen); U.Wipe(c.onceSeen); U.Wipe(c.heard); U.Wipe(c.threads); U.Wipe(c.towns); U.Wipe(c.traits)
   U.Wipe(c.opinions); U.Wipe(c.topics); U.Wipe(c.claims.heard); U.Wipe(c.claims.exposed); U.Wipe(c.quests.turnedIn)
   c.pacing = { sys = {}, ack = {}, ackNpc = {} }
   c.conversations = rng.int(0, 200)

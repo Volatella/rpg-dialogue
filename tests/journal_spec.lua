@@ -191,8 +191,8 @@ describe("Journal pages (0.35.0)", function()
     local text = ns.Journal.Text("heard")
     contains(text, ns.L.J_NOT_ASKED)
     local gid
-    for id, rec in pairs(ns.Data.lines) do
-      if rec.slot == "topic" and rec.line._topic == "gold_dust" then gid = id; break end
+    for id, line in pairs(ns.Data.lines) do
+      if line._slot == "topic" and line._topic == "gold_dust" then gid = id; break end
     end
     if gid then
       ns.Topics.RecordAnswer("gold_dust", "remy", "Remy", gid)

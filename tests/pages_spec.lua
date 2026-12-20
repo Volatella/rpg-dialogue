@@ -45,6 +45,74 @@ local function called(name)
   return hit
 end
 
+local function longMenu(n, vendor)
+  local ns = boot()
+  Mock.state.gossipAvailable = {}
+  for i = n, 1, -1 do
+    table.insert(Mock.state.gossipAvailable, { title = ("Offer %02d"):format(i), questID = 9000 + i })
+  end
+  if vendor then Mock.state.gossipOptions = { { gossipOptionID = 71, name = "Browse wares" } } end
+  open("GossipFrame", "GOSSIP_SHOW")
+  Mock.calls = {}
+  return ns
+end
+
+describe("Long menus", function()
+  it("fits nine offers and Goodbye without paging", function()
+    local ns = longMenu(9)
+    click(ns, "Get on with it")
+    contains(rows(ns)[10].label:GetText(), "Goodbye")
+    click(ns, "Offer 09")
+    eq(called("SelectAvailableQuest")[2], 9009)
+  end)
+
+  it("cycles a ten-offer menu without replaying the conversation", function()
+    local ns = longMenu(10)
+    click(ns, "Get on with it")
+    local log = ns.Conversation.session.log
+    local count = #log
+    click(ns, "More options")
+    contains(rows(ns)[2].label:GetText(), "Offer 10")
+    click(ns, "More options")
+    contains(rows(ns)[1].label:GetText(), "Offer 01")
+    click(ns, "More options")
+    eq(#log, count)
+    click(ns, "Offer 10")
+    eq(called("SelectAvailableQuest")[2], 9010)
+  end)
+
+  it("maps page-local number keys to the twelfth quest after restyling", function()
+    local ns = longMenu(12)
+    local ui = ns.UI.Dialogue
+    ui.OnKey(ui.Frame(), "0")
+    ui.OnKey(ui.Frame(), "9")
+    ui.Restyle()
+    contains(rows(ns)[4].label:GetText(), "Offer 12")
+    ui.OnKey(ui.Frame(), "4")
+    eq(called("SelectAvailableQuest")[2], 9012)
+  end)
+
+  it("reaches the service after twelve offers by gamepad from the opening conversation", function()
+    local ns = longMenu(12, true)
+    local ui = ns.UI.Dialogue
+    local function pick(label)
+      for i, b in ipairs(rows(ns)) do
+        if b.label:GetText():find(label, 1, true) then
+          for _ = 1, i - (ui.Selected() or 0) do ui.OnPad(ui.Frame(), "PADDDOWN") end
+          ui.OnPad(ui.Frame(), "PAD1")
+          return true
+        end
+      end
+    end
+    for _ = 1, 3 do
+      if pick("Browse wares") then break end
+      ok(pick("More options"))
+    end
+    eq(called("SelectOption")[2], 71)
+    eq(called("SelectAvailableQuest"), nil)
+  end)
+end)
+
 describe("The game's pages in the box", function()
   it("shows the next gossip page in the same box", function()
     local ns = boot()

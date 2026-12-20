@@ -12,11 +12,23 @@ ns.Towns = Towns
 Towns.SOFTEN_FLOOR = 30          -- extremes soften toward ±30, never past it
 Towns.SOFTEN_PER_WEEK = 2
 
--- Quest refs in a town's quest list: { { questRef, amount }, ... }
-local function questMatches(ref, questID)
-  if ref == questID then return true end
-  if U.IsTodo(ref) and ns.Capture then return ns.Capture.QuestIDByTitle(ref.name) == questID end
-  return false
+-- Index the town definitions once, including quests that help several towns.
+-- A numeric ID takes precedence over a matching title for the same town.
+local function questRewards()
+  if ns.Data.townQuests then return ns.Data.townQuests end
+  local index = {}
+  for id, town in pairs(ns.Data.towns) do
+    for _, entry in ipairs(town.quests or {}) do
+      local ref = entry[1]
+      local key = U.IsTodo(ref) and U.Norm(ref.name) or ref
+      if key then
+        index[key] = index[key] or {}
+        index[key][id] = entry[2] or 5
+      end
+    end
+  end
+  ns.Data.townQuests = index
+  return index
 end
 
 -- Any other quest turned in inside a town counts for that town too (0.84.0), just less
@@ -25,17 +37,20 @@ Towns.QUEST_DEFAULT = 3
 
 local here
 
-function Towns.OnQuestTurnedIn(questID)
+function Towns.OnQuestTurnedIn(questID, title)
+  local index = questRewards()
+  local exact = index[questID]
+  local named = title and index[U.Norm(title)]
   local listed = false
-  for id, town in pairs(ns.Data.towns) do
-    for _, entry in ipairs(town.quests or {}) do
-      if questMatches(entry[1], questID) then
-        listed = true
-        ns.Effects.Standing(id, entry[2] or 5)
-        ns.Debug("standing", id, "+", entry[2] or 5, "for quest", questID)
-        Towns.Word(id, "helped", nil, C.Now())
-      end
-    end
+  local function award(id, amount)
+    listed = true
+    ns.Effects.Standing(id, amount)
+    ns.Debug("standing", id, "+", amount, "for quest", questID)
+    Towns.Word(id, "helped", nil, C.Now())
+  end
+  for id, amount in pairs(exact or {}) do award(id, amount) end
+  for id, amount in pairs(named or {}) do
+    if not (exact and exact[id]) then award(id, amount) end
   end
   if listed then return end
   local id = here and here()

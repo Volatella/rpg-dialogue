@@ -84,6 +84,7 @@ SD.CHAR_DEFAULTS = {
   conversations = 0,
   npc = {},
   seen = {},
+  onceSeen = {}, -- permanent IDs, independent of the recent history limit
   heard = {},
   quests = { turnedIn = {}, accepted = {} },
   align = { light = 0, order = 0, honor = 0, taint = 0 },
@@ -237,7 +238,7 @@ local function restoreDockMemory(char, old, alias)
       map["dock_" .. alias.node], map[alias.node] = map[alias.node], nil
     end
   end
-  for _, lines in ipairs({ char.seen, char.heard }) do
+  for _, lines in ipairs({ char.seen, char.heard, char.onceSeen }) do
     for _, id in ipairs(U.Keys(lines)) do
       local new = newLine(id)
       if new and new ~= id then lines[new], lines[id] = lines[id], nil end
@@ -286,8 +287,14 @@ function SD.Prepare(raw, defaults, migrations)
     report.migratedFrom = schema
   end
 
+  local legacySeen = defaults == SD.CHAR_DEFAULTS and db.onceSeen == nil
   SD.Repair(db, defaults, nil, report.issues)
   fillDefaults(db, defaults)
+  -- Old saves have no once flag and most packs are absent at login. Seed from the
+  -- bounded history just once. Only one-time lines ever consult this set.
+  if legacySeen then
+    for id in pairs(db.seen) do db.onceSeen[id] = true end
+  end
   for old, alias in pairs(dockAliases) do
     if defaults == SD.CHAR_DEFAULTS then
       restoreDockMemory(db, old, alias)
@@ -310,21 +317,10 @@ function SD.TrimSeen(seen, limit)
   local n = U.Count(seen)
   if n <= limit then return 0 end
   local list = {}
-  -- "once" lines (and noticing moments, once by default) live only in seen: trimming them
-  -- would let them repeat, so they go last (only when the packs are loaded and known).
-  local lines = ns.Data and ns.Data.lines
-  local function keep(id)
-    local rec = lines and lines[id]
-    if not rec or type(rec.line) ~= "table" then return false end
-    return rec.line.once or (rec.slot == "notice" and not rec.line.repeatable) or false
-  end
   for id, rec in pairs(seen) do
-    list[#list + 1] = { id = id, t = type(rec) == "table" and rec.t or 0, keep = keep(id) }
+    list[#list + 1] = { id = id, t = type(rec) == "table" and rec.t or 0 }
   end
-  table.sort(list, function(a, b)
-    if a.keep ~= b.keep then return not a.keep end
-    return a.t < b.t
-  end)
+  table.sort(list, function(a, b) return a.t < b.t end)
   local remove = n - limit
   for i = 1, remove do seen[list[i].id] = nil end
   return remove
@@ -356,7 +352,11 @@ function SD.Trim()
   local char, acct = ns.char, ns.db
   if char then
     SD.TrimSeen(char.seen, SD.LIMITS.seen)
-    SD.TrimJournal(char.journal, SD.LIMITS.journal)
+    local folded = SD.TrimJournal(char.journal, SD.LIMITS.journal)
+    if folded > 0 and type(char.journalRead) == "number" then
+      -- The summary itself is unread if it includes an unread entry.
+      char.journalRead = U.Clamp(char.journalRead - folded + 1, 0, #char.journal)
+    end
     trimList(char.deaths, SD.LIMITS.deaths)
   end
   if acct then

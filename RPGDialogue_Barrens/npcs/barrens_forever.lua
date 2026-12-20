@@ -787,7 +787,7 @@ P:NPC {
       },
     },
     gormak = {
-      lines = { { id = "g_default", text = "He thinks I am too thin and too quiet, and he says so every morning. But he brings me his best work before anyone else's, so I believe that is how an orc says he is pleased." } },
+      lines = { { id = "gormak_default", text = "He thinks I am too thin and too quiet, and he says so every morning. But he brings me his best work before anyone else's, so I believe that is how an orc says he is pleased." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     sky = {

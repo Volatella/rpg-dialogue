@@ -205,6 +205,23 @@ local function names(dui)
 end
 
 describe("Inside DialogueUI's window (default)", function()
+  it("keeps every quest and the following service selectable on a long page", function()
+    local ns, dui = bootInside()
+    Mock.state.gossipAvailable = {}
+    for i = 1, 12 do
+      Mock.state.gossipAvailable[i] = { title = ("Offer %02d"):format(i), questID = 9000 + i }
+    end
+    Mock.state.gossipOptions = { { gossipOptionID = 77, name = "Browse wares" } }
+    visit(dui, "Marshal McBride")
+    local labels = names(dui)
+    for i = 1, 12 do contains(labels, ("Offer %02d"):format(i)) end
+    Mock.calls = {}
+    for _, b in ipairs(dui.buttons) do
+      if b.name:find("Browse wares", 1, true) then b.onClickFunc(b); break end
+    end
+    eq(called("SelectOption"), 77)
+  end)
+
   it("draws the conversation in DialogueUI's window, not in a box of ours", function()
     local ns, dui = bootInside()
     ok(ns.Integrations.InsideDialogueUI())

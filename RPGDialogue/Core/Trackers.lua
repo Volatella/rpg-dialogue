@@ -38,7 +38,9 @@ end)
 ns.On("QUEST_TURNED_IN", function(_, questID)
   if type(questID) ~= "number" then return end
   char().quests.turnedIn[questID] = C.Now()
-  ns.Fire("QUEST_TURNED_IN", questID)
+  -- Standing and capture share the same lookup, even if the quest has left the log.
+  local getTitle = ns.Capture and ns.Capture.QuestTitleByID or C.QuestTitle
+  ns.Fire("QUEST_TURNED_IN", questID, getTitle(questID))
 end)
 
 ---------------------------------------------------------------------------
@@ -393,7 +395,10 @@ end)
 
 ns.OnLogin(function()
   checkBind()
-  zoneChanged()
   C.RequestCalendar()
 end)
-ns.On("PLAYER_ENTERING_WORLD", function() checkBind() end)
+-- First visits need the arrival definitions registered by the login pack loader.
+ns.On("PLAYER_ENTERING_WORLD", function()
+  checkBind()
+  zoneChanged()
+end)
