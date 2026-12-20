@@ -184,7 +184,7 @@ Inside the braces you may use strings, numbers, booleans, nested tables and the 
 | `Origin` | `origins/<race>.lua` | World | the origin list for a race, including class-specific entries |
 | `Rumors` | `rumors/<region>.lua` | World or zone | innkeeper rumor tables |
 | `Book` | `books.lua` | World | a book the addon recognizes by title, and the topics reading it teaches |
-| `Errand` | `errands.lua` | zone | an addon-side task: offer, `need` (`visit` / `item`+`count` / `kill`+`count`), thanks, addon-only reward |
+| `Errand` | `errands.lua` or NPC file | zone | An addon-side favor with an offer, `need` (`visit`, `item`+`count`, `kill`+`count` or `talk`), thanks and an addon-only reward. For `talk`, name the second NPC by key and supply ordered `answers` with stable `id`, `text`, `reply`, `doneChoice`, `thanks` and optional `reward` and `journal`. The original giver grants the common and chosen rewards on return. |
 
 Working examples of every kind are in the two shipped packs; `PACK_AUTHORING.md` lists where. An NPC file made by `tools/new_zone.py` carries `scaffold = true` until it's written: the game skips it (the NPC stays pooled) and `validate.py --strict` refuses it.
 

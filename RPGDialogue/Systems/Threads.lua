@@ -76,6 +76,7 @@ end
 function Threads.Fade(now)
   for id, t in pairs(ns.char.threads) do
     if (t.state == "stirring" or t.state == "unfolding") and t.lastT and now - t.lastT > Threads.FADE_SECONDS then
+      t.fadedFrom = t.state
       t.state = "faded"
       t.fadedAt = now
     end

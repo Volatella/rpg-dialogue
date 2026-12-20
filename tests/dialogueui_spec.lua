@@ -205,6 +205,31 @@ local function names(dui)
 end
 
 describe("Inside DialogueUI's window (default)", function()
+  it("keeps both of Thazz'ril's answers in DialogueUI until one is picked", function()
+    local dui
+    local ns = Loader.Boot({
+      packs = { "RPGDialogue_World", "RPGDialogue_Durotar" },
+      setup = function(s)
+        s.zone, s.subzone, s.mapID = "Durotar", "Valley of Trials", nil
+        s.units.player.race, s.units.player.raceFile, s.units.player.faction = "Orc", "Orc", "Horde"
+        table.insert(s.addons, { name = "DialogueUI", meta = {}, loaded = true })
+        dui = fakeWindow()
+      end,
+    })
+    ns.char.errands.galgar_second_pot = { taken = Mock.state.now }
+    visit(dui, "Foreman Thazz'ril")
+    eq(ns.Conversation.session.view, "dui")
+    contains(names(dui), "Send a runner")
+    contains(names(dui), "Send two peons")
+    for _, b in ipairs(dui.buttons) do
+      if b.name:find("Send two peons", 1, true) then b.onClickFunc(b); break end
+    end
+    eq(ns.char.errands.galgar_second_pot.answer, "pairs")
+    contains(dui.text, "two bowls")
+    ok(not names(dui):find("Send a runner", 1, true))
+    eq(dui.log.native, 0)
+  end)
+
   it("keeps every quest and the following service selectable on a long page", function()
     local ns, dui = bootInside()
     Mock.state.gossipAvailable = {}

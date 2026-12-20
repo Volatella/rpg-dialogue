@@ -2,6 +2,12 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.137.0 (2026-12-20): A Word in Your Ear
+
+- **Elwynn Forest.** Hear Remy's claim about the gold dust and find a second clue. Talk to Marshal Dughan about the mines and decide whether to put your name to a report. Remy remembers your decision.
+- **Durotar.** After Galgar's Cactus Apple Surprise, ask the cook about supper. Take a message to Foreman Thazz'ril, choose how the woodcutters will eat, and bring his answer back. Visit the foreman again to hear how it went.
+- **Journal.** Stories keeps unfinished favors and the words you chose in Elwynn, even after you log in elsewhere. A story that fades early keeps the last part you actually reached.
+
 ## 0.136.0 (2026-12-20): A Longer Memory
 
 - **More options** lets you reach every quest and service in the built-in window with the mouse, keyboard or gamepad. DialogueUI gets the full list in its own window.

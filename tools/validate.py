@@ -535,9 +535,29 @@ def main():
         if tbl.get("npc") not in npcs:
             rep.error(pack, f, line, f"errand {eid}: npc {tbl.get('npc')!r} isn't defined")
         need = tbl.get("need")
-        if not isinstance(need, LTable) or not any(k in need for k in ("visit", "item", "kill")):
-            rep.error(pack, f, line, f"errand {eid}: need must be {{ visit = }} / {{ item =, count = }} / {{ kill =, count = }}")
-        for k in ("offer", "thanks"):
+        if not isinstance(need, LTable) or sum(k in need for k in ("visit", "item", "kill", "talk")) != 1:
+            rep.error(pack, f, line, f"errand {eid}: need must specify one of visit, item, kill or talk")
+        talk = isinstance(need, LTable) and "talk" in need
+        if talk:
+            if need["talk"] not in npcs or need["talk"] == tbl.get("npc"):
+                rep.error(pack, f, line, f"errand {eid}: talk needs a second NPC")
+            answers = P.arr(tbl.get("answers"))
+            if not answers:
+                rep.error(pack, f, line, f"errand {eid}: missing answers")
+            seen = set()
+            for a in answers:
+                if not isinstance(a, LTable):
+                    rep.error(pack, f, line, f"errand {eid}: invalid answer")
+                    continue
+                for k in ("id", "text", "reply", "doneChoice", "thanks"):
+                    if not isinstance(a.get(k), str) or not a[k].strip():
+                        rep.error(pack, f, a.line, f"errand {eid}: missing answer {k}")
+                if isinstance(a.get("id"), str):
+                    if a["id"] in seen:
+                        rep.error(pack, f, a.line, f"errand {eid}: duplicate answer {a['id']}")
+                    seen.add(a["id"])
+                check_fx(pack, f, a.line, a.get("reward"), f"errand {eid}.answer.reward")
+        for k in (("offer",) if talk else ("offer", "thanks")):
             if not isinstance(tbl.get(k), str):
                 rep.error(pack, f, line, f"errand {eid}: missing {k} text")
         check_when(pack, f, line, tbl.get("when"), f"errand {eid}")

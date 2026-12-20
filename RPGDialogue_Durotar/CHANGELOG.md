@@ -2,6 +2,10 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.55.0 (2026-12-20): A Word in Your Ear
+- Galgar and Foreman Thazz'ril have a favor to ask in the Valley of Trials. How the peons get their supper is up to you.
+- The pack reader now recognizes the quest references for Pa'zula, Pal'juh and Turroc.
+
 ## 1.54.0 (2026-12-19): Words in Their Own Mouths
 - NPC answers no longer echo the player's question in one stock shape.
 
