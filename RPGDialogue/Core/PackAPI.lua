@@ -274,6 +274,9 @@ function kinds.Mystery(pack, def)
     if type(e) ~= "table" or not e.id or endings[e.id] or not witnesses[e.npc] or type(e.echo) ~= "table" then
       return warn(pack, "invalid ending in " .. def.id)
     end
+    if e.heard and (type(e.heard) ~= "table" or type(e.heard.text) ~= "string" or type(e.heard.reply) ~= "string") then
+      return warn(pack, "invalid witness dialogue in " .. def.id)
+    end
     endings[e.id] = e
   end
   def._witnesses, def._endings = witnesses, endings

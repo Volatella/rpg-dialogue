@@ -381,8 +381,9 @@ local function mysteryStory(add, c, item, said, ctx)
   end
   if not ending then return end
   add(def.name, "head")
-  add(said:format(ending.text), "note")
-  add(ending.reply, "note")
+  local words = ns.Mysteries.Wording(ending, rec)
+  add(said:format(words.text), "note")
+  add(words.reply, "note")
   local name = def._witnesses[ending.npc].name
   if c.onceSeen[ending.echo._gid] then
     add(name, "head")

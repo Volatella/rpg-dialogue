@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.54.0 (2026-12-20): In Your Own Words
+- Watch a young tracker with Chief Hawkwind, help Baine write to his father, whistle with Ahab or share Kauth's supper. Each has something new to tell you when you return.
+
 ## 1.53.0 (2026-12-19): Words in Their Own Mouths
 - NPC answers no longer echo the player's question in one stock shape.
 

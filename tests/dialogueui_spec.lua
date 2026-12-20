@@ -205,6 +205,32 @@ local function names(dui)
 end
 
 describe("Inside DialogueUI's window (default)", function()
+  it("keeps Grosk's story and services when returning from directions", function()
+    local dui
+    local ns = Loader.Boot({
+      packs = { "RPGDialogue_World", "RPGDialogue_Durotar" },
+      setup = function(s)
+        s.zone, s.subzone, s.mapID = "Durotar", "Razor Hill", nil
+        local p = s.units.player
+        p.level, p.race, p.raceFile, p.faction = 8, "Orc", "Orc", "Horde"
+        table.insert(s.addons, { name = "DialogueUI", meta = {}, loaded = true })
+        dui = fakeWindow()
+      end,
+    })
+    local def = ns.Data.mysteries.grosk_shields
+    Mock.state.gossipOptions = { { gossipOptionID = 87, name = "Make this inn my home" } }
+    visit(dui, def.name)
+    contains(names(dui), def.ask)
+    ns.Conversation.Ask("whereis")
+    contains(names(dui), ns.L.WHERE_DONE)
+    for _, b in ipairs(dui.buttons) do
+      if b.name:find(ns.L.WHERE_DONE, 1, true) then b.onClickFunc(b); break end
+    end
+    contains(names(dui), def.ask)
+    contains(names(dui), "Make this inn my home")
+    eq(dui.log.native, 0)
+  end)
+
   it("compares three interviews and settles a mystery above the inn's services", function()
     local dui
     local ns = Loader.Boot({
@@ -228,16 +254,21 @@ describe("Inside DialogueUI's window (default)", function()
     end
     visit(dui, def.name)
     eq(ns.Conversation.session.view, "dui")
+    local hook = "You ducked when they raised their mugs, Belm."
+    pick(hook)
+    contains(dui.text, "first toast")
+    pick(ns.L.BACK)
+    contains(names(dui), hook)
     pick(ns.L.MYSTERY_RECAP)
     for _, w in ipairs(def.witnesses) do contains(dui.text, w.recap) end
     pick(def.weigh)
-    for _, e in ipairs(def.endings) do contains(names(dui), e.text) end
+    for _, e in ipairs(def.endings) do contains(names(dui), e.heard.text) end
     pick(ns.L.MYSTERY_WAIT)
     eq(record.ending, nil)
     pick(def.weigh)
-    pick(def.endings[3].text)
+    pick(def.endings[3].heard.text)
     eq(record.ending, "thaw")
-    contains(dui.text, def.endings[3].reply)
+    contains(dui.text, def.endings[3].heard.reply)
     eq(dui.log.native, 0)
     pick("Make this inn my home")
     eq(called("SelectOption"), 87)

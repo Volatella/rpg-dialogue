@@ -1,5 +1,7 @@
 -- Local mysteries at ten inns. These small tales belong to the addon. Each
 -- interview can be heard first, and only the last ending needs all three.
+-- Each ending keeps the original wording for older saves. The heard exchange
+-- is available once the player has heard that ending's witness in full.
 local P = RPGDialogueAPI:Pack("rpgd.world")
 
 -- Kharanos, Dun Morogh
@@ -12,7 +14,7 @@ P:Mystery {
   accept = "I'll find out who's answering your last call.",
   leads = "Jarven keeps the cellar, Gremlock has the kitchen over it, an' Shelby can hear the racket clear out in the stables. See what those three make of it.",
   later = "I'll keep a pair of thick woollen socks by yer pillow for yer ears.",
-  weigh = "I've heard enough about the knocking to offer a suggestion.",
+  weigh = "I think I know what to do about the knocking, Belm.",
   question = "I've a carpenter here with a hammer an' a room full of folk who'd pay good coin tae hear it again. What am I tae tell him?",
   witnesses = {
     {
@@ -63,6 +65,10 @@ P:Mystery {
       id = "quiet", npc = "dm_jarven",
       text = "Have the carpenter see to the drain. Your guests need sleep.",
       reply = "I'll put him tae work now, an' if the knockin' stops I'll give poor Jarven the quietest room upstairs.",
+      heard = {
+        text = "Jarven nearly burned his sleeve. Fix that hot pipe before someone gets hurt.",
+        reply = "Aye, the carpenter can start at the drain. I'll give Jarven a quiet room upstairs while the hammering lasts.",
+      },
       fx = { affinity = 1, standing = { kharanos = 1 } },
       journal = {
         first = "I asked Belm to give his guests a quiet night.",
@@ -78,6 +84,10 @@ P:Mystery {
       id = "last_call", npc = "mf_gremlock",
       text = "Let the three knocks call last orders for you.",
       reply = "I'll give the carpenter a pint to sit down. I've worn out two bells this winter an' the cellar's still in fine voice.",
+      heard = {
+        text = "Gremlock can close the bar just by emptying his kettle. Let him.",
+        reply = "I'll tell him before the supper rush. I'd hate for him to close the bar at noon during another wedding.",
+      },
       fx = { affinity = 1, standing = { kharanos = 1 } },
       journal = {
         first = "I made the cellar knocks the last call at the Thunderbrew.",
@@ -93,6 +103,10 @@ P:Mystery {
       id = "thaw", npc = "dm_shelby", all = true,
       text = "Free the frozen flap and hang a little bell where the steam lifts it.",
       reply = "I'll have the carpenter swing the bell out over the snow. We'll hear when the drain runs free an' know tae fetch hot water when it doesn't.",
+      heard = {
+        text = "Free the frozen flap. Hang a bell so we can hear it open.",
+        reply = "I'll hang it where the steam lifts the flap. If we pour hot water down the drain and hear nothing, we'll know it's frozen again.",
+      },
       fx = { affinity = 1, standing = { kharanos = 2 } },
       journal = {
         first = "I turned a frozen drain into a warning bell for Kharanos.",
@@ -117,7 +131,7 @@ P:Mystery {
   accept = "I'll ask the people who use that road.",
   leads = "Amara walks it under escort, Shalomon made the frame and Zarrin takes his baskets down it before dawn. They may see something I cannot see from this doorstep.",
   later = "I can wait until the moon has made another crossing.",
-  weigh = "May we talk about the lamp at the bend?",
+  weigh = "I'd like to try something with that lamp before anyone falls.",
   question = "A traveler should be able to find my door, yet I have no wish to blind anyone on the way. Where would you have the light fall?",
   witnesses = {
     {
@@ -168,6 +182,10 @@ P:Mystery {
       id = "high", npc = "shalomon",
       text = "Raise the lamp so its flame is above a traveler's eyes.",
       reply = "We have a high bough that reaches out over the road. I shall need a longer ladder and a steadier hand than mine.",
+      heard = {
+        text = "That polished hood throws light a long way. Raise it above our eyes.",
+        reply = "There's a branch over the road that would do nicely. I shall ask Shalomon for a chain so I can reach the wick.",
+      },
       fx = { affinity = 1, standing = { dolanaar = 1 } },
       journal = {
         first = "I asked Keldamyr to raise the lamp above the road.",
@@ -183,6 +201,10 @@ P:Mystery {
       id = "dark", npc = "zarrin",
       text = "Let the bend stay dark. Keep a light here at your door.",
       reply = "Then I shall stand beside it when the mist gathers. A voice carries a good deal farther than a flame on such nights.",
+      heard = {
+        text = "I trust those glowing mushrooms more than that lamp. Light the inn instead.",
+        reply = "Then I shall sing from the doorway when the mist comes down. My guests will find me, however poor their opinion of my singing.",
+      },
       fx = { affinity = 1, standing = { dolanaar = 1 } },
       journal = {
         first = "I left the bend dark and the door of the inn bright.",
@@ -198,6 +220,10 @@ P:Mystery {
       id = "bark", npc = "amara", all = true,
       text = "Turn the polished hood toward the trunk and leave the little caps in shadow.",
       reply = "I have been undoing the work of a priestess every evening. Tonight I shall turn the lamp for her and walk down to see the road she sees.",
+      heard = {
+        text = "Amara needs her night sight. Turn the lamp toward the tree as she does.",
+        reply = "And every night I have been turning it back. I shall walk that bend with her tonight and see what I have been missing.",
+      },
       fx = { affinity = 1, standing = { dolanaar = 2 } },
       journal = {
         first = "I kept the flame off the road so the pale caps could guide travelers.",
@@ -222,7 +248,7 @@ P:Mystery {
   accept = "I'll see what those red strips mean.",
   leads = "Ask Scout Riell what she saw from the tower. Thor was up with the gryphons, and William MacGregor down by the bows might know the work.",
   later = "I'll keep the shutters open a little wider in the meantime.",
-  weigh = "I have a thought about the arrows.",
+  weigh = "Heather, let's get those families in without anyone drawing a sword.",
   question = "If the next arrow strikes a sentry he'll follow it home with a drawn sword. How do I keep that from happening?",
   witnesses = {
     {
@@ -273,6 +299,10 @@ P:Mystery {
       id = "runner", npc = "riell",
       text = "Post someone at the wall to take a quiet word from the runner.",
       reply = "I'll take the first watch myself. There's a sheltered place at the wall where I can sit and shell peas till morning.",
+      heard = {
+        text = "Shouting drew three red masks. Have someone meet the runner at the wall.",
+        reply = "I'll sit there myself with a basket of peas to shell. A child can whisper in my ear without a soul on the road hearing.",
+      },
       fx = { affinity = 1, standing = { sentinel_hill = 1 } },
       journal = {
         first = "I arranged for a quiet welcome at the wall on Sentinel Hill.",
@@ -288,6 +318,10 @@ P:Mystery {
       id = "target", npc = "macgregor",
       text = "Hang an old sack outside for the archer to aim at.",
       reply = "I've a sack of spoiled oats that will stop a cork nicely. I'll sew a bright patch on it where the little ones can see.",
+      heard = {
+        text = "I'd trust a cork arrow against a sack of oats. Hang one outside.",
+        reply = "I've got some spoiled oats in the back. I'll sew a bright patch on the sack and show the children where to aim.",
+      },
       fx = { affinity = 1, standing = { sentinel_hill = 1 } },
       journal = {
         first = "I gave the blunt arrows a safer place to land.",
@@ -303,6 +337,10 @@ P:Mystery {
       id = "knots", npc = "thor", all = true,
       text = "Hang knotted strips at the wall so Heather knows how many beds to make.",
       reply = "I'll show the runners where to tie them. I can count knots in the dark, and nobody on the road need see a thing.",
+      heard = {
+        text = "Keep the knots for counting beds. Tie the strips to the wall instead.",
+        reply = "I'll teach the children a knot I can count by touch. I can have their beds ready before anyone on the road sees a light.",
+      },
       fx = { affinity = 1, standing = { sentinel_hill = 2 } },
       journal = {
         first = "I helped the farm families ask for beds with a strip of knotted cloth.",
@@ -327,7 +365,7 @@ P:Mystery {
   accept = "I'll ask who heard music last night.",
   leads = "Darcy had the late tables. Foreman Oslow brought his men up from the bridge, and Verner Osgood came to fix a hinge just as I went upstairs.",
   later = "I'll put the pennies somewhere safe till we know who earned them.",
-  weigh = "I think I know what to do with the fiddler's pennies.",
+  weigh = "Before you spend those pennies, hear me out.",
   question = "There's another request in the case, this time for a wedding tune. If I keep taking their pennies I ought to give them a dance. Who shall I pay?",
   witnesses = {
     {
@@ -378,6 +416,10 @@ P:Mystery {
       id = "hands", npc = "darcy",
       text = "Give the pennies to Darcy. She kept the men dancing.",
       reply = "I shall let her tell me where to send a fiddler for the wedding. She's got a better ear for the work than anyone I know.",
+      heard = {
+        text = "Darcy played a dance tune with a wet rag. Pay the woman.",
+        reply = "I shall give her the lot. I'd like to see what she can do with a pair of dancing shoes.",
+      },
       fx = { affinity = 1, standing = { lakeshire = 1 } },
       journal = {
         first = "I asked Brianna to pay Darcy for the music at the inn.",
@@ -393,6 +435,10 @@ P:Mystery {
       id = "supper", npc = "oslow",
       text = "Put the pennies toward supper for the bridge crew.",
       reply = "I'll set a long table by the window. If the men can get through a whole meal without drumming on it I'll give them pudding as well.",
+      heard = {
+        text = "Seven men paid a penny each. I'd feed all seven at one table.",
+        reply = "I'll set it by the window so they can see their bridge. If they can keep from drumming on the table through supper, I'll make them a pudding.",
+      },
       fx = { affinity = 1, standing = { lakeshire = 1 } },
       journal = {
         first = "I put the fiddler's pennies toward a supper for the bridge crew.",
@@ -408,6 +454,10 @@ P:Mystery {
       id = "instrument", npc = "verner", all = true,
       text = "Have Verner put a spring on the rail. Darcy can play to Oslow's call.",
       reply = "I can see the sign above the door already. Folks will come all the way from Stormwind to dance to the finest banister in Redridge.",
+      heard = {
+        text = "Verner found the note. Have him fit a spring to the rail for Darcy.",
+        reply = "I'll ask Oslow to call the beat while Darcy plays. I'd better move the tables before seven men in work boots start dancing.",
+      },
       fx = { affinity = 1, standing = { lakeshire = 2 } },
       journal = {
         first = "I helped Darcy play a wedding tune on the rail at the inn.",
@@ -432,7 +482,7 @@ P:Mystery {
   accept = "I'll find out where the shields go.",
   leads = "Dwukk knows every dent in a shield. Grimtak starts work while the stars are out, and Rawrk was binding a man's hand here last night.",
   later = "They can keep the cords for another night. I've plenty left.",
-  weigh = "I've got a way to keep the shields where they're needed.",
+  weigh = "Grosk, I know how to keep that grunt out of a fight.",
   question = "One of the grunts means to lie awake and catch whoever comes for his shield. I'd like a better plan before he draws blood.",
   witnesses = {
     {
@@ -483,6 +533,10 @@ P:Mystery {
       id = "stand", npc = "dwukk",
       text = "Keep the shields under guard on a rack by the door.",
       reply = "I'll give the grunts a turn each at the rack. If anybody wants to borrow a shield they'll have to ask the owner face to face.",
+      heard = {
+        text = "Two grips make a carrying handle. Guard the shields before everyone starts borrowing them.",
+        reply = "I'll put a rack beside the door and give each grunt a turn watching it. Anyone who wants a shield can ask.",
+      },
       fx = { affinity = 1, standing = { razor_hill = 1 } },
       journal = {
         first = "I helped Grosk set a watch over his guests' shields.",
@@ -498,6 +552,10 @@ P:Mystery {
       id = "loan", npc = "grimtak",
       text = "Leave a pair of old shields beside the door for anyone to borrow.",
       reply = "I've two dented ones under the stairs that won't turn a blade anymore. I'll paint my mark on them so they find their way back.",
+      heard = {
+        text = "That girl needs help carrying her load. Leave two battered shields out for her.",
+        reply = "I've got a pair under the stairs that won't stop a blade. I'll put my mark on them so everyone knows they're mine to lend.",
+      },
       fx = { affinity = 1, standing = { razor_hill = 1 } },
       journal = {
         first = "I found a use for two old shields in Grosk's storeroom.",
@@ -513,6 +571,10 @@ P:Mystery {
       id = "litter", npc = "rawrk", all = true,
       text = "Have Dwukk rivet two grips to a covered carrier for Rawrk's pupil.",
       reply = "I've a broken chest with a good lid, and the bottom would make a fine pair of runners. She can haul her washing without borrowing half the garrison.",
+      heard = {
+        text = "Give Rawrk's pupil a covered box for the washing, with grips she can reach.",
+        reply = "I've got an old chest with a good lid. Dwukk can fit the handles and a pair of runners so she can slide it over the sand.",
+      },
       fx = { affinity = 1, standing = { razor_hill = 2 } },
       journal = {
         first = "I found Rawrk's pupil a covered carrier for her bandages.",
@@ -537,7 +599,7 @@ P:Mystery {
   accept = "I'll ask who comes here before dawn.",
   leads = "Ahab Wheathoof knows the dogs by the lake. Harb Clawhoof keeps the kodo, and Pyall is usually the first to stir the embers.",
   later = "There is no hurry. I shall leave the ash untouched for a while.",
-  weigh = "Shall we talk about the visitors at your hearth?",
+  weigh = "I've been thinking about those little feet near the fire.",
   question = "I found the prints again today, closer to the coals. I would welcome the company if I knew how to keep those little feet from harm.",
   witnesses = {
     {
@@ -588,6 +650,10 @@ P:Mystery {
       id = "screen", npc = "pyall",
       text = "Set a low guard around the coals and leave the visitors a warm spot.",
       reply = "I can bend a ring of green willow well back from the flames. The little ones may sleep against it without rolling into the fire.",
+      heard = {
+        text = "The salt keeps drawing them back. Fence off the coals so they can stay.",
+        reply = "I'll bend some willow into a low fence well away from the flames. There will be room beside it for two warm noses.",
+      },
       fx = { affinity = 1, standing = { bloodhoof = 1 } },
       journal = {
         first = "I asked Kauth to guard the coals for the little visitors.",
@@ -603,6 +669,10 @@ P:Mystery {
       id = "yard", npc = "ahab",
       text = "Lay a bed of straw under the eaves and close the door at dusk.",
       reply = "I shall put it where the wall holds the heat of the hearth. They will have the whole sky above them when they wake.",
+      heard = {
+        text = "Kyle and his little friend need a bed. Put straw under the eaves.",
+        reply = "I'll lay it against the warm wall outside and shut the door at dusk. They can sleep there together as long as they like.",
+      },
       fx = { affinity = 1, standing = { bloodhoof = 1 } },
       journal = {
         first = "I made room under the eaves for Kauth's night visitors.",
@@ -618,6 +688,10 @@ P:Mystery {
       id = "bell", npc = "harb", all = true,
       text = "Move the salt to the pen. Hang a little bell on Kyle's collar.",
       reply = "Then the calf can follow her friend home even through the long grass. I shall warm a flat stone for them before the night turns cold.",
+      heard = {
+        text = "The calf follows sounds. Give Kyle a bell and move the salt back outside.",
+        reply = "I'll hang a little bell from his collar and set the salt in the pen. She'll be able to follow him through the long grass.",
+      },
       fx = { affinity = 1, standing = { bloodhoof = 2 } },
       journal = {
         first = "I gave a blind calf a familiar sound to follow home.",
@@ -642,7 +716,7 @@ P:Mystery {
   accept = "I'll ask around before you give out the key.",
   leads = "Coleman Farthing knew the man at the mill. Gretchen Dedmar sits where she can see my desk, and Angie Cilas has a distressingly good view through the window.",
   later = "An empty room has its virtues. It makes very little washing.",
-  weigh = "I have a suggestion about the second entry.",
+  weigh = "Renee, I've been thinking about that second payment for room four.",
   question = "I've turned the book every way I can think of and the name is still there. What am I to do with a guest who has paid twice and never come upstairs?",
   witnesses = {
     {
@@ -693,6 +767,10 @@ P:Mystery {
       id = "hold", npc = "coleman",
       text = "Keep the room for another week in case the carter returns.",
       reply = "I'll turn down the bed by the window. If he does arrive I should like to ask him how he managed to travel so lightly.",
+      heard = {
+        text = "His wife gave him a week. Give him one more.",
+        reply = "I'll keep the room another week. She used to hold that key so tightly you could read the number in her palm.",
+      },
       fx = { affinity = 1, standing = { brill = 1 } },
       journal = {
         first = "I asked Renee to keep room four for one more week.",
@@ -708,6 +786,10 @@ P:Mystery {
       id = "open", npc = "tf_angie",
       text = "Give the room to the next traveler who comes in short of coin.",
       reply = "I've a young fellow asleep in the passage who qualifies on both counts. He has already paid for his breakfast with a very interesting tooth.",
+      heard = {
+        text = "That coin fell into your saucer. Let it buy a stranger a bed.",
+        reply = "There's a young fellow asleep in the passage who would be glad of it. I'll wake him gently this time.",
+      },
       fx = { affinity = 1, standing = { brill = 1 } },
       journal = {
         first = "I let a penniless traveler use the carter's room.",
@@ -723,6 +805,10 @@ P:Mystery {
       id = "mirror", npc = "gretchen", all = true,
       text = "Hold your book to the mirror. See where the coin fits in the spine.",
       reply = "Of course the name rubbed off on the facing page. I have been keeping my own accounts backward for a day and a half and still they balance.",
+      heard = {
+        text = "Try Gretchen's mirror. Then see if the coin fits inside the binding.",
+        reply = "There's the name, printed backward from the other page, and the coin fits the gap exactly. I owe my ghost an apology.",
+      },
       fx = { affinity = 1, standing = { brill = 2 } },
       journal = {
         first = "I showed Renee how an old payment had fallen out of her book.",
@@ -747,7 +833,7 @@ P:Mystery {
   accept = "I'll learn what the drivers see in that flag.",
   leads = "Kil'hala knows the stitching. Zargh had a good view of the road yesterday, and Devrak can tell you what a rider sees from above.",
   later = "The wind has claimed it for the moment. We can wait for a calmer day.",
-  weigh = "I've come to talk about the flag over the inn.",
+  weigh = "I'd like to settle what that flag means before the next caravan arrives.",
   question = "Three drivers have asked me to raise it higher. A fourth wanted to know why I was inviting strangers into his camp. What message should we send them?",
   witnesses = {
     {
@@ -798,6 +884,10 @@ P:Mystery {
       id = "welcome", npc = "zargh",
       text = "Fly it high and keep one pen for late arrivals.",
       reply = "I shall move my own beasts near the fire. The drivers can have the long pen until the last of their young are asleep.",
+      heard = {
+        text = "The drivers count those stitches. Fly it high and save one pen for latecomers.",
+        reply = "I can move my own beasts closer to the fire. I remember arriving here with tired young kodo long after the other herds had settled.",
+      },
       fx = { affinity = 1, standing = { crossroads = 1 } },
       journal = {
         first = "I asked Boorand to reserve a pen for late caravans.",
@@ -813,6 +903,10 @@ P:Mystery {
       id = "private", npc = "kilhala",
       text = "Give the drivers a post of their own beside the pens.",
       reply = "Then nobody need mistake their signal for a claim on the inn. I have a straight pole left from my father's lodge that will serve them well.",
+      heard = {
+        text = "Let the drivers turn that patch on a flagpole of their own.",
+        reply = "I have a pole from my father's lodge they can use beside the pens. They'll be able to reach it without climbing on my roof.",
+      },
       fx = { affinity = 1, standing = { crossroads = 1 } },
       journal = {
         first = "I gave the drivers a place to fly their own signal.",
@@ -828,6 +922,10 @@ P:Mystery {
       id = "code", npc = "devrak", all = true,
       text = "Use blue for water and one white bar for each free pen.",
       reply = "I shall have Kil'hala make the bars easy to remove. A stranger who has never slept here ought to know as much as an old friend before he turns his team.",
+      heard = {
+        text = "Show blue when there's water and a white stripe for each empty pen.",
+        reply = "I'll ask Kil'hala to make the stripes easy to take off. A driver should know from the road if there's room for the whole herd.",
+      },
       fx = { affinity = 1, standing = { crossroads = 2 } },
       journal = {
         first = "I helped Boorand show travelers where to find water and room for their beasts.",
@@ -852,7 +950,7 @@ P:Mystery {
   accept = "I'll see what the sailors thought they were buying.",
   leads = "Try Narkk for the hat, Whiskey Slim for the toast and Captain Smotts for the part where everybody stood on a chair. That'll cost you nothing if you keep your hands off the rum.",
   later = "I'll keep the money somewhere safe, pal. I know just the pocket.",
-  weigh = "I've got a proposal for the captain's cut.",
+  weigh = "I can settle the captain's cut before the next round of drinks.",
   question = "If I give that money to the wrong sailor I'll have a fight on my hands. If I keep it I'll have three. Who gets the cut?",
   witnesses = {
     {
@@ -903,6 +1001,10 @@ P:Mystery {
       id = "old_salt", npc = "smotts",
       text = "Let Captain Smotts pick a sailor who needs the work.",
       reply = "I'll put the receipts in his hands before he starts another speech. If we're quick about it we can get the man to the docks by high tide.",
+      heard = {
+        text = "Three equal bids leave us short a captain. Let Smotts choose the sailor.",
+        reply = "Fine, I'll hand him the money the moment he picks a name. Can you keep him from making a speech until the ship sails?",
+      },
       fx = { affinity = 1, standing = { booty_bay = 1 } },
       journal = {
         first = "I left the choice of a new hand to Captain Smotts.",
@@ -918,6 +1020,10 @@ P:Mystery {
       id = "draw", npc = "narkk",
       text = "Put the three feathers in the hat and let a stranger draw one.",
       reply = "That's a fair draw if I can find a stranger in this town who hasn't got a cousin on a crew. I'll ask the next fellow off the boat.",
+      heard = {
+        text = "Narkk sold them three different feathers. Let a stranger draw one from the hat.",
+        reply = "I'll catch the next passenger off the boat before he meets any of the sailors. Give me a hand hiding the rum.",
+      },
       fx = { affinity = 1, standing = { booty_bay = 1 } },
       journal = {
         first = "I left the captain's cut to the luck of a feather.",
@@ -933,6 +1039,10 @@ P:Mystery {
       id = "crew", npc = "whiskeyslim", all = true,
       text = "Pool the three purses and buy passages for all three hands on one crew.",
       reply = "I can get a better price for three if the mate owes me a favor. Lucky for us he owes me six, and I've got receipts for every one.",
+      heard = {
+        text = "They wanted a second chance at sea. Pool the money and hire all three.",
+        reply = "I know a mate who'll take three hands for the price of two. He's been trying to settle his bill with me since last winter.",
+      },
       fx = { affinity = 1, standing = { booty_bay = 2 } },
       journal = {
         first = "I put the three purses together to send three sailors back to sea.",
@@ -957,7 +1067,7 @@ P:Mystery {
   accept = "I'll find out where the water comes from.",
   leads = "Sprinkle tasted it, Dirge wants to cook with it and Mux has just sent me a bill for it. Start with any one of those three, sweetheart.",
   later = "Take your time. I've got a nice little business renting the view till then.",
-  weigh = "Can we settle the bill for that water?",
+  weigh = "Let's divide the water while there's still some left.",
   question = "Mux is charging by the drop and Dirge wants it by the barrel. There's barely enough for a cup of tea. How would you divide it?",
   witnesses = {
     {
@@ -1008,6 +1118,10 @@ P:Mystery {
       id = "tea", npc = "sprinkle",
       text = "Pay Mux for the pipe and give the first cup to Sprinkle.",
       reply = "I'll pay him once for the pipe and charge him rent on the windowsill. That ought to keep us in tea till the next caravan comes through.",
+      heard = {
+        text = "Sprinkle found the copper stain. Pay Mux once and let her have the first cup.",
+        reply = "She can have it as soon as we get that pipe clean. I'll send Mux a bill for the stain while I'm at it.",
+      },
       fx = { affinity = 1, standing = { gadgetzan = 1 } },
       journal = {
         first = "I saved the first cup of water in Gadgetzan for Sprinkle.",
@@ -1023,6 +1137,10 @@ P:Mystery {
       id = "kettle", npc = "dirge",
       text = "Give Dirge the water. The kitchen's been paying for it all along.",
       reply = "Dirge can have every drop if he knocks a copper off my supper. That chef knows the price of everything except a satisfied customer.",
+      heard = {
+        text = "The cup was dry when Dirge took the night off. Give him the water.",
+        reply = "He gets the water if I get a taste of whatever he's making with it. I can smell that kitchen from my bed.",
+      },
       fx = { affinity = 1, standing = { gadgetzan = 1 } },
       journal = {
         first = "I asked Fizzgrimble to let the kitchen keep the water.",
@@ -1038,6 +1156,10 @@ P:Mystery {
       id = "still", npc = "mux", all = true,
       text = "Run the clam steam through a clean coil and share the water at dawn.",
       reply = "We've been paying a ghost catcher to make fresh water out of brine. If I can get Mux to build a bigger one without saying the word ghost, we might even turn a profit.",
+      heard = {
+        text = "Run the steam through a clean copper coil. There's water enough to share.",
+        reply = "I'll pay Mux for a bigger coil if he drops that charge for catching ghosts. Bring a jug in the morning, pal.",
+      },
       fx = { affinity = 1, standing = { gadgetzan = 2 } },
       journal = {
         first = "I helped Gadgetzan catch fresh water from the steam over Dirge's kettle.",

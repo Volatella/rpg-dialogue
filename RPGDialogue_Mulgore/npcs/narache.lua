@@ -137,8 +137,38 @@ P:NPC {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
+    voice_prints = {
+      rotating = true,
+      lines = {
+        { id = "voice_prints_ask", narr = "Hawkwind holds the edge of his cloak away from the dust.",
+          text = "A child of the camp wishes to show me how far she can travel alone. She has crept out behind me to follow in my tracks. Have you seen her?" },
+      },
+      choices = {
+        { text = "I saw a very small kodo with fierce eyes. I kept my distance.", next = "BACK",
+          reply = "Then I am fortunate you came this way. Speak up a little when you tell me about the horns.",
+          fx = { affinity = 1, trait = { witty = 1 }, npcFlag = { set = { "hawkwind_prints", "hawkwind_prints_play" } } } },
+        { text = "She's behind the drying skins. She ought to know I spotted her.", next = "BACK",
+          reply = "She will. When we return I shall ask her which way the wind was blowing and what became of her shadow.",
+          fx = { trait = { stern = 1 }, npcFlag = { set = { "hawkwind_prints", "hawkwind_prints_tell" } } } },
+        { text = "Let her go a little farther. I remember wanting that chance.", next = "BACK",
+          reply = "My mother used to walk very slowly on mornings like this. It took me years to understand why.",
+          fx = { affinity = 1, trait = { kind = 1 }, npcFlag = { set = { "hawkwind_prints", "hawkwind_prints_alone" } } } },
+        { text = "See how the grass is moving against the wind?", next = "BACK", when = { class = "HUNTER" },
+          reply = "I see it. You learned to watch the grass early, hunter, and I think she will remember to do the same.",
+          fx = { affinity = 1, trait = { curious = 1 }, npcFlag = { set = { "hawkwind_prints", "hawkwind_prints_grass" } } } },
+        { text = "[Back]", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
+        { id = "voice_prints_play", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "hawkwind_prints_play" },
+          text = "Our small kodo asked me how you knew she was fierce. I told her you could feel the earth tremble." },
+        { id = "voice_prints_tell", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "hawkwind_prints_tell" },
+          text = "She came to me before sunrise and asked for another chance. This time she took the long way round the rack." },
+        { id = "voice_prints_alone", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "hawkwind_prints_alone" },
+          text = "She came all the way to the rise and sat down beside me. I let her choose the way home." },
+        { id = "voice_prints_grass", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "hawkwind_prints_grass" },
+          text = "She spent the morning watching grass bend in the wind. This afternoon she found a hare before I did." },
         { id = "h_alt_kin", tags = { "news" }, when = { alt = { kin = true } },
           text = "Another young one with your face came through Camp Narache, the one called {alt}. Our elders say the spirits send kin along the same trail, and I think they've done it again." },
         { id = "h_alt_higher", tags = { "news" }, when = { alt = { higher = true } },
@@ -164,8 +194,10 @@ P:NPC {
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Bristleback", min = 30 } }, text = "The braves say the Bristleback have gone quiet in the hills since you went among them. My mother would have been proud of you, and so am I." },
       },
       choices = {
-        { text = "How long have you led Camp Narache, chief?", next = "hk_age" },
-        { text = "Tell me about the Greatmother.", next = "greatmother" },
+        { text = "Why did you walk round those little hoofprints, Chief?", next = "voice_prints",
+          when = { ["not"] = { npcFlag = "hawkwind_prints" } } },
+        { text = "Do you remember your first day as chief?", next = "hk_age" },
+        { text = "I'd like to know the Greatmother as you remember her.", next = "greatmother" },
         { text = "I'm ready for the Rite of Strength, Chief.", next = "warrior", when = { class = "WARRIOR" } },
         { text = "Where should a hunter go first, Chief?", next = "hunter", when = { class = "HUNTER" } },
         { text = "The trainer says I'm to be a druid.", next = "druid", when = { race = "Tauren", class = "DRUID" } },
@@ -180,13 +212,16 @@ P:NPC {
         { text = "I'll do what's asked.", next = "END", fx = { affinity = 2, standing = { narache = 1 } } },
       },
       again = {
+        { id = "voice_prints_again", text = "Stand beside me. From here we can see the whole camp." },
         { id = "h_again", text = "The fire is warm, and I can spare a little of it." },
         { id = "h_again2", text = "A chief listens before he sends, young one." },
       },
     },
     hk_age = {
       lines = {
-        { id = "hka_default", narr = "He runs a hand down his grey mane and laughs softly.", text = "Longer than most of these calves have been alive. I led my first hunt on this mesa before Thunder Bluff had a single lodge on it. My horns ache when the rains come now, and the young braves pretend not to notice." },
+        { id = "hka_default", key = true, narr = "He runs a hand down his grey mane and laughs softly.", text = "I remember looking for the man who was to speak first. By the time I realized everyone was waiting for me, the fire was low. There was not a single lodge on Thunder Bluff then." },
+        { id = "hka_default_more", once = true, when = { heardLine = "hawkwind.hka_default" },
+          text = "I remember how carefully I had chosen my words, and how little anyone heard over the wind. I learned to draw the circle closer after that." },
       },
       choices = {
         { text = "Will you ever step aside?", next = "hk_age_step" },
@@ -282,7 +317,7 @@ P:NPC {
     greatmother = {
       big = true,
       lines = {
-        { id = "gm_default", text = "The Bristleback came into our lands, and she fell before them. Every brave who trains at this camp honors her, and so will you, by doing well." },
+        { id = "gm_default", text = "My mother could tell which child had slipped away from camp by the way the dogs held their ears. The Bristleback took her from us. I still catch myself turning to her when one of the young ones goes missing." },
       },
       choices = {
         { text = "What do your braves say about the Grimtotem?", next = "op_grimtotem" },

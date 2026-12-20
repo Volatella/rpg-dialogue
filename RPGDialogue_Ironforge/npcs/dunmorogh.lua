@@ -330,8 +330,38 @@ P:NPC {
         { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
+    voice_post = {
+      rotating = true,
+      lines = {
+        { id = "voice_post_ask", narr = "The seal is a thumbprint in a lump of red wax.",
+          text = "It says 'To the dwarf with the yellow beard who carried me down the mountain.' I've got three yellow beards claiming it, and one of them was black at breakfast. The wee girl drew herself on the back." },
+      },
+      choices = {
+        { text = "Ask each of them what the child was wearing.", next = "BACK",
+          reply = "Aye, I'll cover her picture wi' my hand an' see who minds the colour of her coat.",
+          fx = { affinity = 1, trait = { curious = 1 }, npcFlag = { set = { "sten_post", "sten_post_boots" } } } },
+        { text = "Start with the fellow who dyed his beard. I admire the effort.", next = "BACK",
+          reply = "Aye, you'd admire it less if you'd seen what he used. Half my yellow sealing wax is stuck to his chin.",
+          fx = { trait = { witty = 1 }, npcFlag = { set = { "sten_post", "sten_post_liar" } } } },
+        { text = "Read it aloud to all three. It's good to hear someone got home.", next = "BACK",
+          reply = "I'll ask her leave in my next post. She's gone to a great deal of trouble wi' those letters, an' she ought to have a say.",
+          fx = { affinity = 1, trait = { kind = 1 }, npcFlag = { set = { "sten_post", "sten_post_read" } } } },
+        { text = "Which one calls it yellow? My kin would say gold.", next = "BACK", when = { race = "Dwarf" },
+          reply = "Ha, well spotted! I asked the last one an' he gave me the whole history of the Bronzebeards before he'd admit to a single yellow hair.",
+          fx = { affinity = 1, trait = { skeptical = 1 }, npcFlag = { set = { "sten_post", "sten_post_kin" } } } },
+        { text = "[Back]", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
+        { id = "voice_post_boots", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "sten_post_boots" },
+          text = "All three knew her coat was blue. Only one remembered she had a kitten buttoned up inside." },
+        { id = "voice_post_liar", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "sten_post_liar" },
+          text = "Our yellow beard came back for help gettin' the wax out. If ye see a clean-shaven dwarf, try to keep a straight face." },
+        { id = "voice_post_read", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "sten_post_read" },
+          text = "Permission came in the post, along wi' a second page. We'll be readin' both at supper if ye can stay." },
+        { id = "voice_post_kin", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "sten_post_kin" },
+          text = "Ye've started a fine argument over beard colours. They're fetchin' ore samples from Anvilmar to settle it." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "So ye've taken the Light's oath, eh? Ye're green, but ye've the look o' somebody who'll stand when the troggs come, an' most o' the recruits I get would run tae Kharanos first." },
         { id = "h_default", key = true,
           text = "I'm Sten Stoutarm, an' I run the post fer Anvilmar, such as it is, an' letters come through the pass along wi' the troggs. I prefer the letters." },
@@ -355,12 +385,15 @@ P:NPC {
           text = "Talin Keeneye's been tellin' everybody who passes his lake that ye thinned his boars. That's fewer brutes chasin' my letter carriers up the road, so I'm grateful too." },
       },
       again = {
+        { id = "voice_post_again", text = "Hold this string taut for me while I tie off the bag." },
         { id = "h_again", text = "There's mail waitin', so make it quick." },
         { id = "h_again2", text = "The troggs'll keep. What is it now?" },
       },
       choices = {
-        { text = "What about the troggs?", next = "troggs" },
-        { text = "Where does the mail come from?", next = "mail" },
+        { text = "Sten, is that letter addressed to a beard?", next = "voice_post",
+          when = { ["not"] = { npcFlag = "sten_post" } } },
+        { text = "How far down the pass are the troggs getting?", next = "troggs" },
+        { text = "Who hauls the post up here in weather like this?", next = "mail" },
         { text = "Gloves, for wolf meat?", next = "gloves" },
         { text = "A rune for me?", next = "rune", when = { class = "PRIEST", maxLevel = 6 } },
         { text = "Anything for a dwarf who hears the elements?", next = "archaic", when = { race = "Dwarf", class = "SHAMAN" } },
@@ -378,7 +411,11 @@ P:NPC {
       },
     },
     troggs = {
-      lines = { { id = "t_default", text = "Ugly, stupid, an' too many of 'em, an' that's all there is to know. Once ye've seen one, ye've seen the lot." } },
+      lines = {
+        { id = "t_default", key = true, text = "Far enough to make the post late three days running. I can hear the troggs knocking stones loose above the pass before I see a single ugly head." },
+        { id = "t_default_more", once = true, when = { heardLine = "sten.t_default" },
+          text = "Close enough that I had to fish a stone out of the mailbag. Ye can tell where the troggs have been by the piles of loose rock on the path." },
+      },
       choices = {
         { text = "Where do they come from?", next = "troggs_pass" },
         { text = "Ha.", next = "BACK", fx = { affinity = 1 } },
@@ -392,7 +429,7 @@ P:NPC {
     },
     mail = {
       lines = {
-        { id = "ma_default", key = true, text = "Through the pass, when the troggs allow it. Most of it's fer Talin by the lake, an' half o' Talin's is fer Grelin up by the troll caves. Don't ask me why; I'm a postman, no' a miracle worker." },
+        { id = "ma_default", key = true, text = "We take turns carrying the bags through the pass when the troggs let us. Most of the post goes to Talin by the lake, and he passes half of it on to Grelin up by the troll caves." },
       },
       choices = {
         { text = "Who's Talin?", next = "mail_talin" },
@@ -1573,8 +1610,38 @@ P:NPC {
         { text = "Let me ask you about something else, Belm.", next = "BACK" },
       },
     },
+    voice_toast = {
+      rotating = true,
+      lines = {
+        { id = "voice_toast_ask", narr = "Belm reaches under the counter for a very small mug.",
+          text = "My niece is practicing her first toast. Last time she got as far as 'long life' and threw the ale straight up in the air. What would ye have her say this time?" },
+      },
+      choices = {
+        { text = "To the ones we're saving seats for.", next = "BACK",
+          reply = "I'll have to explain that one to her. Her father's away at the front, an' she's been sittin' in his chair to keep it warm.",
+          fx = { affinity = 1, trait = { kind = 1 }, npcFlag = { set = { "belm_toast", "belm_toast_absent" } } } },
+        { text = "To the good health of whoever's buying the next round.", next = "BACK",
+          reply = "She already knows that one, ye rogue. It's how she got her first pair of skates out of her uncle.",
+          fx = { trait = { greedy = 1 }, npcFlag = { set = { "belm_toast", "belm_toast_short" } } } },
+        { text = "To the ceiling, since it's had as much as any of us.", next = "BACK",
+          reply = "Aye, an' we'll all look up when she says it. That's a wicked streak ye've got there, friend.",
+          fx = { affinity = 1, trait = { witty = 1 }, npcFlag = { set = { "belm_toast", "belm_toast_duck" } } } },
+        { text = "Let her practice with the foam off a pot of broth.", next = "BACK", when = { profession = "Cooking" },
+          reply = "Now there's a cook's answer. I'll ask Gremlock for a ladleful when his kettle comes up.",
+          fx = { affinity = 1, trait = { curious = 1 }, npcFlag = { set = { "belm_toast", "belm_toast_foam" } } } },
+        { text = "[Back]", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
+        { id = "voice_toast_absent", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "belm_toast_absent" },
+          text = "She gave your toast an' made us all move up a place. There's room for a whole company on that bench now." },
+        { id = "voice_toast_short", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "belm_toast_short" },
+          text = "I heard my own name at the end of your toast. Ye owe me for fourteen pints an' a milk." },
+        { id = "voice_toast_duck", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "belm_toast_duck" },
+          text = "Every last beard in the place took a soaking. I haven't heard her laugh like that since the first snow." },
+        { id = "voice_toast_foam", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "belm_toast_foam" },
+          text = "She got through the whole toast without spillin' a drop, then asked why the ale tasted of onions." },
         { id = "h_alt_kin", when = { alt = { kin = true }, metBefore = false },
           text = "Another {altrace}, an' ye've the look o' {alt}, who slept upstairs one cold night an' left the bed made, which nobody does. Kin o' yers, I'd wager, so ye're welcome by the fire." },
         { id = "h_alt_higher", when = { alt = { higher = true }, metBefore = false },
@@ -1605,14 +1672,17 @@ P:NPC {
           text = "Tundra MacGrann came in last week, grinnin' like a bear wi' a beehive, an' said ye'd fetched his stash back off the troggs. I didnae ask what was in it, an' he didnae tell me." },
       },
       again = {
+        { id = "voice_toast_again", text = "Mind the stool wi' the short leg. I owe a great deal of my custom to that stool." },
         { id = "h_again", text = "Anythin' else? I've a tap runnin'." },
         { id = "h_again2", text = "The fire's listenin' too, so mind what ye say about the ale." },
       },
       choices = {
+        { text = "You ducked when they raised their mugs, Belm.", next = "voice_toast",
+          when = { ["not"] = { npcFlag = "belm_toast" } } },
         { text = "Senir told everyone about Frostmane Hold?", next = "dd_bm_frost", when = { questDone = TODO_QUEST("Frostmane Hold") } },
         { text = "Make this my home.", next = "BUSINESS" },
-        { text = "Who's the gnome you toast?", next = "lazlo", when = { heardLine = "eric.sm_default" } },
-        { text = "What's Rhapsody Malt?", next = "malt" },
+        { text = "I'd like to drink to him properly. Who's the gnome?", next = "lazlo", when = { heardLine = "eric.sm_default" } },
+        { text = "Is Rhapsody Malt worth the song and dance?", next = "malt" },
         { text = "This inn seems full of trainers.", next = "trainers" },
         { text = "Did a mage really singe your eyebrows?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Why put me at the end of the hall, Belm?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
@@ -1663,7 +1733,11 @@ P:NPC {
       },
     },
     lazlo = {
-      lines = { { id = "l_default", text = "Lazlo Grindwidget. When the Frostmane came at Kharanos in force, he saw 'em off. He's a small fellow wi' a big heart, an' the Frostmane never came at us like that again." } },
+      lines = {
+        { id = "l_default", key = true, text = "His name's Lazlo Grindwidget. When the Frostmane trolls came for Kharanos, that wee gnome drove them off. Stand on the bench if ye want the whole room to hear his name." },
+        { id = "l_default_more", once = true, when = { heardLine = "belm.l_default" },
+          text = "Lazlo Grindwidget, the gnome who drove the Frostmane back from Kharanos. I used to have to shout his name twice to get a cheer. Now they start before I get to Grindwidget." },
+      },
       choices = {
         { text = "A small fellow like that beating a troll is hard to picture.", next = "lazlo2" },
         { text = "To Lazlo.", next = "BACK", fx = { affinity = 2 } },
@@ -1677,7 +1751,7 @@ P:NPC {
     },
     malt = {
       lines = {
-        { id = "mt_default", text = "It's the best malt in Kharanos, an' the secret in Ragnar's ribs. I sell it by the mug, an' he sends every thirsty miner in town over fer it." },
+        { id = "mt_default", text = "Aye, and if ye've had Ragnar's ribs you've tasted it already. He puts Rhapsody Malt in the sauce, I pour it by the mug, and the miners keep us both busy." },
       },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },

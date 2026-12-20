@@ -88,7 +88,8 @@ L.COMBAT_LATER = "Not during combat."
 -- Conversation
 L.FALLBACK_LINE = "They look at you, waiting for you to speak first."
 L.FAREWELL = "Farewell."
-L.MORE_REPLIES = "There's something else I wanted to ask."   -- the next page of replies
+L.BACK = "[Back]"
+L.MORE_REPLIES = "[More replies]"
 L.MORE_OPTIONS = "More options (page %d of %d)"
 L.GOODBYE = "Goodbye."
 L.CLOSE = "Close"
@@ -149,7 +150,7 @@ L.WHERE_NONE = "Couldn't tell you, sorry. I don't know this place well enough to
 L.WHERE_UNKNOWN = "Couldn't tell you, sorry."
 L.WHERE_SELF = "You've found them already. You're talking to me."
 L.WHERE_MORE = "Somewhere else..."
-L.WHERE_DONE = "That's all I needed."
+L.WHERE_DONE = L.BACK
 L.WHERE_WAYPOINT = "TomTom: waypoint set for %s."
 L.WHERE_VAGUE = {
   "I think that's somewhere off the main road, but don't hold me to it.",

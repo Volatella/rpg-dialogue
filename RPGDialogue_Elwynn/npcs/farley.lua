@@ -157,8 +157,38 @@ P:NPC {
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
+    voice_supper = {
+      rotating = true,
+      lines = {
+        { id = "voice_supper_ask", narr = "Farley turns a chipped bowl so the good side faces the door.",
+          text = "A fellow comes in late and asks what the dogs didn't finish. I set a place for him and he walked straight past it. How would you get him to sit down for a slice of pie?" },
+      },
+      choices = {
+        { text = "Put his bowl beside mine. I hate eating alone.", next = "BACK",
+          reply = "You too? I'll set the pair of you by the window where there's something to look at if neither of you feels like talking.",
+          fx = { affinity = 1, trait = { generous = 1 }, npcFlag = { set = { "farley_supper", "farley_supper_company" } } } },
+        { text = "Let him earn his supper. Those mugs could use another wash.", next = "BACK",
+          reply = "You can leave the state of my mugs out of this. Though if he'd like a bit of work, I could use another hand at closing.",
+          fx = { trait = { stern = 1 }, npcFlag = { set = { "farley_supper", "farley_supper_work" } } } },
+        { text = "Turn your back, Farley. I'd have that pie halfway to Westfall by now.", next = "BACK",
+          reply = "Well, I do have a cask to see to downstairs. It can take a man a good long while to count to one.",
+          fx = { affinity = 1, trait = { witty = 1 }, npcFlag = { set = { "farley_supper", "farley_supper_theft" } } } },
+        { text = "Bring him my order by mistake. I'll swear I asked for fish.", next = "BACK", when = { class = "ROGUE" },
+          reply = "Oh, I like you. Can you look quite put out about it? I'd hate him to think I'd gone soft.",
+          fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "farley_supper", "farley_supper_mistake" } } } },
+        { text = "[Back]", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
+        { id = "voice_supper_company", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "farley_supper_company" },
+          text = "He came in early to ask whether you'd be eating here again. I've left the window table clear." },
+        { id = "voice_supper_work", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "farley_supper_work" },
+          text = "The mugs are spotless, if you'd care to inspect them. He sings the whole time he works, all three verses of everything." },
+        { id = "voice_supper_theft", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "farley_supper_theft" },
+          text = "My pie dish turned up on the step, scrubbed clean. Whoever stole supper has better manners than half my paying guests." },
+        { id = "voice_supper_mistake", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "farley_supper_mistake" },
+          text = "You played the fish business so well, the cook's been up at Crystal Lake every morning since." },
         { id = "dd_escape", tags = { "news" }, when = { questDone = TODO_QUEST("The Escape") },
           text = "The whole common room says the Maclure girl and the Stonefield boy have run off together, and that somebody with a steady hand helped them. I'm not asking who, but I did notice you came in smiling." },
         { id = "dd_defias", when = { killed = { name = "Defias", min = 30 } },
@@ -198,6 +228,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman at the Lion's Pride! Sit, sit. I'll tell you now, I've never watered a drink in my life, and your spirits can check if they like." },
       },
       again = {
+        { id = "voice_supper_again", text = "Hang on, I know that sound. Dobbins, mind the tap on the brown!" },
         { id = "h_again", text = "So much to do, friend, and here I am talking instead. What can I get you?" },
         { id = "h_again2", text = "Dobbins can mind the bar a minute. What can I do for you?" },
         { id = "h_again3", text = "I've a cheese to cut and a story to finish." },
@@ -205,7 +236,9 @@ P:NPC {
         { id = "h_tone_blunt", when = { chance = 0.5, tone = "blunt" }, text = "Straight to the point, eh? That's all right, friend; half my guests talk that way after a long road, and the other half after a third ale." },
       },
       choices = {
-        { text = "You must see a lot of green adventurers come through.", next = "fa_green" },
+        { text = "Who's the extra place for, Farley?", next = "voice_supper",
+          when = { ["not"] = { npcFlag = "farley_supper" } } },
+        { text = "Do you get many fresh out of Northshire with more nerve than sense?", next = "fa_green" },
         { text = { normal = "Maybell and Tommy Joe are safe, Farley. I saw to it.",
                  polite = "Maybell and Tommy Joe are safe, Mister Farley. I was glad to see to it.",
                  blunt = "Maybell and Tommy Joe are safe. I made sure of it." }, next = "dd_escape", when = { questDone = TODO_QUEST("The Escape") } },
@@ -270,7 +303,9 @@ P:NPC {
     -- Rumors: local news, word from nearby, reactions to the player's own deeds.
     fa_green = {
       lines = {
-        { id = "fag_default", narr = "He laughs and sets a mug down in front of you without being asked.", text = "Every day, friend. They come down from Northshire Abbey with a rusty sword and a borrowed shirt, eat my stew like they've never seen meat, and ask where the dragons are. I point them at the kobolds in the Fargodeep Mine and tell them to come back alive." },
+        { id = "fag_default", key = true, narr = "He laughs and sets a mug down in front of you without being asked.", text = "Every day, friend. They come down from Northshire Abbey with a rusty sword and a borrowed shirt, eat my stew like they've never seen meat, and ask where the dragons are. I point them at the kobolds in the Fargodeep Mine and tell them to come back alive." },
+        { id = "fag_default_more", once = true, when = { heardLine = "farley.fag_default" },
+          text = "Two at breakfast this morning. One asked me how big a dragon was and the other wanted to know if the two of them could carry one home. I drew them a map to the kobold mine." },
       },
       choices = {
         { text = "Do they all come back?", next = "fa_gr_back" },

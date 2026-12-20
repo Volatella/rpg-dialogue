@@ -20,6 +20,10 @@ How to write dialogue for RPG Dialogue, for people and for AI sessions. Read it 
 
 ## 2. The voice
 
+- **Make the exchange clear on the first read.** Include the situation in the spoken lines, even with narration off. Read each question together with its answer. A player should be able to tell what they're agreeing to, who is involved and why it matters. Put a clue in a reply only after the character has learned it.
+- **Give the player a reason to choose each line.** At Farley's table, sharing supper with a hungry guest, finding him work and giving him a chance to sneak a slice of pie express three different ideas about helping. Give each one its own response. Let the NPC disagree when it suits them.
+- Use everyday words for the important details. A speaker's accent, trade and old grudges can come through in the rest of the exchange. If a line takes two readings to understand, simplify it.
+
 - **No AI voice.** `banned_phrases.txt` is enforced. The test: hide the name, and you should still know who's talking.
 - **People talk in sentences.** The user, playing it: "too choppy... characters want to have one liners 'He did. I didn't.' Have them talk like normal people, have the writing be more authentic to WoW." So:
   - 1–3 complete sentences per NPC line (a fourth if it flows), joined the way speech joins them: *and, but, so, though, because, which*. Read it aloud: one breath of conversation, not a telegram.
@@ -110,7 +114,9 @@ Tag fresh reactions `tags = { "news" }`: they open the full conversation on an o
 
 A conversation is a place to explore, not one line and a goodbye. The player should always have more than one real thing to say, and following a thread should lead somewhere.
 
-**Shape: a hub with branches.** The opening node is the hub. Each reply opens a branch (a subject: their quest, their past, the people around them, the place, the player). A branch runs two or three nodes deep, then offers `next = "BACK"` ("Something else." in the player's own words, varied) to return to the hub, or an exit. Long branches can have their own hub (`hub = true`); BACK returns to the last hub visited.
+The opening node is the hub. Replies open branches about quests, the speaker's past, nearby people, the place or the player. A branch runs two or three nodes deep, then offers a return to the hub or an exit. Long branches can have their own hub (`hub = true`). BACK returns to the last hub visited.
+
+Use `{ text = "[Back]", next = "BACK" }` to return silently. A promise, rebuke or other spoken answer can still use `next = "BACK"` with its own words and effects. For an optional decision the player can revisit, set `rotating = true` on the question node, hide the opening choice with an NPC flag after the decision, and use `npcFlagBefore` for a later reaction. See Kaltunk's `voice_scar` in Durotar.
 
 **What the engine does with it:**
 - A branch the player already went down in this conversation disappears from the hub (asked and answered). Replies that lead to a hub (BACK, or `next` = the start node) never disappear. A reply that should stay can say `repeatable = true`.

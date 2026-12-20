@@ -571,6 +571,11 @@ def main():
                 rep.error(pack, f, e.line, f"{where}: each ending needs a distinct ID and a witness")
             ids.add(e.get("id"))
             check_words(e, ("text", "reply"), ("text",))
+            if "heard" in e:
+                if isinstance(e["heard"], LTable):
+                    check_words(e["heard"], ("text", "reply"), ("text",))
+                else:
+                    rep.error(pack, f, e.line, f"{where}: invalid witness dialogue")
             check_fx(pack, f, e.line, e.get("fx"), where)
             if not isinstance(e.get("journal"), LTable) or not isinstance(e.get("echo"), LTable):
                 rep.error(pack, f, e.line, f"{where}: missing journal or follow-up")

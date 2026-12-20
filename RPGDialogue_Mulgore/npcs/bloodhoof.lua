@@ -210,8 +210,38 @@ P:NPC {
         { text = "Let's speak of something else, Baine.", next = "BACK" },
       },
     },
+    voice_answer = {
+      rotating = true,
+      lines = {
+        { id = "voice_answer_ask", narr = "Baine rolls a strip of hide between his palms until it curls.",
+          text = "He asked what the village needs. I keep telling him how well we have managed, and every time I read it back I can hear him asking me again." },
+      },
+      choices = {
+        { text = "Ask him to come home for supper. You can tell him then.", next = "BACK",
+          reply = "He will bring half the bluff with him if I say supper. I would like an evening with my father, so perhaps I will say breakfast.",
+          fx = { affinity = 1, trait = { kind = 1 }, npcFlag = { set = { "baine_answer", "baine_answer_home" } } } },
+        { text = "Put the neediest family first. Let the rest of us wait our turn.", next = "BACK",
+          reply = "I know the family. I also know how little they would like to see their name pass through a dozen hands on the way to the bluff.",
+          fx = { affinity = 1, trait = { stern = 1 }, npcFlag = { set = { "baine_answer", "baine_answer_list" } } } },
+        { text = "I'd boast a little too. It's his good opinion you're after.", next = "BACK",
+          reply = "You sound rather like him when you say that. I sometimes wish he would ask me a question I could answer with a simple yes.",
+          fx = { trait = { brave = 1 }, npcFlag = { set = { "baine_answer", "baine_answer_pride" } } } },
+        { text = "We can send the tally with a runner. Tell him the rest yourself.", next = "BACK", when = { race = "Tauren" },
+          reply = "You know how quickly a word goes round our village. I would like my father to hear this one from me.",
+          fx = { affinity = 1, trait = { reserved = 1 }, npcFlag = { set = { "baine_answer", "baine_answer_hide" } } } },
+        { text = "[Back]", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
+        { id = "voice_answer_home", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "baine_answer_home" },
+          text = "He came before dawn with two bowls and a great many questions. We let the porridge go cold." },
+        { id = "voice_answer_list", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "baine_answer_list" },
+          text = "I sent a count of empty grain sacks without a single name. My father sent back a count of full ones." },
+        { id = "voice_answer_pride", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "baine_answer_pride" },
+          text = "My father asked for the first message when he saw the ink on my hands. He kept it." },
+        { id = "voice_answer_hide", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "baine_answer_hide" },
+          text = "I took the lift up before sunrise. Half the bluff knew I was coming and nobody knew why." },
         { id = "h_alt_kin", tags = { "news" }, when = { alt = { kin = true } },
           text = "You have the look of {alt}, who stopped in Bloodhoof Village and helped my people with the wolves on the plains. If you're family, then Mulgore owes your family a little already, and I mean to remember it." },
         { id = "h_alt_higher", tags = { "news" }, when = { alt = { higher = true } },
@@ -236,12 +266,14 @@ P:NPC {
         { id = "h_dd_mazz", tags = { "news" }, when = { questDone = TODO_QUEST("Mazzranache") }, text = "Maur Raincaller came to my fire with the tale of the great beast at last, and he gave you the credit before I could ask. That creature took more calves from our herds than any raider, so the herds will sleep easier now." },
       },
       choices = {
+        { text = "How many times have you started that message to your father?", next = "voice_answer",
+          when = { ["not"] = { npcFlag = "baine_answer" } } },
         { text = "You've met someone close to me, Baine.", next = "xalt_baine", when = { alt = true } },
         { text = "How did the tauren come to Mulgore?", next = "coming" },
         { text = "Do you remember the walk, Baine? I still dream of it.", next = "xwalk", when = { origin = "tauren_long_migration" } },
-        { text = "What troubles the plains?", next = "troubles" },
+        { text = "If I can spare you one worry today, which should it be?", next = "troubles" },
         { text = "Is talking worth it if they won't listen?", next = "talk" },
-        { text = "Your father must miss living on the plains.", tag = "Persuade", next = "baine_father",
+        { text = "Does Cairne ever wish he could come down and stay?", tag = "Persuade", next = "baine_father",
           check = { pass = { any = { { disposition = { min = 65 } }, { heardLine = "cairne.h_default" }, { race = "Tauren" } } } },
           fail = { next = "baine_father_no", fx = { affinity = -1 } } },
         { text = "A warrior settles quarrels too, Baine.", next = "warrior", when = { class = "WARRIOR" } },
@@ -265,6 +297,7 @@ P:NPC {
         { text = "Earth Mother guide you.", next = "END", fx = { affinity = 1 } },
       },
       again = {
+        { id = "voice_answer_again", text = "Walk with me a little. I have been standing in one place too long." },
         { id = "h_again", text = "The village is quiet for now, friend, and An'she is still high." },
         { id = "h_again2", text = "I'd rather hear it from you than from the gossip round the cookfires, where every plainstrider grows a foot in the telling." },
       },
@@ -368,7 +401,7 @@ P:NPC {
     },
     baine_father = {
       lines = {
-        { id = "bf_default", text = "Every season. He tells me the High Rise is a fine place to see the land from and a poor place to stand on it. He'd rather walk with the herds, I think, and he stays up there because the tribes need one place to look to. I've never told him I noticed." },
+        { id = "bf_default", text = "Every season. He tells me the High Rise is a fine place to see the land from and a poor place to stand on it. I think he'd rather walk with the herds, but the tribes need him on the bluff." },
         { id = "bf_heard", when = { heardLine = "cairne.h_default" },
           text = "You've heard him speak of the land, so you know already. He talks about the plains the way old warriors talk about a battle they miss. I keep the village well so that he can at least look down and see it kept." },
       },
@@ -415,7 +448,9 @@ P:NPC {
     troubles = {
       big = true,
       lines = {
-        { id = "t_default", text = "The Venture Company cuts the land in the east, and the Palemane gnolls raid from the west. At Bael'dun, the dwarves blast the ground until the earth's spirits cry out. I warned them, and they kept digging." },
+        { id = "t_default", key = true, text = "I'd start with the Palemane gnolls raiding us from the west. To the east the Venture Company tears up our land, and at Bael'dun the dwarves blast the rock until the spirits cry out. I warned them, and they kept digging." },
+        { id = "t_default_more", once = true, when = { heardLine = "baine.t_default" },
+          text = "Give the families west of here a day without a Palemane raid. I would go myself if the Venture Company and the dwarves at Bael'dun would leave the land in peace." },
       },
       choices = {
         { text = "I'll help.", next = "BACK", reply = "A good heart, and my father will hear of it. Start where the need is sharpest, for the Earth Mother feels every wound in this land, and so do the people who live on it.", fx = { affinity = 2, standing = { bloodhoof = 1 }, align = { honor = 1 } } },
@@ -1431,7 +1466,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Scruffy and brown and always hungry, with a tail that never stops wagging. He ran off after the smell of something tasty, and I'm afraid the wolves or the swoops might mistake him for supper, so a strong warrior keeping an eye out would ease my mind." } },
+      lines = { { id = "xwarcl_default", text = "Look for a scruffy brown dog with a tail that never stops wagging. He'll follow the smell of a meal for miles. I worry that a wolf or one of those great swoops will spot him first." } },
       choices = {
         { text = "I'll keep an eye out for Kyle, Ahab.", next = "BACK", reply = "Thank you, ever so much! He's scruffy and brown, and he'll come for a bit of tender meat.", fx = { align = { honor = 1 } } },
         { text = "A lost dog isn't a warrior's concern, Ahab.", next = "BACK", reply = "No, I suppose it isn't, and I'm sorry to have bothered you. If you see him, though, you'll tell me, won't you?", fx = { align = { honor = -1 } } },
@@ -1481,8 +1516,38 @@ P:NPC {
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
+    voice_whistle = {
+      rotating = true,
+      lines = {
+        { id = "voice_whistle_ask", narr = "Ahab puts two fingers to his lips, then thinks better of it.",
+          text = "There's a high note first and then a low one. My dog Kyle comes to the high one, and every other dog near the lake comes to the low one. I've been trying to stop halfway." },
+      },
+      choices = {
+        { text = "Finish the tune. I've got time for every dog on this lake.", next = "BACK",
+          reply = "Then stand with your back to the fence and bend your knees a little. The brown one likes to arrive all at once.",
+          fx = { affinity = 1, trait = { generous = 1 }, npcFlag = { set = { "ahab_whistle", "ahab_whistle_pack" } } } },
+        { text = "That was me trying to whistle back. Sorry about the ducks.", next = "BACK",
+          reply = "I wondered what had got into them. Try it again with your tongue a little farther forward and I'll warn the ducks.",
+          fx = { affinity = 1, trait = { witty = 1 }, npcFlag = { set = { "ahab_whistle", "ahab_whistle_bad" } } } },
+        { text = "Would you mind if I just sat here and listened for a while?", next = "BACK",
+          reply = "Of course you may. I'll move my things off the rail so you can rest your feet.",
+          fx = { affinity = 1, trait = { reserved = 1 }, npcFlag = { set = { "ahab_whistle", "ahab_whistle_quiet" } } } },
+        { text = "On a bowstring, I'd shorten the string to raise the note.", next = "BACK", when = { class = "HUNTER" },
+          reply = "You mean if I tuck my fingers farther in, like this? Oh, I do hope that ringing in my ears goes away.",
+          fx = { affinity = 1, trait = { curious = 1 }, npcFlag = { set = { "ahab_whistle", "ahab_whistle_note" } } } },
+        { text = "[Back]", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
+        { id = "voice_whistle_pack", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "ahab_whistle_pack" },
+          text = "I saw the whole pack looking up the road this morning. You made quite a few friends by that fence." },
+        { id = "voice_whistle_bad", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "ahab_whistle_bad" },
+          text = "You have a rival across the lake. I listened to him all morning before I worked out he was a frog." },
+        { id = "voice_whistle_quiet", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "ahab_whistle_quiet" },
+          text = "I found myself listening too after you left. I can tell the sound of a dog in the reeds from a calf now." },
+        { id = "voice_whistle_note", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "ahab_whistle_note" },
+          text = "I managed the high note by itself. One ear on every dog around the lake went straight up." },
         { id = "h_fpaladin", when = { ["not"] = { questDone = TODO_QUEST("Kyle's Gone Missing!") }, class = "PALADIN", faction = "Horde" }, text = "A dead paladin! Have you seen Kyle? He's a scruffy dog, and I don't suppose the Light helps you find dogs, does it?" },
         { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Kyle's Gone Missing!") } }, key = true,
           text = "I'm Ahab Wheathoof, and I keep a little ranch by the lake. I kept a dog, too, Kyle, until he ran off, and he's never been gone this long." },
@@ -1501,10 +1566,12 @@ P:NPC {
         { id = "h_dd_mazz", when = { questDone = TODO_QUEST("Mazzranache") }, text = "Maur says you brought down that beast that's been stalking the plains, so Kyle and I can walk to the lake at dusk again. He still barks at every shadow in the grass, mind, but now the shadows are only shadows." },
       },
       choices = {
-        { text = "Tell me about Kyle.", next = "kyle" },
+        { text = "Ahab, how do you whistle like that?", next = "voice_whistle",
+          when = { ["not"] = { npcFlag = "ahab_whistle" } } },
+        { text = "What did Kyle do to earn that grin?", next = "kyle" },
         { text = "I'm good at finding things that don't want to be found.", next = "xrogue", when = { ["not"] = { questDone = TODO_QUEST("Kyle's Gone Missing!") }, class = "ROGUE", faction = "Horde" } },
         { text = "A mage might be able to find a lost dog.", next = "xmage", when = { ["not"] = { questDone = TODO_QUEST("Kyle's Gone Missing!") }, class = "MAGE", faction = "Horde" } },
-        { text = "What does Kyle look like, Ahab?", next = "xwarcl", when = { ["not"] = { questDone = TODO_QUEST("Kyle's Gone Missing!") }, class = "WARRIOR", faction = "Horde" } },
+        { text = "How will I know Kyle from the other dogs?", next = "xwarcl", when = { ["not"] = { questDone = TODO_QUEST("Kyle's Gone Missing!") }, class = "WARRIOR", faction = "Horde" } },
         { text = "Give Kyle a scratch for me, Ahab.", next = "END", when = { questDone = TODO_QUEST("Kyle's Gone Missing!") } },
         { text = "I'll keep an eye out for him.", next = "END", fx = { affinity = 2, trait = { kind = 1 } }, when = { ["not"] = { questDone = TODO_QUEST("Kyle's Gone Missing!") } } },
         { text = "Shall I say a prayer for Kyle, Ahab?", next = "xhpriest", when = { ["not"] = { questDone = TODO_QUEST("Kyle's Gone Missing!") }, class = "PRIEST", race = { "Troll", "Scourge" } } },
@@ -1518,6 +1585,7 @@ P:NPC {
         { text = "The gnolls won't trouble your fields for a while, Ahab.", next = "dd_gnolls", when = { killed = { name = "Palemane", min = 15 } } },
       },
       again = {
+        { id = "voice_whistle_again", text = "You can lean on the fence with me. That rail will hold us both." },
         { id = "h_again", text = "Sorry, I keep looking at the lake shore in case he comes back, the way a cow watches for a strayed calf. What were you saying?" },
       },
     },
@@ -1565,7 +1633,9 @@ P:NPC {
     },
     kyle = {
       lines = {
-        { id = "k_pup", text = "Found him as a pup down by the lake, soaking wet and barking at a frog. He's been barking at things ever since. Best friend I've got." },
+        { id = "k_pup", key = true, text = "When I found Kyle he was a soaking wet pup barking at a frog by the lake. Every time it jumped, he jumped too. I laughed until I had to sit down in the mud with him." },
+        { id = "k_pup_more", once = true, when = { heardLine = "ahab.k_pup" },
+          text = "Even as a pup Kyle would take on anything, as long as it was a frog. The day one jumped toward him he tried to climb right up my leg." },
       },
       choices = { { text = "He sounds wonderful.", next = "BACK", fx = { affinity = 2 } } },
     },
@@ -1686,7 +1756,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Plainstrider and kodo, mostly, and a prairie wolf when the hunters are feeling generous. The tauren waste no part of a beast, so I make broth from the bones and send the hides up to Una on the bluffs, and nothing goes to waste in my kitchen." },
+        { id = "xhuntcl_default", text = "Start with plainstrider or kodo meat, cooked all the way through. Bring me the bones for broth if you have room to carry them. Una up on the bluffs can use the hides." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Plainstrider and kodo, mostly, and a prairie wolf when the hunters are feeling generous. And there's always a bowl for your {pet}. Every beast that walks into Bloodhoof gets fed, same as everyone else." },
       },
       choices = {
@@ -1738,8 +1808,38 @@ P:NPC {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
+    voice_bowl = {
+      rotating = true,
+      lines = {
+        { id = "voice_bowl_ask", narr = "Kauth runs a thumb along a little notch beneath the rim of a bowl.",
+          text = "In this house a guest may turn a bowl over to say they have had enough. You would be surprised how many people try to finish a third helping for fear of offending me." },
+      },
+      choices = {
+        { text = "How many can I leave upright before I offend you?", next = "BACK",
+          reply = "I was beginning to think nobody would ask. There is a bigger bowl in the kitchen if you can carry it here.",
+          fx = { affinity = 1, trait = { greedy = 1 }, npcFlag = { set = { "kauth_bowl", "kauth_bowl_tower" } } } },
+        { text = "I owe you an apology. I just poured half a bowl into my boot.", next = "BACK",
+          reply = "I owe you one too. I thought you were shivering and I put another ladleful in.",
+          fx = { affinity = 1, trait = { kind = 1 }, npcFlag = { set = { "kauth_bowl", "kauth_bowl_guest" } } } },
+        { text = "Could you keep mine warm for whoever comes in last?", next = "BACK",
+          reply = "The last one in is usually me. I have been tasting this broth all day and I would dearly love to sit down to a whole bowl.",
+          fx = { affinity = 1, trait = { generous = 1 }, npcFlag = { set = { "kauth_bowl", "kauth_bowl_share" } } } },
+        { text = "I'd trade my bowl for a look in the pot. How's the stew thickened?", next = "BACK", when = { profession = "Cooking" },
+          reply = "I mash a handful of roots against the side with the back of a spoon. Come round here, you can feel when they give.",
+          fx = { affinity = 1, trait = { curious = 1 }, npcFlag = { set = { "kauth_bowl", "kauth_bowl_broth" } } } },
+        { text = "[Back]", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
+        { id = "voice_bowl_tower", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "kauth_bowl_tower" },
+          text = "I put your bowl on the highest shelf. I found a little one trying to sail it on the lake." },
+        { id = "voice_bowl_guest", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "kauth_bowl_guest" },
+          text = "I have a dry pair of moccasins by the hearth, should you feel obliged to stay for supper again." },
+        { id = "voice_bowl_share", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "kauth_bowl_share" },
+          text = "I sat down and ate while the fire was still high. I had forgotten how many stories I miss when I stay by the pot." },
+        { id = "voice_bowl_broth", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "kauth_bowl_broth" },
+          text = "I caught myself measuring out the roots for you. My hands know the amount much better than I do." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken carrying the Light. No traveller leaves my inn unfed, though I admit I'm not sure what feeds you." },
         { id = "h_default", key = true,
           text = "I'm Kauth. Travelers come through here on the way to the bluffs, and the Earth Mother would never forgive me if one left my inn hungry." },
@@ -1758,15 +1858,18 @@ P:NPC {
         { id = "h_dd_deaths", when = { deaths = { min = 8 } }, text = "You've the grey look of someone who has walked back from the spirit healer more than once. Sit by the fire and eat something warm, because a body needs feeding after a road like that." },
       },
       again = {
+        { id = "voice_bowl_again", text = "There is a little steam coming from your collar. Come away from the pot." },
         { id = "h_again", text = "Is there something more you need, friend? Sit while you ask it." },
         { id = "h_again2", text = "Fire's warm, and I am in no hurry." },
       },
       choices = {
-        { text = "What's in the stew?", next = "stew" },
+        { text = "Why turn the empty bowls upside down?", next = "voice_bowl",
+          when = { ["not"] = { npcFlag = "kauth_bowl" } } },
+        { text = "I'll take a second bowl if you'll tell me what's in the first.", next = "stew" },
         { text = "I'd guess the elders still bless the hearths in Bloodhoof.", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Your stew pot would be easy to rob, Kauth.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "Do many warriors pass through Bloodhoof, Kauth?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
-        { text = "What do you cook from the plains, Kauth?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
+        { text = "What can I eat out on the plains without poisoning myself?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Does my little companion get a bowl too, Kauth?", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Someone in Bloodhoof must need a healer, Kauth.", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Do the druids from Elder Rise often stop here, Kauth?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
@@ -1801,7 +1904,9 @@ P:NPC {
     },
     stew = {
       lines = {
-        { id = "s_roots", text = "Tallstrider, wild roots, and whatever the hunters bring in that they can't name. Don't ask more than that; it spoils the taste." },
+        { id = "s_roots", key = true, text = "There are wild roots, a bit of tallstrider meat and something the hunters couldn't name. Hold that bowl steady if you still want a second helping." },
+        { id = "s_roots_more", once = true, when = { heardLine = "kauth.s_roots" },
+          text = "I started with wild roots and tallstrider. Three hunters stopped by while I was stirring, so I can only promise you those first two." },
       },
       choices = { { text = "Smells good.", next = "END", fx = { affinity = 1 } } },
     },
