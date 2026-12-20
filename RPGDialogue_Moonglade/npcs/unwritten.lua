@@ -1,6 +1,6 @@
 -- Moonglade folk with no conversation until now: Bessany Plainswind, a tauren of the Cenarion Circle in Nighthaven, and Orokai, the ancient of lore by the lake.
 local P = RPGDialogueAPI:Pack("rpgd.moonglade")
-local TODO_NPC = P.TODO_NPC
+local TODO_NPC, TODO_QUEST = P.TODO_NPC, P.TODO_QUEST
 
 ---------------------------------------------------------------------------
 -- Bessany Plainswind

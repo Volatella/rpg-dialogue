@@ -215,6 +215,51 @@ function SD.Repair(db, defaults, path, issues, quarantine)
   return issues
 end
 
+-- These two Booty Bay conversations used to register twice. The later
+-- definition now lives in a branch of the original, with distinct line IDs.
+-- Handle old keys on both login and import, even within the same save schema.
+local dockAliases = {
+  stv_sea_wolf_mackinley = { key = "mackinley", node = "shaky" },
+  stv_shaky_phillipe = { key = "shaky", node = "debt" },
+}
+
+local function restoreDockMemory(char, old, alias)
+  local rec, key = char.npc[old], alias.key
+  if type(rec) ~= "table" then return end
+  local function newLine(id)
+    if type(id) == "string" then return (id:gsub("^" .. old .. "%.", key .. ".dock_")) end
+  end
+  rec.lastLine = newLine(rec.lastLine)
+  for _, field in ipairs({ "nodes", "stances" }) do
+    local map = rec[field]
+    if type(map) == "table" then
+      map.dock, map.hello = map.hello, nil
+      map["dock_" .. alias.node], map[alias.node] = map[alias.node], nil
+    end
+  end
+  for _, lines in ipairs({ char.seen, char.heard }) do
+    for _, id in ipairs(U.Keys(lines)) do
+      local new = newLine(id)
+      if new and new ~= id then lines[new], lines[id] = lines[id], nil end
+    end
+  end
+  for _, entry in ipairs(char.journal) do
+    if type(entry) == "table" and entry.key == old then entry.key = key end
+  end
+  local other = char.npc[key]
+  if type(other) == "table" then
+    -- Combine visits and flags. For conflicting details use the latest visit.
+    if (tonumber(other.last) or 0) > (tonumber(rec.last) or 0) then rec, other = other, rec end
+    rec.times = (tonumber(rec.times) or 0) + (tonumber(other.times) or 0)
+    rec.affinity = U.Clamp((tonumber(rec.affinity) or 0) + (tonumber(other.affinity) or 0), -10, 10)
+    if tonumber(other.first) and (not tonumber(rec.first) or tonumber(other.first) < tonumber(rec.first)) then
+      rec.first = other.first
+    end
+    fillDefaults(rec, other)
+  end
+  char.npc[key], char.npc[old] = rec, nil
+end
+
 -- Prepares one SavedVariables table. Returns db, report { migratedFrom, issues, newer }.
 -- If the data comes from a newer schema, it is returned untouched (report.newer) and the
 -- caller runs this session on a temporary copy of the defaults instead.
@@ -226,13 +271,12 @@ function SD.Prepare(raw, defaults, migrations)
     db = { _quarantine = { { path = "(whole table)", value = raw } } }
   end
   db = db or {}
-  if type(db._quarantine) ~= "table" then db._quarantine = {} end
-
   local schema = tonumber(db.schema)
   if schema and schema > SD.SCHEMA then
     report.newer = schema
     return db, report
   end
+  if type(db._quarantine) ~= "table" then db._quarantine = {} end
 
   if schema and schema < SD.SCHEMA then
     for target = schema + 1, SD.SCHEMA do
@@ -244,6 +288,17 @@ function SD.Prepare(raw, defaults, migrations)
 
   SD.Repair(db, defaults, nil, report.issues)
   fillDefaults(db, defaults)
+  for old, alias in pairs(dockAliases) do
+    if defaults == SD.CHAR_DEFAULTS then
+      restoreDockMemory(db, old, alias)
+    elseif defaults == SD.ACCOUNT_DEFAULTS and type(db.kin.met[old]) == "table" then
+      local met = db.kin.met[alias.key] or {}
+      for id, at in pairs(db.kin.met[old]) do
+        if not met[id] or at > met[id] then met[id] = at end
+      end
+      db.kin.met[alias.key], db.kin.met[old] = met, nil
+    end
+  end
   db.schema = SD.SCHEMA
   return db, report
 end
@@ -340,11 +395,31 @@ function SD.Load()
   end
 end
 
-function SD.ResetCharacter()
-  local fresh = U.DeepCopy(SD.CHAR_DEFAULTS)
-  fresh._quarantine = ns.char and ns.char._quarantine or {}
+-- Close views holding the outgoing character's memory or editable notes before
+-- switching databases. Both reset and import must respect the downgrade guard.
+function SD.ReplaceCharacter(fresh, savePrevious)
+  if ns.readOnly then return false, ns.L.SV_READ_ONLY end
+  if ns.Conversation.session then ns.Conversation.Finish() end
+  if ns.Journal.IsShown() then ns.Journal.Toggle() end
+  local previous = ns.char
+  local history = previous._quarantine
+  if savePrevious then
+    local backup = {}
+    for k, v in pairs(previous) do
+      if k ~= "_quarantine" then backup[k] = v end
+    end
+    history[#history + 1] = { path = "(before import)", value = backup, t = ns.Compat.Now() }
+  end
+  fresh._quarantine = history
   ns.Compat.SetSV("RPGDialogueCharDB", fresh)
   ns.char = fresh
+  ns.Conversation.ClearMarkCache()
+  return true
+end
+
+function SD.ResetCharacter()
+  local fresh = U.DeepCopy(SD.CHAR_DEFAULTS)
+  return SD.ReplaceCharacter(fresh, false)
 end
 
 ns.OnInit(SD.Load)

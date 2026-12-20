@@ -8,7 +8,7 @@ local U = ns.Util
 local Data = {
   npcs = {},      -- key -> NPC definition (merged across packs)
   byID = {},      -- npcID -> key
-  byName = {},    -- normalized name -> key (for TODO ids)
+  byName = {},    -- normalized name -> candidate keys (for TODO ids)
   pools = {},     -- list
   generic = {},   -- list
   threads = {}, claims = {}, topics = {}, towns = {}, origins = {}, rumors = {}, books = {}, errands = {}, letters = {},
@@ -184,14 +184,13 @@ function kinds.NPC(pack, def)
     pack.todos = (pack.todos or 0) + 1
   end
   local name = def.name or (U.IsTodo(def.id) and def.id.name)
-  if name then
-    -- Name matching only serves TODO ids (FindNPC): a namesake with a real ID must not take
-    -- the slot from one still waiting for its ID.
+  if name and type(merged.id) ~= "number" then
+    -- Zone packs stay loaded until logout. Keep every namesake so visiting
+    -- another zone cannot redirect a previous zone's dialogue and memory.
     local n = U.Norm(name)
-    local prev = Data.byName[n] and Data.npcs[Data.byName[n]]
-    if not (prev and prev.key ~= def.key and type(prev.id) ~= "number" and type(merged.id) == "number") then
-      Data.byName[n] = def.key
-    end
+    local keys = Data.byName[n] or {}
+    Data.byName[n] = keys
+    if not U.Contains(keys, def.key) then keys[#keys + 1] = def.key end
   end
 end
 
@@ -497,9 +496,13 @@ end
 
 function Packs.LoadForZone()
   local zone, sub, mapID = C.Zone()
-  for _, key in ipairs({ mapID, zone, sub }) do
-    for _, name in ipairs(key and Packs.zoneIndex[key] or {}) do Packs.LoadAddon(name) end
+  -- A map ID can be unavailable even while the game reports both names.
+  local function load(key)
+    for _, name in ipairs(Packs.zoneIndex[key] or {}) do Packs.LoadAddon(name) end
   end
+  if mapID then load(mapID) end
+  load(zone)
+  load(sub)
 end
 
 -- Loads every pack (tests, simulation, /rpgd packs loadall).
@@ -564,22 +567,35 @@ end
 ---------------------------------------------------------------------------
 -- Lookups used by the conversation controller
 ---------------------------------------------------------------------------
-function Data.FindNPC(npcID, name)
+local function covers(def, place)
+  for _, addon in ipairs(Packs.zoneIndex[place] or {}) do
+    if U.Contains(def._packs, Packs.byAddon[addon].id) then return true end
+  end
+  return false
+end
+
+function Data.FindNPC(npcID, name, zone, subzone)
   local key = npcID and Data.byID[npcID]
   if key then return Data.npcs[key] end
-  if name then
-    key = Data.byName[U.Norm(name)]
-    local def = key and Data.npcs[key]
-    -- Name matching is only for NPCs whose ID is still a TODO placeholder.
-    if def and type(def.id) ~= "number" then
-      if ns.IsDev() and not def._warnedTodo then
-        def._warnedTodo = true
-        ns.Debug("matched", name, "by name: its NPC ID is still TODO in", def._pack)
-      end
-      return def
+  local keys = name and Data.byName[U.Norm(name)]
+  if not keys then return nil end
+  if #keys > 1 and not zone then zone, subzone = C.Zone() end
+  local match, best, tied
+  for _, candidate in ipairs(keys) do
+    local def = Data.npcs[candidate]
+    -- A later pack may have supplied a numeric ID for this key.
+    if type(def.id) ~= "number" then
+      local rank = #keys == 1 and 1 or (covers(def, subzone) and 3 or covers(def, zone) and 2 or 1)
+      if not best or rank > best then match, best, tied = def, rank, false
+      elseif rank == best then tied = true end
     end
   end
-  return nil
+  if tied or not match then return nil end
+  if ns.IsDev() and not match._warnedTodo then
+    match._warnedTodo = true
+    ns.Debug("matched", name, "by name: its NPC ID is still TODO in", match._pack)
+  end
+  return match
 end
 
 -- Community for a subzone, from town definitions.

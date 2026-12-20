@@ -9,11 +9,18 @@ local Export = {}
 ns.Export = Export
 
 Export.HEADER = "RPGD1"
-Export.FIELDS = {
-  "npc", "heard", "quests", "align", "traits", "opinions", "flags", "claims", "deeds", "threads",
-  "towns", "origin", "originsApplied", "topics", "books", "deaths", "deathCount", "homeInn",
-  "journal", "insanity", "notes", "conversations", "arrived", "journalRead",
+-- All character defaults travel with the story, except its internal schema
+-- and local recovery history. Nil defaults and lazy fields need explicit types.
+local fieldTypes = {
+  origin = "table", homeInn = "table", journalRead = "number", lettersLastAt = "number",
+  transcript = "table", transcripts = "table", saidPersuade = "table", tone = "string",
+  originHintShown = "boolean", deedsFix72 = "boolean", drunkAt = "number",
+  inDungeon = "string", curTown = "string",
 }
+for k, v in pairs(ns.SavedData.CHAR_DEFAULTS) do
+  if k ~= "schema" and k ~= "_quarantine" then fieldTypes[k] = type(v) end
+end
+Export.FIELDS = U.Keys(fieldTypes, true)
 
 ---------------------------------------------------------------------------
 -- Serializer: n<number>; | s<len>:<bytes> | T | F | {<key><value>...}
@@ -129,6 +136,7 @@ end
 -- Export / import
 ---------------------------------------------------------------------------
 function Export.Build()
+  if ns.readOnly then return nil, ns.L.SV_READ_ONLY end
   local payload = { schema = ns.SavedData.SCHEMA, name = ns.Compat.Name("player"), data = {} }
   for _, f in ipairs(Export.FIELDS) do payload.data[f] = ns.char[f] end
   local body = Export.B64Encode(Export.Serialize(payload))
@@ -137,6 +145,7 @@ end
 
 -- Returns the decoded payload, or nil and a reason. Never touches saved data.
 function Export.Check(text)
+  if ns.readOnly then return nil, ns.L.SV_READ_ONLY end
   if type(text) ~= "string" then return nil, "empty" end
   text = U.Trim(text)
   local header, sum, body = text:match("^(%w+):(%d+):(.+)$")
@@ -146,27 +155,29 @@ function Export.Check(text)
   if not raw then return nil, "the string is damaged" end
   local payload, err = Export.Deserialize(raw)
   if type(payload) ~= "table" or type(payload.data) ~= "table" then return nil, "unreadable data (" .. tostring(err) .. ")" end
-  if (tonumber(payload.schema) or 0) > ns.SavedData.SCHEMA then return nil, "made by a newer RPG Dialogue" end
+  local schema = payload.schema
+  if type(schema) ~= "number" or schema < 1 or schema % 1 ~= 0 then return nil, "invalid schema" end
+  if schema > ns.SavedData.SCHEMA then return nil, "made by a newer RPG Dialogue" end
+  if type(payload.data.npc) ~= "table" then return nil, "missing character data" end
   for k, v in pairs(payload.data) do
-    local expected = ns.SavedData.CHAR_DEFAULTS[k]
-    if expected ~= nil and type(v) ~= type(expected) then return nil, "field " .. tostring(k) .. " has the wrong type" end
+    local expected = fieldTypes[k]
+    if expected and type(v) ~= expected then return nil, "field " .. tostring(k) .. " has the wrong type" end
   end
   return payload
 end
 
 -- Applies a checked payload. The previous data is kept in _quarantine, never wiped.
 function Export.Apply(payload)
-  local c = ns.char
-  local backup = {}
-  for _, f in ipairs(Export.FIELDS) do backup[f] = c[f] end
-  c._quarantine[#c._quarantine + 1] = { path = "(before import)", value = backup, t = ns.Compat.Now() }
-  for _, f in ipairs(Export.FIELDS) do
-    if payload.data[f] ~= nil then c[f] = payload.data[f] end
-  end
-  local fixed = ns.SavedData.Prepare(c, ns.SavedData.CHAR_DEFAULTS, ns.SavedData.MIGRATIONS.char)
-  ns.char = fixed
-  ns.Compat.SetSV("RPGDialogueCharDB", fixed)
-  return true
+  if ns.readOnly then return false, ns.L.SV_READ_ONLY end
+  -- Migrate the exported schema in isolation. Missing fields in older exports
+  -- get defaults, so unrelated progress cannot bleed in from the destination.
+  local incoming = { schema = payload.schema }
+  for _, f in ipairs(Export.FIELDS) do incoming[f] = payload.data[f] end
+  local SD = ns.SavedData
+  local fixed, report = SD.Prepare(incoming, SD.CHAR_DEFAULTS, SD.MIGRATIONS.char)
+  if report.newer then return false, "made by a newer RPG Dialogue" end
+  if #report.issues > 0 then return false, "invalid fields " .. table.concat(report.issues, ", ") end
+  return SD.ReplaceCharacter(fixed, true)
 end
 
 ---------------------------------------------------------------------------
