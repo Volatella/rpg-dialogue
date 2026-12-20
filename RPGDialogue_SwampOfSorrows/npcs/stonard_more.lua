@@ -859,3 +859,68 @@ P:NPC {
     _none = { { id = "tp_none", text = "I teach warriors. Ask somebody who talks for a living; I bleed for mine." } },
   },
 }
+
+-- Zun'dartha
+P:NPC {
+  key = "sos_zundartha", id = TODO_NPC("Zun'dartha"), name = "Zun'dartha",
+  race = "Orc", gender = "male", bible = "bibles/swampofsorrows.md", role = "citizen", tier = "service",
+  communities = { "stonard" }, temper = { "blunt", "practical" }, values = { "survival", "loyalty" },
+  notices = { "race", "class" },
+  impression = {
+    first = "He can coax another day's march out of sodden boots.",
+    third = "{name} spoke with Zun'dartha about keeping dry in Stonard.",
+  },
+  greetings = {
+    { id = "g_default", text = "Come in off the mud. You can leave half that swamp outside." },
+    { id = "g_back", when = { metBefore = true }, text = "You've worn a little more of a path back to us." },
+  },
+  notice = {
+    { id = "n_race", cat = "race", when = { race = "Orc" }, text = "An orc can carry half a boar over one shoulder. Let a boot fill with mud and watch him struggle." },
+    { id = "n_class", cat = "class", when = { class = "HUNTER" }, text = "If you track game here, hunter, look for broken reeds. Water takes the prints." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = { { id = "hello_default", text = "I can tell how long you've been in Stonard by where you sit. A newcomer takes the dry spot by the fire. An old hand puts his boots there." } },
+      again = {
+        { id = "h_again1", text = "There's a dry patch left on that log." },
+        { id = "h_again2", text = "Speak up over the frogs, {class}." },
+      },
+      choices = {
+        { text = "You'd give your boots the better seat?", next = "boots" },
+        { text = "How do you find firm ground out there?", next = "paths" },
+        { text = "What bends the reeds without breaking them?", next = "reed", when = { class = "HUNTER" } },
+        { text = "I'll shake the mud off outside.", next = "END" },
+      },
+    },
+    boots = {
+      lines = { { id = "boots_default", text = "A wet hide shrinks by a hot fire. Leave your boots too close and by morning the smallest grunt in Stonard has a fine new pair." } },
+      choices = {
+        { text = "Did that happen to you?", next = "owner" },
+        { text = "I'll keep mine well back.", next = "BACK" },
+      },
+    },
+    owner = {
+      lines = { { id = "owner_default", text = "Twice. The second pair belonged to the smallest grunt in Stonard. He was less pleased that time." } },
+      choices = {
+        { text = "I'll take your word for it.", next = "BACK" },
+      },
+    },
+    paths = {
+      lines = { { id = "paths_default", text = "Look at the roots. Where they spread over one another, step on the thickest. If the whole green bank slides under you, let go of whatever you can spare." } },
+      choices = {
+        { text = "I'll test each step.", next = "BACK" },
+      },
+    },
+    reed = {
+      lines = { { id = "reed_default", text = "A belly sliding through water. Give a crocolisk his stretch of bank and find another place to fill your skin." } },
+      choices = {
+        { text = "I'll take the longer path.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    stonard = { { id = "tp_stonard", text = "Stonard stands because the Horde keeps hauling fresh timber out here to replace what the swamp eats." } },
+    _none = { { id = "tp__none", text = "I have enough trouble telling you what is under my own feet." } },
+  },
+}

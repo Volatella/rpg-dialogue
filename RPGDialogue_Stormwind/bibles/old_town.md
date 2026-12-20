@@ -159,3 +159,9 @@ Never says: his later Draenor and Legion life; who in SI:7 built the detonator.
 
 ## What they notice
 - stealth, the priest, a human.
+
+## Officer Areyn (`sw_areyn`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Officer_Areyn) — Human accessories vendor outside Champions' Hall in Old Town. Her stock includes Alliance insignia.
+- Quests — No quest used. No purchase or rank promises.
+- Voice — An officer who checks fastenings and remembers the people under the armour. She notices paladins and newcomers. The lost clasp is authored.

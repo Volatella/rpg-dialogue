@@ -45,3 +45,9 @@ Authored, not canon. Each NPC has a "What do you make of humans?" branch (`hu_vi
 - Gryshka (authored): cooked for human guards in a camp outside Lordaeron; the lethargy was worse than the whip; an old guard slipped her salt. Mixed, warm, bitter underneath.
 - Vol'jin: met humans as Kul Tiran ships off the Echo Isles before he met orcs; Sen'jin died in that fight; keeps his hate on a short leash for Thrall. Arathor/Amani is 'the Amani's grudge, not ours'.
 - Grezz: grudging warrior respect. A footman is half an orc's strength but holds a shield wall in a hailstorm; the pits and Blackrock Spire. Respect the shield and break it anyway.
+
+## High Overlord Saurfang (`og_saurfang`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Varok_Saurfang) — Orc veteran of the Blackrock clan, present at Hyjal and stationed in the Valley of Strength under Thrall. Use only the early history and original World of Warcraft sections.
+- Quests — The Lord of Blackrock. Reserve any acknowledgement of Nefarian's defeat for the player's quest state. Do not assume the later campaign in Silithus.
+- Voice — He tests judgement with a field problem and recognises the weight of command. The shield drill, watch change and private admission are original. He notices soldiers and shamans.

@@ -106,3 +106,9 @@ Persuade/Intimidate/Deceive: what a success reveals (authored, not canon, unless
 
 ## Prejudices (0.80.0, authored, not canon)
 - Archmage Xylem looks down on druids (`prejudice` DRUID 10): the Circle grew moss over Zin-Azshari's learning, and a Cenarion druid once spent a month undoing his wards and leaving acorns on his desk.
+
+## Sentinel Keldara Sunblade (`az_keldara`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Sentinel_Keldara_Sunblade) — Night elf among the satyrs at the [Haldarr Encampment](https://warcraft.wiki.gg/wiki/Haldarr_Encampment). Her exact situation is uncertain. Do not invent a rescue or kinship.
+- Quests — No personal quest confirmed. She can recognise the local hunt in A Land Filled with Hatred.
+- Voice — A quiet observer who gives warnings by example. She notices hunters and other kaldorei. The false birdsong is original.

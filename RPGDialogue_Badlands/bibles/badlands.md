@@ -79,3 +79,9 @@ Left out as unsure for Classic: Thunderheart, Grunt Gargal, Initiate Amakkar, Ga
 
 ## Humans (human patch)
 - ryedol: Torn, weary: a Lakeshire hunter went in after Hammertoe first and went home a week later; humans are quick to help and quick to leave. Softens if a human promises to stay until Hammertoe's fate is known. Flag `ryedol_human_soft`.
+
+## Hammertoe Grez (`bad_hammertoe`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Hammertoe_Grez) — Ryedol's missing partner, barricaded behind crates in the outer dig. [A Sign of Hope](https://warcraft.wiki.gg/wiki/A_Sign_of_Hope_%282%29) places him before the instance entrance, hence the Badlands pack.
+- Quests — [Amulet of Secrets](https://warcraft.wiki.gg/wiki/Amulet_of_Secrets) names Magregan Deepshadow. [Prospect of Faith](https://warcraft.wiki.gg/wiki/Prospect_of_Faith) sends the amulet back to Ryedol.
+- Voice — An exhausted excavator still concerned with the record of his work. He notices dwarves and miners. The joke over handwriting is original.

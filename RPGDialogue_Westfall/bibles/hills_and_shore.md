@@ -27,3 +27,9 @@
 
 ## Topics
 background, advice, defias, _none. Learned: defias, people_militia.
+
+## Defias Profiteer (`wfl_profiteer`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Defias_Profiteer) — Leather vendor upstairs at the Moonbrook inn. He trades with either faction.
+- Quests — None listed. His stock includes boots, gloves and jerkins.
+- Voice — He listens for boots on the stairs and deals in plausible excuses. He spots Horde buyers and leatherworkers. The stair sales pitch is original.

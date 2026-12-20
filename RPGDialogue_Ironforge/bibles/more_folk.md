@@ -146,3 +146,9 @@ Their own trade or class (smiths, miners, tailors, enchanters, alchemists, engin
 Ironforge: the Thief Catchers (skipped on purpose).
 Dun Morogh: none known.
 Skipped as post-Classic or doubtful: Dark Iron and draenei trainers, inscription and archaeology, Lainda Gemgold, Captain Stonehelm, Master Tinker Trini, Steeg Haskell, holiday and Cataclysm-era NPCs, Tristane Shadowstone.
+
+## Binjy Featherwhistle (`dm_binjy`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Binjy_Featherwhistle) — Riding trainer at Steelgrill's Depot. Milli already mentions her studded feet and his unlucky landings in this file.
+- Quests — No Classic quest used. He teaches riders and Milli sells mechanostriders.
+- Voice — An instructor who can measure his own failures. He notices fellow engineers and gnomes. The snowbank lesson is original.

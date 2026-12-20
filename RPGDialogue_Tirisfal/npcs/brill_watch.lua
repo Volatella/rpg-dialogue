@@ -549,3 +549,69 @@ P:NPC {
     _none = { { id = "tp_none", text = "I'll tell you nothing, about that or anything else." } },
   },
 }
+
+-- Deathguard Gavin
+P:NPC {
+  key = "tir_gavin", id = TODO_NPC("Deathguard Gavin"), name = "Deathguard Gavin",
+  race = "Scourge", gender = "male", bible = "bibles/brill_watch.md", role = "guard", tier = "service",
+  communities = { "brill" }, temper = { "formal", "dry" }, values = { "duty", "order" },
+  notices = { "hour", "greenness" },
+  impression = {
+    first = "He still gives directions by buildings that burned down.",
+    third = "{name} asked Deathguard Gavin about the streets of Brill.",
+  },
+  greetings = {
+    { id = "g_default", text = "If you're looking for the inn, follow the smell of whatever Renee has on the fire." },
+    { id = "g_back", when = { metBefore = true }, text = "Lost again? How very like the living." },
+    { id = "g_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "How nice to see you, {name}. I've remembered the name of that street at last." },
+  },
+  notice = {
+    { id = "n_hour", cat = "hour", when = { timeOfDay = "night" }, text = "The lamps are for visitors. Most of us can find our graves in the dark." },
+    { id = "n_greenness", cat = "greenness", when = { maxLevel = 7 }, text = "If you came from Deathknell on foot, spare a moment to see whether both heels came with you." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = { { id = "hello_default", text = "I can direct you anywhere in Brill. If I tell you to turn at the house with the blue shutters, I mean the chimney with no house around it." } },
+      again = {
+        { id = "h_again1", text = "Shall we start from the inn again?" },
+        { id = "h_again2", text = "You have the look of someone about to ask for a street name." },
+      },
+      choices = {
+        { text = "Who lived behind those shutters?", next = "house" },
+        { text = "Is the inn safe for the living?", next = "inn" },
+        { text = "Which way to the Undercity?", next = "road" },
+        { text = "I'll find my way from here.", next = "END" },
+      },
+    },
+    house = {
+      lines = { { id = "house_default", text = "A woman who took in washing. Every sheet in Brill went through her hands. For years after the plague I found myself ducking under a line that was no longer there." } },
+      choices = {
+        { text = "You could use a different landmark.", next = "remember" },
+        { text = "I can see why you remember the place.", next = "BACK" },
+      },
+    },
+    remember = {
+      lines = { { id = "remember_default", text = "I tried. A fellow asked me where the old laundry was and I nearly thanked him for remembering it." } },
+      choices = {
+        { text = "Keep the shutters in your directions.", next = "BACK", reply = "Very well. For the sake of accuracy, the paint was peeling." },
+      },
+    },
+    inn = {
+      lines = { { id = "inn_default", text = "Renee has an excellent sense of hospitality. She'll put you under a roof and only inquire whether you need a bed or a table." } },
+      choices = {
+        { text = "I'll be very clear about wanting a bed.", next = "BACK" },
+      },
+    },
+    road = {
+      lines = { { id = "road_default", text = "Take the road south out of Brill toward the ruins of Lordaeron. Once inside, wait for the lift to come to you. We've had complaints about the alternative." } },
+      choices = {
+        { text = "I prefer to arrive in one piece.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    lordaeron = { { id = "tp_lordaeron", text = "Some of the old place names survive because the Deathguard are too stubborn to learn new ones." } },
+    _none = { { id = "tp__none", text = "I regret that I cannot point you in any useful direction on that matter." } },
+  },
+}

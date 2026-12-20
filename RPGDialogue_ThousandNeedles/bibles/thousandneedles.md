@@ -60,3 +60,15 @@ Persuade/Intimidate/Deceive checks: what a success reveals (authored, not canon,
 
 ## Prejudices (0.80.0, authored, not canon)
 - Pozzik treats every gnome as Fizzle's spy (`prejudice` Gnome 12): Fizzle's crew copied his exhaust twice and his red-and-yellow paint once (with a smile on the nose), which cost him three wagers.
+
+## Gnome Pit Boss (`tn_gnome_pit_boss`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Gnome_Pit_Boss) — The gnome in charge of the pit crew at Mirage Raceway.
+- Quests — [Get the Gnomes Drunk](https://warcraft.wiki.gg/wiki/Get_the_Gnomes_Drunk) ends with a delivery of Fool's Stout. He has no foreknowledge of the scheme.
+- Voice — He times everything and trusts repeated experiments. He notices engineers and mages. His improvised clock and tool layout are original.
+
+## Goblin Pit Boss (`tn_goblin_pit_boss`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Goblin_Pit_Boss) — The goblin in charge of the pit crew at Mirage Raceway.
+- Quests — [Get the Goblins Drunk](https://warcraft.wiki.gg/wiki/Get_the_Goblins_Drunk) brings Fool's Stout to his crew. Keep the gnome delivery separate.
+- Voice — A salesman who can find a sponsor for a missing wheel. He notices engineers and rogues. The advertising deals are original.

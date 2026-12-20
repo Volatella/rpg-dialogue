@@ -13,3 +13,15 @@
 
 ## Never
 No Cataclysm Coldridge (Felix's later Coldridge quests), no retaking of Gnomeregan.
+
+## Quarrymaster Thesten (`dm_thesten`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Quarrymaster_Thesten) — Miners' League at Gol'Bolar Quarry. Stonebrow already directs visitors to Thesten about the missing kegs.
+- Quests — The Forever section lists Stolen Blasting Powder twice. Keep the title match common to both parts and leave quantities and rewards to the quest window.
+- Voice — A foreman counting workers before supplies. He watches miners and hunters for the habits of their trades. The interrupted meal is original.
+
+## Namdo Bizzfizzle (`dm_namdo`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Namdo_Bizzfizzle) — Gnomeregan exile selling engineering supplies by the workshop entrance in the Train Depot. Troggs have ruined trade.
+- Quests — No quest used. Stock includes copper tubes and silver contacts.
+- Voice — He still thinks in trainloads and now counts individual sales. He spots engineers and other gnomes. The bell test is original.

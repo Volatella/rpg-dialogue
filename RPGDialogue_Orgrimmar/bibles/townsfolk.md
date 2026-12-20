@@ -43,3 +43,21 @@ The city's service people: no quests, little or no gossip in the game. Built fro
 ## Humans (human patch)
 Authored, not canon. Each NPC has a "What do you make of humans?" branch (`hu_view` then `hu_stance`), with Forsaken ("you were one of them"), orc or troll variants.
 - Urtrun Clanbringer: the camps split the clans until young orcs forgot their grandfathers' banners; every clan he registers is a name the humans couldn't take.
+
+## Sergeant Ba'sha (`og_basha`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Sergeant_Ba%27sha) — Orc honor vendor in the Valley of Strength, dealing in tabards and trinkets.
+- Quests — No quest used. Rank and purchase requirements belong to the game.
+- Voice — A quartermaster with an eye for field repairs. She notices tailors and warriors. The patched tabard is original.
+
+## Kartra Bloodsnarl (`og_kartra`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Kartra_Bloodsnarl) — Frostwolf battlemaster in Orgrimmar's Hall of the Brave during the call to Alterac Valley.
+- Quests — No quest used. Keep registration in the game's hands.
+- Voice — She wants a relief watch for every tower. She notices shamans and orcs. The cold-weather drill is authored.
+
+## Deze Snowbane (`og_deze`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Deze_Snowbane) — Forsaken battlemaster for the Defilers in the Hall of the Brave during the call to Arathi Basin.
+- Quests — No quest used. No custom queue or battlefield effects.
+- Voice — She counts defenders and has a particular dislike of dramatic last stands. She notices rogues and mages. Her imaginary dispatches are authored.

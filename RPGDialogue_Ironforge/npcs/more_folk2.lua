@@ -8641,3 +8641,70 @@ P:NPC {
     _none = { { id = "tp_none", text = "Couldn't tell you, because I keep my nose out of anything that doesn't have horns." } },
   },
 }
+
+-- Binjy Featherwhistle
+P:NPC {
+  key = "dm_binjy", id = TODO_NPC("Binjy Featherwhistle"), name = "Binjy Featherwhistle", title = "Mechanostrider Pilot",
+  race = "Gnome", gender = "male", bible = "bibles/more_folk.md", role = "trainer", tier = "service",
+  communities = { "kharanos" }, temper = { "cheerful", "exacting" }, values = { "craft", "patience" },
+  notices = { "craft", "race" },
+  impression = {
+    first = "He counts a snowbank as a successful stop.",
+    third = "{name} met Binjy Featherwhistle, who teaches riders at Steelgrill's Depot.",
+  },
+  greetings = {
+    { id = "g_default", text = "Before we begin, can you tell your left foot from the strider's left foot?" },
+    { id = "g_back", when = { metBefore = true }, text = "You missed a beautiful stop this morning. Both feet touched down at once!" },
+    { id = "g_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Please keep both hands where I can see them while we're discussing the controls." },
+  },
+  notice = {
+    { id = "n_craft", cat = "craft", when = { profession = "Engineering" }, text = "You're welcome to examine the governor, fellow engineer, provided you leave it attached." },
+    { id = "n_race", cat = "race", when = { race = "Gnome" }, text = "A rider my height! We can leave the stirrups exactly where I set them." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = { { id = "hello_default", text = "Milli can find you a mechanostrider in a colour you like. I handle the awkward interval between climbing aboard and deciding you'd quite like to get down again." } },
+      again = {
+        { id = "h_again1", text = "Let's give the springs a moment to settle." },
+        { id = "h_again2", text = "I'm quite comfortable explaining this part from the ground." },
+      },
+      choices = {
+        { text = "Milli says you've been testing the feet on ice.", next = "ice" },
+        { text = "What's the first thing you teach?", next = "brake" },
+        { text = "I'd like a look at that governor.", next = "gear", when = { profession = "Engineering" } },
+        { text = "I'd like a riding lesson.", next = "BUSINESS", when = { minLevel = 40 } },
+        { text = "Keep both feet under you, Binjy.", next = "END" },
+      },
+    },
+    ice = {
+      lines = { { id = "ice_default", text = "The studs work beautifully. On the third trial the strider stopped in half its own length, which is a record for the Depot." } },
+      choices = {
+        { text = "How far did you go?", next = "distance" },
+        { text = "Milli will be pleased.", next = "BACK" },
+      },
+    },
+    distance = {
+      lines = { { id = "distance_default", text = "Three lengths and a little bit. I'd give you an exact figure, but the snowbank fell in when I climbed out to measure it." } },
+      choices = {
+        { text = "I'd have counted that as a successful stop.", next = "BACK", reply = "Thank you! Would you mind repeating that in Milli's hearing?" },
+      },
+    },
+    brake = {
+      lines = { { id = "brake_default", text = "I have the pupil climb down. You'd be astonished how much steadier a rider sits once there's a perfectly good way off." } },
+      choices = {
+        { text = "That's the lesson I'd want first.", next = "BACK" },
+      },
+    },
+    gear = {
+      lines = { { id = "gear_default", text = "See that little arm swing out as the wheel speeds up? It closes the throttle. An ambitious pupil once tied it down with string, and we met again in Kharanos." } },
+      choices = {
+        { text = "I'll leave it free to move.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    gnomeregan = { { id = "tp_gnomeregan", text = "The first sound I want to hear in Gnomeregan is a whole row of striders starting up for the morning shift." } },
+    _none = { { id = "tp__none", text = "I could hazard a figure, but I haven't measured anything of the sort." } },
+  },
+}

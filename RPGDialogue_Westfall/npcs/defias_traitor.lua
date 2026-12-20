@@ -3,7 +3,7 @@ local P = RPGDialogueAPI:Pack("rpgd.westfall")
 local TODO_NPC, TODO_QUEST = P.TODO_NPC, P.TODO_QUEST
 
 P:NPC {
-  key = "defias_traitor", id = TODO_NPC("Defias Traitor"), name = "Defias Traitor", title = nil,
+  key = "defias_traitor", id = TODO_NPC("The Defias Traitor"), name = "The Defias Traitor", title = nil,
   bible = "bibles/defias_traitor.md", role = "questgiver", tier = "quest",
   communities = { "sentinel_hill" }, temper = { "nervous" }, values = { "survival" },
   impression = {

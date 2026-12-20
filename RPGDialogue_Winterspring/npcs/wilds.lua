@@ -879,6 +879,10 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE" },
           text = "A rogue in my caves. You think yourself unseen, but my flight sees through every veil you could draw, and some you have not yet thought of." },
         { id = "h_default", text = "I am Haleh of the blue dragonflight, and these caves are ours to guard. Magic has been stolen and misused across this world, and the blue flight does not forgive those who play with what they don't understand." },
+        { id = "h_awbee", tags = { "news" }, when = { questActive = TODO_QUEST("The Matron Protectorate") },
+          text = "I know the blue of that scale. Come nearer, mortal, and tell me where you found Awbee." },
+        { id = "h_wrath", tags = { "news" }, when = { questActive = TODO_QUEST("Wrath of the Blue Flight") },
+          text = "Blackrock Mountain shelters Nefarian from my flight. You have walked where our wings cannot carry us, and I would ask much of you." },
         { id = "h_cond", when = { class = "MAGE" }, text = "You wield a power that belongs to my flight, you know, and you wield it like a child with a lantern." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "So, a priest. Your power at least does not belong to my flight, mortal, which makes you a little less tiresome than a mage." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "Your kind learned from Cenarius and walk in the Dream that the Green Aspect guards, so perhaps you will speak to me with a little less foolishness than the others." },
@@ -889,6 +893,9 @@ P:NPC {
       },
       choices = {
         { text = "Is the ice of Mazthoril the blue flight's doing?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "Who can help us reach Nefarian?", next = "jeziba", when = { questActive = TODO_QUEST("Wrath of the Blue Flight") } },
+        { text = "Awbee was calling to the other whelps in Blackrock Spire.", next = "awbee",
+          when = { any = { { questActive = TODO_QUEST("The Matron Protectorate") }, { questDone = TODO_QUEST("The Matron Protectorate") } } } },
         { text = "The blue flight must guard something precious.", next = "magic" },
         { text = "What is Mazthoril?", next = "mazthoril" },
         { text = "Who leads your flight?", next = "malygos" },
@@ -902,6 +909,20 @@ P:NPC {
         { text = "Does the blue flight have any respect for the Light, Haleh?", next = "xapala", when = { class = "PALADIN" } },
         { text = "I'll leave you to your watch.", next = "END" },
       },
+    },
+    awbee = {
+      narr = "Haleh bows her head and closes her eyes.",
+      lines = { { id = "awbee_default", text = "Even there, the little one thought to keep the others company. With a single scale I can see through Awbee's eyes. I shall listen, too, for every voice that answered." } },
+      choices = {
+        { text = "There was one very faint voice. Give it time.", next = "BACK",
+          when = { heardLine = "dg_awbee.calls_default" },
+          reply = "I have time enough, mortal. I will wait as long as Awbee did." },
+        { text = "I'll let you listen.", next = "BACK" },
+      },
+    },
+    jeziba = {
+      lines = { { id = "jeziba_default", text = "Jeziba keeps a curious book in Andorhal, in the Western Plaguelands. You may wonder what aid a reader can give against a dragon. Read a little yourself before you judge." } },
+      choices = { { text = "I'll remember his name.", next = "BACK" } },
     },
     magic = {
       lines = {

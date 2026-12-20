@@ -725,3 +725,78 @@ P:NPC {
     _none = { { id = "tp_none", text = "My charges have feathers, not secrets. Ask the Sentinels, or Loh'atu, the tauren by the fire; he has listened to this land almost as long as we have." } },
   },
 }
+
+-- Sentinel Keldara Sunblade
+P:NPC {
+  key = "az_keldara", id = TODO_NPC("Sentinel Keldara Sunblade"), name = "Sentinel Keldara Sunblade",
+  race = "NightElf", gender = "female", bible = "bibles/azshara.md", role = "soldier", tier = "service",
+  communities = { "talrendis_point" }, temper = { "quiet", "vigilant" }, values = { "duty", "patience" },
+  notices = { "class", "race" },
+  impression = {
+    first = "She listens for the call that comes twice without changing.",
+    third = "{name} met Sentinel Keldara Sunblade among the Haldarr in Azshara.",
+  },
+  greetings = {
+    { id = "g_default", text = "Lower your voice. The Haldarr have keen ears, and a cruel gift for mimicry." },
+    { id = "g_back", when = { metBefore = true }, text = "I recognised your footfall this time. Be wary of anyone else who does." },
+  },
+  notice = {
+    { id = "n_class", cat = "class", when = { class = "HUNTER" }, text = "A hunter knows the moment every bird in a wood falls silent. Here I listen for the one that keeps singing." },
+    { id = "n_race", cat = "race", when = { race = "NightElf" }, text = "A word in our own tongue is small comfort here, kin. The satyrs remember it too." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "hello_default", text = "Listen to the bird calling from the trees. In a moment you will hear the very same four notes from the other side of the camp. Keep your eyes on the ground between them." },
+        { id = "hello_hunt", when = { questActive = TODO_QUEST("A Land Filled with Hatred") }, tags = { "news" }, text = "If you have come to hunt the Haldarr, take care whose voice you follow among the trees. Even a cry for help can be bait." },
+      },
+      again = {
+        { id = "h_again1", text = "We can speak softly while they listen elsewhere." },
+        { id = "h_again2", text = "Stay low. I can hear you well enough." },
+      },
+      choices = {
+        { text = "How can you tell the calls apart?", next = "song" },
+        { text = "What if someone really does need help?", next = "voice" },
+        { text = "The trees here are strangely still.", next = "trees" },
+        { text = "I'd sooner trust a trail than a voice.", next = "track", when = { class = "HUNTER" } },
+        { text = "Elune guide you, Sentinel.", next = "END" },
+      },
+    },
+    song = {
+      lines = { { id = "song_default", text = "I cannot. That is what troubles me. A living bird will pause to feed or answer its mate. These two have sung the same four notes since I began counting." } },
+      choices = {
+        { text = "What do the four notes mean?", next = "signal" },
+        { text = "I'll listen for a change.", next = "BACK" },
+      },
+    },
+    signal = {
+      lines = { { id = "signal_default", text = "Watch the path when the second call ends. A satyr will cross it, certain that his fellows have seen no one. Let him be wrong." } },
+      choices = {
+        { text = "I'll keep out of sight.", next = "BACK" },
+      },
+    },
+    voice = {
+      lines = { { id = "voice_default", text = "Circle wide until you can see the caller. If it were one of my sisters out there, I would want you to reach her with your bow still in your hand." } },
+      choices = {
+        { text = "I'll take the long way around.", next = "BACK" },
+      },
+    },
+    trees = {
+      lines = { { id = "trees_default", text = "Beyond the camp the leaves turn silver in the wind. Here even the tallest boughs barely stir. I long to hear them move again." } },
+      choices = {
+        { text = "May the wind return to them.", next = "BACK" },
+      },
+    },
+    track = {
+      lines = { { id = "track_default", text = "Look for hoofprints beneath the fallen leaves. The Haldarr sweep the path with branches, but seldom trouble to lift the edges." } },
+      choices = {
+        { text = "I'll look along the verge.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    satyrs = { { id = "tp_satyrs", text = "The Haldarr remember enough of the kaldorei to know which voices we most hope to hear." } },
+    _none = { { id = "tp__none", text = "I would rather listen to the wood than hazard an answer here." } },
+  },
+}

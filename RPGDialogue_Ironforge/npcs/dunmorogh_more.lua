@@ -416,3 +416,149 @@ P:NPC {
     _none = { { id = "tp_none", text = "Oh, I'm afraid I don't know about that. I'm sorry, I'm only a refugee." } },
   },
 }
+
+-- Quarrymaster Thesten
+P:NPC {
+  key = "dm_thesten", id = TODO_NPC("Quarrymaster Thesten"), name = "Quarrymaster Thesten", title = "Miners' League",
+  race = "Dwarf", gender = "male", bible = "bibles/dunmorogh_more.md", role = "questgiver", tier = "quest",
+  communities = { "kharanos" }, temper = { "brisk", "careful" }, values = { "work", "duty" },
+  notices = { "craft", "class" },
+  impression = {
+    first = "He counts the picks before he'll count the powder.",
+    third = "{name} spoke with Quarrymaster Thesten about the missing blasting powder at Gol'Bolar.",
+  },
+  greetings = {
+    { id = "g_default", text = "Step clear of the cart track, {g:lad|lass}. Even an empty cart comes down here fast." },
+    { id = "g_back", when = { metBefore = true }, text = "Have ye heard anything stirring down below since we spoke?" },
+    { id = "g_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Come up beside me, {name}. I could use another pair of eyes on the cut." },
+  },
+  notice = {
+    { id = "n_craft", cat = "craft", when = { profession = "Mining" }, text = "Ye've swung a pick before. Listen for the change in pitch when the stone goes hollow." },
+    { id = "n_class", cat = "class", when = { class = "HUNTER" }, text = "If ye spy tracks in the powder dust, hunter, I'd like to know which way they lead." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "hello_default", text = "I've a pit full of troggs and a store of blasting powder gone missing. Stonebrow wants the pit back. I'd settle for knowing where the powder went before somebody strikes a spark." },
+        { id = "hello_powder", when = { questActive = TODO_QUEST("Stolen Blasting Powder") }, tags = { "news" }, text = "Have ye word of the powder? I've had the lads looking for a trail of spilled grains, but there's precious little to see once it snows." },
+      },
+      again = {
+        { id = "h_again1", text = "Aye, we've a moment before the next cart." },
+        { id = "h_again2", text = "Go on, I can count and listen both." },
+      },
+      choices = {
+        { text = "You're counting picks on the rack.", next = "count" },
+        { text = "What use would a trogg have for blasting powder?", next = "powder" },
+        { text = "Stonebrow sounds ready to take the pit himself.", next = "foreman" },
+        { text = "I've worked a seam that ran hollow.", next = "seam", when = { profession = "Mining" } },
+        { text = "I'll keep clear of the carts.", next = "END" },
+      },
+    },
+    count = {
+      lines = { { id = "count_default", text = "A miner takes a pick down and hangs it up again when he comes out. If there's an empty peg at supper I go looking for the owner." } },
+      choices = {
+        { text = "There's an empty one now.", next = "missing" },
+        { text = "That's a good custom, Thesten.", next = "BACK" },
+      },
+    },
+    missing = {
+      narr = "He opens a fist to reveal a very flat wedge of cheese.",
+      lines = { { id = "missing_default", text = "Aye, mine. I went down with my dinner still in my hand when the shouting started. Brought the lads up, left my pick, and somehow I've still got the cheese." } },
+      choices = {
+        { text = "Best eat it while you have the chance.", next = "BACK" },
+      },
+    },
+    powder = {
+      big = true,
+      lines = { { id = "powder_default", text = "They may only fancy the hoops off the kegs. That's the trouble, ye see. Would ye send a crew down there on the strength of a guess?" } },
+      choices = {
+        { text = "Keep them out until you know.", next = "BACK", reply = "Aye, Stonebrow can come curse me up here where it's safe.", fx = { align = { order = 1 } } },
+        { text = "Let an old hand take a look on his own.", next = "BACK", reply = "That's a fine way to lose the one dwarf who knows the lower workings.", fx = { align = { order = -1 } } },
+        { text = "I'd ask Stonebrow what he saw.", next = "BACK" },
+      },
+    },
+    foreman = {
+      lines = { { id = "foreman_default", text = "He knows every turn of that pit. If ye see him heading down alone, tell him his quarrymaster wants a word about the cost of replacing a foreman." } },
+      choices = {
+        { text = "That should give him pause.", next = "BACK" },
+      },
+    },
+    seam = {
+      lines = { { id = "seam_default", text = "Then ye know the sound. When a whole wall gives back that wee drumbeat I can feel it through my boots. These days there's something on the other side tapping back." } },
+      choices = {
+        { text = "I'll listen for the second tap.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    troggs = { { id = "tp_troggs", text = "The first one I saw at Gol'Bolar came through a crack I'd have sworn was too small for a badger." } },
+    _none = { { id = "tp__none", text = "Ask me about anything under this hill and I can help ye. That's a bit far afield." } },
+  },
+}
+
+-- Namdo Bizzfizzle
+P:NPC {
+  key = "dm_namdo", id = TODO_NPC("Namdo Bizzfizzle"), name = "Namdo Bizzfizzle", title = "Engineering Supplies",
+  race = "Gnome", gender = "male", bible = "bibles/dunmorogh_more.md", role = "vendor", tier = "service",
+  communities = {}, temper = { "anxious", "precise" }, values = { "craft", "home" },
+  notices = { "craft", "race" },
+  impression = {
+    first = "He still listens for the change of shift.",
+    third = "{name} found Namdo Bizzfizzle selling engineering parts outside the Gnomeregan workshop.",
+  },
+  greetings = {
+    { id = "g_default", text = "If you need parts, please do come closer. Otherwise I'm shouting prices down a tunnel." },
+    { id = "g_back", when = { metBefore = true }, text = "A second visit! That makes you a regular, by a considerable margin." },
+  },
+  notice = {
+    { id = "n_craft", cat = "craft", when = { profession = "Engineering" }, text = "An engineer can tell by the threads which tube fits. The last fellow tried them all with a hammer." },
+    { id = "n_race", cat = "race", when = { race = "Gnome" }, text = "It's good to see another of us down here with a little colour in the cheeks." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = { { id = "hello_default", text = "Do you need a copper tube? I used to sell them by the crate when a shift came off the train. Now if I sell two together I wrap them separately for the pleasure of it." } },
+      again = {
+        { id = "h_again1", text = "There's nobody waiting behind you, I'm afraid." },
+        { id = "h_again2", text = "We can talk while I sort these by size." },
+      },
+      choices = {
+        { text = "What did the depot sound like then?", next = "shift" },
+        { text = "Those little silver contacts look freshly polished.", next = "stock" },
+        { text = "I still listen for the trains too.", next = "home", when = { race = "Gnome" } },
+        { text = "Let me see your engineering supplies.", next = "BUSINESS" },
+        { text = "I hope the next shift comes soon.", next = "END" },
+      },
+    },
+    shift = {
+      lines = { { id = "shift_default", text = "First a whistle, then the brakes, then about eighty pairs of boots coming for my counter. The little bell on it would ring the whole time." } },
+      choices = {
+        { text = "Does the bell still work?", next = "bell" },
+        { text = "I wish I could have heard that.", next = "BACK" },
+      },
+    },
+    bell = {
+      lines = { { id = "bell_default", text = "Give it a try. Just once, please. The second ring brings the troggs to see what the first one was." } },
+      choices = {
+        { text = "I'd better take your word for it.", next = "BACK" },
+      },
+    },
+    stock = {
+      lines = { { id = "stock_default", text = "A speck of grit on one of those can stop a whole mechanism. Every day I clean a tray of them, and that's one small part of Gnomeregan in working order." } },
+      choices = {
+        { text = "It's good to find someone still tending the place.", next = "BACK" },
+      },
+    },
+    home = {
+      lines = { { id = "home_default", text = "Sometimes a pipe cools and gives a little squeal just like a wheel taking the bend. For half a breath I start reaching for the crates." } },
+      choices = {
+        { text = "I know that sound.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    gnomeregan = { { id = "tp_gnomeregan", text = "We used to complain about the length of the walk from the train to the workshop. I'd give a year's takings to walk it in a crowd again." } },
+    _none = { { id = "tp__none", text = "I'd usually ask the next passenger through. We could be here a while." } },
+  },
+}

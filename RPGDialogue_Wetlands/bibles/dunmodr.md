@@ -36,3 +36,9 @@ Honest; hopeful about Ironforge's reserves beyond the evidence.
 
 ## Topics
 thandol_span, dark_iron, dragonmaw.
+
+## Dark Iron Entrepreneur (`wl_dark_iron_merchant`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Dark_Iron_Entrepreneur) — The Classic merchant inside Dun Modr, surrounded by hostile Dark Irons. Use the pre-Shattering location.
+- Quests — None listed. Trade is available to both factions.
+- Voice — He distinguishes his own terms from the garrison's. He notices dwarves and miners. His views on trade are authored.

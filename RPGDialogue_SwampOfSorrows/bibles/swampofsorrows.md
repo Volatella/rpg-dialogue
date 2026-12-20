@@ -63,3 +63,9 @@ Left out as unsure or thin: Zun'dartha (no quests or gossip on record), Ogromm, 
 Authored, not canon. Each NPC has a "What do you make of humans?" branch (`hu_view` then `hu_stance`), with Forsaken ("you were one of them"), orc or troll variants.
 - Ruag: Stonard is surrounded by human banners (Redridge patrols, Nethergarde); admits the Horde came as invaders and burned Stormwind, and expects no forgiveness for Stonard standing.
 - Helgrum (authored): humans clank through the swamp like a pot cart; a Redridge sergeant once let him run, and he can't decide if he owes the man a drink or an axe.
+
+## Zun'dartha (`sos_zundartha`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Zun%27dartha) — Orc of Stonard in the Swamp of Sorrows.
+- Quests — None listed. No rank, trade or family inferred.
+- Voice — He judges a visitor by how well they handle wet ground. The borrowed boots are local colour. He notices hunters and orcs.

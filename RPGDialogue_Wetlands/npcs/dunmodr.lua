@@ -427,3 +427,69 @@ P:NPC {
     fire = { { id = "ycaptiv_tp_fire", text = "*The elemental pulses brighter, as though the word were an old song it recognised.*" } },
   },
 }
+
+-- Dark Iron Entrepreneur
+P:NPC {
+  key = "wl_dark_iron_merchant", id = TODO_NPC("Dark Iron Entrepreneur"), name = "Dark Iron Entrepreneur", title = "Speciality Goods",
+  race = "Dwarf", gender = "male", bible = "bibles/dunmodr.md", role = "vendor", tier = "service",
+  communities = {}, temper = { "shrewd", "bold" }, values = { "profit", "independence" },
+  notices = { "race", "craft" },
+  impression = {
+    first = "He offers safe conduct as far as his own threshold.",
+    third = "{name} bargained with the Dark Iron Entrepreneur at Dun Modr.",
+  },
+  greetings = {
+    { id = "g_default", text = "Come inside before somebody outside takes a dislike to ye." },
+    { id = "g_back", when = { metBefore = true }, text = "Still in one piece? I may have underestimated ye." },
+  },
+  notice = {
+    { id = "n_race", cat = "race", when = { race = "Dwarf" }, text = "Ye can put the clan business aside till we're done counting copper, can't ye?" },
+    { id = "n_craft", cat = "craft", when = { profession = "Mining" }, text = "I know a miner's hands. Ye'll want gloves that stand up to more than a morning's work." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = { { id = "hello_default", text = "Aye, I'm Dark Iron, and aye, I'll trade with ye. My fine kinsmen outside would sooner part ye from your head. I prefer to leave a customer able to find the door a second time." } },
+      again = {
+        { id = "h_again1", text = "There's still a roof over us, so ask away." },
+        { id = "h_again2", text = "Keep one ear to the door, will ye?" },
+      },
+      choices = {
+        { text = "Can you get me past them on the way out?", next = "guard" },
+        { text = "This seems a poor place for a shop.", next = "business" },
+        { text = "What would your kin say to us trading?", next = "clan", when = { race = "Dwarf" } },
+        { text = "Let me see your goods.", next = "BUSINESS" },
+        { text = "I'll take my chances outside.", next = "END" },
+      },
+    },
+    guard = {
+      lines = { { id = "guard_default", text = "I can get ye safely from here to that threshold. Beyond it, my influence dwindles something fierce." } },
+      choices = {
+        { text = "How far does a handful of silver get me?", next = "deal" },
+        { text = "I'll rely on my own feet.", next = "BACK" },
+      },
+    },
+    deal = {
+      lines = { { id = "deal_default", text = "To the same threshold in a handsomer pair of breeches. It's important to know what you're paying for." } },
+      choices = {
+        { text = "I'll save the silver.", next = "BACK" },
+      },
+    },
+    business = {
+      lines = { { id = "business_default", text = "Name another merchant in Dun Modr who's willing to sell to ye. Take as long as ye like. I've built the whole business on the length of that pause." } },
+      choices = {
+        { text = "I take your point.", next = "BACK" },
+      },
+    },
+    clan = {
+      lines = { { id = "clan_default", text = "They'd call me a disgrace to the mountain, right up until they wanted change for a gold piece. What would yours say?" } },
+      choices = {
+        { text = "I'll keep this between us.", next = "BACK", reply = "A sound policy on both sides of the counter." },
+      },
+    },
+  },
+  topics = {
+    dark_iron = { { id = "tp_dark_iron", text = "Some of my kin judge a dwarf by how deep he can dig. I judge him by how much he brings back up." } },
+    _none = { { id = "tp__none", text = "Ye've come a long way for something I don't stock." } },
+  },
+}

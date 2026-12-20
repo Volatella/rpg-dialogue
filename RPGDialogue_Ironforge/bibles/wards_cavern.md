@@ -53,3 +53,9 @@ Craft: fishers.
 Chatty tinkerer. Speech: gnomish; reels, drag, gears and Tuesday inventions. Authored: fixed pumps in Gnomeregan; the bell bobber; dislikes fish.
 ## What they notice
 Craft: fishers.
+
+## Buliwyf Stonehand (`if_buliwyf`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Buliwyf_Stonehand) — Dwarven weapon master at Timberline Arms beside Bixi Wobblebonk. He teaches axes, maces, guns and fist weapons.
+- Quests — No quest used. Bixi already sends pupils to him in this file.
+- Voice — Few words and a practical demonstration. He notices warriors and hunters. The chalk drill is original.

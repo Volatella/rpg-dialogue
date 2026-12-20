@@ -6736,3 +6736,69 @@ P:NPC {
     _none = { { id = "tp_none", text = "No idea, sweetheart, and I'd make somethin' up but I like ya." } },
   },
 }
+
+-- Raider Kerr
+P:NPC {
+  key = "dur_kerr", id = TODO_NPC("Raider Kerr"), name = "Raider Kerr",
+  race = "Orc", gender = "male", bible = "bibles/more_folk.md", role = "guard", tier = "service",
+  communities = { "razor_hill" }, temper = { "laconic", "loyal" }, values = { "duty", "honor" },
+  notices = { "greenness", "class" },
+  impression = {
+    first = "He insists his snoring draws out the enemy.",
+    third = "{name} met Raider Kerr on the patrol between the Valley of Trials and Razor Hill.",
+  },
+  greetings = {
+    { id = "g_default", text = "Keep to the inside of the bend, {class}. Give the wolves room." },
+    { id = "g_back", when = { metBefore = true }, text = "You walk this road often enough to take a watch." },
+  },
+  notice = {
+    { id = "n_greenness", cat = "greenness", when = { maxLevel = 5 }, text = "Fresh from the Valley? Save a mouthful of water for the last rise before Razor Hill." },
+    { id = "n_class", cat = "class", when = { class = "HUNTER" }, text = "Watch the ears on my wolf, hunter. She heard you while I was still watching the ridge." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = { { id = "hello_default", text = "Jhash takes the right of the road and I take the left. If anything comes through the middle, it's either a recruit of the Horde or a very unlucky quilboar." } },
+      again = {
+        { id = "h_again1", text = "Jhash can watch both sides for a breath." },
+        { id = "h_again2", text = "My wolf has more patience than I do. Go on." },
+      },
+      choices = {
+        { text = "I heard one of you sleeps in the saddle.", next = "sleep" },
+        { text = "Have you ever had to change sides?", next = "flank" },
+        { text = "How do you teach a wolf to hold a flank?", next = "wolf", when = { class = "HUNTER" } },
+        { text = "I'll leave you to your watch.", next = "END" },
+      },
+    },
+    sleep = {
+      lines = { { id = "sleep_default", text = "Jhash has a loud mouth. I close my eyes so the Razormane think it's safe to show their snouts." } },
+      choices = {
+        { text = "Does the snoring help?", next = "snore" },
+        { text = "I'll keep your secret.", next = "BACK" },
+      },
+    },
+    snore = {
+      narr = "He shows just the tips of his tusks.",
+      lines = { { id = "snore_default", text = "It carries farther than a war horn in these gullies. Ask Jhash how many came running last time, and how many went home." } },
+      choices = {
+        { text = "I'll call it a tactic, then.", next = "BACK", reply = "You've a good head for command." },
+      },
+    },
+    flank = {
+      lines = { { id = "flank_default", text = "Once in a dust storm we crossed the road looking for each other. When the wind died we were riding shoulder to shoulder on the same side, and the wolves were grinning." } },
+      choices = {
+        { text = "I won't tell the recruits.", next = "BACK" },
+      },
+    },
+    wolf = {
+      lines = { { id = "wolf_default", text = "Ride the same ground every morning. The first time you miss a turn she'll correct you. After that you can leave the road to her and watch the heights." } },
+      choices = {
+        { text = "I'll pay more attention to her ears.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    razor_hill = { { id = "tp_razor_hill", text = "Gar'Thok keeps a short watch on a long road. We make up the distance in the saddle." } },
+    _none = { { id = "tp__none", text = "Try Jhash. He can tell you what both of us think without asking me." } },
+  },
+}

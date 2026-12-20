@@ -17,3 +17,9 @@
 
 ## Authored, not canon
 - Saltain's tidy piles; Elreth's doubts about the Damned; Montague's wounded pride; Holland's ambitions in the Society.
+
+## Deathguard Abraham (`tir_abraham`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Deathguard_Abraham) — Forsaken Deathguard in Tirisfal, seen with either a crossbow or an axe.
+- Quests — No quest listed. Keep both weapons possible.
+- Voice — He identifies a threat by its gait and notices hunters and other Forsaken. The pebble in the boot is original.

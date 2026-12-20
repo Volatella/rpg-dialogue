@@ -1387,3 +1387,121 @@ P:NPC {
     _none = { { id = "tp_none", text = "No idea, mon, and I can't hear myself think over Kaja's banging. Ask me about bows instead." } },
   },
 }
+
+-- Kartra Bloodsnarl
+P:NPC {
+  key = "og_kartra", id = TODO_NPC("Kartra Bloodsnarl"), name = "Kartra Bloodsnarl", title = "Alterac Valley Battlemaster",
+  race = "Orc", gender = "female", bible = "bibles/townsfolk.md", role = "soldier", tier = "service",
+  communities = { "orgrimmar" }, temper = { "stern", "practical" }, values = { "duty", "loyalty" },
+  notices = { "race", "class" },
+  impression = {
+    first = "She makes every eager volunteer name a relief.",
+    third = "{name} spoke to Kartra Bloodsnarl about the Frostwolf watch in Alterac Valley.",
+  },
+  greetings = {
+    { id = "g_default", text = "If you're here for Alterac, tell me how long you can stand in snow." },
+    { id = "g_back", when = { metBefore = true }, text = "Have you found someone you trust to take the next watch?" },
+  },
+  notice = {
+    { id = "n_race", cat = "race", when = { race = "Orc" }, text = "Some orcs born under a red sun think snow is soft. Wait until the wind packs it against a tower door." },
+    { id = "n_class", cat = "class", when = { class = "SHAMAN" }, text = "Ask the wind which way the snow is driving, shaman. Every archer on our walls will want to know." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = { { id = "hello_default", text = "I can find a hundred axes to take a tower for the Frostwolves. Give me four warriors who will stay there when the rest run north, and we can hold it." } },
+      again = {
+        { id = "h_again1", text = "There's time before I call the next name." },
+        { id = "h_again2", text = "You still have my ear, {class}." },
+      },
+      choices = {
+        { text = "What do the four do?", next = "tower" },
+        { text = "What keeps the Frostwolves in that valley?", next = "home" },
+        { text = "I'd like to join the battle for Alterac Valley.", next = "BUSINESS" },
+        { text = "May your watch be short.", next = "END" },
+      },
+    },
+    tower = {
+      lines = { { id = "tower_default", text = "Two watch the road. One watches the slope everyone swears is too steep to climb. The fourth gets warm enough to take over from any of them." } },
+      choices = {
+        { text = "Have you seen someone come up that slope?", next = "slope" },
+        { text = "I'd take a turn on the slope.", next = "BACK" },
+      },
+    },
+    slope = {
+      lines = { { id = "slope_default", text = "A dwarf with an axe in each hand, using them like picks. I was angry for a week that none of us had thought of it." } },
+      choices = {
+        { text = "I'll give the slope a second look.", next = "BACK" },
+      },
+    },
+    home = {
+      lines = { { id = "home_default", text = "Our dead lie there. Our young learn to hunt there. Ask a Stormpike how much ore he'd take to let us dig under his hearth." } },
+      choices = {
+        { text = "That answers my question.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    frostwolf = { { id = "tp_frostwolf", text = "Drek'Thar knows the sound of those mountains in every season. Listen when he tells you trouble is coming." } },
+    _none = { { id = "tp__none", text = "If it won't help us hold the valley, it can wait for someone with warmer feet." } },
+  },
+}
+
+-- Deze Snowbane
+P:NPC {
+  key = "og_deze", id = TODO_NPC("Deze Snowbane"), name = "Deze Snowbane", title = "Arathi Basin Battlemaster",
+  race = "Scourge", gender = "female", bible = "bibles/townsfolk.md", role = "soldier", tier = "service",
+  communities = { "orgrimmar" }, temper = { "wry", "calculating" }, values = { "order", "cunning" },
+  notices = { "class", "magic" },
+  impression = {
+    first = "She wants a warning while there's still time to help.",
+    third = "{name} heard Deze Snowbane's advice on defending Arathi Basin.",
+  },
+  greetings = {
+    { id = "g_default", text = "How quickly can you count to five while someone's trying to kill you?" },
+    { id = "g_back", when = { metBefore = true }, text = "I trust you've been practising your arithmetic." },
+  },
+  notice = {
+    { id = "n_class", cat = "class", when = { class = "ROGUE" }, text = "A rogue should know that an empty flag can have excellent company." },
+    { id = "n_magic", cat = "magic", when = { class = "MAGE" }, text = "When you turn someone into a sheep, do include it in the count. In my experience they turn back." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = { { id = "hello_default", text = "The Defilers get the most moving accounts of brave last stands at the farm. I'd trade the lot for one warning about the five riders on their way there." } },
+      again = {
+        { id = "h_again1", text = "I can spare a few more seconds." },
+        { id = "h_again2", text = "There's still time to improve the report." },
+      },
+      choices = {
+        { text = "What should I call out?", next = "warning" },
+        { text = "Can you really see the whole battle from the mill?", next = "mill" },
+        { text = "I'd like to fight in Arathi Basin.", next = "BUSINESS" },
+        { text = "I'll leave you to your recruits.", next = "END" },
+      },
+    },
+    warning = {
+      lines = { { id = "warning_default", text = "Give us the place and the number coming. If you're feeling especially industrious, mention the road they're on." } },
+      choices = {
+        { text = "What if I only see one?", next = "alone" },
+        { text = "I'll keep it short.", next = "BACK" },
+      },
+    },
+    alone = {
+      lines = { { id = "alone_default", text = "Call out one. If a second appears out of thin air and puts a knife in your back, amend your report at the earliest opportunity." } },
+      choices = {
+        { text = "I'll try to be prompt.", next = "BACK" },
+      },
+    },
+    mill = {
+      lines = { { id = "mill_default", text = "You can see the roads beautifully. It's the six feet immediately behind you that give most people trouble up there." } },
+      choices = {
+        { text = "I'll keep my back away from the cliff.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    arathi_basin = { { id = "tp_arathi_basin", text = "The farm is close enough to look safe. It is a remarkable illusion." } },
+    _none = { { id = "tp__none", text = "I could invent a remarkably precise figure for you, but it would do neither of us any good." } },
+  },
+}

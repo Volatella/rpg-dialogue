@@ -519,7 +519,7 @@ P:NPC {
     },
     eaters_chief = {
       lines = {
-        { id = "eaters_chief_d", text = "The Chief has eaten less since his mother was killed by the Bristleback, and he thinks nobody has noticed. I leave a loaf by his tent each morning, and it is always gone by evening, so I say nothing and keep baking." },
+        { id = "eaters_chief_d", text = "The Chief forgets to eat when the braves are late coming in from the ravine, and he thinks nobody has noticed. I leave a loaf by his tent each morning, and it is always gone by evening, so I say nothing and keep baking." },
       },
       choices = {
         { text = "That is a kindness he won't forget.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },

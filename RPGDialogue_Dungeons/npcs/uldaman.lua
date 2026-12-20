@@ -159,3 +159,216 @@ P:NPC {
     explorers_league = { { id = "xtp_league", text = "Loud, dusty and convinced they're on the edge of a great discovery, every single one of them." } },
     _none = { { id = "tp_none", text = "I came here to be left alone, so I don't keep up with gossip." } } },
 }
+
+-- Baelog
+P:NPC {
+  key = "dg_baelog", id = TODO_NPC("Baelog"), name = "Baelog",
+  race = "Dwarf", gender = "male", bible = "bibles/uldaman.md", role = "questgiver", tier = "quest",
+  communities = {}, temper = { "bold", "proud" }, values = { "family", "discovery" },
+  notices = { "race", "class" },
+  impression = {
+    first = "He can find a hidden chamber before finding the exit.",
+    third = "{name} met Baelog and his brothers at Dig Two in Uldaman.",
+  },
+  greetings = {
+    { id = "g_default", text = "Hail there! Would ye mind standing beside Olaf a moment? I need a witness." },
+    { id = "g_back", when = { metBefore = true }, text = "Did ye find a shorter road back to us this time?" },
+  },
+  notice = {
+    { id = "n_race", cat = "race", when = { race = "Dwarf" }, text = "A fellow dwarf can settle this. A beard ends at the last hair, even if it's curled, aye?" },
+    { id = "n_class", cat = "class", when = { class = "HUNTER" }, text = "A bow's a comfort in these long halls, hunter. Mine's kept more than one trogg at the far end." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "hello_default", text = "I'm Baelog. Olaf and Eric are my brothers, and if one of them tells ye we're lost, ask him who found the way to the Chamber of Khaz'mul." },
+        { id = "hello_lost", when = { questActive = TODO_QUEST("The Lost Dwarves") }, tags = { "news" }, text = "Stormpike sent ye! Take a good look at Olaf's beard before he stretches it. I wagered we'd see help before it reached his knees." },
+        { id = "hello_door", when = { questActive = TODO_QUEST("The Hidden Chamber") }, tags = { "news" }, text = "Read my journal here before ye go. Once you've seen the chamber, take word to Prospector Stormpike at the Explorers' League in Ironforge." },
+      },
+      again = {
+        { id = "h_again1", text = "Pull up a corner of the table." },
+        { id = "h_again2", text = "Go on, before Eric gets a word in." },
+      },
+      choices = {
+        { text = "How do you open the chamber?", next = "door" },
+        { text = "Who got you lost?", next = "lost" },
+        { text = "Olaf looks worried about his beard.", next = "olaf" },
+        { text = "I'd rather the League heard this from a dwarf.", next = "league", when = { race = "Dwarf" } },
+        { text = "I'll leave you three to settle it.", next = "END" },
+      },
+    },
+    door = {
+      lines = { { id = "door_default", text = "The Gni'kiv Medallion is in the chest here. Revelosh has the Shaft of Tsol. Fit the two together and ye'll have the Staff of Prehistoria." } },
+      choices = {
+        { text = "What do I do with the staff?", next = "map" },
+        { text = "I'll read the journal before I go.", next = "BACK" },
+      },
+    },
+    map = {
+      lines = { { id = "map_default", text = "Take it to the Map Chamber and look for the place it fits. Keep your company close when ye set it down. A door that size may have a keeper to match." } },
+      choices = {
+        { text = "I'll make sure everyone is ready.", next = "BACK" },
+      },
+    },
+    lost = {
+      lines = { { id = "lost_default", text = "Our contract was to clear a path for the League. We cleared a fine one. Then the troggs came up behind us and filled it in again." } },
+      choices = {
+        { text = "What do your brothers say?", next = "other" },
+        { text = "I'll tell Stormpike you cleared it once.", next = "BACK" },
+      },
+    },
+    other = {
+      lines = { { id = "other_default", text = "Eric says we should have run. Olaf says we should have stayed put. If ye can do both at once, ye can lead the next expedition." } },
+      choices = {
+        { text = "I'll leave the command to you.", next = "BACK" },
+      },
+    },
+    olaf = {
+      lines = { { id = "olaf_default", text = "He's been trying to persuade me his knees start halfway up his thighs. Stand firm if he asks for a second opinion." } },
+      choices = {
+        { text = "I'll insist on a proper measure.", next = "BACK" },
+      },
+    },
+    league = {
+      lines = { { id = "league_default", text = "Then bring Stormpike a tale worth repeating. Every dwarf in Ironforge has heard about the troggs. I want them asking about the door." } },
+      choices = {
+        { text = "I'll have a good look at it.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    uldaman = { { id = "tp_uldaman", text = "A whole city of stone beneath our feet and the League sent three brothers to clear the road. I like their faith in us." } },
+    _none = { { id = "tp__none", text = "If it isn't in my journal, try one of my brothers. Mind which one." } },
+  },
+}
+
+-- Eric "The Swift"
+P:NPC {
+  key = "dg_eric", id = TODO_NPC("Eric \"The Swift\""), name = "Eric \"The Swift\"",
+  race = "Dwarf", gender = "male", bible = "bibles/uldaman.md", role = "soldier", tier = "service",
+  communities = {}, temper = { "restless", "cheerful" }, values = { "speed", "family" },
+  notices = { "class", "healer" },
+  impression = {
+    first = "He measures a corridor in running strides.",
+    third = "{name} met Eric the Swift, the quickest of the three brothers in Uldaman.",
+  },
+  greetings = {
+    { id = "g_default", text = "Keep that stretch of floor clear, would ye? I may need a running start." },
+    { id = "g_back", when = { metBefore = true }, text = "Thought I'd hear ye coming sooner than that!" },
+  },
+  notice = {
+    { id = "n_class", cat = "class", when = { class = "ROGUE" }, text = "Ye took that corner without a sound. I'm quicker, but I'll grant ye the silence." },
+    { id = "n_healer", cat = "healer", when = { class = "PRIEST" }, text = "If ye see me running toward ye with a bottle, priest, it's for you. A healer can take a knock too." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = { { id = "hello_default", text = "Baelog minds the door and Olaf minds Baelog. That leaves me free to find the way out, once those two agree on which direction I ought to start in." } },
+      again = {
+        { id = "h_again1", text = "I can stand still a wee bit longer." },
+        { id = "h_again2", text = "Keep talking while I tighten this strap." },
+      },
+      choices = {
+        { text = "That dent goes right across your helm.", next = "helm" },
+        { text = "How fast can you cross this hall?", next = "run" },
+        { text = "You carry healing potions for both of them?", next = "potions" },
+        { text = "I'll leave you room to run.", next = "END" },
+      },
+    },
+    helm = {
+      lines = { { id = "helm_default", text = "A Stonevault trogg bent down to see what was coming at him. Neither of us had time to change course." } },
+      choices = {
+        { text = "Who got up first?", next = "result" },
+        { text = "I'm glad you had it on.", next = "BACK" },
+      },
+    },
+    result = {
+      lines = { { id = "result_default", text = "Olaf says it was the trogg. He also says I owe him for the potion, which makes him a poor witness in my view." } },
+      choices = {
+        { text = "I'll hear Olaf's side of it.", next = "BACK" },
+      },
+    },
+    run = {
+      lines = { { id = "run_default", text = "I can reach the far wall before the echo of Baelog telling me to stop. He'll demonstrate if I so much as lean forward." } },
+      choices = {
+        { text = "I'll spare him the trouble.", next = "BACK" },
+      },
+    },
+    potions = {
+      lines = { { id = "potions_default", text = "Aye, and I keep them on opposite hips. Baelog will drink both if he can get at them, and Olaf can open neither with his shield up." } },
+      choices = {
+        { text = "It's good they have you.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    uldaman = { { id = "tp_uldaman", text = "Ye can run a long way down a straight passage here and still come out below where ye started. I've proved it twice." } },
+    _none = { { id = "tp__none", text = "Ye've caught me flat-footed there. Try Baelog." } },
+  },
+}
+
+-- Olaf
+P:NPC {
+  key = "dg_olaf", id = TODO_NPC("Olaf"), name = "Olaf",
+  race = "Dwarf", gender = "male", bible = "bibles/uldaman.md", role = "soldier", tier = "service",
+  communities = {}, temper = { "steady", "gentle" }, values = { "family", "duty" },
+  notices = { "race", "class" },
+  impression = {
+    first = "He leaves room behind his shield for both brothers.",
+    third = "{name} met Olaf, who shelters his brothers behind a broad shield in Uldaman.",
+  },
+  greetings = {
+    { id = "g_default", text = "Ye can stand behind me if ye like. There's room if Eric breathes in." },
+    { id = "g_back", when = { metBefore = true }, text = "I left a gap on the left for ye this time." },
+  },
+  notice = {
+    { id = "n_race", cat = "race", when = { race = "Gnome" }, text = "A gnome fits nicely under the rim there. Ye can keep your hat on and all." },
+    { id = "n_class", cat = "class", when = { class = "WARRIOR" }, text = "A warrior can see where the weight goes. Brace the bottom edge against a stone and ye can hold all day." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = { { id = "hello_default", text = "Baelog keeps asking me to put the shield down so he can measure my beard. He can wait. Last time I lowered it a trogg took a swing at his head." } },
+      again = {
+        { id = "h_again1", text = "I can hear ye fine through the wood." },
+        { id = "h_again2", text = "Stay on this side while we talk." },
+      },
+      choices = {
+        { text = "How close are you to winning that bet?", next = "beard" },
+        { text = "Those scratches are on the inside of your shield.", next = "marks" },
+        { text = "Which brother is harder to protect?", next = "brothers" },
+        { text = "Hold fast, Olaf.", next = "END" },
+      },
+    },
+    beard = {
+      lines = { { id = "beard_default", text = "Depends whether ye measure with my knees bent. I do most of my work crouching, and a fair judge would take that into account." } },
+      choices = {
+        { text = "I'm staying out of this one.", next = "BACK" },
+      },
+    },
+    marks = {
+      lines = { { id = "marks_default", text = "One for each time Eric's charged off and come back. I started keeping count when Baelog said he'd be the death of us." } },
+      choices = {
+        { text = "How many marks are there?", next = "sum" },
+        { text = "I can see he's keeping you busy.", next = "BACK" },
+      },
+    },
+    sum = {
+      lines = { { id = "sum_default", text = "Lost count at thirty, but he came back for every one of them. That's a good tally by my reckoning." } },
+      choices = {
+        { text = "I'd call it a good tally too.", next = "BACK" },
+      },
+    },
+    brothers = {
+      lines = { { id = "brothers_default", text = "Baelog, by a long way. Eric's quick enough to get back under cover. Baelog has to finish telling the trogg what he thinks of him first." } },
+      choices = {
+        { text = "I'll keep that in mind if we meet one.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    uldaman = { { id = "tp_uldaman", text = "I like the low ceilings here. When a trogg lifts a big club over his head, half the work's done for me." } },
+    _none = { { id = "tp__none", text = "I missed that bit. I was watching the passage." } },
+  },
+}

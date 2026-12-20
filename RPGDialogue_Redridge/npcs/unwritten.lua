@@ -633,3 +633,70 @@ P:NPC {
     _none = { { id = "tp_none", text = "I don't know, but I can listen at the inn window and find out." } },
   },
 }
+
+-- Captured Servant of Azora
+P:NPC {
+  key = "rr_azora_servant", id = TODO_NPC("Captured Servant of Azora"), name = "Captured Servant of Azora", title = "Specialist Tailoring Supplies",
+  race = "Gnome", gender = "male", bible = "bibles/lakeshire_trades.md", role = "vendor", tier = "service",
+  communities = {}, temper = { "nervous", "precise" }, values = { "craft", "survival" },
+  notices = { "craft", "class" },
+  impression = {
+    first = "He's measuring the guards' rounds with a length of thread.",
+    third = "{name} met the Captured Servant of Azora, a gnome tending his stock in captivity.",
+  },
+  greetings = {
+    { id = "g_default", text = "Softly, please. I've just worked out when they change the watch." },
+    { id = "g_back", when = { metBefore = true }, text = "You found the way back! Did you have to pass quite so many orcs this time?" },
+  },
+  notice = {
+    { id = "n_craft", cat = "craft", when = { profession = "Tailoring" }, text = "A tailor! I can spare you the explanation about thread weights and get straight to the dyes." },
+    { id = "n_class", cat = "class", when = { class = "ROGUE" }, text = "You made it all the way to me without scuffing a stone. I'd dearly like to learn that trick." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      narr = "He winds a length of thread around two fingers and ties a knot.",
+      lines = { { id = "hello_default", text = "I had a very tidy list of things to bring from Azora. The Blackrock orcs have added a considerable delay to the journey, but I still have thread and dye if you're in need." } },
+      again = {
+        { id = "h_again1", text = "We have another knot or two yet." },
+        { id = "h_again2", text = "Keep talking while I wind this up." },
+      },
+      choices = {
+        { text = "What are you counting?", next = "thread" },
+        { text = "They let you keep the supplies?", next = "goods" },
+        { text = "Which dye would show best on dark cloth?", next = "colour", when = { profession = "Tailoring" } },
+        { text = "Show me your tailoring supplies.", next = "BUSINESS" },
+        { text = "I'll go quietly.", next = "END" },
+      },
+    },
+    thread = {
+      lines = { { id = "thread_default", text = "I make one knot every hundred heartbeats and start a fresh length when the sentry comes round again. See how much shorter this one is?" } },
+      choices = {
+        { text = "Is he coming back sooner?", next = "danger" },
+        { text = "I'll keep an eye out.", next = "BACK" },
+      },
+    },
+    danger = {
+      lines = { { id = "danger_default", text = "Possibly. Or my heart has slowed down now that I have some friendly company. I ought to have used a pendulum." } },
+      choices = {
+        { text = "I'll watch the path while you count.", next = "BACK" },
+      },
+    },
+    goods = {
+      lines = { { id = "goods_default", text = "Every orc in Render's Valley seems to have a split seam. As long as there's a chance I might mend it, the thread and I stay together." } },
+      choices = {
+        { text = "I hope they keep tearing their seams.", next = "BACK" },
+      },
+    },
+    colour = {
+      lines = { { id = "colour_default", text = "I'd start with bleach on a scrap from the hem. If the cloth survives, then we can have a very interesting conversation about blue." } },
+      choices = {
+        { text = "I'll start with a scrap, then.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    blackrock = { { id = "tp_blackrock", text = "When a Blackrock orc says a seam will hold, he means he's about to pull it apart to prove it." } },
+    _none = { { id = "tp__none", text = "My information about the world outside this valley is sadly out of date." } },
+  },
+}

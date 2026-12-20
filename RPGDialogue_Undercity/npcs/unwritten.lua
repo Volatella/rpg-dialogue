@@ -1866,3 +1866,62 @@ P:NPC {
     _none = { { id = "tp__none_x", text = "I don't know that one! Ask the rats. They know everything." } },
   },
 }
+
+-- Sir Malory Wheeler
+P:NPC {
+  key = "uc_wheeler", id = TODO_NPC("Sir Malory Wheeler"), name = "Sir Malory Wheeler", title = "Arathi Basin Battlemaster",
+  race = "Scourge", gender = "male", bible = "bibles/townsfolk.md", role = "soldier", tier = "service",
+  communities = { "undercity" }, temper = { "formal", "proud" }, values = { "duty", "order" },
+  notices = { "race", "class" },
+  impression = {
+    first = "He treats a muddy farm as a knight's charge.",
+    third = "{name} discussed the defence of Arathi Basin with Sir Malory Wheeler.",
+  },
+  greetings = {
+    { id = "g_default", text = "You may dispense with the bow. A willingness to stand in a farmyard will suffice." },
+    { id = "g_back", when = { metBefore = true }, text = "Have you reconsidered the merits of a posting in the country?" },
+  },
+  notice = {
+    { id = "n_race", cat = "race", when = { race = "Scourge" }, text = "Between us, I find the smell of turned earth rather more agreeable from this side of it." },
+    { id = "n_class", cat = "class", when = { class = "WARRIOR" }, text = "That fine armour will look quite different after a morning in the Basin, warrior." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = { { id = "hello_default", text = "The Defilers require volunteers for Arathi Basin. I find that if I lead with the blacksmith's forge I get a dozen hands, whereas the farm seldom draws more than two." } },
+      again = {
+        { id = "h_again1", text = "You have my attention for a little longer." },
+        { id = "h_again2", text = "Shall we consider another posting?" },
+      },
+      choices = {
+        { text = "I'd take the farm.", next = "farm" },
+        { text = "What makes the forge so popular?", next = "forge" },
+        { text = "Sign me up for Arathi Basin.", next = "BUSINESS" },
+        { text = "Good day, Sir Malory.", next = "END" },
+      },
+    },
+    farm = {
+      lines = { { id = "farm_default", text = "An excellent choice. You will have a flag, a fine view of the approaches and ample time to wonder why your comrades have ridden away." } },
+      choices = {
+        { text = "Would you send them back?", next = "aid" },
+        { text = "I can keep my own company.", next = "BACK" },
+      },
+    },
+    aid = {
+      lines = { { id = "aid_default", text = "At the first word of trouble. Send that word before the flag changes hands, if you would be so kind. Retaking a farm is murder on the boots." } },
+      choices = {
+        { text = "I'll call as soon as I see trouble.", next = "BACK" },
+      },
+    },
+    forge = {
+      lines = { { id = "forge_default", text = "It stands at the heart of the Basin. Every passing enemy can be relied upon to pay a visit, which appeals to a certain kind of volunteer." } },
+      choices = {
+        { text = "I'll take that into consideration.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    forsaken = { { id = "tp_forsaken", text = "We have a use for everyone in the Undercity. Even a knight who has mislaid his horse can find a willing infantryman." } },
+    _none = { { id = "tp__none", text = "I fear you've mistaken the extent of my commission." } },
+  },
+}

@@ -758,3 +758,68 @@ P:NPC {
     _none = { { id = "tp_none", text = "No idea, but I'll look it up, if you let me forget the doom weed." } },
   },
 }
+
+-- Deathguard Abraham
+P:NPC {
+  key = "tir_abraham", id = TODO_NPC("Deathguard Abraham"), name = "Deathguard Abraham",
+  race = "Scourge", gender = "male", bible = "bibles/roads.md", role = "guard", tier = "service",
+  communities = { "brill" }, temper = { "suspicious", "patient" }, values = { "discipline", "vigilance" },
+  notices = { "class", "race" },
+  impression = {
+    first = "He knows the local dead by their footsteps.",
+    third = "{name} met Deathguard Abraham on watch in Tirisfal.",
+  },
+  greetings = {
+    { id = "g_default", text = "Walk a few more paces, if you please. I want to hear something." },
+    { id = "g_back", when = { metBefore = true }, text = "I picked out your step a good way off this time." },
+  },
+  notice = {
+    { id = "n_class", cat = "class", when = { class = "HUNTER" }, text = "A hunter would know how long it takes to set a crossbow after a miss. I count that time in strides." },
+    { id = "n_race", cat = "race", when = { race = "Scourge" }, text = "One advantage of our condition is that a long watch costs very little in boot leather, provided we stand still." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = { { id = "hello_default", text = "Every corpse on my stretch of road has a particular way of walking. I've learned most of them. It's the steady tread of several sound pairs of feet together that brings my axe out." } },
+      again = {
+        { id = "h_again1", text = "The road is quiet enough for another word." },
+        { id = "h_again2", text = "Stand on the grass while we talk, please." },
+      },
+      choices = {
+        { text = "You expect a Scarlet patrol?", next = "march" },
+        { text = "You could tell one corpse from another in the fog?", next = "step" },
+        { text = "I'd have kept the crossbow ready.", next = "bow", when = { class = "HUNTER" } },
+        { text = "I'll let you listen.", next = "END" },
+      },
+    },
+    march = {
+      lines = { { id = "march_default", text = "The Crusade likes to march in time. It's very stirring, especially for those of us with a little soil left in our ears." } },
+      choices = {
+        { text = "How much warning does that give you?", next = "warning" },
+        { text = "At least they're considerate.", next = "BACK" },
+      },
+    },
+    warning = {
+      lines = { { id = "warning_default", text = "Enough to decide which side of the road to be on. If the rhythm breaks before I see them, I know they've seen me first." } },
+      choices = {
+        { text = "I'll remember that when the marching stops.", next = "BACK" },
+      },
+    },
+    step = {
+      lines = { { id = "step_default", text = "One fellow drags his left heel every third step. For a month I thought it was a loose joint. Then he emptied a pebble out of his boot and ruined all my work." } },
+      choices = {
+        { text = "You'll have to learn his new step.", next = "BACK" },
+      },
+    },
+    bow = {
+      lines = { { id = "bow_default", text = "So would I in a clear field. Here the mist sometimes parts just in time for a man to knock on your forehead with his mace." } },
+      choices = {
+        { text = "I see the virtue of an axe.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    scarlet_crusade = { { id = "tp_scarlet_crusade", text = "I'd be obliged if the Crusade kept to their hymns. The singing carries even farther than the boots." } },
+    _none = { { id = "tp__none", text = "Whatever it is, I haven't heard it coming up this road." } },
+  },
+}

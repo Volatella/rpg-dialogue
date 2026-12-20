@@ -149,3 +149,79 @@ P:NPC {
     _none = { { id = "tp_none", text = "Pal, I'm a hostage, not an information broker, so ask me again when I'm free and charging." } },
   },
 }
+
+-- Heralath Fallowbrook
+P:NPC {
+  key = "dg_heralath", id = TODO_NPC("Heralath Fallowbrook"), name = "Heralath Fallowbrook",
+  race = "NightElf", gender = "male", bible = "bibles/razorfen_kraul.md", role = "questgiver", tier = "quest",
+  communities = {}, temper = { "gentle", "weary" }, values = { "love", "duty" },
+  notices = { "class", "race" },
+  impression = {
+    first = "He saves his breath for his wife's name.",
+    third = "{name} heard Heralath Fallowbrook's last request among the thorns of Razorfen Kraul.",
+  },
+  greetings = {
+    { id = "g_default", text = "Come nearer, please. My voice will not carry far." },
+    { id = "g_back", when = { metBefore = true }, text = "I am glad of a little company while I can still speak." },
+  },
+  notice = {
+    { id = "n_class", cat = "class", when = { class = "DRUID" }, text = "You can feel it too, druid. Even here the roots are reaching for the light." },
+    { id = "n_race", cat = "race", when = { race = "NightElf" }, text = "For a moment I thought I heard the leaves of Teldrassil in your step." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      narr = "His fingers close against the bare place at his throat.",
+      lines = {
+        { id = "hello_default", text = "I sent a warning out of the Kraul with a brave dwarf. There is one more message I would send, if any road of yours leads to Darnassus." },
+        { id = "hello_pendant", when = { questActive = TODO_QUEST("Mortality Wanes") }, tags = { "news" }, text = "The quilboar took the pendant that bound us. If you find it, please take it to Treshala Fallowbrook on the Tradesmen's Terrace in Darnassus." },
+      },
+      again = {
+        { id = "h_again1", text = "I can manage a few more words." },
+        { id = "h_again2", text = "Stay where I can see you, please." },
+      },
+      choices = {
+        { text = "Who waits for you in Darnassus?", next = "wife" },
+        { text = "What warning did the dwarf carry?", next = "dwarf" },
+        { text = "What brought you into the thorns?", next = "thorns" },
+        { text = "May I say a prayer to Elune for you?", next = "prayer", when = { class = "PRIEST" } },
+        { text = "May Elune watch over you, Heralath.", next = "END" },
+      },
+    },
+    wife = {
+      lines = { { id = "wife_default", text = "Treshala, my wife. When I came home from a long journey she would let me tell the whole of it before asking why I had forgotten to eat." } },
+      choices = {
+        { text = "What should I tell her?", next = "tell" },
+        { text = "She sounds as though she knows you well.", next = "BACK" },
+      },
+    },
+    tell = {
+      lines = { { id = "tell_default", text = "Tell her the truth of how I died. And if she asks whether I lay here alone at the end, tell her that you stayed to hear me." } },
+      choices = {
+        { text = "I'll tell her I stayed.", next = "BACK", reply = "Then you have given us both a kindness." },
+      },
+    },
+    dwarf = {
+      lines = { { id = "dwarf_default", text = "Henrig Lonebrow went to warn Falfindel Waywarder in Thalanaar. Charlga is stirring the quilboar, and the thorns will not hold them here." } },
+      choices = {
+        { text = "I hope he made it through.", next = "BACK" },
+      },
+    },
+    thorns = {
+      lines = { { id = "thorns_default", text = "I came seeking some trace of Agamaggan, the great boar who fell fighting the Legion. I wanted to learn what had twisted the life here so deeply." } },
+      choices = {
+        { text = "Your work deserves to be remembered.", next = "BACK" },
+      },
+    },
+    prayer = {
+      lines = { { id = "prayer_default", text = "Please do. I have been trying to recall the words, and each time I come to the part about the moon rising I see her face instead." } },
+      choices = {
+        { text = "Then hold that thought, and let me say the words.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    elune = { { id = "tp_elune", text = "The moon shines over Darnassus even when I cannot see her here. That is comfort enough." } },
+    _none = { { id = "tp__none", text = "Forgive me. I have little breath left, and there is one thing I must say first." } },
+  },
+}

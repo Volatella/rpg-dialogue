@@ -520,3 +520,83 @@ P:NPC {
     _none = { { id = "tp_none", text = "I dinnae know that one, sorry! Langarr might, if ye can get a word out o' him." } },
   },
 }
+
+-- Mountaineer Gravelgaw
+P:NPC {
+  key = "lm_gravelgaw", id = TODO_NPC("Mountaineer Gravelgaw"), name = "Mountaineer Gravelgaw",
+  race = "Dwarf", gender = "male", bible = "bibles/valley_patrols.md", role = "soldier", tier = "quest",
+  communities = { "thelsamar" }, temper = { "watchful", "blunt" }, values = { "duty", "loyalty" },
+  notices = { "class", "soldier" },
+  impression = {
+    first = "He saves a pebble for each hour his patrol gains.",
+    third = "{name} spoke with Mountaineer Gravelgaw about holding the Valley of Kings.",
+  },
+  greetings = {
+    { id = "g_default", text = "Keep your voice down a wee bit. I want to hear what's moving in those hills." },
+    { id = "g_back", when = { metBefore = true }, text = "Glad to have another pair of eyes on the Stonesplinters, {g:lad|lass}." },
+  },
+  notice = {
+    { id = "n_class", cat = "class", when = { class = "ROGUE" }, text = "A quiet step like yours could get close enough to hear which trogg gives the orders." },
+    { id = "n_soldier", cat = "soldier", when = { class = "WARRIOR" }, text = "Ye look strong enough to meet a skullthumper head on. Keep a little in reserve for the one behind him." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      narr = "He rolls a handful of small stones from one palm to the other.",
+      lines = {
+        { id = "hello_default", text = "The Stonesplinters come out of the hills in little knots. Scatter one and ye've bought the next patrol an hour to eat and sleep. An hour is worth fighting for down here." },
+        { id = "hello_defense", when = { questActive = TODO_QUEST("In Defense of the King's Lands") }, tags = { "news" }, text = "Cobbleflint knows the ground. If you're after the skullthumpers and seers, look to the southern hills and keep an eye above ye." },
+        { id = "hello_watch", when = { class = "ROGUE" }, text = "A rogue might read the tracks around the guard tower better than the rest of us. I'd be glad of a second opinion." },
+      },
+      again = {
+        { id = "h_again1", text = "I can spare a few more words before the next watch." },
+        { id = "h_again2", text = "Go on, I'm listening for two things at once." },
+      },
+      choices = {
+        { text = "Is that what the stones are for?", next = "time" },
+        { text = "How do I tell which ones are seers?", next = "seer" },
+        { text = "Who's coming to relieve you?", next = "relief" },
+        { text = "What do you make of the tracks by the tower?", next = "tracks", when = { class = "ROGUE" } },
+        { text = "I'll keep an eye on the hills.", next = "END" },
+      },
+    },
+    time = {
+      big = true,
+      lines = { { id = "time_default", text = "Aye, one for each hour we buy. When I pass them to the next watch, do ye suppose I tell them to sleep or to push farther up the hill?" } },
+      choices = {
+        { text = "Let them sleep. A tired sentry misses things.", next = "BACK", reply = "Aye, and a rested one can hear a loose stone from halfway up the slope.", fx = { align = { order = 1 } } },
+        { text = "Push on before the troggs regroup.", next = "BACK", reply = "Wallbang would agree with ye. He'd be up there before I finished counting.", fx = { align = { order = -1 } } },
+        { text = "I'd let the next watch decide.", next = "BACK" },
+      },
+    },
+    seer = {
+      lines = { { id = "seer_default", text = "Watch the one the others make room for. If he hangs back while the skullthumpers run at ye, don't give him a clear view of your back." } },
+      choices = {
+        { text = "What cover is there on the slope?", next = "cover" },
+        { text = "I'll watch the gaps between them.", next = "BACK" },
+      },
+    },
+    cover = {
+      lines = { { id = "cover_default", text = "Look for the big slabs where the frost has split the rock. A dwarf can duck behind one. If ye're taller, ye may have to get those fine knees dirty." } },
+      choices = {
+        { text = "A little mud never hurt anyone.", next = "BACK" },
+      },
+    },
+    relief = {
+      lines = { { id = "relief_default", text = "We were counting on lads from the Alliance front. Every time I ask for names I get a letter about how hard the fighting is. I've stopped asking in front of the others." } },
+      choices = {
+        { text = "I can spare a few hours on the line.", next = "BACK" },
+      },
+    },
+    tracks = {
+      lines = { { id = "tracks_default", text = "A single set comes down every night and turns back just shy of the light. Can ye tell if it's the same pair of feet? I'd sleep better knowing whether we've one bold scout or a whole troop learning the road." } },
+      choices = {
+        { text = "I'll look for a nick in the prints.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    troggs = { { id = "tp_troggs", text = "A Stonesplinter can climb a face of rock that would turn a ram back. Never trust a high ledge to guard your flank." } },
+    _none = { { id = "tp__none", text = "I've had precious little news that didn't come down from the southern hills." } },
+  },
+}

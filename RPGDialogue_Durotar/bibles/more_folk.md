@@ -100,3 +100,9 @@ Sources: warcraft.wiki.gg pages for Huklah, Rarc, Hraug (Valley of Trials), Wuar
 
 ### What they notice
 - Huklah: cloth casters, worn gear. Rarc: warriors, worn gear. Hraug: shaman, beast pets. Wuark: worn gear, warriors. Ghrawt: beast pets, trolls. Flakk: the tradeless young, thin purses. Dwukk: miners, warriors. Harruk: hunters without a beast, raptors. Kitha: voidwalkers, priests. Mukdrak: goblins, miners. Rawrk: battered gear, healers. Ophek: imps, shaman. Furl: the green, needleworkers. K'waii: orcs, thin purses. Trayexir: orcs, rogues. Tai'tasi: alchemists, hunters. Miao'zan: herbalists, priests and shaman. Zansoa: tauren, cooks. Kali Remik: beast pets, druids. Frezza: mages and warlocks, tauren. Snurk: women, hunters.
+
+## Raider Kerr (`dur_kerr`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Raider_Kerr) — Orc patrolling between the Valley of Trials and Razor Hill. Jhash describes their flanks and the argument over snoring in this file.
+- Quests — No Classic quest used. Leave the later escort out.
+- Voice — The quieter rider. He notices recruits and wolf handlers. His defence of snoring answers Jhash.

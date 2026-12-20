@@ -989,3 +989,70 @@ P:NPC {
     _none = { { id = "tp_none", text = "Hmm, I don't know that one, and there's no gear in it for me to take apart! Ask Grimnur; he knows everything that's not about gadgets." } },
   },
 }
+
+-- Buliwyf Stonehand
+P:NPC {
+  key = "if_buliwyf", id = TODO_NPC("Buliwyf Stonehand"), name = "Buliwyf Stonehand", title = "Weapon Master",
+  race = "Dwarf", gender = "male", bible = "bibles/wards_cavern.md", role = "trainer", tier = "service",
+  communities = { "ironforge" }, temper = { "patient", "quiet" }, values = { "discipline", "craft" },
+  notices = { "class", "trade" },
+  impression = {
+    first = "He can tell where a blow will land by the heels.",
+    third = "{name} studied footwork with Buliwyf Stonehand at Timberline Arms.",
+  },
+  greetings = {
+    { id = "g_default", text = "There's room to swing an axe here if ye give Bixi a little space." },
+    { id = "g_back", when = { metBefore = true }, text = "Let's see if those feet remembered what we spoke of." },
+    { id = "g_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "I saved a good bit of chalk for ye, {name}." },
+  },
+  notice = {
+    { id = "n_class", cat = "class", when = { class = "WARRIOR" }, text = "A warrior gets used to the weight of a shield. Try that stroke without one and see which way ye lean." },
+    { id = "n_trade", cat = "trade", when = { class = "HUNTER" }, text = "A hunter's gun tells me plenty about the owner. I look at the wear on the stock first." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = { { id = "hello_default", text = "Bixi teaches the dagger and the crossbow here. Come to me for axes, maces, guns or a good pair of fighting fists. Whichever ye fancy, start by putting a heel on that chalk mark." } },
+      again = {
+        { id = "h_again1", text = "Ye can rest that arm a bit." },
+        { id = "h_again2", text = "Ask away while I mark the floor again." },
+      },
+      choices = {
+        { text = "I'd expected you to look at my hands.", next = "chalk" },
+        { text = "Bixi speaks well of your work with axes.", next = "bixi" },
+        { text = "What does the wear on a gunstock tell you?", next = "stock", when = { class = "HUNTER" } },
+        { text = "I'd like to train with a weapon.", next = "BUSINESS" },
+        { text = "I'll leave the floor clear.", next = "END" },
+      },
+    },
+    chalk = {
+      lines = { { id = "chalk_default", text = "Your hands can make a poor swing look fine for a moment. Your feet tell me where ye'll end up if the blow misses." } },
+      choices = {
+        { text = "And where should I end up?", next = "miss" },
+        { text = "I'll watch my heels.", next = "BACK" },
+      },
+    },
+    miss = {
+      lines = { { id = "miss_default", text = "Near enough to strike again and steady enough to duck. Now try it slowly, and when ye can stop the axe anywhere ye please, we'll put some speed on it." } },
+      choices = {
+        { text = "I'll start slowly, then.", next = "BACK" },
+      },
+    },
+    bixi = {
+      lines = { { id = "bixi_default", text = "She once put a practice dagger through the loop on my axe belt at ten paces. I was holding it very still at the time." } },
+      choices = {
+        { text = "I think I'd have flinched.", next = "BACK", reply = "I did, but only after she told me she'd been aiming for the buckle." },
+      },
+    },
+    stock = {
+      lines = { { id = "stock_default", text = "If the wood's worn smooth in one place, ye bring it up to the same cheek the same way each time. That's half the work of shooting straight." } },
+      choices = {
+        { text = "I'll check mine before I leave.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    ironforge = { { id = "tp_ironforge", text = "The ringing from the Great Forge keeps a fine time for drill. Even the new lads fall into step with it." } },
+    _none = { { id = "tp__none", text = "I'll leave that to a better teacher. There's always something to learn in this ward." } },
+  },
+}

@@ -1906,3 +1906,91 @@ P:NPC {
     _none = { { id = "tp_none", text = "That is a matter for the living. Ask in Bloodhoof Village." } },
   },
 }
+
+-- Seer Wiserunner
+P:NPC {
+  key = "mul_wiserunner", id = TODO_NPC("Seer Wiserunner"), name = "Seer Wiserunner",
+  race = "Tauren", gender = "male", bible = "bibles/mulgore.md", role = "questgiver", tier = "quest",
+  communities = { "bloodhoof" }, temper = { "quiet", "patient" }, values = { "wisdom", "tradition" },
+  notices = { "class", "hour" },
+  impression = {
+    first = "He waits for the echo before answering.",
+    third = "{name} met Seer Wiserunner, who receives those who follow the wolf from Bloodhoof.",
+  },
+  greetings = {
+    { id = "g_default", text = "Let your eyes grow used to the shade. We have time." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back, {name}. What have you seen on the plains since we last spoke?" },
+    { id = "g_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "There is a place beside me where the wind comes through the stone. Come and sit." },
+  },
+  notice = {
+    { id = "n_class", cat = "class", when = { class = "DRUID" }, text = "You know how much nearer the grass is to a beast's eyes. Remember that when you judge the path a wolf takes." },
+    { id = "n_hour", cat = "hour", when = { timeOfDay = "night" }, text = "At night you can hear the hooves of the herds long before you see them on the plain." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "hello_default", text = "A hunter entering this cave looks first for bones. A seeker looks for a wolf. You'd be surprised how often the hunter stays to speak with me." },
+        { id = "hello_vision", when = { questActive = TODO_QUEST("Rite of Vision") }, tags = { "news" }, text = "Zarlman's water has done its work. The wolf has brought you from the fire at Bloodhoof to my door, and now you must choose where to set your own feet." },
+        { id = "hello_wisdom", when = { questActive = TODO_QUEST("Rite of Wisdom") }, tags = { "news" }, text = "Go east of Thunder Bluff to Red Rocks. The Ancestral Spirit waits among the graves, and the gnolls have no reverence for that ground." },
+        { id = "hello_blessing", when = { questDone = TODO_QUEST("Rite of Wisdom") }, tags = { "news" }, text = "The ancestors have given you their blessing. Of all the sounds that reach you from the bluffs, which would you most miss if it fell silent?" },
+      },
+      again = {
+        { id = "h_again1", text = "We can talk until the light leaves the mouth of the cave." },
+        { id = "h_again2", text = "What else followed you up the hill?" },
+      },
+      choices = {
+        { text = "How does a wolf choose its path?", next = "wolf" },
+        { text = "What awaits me at Red Rocks?", next = "rocks" },
+        { text = "Your voice carries a long way in here.", next = "cave" },
+        { text = "I lost sight of the wolf by the fire.", next = "fire", when = { questActive = TODO_QUEST("Rite of Vision") } },
+        { text = "I'd miss the sound of the lifts.", next = "bluff", when = { questDone = TODO_QUEST("Rite of Wisdom") } },
+        { text = "I should be on my way, Seer.", next = "END" },
+      },
+    },
+    wolf = {
+      big = true,
+      lines = { { id = "wolf_default", text = "A wolf looks back to see who is still with it. Two hunters set out for this cave once, and the faster arrived alone while the other waited for a limping brave. Which would you choose to lead a hunt?" } },
+      choices = {
+        { text = "I'd choose the one who waited for the others.", next = "BACK", reply = "And on a long march, even the slowest hunter would have followed you gladly.", fx = { align = { honor = 1 } } },
+        { text = "The swiftest should lead. The rest must keep pace.", next = "BACK", reply = "A swift scout is a fine thing. A chief must turn around once in a while.", fx = { align = { honor = -1 } } },
+        { text = "I'd like to meet them both first.", next = "BACK" },
+      },
+    },
+    rocks = {
+      lines = { { id = "rocks_default", text = "The dead who stood for Thunder Bluff have a blessing to give. Some young ones go there hoping to hear what the ancestors can do for them." } },
+      choices = {
+        { text = "What should they listen for?", next = "burden" },
+        { text = "I'll approach the graves with care.", next = "BACK" },
+      },
+    },
+    burden = {
+      lines = { { id = "burden_default", text = "Listen for the duty they lay upon you. When a child sleeps safely on the bluffs, someone is keeping watch below. In time that someone will be you." } },
+      choices = {
+        { text = "I'll remember the watch below.", next = "BACK" },
+      },
+    },
+    cave = {
+      lines = { { id = "cave_default", text = "Try counting the echoes of a single word. Most hear two, then begin to tell me so just as the third comes back." } },
+      choices = {
+        { text = "I'll keep still for the third one.", next = "BACK" },
+      },
+    },
+    fire = {
+      lines = { { id = "fire_default", text = "You found me all the same. Sometimes the last glimpse of a tail among the grasses gives you enough to go on. Tell Zarlman where you lost it when you next see him." } },
+      choices = {
+        { text = "I was afraid I'd failed the rite.", next = "BACK", reply = "You stood by the fire, drank the water and found the cave. What more could the wolf have asked of you?" },
+      },
+    },
+    bluff = {
+      lines = { { id = "bluff_default", text = "So would I. The creak carries down to the plain, and even in a fog a weary traveller knows which way is home." } },
+      choices = {
+        { text = "I hadn't thought of the sound reaching so far.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    earth_mother = { { id = "tp_earth_mother", text = "When I thank the Earth Mother at dusk I name one thing I nearly passed by that day. Some nights it takes a while." } },
+    _none = { { id = "tp__none", text = "You have brought me a question for which the cave gives back only my own voice." } },
+  },
+}
