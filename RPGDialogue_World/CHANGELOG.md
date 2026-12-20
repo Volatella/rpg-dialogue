@@ -2,6 +2,10 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.75.0 (2026-12-20): The Roads Between Us
+- Eight favors connect 24 people across both factions. Each outcome has a different letter and a conversation with someone who saw what happened. The writers have 56 responses to your replies, including ones specific to your class, race or profession.
+- **Restart the game fully after updating** to load the new `favors.lua` file.
+
 ## 1.74.0 (2026-12-19): Words in Their Own Mouths
 - NPC answers no longer echo the player's question in one stock shape.
 

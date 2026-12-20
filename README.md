@@ -6,7 +6,7 @@ Everything is pre-written and ships with the addon. Nothing is sent anywhere, an
 
 ## Install
 
-Download the latest zip from the [Releases page](https://github.com/Kaiybo/rpg-dialogue/releases) and unzip it into `World of Warcraft/<your Forever folder>/Interface/AddOns/`. Restart the game fully (not `/reload`) the first time and after any update that adds new folders.
+Download the latest zip from the [Releases page](https://github.com/Volatella/rpg-dialogue/releases) and unzip it into `World of Warcraft/<your Forever folder>/Interface/AddOns/`. Fully restart the game on first install and whenever an update adds files or folders. Version 0.138.0 adds a file to the World pack.
 
 Or, from a copy of this repository, copy these folders into `World of Warcraft/<your Forever folder>/Interface/AddOns/`:
 
@@ -77,6 +77,23 @@ The shared World pack loads at login. Zone packs load as you travel and stay in 
 - Click the book on your screen to open the journal. You can drag the book or hide it in settings. Search **People** or **Heard of** for a quote you remember, even if you've since logged in somewhere else. Quotes saved before 0.136.0 may still need the speaker's zone pack to load.
 - **Stories** keeps track of unfinished favors and decisions. Try talking to Galgar after Galgar's Cactus Apple Surprise in Durotar. These favors stay in the addon's journal and can change how people feel about you. They grant no game items or experience.
 - `/rpgd` lists every command. `/rpgd settings` opens the settings.
+
+### The Roads Between Us
+
+Ask one of these people about a favor. You can hear them out and leave it for another day. If you accept, **Journal → Stories** shows where to go and who needs your answer. Search for a name, place or phrase to see the whole entry. Keep the World pack and both zones enabled.
+
+| Faction | Level | Start with | Travel to |
+| --- | ---: | --- | --- |
+| Alliance | 8 | Innkeeper Farley in Goldshire | Saldean's Farm, Westfall |
+| Alliance | 8 | Ragnar Thunderbrew in Kharanos | Thelsamar, Loch Modan |
+| Alliance | 8 | Denalan at Lake Al'Ameth | Auberdine, Darkshore |
+| Alliance | 18 | Guard Parker on the road to Duskwood in Redridge | Darkshire, Duskwood |
+| Horde | 6 | Master Gadrin in Sen'jin Village | Valley of Wisdom, Orgrimmar |
+| Horde | 6 | Harken Windtotem in Bloodhoof Village | Hunter Rise, Thunder Bluff |
+| Horde | 9 | Takrin Pathseeker in Razor Hill | The Crossroads, The Barrens |
+| Horde | 10 | Magistrate Sevren in Brill | The Sepulcher, Silverpine Forest |
+
+Once you've reported back, look in **Stories** for someone who has news. If letters are enabled, check the **Letters** tab at a mailbox later. Delivery takes at least half an hour and letters arrive at most once an hour. Reply, then visit the writer to hear what they made of your answer.
 
 ### Keyboard and gamepad
 

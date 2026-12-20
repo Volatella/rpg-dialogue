@@ -254,8 +254,35 @@ end
 kinds.Claim = simpleKind("claims")
 kinds.Topic = simpleKind("topics")
 kinds.Book = simpleKind("books")
-kinds.Errand = simpleKind("errands")
-kinds.Letter = simpleKind("letters")
+local registerErrand = simpleKind("errands")
+function kinds.Errand(pack, def)
+  registerErrand(pack, def)
+  Data.errandsByNpc = nil
+  if not def.id or not def.witness then return end
+  for _, a in ipairs(def.answers or {}) do
+    if a.echo and a.id then
+      a.echo.once = true
+      indexLine(a.echo, "errand:" .. def.id .. "." .. a.id, def.witness, "line")
+    end
+  end
+end
+-- Only letters with a spoken response enter the NPC index.
+Data.responsesByNpc = {}
+local registerLetter = simpleKind("letters")
+function kinds.Letter(pack, def)
+  registerLetter(pack, def)
+  if not def.id or not def.npc then return end
+  for _, reply in ipairs(def.replies or {}) do
+    if reply.id and reply.response then
+      local line = { text = reply.response, once = true, priority = 110 }
+      indexLine(line, "letter:" .. def.id .. "." .. reply.id, def.npc, "line")
+      def._responses = def._responses or {}
+      def._responses[reply.id] = line
+      Data.responsesByNpc[def.npc] = Data.responsesByNpc[def.npc] or {}
+      Data.responsesByNpc[def.npc][def.id] = def
+    end
+  end
+end
 local registerTown = simpleKind("towns")
 function kinds.Town(pack, def)
   registerTown(pack, def)
@@ -475,6 +502,12 @@ end
 local function enabled(entry)
   local s = ns.db and ns.db.settings.packs or {}
   return s[entry.id] ~= false
+end
+
+-- An errand can lead to another zone. Check the manifest without loading that zone.
+function Packs.Available(name)
+  local entry = Packs.byAddon[name]
+  return entry and enabled(entry) and entry.format <= Packs.FORMAT and C.IsAddOnEnabled(name)
 end
 
 function Packs.LoadAddon(name)

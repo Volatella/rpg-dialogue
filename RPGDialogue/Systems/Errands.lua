@@ -22,13 +22,54 @@ local function answerFor(def, id)
   end
 end
 
+-- The World pack carries messages across logins. Index the speakers lazily so
+-- opening an unrelated NPC costs one lookup, even as zone packs add favors.
+local function forNpc(key)
+  local data = ns.Data
+  if not data.errandsByNpc then
+    local index = {}
+    local function link(npc, def)
+      if not npc then return end
+      index[npc] = index[npc] or {}
+      index[npc][def.id] = def
+    end
+    for _, def in pairs(data.errands) do
+      link(def.npc, def)
+      link(def.need and def.need.talk, def)
+      link(def.witness, def)
+    end
+    data.errandsByNpc = index
+  end
+  return data.errandsByNpc[key]
+end
+
+-- A third speaker can have news after the player reports back. Leave the
+-- line pending until the conversation actually displays it.
+function Errands.News(key)
+  local list = forNpc(key)
+  if not list then return end
+  for id, def in pairs(list) do
+    if def.witness == key then
+      local r = rec(id)
+      local a = r and r.done and answerFor(def, r.answer)
+      local line = a and a.echo
+      if line and not ns.char.onceSeen[line._gid] and not ns.char.seen[line._gid] then return line end
+    end
+  end
+end
+
+local function available(def, ctx, env)
+  local pack = def.need and def.need.pack
+  return (not pack or ns.Packs.Available(pack)) and ns.Conditions.Eval(def.when, ctx, env)
+end
+
 -- Is the requirement met? Returns ok, progress text.
 function Errands.Met(def)
   local need = def.need or {}
   if need.talk then
     local r = rec(def.id)
     local npc = ns.Data.npcs[need.talk]
-    return answerFor(def, r and r.answer) ~= nil, npc and npc.name or need.talk
+    return answerFor(def, r and r.answer) ~= nil, need.destination or (npc and npc.name) or need.talk
   end
   if need.visit then
     local t = ns.char.places and ns.char.places[need.visit]
@@ -58,17 +99,28 @@ end
 -- Errand choices for an NPC right now: offers, messages and hand-ins.
 function Errands.ChoicesFor(info, ctx, env)
   local out = {}
-  if not info.key then return out end
-  for id, def in pairs(ns.Data.errands) do
+  local list = info.key and forNpc(info.key)
+  if not list then return out end
+  for id, def in pairs(list) do
     local r = rec(id)
     if def.npc == info.key then
       if not r then
-        if ns.Conditions.Eval(def.when, ctx, env) then
-          out[#out + 1] = { text = def.offerChoice or L.ERRAND_ASK, errand = id, action = "offer" }
+        if env.askingFavor == id then
+          out[#out + 1] = { text = def.acceptChoice, errand = id, action = "offer", order = 1 }
+          out[#out + 1] = { text = L.ERRAND_LATER, errand = id, action = "later", order = 2 }
+        elseif env.deferredFavor ~= id and available(def, ctx, env) then
+          local flags = env.mem and env.mem.flags
+          out[#out + 1] = { text = def.offerChoice or L.ERRAND_ASK, errand = id,
+            action = def.acceptChoice and "ask" or "offer", quiet = flags and flags["asked:" .. id] }
         end
       elseif not r.done and Errands.Met(def) then
         local a = answerFor(def, r.answer)
         out[#out + 1] = { text = (a and a.doneChoice) or def.doneChoice or L.ERRAND_DONE, errand = id, action = "complete" }
+      end
+    elseif r and r.done and def.witness == info.key and not r.followed then
+      local a = answerFor(def, r.answer)
+      if a and a.echo and ns.char.onceSeen[a.echo._gid] then
+        out[#out + 1] = { text = a.echo.choice, errand = id, action = "follow" }
       end
     elseif r and not r.done and not r.answer and def.need and def.need.talk == info.key then
       for i, a in ipairs(def.answers or {}) do
@@ -88,9 +140,15 @@ function Errands.Act(id, action, env, answer)
   local def = ns.Data.errands[id]
   if not def then return nil end
   local r = rec(id)
-  if r and r.done then return nil end
   local speaker = env.info and env.info.key
   local now = env.now or C.Now()
+  if r and r.done then
+    if action ~= "follow" or not speaker or speaker ~= def.witness or r.followed then return nil end
+    local a = answerFor(def, r.answer)
+    if not a or not a.echo or not ns.char.onceSeen[a.echo._gid] then return nil end
+    r.followed = now
+    return a.echo.reply
+  end
   if action == "answer" then
     local a = answerFor(def, answer)
     if not a or not r or r.answer or not speaker or not def.need or speaker ~= def.need.talk then return nil end
@@ -99,8 +157,19 @@ function Errands.Act(id, action, env, answer)
     return a.reply
   end
   if speaker and speaker ~= def.npc then return nil end
-  if action == "offer" then
+  if action == "ask" then
+    if r or not def.acceptChoice or not available(def, env.ctx, env) then return nil end
+    env.askingFavor = id
+    if env.mem then ns.Effects.Apply({ npcFlag = "asked:" .. id }, env) end
+    return def.offer
+  elseif action == "later" then
+    if env.askingFavor ~= id then return nil end
+    env.askingFavor, env.deferredFavor = nil, id
+    return def.later
+  elseif action == "offer" then
     if r then return nil end
+    if def.acceptChoice and (env.askingFavor ~= id or not available(def, env.ctx, env)) then return nil end
+    env.askingFavor = nil
     local kills = def.need and type(def.need.kill) == "number" and ns.char.deeds["kill:" .. def.need.kill]
     local npc = ns.Data.npcs[def.npc]
     ns.char.errands[id] = {
@@ -109,7 +178,7 @@ function Errands.Act(id, action, env, answer)
       zone = env.ctx and env.ctx.zone,
       offer = ns.Memory.Quote(ns.Tokens.Render(def.offer, env.ctx or {}, env), 512),
     }
-    return def.offer
+    return def.accepted or def.offer
   elseif action == "complete" then
     if not r or not Errands.Met(def) then return nil end
     local a = answerFor(def, r.answer)
@@ -132,12 +201,30 @@ function Errands.Pending()
       local name = r.giver or (npc and npc.name)
       local text = r.offer or (def and def.offer)
       if name and text then
+        local answer = def and def.title and answerFor(def, r.answer)
         out[#out + 1] = { name = name, text = text, zone = r.zone, taken = r.taken or 0, message = r.message,
+          choice = answer and answer.text,
+          title = def and def.title, destination = def and def.need and def.need.destination,
+          home = def and def.home,
           ready = (def and Errands.Met(def)) or (not def and (r.visited or r.answer)) }
       end
     end
   end
   table.sort(out, function(a, b) return a.taken > b.taken end)
+  return out
+end
+
+-- The World definitions remain available after travel. Save just the choice ID.
+function Errands.Finished()
+  local out = {}
+  for id, r in pairs(ns.char.errands or {}) do
+    local def = ns.Data.errands[id]
+    if def and def.title and type(r) == "table" and r.done then
+      local a = answerFor(def, r.answer)
+      if a then out[#out + 1] = { def = def, rec = r, answer = a } end
+    end
+  end
+  table.sort(out, function(a, b) return a.rec.done > b.rec.done end)
   return out
 end
 

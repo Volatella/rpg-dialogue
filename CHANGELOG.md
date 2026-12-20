@@ -2,6 +2,13 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.138.0 (2026-12-20): The Roads Between Us
+
+- **Eight new favors** take you across zone lines, four for each faction. Ask Innkeeper Farley about yesterday's bread or Master Gadrin about a song the children can't finish. Hear the request before you decide whether to help.
+- Choose an answer, take it home and hear how it turned out from a third person. Each of the 16 outcomes has its own letter. Write back and the sender will remember your exact reply on your next visit.
+- **Search Stories** by person, place or something you said. See where to go, who has news and what you wrote back, even after logging in somewhere else.
+- **Restart the game fully after updating.** The World pack adds a new file that `/reload` will miss.
+
 ## 0.137.0 (2026-12-20): A Word in Your Ear
 
 - **Elwynn Forest.** Hear Remy's claim about the gold dust and find a second clue. Talk to Marshal Dughan about the mines and decide whether to put your name to a report. Remy remembers your decision.

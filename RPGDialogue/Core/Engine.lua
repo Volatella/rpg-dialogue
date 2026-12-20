@@ -65,6 +65,11 @@ end
 
 Engine.BEAT_BASE = 480
 
+local function followUp(key)
+  if not key then return end
+  return (ns.Errands and ns.Errands.News(key)) or (ns.Letters and ns.Letters.News(key))
+end
+
 -- slot: "line" | "greeting" | "notice" | "react"
 function Engine.Gather(slot, info, ctx, nodeId)
   local out = {}
@@ -77,6 +82,8 @@ function Engine.Gather(slot, info, ctx, nodeId)
   if slot == "line" then
     if def and def.nodes and def.nodes[nodeId] then add(out, def.nodes[nodeId].lines, own, "own") end
     if not isStart then return out end
+    local news = followUp(info.key)
+    if news then out[#out + 1] = { line = news, base = Engine.BEAT_BASE, src = "followup" } end
     -- Throughline beats for this NPC compete in the opening line, scoring high; pacing
     -- can still hold them back (shown as HELD in /rpgd why).
     if info.key and ns.Threads then
@@ -290,9 +297,12 @@ end
 -- Does this NPC have "something new" (DESIGN.md §3.6)?
 function Engine.HasNews(info, ctx, env)
   local def = info.def
+  local news = followUp(info.key)
+  if news then return true, news._gid end
   if ns.Errands then
-    local nextStep = ns.Errands.ChoicesFor(info, ctx, env)[1]
-    if nextStep then return true, nextStep.errand end
+    for _, step in ipairs(ns.Errands.ChoicesFor(info, ctx, env)) do
+      if not step.quiet then return true, step.errand end
+    end
   end
   if info.key and ns.Threads then
     for _, beat in ipairs(ns.Threads.BeatsFor(info.key)) do

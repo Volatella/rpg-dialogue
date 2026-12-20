@@ -105,7 +105,7 @@ def main():
 
     # ---- pass 1: collect everything --------------------------------------------------
     npcs, pools, generic = {}, [], []
-    defs = {k: {} for k in ("Thread", "Claim", "Topic", "Town", "Origin", "Rumors", "Book", "Errand")}
+    defs = {k: {} for k in ("Thread", "Claim", "Topic", "Town", "Origin", "Rumors", "Book", "Errand", "Letter")}
     arrivals = []
     key_lines, all_lines = {}, {}
     for pack in packs:
@@ -531,6 +531,28 @@ def main():
         for entry in P.arr(tbl.get("quests")):
             if isinstance(entry, LTable) and 1 in entry:
                 check_ref(pack, f, entry.line, "quest", entry[1], f"town {tid} quests")
+    for lid, (pack, tbl, f, line) in defs["Letter"].items():
+        replies = P.arr(tbl.get("replies"))
+        if not any(isinstance(r, LTable) and "response" in r for r in replies):
+            continue
+        if tbl.get("npc") not in npcs:
+            rep.error(pack, f, line, f"letter {lid}: spoken responses need a known writer")
+        seen = set()
+        for reply in replies:
+            if not isinstance(reply, LTable):
+                rep.error(pack, f, line, f"letter {lid}: invalid reply")
+                continue
+            rid = reply.get("id")
+            if not isinstance(rid, str) or not rid.strip() or rid in seen:
+                rep.error(pack, f, reply.line, f"letter {lid}: missing or duplicate reply id {rid!r}")
+                continue
+            seen.add(rid)
+            where = f"letter {lid}.{rid}"
+            check_text(pack, f, reply, where, is_choice=True)
+            check_when(pack, f, reply.line, reply.get("when"), where)
+            check_fx(pack, f, reply.line, reply.get("fx"), where)
+            if "response" in reply:
+                check_text(pack, f, reply, where, text=reply["response"])
     for eid, (pack, tbl, f, line) in defs["Errand"].items():
         if tbl.get("npc") not in npcs:
             rep.error(pack, f, line, f"errand {eid}: npc {tbl.get('npc')!r} isn't defined")
@@ -541,6 +563,14 @@ def main():
         if talk:
             if need["talk"] not in npcs or need["talk"] == tbl.get("npc"):
                 rep.error(pack, f, line, f"errand {eid}: talk needs a second NPC")
+            elif "pack" in need and need["pack"] != npcs[need["talk"]][0].addon:
+                rep.error(pack, f, line, f"errand {eid}: destination pack does not match {need['talk']}")
+            witness = tbl.get("witness")
+            if witness and (witness not in npcs or witness in (need["talk"], tbl.get("npc"))):
+                rep.error(pack, f, line, f"errand {eid}: witness needs a third NPC")
+            if "acceptChoice" in tbl:
+                for k in ("offerChoice", "acceptChoice", "accepted", "later"):
+                    check_text(pack, f, tbl, f"errand {eid}.{k}", is_choice=k.endswith("Choice"), text=tbl.get(k, ""))
             answers = P.arr(tbl.get("answers"))
             if not answers:
                 rep.error(pack, f, line, f"errand {eid}: missing answers")
@@ -557,6 +587,17 @@ def main():
                         rep.error(pack, f, a.line, f"errand {eid}: duplicate answer {a['id']}")
                     seen.add(a["id"])
                 check_fx(pack, f, a.line, a.get("reward"), f"errand {eid}.answer.reward")
+                check_journal(pack, f, a.line, a.get("journal"), f"errand {eid}.answer")
+                echo = a.get("echo")
+                if witness or echo:
+                    if not witness or not isinstance(echo, LTable):
+                        rep.error(pack, f, a.line, f"errand {eid}: each outcome needs a witness and an echo")
+                    else:
+                        for k in ("text", "choice", "reply"):
+                            check_text(pack, f, echo, f"errand {eid}.echo.{k}", is_choice=k == "choice", text=echo.get(k, ""))
+                reward = a.get("reward")
+                if isinstance(reward, LTable) and isinstance(reward.get("letter"), str) and reward["letter"] not in defs["Letter"]:
+                    rep.error(pack, f, a.line, f"errand {eid}: unknown letter {reward['letter']!r}")
         for k in (("offer",) if talk else ("offer", "thanks")):
             if not isinstance(tbl.get(k), str):
                 rep.error(pack, f, line, f"errand {eid}: missing {k} text")
