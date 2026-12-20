@@ -34,6 +34,18 @@ end
 
 function Letters.Def(id) return ns.Data.letters and ns.Data.letters[id] end
 
+-- A writer remembers the answer actually sent, even if the character no
+-- longer qualifies for that reply. Only consume it when the line is heard.
+function Letters.News(key)
+  local defs = ns.Data.responsesByNpc[key]
+  if not defs or not ns.char.letters then return end
+  for id, def in pairs(defs) do
+    local rec = ns.char.letters[id]
+    local line = rec and rec.reply and def._responses[rec.reply]
+    if line and not ns.char.onceSeen[line._gid] and not ns.char.seen[line._gid] then return line end
+  end
+end
+
 -- Who signs it: `from`, else the NPC's name, else the key. The NPC's zone pack is often not
 -- loaded (you read the letter somewhere else), so the name you remember them by comes next.
 function Letters.From(def)
@@ -240,9 +252,10 @@ end
 
 function Letters.Reply(id, index)
   local rec, def = store()[id], Letters.Def(id)
+  if not Letters.Enabled() or not rec or not rec.arrived or rec.reply or rec.burned or not def then return end
   local list = Letters.Replies(id)
   local pick = list and list[index]
-  if not rec or not def or not pick or rec.reply then return end
+  if not pick then return end
   local now = C.Now()
   rec.reply, rec.replyText, rec.replied = pick.id, pick.text, now
   local ctx = ns.Context.New({ spoof = {} })

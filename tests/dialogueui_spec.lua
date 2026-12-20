@@ -205,6 +205,38 @@ local function names(dui)
 end
 
 describe("Inside DialogueUI's window (default)", function()
+  it("lets you hear Farley out and decline without losing the inn's services", function()
+    local dui
+    local ns = Loader.Boot({
+      packs = { "RPGDialogue_World", "RPGDialogue_Elwynn", "RPGDialogue_Westfall" },
+      setup = function(s)
+        s.zone, s.subzone, s.mapID, s.units.player.level = "Elwynn Forest", "Goldshire", nil, 8
+        table.insert(s.addons, { name = "DialogueUI", meta = {}, loaded = true })
+        dui = fakeWindow()
+      end,
+    })
+    Mock.state.gossipOptions = { { gossipOptionID = 77, name = "Browse wares" } }
+    local function pick(text)
+      for _, b in ipairs(dui.buttons) do
+        if b.name:find(text, 1, true) then b.onClickFunc(b); return end
+      end
+      error("missing " .. text)
+    end
+    visit(dui, "Innkeeper Farley")
+    local def = ns.Data.errands.farley_bread
+    pick(def.offerChoice)
+    contains(dui.text, "Salma Saldean")
+    contains(names(dui), def.acceptChoice)
+    contains(names(dui), "Browse wares")
+    pick(ns.L.ERRAND_LATER)
+    contains(dui.text, def.later)
+    eq(ns.char.errands[def.id], nil)
+    ok(not names(dui):find(def.offerChoice, 1, true))
+    eq(dui.log.native, 0)
+    pick("Browse wares")
+    eq(called("SelectOption"), 77)
+  end)
+
   it("keeps both of Thazz'ril's answers in DialogueUI until one is picked", function()
     local dui
     local ns = Loader.Boot({

@@ -22,7 +22,7 @@ local TABS = { "chronicle", "stories", "people", "heard", "sheet", "transcript",
 -- Old page names (saved bindings, macros) land on the page that holds them now.
 local ALIASES = { topics = "heard", deeds = "sheet", threads = "stories" }
 -- Pages with a search box.
-local SEARCHABLE = { chronicle = true, people = true, heard = true }
+local SEARCHABLE = { chronicle = true, people = true, stories = true, heard = true }
 local picking, pickList, pickIndex   -- the origin picker (Myself page)
 local switching   -- true while J.Show clears the search box on a page change
 
@@ -330,11 +330,35 @@ end
 
 -- Stories: the throughlines heard so far, the live ones first.
 local STATE_ORDER = { unfolding = 1, stirring = 2, resolved = 3, soured = 4, faded = 5 }
+-- A match anywhere in a story keeps its title, route and all visible context.
+local function matchingStories(rows, needle)
+  local out, first, hit = {}, 1, false
+  for i = 1, #rows + 1 do
+    local row = rows[i]
+    if not row or row.kind == "section" then
+      if hit then for j = first, i - 1 do out[#out + 1] = rows[j] end end
+      first, hit = i, false
+    end
+    if row and not hit then
+      hit = matches(needle, row.text:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", ""))
+    end
+  end
+  return out
+end
+
 local function stories(add, c)
+  local third = ns.db.settings.journalVoice == "third"
+  local said = third and L.J_ERRAND_SAID_3 or L.J_ERRAND_SAID
+  local wrote = third and L.J_ERRAND_ANSWER_3 or L.J_ERRAND_ANSWER
   for _, favor in ipairs(ns.Errands.Pending()) do
-    add(L.J_ERRAND_FOR:format(favor.name), "section")
-    if favor.zone and favor.zone ~= "" then add(favor.zone, "dim") end
-    if favor.ready then add(L.J_ERRAND_RETURN:format(favor.name), "place") end
+    add(favor.title or L.J_ERRAND_FOR:format(favor.name), "section")
+    if favor.home then add(favor.home, "dim")
+    elseif favor.zone and favor.zone ~= "" then add(favor.zone, "dim") end
+    if favor.ready then
+      if favor.destination then add(favor.destination, "dim") end
+      if favor.choice then add(said:format(favor.choice), "note") end
+      add(L.J_ERRAND_RETURN:format(favor.name), "place")
+    elseif favor.destination then add(L.J_ERRAND_TALK:format(favor.destination), "place") end
     add(favor.message or favor.text, "note")
   end
   local list = {}
@@ -378,6 +402,39 @@ local function stories(add, c)
         local npc = ns.Data.npcs[e.b.npc]
         local who = (c.npc[e.b.npc] and c.npc[e.b.npc].name) or (npc and npc.name) or e.b.npc
         add(DIM .. L.J_STORY_BEAT:format(who, when(e.at)) .. "|r " .. NOTE .. "\"" .. ns.Tokens.Render(e.b.text or "", ctx, { info = { name = who } }) .. "\"|r", "note")
+      end
+    end
+  end
+  for _, e in ipairs(ns.Errands.Finished()) do
+    local def, r, a = e.def, e.rec, e.answer
+    add(def.title, "section")
+    add(L.J_ERRAND_FINISHED:format(when(r.done)), "place")
+    if def.home and def.need.destination then add(def.home .. "  /  " .. def.need.destination, "dim") end
+    add(voiceText(a.journal, ctx) or a.doneChoice)
+    add(said:format(a.text), "note")
+    local id = a.reward and a.reward.letter
+    local letter, record = ns.Data.letters[id], c.letters and c.letters[id]
+    if letter and record and record.arrived and not record.burned then
+      local writer = ns.Letters.From(letter)
+      add(L.J_ERRAND_LETTER:format(writer, letter.subject), "dim")
+      if record.replyText then add(wrote:format(record.replyText), "note") end
+      local response = letter._responses and letter._responses[record.reply]
+      if response then
+        if c.onceSeen[response._gid] then add(L.J_ERRAND_ECHO:format(writer, response.text), "note")
+        else add(L.J_ERRAND_NEWS:format(writer), "place") end
+      end
+    end
+    if a.echo then
+      local witness = c.npc[def.witness]
+      local name = (witness and witness.name) or def.witnessName or def.witness
+      if c.onceSeen[a.echo._gid] then
+        add(L.J_ERRAND_ECHO:format(name, a.echo.text), "note")
+        if r.followed then
+          add(said:format(a.echo.choice), "note")
+          add(L.J_ERRAND_ECHO:format(name, a.echo.reply), "note")
+        end
+      else
+        add(L.J_ERRAND_NEWS:format(name) .. (def.witnessPlace and " · " .. def.witnessPlace or ""), "place")
       end
     end
   end
@@ -668,7 +725,8 @@ function J.Blocks(tab, search)
     if #out == 0 then add((search and search ~= "") and L.J_NO_MATCH or L.J_NOBODY, "empty") end
   elseif tab == "stories" then
     stories(add, c)
-    if #out == 0 then add(L.J_NO_STORIES, "empty") end
+    if search and search ~= "" then out = matchingStories(out, search:lower()) end
+    if #out == 0 then add((search and search ~= "") and L.J_NO_MATCH or L.J_NO_STORIES, "empty") end
   elseif tab == "heard" then
     heard(add, c, search)
     if #out == 0 then add((search and search ~= "") and L.J_NO_MATCH or L.J_NOTHING_HEARD, "empty") end

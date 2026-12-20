@@ -420,6 +420,7 @@ ns.OnLogin(function()
   end)
 end)
 ns.Listen("CONVERSATION_OPENED", function() Conv.ClearMarkCache() end)
+ns.Listen("LETTERS_CHANGED", function() Conv.ClearMarkCache() end)
 
 function Conv.OpenFull(reason)
   local s = Conv.session
@@ -934,6 +935,8 @@ function Conv.ShowNode(nodeId, reply, replyNarr)
   end
 
   -- Innkeepers (and other listed roles) may pass on a rumor on the first node.
+  -- Give a personal follow-up the floor. Save the rumor for another visit.
+  if winner and winner.src == "followup" then s.rumorDone = true end
   if isStart and not s.rumorDone and ns.Rumors and ns.Rumors.Due(info, env) then
     s.rumorDone = true
     local rumor = Engine.PickRumor(info, ctx, env)
@@ -1088,6 +1091,8 @@ function Conv.Choose(index)
   if entry.errand then
     local reply = ns.Errands.Act(entry.errand, entry.action, s.env, entry.answer)
     if not reply then return end
+    s.replyPage = nil
+    Conv.ClearMarkCache()
     local text = Tokens.Render(reply, s.ctx, s.env)
     Conv.Log("you", entry.choice.text)
     Conv.Log("npc", text)
@@ -1095,6 +1100,7 @@ function Conv.Choose(index)
     View(s).SetChoices(Conv.BuildChoices(s.nodeDef, true))
     return
   end
+  if not entry.more then s.env.askingFavor = nil end
   if entry.intrusive then
     View(s).ShowAnswer(L.INSANITY_RESPONSE)
     return
