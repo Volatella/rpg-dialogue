@@ -2,6 +2,34 @@
 local P = RPGDialogueAPI:Pack("rpgd.durotar")
 local TODO_NPC, TODO_QUEST = P.TODO_NPC, P.TODO_QUEST
 
+-- A message between the cook and the lumber camp. No game items change hands.
+P:Errand {
+  id = "galgar_second_pot", npc = "galgar",
+  when = { faction = "Horde", questDone = TODO_QUEST("Galgar's Cactus Apple Surprise") },
+  offerChoice = "I'll find out why the peons keep missing supper.",
+  offer = "Thazz'ril's peons come in so late they're scraping the bottom of my pot. Ask Foreman Thazz'ril by the lumber in the Valley of Trials if he'll spare a runner or let them come in pairs. Tell me which before I put the boar on.",
+  need = { talk = "thazzril" },
+  answers = {
+    { id = "runner",
+      text = "Galgar wants your lads fed. Send a runner for a pot of stew.",
+      reply = "One peon to fetch supper, eh? I know just the fellow, mon. He can sleep through an axe stroke, but he wakes at the scrape of a spoon. Tell Galgar to save him a pot.",
+      doneChoice = "Thazz'ril will send a runner. Set a pot aside.",
+      thanks = "Then the little iron pot goes to the lumber camp. I'll tie the ladle to the handle this time. Last one came back with an axe head on it.",
+      reward = { flag = "galgar_runner" },
+      journal = { first = "I arranged for one of Thazz'ril's peons to fetch a pot of stew from Galgar for the whole camp.",
+                  third = "{name} arranged for a runner to carry Galgar's stew to the lumber camp." } },
+    { id = "pairs",
+      text = "Send two peons at a time. Galgar can feed them by the fire.",
+      reply = "Two at a time might work, mon. If one falls asleep on the way, the other can drag him back by the ankle. Tell Galgar to set out two bowls.",
+      doneChoice = "Set out two bowls. Thazz'ril will send them in pairs.",
+      thanks = "Two bowls I can manage. And if they eat here, I can hear for myself which of them keeps telling the recruits my stew killed a scorpid.",
+      reward = { flag = "galgar_pairs" },
+      journal = { first = "Thazz'ril agreed to send the peons to Galgar in pairs.",
+                  third = "{name} arranged for Thazz'ril's peons to take turns eating at Galgar's fire." } },
+  },
+  reward = { affinity = 2, standing = { valley_of_trials = 2 } },
+}
+
 P:NPC {
   key = "kaltunk", id = TODO_NPC("Kaltunk"), name = "Kaltunk",
   bible = "bibles/durotar.md", role = "questgiver", tier = "quest",
@@ -943,6 +971,10 @@ P:NPC {
     },
     hello = {
       lines = {
+        { id = "h_stew_runner", once = true, tags = { "news" }, priority = 100, when = { flag = "galgar_runner" },
+          text = "That runner of mine came back with Galgar's pot, mon, and every axe in the valley fell quiet. Then the lad struck the pot with the spoon, and up they all came. I be keeping that spoon." },
+        { id = "h_stew_pairs", once = true, tags = { "news" }, priority = 100, when = { flag = "galgar_pairs" },
+          text = "I sent the first two off to Galgar and they came back for the next pair. All day they kept count for me, mon. Turns out a hungry peon can count better than his foreman." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A dead paladin! Perfect, mon. Maybe your glow wake my peons up, because nothing else has." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "You wouldn't happen to know a prayer for waking up lazy peons, would you, priest, because I've tried everything else." },
         { id = "h_default", key = true,
@@ -1161,6 +1193,10 @@ P:NPC {
     },
     hello = {
       lines = {
+        { id = "h_peon_supper", once = true, tags = { "news" }, priority = 65,
+          when = { faction = "Horde", questDone = TODO_QUEST("Galgar's Cactus Apple Surprise"),
+            ["not"] = { any = { { flag = "galgar_runner" }, { flag = "galgar_pairs" } } } },
+          text = "Look at those bowls by the fire. I set them out for the woodcutters at sundown, and by the time that lot gets here I'll be feeding them hot water." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A dead paladin. I don't suppose you eat, but nobody thanks the cook anyway, so I'll offer you scorpid tail and see what happens." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest at my fire! Bless the pot if you like; it could use the help, and so could the scorpid tails." },
         { id = "h_default", key = true,

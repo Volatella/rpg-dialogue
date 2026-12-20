@@ -75,6 +75,7 @@ The shared World pack loads at login. Zone packs load as you travel and stay in 
 - **Ask about...** lets you ask people about topics you've picked up. You pick topics up by hearing them: names of people, places and troubles are highlighted in what people say, and clicking one asks about it. Anyone can be asked about their story, their work, for a little advice, or for the latest rumors. **The journal** (`/rpgd journal`, or its keybinding) keeps your chronicle, the people you've met, your character sheet and origin, topics, deeds and your own notes.
 - Keybindings (Key Bindings > AddOns): **Talk to Target** talks to an NPC who has no gossip; **Open Journal**; **Ask About...** during a conversation.
 - Click the book on your screen to open the journal. You can drag the book or hide it in settings. Search **People** or **Heard of** for a quote you remember, even if you've since logged in somewhere else. Quotes saved before 0.136.0 may still need the speaker's zone pack to load.
+- **Stories** keeps track of unfinished favors and decisions. Try talking to Galgar after Galgar's Cactus Apple Surprise in Durotar. These favors stay in the addon's journal and can change how people feel about you. They grant no game items or experience.
 - `/rpgd` lists every command. `/rpgd settings` opens the settings.
 
 ### Keyboard and gamepad

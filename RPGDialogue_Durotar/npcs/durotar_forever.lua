@@ -5,10 +5,6 @@
 local P = RPGDialogueAPI:Pack("rpgd.durotar")
 local TODO_NPC, TODO_QUEST = P.TODO_NPC, P.TODO_QUEST
 
-local QPZ = TODO_QUEST("A Pain in the Neck")
-local QPJ = TODO_QUEST("Lost in the Shadows")
-local QTU = TODO_QUEST("For Honor")
-
 ---------------------------------------------------------------------------
 -- The Den and the Valley of Trials
 ---------------------------------------------------------------------------
@@ -681,10 +677,10 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back to Sen'jin, mon! For once my eyes be looking at you and not de Echo Isles, and dat be a fine thing." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Dis one come back. I be busy with my work, mon, so say what you want and leave me to it." },
     { id = "g_default", text = "Welcome to Sen'jin, {class}. Forgive me if I look past you, mon, because my eyes always drift to the Echo Isles across the water." },
-    { id = "g_active", when = { questActive = QPZ }, text = "Do you have the residue yet, mon? I need three, and don't you dare put one of those pendants round your neck while you're about it." },
-    { id = "g_ready", when = { questReady = QPZ }, text = "I can see the glow on you from here, mon. Bring it over, quick, before it fades." },
-    { id = "g_done", when = { questDone = QPZ }, text = "Ah, the one who freed three spirits for me. Come, sit, the fire is warm." },
-    { id = "g_away", when = { away = 14, questDone = QPZ }, text = "Gone {away}, and Zalazane made more pendants while you were gone. He never stop, dat one." },
+    { id = "g_active", when = { questActive = TODO_QUEST("A Pain in the Neck") }, text = "Do you have the residue yet, mon? I need three, and don't you dare put one of those pendants round your neck while you're about it." },
+    { id = "g_ready", when = { questReady = TODO_QUEST("A Pain in the Neck") }, text = "I can see the glow on you from here, mon. Bring it over, quick, before it fades." },
+    { id = "g_done", when = { questDone = TODO_QUEST("A Pain in the Neck") }, text = "Ah, the one who freed three spirits for me. Come, sit, the fire is warm." },
+    { id = "g_away", when = { away = 14, questDone = TODO_QUEST("A Pain in the Neck") }, text = "Gone {away}, and Zalazane made more pendants while you were gone. He never stop, dat one." },
   },
   notice = {
     { id = "n_ench", cat = "craft", when = { profession = "Enchanting" },
@@ -700,19 +696,19 @@ P:NPC {
       hub = true,
       lines = {
         { id = "h_default", key = true, text = "I am Pa'zula. I teach enchanting to them that want it, and I break Zalazane's magic for them that can't. The Echo Isles are just across the water, mon, and every troll on them wears his chain." },
-        { id = "h_before", when = { questBefore = QPZ, profession = "Enchanting" },
+        { id = "h_before", when = { questBefore = TODO_QUEST("A Pain in the Neck"), profession = "Enchanting" },
           text = "You're an enchanter, mon, and I need one. Zalazane's slaves wear pendants wrapped in binding spells, and I want them stripped and brought back to me." },
-        { id = "h_active", tags = { "news" }, when = { questActive = QPZ },
+        { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("A Pain in the Neck") },
           text = "The hexed trolls on the isles wear the pendants, so you'll have to take them from the dead. Strip the magic off with your craft and bring me the residue, mon, three in all." },
-        { id = "h_recent", tags = { "news" }, when = { questRecent = { QPZ, days = 3 } },
+        { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("A Pain in the Neck"), days = 3 } },
           text = "It's a shame about the trolls who wore them, mon, and I won't pretty it up. But with the binding gone, their spirits can rest, and that's more than Zalazane ever gave them." },
-        { id = "h_done", when = { questDone = QPZ },
+        { id = "h_done", when = { questDone = TODO_QUEST("A Pain in the Neck") },
           text = "I've been studying the residue you brought, mon. Zalazane's hexes are clever, but they're not so clever as he thinks, and that gives me hope." },
       },
       again = {
         { id = "h_again", text = "Quick now, mon, I got spells coolin' on de bench." },
         { id = "h_again2", text = "I be listenin', mon, though my eyes keep goin' back to de isles out dere." },
-        { id = "h_again3", when = { questDone = QPZ }, text = "Ask what you like, mon. You earned a little of my time." },
+        { id = "h_again3", when = { questDone = TODO_QUEST("A Pain in the Neck") }, text = "Ask what you like, mon. You earned a little of my time." },
       },
       choices = {
         { text = "Who is Zalazane?", next = "zalazane" },
@@ -883,8 +879,8 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You be back, mon! I be careful dis time, I promise, and I be glad you came, because I trust you more dan Master Vornal." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back to stare at Pal'juh, eh? I not be needin' rescue dis time, mon, so don't look at me like dat." },
     { id = "g_default", text = "Psst! Down here, mon, and keep your head low before the centaur see you." },
-    { id = "g_active", when = { questActive = QPJ }, text = "We best hurry before more of them show up, mon." },
-    { id = "g_done", when = { questDone = QPJ }, text = "Yes, I'm back in the crag, and yes, Master Vornal shouted. I'm being careful this time, mon, I swear it." },
+    { id = "g_active", when = { questActive = TODO_QUEST("Lost in the Shadows") }, text = "We best hurry before more of them show up, mon." },
+    { id = "g_done", when = { questDone = TODO_QUEST("Lost in the Shadows") }, text = "Yes, I'm back in the crag, and yes, Master Vornal shouted. I'm being careful this time, mon, I swear it." },
   },
   notice = {
     { id = "n_shaman", cat = "class", when = { class = { "SHAMAN", "PRIEST" } },
@@ -898,7 +894,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Lost in the Shadows") } }, key = true, text = "I am Pal'juh, and I'm going to be a shadow hunter, mon, though I'm not much of one today. I came to scout the crag on my own and my magic ran out at the wrong time, so I've been hiding here ever since." },
-        { id = "h_done", when = { questDone = QPJ }, text = "You got me out once, mon, and I came back in, I know. But I'm watching where the centaur sleep this time, so the next one Vornal sends in isn't walking in blind." },
+        { id = "h_done", when = { questDone = TODO_QUEST("Lost in the Shadows") }, text = "You got me out once, mon, and I came back in, I know. But I'm watching where the centaur sleep this time, so the next one Vornal sends in isn't walking in blind." },
       },
       again = {
         { id = "h_again", text = "Quick, mon, ask what you need. They patrol every little while." },
@@ -910,7 +906,7 @@ P:NPC {
         { text = "Who's your teacher?", next = "vornal" },
         { text = "What's a shadow hunter, anyway?", next = "shadow" },
         { text = "I'm a shadow-touched one myself. Want a lesson?", next = "xpriest", when = { class = { "PRIEST", "WARLOCK" } } },
-        { text = "What did Vornal say when you got back?", next = "after", when = { questDone = QPJ } },
+        { text = "What did Vornal say when you got back?", next = "after", when = { questDone = TODO_QUEST("Lost in the Shadows") } },
         { text = "Let's get you out of here.", next = "BUSINESS", when = { ["not"] = { questDone = TODO_QUEST("Lost in the Shadows") } } },
         { text = "Stay hidden. I'll be back.", next = "END" },
       },
@@ -976,7 +972,7 @@ P:NPC {
     route = {
       lines = {
         { id = "ro_default", text = "We don't go past him, mon, we go round. The way I came in is narrow and quiet, and if they spot us there we run, and we don't stop until I can see the village." },
-        { id = "ro_active", when = { questActive = QPJ }, text = "Same as I said, mon, the narrow way and then we run. Take a moment when I say so, and not before." },
+        { id = "ro_active", when = { questActive = TODO_QUEST("Lost in the Shadows") }, text = "Same as I said, mon, the narrow way and then we run. Take a moment when I say so, and not before." },
       },
       choices = {
         { text = "Lead the way.", next = "BUSINESS" },
@@ -1259,9 +1255,9 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "{name}, welcome back. The wall stands because of you, and I'll not forget it while I live." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Speak plainly and quickly. I've little patience left, {class}, and none at all for those who've wasted it." },
     { id = "g_default", text = "Speak plainly, {class}. I've no patience left for anything else." },
-    { id = "g_active", when = { questActive = QTU }, text = "Have you done what I asked? The bow, the axe and the shield, and not one of them left in human hands." },
-    { id = "g_done", when = { questDone = QTU }, text = "Look at the wall, {name}. Those warriors will always be remembered, and you made sure of it." },
-    { id = "g_away", when = { away = 14, questDone = QTU }, text = "Nothing's moved in {away}. The weapons are still on the wall, and the grunts still touch the shield before they march." },
+    { id = "g_active", when = { questActive = TODO_QUEST("For Honor") }, text = "Have you done what I asked? The bow, the axe and the shield, and not one of them left in human hands." },
+    { id = "g_done", when = { questDone = TODO_QUEST("For Honor") }, text = "Look at the wall, {name}. Those warriors will always be remembered, and you made sure of it." },
+    { id = "g_away", when = { away = 14, questDone = TODO_QUEST("For Honor") }, text = "Nothing's moved in {away}. The weapons are still on the wall, and the grunts still touch the shield before they march." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
@@ -1275,13 +1271,13 @@ P:NPC {
       hub = true,
       lines = {
         { id = "h_default", key = true, text = "I'm Turroc. I keep the barracks and the memory of those who don't come back to them. We lost many brave warriors when we sacked Tiragarde Keep, and the humans are still sitting on their bones." },
-        { id = "h_before", when = { questBefore = QTU },
+        { id = "h_before", when = { questBefore = TODO_QUEST("For Honor") },
           text = "The humans have reinforced the ruins around Tiragarde Keep, and our dead are still lying there where we can't reach them to honor them. Their weapons, at least, I want back, and I want them hung where every grunt can see them." },
-        { id = "h_active", tags = { "news" }, when = { questActive = QTU },
+        { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("For Honor") },
           text = "A bow, a battleaxe and a shield, all left in the ruins round the keep. Search the watchtower and the houses, and don't come back with any human's junk instead of ours." },
-        { id = "h_recent", tags = { "news" }, when = { questRecent = { QTU, days = 3 } },
+        { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("For Honor"), days = 3 } },
           text = "I hung them myself last night, with every grunt in the barracks watching. Nobody said anything for a long while, and then old Gorrak, our oldest grunt, said their names, all of them, and I'll not forget that." },
-        { id = "h_done", when = { questDone = QTU },
+        { id = "h_done", when = { questDone = TODO_QUEST("For Honor") },
           text = "Their weapons hang on the barracks wall now. Every recruit who passes through Razor Hill looks at them, and I tell them who carried them, and how they fell." },
       },
       again = {
@@ -1380,7 +1376,7 @@ P:NPC {
     wall = {
       lines = {
         { id = "wa_default", text = "On the wall above the barracks door, where every grunt passes under them twice a day. A recruit who looks up and asks whose they were has already learned the first lesson." },
-        { id = "wa_done", when = { questDone = QTU }, text = "Above the barracks door, where you saw them. The grunts touch the shield on the way out, for luck, though I've never told them to." },
+        { id = "wa_done", when = { questDone = TODO_QUEST("For Honor") }, text = "Above the barracks door, where you saw them. The grunts touch the shield on the way out, for luck, though I've never told them to." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },

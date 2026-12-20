@@ -999,7 +999,7 @@ function Conv.BuildChoices(node, isStart)
   end
   if isStart and ns.Errands then
     for _, e in ipairs(ns.Errands.ChoicesFor(s.info, ctx, env)) do
-      entries[#entries + 1] = { choice = { text = e.text }, errand = e.errand, action = e.action }
+      entries[#entries + 1] = { choice = { text = e.text }, errand = e.errand, action = e.action, answer = e.answer }
     end
   end
   -- Explored in an earlier conversation: what was shown then, not counting this one.
@@ -1086,11 +1086,13 @@ function Conv.Choose(index)
   local entry = s.choiceEntries and s.choiceEntries[index]
   if not entry or entry.locked then return end
   if entry.errand then
-    local text = Tokens.Render(ns.Errands.Act(entry.errand, entry.action, s.env) or "", s.ctx, s.env)
+    local reply = ns.Errands.Act(entry.errand, entry.action, s.env, entry.answer)
+    if not reply then return end
+    local text = Tokens.Render(reply, s.ctx, s.env)
     Conv.Log("you", entry.choice.text)
     Conv.Log("npc", text)
     View(s).ShowAnswer(text)
-    View(s).SetChoices(Conv.BuildChoices(s.nodeDef, false))
+    View(s).SetChoices(Conv.BuildChoices(s.nodeDef, true))
     return
   end
   if entry.intrusive then

@@ -290,6 +290,10 @@ end
 -- Does this NPC have "something new" (DESIGN.md §3.6)?
 function Engine.HasNews(info, ctx, env)
   local def = info.def
+  if ns.Errands then
+    local nextStep = ns.Errands.ChoicesFor(info, ctx, env)[1]
+    if nextStep then return true, nextStep.errand end
+  end
   if info.key and ns.Threads then
     for _, beat in ipairs(ns.Threads.BeatsFor(info.key)) do
       local pass = Cond.Eval(beat.when, ctx, env)

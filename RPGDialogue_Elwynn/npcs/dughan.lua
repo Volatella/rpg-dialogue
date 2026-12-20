@@ -648,9 +648,37 @@ P:NPC {
     },
     mines_remy = {
       lines = {
-        { id = "mr_default", text = "Remy buys what the kobolds drop, a pouch at a time, and it's legal, barely. Whoever's taking it by the shipment is another matter." },
+        { id = "mr_books", when = { thread = { id = "elwynn_gold", state = "soured" } },
+          text = "My man spent a whole day at Remy's stall and caught him giving a widow two coppers too much. Now nobody wants to trade with a guard looking over their shoulder." },
+        { id = "mr_default", text = "Remy's always dealt in what the kobolds drop, a pouch at a time, and it's legal, barely. Whoever's taking it by the shipment is another matter." },
       },
-      choices = { { text = "Another threat.", next = "BACK", fx = { learn = { "gold_dust" } } } },
+      choices = {
+        { text = "Remy swears he's the only buyer. His figures might tell us more.", next = "remy_books",
+          when = { thread = { id = "elwynn_gold", state = { "stirring", "unfolding" }, beat = "b1_dust" },
+            ["not"] = { flag = "elwynn_remy_spared" },
+            any = { { thread = { id = "elwynn_gold", beat = "b2_riders" } },
+                    { thread = { id = "elwynn_gold", beat = "b3_schedule" } },
+                    { thread = { id = "elwynn_gold", beat = "b_remy_talks" } } } } },
+        { text = "Another threat.", next = "BACK", fx = { learn = { "gold_dust" } } },
+      },
+    },
+    remy_books = {
+      lines = {
+        { id = "mr_signature", text = "I can put a guard at his elbow and have him account for every grain. By supper the whole inn will know, and by morning he'll have precious little trade. Are you willing to sign your name to that?" },
+      },
+      choices = {
+        { text = "I'll sign. Send a guard to examine Remy's books.", next = "BACK",
+          reply = "Then sign here. I'll send a man who can count, though that leaves me precious few to choose from.",
+          fx = { thread = { id = "elwynn_gold", choice = "report_remy", state = "soured" } },
+          journal = { first = "I signed my name under Remy's in Marshal Dughan's book.",
+                      third = "{name} asked Marshal Dughan to have a guard examine Remy's books." } },
+        { text = "Leave Remy out of it. The riders are worth following.", next = "BACK",
+          reply = "Aye, a horse leaves a better trail than a pouch of dust. I'll have Thomas keep an eye on the eastern road.",
+          fx = { thread = { id = "elwynn_gold", choice = "spare_remy" }, flag = "elwynn_remy_spared" },
+          journal = { first = "I kept Remy's name out of the Marshal's book and sent the watch east.",
+                      third = "{name} asked Marshal Dughan to watch the eastern road and leave Remy in peace." } },
+        { text = "Give me time to think it over.", next = "BACK", reply = "Take it. Ink's cheap, but a man's good name takes a while to earn back." },
+      },
     },
     west = {
       lines = {

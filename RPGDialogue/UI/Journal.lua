@@ -331,6 +331,12 @@ end
 -- Stories: the throughlines heard so far, the live ones first.
 local STATE_ORDER = { unfolding = 1, stirring = 2, resolved = 3, soured = 4, faded = 5 }
 local function stories(add, c)
+  for _, favor in ipairs(ns.Errands.Pending()) do
+    add(L.J_ERRAND_FOR:format(favor.name), "section")
+    if favor.zone and favor.zone ~= "" then add(favor.zone, "dim") end
+    if favor.ready then add(L.J_ERRAND_RETURN:format(favor.name), "place") end
+    add(favor.message or favor.text, "note")
+  end
   local list = {}
   for id, t in pairs(c.threads or {}) do
     local def = ns.Data.threads[id]
@@ -350,7 +356,7 @@ local function stories(add, c)
     add(L["J_STORY_" .. state:upper()] or state, "place")
     local story = s.def.story or {}
     -- A faded story reads as it stood when it was dropped.
-    local text = voiceText(story[state] or (state == "faded" and (story.unfolding or story.stirring)), ctx)
+    local text = voiceText(story[state] or (state == "faded" and (story[s.t.fadedFrom] or story.stirring)), ctx)
     add(text or s.def.theme or "")
     -- Who told me what, in the order I heard it.
     local beats = {}
@@ -358,11 +364,21 @@ local function stories(add, c)
       local at = s.t.beats[b.id]
       if at then beats[#beats + 1] = { b = b, at = at } end
     end
-    table.sort(beats, function(x, y) return x.at < y.at end)
+    for _, choice in ipairs(s.t.choices or {}) do
+      if choice.who and choice.said then beats[#beats + 1] = { choice = choice, at = choice.t } end
+    end
+    table.sort(beats, function(x, y)
+      if x.at == y.at then return x.b ~= nil and y.choice ~= nil end
+      return x.at < y.at
+    end)
     for _, e in ipairs(beats) do
-      local npc = ns.Data.npcs[e.b.npc]
-      local who = (c.npc[e.b.npc] and c.npc[e.b.npc].name) or (npc and npc.name) or e.b.npc
-      add(DIM .. L.J_STORY_BEAT:format(who, when(e.at)) .. "|r " .. NOTE .. "\"" .. ns.Tokens.Render(e.b.text or "", ctx, { info = { name = who } }) .. "\"|r", "note")
+      if e.choice then
+        add(L.J_STORY_CHOICE:format(e.choice.who, when(e.at), e.choice.said), "note")
+      else
+        local npc = ns.Data.npcs[e.b.npc]
+        local who = (c.npc[e.b.npc] and c.npc[e.b.npc].name) or (npc and npc.name) or e.b.npc
+        add(DIM .. L.J_STORY_BEAT:format(who, when(e.at)) .. "|r " .. NOTE .. "\"" .. ns.Tokens.Render(e.b.text or "", ctx, { info = { name = who } }) .. "\"|r", "note")
+      end
     end
   end
 end

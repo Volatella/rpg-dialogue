@@ -201,7 +201,12 @@ function Effects.Apply(fx, env)
     if stage and (threadStage[stage] or threadStage.resolved) > current then
       t.state = stage
     end
-    if fx.thread.choice then t.choices[#t.choices + 1] = { id = fx.thread.choice, t = now } end
+    if fx.thread.choice then
+      t.choices = t.choices or {}
+      t.choices[#t.choices + 1] = { id = fx.thread.choice, t = now,
+        who = env.info and env.info.name, said = ns.Memory.Quote(env.said, 256) }
+      t.lastT = now
+    end
     t.t = now
   end
   if fx.hear then
