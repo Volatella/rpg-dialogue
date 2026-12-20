@@ -80,7 +80,8 @@ describe("Journal", function()
     ns.char.towns.goldshire = { value = 42 }
     local sheet = ns.Journal.Text("sheet")
     contains(sheet, "Goldshire: Liked")
-    ok(not sheet:find("42"))
+    local visible = sheet:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
+    ok(not visible:find("Goldshire[^\n]*42"))
   end)
 end)
 

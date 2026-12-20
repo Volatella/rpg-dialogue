@@ -59,6 +59,33 @@ def run(args, root, check=True):
     return p
 
 
+class ConditionRegistryTest(unittest.TestCase):
+    def test_validator_matches_engine(self):
+        lua = shutil.which("lua5.1") or shutil.which("luajit") or shutil.which("lua")
+        if not lua:
+            self.skipTest("Lua is required to compare the live condition registry")
+        script = """
+            local ns = { Util = {} }
+            assert(loadfile("RPGDialogue/Core/Conditions.lua"))("RPGDialogue", ns)
+            for key, def in pairs(ns.Conditions.defs) do
+                print(key, def.weight, def.kind, def.sys or "-")
+            end
+        """
+        output = subprocess.check_output([lua, "-e", script], cwd=REPO, text=True)
+        expected = {}
+        for row in output.splitlines():
+            key, weight, kind, system = row.split()
+            expected[key] = {"weight": int(weight), "kind": kind, "sys": None if system == "-" else system}
+        for key in ("all", "any", "not"):
+            expected[key] = {"weight": 0, "kind": "combinator", "sys": None}
+        sys.path.insert(0, TOOLS)
+        try:
+            from rpgd import packs
+            self.assertEqual(packs.condition_spec(REPO), expected)
+        finally:
+            sys.path.pop(0)
+
+
 class ScratchRepo(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp(prefix="rpgd-test-")
