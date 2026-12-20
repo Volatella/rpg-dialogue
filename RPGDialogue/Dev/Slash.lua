@@ -21,20 +21,39 @@ end
 
 
 -- /rpgd blocked: what the game blocked us from doing (the "blocked from an action" popup).
--- Always listening; keeps the last 10 with the call stack. "/rpgd blocked log" toggles the
+-- Always listening; keeps the last 10 groups with call stacks. "/rpgd blocked log" toggles the
 -- game's taint log (Logs/taint.log after a /reload or logout). "/rpgd blocked clear" empties.
 local blocked = {}
+local BLOCKED_BURST_SECONDS = 5
 do
   local f = CreateFrame("Frame")
   f:RegisterEvent("ADDON_ACTION_BLOCKED")
   f:RegisterEvent("ADDON_ACTION_FORBIDDEN")
   f:SetScript("OnEvent", function(_, event, addon, func)
     if addon ~= "RPGDialogue" then return end
+    func = tostring(func)
+    local now, combat = C.Clock(), C.InCombat()
     local stack = debugstack and debugstack(3, 12, 0) or ""
-    table.insert(blocked, 1, { event = event, func = tostring(func), when = date and date("%H:%M:%S") or "",
-      combat = InCombatLockdown and InCombatLockdown() and true or false, stack = stack })
+    -- One map refresh can block the same action twice per pin. Warn once per
+    -- burst, but keep counts for each stack so the different callers stay visible.
+    local warn, count = true, 1
+    for i, b in ipairs(blocked) do
+      if now - b.last >= BLOCKED_BURST_SECONDS then break end
+      if b.event == event and b.func == func and b.combat == combat then
+        warn = false
+        if b.stack == stack then
+          count = b.count + 1
+          table.remove(blocked, i)
+          break
+        end
+      end
+    end
+    table.insert(blocked, 1, { event = event, func = func, when = date and date("%H:%M:%S") or "",
+      combat = combat, stack = stack, last = now, count = count })
     if #blocked > 10 then blocked[#blocked] = nil end
-    ns.Print(("|cffff6060Blocked:|r %s (%s). Type /rpgd blocked for details."):format(tostring(func), event))
+    if warn then
+      ns.Print(("|cffff6060Blocked:|r %s (%s). Type /rpgd blocked for details."):format(func, event))
+    end
   end)
 end
 
@@ -52,7 +71,8 @@ commands.blocked = function(args)
     return
   end
   for i, b in ipairs(blocked) do
-    ns.Print(("%d. [%s] %s: %s%s"):format(i, b.when, b.event, b.func, b.combat and " (in combat)" or ""))
+    local repeats = b.count > 1 and (" x" .. b.count) or ""
+    ns.Print(("%d. [%s] %s: %s%s%s"):format(i, b.when, b.event, b.func, b.combat and " (in combat)" or "", repeats))
     for line in b.stack:gmatch("[^\n]+") do ns.Print("    " .. line) end
   end
 end
