@@ -109,7 +109,7 @@ P:NPC {
       },
       choices = {
         { text = "Let it heal slowly. Haste won't help.", next = "BACK", reply = "Slowly, then. My brother will be cross, but you are right.", fx = { align = { order = 1 } } },
-        { text = "Send the druids. The land has waited enough.", next = "BACK", reply = "Perhaps. He would agree with you. I hope you are both right.", fx = { align = { order = -1 } } },
+        { text = "Send the druids. The land has waited enough.", next = "BACK", reply = "Perhaps. He thinks as you do. I hope you are both right.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

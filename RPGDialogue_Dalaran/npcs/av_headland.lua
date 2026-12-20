@@ -262,7 +262,7 @@ P:NPC {
       },
     },
     prej_a = {
-      lines = { { id = "prej_a_default", text = "Words are cheap, but you said them looking me in the eye, which is more than your apothecaries do. Show me on the field, and I'll remember it." } },
+      lines = { { id = "prej_a_default", text = "Words are cheap, but you said them looking me in the eye. Your apothecaries never do. Show me on the field, and I'll remember it." } },
       choices = { { text = "Let's speak of something else.", next = "BACK" } },
     },
     prej_b = {

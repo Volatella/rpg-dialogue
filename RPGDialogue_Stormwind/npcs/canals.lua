@@ -208,7 +208,7 @@ P:NPC {
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "Renato sold wine at the Darkmoon Faire one year and gave half of it away to the fire-eaters. I've still got the tally, and I'll show it to anyone who asks, and several who don't." } },
     gilneas = { { id = "tp_gilneas", text = "Gilnean wine was the finest in the north, and the vineyards are all behind that wall now. Renato says we'll make it someday ourselves, and I've told him to start with paying the cooper." } },
     booty_bay = { { id = "tp_booty_bay", text = "Booty Bay buys our wine by the barrel and sells it to pirates by the cup, and the markup would make a goblin blush. Renato says it's good for the name, and the name's not paying the rent." } },
-    dalaran = { { id = "tp_dalaran", text = "Before the plague, Dalaran's mages were our best customers, and they paid on time, which I miss more than I can say. I'd send them a case if they'd open their gates again." } },
+    dalaran = { { id = "tp_dalaran", text = "Before the plague, Dalaran's mages were our best customers, and they paid on time, and I miss that sorely. I'd send them a case if they'd open their gates again." } },
     knows = { { id = "tp_knows", text = "A woman who keeps the books hears where the money goes, and money goes everywhere. Ask what you like." } },
     background = { { id = "tp_bg", text = "Gallina by blood, and the one who counts by trade. Every family business needs one of us, or it's only a family." } },
     advice = { { id = "tp_ad", text = "Never let the loudest one in the family keep the money. Ours shouts in the square, and I keep the purse." } },
@@ -326,7 +326,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "There's a farm in the north I won't name, and folk on it I won't name either, because the plague took them and I wasn't there. Say a word for them if you like, dearie, but don't make a fuss of it, and don't tell me when you've done it." } },
       choices = {
-        { text = "I'll pray for them quietly, Emma, and never say a word.", next = "BACK", reply = "Thank you, dearie. That's more than I can say for myself.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll pray for them quietly, Emma, and never say a word.", next = "BACK", reply = "Thank you, dearie. I never could hold my own tongue that long.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The north is lost, Emma. Better to let them go.", next = "BACK", reply = "Lost it is, but they're not, not to me. I'll keep them, if you don't mind.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -471,7 +471,7 @@ P:NPC {
       },
     },
     silverhand2 = {
-      lines = { { id = "silverhand2_l", text = "Well. You can carry a bucket, at least, which is more than the last one did. Pick it up, then, and we'll call it a start." } },
+      lines = { { id = "silverhand2_l", text = "Well. You can carry a bucket, at least, and the last one couldn't manage that. Pick it up, then, and we'll call it a start." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
@@ -871,7 +871,7 @@ P:NPC {
     gilneas = { { id = "tp_gilneas", text = "I fished with a Gilnean once who could read the sea like a book. He said the Greymane Wall cut him off from his own harbour, and he never fished again, and that seemed the saddest thing in the world." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Darkmoon Faire runs a fishing game where you hook wooden fish out of a tub. I won seven times in a row and they asked me to leave, which I took as a compliment." } },
     holy_light = { { id = "tp_holy_light", text = "The Light's in the water too, I think, when the sun comes up over the canals. I've never said that to a priest, but I've a feeling they'd agree." } },
-    knows = { { id = "tp_knows", text = "Folk say a lot to a man sitting still by the water. Ask, and I'll tell you what drifted past." } },
+    knows = { { id = "tp_knows", text = "Folk say a lot to a man sitting still by the water. Ask me what's drifted past." } },
     background = { { id = "tp_bg", text = "A fisherman who teaches now, with Catherine, on these canals. Not much of a tale, but a peaceful one." } },
     advice = { { id = "tp_ad", text = "When the road's too much, find water and sit by it. You'll go back to it a better person." } },
     _none = { { id = "tp_none", text = "Couldn't tell you. Fish, I know, and very little else." } },
@@ -985,7 +985,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Why not both, and the coin first, since the blessing keeps better? I'll tell you true, though, there's nights on these bridges when I'd take a kind word over a copper, and that's not a thing I say to just anybody." } },
+      lines = { { id = "xapriest_default", text = "Why not both, and the coin first, since the blessing keeps better? Truth be told, though, there's nights on these bridges when I'd take a kind word over a copper, and that's not a thing I say to just anybody." } },
       choices = {
         { text = "You're not forgotten, Morris, whatever these bridges tell you.", next = "BACK", reply = "That's kind of you, guv. That's worth more than the coin, almost.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You'll get neither. I know a beggar's patter when I hear it.", next = "BACK", reply = "No harm done, guv. Can't blame a man for trying.", fx = { align = { light = -1 } } },
@@ -1453,7 +1453,7 @@ P:NPC {
     },
 
     ships = {
-      lines = { { id = "s_default", text = "Up and down the coast, mostly, and the kaldorei keep a boat for Auberdine at the far pier. Ask the elf on the dock, Idrieth; he'll tell you when it sails, and politely, which is more than the sailors will." },
+      lines = { { id = "s_default", text = "Up and down the coast, mostly, and the kaldorei keep a boat for Auberdine at the far pier. Ask the elf on the dock, Idrieth; he'll tell you when it sails, and politely, unlike the sailors." },
       },
       choices = {
         { text = "Auberdine is on my own shores, in Darkshore.", next = "ships_elves", when = { race = "NightElf" } },

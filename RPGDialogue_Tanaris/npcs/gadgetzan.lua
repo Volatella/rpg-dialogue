@@ -23,7 +23,7 @@ P:NPC {
       text = "My favourite human customer, back in the heat! Come in, come in, pal, and I won't even mention the levy, which is me mentioning it, but kindly." },
     { id = "g_heat", text = "Hot, hot, hot, every single day it's hot, pal! Come in out of the sun, come in, because I've got something to tell you about, and it's an investment opportunity." },
     { id = "g_back", when = { metBefore = true }, text = "My favorite partner in progress! Well, partner's a strong word, so let's say associate, or customer at the very least!" },
-    { id = "g_away", when = { away = 14 }, text = "Gone {away}, and it's been hot every single day of it, you'll be shocked to hear! Come in, come in, because I've made improvements since you left, mostly to the side effects." },
+    { id = "g_away", when = { away = 14 }, text = "Gone {away}, and it's been hot every single day of it, you'll be shocked to hear! Step inside, because I've made improvements since you left, mostly to the side effects." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Look at you, you've grown into a proper adventurer since we last spoke, and that's exactly the sort of person who needs an elixir. Stronger customers make braver test subjects, I always say, and braver test subjects make better advertising." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Word around town is that you sold somebody a story they bought whole, and in Gadgetzan that's practically a trade license. Just remember my bruisers keep the peace, and the peace includes my customers." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Somebody tells me you talked someone round in town, and that's a talent I respect, because half my business is persuasion and the other half is the elixir, and the elixir's the easy part." },
@@ -1116,7 +1116,7 @@ P:NPC {
       lines = {
         { id = "h_pt_bilgewhizzle", tags = { "news" }, when = { party = { race = "Gnome" } },
           text = "Is that a gnome in your company? Tell {companion} to keep their hands off my water pump, because every gnome who comes through here wants to improve it, and I like it working." },
-        { id = "h_cl_zf", tags = { "news" }, when = { cleared = "Zul'Farrak" }, text = "You've been to the bottom of Zul'Farrak and come back with your boots on, which is more than Sergeant Bly's crew can say. If Sandscalp's really dead, I can stop doubling the guard on the western pipes." },
+        { id = "h_cl_zf", tags = { "news" }, when = { cleared = "Zul'Farrak" }, text = "You've been to the bottom of Zul'Farrak and come back with your boots on. Sergeant Bly's crew can't brag about that. If Sandscalp's really dead, I can stop doubling the guard on the western pipes." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Shaman, can you talk to water? Because I've got wells that have stopped listening to me, and the Wastewanders are sitting on the ones that still do." },
         { id = "h_default", key = true,
           text = "Water is everything out here, pal. The Water Company keeps Gadgetzan drinking at a fair price, and the Wastewander bandits keep stealing it, so guess which one of us is having a worse week." },
@@ -1257,7 +1257,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That every beast in Tanaris knows where the water is before I do, so I've started following the hyenas. Does {pet} have a good nose? I'd trade my dowsing rod for a beast that could smell a spring under the sand, pal." },
       },
       choices = {
-        { text = "Share the water with the beasts. They found it first.", next = "BACK", reply = "I've thought about it, friend, and the hyenas would agree with you, but the hyenas don't sign my survey reports.", fx = { align = { light = 1 } } },
+        { text = "Share the water with the beasts. They found it first.", next = "BACK", reply = "I've thought about it, friend, and the hyenas would vote your way, but the hyenas don't sign my survey reports.", fx = { align = { light = 1 } } },
         { text = "The town needs that water more than any hyena does.", next = "BACK", reply = "Sure, pal, but you go and tell that to the hyena standing on it, and I'll wait right here with my clipboard.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1420,7 +1420,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "Surveyors see a lot of desert, and a lot of what's hiding in it. Ask, and I'll tell you what I've found." },
+      { id = "tp_knows", text = "Surveyors see a lot of desert, and a lot of what's hiding in it. Ask, and I'll show you what I've found." },
     },
     background = { { id = "tp_ba", text = "Surveying's simple, pal: I go out with a widget, I come back with a map, and in between I try very hard not to be eaten, which isn't covered by the Company." } },
     advice = { { id = "tp_ad", text = "If the sand moves and there's no wind, walk the other way, buddy, and walk quickly." } },
@@ -1656,7 +1656,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "I take things apart for a living, rumors included, at a fair rate. Ask, and I'll tell you what's inside them." },
+      { id = "tp_knows", text = "I take things apart for a living, rumors included, at a fair rate. Ask, and I'll crack one open for you." },
     },
     background = { { id = "tp_ba", text = "I've been an alchemist as long as I can remember, and a profitable one for nearly as long. Rose came later, and she's never told me where from." } },
     advice = { { id = "tp_ad", text = "Label your vials, pal, then hide the labels from your rat, because relabeling costs money." } },
@@ -1922,7 +1922,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     buyers = {
-      lines = { { id = "b_default", text = "Rich people, far away from here, and that's all you're getting, pal, which is more than Krazek would get out of me." } },
+      lines = { { id = "b_default", text = "Rich people, far away from here, and that's all you're getting, pal. Krazek wouldn't get even that much." } },
       choices = {
         { text = "What do people make of Booty Bay?", next = "op_booty_bay" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -2512,7 +2512,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "I keep my head down but my ears up. Ask, quietly, and I'll tell you what I can." },
+      { id = "tp_knows", text = "I keep my head down but my ears up. Ask, quietly, and I'll whisper what I can." },
     },
     background = { { id = "tp_ba", text = "Sailor, merchant and debtor, and mostly the last one, lately." } },
     advice = { { id = "tp_ad", text = "Never borrow from anyone with a nickname." } },
@@ -2642,7 +2642,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Plenty, more than you've got, I expect, pal, because thorium's dear and the Cartel takes its share. But I'll tell you this: a holy symbol's no different from a sword in the forge, and the metal doesn't care what it's for, so long as the coin's good." } },
+      lines = { { id = "xapriest_default", text = "Plenty, more than you've got, I expect, pal, because thorium's dear and the Cartel takes its share. But here's the thing: a holy symbol's no different from a sword in the forge, and the metal doesn't care what it's for, so long as the coin's good." } },
       choices = {
         { text = "The metal may not care, but you should.", next = "BACK", reply = "A little, friend. I pray over my anvil some nights when nobody's looking.", fx = { align = { light = 1 } } },
         { text = "Then you're right to charge what it's worth.", next = "BACK", reply = "Glad you see it my way, pal, and I'll pour your symbol with the same care I'd give any blade.", fx = { align = { light = -1 } } },

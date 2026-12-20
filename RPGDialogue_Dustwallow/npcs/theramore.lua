@@ -92,7 +92,7 @@ P:NPC {
       lines = { { id = "xpt_jaina_default", text = "That's the Alliance as it should be, and I wish Stormwind's lords could see it more often. When Lordaeron fell, it was elves who held the forests and dwarves who held the mountains, and we only lost ground when we stopped trusting each other." } },
       choices = {
         { text = "Every people has its strengths. Together we're stronger.", next = "BACK", reply = "That's exactly it, and I wish I could say it to every lord in Stormwind. Thank you for reminding me there are people who still believe it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Friendship is fine, but each people must look after its own first.", next = "BACK", reply = "Many in Stormwind would agree with you, and they did, right up until Lordaeron fell. Look after your own, by all means, but don't forget who stood beside you when it mattered.", fx = { align = { honor = -1 } } },
+        { text = "Friendship is fine, but each people must look after its own first.", next = "BACK", reply = "Many in Stormwind thought the same, right up until Lordaeron fell. Look after your own, by all means, but don't forget who stood beside you when it mattered.", fx = { align = { honor = -1 } } },
         { text = "Could the Horde ever travel beside us like this, my lady?", next = "xpt_jaina2" },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -564,7 +564,7 @@ P:NPC {
     },
     jd_thrall = {
       lines = {
-        { id = "jth_default", text = "He was raised a slave in an internment camp by a man who wanted a pet gladiator, and he came out of it wanting a homeland rather than revenge, which is more than I could promise of myself. He's patient and stubborn, and he listens better than most kings I've met." },
+        { id = "jth_default", text = "He was raised a slave in an internment camp by a man who wanted a pet gladiator, and he came out of it wanting a homeland rather than revenge, and I'm not sure I could say the same of myself. He's patient and stubborn, and he listens better than most kings I've met." },
         { id = "jth_met", when = { heardLine = "thrall.h_default" }, text = "You've stood in front of him yourself, so you'll know I'm not flattering him. He was raised by the very people who caged his race, and somehow he still looks at a human and sees a person." },
       },
       choices = {
@@ -676,7 +676,7 @@ P:NPC {
     jd_strat_true = {
       lines = {
         { id = "jstt_default", text = "Every day, if you want the truth. I loved him, or I loved the man he was before that morning, and I keep thinking that if I'd stayed and argued instead of walking away, someone might have reached him. Tervosh says no one could have, and I know that's true, but knowing a thing and believing it are very different." },
-        { id = "jstt_squire", when = { origin = "human_paladin_squire" }, text = "You squired for an Order that broke on that same morning, so I'll tell you plainly: I loved him once, and I left him at the city gates, and I still wonder whether one more voice might have turned him. Uther couldn't, and I know I couldn't either, but I can't quite make myself believe it." },
+        { id = "jstt_squire", when = { origin = "human_paladin_squire" }, text = "You squired for an Order that broke on that same morning, so you deserve it plainly: I loved him once, and I left him at the city gates, and I still wonder whether one more voice might have turned him. Uther couldn't, and I know I couldn't either, but I can't quite make myself believe it." },
       },
       choices = {
         { text = "No one could have, my lady. Not even you.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
@@ -873,7 +873,7 @@ P:NPC {
       { id = "gt2", text = "That's a matter I keep close, and I hope you'll forgive me for it. Trust is hard to come by on this island, and I spend mine carefully." },
     },
     knows = {
-      { id = "tp_knows", text = "Theramore hears from both sides of every border, and most of it reaches my desk eventually. Ask, and I'll tell you what I can." },
+      { id = "tp_knows", text = "Theramore hears from both sides of every border, and most of it reaches my desk eventually. Ask, and I'll share what I can." },
       { id = "tp_knows_warm", when = { disposition = { min = 70 } },
         text = "Ask me anything; you've earned plain answers in this tower. I'll tell you as much as I'd tell Tervosh." },
     },
@@ -1294,7 +1294,7 @@ P:NPC {
     { id = "g_citadel", text = "Captain Vimes, Theramore Guard. If you've come about the inn, sit down; if not, be quick." },
     { id = "g_back", when = { metBefore = true }, text = "Back so soon? Tell me you found something." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and the inn case hasn't moved an inch in that time. I'm glad you're back, because I've run out of people who look for evidence instead of culprits." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Someone in the city tells me you were caught in a lie, and I'll tell you plainly what that means to me. I build cases on testimony, so from now on I'll be checking yours twice." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Someone in the city tells me you were caught in a lie, and here's what that means to me. I build cases on testimony, so from now on I'll be checking yours twice." },
     { id = "g_word_threat", when = { word = "intimidated" }, text = "One of our citizens reports you put the fear into them, and I'll remind you that threats are the Guard's business in Theramore, not yours. Keep it outside the walls." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I've looked into enough burnt buildings to know what a summoned thing leaves behind. Be careful what you say to me, stranger." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "The Lady says we judge by deeds, so I'll judge yours, and closely. Don't give me a reason." },
@@ -1977,7 +1977,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Tortoise, if you can get it, and a young raptor's flank if you're brave, though Morgan Stern the cook swears by the tortoise and he's usually right. Crocolisk I won't touch, because it tastes of mud, and no pepper fixes that. And {pet} can lie by the hearth if it behaves, because the sailors like a beast in the room." },
       },
       choices = {
-        { text = "I hunt for the pot, never for sport.", next = "BACK", reply = "Morgan would agree with you. Bring me a tortoise, and I'll make you a feast.", fx = { align = { honor = 1 } } },
+        { text = "I hunt for the pot, never for sport.", next = "BACK", reply = "Morgan's of the same mind. Bring me a tortoise, and I'll make you a feast.", fx = { align = { honor = 1 } } },
         { text = "I hunt for the challenge. The pot's just a bonus.", next = "BACK", reply = "Then enjoy the challenge, love, and bring me the pot anyway. I'll make sure it's not wasted.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -2075,7 +2075,7 @@ P:NPC {
         { id = "dd_hendel_1", text = "Everything, and most of it wrong. The soldiers say he was paid by the Defias, the sailors say the Horde, and old Morgan swears he always salted his soup too much, which apparently proves something. What I know is that the Lady went to Sentry Point herself, and she doesn't do that for small matters." },
       },
       choices = {
-        { text = "A traitor in the Guard. Theramore should be stricter.", next = "BACK", reply = "Captain Vimes would agree with you, and he's been checking every soldier's boots since. I hope it doesn't turn the barracks sour.", fx = { align = { order = 1 } } },
+        { text = "A traitor in the Guard. Theramore should be stricter.", next = "BACK", reply = "Captain Vimes thinks so too, and he's been checking every soldier's boots since. I hope it doesn't turn the barracks sour.", fx = { align = { order = 1 } } },
         { text = "One rotten guard doesn't make the rest suspects.", next = "BACK", reply = "That's kindly said, and I'll tell the lads who drink here. Most of them are as shaken by it as anyone.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Janene.", next = "BACK" },
       },

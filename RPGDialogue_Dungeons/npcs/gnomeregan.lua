@@ -292,7 +292,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite customer, back again! I've been keeping the shiny unirradiated sprockets aside for you, which is roughly four of them." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mm, you again. I'll still sell to you, business being what it is down here, but I've moved the good wrenches out of reach." },
-    { id = "g_default", text = "A customer! An actual, living, non-trogg customer! Come in, come in, mind the decontamination puddle." },
+    { id = "g_default", text = "A customer! An actual, living, non-trogg customer! Step right up, mind the decontamination puddle!" },
   },
   notice = {
     { id = "n_eng", cat = "craft", when = { profession = { "Engineering" } },
@@ -592,7 +592,7 @@ P:NPC {
     ironforge = { { id = "yt_if", text = "Ironforge took us in when we had nothing. I send my worst cases up to the Tinker Town infirmary, when there's anyone to carry them." } },
     troggs = { { id = "yt_troggs", text = "Trogg bites go bad fast. Clean them with solvent, wrap them tight, and don't let anyone tell you to use ale." } },
     clean_zone = { { id = "yt_clean", text = "The Clean Zone is the only part of Gnomeregan where the air won't poison you. We keep it that way, hour by hour." } },
-    mekkatorque = { { id = "yt_mekka", text = "The High Tinker visits Tinker Town's wounded every week. He listens, which is more than most leaders do." } },
+    mekkatorque = { { id = "yt_mekka", text = "The High Tinker visits Tinker Town's wounded every week. He listens, and most leaders don't." } },
     gnomeregan = { { id = "xtp_gnomer", text = "Our city, still, whatever Thermaplugg thinks. I'd like to see it with the lights back on one day." } },
     thermaplugg = { { id = "xtp_therma", text = "He gave the advice that poisoned us all, and now he hides in the heart of the city. I'm a medic, but I'd make an exception." } },
     _none = { { id = "tp_none", text = "Bandages are my business, not gears. Ask a technician, or better yet, ask Tink." } } },

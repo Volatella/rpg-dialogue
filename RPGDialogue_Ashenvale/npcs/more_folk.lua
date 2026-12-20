@@ -1061,7 +1061,7 @@ P:NPC {
     flour2 = {
       lines = { { id = "fl2_default", text = "Then I bake smaller loaves and more of them, so that no one at the bridge goes back to their post with empty hands. It happened for nine days in the spring, and I have kept two sacks hidden under the floor ever since." } },
       choices = {
-        { text = "The Sentinels should eat first. They hold the town.", next = "BACK", reply = "Raene would agree with you, and then give her own loaf to a child. I bake for whoever is in front of me.", fx = { align = { order = 1 } } },
+        { text = "The Sentinels should eat first. They hold the town.", next = "BACK", reply = "Raene says the same, and then gives her own loaf to a child. I bake for whoever is in front of me.", fx = { align = { order = 1 } } },
         { text = "Feed the children and the weary first.", next = "BACK", reply = "My mother baked by that rule, and how I do. The Sentinels have never once complained of it.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -3565,7 +3565,7 @@ P:NPC {
     },
     w_odd2 = {
       lines = {
-        { id = "w_odd2_default", text = "The salt was gone in the morning, and there was a small carved kodo where it had been. I have it on my shelf. I have never told the Sentinels, and I would thank you not to, either." },
+        { id = "w_odd2_default", text = "The salt was gone in the morning, and there was a small carved kodo where it had been. I have it on my shelf. I have never told the Sentinels, and I would ask you not to, either." },
         { id = "w_odd2_w1", when = { race = "Tauren" }, text = "His people are your people. If you know a tauren who carves little kodos, tell him the elf by the salt still has his gift." },
       },
       choices = {

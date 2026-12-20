@@ -343,7 +343,7 @@ P:NPC {
       { id = "rg_1", text = "Yours is a mind worth training, {name}, and I don't say that to many outside the Order. Don't let it go to waste on swordplay." },
       { id = "rg_2", text = "You've served Zephras without asking what it would pay, and I've watched you do it. The High Order remembers its friends, whatever the Windshapers say of us." },
       { id = "rg_mage", when = { class = "MAGE" }, text = "A mage who actually studies, rather than merely throwing fire about. If you were Skyborne, I'd have you in the Sky Enclave by spring." },
-      { id = "rg_order", when = { alignment = { axis = "order", min = 30 } }, text = "You respect discipline and you keep your word, which is more than I can say for half the Council. I find that very restful." },
+      { id = "rg_order", when = { alignment = { axis = "order", min = 30 } }, text = "You respect discipline and you keep your word; half the Council manages neither. I find that very restful." },
     },
     confide = {
       { id = "cf_1", text = "I haven't slept a whole night since Belathaan died, and Dondallion has noticed, though he's too polite to say so. I work by lamplight because the dark is full of things I should have said." },
@@ -1148,7 +1148,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on my pier, I see. The skycutter's running to time, and I'm glad you'll be aboard." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Watch the gangplank. The skycutter leaves when it leaves, and I'd thank you not to trouble my crew." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Watch the gangplank. The skycutter leaves when it leaves, and you'll leave my crew alone." },
     { id = "g_default", text = "Eastern dock, for Dalaran. The next skycutter isn't far off." },
     { id = "g_horde", when = { faction = "Horde" }, text = "This is the Dalaran pier, friend. Yours is the western dock." },
   },

@@ -46,7 +46,7 @@ P:NPC {
         { id = "x3_town2_1", text = "Some of them half know, and the boy Sammy more than most, for he was always a watchful child. I cannot bring myself to tell them, since it was this house that let the dark in, and it seems a poor sort of service to deliver the news as well." },
       },
       choices = {
-        { text = "They deserve the truth, Lucien, even from this house.", next = "BACK", reply = "You may be right, and I suspect Eva would agree with you. I will think on it, which is as far as a butler goes without instruction.", fx = { align = { honor = 1 } } },
+        { text = "They deserve the truth, Lucien, even from this house.", next = "BACK", reply = "You may be right, and I suspect Eva thinks so too. I will think on it, which is as far as a butler goes without instruction.", fx = { align = { honor = 1 } } },
         { text = "Let them race. Not knowing is a mercy.", next = "BACK", reply = "Thank you. I had hoped someone would say it, so that I need not say it to myself every evening.", fx = { align = { honor = -1 } } },
         { text = "It isn't my place to say. Tell me something else.", next = "BACK" },
       },

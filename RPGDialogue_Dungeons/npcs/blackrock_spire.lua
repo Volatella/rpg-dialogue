@@ -19,7 +19,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and you have proven yourself useful, mortal. That is more than I can say for most who come here." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and you have proven yourself useful, mortal. Few who come here manage either." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Do not waste my time, mortal, for the Spire's lords will not wait for either of us." },
     { id = "g_default", text = "You walk these halls as if you belong here, mortal. You do not, and neither do I, so let us be useful to each other." },
     { id = "g_seal", when = { questActive = TODO_QUEST("Seal of Ascension") }, text = "Have you the gemstones of the Spire's lords? Each one brings the seal closer, and the seal brings you to the throne of a dragon." },
@@ -382,7 +382,7 @@ P:NPC {
     greed = {
       lines = { { id = "greed_default", text = "Greed, ambition, call it what you like. Nearly being digested does give a man time to reconsider his career, though I suspect I'll be back at it within the week." } },
       choices = {
-        { text = "A craftsman should chase the impossible.", next = "BACK", reply = "Exactly what I told myself on the way in! Then again, I'd thank you not to say it too loudly near any more beasts.", fx = { align = { order = -1 } } },
+        { text = "A craftsman should chase the impossible.", next = "BACK", reply = "Exactly what I told myself on the way in! Then again, don't say it too loudly near any more beasts.", fx = { align = { order = -1 } } },
         { text = "Know your limits and you'll live longer.", next = "BACK", reply = "Sensible, and probably right. I'll go for smaller game for a while, maybe something that doesn't eat skinners.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

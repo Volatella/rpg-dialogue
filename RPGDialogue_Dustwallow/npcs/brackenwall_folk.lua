@@ -21,7 +21,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Friend! Logok saved the best bed for you, and Logok did not sit on it, not even once." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Logok has stew and beds. You pay first, and you do not break anything." },
-    { id = "g_hello", text = "Come in, come in! Logok has stew, and Logok has beds, and Logok only sat on one bed this week." },
+    { id = "g_hello", text = "In, in! Logok has stew, and Logok has beds, and Logok only sat on one bed this week." },
     { id = "g_back", when = { metBefore = true }, text = "Small friend comes back! Logok saved you a spoon." },
     { id = "g_mok", when = { questDone = TODO_QUEST("Justice Dispensed") }, text = "Overlord Mok'Morokk is happy, so Logok is happy, so everybody gets extra stew tonight." },
   },

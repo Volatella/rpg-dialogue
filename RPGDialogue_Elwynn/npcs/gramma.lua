@@ -144,7 +144,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Well now, a paladin! You'll want to sort out the Maclures, I expect, and I'll tell you now that swinging a hammer won't help, though it would be fun to watch." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Well now, a paladin! You'll want to sort out the Maclures, I expect, but swinging a hammer won't help, though it would be fun to watch." },
         { id = "h_default", text = "Nobody's been a Stonefield longer than I have, and that gives me the right to say this feud is a waste of good years, and I say it often." },
         { id = "h_speak", key = true, tags = { "news" }, when = { questActive = TODO_QUEST("Speak with Gramma") },
           text = "So Tommy Joe's in love with a Maclure. Of course he is; I've known since spring, when he started washing behind his ears." },

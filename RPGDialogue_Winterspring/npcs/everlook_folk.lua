@@ -22,7 +22,7 @@ P:NPC {
       text = "Don't you come near me with anything furry, you hear? I know it was you, darling, and I know who put you up to it, and I'd bet my last gold piece she didn't even pay you properly." },
     { id = "g_away", when = { away = 14 }, text = "Oh, it's you, back after {away}, and I've still not got any feeling in my ears! You didn't bring anything furry back with you, did you?" },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Darling, I hear you told someone in town a whopper and they swallowed it whole, and I'm not saying I'm impressed, but I'd pay good silver for lessons." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Word is you talked somebody round today, darling, which is more than I've ever managed with Umi, so go and tell her that yeti isn't funny, would you?" },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Word is you talked somebody round today, darling, and I've never once managed that with Umi, so go and tell her that yeti isn't funny, would you?" },
   },
 
   notice = {
@@ -426,7 +426,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Wear gloves. Always wear gloves, in Winterspring and everywhere else." } },
     blackrock_spire = { { id = "tp_blackrock_spire", text = "My employer works near Blackrock Spire, and that's all I'll say about it. I make the parts, and I don't ask what they're for, because asking isn't part of the price." } },
     everlook = { { id = "tp_everlook", text = "Everlook's cold enough to keep a horn from cracking, which is the whole reason I'm here. The goblins are pleasant enough, though I wear gloves when I shake their hands." } },
-    gnomeregan = { { id = "tp_gnomeregan", text = "Gnomeregan's lost, and I lost a good workshop with it. I don't talk about it much, and I'll thank you not to either." } },
+    gnomeregan = { { id = "tp_gnomeregan", text = "Gnomeregan's lost, and I lost a good workshop with it. I don't talk about it much, and you'd do well not to either." } },
     _none = { { id = "tp_none", text = "Not my department, friend. Ask somebody who isn't busy recalibrating a frost coil for the third time since breakfast." } },
   },
 }

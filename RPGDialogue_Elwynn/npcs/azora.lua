@@ -205,7 +205,7 @@ P:NPC {
     _none = { { id = "tp_none", text = "That isn't in any of my ledgers, I'm afraid, so I couldn't tell you." } },
     dalaran = { { id = "tp_dalaran", text = "Master Theocritus says Dalaran is rebuilding behind its walls and opens its gates to almost nobody, so I've stopped asking if I may visit. I'd settle for a look at their library's catalogue." } },
     kirin_tor = { { id = "tp_kirin_tor", text = "I kept accounts for a scribe who copied scrolls for the Kirin Tor, and they ordered everything in triplicate, signed in violet ink, and paid late. That tells a clerk most of what she needs to know about them." } },
-    darkmoon_faire = { { id = "tp_darkmoon_faire", text = "Silas Darkmoon's people bought half my glowing vials the last time the Faire came through, and I still don't want to know what for. They paid in full, which is more than some mages manage." } },
+    darkmoon_faire = { { id = "tp_darkmoon_faire", text = "Silas Darkmoon's people bought half my glowing vials the last time the Faire came through, and I still don't want to know what for. They paid in full, too, and some mages never do." } },
     scourge = { { id = "tp_scourge", text = "I've sold vials to mages heading north, and fewer of them come back to buy more. Master Theocritus won't discuss it, which I've learned means it's worse than anyone says." } },
   },
 }
@@ -265,7 +265,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "It can, with the right dust and a steady hand! Though I'll tell you what I tell every warrior: an enchantment can't swing the blade for you, and the gnolls won't wait while you admire the glow." } },
+      lines = { { id = "xwarcl_default", text = "It can, with the right dust and a steady hand! Though every warrior hears the same from me: an enchantment can't swing the blade for you, and the gnolls won't wait while you admire the glow." } },
       choices = {
         { text = "Then I'll train the arm first and enchant the blade after.", next = "BACK", reply = "Right order, and you'll be glad of it. Come back when your arm's ready.", fx = { align = { order = 1 } } },
         { text = "I'll take every glow I can buy, and let the arm catch up.", next = "BACK", reply = "Your arm will thank you less than your purse, I'm afraid. Still, the dust is yours if you want it.", fx = { align = { order = -1 } } },
@@ -383,7 +383,7 @@ P:NPC {
       lines = { { id = "tc_default", text = "Some of them do, the ones who think magic should only be for great works. I think a farmer's knife that never dulls is a great work, if you're the farmer." } },
       choices = {
         { text = "Magic should serve ordinary people.", next = "BACK", reply = "It should, and I'm glad someone else thinks so. The farmers deserve it most.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Some magic should stay with the trained few.", next = "BACK", reply = "Theocritus would agree with you, and I'll not argue it here. But I'll keep enchanting knives.", fx = { align = { order = 1 } } },
+        { text = "Some magic should stay with the trained few.", next = "BACK", reply = "Spoken like Theocritus, and I'll not argue it here. But I'll keep enchanting knives.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

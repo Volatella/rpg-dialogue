@@ -289,7 +289,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Poison is only a plant that has learned to defend itself, druid, and I sell it to those who fight the swarm. The Circle knows what I keep, and they have never told me to stop." } },
       choices = {
-        { text = "A tool is a tool. The swarm deserves every venom.", next = "BACK", reply = "You speak as a hunter speaks, druid, and I think the Circle would agree with you, though some of them will not say so.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "A tool is a tool. The swarm deserves every venom.", next = "BACK", reply = "You speak as a hunter speaks, druid, and I think the Circle feels the same, though some of them will not say so.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Poison has no place among healers.", next = "BACK", reply = "Nor has the scorpion, druid, but she keeps her young alive with what she carries, and I do no differently.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

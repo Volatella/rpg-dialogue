@@ -66,7 +66,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "I think so, for Feralas is wetter and the winds off the sea are rough. Still, they carry our letters and our wounded across the water, and the stronghold would wither without them." } },
       choices = {
         { text = "Then they serve the stronghold, and that's enough.", next = "BACK", reply = "They seem to know it, for they come back to the roost every evening of their own will.", fx = { align = { order = 1 } } },
-        { text = "They should fly free, not carry our letters.", next = "BACK", reply = "They do fly free. Every evening I leave the roost open, and every evening they come back, which is more than I can say for some Sentinels.", fx = { align = { order = -1 } } },
+        { text = "They should fly free, not carry our letters.", next = "BACK", reply = "They do fly free. Every evening I leave the roost open, and every evening they come back. Some Sentinels could take the lesson.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -781,7 +781,7 @@ P:NPC {
     },
     cruel = {
       lines = {
-        { id = "c_default", text = "Killing is cruel, sometimes; skinning is only what comes after. The beast feels nothing by then, and its hide keeps someone warm through a winter, which is more than it would do rotting in the grass." },
+        { id = "c_default", text = "Killing is cruel, sometimes; skinning is only what comes after. The beast feels nothing by then, and its hide keeps someone warm through a winter instead of rotting in the grass." },
       },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },

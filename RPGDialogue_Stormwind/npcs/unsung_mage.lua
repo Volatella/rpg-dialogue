@@ -281,7 +281,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "We do, though we call them other things, and they walk the glades of Ashenvale far more quietly than any human. Our Sentinels and your SI:7 would understand each other well, I think, if they ever stopped watching each other." } },
       choices = {
         { text = "Allies should trust each other, not spy on each other.", next = "BACK", reply = "That would be the best way, though I suspect neither would listen.", fx = { align = { honor = 1 } } },
-        { text = "Allies always watch each other. That's simple sense.", next = "BACK", reply = "I suspect both would agree with you. Darnassus watches Stormwind, Stormwind watches Darnassus, and somehow the trade ships keep sailing.", fx = { align = { honor = -1 } } },
+        { text = "Allies always watch each other. That's simple sense.", next = "BACK", reply = "I suspect both think the same. Darnassus watches Stormwind, Stormwind watches Darnassus, and somehow the trade ships keep sailing.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -475,7 +475,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Dozens a month, now that so many new adventurers are coming through, and every one wants the lion of Stormwind sewn just so. I'll tell you a secret: the stitching on the lion's mane takes longer than all the rest of it together." } },
+      lines = { { id = "xwarcl_default", text = "Dozens a month, now that so many new adventurers are coming through, and every one wants the lion of Stormwind sewn just so. Here's a secret: the stitching on the lion's mane takes longer than all the rest of it together." } },
       choices = {
         { text = "I'll wear the lion proudly. It means something.", next = "BACK", reply = "Oh, it means everything, darling, and I sew every lion with love. Wear it well.", fx = { align = { order = 1 } } },
         { text = "A tabard's just cloth. I don't need a badge.", next = "BACK", reply = "Just cloth? Darling, you wound me twice in one day.", fx = { align = { order = -1 } } },
@@ -1080,7 +1080,7 @@ P:NPC {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Now, a wand will work for you, and I've a few that hum with something holy, if you'd care to listen." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Honestly, friend, you'd do more with a hammer than with any wand of mine, and I'd be a poor merchant to say otherwise." },
-        { id = "h_default", text = "Ardwyn Cailen. Allan sells the staves and I sell the wands, and I'll tell you plainly that since Dalaran fell, a wand made by a real enchanter is hard to find anywhere in the world." },
+        { id = "h_default", text = "Ardwyn Cailen. Allan sells the staves and I sell the wands, and the plain truth is that since Dalaran fell, a wand made by a real enchanter is hard to find anywhere in the world." },
         { id = "h_warrior", when = { class = { "WARRIOR", "ROGUE" } }, text = "I'm sorry, friend, but a wand will do nothing in your hands except look pretty. Allan might have a staff for you, though, if you fancy one." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "You'll appreciate a wand made properly, with a true core, and you'll know a cheap one by the way it hums." },
@@ -1224,7 +1224,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "They send their apprentices, who swear the purchases are for study, and I've sold the same lucky charm three times to the same master's three apprentices. Even the wise like a little luck, it seems, now that Dalaran's gates are closed to them." } },
       choices = {
         { text = "Luck is a crutch. I'd rather trust my training.", next = "BACK", reply = "The masters say the same, and then they send their apprentices for charms.", fx = { align = { order = 1 } } },
-        { text = "A little luck never hurt anyone, master or not.", next = "BACK", reply = "My regulars would agree with you. The apprentices always come back for more, whatever their masters say.", fx = { align = { order = -1 } } },
+        { text = "A little luck never hurt anyone, master or not.", next = "BACK", reply = "My regulars feel the same. The apprentices always come back for more, whatever their masters say.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

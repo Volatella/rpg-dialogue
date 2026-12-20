@@ -365,7 +365,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "The same, and I'd be grateful if you didn't write to tell him you saw me with my boots on a tavern table. He wanted me to follow him into the Kirin Tor, and I wanted to see the edge of the map, and we both still think the other one chose wrong." } },
       choices = {
-        { text = "Magic is a gift. You should have studied it.", next = "BACK", reply = "My father would agree with you, and you're both very welcome to be disappointed in me together. I'd rather study the sea, it at least answers back.", fx = { align = { order = 1 } } },
+        { text = "Magic is a gift. You should have studied it.", next = "BACK", reply = "You sound just like my father, and you're both very welcome to be disappointed in me together. I'd rather study the sea, it at least answers back.", fx = { align = { order = 1 } } },
         { text = "Towers are dull. I'd have run off to sea too.", next = "BACK", reply = "You'd have made a good Raider, and an even better disappointment to your parents. Pull up a chair, you'll fit right in.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -382,7 +382,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "Ships, knives, the Bloodsail anchorages and more about Dalaran than I'd like. Ask about any of it, and I'll tell you the parts that don't embarrass me." } },
+    knows = { { id = "tp_knows", text = "Ships, knives, the Bloodsail anchorages and more about Dalaran than I'd like. Ask about any of it, and you'll get the parts that don't embarrass me." } },
     background = { { id = "tp_bg", text = "An archmage's daughter who ran away to sea and found she liked it. Ask me properly and I'll tell you the rest.", next = "family" } },
     bloodsail = { { id = "tp_bloodsail", text = "They'd burn the Bay to own the ashes, and one of them still owes me an apology for a knife." } },
     alterac = { { id = "tp_alterac", text = "I grew up under the dome, a day's ride from those hills, and I've no wish to go back to either." } },
@@ -406,7 +406,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome, welcome! Sit yerself down, friend, an' I'll pour ye a pinch of the good stuff, if the Bloodsail have left me any." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Aye, you again. Speak up, an' then leave me be, because I've crates tae count an' no time for idle chatter." },
     { id = "g_bar", when = { ["not"] = { questDone = TODO_QUEST("Up to Snuff") } }, text = "Aye, what is it? Speak up, friend, because my ears are full of sea salt and my nose is empty, and both have me in a temper." },
-    { id = "g_back", when = { metBefore = true }, text = "Come in, come in! Sit yerself down, and don't lean on that crate, because it's the last one I've got." },
+    { id = "g_back", when = { metBefore = true }, text = "Get in here! Sit yerself down, and don't lean on that crate, because it's the last one I've got." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, were ye? The Bloodsail took two more crates while ye were off, so ye picked a fine time to come home." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde, eh? Aye, well, the Bloodsail steal from us both, so I'll call it a truce if you will." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "A {g:son|daughter} of Khaz Modan, in this sweatbox! Come here and let me hear a proper accent before I forget what one sounds like." },
@@ -764,7 +764,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "What I hear, which is more than ye'd think: ships, sailors, gulls and secrets, mostly." } },
+    knows = { { id = "tp_knows", text = "What I hear, and ye'd be surprised how much: ships, sailors, gulls and secrets, mostly." } },
     background = { { id = "tp_bg", text = "Lookout for the Blackwater, blind from Bloodsail pitch, and seeing again only when a wizard's glass lets me.", next = "eyes" } },
     bloodsail = { { id = "tp_bloodsail", text = "They took my eyes and then my glass one, and I'll know their ships by the sound of their rigging till I die." } },
     _none = { { id = "tp_none", text = "Never heard that one mentioned by the window, friend, and I hear most things." } },

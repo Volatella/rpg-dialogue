@@ -139,7 +139,7 @@ P:NPC {
       },
       choices = {
         { text = "The spirits ask for balance, not for sides.", next = "BACK", reply = "The spirits may ask it, but the goblins don't. Still, I'll take balance over another angry storm.", fx = { align = { order = -1 } } },
-        { text = "Then I'll ask them to stand with Sun Rock.", next = "BACK", reply = "Then do it, shaman, and I'll owe you more than I can say. One more spirit on our side is worth a dozen braves.", fx = { align = { order = 1 }, affinity = 2 } },
+        { text = "Then I'll ask them to stand with Sun Rock.", next = "BACK", reply = "Then do it, shaman, and I'll owe you a debt I can't easily repay. One more spirit on our side is worth a dozen braves.", fx = { align = { order = 1 }, affinity = 2 } },
       },
     },
     forsaken_mg = {
@@ -593,7 +593,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tend your helpers, Tammra.", next = "BACK", reply = "Bless you. Half of them have blistered hands and won't say a word about it.", fx = { align = { light = 1 } } },
-        { text = "Your helpers knew the risks. I've other work.", next = "BACK", reply = "They came anyway, which is more than most would. Go to your work, then, and I'll find bandages somewhere.", fx = { align = { light = -1 } } },
+        { text = "Your helpers knew the risks. I've other work.", next = "BACK", reply = "They came anyway, and most wouldn't have. Go to your work, then, and I'll find bandages somewhere.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -884,7 +884,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "Bird, cat and bear, and they hunt in those shapes, which is why you'll never catch them on the road. A hunter who can tell a real beast from a druid in disguise would be very useful to me." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Bird, cat and bear, and they hunt in those shapes, which is why you'll never catch them on the road. Your {pet} would know the difference, {class}, and that's more than I can say for most people who've walked into the Talon Den." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Bird, cat and bear, and they hunt in those shapes, which is why you'll never catch them on the road. Your {pet} would know the difference, {class}, and most people who've walked into the Talon Den would not." },
       },
       choices = {
         { text = "I'll tell you what I find, but I won't murder for you.", next = "BACK", reply = "Murder is such an ugly word, and I've never asked anyone to do it. Bring me what you find, and I'll handle the rest.", fx = { align = { honor = 1 } } },
@@ -1115,10 +1115,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend come back to Jin'Zil! Come in, come in, mon, an' I even fed de cages in your honour." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend come back to Jin'Zil! Get in here, mon, an' I even fed de cages in your honour." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back, mon. Jin'Zil watches you, as before, so mind de cages an' say what you need quick." },
     { id = "g_cave", text = "Come in, come in, mon, and don't mind the cages; most of dem be empty. Most." },
-    { id = "g_away", when = { away = 14 }, text = "Ah, you been gone {away}, mon, and Jin'Zil was starting to think you ran off to Darsok. Come in, come in, and don't mind the cages." },
+    { id = "g_away", when = { away = 14 }, text = "Ah, you been gone {away}, mon, and Jin'Zil was starting to think you ran off to Darsok. Sit down, mon; de cages be locked." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Jin'Zil hear somebody on the rock believed a story you told them, mon. A good trick, that, and Jin'Zil knows good tricks better than Darsok ever will." },
   },
 

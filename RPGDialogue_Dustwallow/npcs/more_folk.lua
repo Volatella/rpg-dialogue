@@ -473,7 +473,7 @@ P:NPC {
       },
     },
     privateer = {
-      lines = { { id = "pr_default", text = "I sailed with a letter once, and a letter makes a pirate a privateer, near enough. Now I sell to Theramore folk and keep my boots on dry boards, and I'll thank you not to ask whose letter it was." } },
+      lines = { { id = "pr_default", text = "I sailed with a letter once, and a letter makes a pirate a privateer, near enough. Now I sell to Theramore folk and keep my boots on dry boards, and you'll not ask whose letter it was." } },
       choices = {
         { text = "Does Bloads still sail with a letter?", next = "bloads" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -502,7 +502,7 @@ P:NPC {
       },
     },
     docks3 = {
-      lines = { { id = "dk3_default", text = "Ha! Nice try. I'll tell you this much for nothing: the Kul Tiras crews don't like Lady Proudmoore half as much as they pretend to, not since her father fell. Watch who drinks with who, and you'll learn more than I'd ever sell you." } },
+      lines = { { id = "dk3_default", text = "Ha! Nice try. Here's a scrap for nothing: the Kul Tiras crews don't like Lady Proudmoore half as much as they pretend to, not since her father fell. Watch who drinks with who, and you'll learn more than I'd ever sell you." } },
       choices = { { text = "I'll keep my eyes open. Something else.", next = "BACK" } },
     },
     sea = {
@@ -1201,7 +1201,7 @@ P:NPC {
     },
   },
   topics = {
-    knows = { { id = "tp_knows", text = "I've stood here long enough to know who walks this street, and who's stopped walking it. Ask, and I'll tell you what I can." } },
+    knows = { { id = "tp_knows", text = "I've stood here long enough to know who walks this street, and who's stopped walking it. Ask; I'll answer what I can." } },
     background = { { id = "tp_background", text = "I'm one of the Theramore Guard, on the town watch. It's not glorious work, and that suits me well enough." } },
     theramore = { { id = "tp_theramore", text = "It's a hard little town full of folk who've lost everything once already. We look after one another because nobody else is going to." } },
     jaina = { { id = "tp_jaina", text = "The Lady knows every guard by name, mine included. I'd not have believed that of a ruler before I came here." } },
@@ -1593,7 +1593,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "hello_default", key = true, text = "I am Narett, alchemist to the garrison, and I teach the craft to anyone careful enough to learn it. Dustwallow is a foul place to live and a wonderful place to gather, and I've made my peace with both." },
-        { id = "hello_2", when = { profession = "Alchemy" }, text = "A fellow of the craft! Come in, come in, and mind the floor, because I spilled something this morning and it hasn't quite decided what it is." },
+        { id = "hello_2", when = { profession = "Alchemy" }, text = "A fellow of the craft! In you come, and mind the floor, because I spilled something this morning and it hasn't quite decided what it is." },
       },
       again = {
         { id = "hello_again1", text = "Something more? Ask it while this settles." },
@@ -2541,7 +2541,7 @@ P:NPC {
     },
     ogres_trouble = {
       lines = {
-        { id = "ogres_trouble_default", text = "One of them sat on a crate of my arrows in the first week. He was sorry, and he brought me a boar to make up for it, which is more than most orcs would do. I have liked them since." },
+        { id = "ogres_trouble_default", text = "One of them sat on a crate of my arrows in the first week. He was sorry, and he brought me a boar to make up for it, and most orcs would not have bothered. I have liked them since." },
       },
       choices = {
         { text = "Even Mok'Morokk?", next = "ogres_mok" },

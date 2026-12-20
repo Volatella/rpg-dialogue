@@ -81,7 +81,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "A rogue could slip into their camp and take back what's mine without the whole vineyard catching fire, which is more than the guards can promise. I don't care how it's done, so long as my grapes come home." } },
+      lines = { { id = "xrogue_default", text = "A rogue could slip into their camp and take back what's mine without the whole vineyard catching fire, and the guards can't promise that. I don't care how it's done, so long as my grapes come home." } },
       choices = {
         { text = "I'll bring back your grapes, Milly, and take nothing else.", next = "BACK", reply = "That's all I ask, and you'll have my thanks and a basket of the best. Go quietly.", fx = { align = { honor = 1 } } },
         { text = "I'll bring back your grapes and whatever else they have.", next = "BACK", reply = "Whatever else they have came from some other poor soul, I'd wager. Bring it to the Marshal, at least.", fx = { align = { honor = -1 } } },
@@ -124,7 +124,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "There's something about you that makes the vines droop, and I don't like it, but I'll take any help I can get with the Defias." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Then you can carry crates, and you can carry them past the Defias, which is twice what I hoped for." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Hunter? You'll be quiet, then, and you'll get into the vineyard without them hearing, which is more than the recruits manage." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Hunter? You'll be quiet, then, and you'll get into the vineyard without them hearing. The recruits never manage it." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf, out here among the vines? If you can talk to grapes, tell them I'm coming back for them once the Defias are gone." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Mage, can you burn out the Defias in my vineyard? Only, leave the grapes, if you can manage it." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Defias", min = 20 } }, text = "The Defias in my vineyard have gone quiet these last days, and I hear it's your doing. I'd sleep easier if you kept at it until there's none left to pick my grapes." },

@@ -326,7 +326,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "The novices at Northshire, mostly, because the Abbey's bread is so hard you could build a wall with it. Brother Danil says I'm stealing his trade, but he eats two buns every time I visit, so I think he's forgiven me." } },
       choices = {
         { text = "A little sweetness for the novices is a kindness, Kira.", next = "BACK", reply = "Even Brother Danil sneaks one when he thinks I'm not looking. Have a bun.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Novices should learn to live on hard bread.", next = "BACK", reply = "Danil would agree with you, right up until he's eating my buns. Hard bread builds walls, not novices.", fx = { align = { light = -1 } } },
+        { text = "Novices should learn to live on hard bread.", next = "BACK", reply = "You and Danil both, right up until he's eating my buns. Hard bread builds walls, not novices.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Kira.", next = "BACK" },
       },
     },

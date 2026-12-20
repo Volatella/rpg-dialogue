@@ -431,7 +431,7 @@ P:NPC {
     m_water = {
       lines = { { id = "mw_default", text = "I cried, the first time, or did whatever we do instead of crying. Conjuring something out of nothing is the first proof that magic is still yours after everything else was taken, and the orcs who visit the Undercity need the water besides." } },
       choices = {
-        { text = "I'll make it for whoever's thirsty, then.", next = "BACK", reply = "Every camp in the Horde will welcome you, which is more than most of us can say.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll make it for whoever's thirsty, then.", next = "BACK", reply = "Every camp in the Horde will welcome you, and few of us can boast that.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The living can find their own water.", next = "BACK", reply = "Oh, they can. They'll remember that you made them. The dead need friends more than the living do.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

@@ -850,7 +850,7 @@ P:NPC {
     },
     d6_readers2 = {
       lines = {
-        { id = "d6_readers2_a", text = "One, I'll grant, and it surprised me. Lady Prestor takes the genealogies of the old houses, the ones of Stormwind and Lordaeron both, and she returns every one on the day it's due, which is more than the young King's tutors manage." },
+        { id = "d6_readers2_a", text = "One, I'll grant, and it surprised me. Lady Prestor takes the genealogies of the old houses, the ones of Stormwind and Lordaeron both, and she returns every one on the day it's due; the young King's tutors never do." },
       },
       choices = {
         { text = "Interesting reading for a court lady.", next = "BACK", fx = { learn = { "prestor" } } },

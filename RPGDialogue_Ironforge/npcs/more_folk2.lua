@@ -171,7 +171,7 @@ P:NPC {
     { id = "g_night", when = { timeOfDay = "night" }, text = "Aye, I'm still at it, an' the lamp's burnin' Beldin's coin. What d'ye need at this hour?" },
     { id = "g_hi", text = "If ye're from Steelgrill, tell him I'm workin' as fast as I can, an' if ye're no', I'm still workin' as fast as I can." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, good, I've another crate for the Depot an' my legs are done for the day." },
-    { id = "g_done", when = { questDone = TODO_QUEST("Tools for Steelgrill") }, text = "Ye got the tools tae Beldin in one piece, which is more than my last apprentice managed. Thank ye kindly." },
+    { id = "g_done", when = { questDone = TODO_QUEST("Tools for Steelgrill") }, text = "Ye got the tools tae Beldin in one piece. My last apprentice dropped half o' them in the snow. Thank ye kindly." },
   },
   notice = {
     { id = "n_smith", cat = "craft", when = { profession = "Blacksmithing" },
@@ -491,7 +491,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back again! Have ye come for a lesson or for the ale? The lesson comes first, whichever it is ye came for." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The drill's done for the day an' the taps are open, so sit yerself down an' talk, if ye've a mind tae." },
     { id = "g_hi", text = "Ho, there! Mind the barrels; I've knocked over more than one wi' a backswing." },
-    { id = "g_war", when = { class = "WARRIOR" }, text = "Ye've the look o' a fighter! Come in, come in, an' let's see what ye've learned since Anvilmar." },
+    { id = "g_war", when = { class = "WARRIOR" }, text = "Ye've the look o' a fighter! Step up, then, an' let's see what ye've learned since Anvilmar." },
   },
   notice = {
     { id = "n_drunk", cat = "drunk", when = { drunk = true },
@@ -972,7 +972,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome, friend! I remembered what I meant tae tell ye last time, so sit down, for it's a good one." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "The Light be with ye, as with everyone. I'll teach ye, but I'll no' be keepin' ye long today." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome, friend! I was just thinkin' o' somethin' I meant tae tell ye last time." },
-    { id = "g_hi", text = "The Light be with ye, friend! Come in, come in." },
+    { id = "g_hi", text = "The Light be with ye, friend! Come in out o' the cold." },
     { id = "g_pal", when = { class = "PALADIN" }, text = "Welcome back, young paladin. The Light shines on ye today, I can tell." },
     { id = "g_rune", when = { questActive = TODO_QUEST("Consecrated Rune") }, text = "A consecrated rune from Sten! Good, then it's time ye began yer trainin' proper." },
   },
@@ -1314,7 +1314,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stop right there. You've been here before, and I've counted every jar since, so keep your hands where I can see them." },
     { id = "g_gnome", when = { race = "Gnome" }, text = "A gnome. Fine, you can come two steps closer than the others, but no further, and touch nothing." },
     { id = "g_hi", text = "Stop right there, and don't lean on that bench! Who sent you, and what did they tell you I had?" },
-    { id = "g_back", when = { metBefore = true }, text = "Still in one piece, I see, which is more than I'd have wagered. What is it this time?" },
+    { id = "g_back", when = { metBefore = true }, text = "Still in one piece, I see. I'd not have wagered on it. What is it this time?" },
     { id = "g_gaxim", when = { questActive = TODO_QUEST("An Old Colleague") }, text = "Ahhh, Gaxim sent you, did he? And how do I know you're not lying to me, hmm? Hmm?" },
     { id = "g_potions", when = { questActive = TODO_QUEST("Ineptitude + Chemicals = Fun") }, text = "I can't make any Nitromirglyceronium without those potions, you know, because they're vital to the mixture. Have you brought them?" },
   },
@@ -1402,7 +1402,7 @@ P:NPC {
       },
     },
     ng5_recipe = {
-      lines = { { id = "nr_default", text = "Ha! Nice try. I'll tell you that it starts with a few common potions, mana and fortitude, and that everything interesting happens after that, behind a locked door, with me on the far side of a thick wall." } },
+      lines = { { id = "nr_default", text = "Ha! Nice try. All you'll get is that it starts with a few common potions, mana and fortitude, and that everything interesting happens after that, behind a locked door, with me on the far side of a thick wall." } },
       choices = {
         { text = "And you hand this out to strangers?", next = "ng5_strangers" },
         { text = "I have another question for you.", next = "BACK" },
@@ -2658,7 +2658,7 @@ P:NPC {
     filling = {
       lines = {
         { id = "fi_default", text = "Boar, mostly, from Dun Morogh, with onion and a great deal of pepper, because the smiths can't taste anything subtler through the smoke. There's an apple one too, but I only make six, and they're gone before I've finished the first circuit." },
-        { id = "fi_cook", when = { profession = "Cooking" }, text = "You cook, don't you? Then I'll tell you properly: boar shoulder, braised overnight, onion, pepper, and a spoon of the braising liquor in the pastry itself. That last part's mine, and I'm rather proud of it." },
+        { id = "fi_cook", when = { profession = "Cooking" }, text = "You cook, don't you? Then you'll get the proper answer: boar shoulder, braised overnight, onion, pepper, and a spoon of the braising liquor in the pastry itself. That last part's mine, and I'm rather proud of it." },
       },
       choices = { { text = "I'll try the boar.", next = "BUSINESS" }, { text = "It sounds very good, Sraaz.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -3363,7 +3363,7 @@ P:NPC {
       },
     },
     d0_corners_warlocks = {
-      lines = { { id = "d0cw_default", text = "Melons, strangely, and they pay without haggling, which is more than the mages do. One of them told me his imp likes the seeds, and I've decided not to ask anything further about that." } },
+      lines = { { id = "d0cw_default", text = "Melons, strangely, and they pay without haggling, unlike the mages. One of them told me his imp likes the seeds, and I've decided not to ask anything further about that." } },
       choices = {
         { text = "Wise not to ask.", next = "BACK" },
         { text = "I have another question for you.", next = "BACK" },
@@ -7712,7 +7712,7 @@ P:NPC {
       },
     },
     circle = {
-      lines = { { id = "ci_default", text = "For the things King Magni needs done and can't be seen asking for. Dark Iron spies, mostly, and the odd senator's secret. We answer to the throne, which is more than can be said for most people with knives." } },
+      lines = { { id = "ci_default", text = "For the things King Magni needs done and can't be seen asking for. Dark Iron spies, mostly, and the odd senator's secret. We answer to the throne. Most people with knives answer to nobody." } },
       choices = { { text = "Knives with a conscience.", next = "BACK", reply = "With a paymaster, at least, and a list of rules. It's nearly the same thing.", fx = { trait = { witty = 1 } } }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     first = {

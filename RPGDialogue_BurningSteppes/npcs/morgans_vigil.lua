@@ -1874,7 +1874,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye want a bird? Aye, fine, but I've told them who ye are, and they'll nae be gentle on the landing." },
     { id = "g_op_kaldorei", when = { gossip = { topic = "night_elves", stance = "distrust" } }, text = "Helendis says ye told him tae go back tae his forests. He took it well, for an elf, which means he's said nothin' tae anyone for two days." },
     { id = "g_default", text = "Need a bird? Mind the ash; they hate it on their feathers." },
-    { id = "g_back", when = { metBefore = true }, text = "Ye again. The birds remember ye, which is more than they do for most." },
+    { id = "g_back", when = { metBefore = true }, text = "Ye again. The birds remember ye, an' they're choosy about it." },
   },
 
   notice = {

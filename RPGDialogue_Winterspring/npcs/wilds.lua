@@ -809,7 +809,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "They try, and they boast of it, and a few even succeed against whelps who have not yet learned to fear them. The blue flight remembers every scale taken, mortal, and the ones who took them are not forgotten either." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They try, and a few succeed against whelps, and the blue flight remembers every scale taken. Your {pet} has the sense to keep its head low in my presence, which is more than most mortals show." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They try, and a few succeed against whelps, and the blue flight remembers every scale taken. Your {pet} has the sense to keep its head low in my presence, a sense most mortals lack." },
       },
       choices = {
         { text = "I hunt beasts, not dragons. I'll leave your flight in peace.", next = "BACK", reply = "We have no quarrel, hunter, and you may walk these snows freely. Keep to beasts, and my kin will keep to their caves.", fx = { align = { light = 1 } } },
@@ -819,7 +819,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "The ice was here long before us, mortal, for Winterspring has always been cold. We chose these caves because the frost keeps out the curious and keeps in what we guard. If the spirits of the ice speak to you, they will tell you they tolerate us, which is more than they offer you." } },
+      lines = { { id = "xhsham_default", text = "The ice was here long before us, mortal, for Winterspring has always been cold. We chose these caves because the frost keeps out the curious and keeps in what we guard. If the spirits of the ice speak to you, they will tell you they tolerate us; you, they do not." } },
       choices = {
         { text = "Every power needs a keeper. The ice is in good hands.", next = "BACK", reply = "A respectful answer, shaman, and the ice will remember your manners. We guard it well, and we guard it long.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "No flight owns the ice, Haleh, nor the magic.", next = "BACK", reply = "No flight owns it, true, but some must keep it from those who would misuse it. You may thank us when your world is still whole.", fx = { align = { order = -1 } } },
@@ -968,7 +968,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to hear more of Lorax's tale, and Lorax is glad. Sit, mortal; few would come back twice to a satyr." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return, mortal. Lorax will speak, but Lorax will not forget how you treated him the last time you came." },
     { id = "g_default", text = "Don't draw your blade, mortal, I'm no friend to the satyrs you've been killing. Sit, and hear what Lorax has to say." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back to hear more of Lorax's tale, which is more than most would do for a satyr." },
+    { id = "g_back", when = { metBefore = true }, text = "You came back to hear more of Lorax's tale. Few would do as much for a satyr." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Keep your demon on a short chain, warlock, and don't let it near me. It knows what I am, and it will want to laugh." },
   },
   notices = { "class" },

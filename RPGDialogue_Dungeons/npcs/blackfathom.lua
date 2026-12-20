@@ -19,7 +19,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_rep_ad_h", when = { rep = { faction = "Argent Dawn", min = "Honored" } }, text = "Ishnu-alah. The Dawn honours you, and I'm glad to have one of our own beside me in these waters." },
-    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, my friend. Seeing a friendly face in these dark waters lifts my heart more than I can say." },
+    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, my friend. Seeing a friendly face in these dark waters lifts my heart." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Keep your voice down and your business short; the Deeps are dangerous enough without distractions." },
     { id = "g_default", text = "Ishnu-alah, traveler. Step softly here, because the water carries every sound down to the ones who worship below." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Blackfathom Villainy") }, text = "Kelris still draws breath, then. Go deeper, and bring me proof that the Twilight Lord's prayers have ended." },

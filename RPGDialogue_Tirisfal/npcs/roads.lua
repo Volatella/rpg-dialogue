@@ -15,7 +15,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look at you; you've stopped moping about what you lost. Good. That makes you better company than most of the freshly risen." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back, and still sulking about your old life? I've no sympathy to spare, so say what you want and be off." },
-    { id = "g_fresh", text = "Freshly risen, are you? It shows, so come here and I'll tell you what you're missing." },
+    { id = "g_fresh", text = "Freshly risen, are you? It shows, so come here and learn what you're missing." },
   },
 
   notice = {
@@ -76,7 +76,7 @@ P:NPC {
         { id = "h_scavenge", tags = { "news" }, when = { questActive = TODO_QUEST("Scavenging Deathknell") },
           text = "Scraps of cloth and old gear, from the houses up the hill. They were somebody's once, and now they're ours, so don't be sentimental about it." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman, among the graves of Deathknell? Then you can tell me whether your spirits want anything from those ruined houses, because my people have already stripped them." },
-        { id = "h_druidcl", when = { class = "DRUID" }, text = "Druid, eh? You'll be wanting a look at our fields, I suppose, and I'll tell you now they're no better than they look." },
+        { id = "h_druidcl", when = { class = "DRUID" }, text = "Druid, eh? You'll be wanting a look at our fields, I suppose, and fair warning, they're no better than they look." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "Good, a hunter, because skins and sinew are worth as much to Deathknell as any scrap of cloth, and you'll know how to get them." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest? Good, because I've corpses to gather from the field and a few of them might want a blessing before Undertaker Mordo shovels them under." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "Demon and all, you'll scavenge like everyone else, and your demon can carry the scraps." },
@@ -345,7 +345,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xmage_default", text = "He teaches the will above all, and any mage could use that, though he also says pity is a weakness of the will. I still pity the poor Damned in the fields, so perhaps I'm not his best student." },
-        { id = "xmage_scourge", when = { race = "Scourge" }, text = "I knew a girl from Dalaran before the plague who could light candles just by looking at them, and she'd have hated what we've become. You've kept your magic and your wits, which is more than the poor Damned in the fields have done." },
+        { id = "xmage_scourge", when = { race = "Scourge" }, text = "I knew a girl from Dalaran before the plague who could light candles just by looking at them, and she'd have hated what we've become. You've kept your magic and your wits, and the poor Damned in the fields kept neither." },
       },
       choices = {
         { text = "Pity for the Damned is a kindness worth keeping.", next = "BACK", reply = "I'll hold on to it a bit longer then. Sarvis can laugh as much as he likes.", fx = { affinity = 1, align = { light = 1 } } },

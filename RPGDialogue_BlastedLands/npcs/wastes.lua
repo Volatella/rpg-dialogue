@@ -363,7 +363,7 @@ P:NPC {
       { id = "cf_2", text = "Kum'isha had a name before Kum'isha, a longer one, and a family who said it. He stopped using it when there was no one left to say it to him." },
     },
     trust = {
-      { id = "tr_1", text = "Trust no one in these wastes, {race}, and trust Kum'isha least of all where crystals are concerned. Still, the dwarf Enohar pays what she promises, which is more than most." },
+      { id = "tr_1", text = "Trust no one in these wastes, {race}, and trust Kum'isha least of all where crystals are concerned. Still, the dwarf Enohar pays what she promises, and few do." },
       { id = "tr_2", text = "The mages at Nethergarde mean well, and they are fools, and they are honest. Kum'isha would trust them with his life and never with his crystals." },
     },
     watchout = {
@@ -498,7 +498,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "The blood is where the secrets are, of course! The strength and speed of these beasts are written in it like ink on a page. My sister reads the mind and I read the body, and between us we'll have the whole book before long, if nobody gets eaten." } },
       choices = {
-        { text = "Some secrets should stay in the blood.", next = "BACK", reply = "Perhaps some should, and my sister would agree with you. But I'm not very good at leaving things alone.", fx = { align = { light = 1 } } },
+        { text = "Some secrets should stay in the blood.", next = "BACK", reply = "Perhaps some should, and my sister thinks so. But I'm not very good at leaving things alone.", fx = { align = { light = 1 } } },
         { text = "Read every page. Knowledge has no forbidden chapters.", next = "BACK", reply = "Exactly, exactly! You have the makings of a bloodmage, friend, if you ever tire of whatever you're doing now.", fx = { align = { light = -1 } } },
         { text = "On to other things.", next = "BACK" },
       },
@@ -719,7 +719,7 @@ P:NPC {
       big = true,
       lines = { { id = "hp_default", text = "My people need strength more than they need comfort just now, and strength is what I can bottle. My sister would say they need their minds kept whole, and so she studies what she does, and perhaps we're both right, though I'd never tell her so." } },
       choices = {
-        { text = "Comfort heals a people. Strength alone only hardens them.", next = "BACK", reply = "Lynnore would agree with you. But my people need strength first, and comfort after.", fx = { align = { order = -1 } } },
+        { text = "Comfort heals a people. Strength alone only hardens them.", next = "BACK", reply = "Spoken like Lynnore. But my people need strength first, and comfort after.", fx = { align = { order = -1 } } },
         { text = "Strength first. Grief can wait until they're safe.", next = "BACK", reply = "Exactly, and that's what I keep telling my sister. Grief will keep, and the trolls will not.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -975,7 +975,7 @@ P:NPC {
       lines = { { id = "pt_default", text = "A good many, more than my brother would believe, because I've spent long enough watching them to know they're thinking when they die. I tell myself the knowledge outlives the beast, and most days I believe it." } },
       choices = {
         { text = "Then take only what you need, and no more.", next = "BACK", reply = "I try to, and it's harder than Drazial thinks. They're not just beasts to me anymore.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "They're beasts. Knowledge is worth any number of them.", next = "BACK", reply = "My brother would agree with you, and maybe he's right. But I'm not sure I can think that way.", fx = { align = { honor = -1 } } },
+        { text = "They're beasts. Knowledge is worth any number of them.", next = "BACK", reply = "My brother says that, and maybe he's right. But I'm not sure I can think that way.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

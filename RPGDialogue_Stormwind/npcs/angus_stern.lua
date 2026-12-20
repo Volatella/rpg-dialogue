@@ -26,7 +26,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "My favourite palate, and just in time! Taste this and tell me it needs nothing." },
     { id = "g_haunch", when = { questActive = QH }, text = "Do you have the haunch? I must start the marinade, or the banquet is ruined!" },
     { id = "g_morgan", when = { questActive = QM }, text = "Have you reached Theramore yet? My nephew is a dear boy, but he writes no letters." },
-    { id = "g_haunch_done", when = { questDone = QH }, text = "My saviour of the banquet! Come in, come in, and mind the scullion; he's carrying something hot and he's never once looked where he was going." },
+    { id = "g_haunch_done", when = { questDone = QH }, text = "My saviour of the banquet! In you come, and mind the scullion; he's carrying something hot and he's never once looked where he was going." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and I've reinvented the menu twice in that time. Neither time was it appreciated." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've become rather formidable since you first wandered into my kitchen. Formidable people eat well, you know; I should know." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Your name has been mentioned at my tables, and kindly! That's the finest seasoning there is." },
@@ -365,7 +365,7 @@ P:NPC {
       },
     },
     xdwarf = {
-      lines = { { id = "xd_default", text = "A painting is precisely what it is, and I'll thank you not to say so to the wizards. Still, I braise my short rib in Thunderbrew stout from Ironforge, and I'd wager no dwarf ever complained about a plate of that." },
+      lines = { { id = "xd_default", text = "A painting is precisely what it is, and kindly don't say so to the wizards. Still, I braise my short rib in Thunderbrew stout from Ironforge, and I'd wager no dwarf ever complained about a plate of that." },
       },
       choices = {
         { text = "Thunderbrew in a stew? That's a waste of good ale.", next = "BACK" },

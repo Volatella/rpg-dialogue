@@ -326,7 +326,7 @@ P:NPC {
     },
 
     w9_share2 = {
-      lines = { { id = "w9_share2_d", text = "Gogo, in the hills! She'd want a carriage and a hot drink and someone to carry her coat, sweetie, and I love her for it, but no. I like it lonely out there, because the hills don't interrupt me, which is more than I can say for anybody in town." } },
+      lines = { { id = "w9_share2_d", text = "Gogo, in the hills! She'd want a carriage and a hot drink and someone to carry her coat, sweetie, and I love her for it, but no. I like it lonely out there, because the hills don't interrupt me, and everybody in town does." } },
       choices = {
         { text = "I won't interrupt, then.", next = "BACK", reply = "Oh, you're no trouble, sweetie. Now, where was I?" },
         { text = "I'd like to talk about something else.", next = "BACK" },

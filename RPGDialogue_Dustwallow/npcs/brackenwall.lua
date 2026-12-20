@@ -376,7 +376,7 @@ P:NPC {
     },
     village_ogres = {
       lines = {
-        { id = "vo_default", text = "The Stonemaul fight like ogres and keep their word like orcs, which is more than I can say for some orcs. Black dragons drove them out of their old village in the south, and they've no love for anything that flies." },
+        { id = "vo_default", text = "The Stonemaul fight like ogres and keep their word like orcs should, and some orcs do not. Black dragons drove them out of their old village in the south, and they've no love for anything that flies." },
       },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
@@ -516,7 +516,7 @@ P:NPC {
       { id = "gt2", text = "I have the answer, but I don't give it to those I haven't measured. Come back when you've shown me what you are." },
     },
     knows = {
-      { id = "tp_knows", text = "The scouts bring me word from every corner of this marsh. Ask, and I'll tell you straight." },
+      { id = "tp_knows", text = "The scouts bring me word from every corner of this marsh. Ask, and you get it straight." },
     },
     grimtotem = { { id = "tp_grimtotem", text = "Cairne's problem, and now mine too. They'd burn the whole peace to warm their hands." } },
     background = { { id = "tp_ba", text = "The Warchief put me in charge of finding out who burned that inn. That's all you need to know about me, and it's all I need to know about myself until it's done.", next = "inn" } },

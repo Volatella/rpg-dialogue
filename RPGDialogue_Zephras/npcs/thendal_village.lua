@@ -780,7 +780,7 @@ P:NPC {
       },
     },
     hp_elf = {
-      lines = { { id = "hpe_default", text = "So the elders tell us, and I'd like to know what that means some day. For now, I'll tell you the beasts of this isle don't know your people any better than they know mine, and you'll find the wind here hunts with you or against you, never neither." } },
+      lines = { { id = "hpe_default", text = "So the elders tell us, and I'd like to know what that means some day. For now, know that the beasts of this isle don't know your people any better than they know mine, and you'll find the wind here hunts with you or against you, never neither." } },
       choices = {
         { text = "Then I'll learn the wind.", next = "BACK", reply = "Good. It'll teach you faster than I can.", fx = { affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },

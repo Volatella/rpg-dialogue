@@ -581,7 +581,7 @@ P:NPC {
       },
       choices = {
         { text = "They're Forsaken. They deserve the same trust as anyone.", next = "BACK", reply = "The fair answer, and I'd like to think Brill will come round to it eventually. Shari's certainly done more for this town than some of those who grumble about her.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Anyone who serves the Light bears watching.", next = "BACK", reply = "Oh, half the town would agree with you, and they say so loudly in the Gallows' End. I watch everyone, myself, so it's no special insult to the paladins.", fx = { align = { light = -1 } } },
+        { text = "Anyone who serves the Light bears watching.", next = "BACK", reply = "Oh, half the town thinks so, and they say it loudly in the Gallows' End. I watch everyone, myself, so it's no special insult to the paladins.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

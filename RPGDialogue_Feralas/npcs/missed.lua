@@ -517,7 +517,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Well met, friend. Tell me where you're bound, and I'll make sure you leave with everything." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Tell me where you're bound, and I'll tell you what you lack. That is all." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Tell me where you're bound, and I will name what you lack. That is all." },
     { id = "g_default", text = "Well met, {class}. Tell me where in Feralas you are bound, and I will tell you what you have forgotten to pack." },
     { id = "g_back", when = { metBefore = true }, text = "In one piece, I see, so you must have packed well. What have you run short of?" },
   },

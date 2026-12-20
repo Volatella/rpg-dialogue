@@ -103,7 +103,7 @@ P:NPC {
           reply = "Does it? Then I'll take that as a blessing, and say a prayer for some nerve to go with it.",
           fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "guard_howe_flirt_yes" }, clear = { "guard_howe_flirt_no" } } } },
         { text = "You're sweet, Howe, but keep your eyes on the ridge.", next = "BACK",
-          reply = "Right, yes, the ridge, which is where my eyes belong. I'll thank you not to mention this to Berton.",
+          reply = "Right, yes, the ridge, which is where my eyes belong. Not a word of this to Berton, please.",
           fx = { trait = { reserved = 1 }, npcFlag = { set = { "guard_howe_flirt_no" }, clear = { "guard_howe_flirt_yes" } } } },
         { text = "I'm not interested, guard.", next = "BACK",
           reply = "Understood, and no harm done. The orcs never turn me down, at least, though they do try to kill me.",

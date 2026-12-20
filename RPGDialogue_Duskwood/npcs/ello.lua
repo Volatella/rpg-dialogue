@@ -26,13 +26,13 @@ P:NPC {
     { id = "g_op_watch_soldiers", when = { opinion = { topic = "night_watch", stance = "needs_soldiers" } }, text = "Ah, my ally in correspondence! The twelfth letter has gone, with your opinion in it underlined, and I await the Crown's twelfth refusal with great interest." },
     { id = "g_mayor", text = "The mayor's time is precious, {class}, and Darkshire's is more precious still." },
     { id = "g_army", when = { minLevel = 25 }, text = "Has Stormwind sent you? Please, tell me that Stormwind has finally sent you." },
-    { id = "g_hero", when = { townStanding = { town = "darkshire", min = 55 } }, text = "Ah, Darkshire's favourite! Come in, come in, and mind the council's chairs, because they're older than they look." },
+    { id = "g_hero", when = { townStanding = { town = "darkshire", min = 55 } }, text = "Ah, Darkshire's favourite! Do sit, and mind the council's chairs, because they're older than they look." },
     { id = "g_distrust", when = { townStanding = { town = "darkshire", max = -20 } }, text = "The Night Watch keeps a file on you, and I'm told it's a thick one." },
     { id = "g_bride", when = { questActive = TODO_QUEST("Bride of the Embalmer") }, text = "Have you brought the heart? Don't make that face at me; you know perfectly well which heart I mean." },
     { id = "g_away", when = { away = 14 }, text = "Darkshire has buried two more of its own in the {away} you've been gone, {class}. Do sit, and tell me Stormwind has finally stirred." },
     { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "Back after {away}, and looking far more like an army than anything Stormwind has sent me! The council will be delighted, or they would be, if they were ever delighted." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The council tells me you've been of real service to Darkshire these past days. I shall mention it in my next letter to the Crown, for all the good it will do." },
-    { id = "g_word_angered", when = { word = "angered" }, text = "I'm told you've offended someone in my town, {class}. Darkshire has precious few friends left, so I'd thank you not to cost it any more." },
+    { id = "g_word_angered", when = { word = "angered" }, text = "I'm told you've offended someone in my town, {class}. Darkshire has precious few friends left, so kindly don't cost it any more." },
   },
 
   notice = {
@@ -393,7 +393,7 @@ P:NPC {
           fx = { learn = { "morbent_fel" } } },
       },
       choices = {
-        { text = "He should have hanged.", next = "BACK", reply = "Darkshire would agree with you, and I'd sign the order myself. The House of Nobles disagreed, as the House does.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "He should have hanged.", next = "BACK", reply = "All of Darkshire says so, and I'd sign the order myself. The House of Nobles disagreed, as the House does.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Prison is still punishment.", next = "BACK", reply = "Not the punishment the dead deserve, though. I'll keep that opinion out of my next letter to the House.", fx = { affinity = -1, align = { light = 1 } } },
       },
     },
@@ -537,7 +537,7 @@ P:NPC {
     },
     taunt = {
       success = {
-        { id = "s1", text = "Hm! All those letters to the Crown and not one soldier; yes, yes, I know it better than you do. Still, you say it to my face, which is more than the council dares, and I find I respect that." },
+        { id = "s1", text = "Hm! All those letters to the Crown and not one soldier; yes, yes, I know it better than you do. Still, you say it to my face, as the council never dares, and I find I respect that." },
         { id = "s2", text = "Well, really. You have a bold tongue, and I suppose a town like ours has more use for boldness than for manners these days. I shall overlook it, and even smile a little." },
       },
       fail = {
@@ -558,7 +558,7 @@ P:NPC {
   },
   confides = {
     { id = "cnf_1", text = "The Scarlet Raven's back room is where the town council actually meets, whatever the notices in the Town Hall say. If you want something done in Darkshire, find Smitts before you find me." },
-    { id = "cnf_2", text = "Clerk Daltry keeps a fair copy of every letter I've sent to Stormwind, which is more than the Keep seems to do. If you ever need proof of how long Darkshire has begged for help, he'll show you the whole stack." },
+    { id = "cnf_2", text = "Clerk Daltry keeps a fair copy of every letter I've sent to Stormwind, though the Keep seems to have lost theirs. If you ever need proof of how long Darkshire has begged for help, he'll show you the whole stack." },
     { id = "cnf_3", text = "The old Ebonlocke family vault under the chapel has a passage that comes out beyond the town wall, built in my grandfather's day for a siege. If Darkshire ever falls, that's the way out, and I've told precious few people where it is." },
   },
   topics = {

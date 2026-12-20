@@ -481,7 +481,7 @@ P:NPC {
       lines = { { id = "hsh_d", text = "A great black saber who walks the hills, and the Horde's hunters at Splintertree have made a sport of trying to kill her, so they can boast of it to their tauren elder. I'd rather see her tamed by one of ours than skinned by one of theirs, though she will be no easy companion." } },
       choices = {
         { text = "Then I'll reach her before they do.", next = "BACK", reply = "Bring her home to the forest, then, and keep her out of their traps.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "She's a wild thing. She should be left alone.", next = "BACK", reply = "Korra would agree with you, and I'll not argue with a hunter who knows when to lower the bow.", fx = { align = { order = 1 } } },
+        { text = "She's a wild thing. She should be left alone.", next = "BACK", reply = "Korra thinks the same, and I'll not argue with a hunter who knows when to lower the bow.", fx = { align = { order = 1 } } },
       },
     },
     hnt_carcass = {
@@ -1197,7 +1197,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "Keeping track of the roads means hearing about everything on them. Ask, and I'll tell you what my lists say." },
+      { id = "tp_knows", text = "Keeping track of the roads means hearing about everything on them. Ask, and I'll check my lists for you." },
     },
     background = { { id = "tp_bg", text = "Who's out on the roads, and when they're due, goes on my list. It's a small job, until someone doesn't come back." } },
     advice = { { id = "tp_ad", text = "Tell someone where you're going before you go, and tell me, if there's no one else." } },

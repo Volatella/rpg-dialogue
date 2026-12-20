@@ -288,7 +288,7 @@ P:NPC {
           text = "Rattlecage skeletons, the Scourge's leftovers, still wander the fields. Break them; they won't mind." },
         { id = "h_path", when = { questActive = TODO_QUEST("A Difficult Path") },
           text = "A scroll came for you, and it reeks of the Light. Read it over there, please, not here, and then go to Aramis Hammerhand in the church." },
-        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Shaman, here, of all places. You talk to spirits, I'm told, and the spirits talk back, which is more than the Light ever did for me." },
+        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Shaman, here, of all places. You talk to spirits, I'm told, and the spirits talk back. The Light never once answered me." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid, in my chapel. You serve the land, I gather, and the land around here has been rather busy serving the Scourge." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "Still looking for tracks, hunter, even risen. The Light never taught anyone to read a trail, so you've kept the more useful habit." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "Another priest, with a new voice answering your prayers, I hope. Whatever you called on before let you die, so I trust you noticed who was waiting when you crawled out of the dirt." },
@@ -522,7 +522,7 @@ P:NPC {
   blurts = {
     { id = "bl1", text = "Night Web's Hollow is crawling with spiders bigger than the Deathguard who tried to clear it. If you're sent there, take a torch and someone slower than you." },
     { id = "bl2", text = "The Scarlet Crusade has zealots skulking just past the edge of Deathknell, preaching at the dead who've only just risen. Kill them before they convince anyone foolish enough to listen." },
-    { id = "bl3", text = "The dreadlord whispers in the Dark Lady's ear day and night, and the court pretends that's perfectly normal. I serve her, not him, and I'd thank you not to confuse the two." },
+    { id = "bl3", text = "The dreadlord whispers in the Dark Lady's ear day and night, and the court pretends that's perfectly normal. I serve her, not him, and you'll not confuse the two in my hearing." },
   },
   topics = {
     regard = {

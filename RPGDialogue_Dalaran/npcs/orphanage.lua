@@ -512,7 +512,7 @@ P:NPC {
       },
     },
     boards3 = {
-      lines = { { id = "b3_default", text = "Then there's Luna, and Luna never sleeps all the way, she keeps one ear up, Liam showed me. So that's three watches, which is more than the Citadel has, probably." } },
+      lines = { { id = "b3_default", text = "Then there's Luna, and Luna never sleeps all the way, she keeps one ear up, Liam showed me. So that's three watches. The Citadel probably doesn't have that many." } },
       choices = {
         { text = "That's a better watch than many towns keep.", next = "BACK", fx = { affinity = 2 } },
         { text = "I have another question for you.", next = "BACK" },

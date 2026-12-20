@@ -101,7 +101,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "I couldn't possibly say, but I'll tell you it's very old and very carefully wrapped. Nothing's ever been stolen from the Bank of Stormwind, and I'll not test that with anything holy." } },
+      lines = { { id = "xapriest_default", text = "I couldn't possibly say, except that it's very old and very carefully wrapped. Nothing's ever been stolen from the Bank of Stormwind, and I'll not test that with anything holy." } },
       choices = {
         { text = "Holy things belong in the Cathedral, not a vault.", next = "BACK", reply = "The Cathedral asked us to keep it, friend. I'll not argue with the Archbishop.", fx = { align = { light = 1 } } },
         { text = "A vault's safer than any altar. The Church chose well.", next = "BACK", reply = "We'll keep it safe. Nothing's ever been stolen.", fx = { affinity = 1, align = { light = -1 } } },
@@ -761,7 +761,7 @@ P:NPC {
     third = "{name} met Auctioneer Fitch, the careful keeper of the auction house's book.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, welcome back. Your name in the book has always been honest, which is more than I can say for most." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, welcome back. Your name in the book has always been honest, Few names in it can say as much." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Your name is in the book, and so are a few notes in the margin, so let's be careful today." },
     { id = "g_default", text = "Good day. If you'll give me your name for the book, we can begin." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, I have you in the book already. Welcome back." },
@@ -1193,7 +1193,7 @@ P:NPC {
           text = "Hello, dear. You've a sharp eye for a bargain, I can tell, so use it on the listings, dear, not on the bidders' purses." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "Hello, dear. A mage at the auction always makes me a little nervous, because I'm never quite sure the gold you bid is really there." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Your gear would fetch more than you think, I'd wager, and I'll tell you to the copper what it's worth." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Your gear would fetch more than you think, I'd wager, and I can name to the copper what it's worth." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You'll have a pack full of hides, I expect, and I can price every one of them before you've unbuckled it." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid at my podium! I don't see many of your people bid, dear, so I'll give you the same sensible advice I give everyone, and you'll ignore it." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "From the Lamb, love? You'll want to sell your bags, I suppose, because your sort always end up with more bags than sense." },
@@ -1839,7 +1839,7 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "I sell vials, and what goes into them is the buyer's business, though I'll tell you which ones are crystal and which are mere glass. A good poison needs a good vial, and a bad vial leaks into your coat lining, and I've seen what that does to a man." },
+        { id = "xrogue_default", text = "I sell vials, and what goes into them is the buyer's business, though I'll gladly point out which ones are crystal and which are mere glass. A good poison needs a good vial, and a bad vial leaks into your coat lining, and I've seen what that does to a man." },
       },
       choices = {
         { text = "Crystal, then, and for honest purposes.", next = "BACK", reply = "Crystal it is, and I'll not ask. Honest purposes sound lovely.", fx = { align = { honor = 1 } } },
@@ -1927,7 +1927,7 @@ P:NPC {
           text = "There's a cold coming off you. I sell you the same vials as anyone, but I'll ask you not to fill them in my shop, because the last time, one of them screamed." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, among the vials. You'll want potions, I expect, and Morgan has those, but I'll tell you why the glass matters." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You'll not need my vials, I suppose, unless you brew your own salves, which some hunters do." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! You'll want vials for your herbs, and I'll tell you why mine won't spoil them, whether you ask or not." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! You'll want vials for your herbs, and you'll hear why mine won't spoil them, whether you ask or not." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "Ah, someone with careful hands. You'll want the stoppered vials, then, the ones that don't leak in a pocket." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Do your spirits use powders? Let me explain the virtues of each vial on my shelves." },
       },
@@ -2140,7 +2140,7 @@ P:NPC {
       },
     },
     mage_runes = {
-      lines = { { id = "mr_default", text = "Runes of portals, for when they've a whole party to send home, and I'll tell you those go quickly whenever there's trouble in the south. One young mage bought twenty at once and opened a portal into the Canals by mistake, and the ducks have never forgiven him." } },
+      lines = { { id = "mr_default", text = "Runes of portals, for when they've a whole party to send home, and those go quickly whenever there's trouble in the south. One young mage bought twenty at once and opened a portal into the Canals by mistake, and the ducks have never forgiven him." } },
       choices = {
         { text = "Into the Canals? I'd have paid to see that.", next = "BACK" },
         { text = "I had something else on my mind.", next = "BACK" },

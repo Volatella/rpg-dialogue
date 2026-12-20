@@ -45,7 +45,7 @@ P:NPC {
   nodes = {
     dd_hogger_w = {
       lines = {
-        { id = "dd_hogger_w_a", text = "Very much, and I'll tell you why. I sent three recruits down that road this spring with a bounty notice in their packs, and only two of them came back, so every time somebody tells me Hogger's dead I want to hear it twice." },
+        { id = "dd_hogger_w_a", text = "Very much, and for good reason. I sent three recruits down that road this spring with a bounty notice in their packs, and only two of them came back, so every time somebody tells me Hogger's dead I want to hear it twice." },
       },
       choices = {
         { text = "He's dead. Your recruit is avenged.", next = "dd_hogger_w2", fx = { align = { honor = 1 } } },

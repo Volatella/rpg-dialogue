@@ -883,7 +883,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "I've patched a lot of leather and heard a lot of stories while doing it. Ask, and I'll tell you what I know." },
+      { id = "tp_knows", text = "I've patched a lot of leather and heard a lot of stories while doing it. Ask, and I'll pass on what I know." },
     },
     background = { { id = "tp_ba", text = "Paladin, then leatherworker, then the only human on an island full of Sentinels. Every step of it came with a smaller hammer, and I can't say I miss the big one.", next = "human" } },
     advice = { { id = "tp_ad", text = "Oil your straps. A buckle that snaps in a fight has killed more of us than any ogre." } },
@@ -1941,7 +1941,7 @@ P:NPC {
           text = "Soaked through and still gripping that weapon! Set it down by the fire, friend; nobody here will steal it." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" },
           text = "Come in from the rain, and bring your beast close to the fire, for the wet gets into fur worse than it gets into skin." },
-        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "Come in, come in, out of the rain. A Forsaken who carries the Light is as welcome by my fire as anyone, though the braves may need a moment." },
+        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "Enter, friend, and rest out of the rain. A Forsaken who carries the Light is as welcome by my fire as anyone, though the braves may need a moment." },
         { id = "h_dd_horns", tags = { "news" }, when = { questDone = TODO_QUEST("A Grim Discovery") }, text = "Krueg came through here with a sack of Grimtotem horns over his shoulder and your name in his mouth, loud enough for the whole camp to hear. Some of the braves cheered, and some of the elders went very quiet." },
         { id = "h_dd_deaths", when = { deaths = { min = 10 } }, text = "There is a tired look on you, like one who has walked back from the spirit healer more than once. Sit by my fire and dry off, because the rain in Feralas doesn't care how many times you've died." },
       },
@@ -1970,7 +1970,7 @@ P:NPC {
         { id = "dd_horns_1", text = "Whatever tribe they came from, friend, those horns grew on tauren heads. The Grimtotem are a shame on our people, and they would kill every orc in this camp if they could. But some of our elders remember sharing fires with them, before the tribes split." },
       },
       choices = {
-        { text = "The Grimtotem chose their side. The bounty is fair.", next = "BACK", reply = "Krueg would agree with you, and so would most of the braves. I only ask you not to wave the horns around near the elders' fire.", fx = { align = { honor = -1 } } },
+        { text = "The Grimtotem chose their side. The bounty is fair.", next = "BACK", reply = "Krueg says as much, and so do most of the braves. I only ask you not to wave the horns around near the elders' fire.", fx = { align = { honor = -1 } } },
         { text = "Trophies from kin are a hard thing. I understand.", next = "BACK", reply = "That's more than Krueg ever said. The orcs are good allies, but they don't always see what we see.", fx = { align = { honor = 1 } } },
         { text = "Let me ask you about something else, Greul.", next = "BACK" },
       },

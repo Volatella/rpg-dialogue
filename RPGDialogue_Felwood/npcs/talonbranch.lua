@@ -53,7 +53,7 @@ P:NPC {
       lines = { { id = "dr_ghe_default", text = "There aren't enough of us to hold all of it, and the Emerald Circle is braver than I am. They sit in the middle of the sickness and cleanse it a pool at a time. I keep this one well clean, so the druids who come north have somewhere to rest before they go and help them." } },
       choices = {
         { text = "Then I'll go south and help them cleanse it.", next = "d_road", reply = "Then take some of the well's water with you, in your heart if not your flask. You'll need to remember what clean tastes like out there.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "One clean well held is wiser than chasing a whole forest.", next = "d_road", reply = "It's my choice, so I'll not call it foolish. But I'll tell you honestly that it doesn't feel wise on the nights the wind comes up from Jaedenar.", fx = { align = { light = -1 } } },
+        { text = "One clean well held is wiser than chasing a whole forest.", next = "d_road", reply = "It's my choice, so I'll not call it foolish. But honestly, it doesn't feel wise on the nights the wind comes up from Jaedenar.", fx = { align = { light = -1 } } },
         { text = "Do the Emerald Circle answer to Moonglade?", next = "d_emerald2" },
         { text = "Back to your questions.", next = "d_road" },
       },

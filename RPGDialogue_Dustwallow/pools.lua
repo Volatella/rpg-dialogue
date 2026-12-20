@@ -27,7 +27,7 @@ P:Pool {
     { id = "yguardtheramore3", text = "Ships from Menethil bring flour and letters, and the letters are the bigger comfort. My sister writes from Southshore every season, and every season she asks when I'm coming home." },
     { id = "yguardtheramore4", when = { race = "Dwarf" }, text = "Ironforge sent a few of your kin to dig at the docks. They work harder than anyone and complain louder, which I respect." },
     { id = "yguardtheramore5", when = { faction = "Horde" }, text = "You're under the Lady's peace here, so walk easy and keep your weapons sheathed. Some of the Admiral's old marines haven't forgiven your Warchief." },
-    { id = "l_xvimes", text = "Captain Vimes walks the walls at dawn and knows every man's name, which is more than you can say for most captains. He's been short with us lately, though, ever since those hoofprints turned up by the burnt inn." },
+    { id = "l_xvimes", text = "Captain Vimes walks the walls at dawn and knows every man's name, and most captains couldn't tell you half. He's been short with us lately, though, ever since those hoofprints turned up by the burnt inn." },
     { id = "l_xdragons", when = { timeOfDay = "night" }, text = "On a clear night you can see the black dragons circling over the Wyrmbog to the south. They've not come at the walls yet, and I'd thank the Light to keep it that way." },
     { id = "l_default", text = "We came over with the Lady after Lordaeron fell. We built this place out of a swamp with our own blistered hands, and we're not giving it up to anyone." },
   },

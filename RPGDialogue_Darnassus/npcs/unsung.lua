@@ -520,7 +520,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xlock_default", text = "Once, a human who wanted a dagger he could bind a spirit into, and I sent him packing back to the boats. I sell honest steel for honest work, and I'd like to keep my name as clean as my stock." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Once, a human who wanted a dagger he could bind a spirit into, and I sent him packing back to the boats. Your servant is eyeing my best blade the way he did, so I'll tell you what I told him, which is that I sell honest steel for honest work and none of it goes home with that." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Once, a human who wanted a dagger he could bind a spirit into, and I sent him packing back to the boats. Your servant is eyeing my best blade the way he did, so hear what I told him: I sell honest steel for honest work and none of it goes home with that." },
       },
       choices = {
         { text = "I wouldn't ask you for anything but steel.", next = "BACK", reply = "You are welcome at my counter any time. Steel is honest, and so are you, it seems.", fx = { align = { light = 1 } } },
@@ -1483,7 +1483,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Salted venison keeps for weeks and travels well, and the Sentinels in Astranaar eat little else when the Warsong are pressing. Moonlight and berries are lovely, warrior, but they won't hold up a shield arm." } },
       choices = {
         { text = "The druids have a point. I'll take only what the forest offers.", next = "BACK", reply = "The Sentinels in Astranaar would argue with you. Berries do not hold a line.", fx = { align = { light = 1 } } },
-        { text = "Give me venison. A warrior needs meat, not berries.", next = "BACK", reply = "Then venison it is, and the Sentinels would agree with you. A warrior needs meat.", fx = { align = { light = -1 } } },
+        { text = "Give me venison. A warrior needs meat, not berries.", next = "BACK", reply = "Then venison it is, and the Sentinels eat the same way. A warrior needs meat.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1599,7 +1599,7 @@ P:NPC {
     },
     hunt_food = {
       lines = {
-        { id = "hfd_default", text = "Depends on the beast, and I'll tell you what I tell every hunter in Darnassus. Cats and wolves want meat and nothing else, bears and boars will eat almost anything, and owls are fussier than the High Priestess's cook, so ask before you buy." },
+        { id = "hfd_default", text = "Depends on the beast, and every hunter in Darnassus gets the same answer from me. Cats and wolves want meat and nothing else, bears and boars will eat almost anything, and owls are fussier than the High Priestess's cook, so ask before you buy." },
         { id = "hfd_pet", when = { pet = { named = true } }, text = "Let me guess what {pet} likes. Cats and wolves want meat, bears and boars will eat almost anything, and owls are fussier than the High Priestess's cook, so tell me what it turns its nose up at and I'll find it something better." },
       },
       choices = {
@@ -1621,7 +1621,7 @@ P:NPC {
     booty_bay = { { id = "tp_booty_bay", text = "In Booty Bay they eat raptor and call it a delicacy. I'll stay on my terrace and sell honest boar." } },
     centaur = { { id = "tp_centaur", text = "I'm told the centaur eat what they kill, and they kill without end. Not a customer base I'm after." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Faire sells meat on sticks, and everyone loves it. I've thought about trying it here, but the priestesses would talk." } },
-    _none = { { id = "tp_none", text = "I wouldn't know. Ask me what's fresh today and I'll tell you." } },
+    _none = { { id = "tp_none", text = "I wouldn't know. Ask me what's fresh today, though, and I'll point it out." } },
   },
 }
 

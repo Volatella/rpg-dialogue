@@ -204,7 +204,7 @@ P:NPC {
       },
     },
     knew2 = {
-      lines = { { id = "k2_default", text = "It brought a good many of us to it. When every engine you trusted has failed you, a power that needs no boiler and no supply line starts to look very reasonable, and I'll thank you not to tell me how it looks from the outside." } },
+      lines = { { id = "k2_default", text = "It brought a good many of us to it. When every engine you trusted has failed you, a power that needs no boiler and no supply line starts to look very reasonable, so spare me how it looks from the outside." } },
       choices = {
         { text = "I wasn't going to judge.", next = "BACK", fx = { affinity = 1 } },
         { text = "Back to the matter at hand, then.", next = "BACK" },

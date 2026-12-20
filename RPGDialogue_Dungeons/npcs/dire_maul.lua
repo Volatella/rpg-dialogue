@@ -633,7 +633,7 @@ P:NPC {
       },
     },
     warrior = {
-      lines = { { id = "w_default", text = "The Codex of Defense, unharmed by the ogres, which is more than I expected. A warrior who reads is rare enough that I will not complain about the bloodstains on the binding." } },
+      lines = { { id = "w_default", text = "The Codex of Defense, unharmed by the ogres, and I confess I expected worse. A warrior who reads is rare enough that I will not complain about the bloodstains on the binding." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     rogue = {
@@ -833,7 +833,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite visitor returns! Come in, come in, and I'll show you the new shelf I've arranged." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's you. Mind the shelves on the left, and please don't take anything down without asking." },
-    { id = "g_default", text = "Ah, a visitor. Come in, come in, and do mind the shelves on the left, they are older than they look." } },
+    { id = "g_default", text = "Ah, a visitor. Enter, and do mind the shelves on the left, they are older than they look." } },
   start = "hello",
   nodes = {
     x6_outsiders = {
@@ -1187,7 +1187,7 @@ P:NPC {
     },
     x6_why3 = {
       lines = {
-        { id = "x6_why3_l0", text = "Honest, at least, which is more than most. Take what the lorekeepers give you and nothing more, and you will leave with your hands still attached." },
+        { id = "x6_why3_l0", text = "Honest, at least; most are not. Take what the lorekeepers give you and nothing more, and you will leave with your hands still attached." },
       },
       choices = {
         { text = "Fair warning. Something else.", next = "BACK" },

@@ -16,7 +16,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, come in, and welcome! There's a pie cooling just for you, and you've earned a slice, which is more than I say to most." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, come in, and welcome! There's a pie cooling just for you, and you've earned a slice, and I don't say that to just anyone." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stay back from the sill, and keep your hands off the pies. I've not decided yet whether you're any better than that Maclure boy." },
     { id = "g_pie", text = "Mind the sill, there's pies cooling, so keep your hands off." },
     { id = "g_necklace", when = { questActive = TODO_QUEST("Lost Necklace") }, text = "Well? Has that Maclure boy confessed yet?" },
@@ -628,7 +628,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xlock_default", text = "You look like you'd do something worse than shout about it, and everybody accuses me of something. I only know where things are, that's all, and if you ever lose something, I'll tell you where it went for a slice of pie." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Everybody accuses me of something, and that thing behind you has been looking at me since you came up as if it already knows what I've done. I only know where things are, honest, and if you ever lose something, I'll tell you where it went for a slice of pie." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Everybody accuses me of something, and that thing behind you has been looking at me since you came up as if it already knows what I've done. I only know where things are, honest, and if you ever lose something, you'll know where it went for a slice of pie." },
       },
       choices = {
         { text = "I believe you, Billy. Knowing things isn't stealing.", next = "BACK", reply = "Thank you! Nobody ever believes me, but you do. I'll tell you anything you want for a pie.", fx = { affinity = 1, align = { order = -1 } } },
@@ -658,7 +658,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "Starving, nearly! Ma says I eat too much, but I don't, I'm just growing, and Auntie Bernice's pie is the best in Elwynn. If you bring her boar meat, she'll make one, and then I'll tell you everything." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Starving, nearly, and Auntie Bernice's pie is the best in Elwynn, so bring her boar meat and then I'll tell you everything. Is that your {pet}? Does it eat pie? I'd share, only not very much." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Starving, nearly, and Auntie Bernice's pie is the best in Elwynn, so bring her boar meat and then you can ask me anything. Is that your {pet}? Does it eat pie? I'd share, only not very much." },
       },
       choices = {
         { text = "I'll bring the meat, Billy, but the pie's not yours.", next = "BACK", reply = "Oh, all right, but if there's a crust left over, can I have it? Just one?", fx = { align = { honor = 1 } } },

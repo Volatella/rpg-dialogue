@@ -101,7 +101,7 @@ P:NPC {
       },
     },
     lr_gnome = {
-      lines = { { id = "lrg_default", text = "Bought? They bought half my stock every season, an' paid on time, which is more than I can say for dwarves. Since the city fell, the ones in Tinker Town buy scrap an' fuses an' talk about goin' home, an' I sell it tae them cheap an' dinnae argue." } },
+      lines = { { id = "lrg_default", text = "Bought? They bought half my stock every season, an' paid on time, which dwarves seldom do. Since the city fell, the ones in Tinker Town buy scrap an' fuses an' talk about goin' home, an' I sell it tae them cheap an' dinnae argue." } },
       choices = {
         { text = "We'll take Gnomeregan back one day.", next = "BACK", reply = "When ye do, I'll be first in line tae sell ye the powder for it." },
         { text = "I have another question for you.", next = "BACK" },
@@ -2047,7 +2047,7 @@ P:NPC {
     third = "{name} met Peria Lamenur, the pet trainer at Kharanos in Dun Morogh.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back! The young bear's settled now, an' he likes ye already, which is more than he does for most strangers." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back! The young bear's settled now, an' he likes ye already, though he growls at most strangers." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Welcome back. Keep yer hands low an' yer voice soft, for the bear an' I are both still decidin' about ye." },
     { id = "g_hi", text = "Hello there. Keep yer hands low an' yer voice soft a moment, for I've a young bear here who's still decidin' about strangers." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. Let me see how ye've both been gettin' on." },
@@ -3617,7 +3617,7 @@ P:NPC {
   },
   topics = {
     stonebrow = { { id = "tp_stonebrow", text = "The Foreman was my apprentice, a good lad an' a bad shot. He's the heart tae stay, an' that's what counts." } },
-    mehr = { { id = "tp_mehr", text = "Senator Stonehallow. He came out here wi' a hammer an' used it, which is more than I expected from a senator. I still think he's wrong about pullin' back." } },
+    mehr = { { id = "tp_mehr", text = "Senator Stonehallow. He came out here wi' a hammer an' used it. I didnae expect that from a senator. I still think he's wrong about pullin' back." } },
     yarr = { { id = "tp_yarr", text = "Yarr Hammerstone, at the Depot. I taught him, though he'll tell ye otherwise." } },
     background = { { id = "tp_bg", text = "I've cut stone at Gol'Bolar since before the Foreman was born. I mean tae be buried in it." } },
     _none = { { id = "tp_none", text = "I dinnae ken an' I dinnae care, unless it's stone, an' it isnae, so ask somebody else." } },

@@ -431,7 +431,7 @@ P:NPC {
     },
     cal_bend3 = {
       lines = {
-        { id = "cal_bend3_1", text = "Calor would agree with you, and he's said as much to the council. The trouble is that for every den you clear another fills, as if the woods breed them, and I've stopped believing there's an end to it." },
+        { id = "cal_bend3_1", text = "Calor thinks so too, and he's said as much to the council. The trouble is that for every den you clear another fills, as if the woods breed them, and I've stopped believing there's an end to it." },
       },
       choices = {
         { text = "Then the Watch holds the road, and that's enough.", next = "BACK" },
@@ -894,7 +894,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, Light, it's you. I'd almost rather it were a worgen, {class}, and you can close the gate behind you." },
     { id = "g_y1", when = { class = { "PRIEST", "PALADIN" } }, text = "Oh, thank the Light, and I mean that as a real thanks, since you'd be the one to pass it on. Come in, come in." },
     { id = "g_x1", when = { timeOfDay = "night" }, text = "Is that a lamp or a pair of eyes? A lamp, good, a lamp, come ahead, and mind you close the gate behind you." },
-    { id = "g_default", text = "Who's there? Oh, thank the Light, you're not a worgen. Come in, come in, quickly." },
+    { id = "g_default", text = "Who's there? Oh, thank the Light, you're not a worgen. Get inside the lamplight, quickly." },
     { id = "g_back", when = { metBefore = true }, text = "Through the gate again, and in one piece! The woods didn't get you, then." },
   },
   notice = {
@@ -2077,7 +2077,7 @@ P:NPC {
   },
   topics = {
     worgen = { { id = "tp_y_worgen", text = "A sword does for them, same as anything else, if you get the chance to use it. The trouble is all in the getting." } },
-    carevins = { { id = "tp_y_carevins", text = "Good shots, and they keep their own gear, which is more than I can say of the Watch. I've stopped offering to check it." } },
+    carevins = { { id = "tp_y_carevins", text = "Good shots, and they keep their own gear, and the Watch could stand to learn from them. I've stopped offering to check it." } },
     background = { { id = "tp_background", text = "My husband was a soldier in the old garrison and left me his sword when he marched. I've kept it sharper than he ever did." } },
     night_watch = { { id = "tp_night_watch", text = "Twelve of us and thirty-odd weapons, and I know the faults of every one of both." } },
     advice = { { id = "tp_advice", text = "Oil your blade every night here. The damp's as much an enemy as anything in the trees." } },
@@ -2300,7 +2300,7 @@ P:NPC {
     },
     fra_pale3 = {
       lines = {
-        { id = "fra_pale3_1", text = "That's the very reason, though I'd thank you not to say so in there, or nobody will tell me anything again. Folk talk to a watcher who's having a drink, but they go quiet for one who's keeping an eye on them." },
+        { id = "fra_pale3_1", text = "That's the very reason, though keep that to yourself in there, or nobody will tell me anything again. Folk talk to a watcher who's having a drink, but they go quiet for one who's keeping an eye on them." },
       },
       choices = {
         { text = "Your secret's safe. Something else.", next = "BACK" },
@@ -2738,7 +2738,7 @@ P:NPC {
     watch = {
       lines = {
         { id = "watch_1", text = "Crossbows, and bolts by the sheaf, and I mend them without charge when the council's behind on its bills, which is always. Watcher Bukouris comes by every week to count what I've finished and to tell me it's not enough." },
-        { id = "watch_2", when = { questDone = TODO_QUEST("The Night Watch") }, text = "Crossbows and bolts, and I mend them for nothing. Bukouris says you've been out to the cemeteries on the Commander's word, so I'll tell you what I tell the Watch, that a skeleton wants a blunt head and not a sharp one." },
+        { id = "watch_2", when = { questDone = TODO_QUEST("The Night Watch") }, text = "Crossbows and bolts, and I mend them for nothing. Bukouris says you've been out to the cemeteries on the Commander's word, so here's my advice to the Watch: a skeleton wants a blunt head and not a sharp one." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -3759,7 +3759,7 @@ P:NPC {
       },
       choices = {
         { text = "How long have you served here?", next = "ha_years" },
-        { text = "That's a grim sort of employment.", next = "BACK", reply = "Grim, perhaps, but the silver is always paid on time, which is more than most households manage." },
+        { text = "That's a grim sort of employment.", next = "BACK", reply = "Grim, perhaps, but the silver is always paid on time, and few households manage that." },
         { text = "I'd like to talk about something else, Hastings.", next = "BACK" },
       },
     },

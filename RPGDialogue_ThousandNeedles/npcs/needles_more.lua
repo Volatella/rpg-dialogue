@@ -393,7 +393,7 @@ P:NPC {
     },
     w7_learn3 = {
       lines = {
-        { id = "w7_learn3_l1", text = "And they eat it, which is more than the camp guards ever did. A tauren's thanks is quiet, but when Abeqwa comes back for a second plate without a word, I know I've done right by him." },
+        { id = "w7_learn3_l1", text = "And they eat it. The camp guards never did. A tauren's thanks is quiet, but when Abeqwa comes back for a second plate without a word, I know I've done right by him." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },

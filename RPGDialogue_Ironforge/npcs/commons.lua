@@ -19,7 +19,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's my favourite visitor! Come in, come in, I've had a new piece put up since ye were here, an' I'd love tae show ye." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. You again. Well, the museum's free tae all, so look at what ye like, but please dinnae touch the glass this time." },
     { id = "g_tour", text = "Why, hello there! Would ye like a tour o' the museum? It's free, an' it's very educational." },
-    { id = "g_grief", when = { questDone = TODO_QUEST("Suntara Stones") }, text = "Ah, it's you. Come in, come in; the museum's quiet today, an' I'm glad o' the company." },
+    { id = "g_grief", when = { questDone = TODO_QUEST("Suntara Stones") }, text = "Ah, it's you. Sit wi' me a while; the museum's quiet today, an' I'm glad o' the company." },
   },
 
   notice = {
@@ -1680,7 +1680,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Ye've no idea what I'd give for a cat that can walk past a guard, matey; it beats any lockpick I own. I'll no' pretend the Circle's honest, but we keep our word an' our mouths shut, which is more than the Senate does." } },
+      lines = { { id = "xdruid_default", text = "Ye've no idea what I'd give for a cat that can walk past a guard, matey; it beats any lockpick I own. I'll no' pretend the Circle's honest, but we keep our word an' our mouths shut, an' the Senate cannae claim either." } },
       choices = {
         { text = "A quiet job is still honest work if nobody's hurt.", next = "BACK", reply = "Near enough the Circle's creed, that. Welcome aboard, if ye ever fancy the work.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "My shape is Cenarius's gift, not a burglar's tool.", next = "BACK", reply = "I'll respect it, matey, though Cenarius never had tae pay rent in the Forlorn Cavern.", fx = { align = { honor = 1 } } },
@@ -1691,7 +1691,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Now an' then, when a job needs a door broken rather than opened, an' my lads would sooner no' be seen doin' it. Mostly, though, a warrior in the Forlorn Cavern brings the guards down on us, an' I've trouble enough wi' them already." } },
       choices = {
-        { text = "I break doors openly, or not at all.", next = "BACK", reply = "Then ye'll no' be much use tae me, matey, but I'll respect yer honesty, which is more than most o' my lads can manage.", fx = { align = { honor = 1 } } },
+        { text = "I break doors openly, or not at all.", next = "BACK", reply = "Then ye'll no' be much use tae me, matey, but I'll respect yer honesty, for there's precious little o' it among my lads.", fx = { align = { honor = 1 } } },
         { text = "A broken door in the dark is still a broken door.", next = "BACK", reply = "Ha, now ye're talkin', matey, an' I'll keep a door or two in mind for ye, if the price is right an' the guards are elsewhere.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

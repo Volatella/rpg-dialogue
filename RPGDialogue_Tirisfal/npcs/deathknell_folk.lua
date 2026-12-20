@@ -23,7 +23,7 @@ P:NPC {
     { id = "dp_svc", when = { class = "WARLOCK", metBefore = true, disposition = { max = 34 } }, text = "Brought your pet along again? Keep your demon on a short leash, and keep it away from mine, because he's sulking already." },
     { id = "g_default", text = "Don't step on the imp. He bites, and then he sulks, and the sulking is worse." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Another of Maximillion's pupils, and you've brought something with you, or you will soon enough. Come in and let me see how it's behaving." },
-    { id = "g_back", when = { metBefore = true }, text = "Still got all your fingers, I see, which is more than I'd have wagered on the first day." },
+    { id = "g_back", when = { metBefore = true }, text = "Still got all your fingers, I see. I'd not have wagered on that the first day." },
   },
 
   notice = {

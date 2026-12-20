@@ -966,7 +966,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Oh, it's you! Mind the springs, though you always do. Come in, come in, I've a new gadget to show you!" },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Oh, it's you! Mind the springs, though you always do. Hurry over, I've a new gadget to show you!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hello. Mind the springs. And the cog. And please don't touch anything else." },
     { id = "g_hello", text = "Hello, hello! Mind the springs, they're loose, and so is the cog by your foot." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! I've adjusted the whistle on the kettle, so if it screams, that's a success." },

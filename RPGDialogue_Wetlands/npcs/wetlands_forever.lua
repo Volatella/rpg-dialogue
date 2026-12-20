@@ -397,7 +397,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Out of the shadows, I see. Good; you've kept quiet and kept low, which is more than the rest manage. The Dark Lady could use more like you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Out of the shadows, I see. Good; you've kept quiet and kept low, as the rest seldom do. The Dark Lady could use more like you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind your voice, and mind your step, for I've no patience left for the careless, living or dead." },
     { id = "g_default", text = "Mind your voice, because the marsh carries it all the way to the Dragonmaw." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you return. Speak quietly this time." },

@@ -300,7 +300,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Gina MacGregor. I sell trade goods, and I sell them for what they cost to bring here, which is more than Christopher charges and exactly what they're worth." },
+        { id = "h_default", key = true, text = "Gina MacGregor. I sell trade goods, and I sell them for what they cost to bring here. That's more than Christopher charges, and exactly what they're worth." },
         { id = "h_stew", when = { questActive = TODO_QUEST("Westfall Stew") },
           text = "Making Westfall Stew for Salma? Then you'll want a pinch of salt, since murloc eyes taste of nothing and vulture tastes of worse." },
         { id = "h_watchers", when = { questDone = TODO_QUEST("The Killing Fields") },
@@ -383,7 +383,7 @@ P:NPC {
     third = "{name} met Kirk Maxwell, the stable master of Sentinel Hill, who keeps hunters' beasts safe while the hill fights.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. Your beast's been calm all week, which is more than I can say for the others." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. Your beast's been calm all week. The others, not so much." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quiet by the stalls, and keep your distance from me. I've heard enough." },
     { id = "g_stable", text = "Easy, now. Keep your voice low near the stalls; half of them came in skittish." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "Bringing someone in, or taking someone out? Either way, they've been well looked after." },
@@ -612,7 +612,7 @@ P:NPC {
       },
     },
     xlock = {
-      lines = { { id = "xlo_default", text = "One just like it ate a sweet roll off my counter last week, and I'll thank you not to tell me it was a different one. Keep it on your shoulder and off my shelves." } },
+      lines = { { id = "xlo_default", text = "One just like it ate a sweet roll off my counter last week, so don't try telling me it was a different one. Keep it on your shoulder and off my shelves." } },
       choices = {
         { text = "I'll pay for anything it takes.", next = "BACK", reply = "Good, then we'll get along. I'll keep the sweet rolls out of reach anyway.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "It was hungry, and your shelves were open.", next = "BACK", reply = "Hungry or not, it was rude. Keep it on your shoulder, please.", fx = { align = { honor = -1 } } },
@@ -820,7 +820,7 @@ P:NPC {
     },
     journal = {
       lines = {
-        { id = "journal_1", text = "That's for Shaw to say, not me. I'll tell you he read it twice and then sent three riders out before dawn. Whatever you carried down those stairs, it's moved more of SI:7 than I've seen move in a year." },
+        { id = "journal_1", text = "That's for Shaw to say, not me. What I can say is he read it twice and then sent three riders out before dawn. Whatever you carried down those stairs, it's moved more of SI:7 than I've seen move in a year." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },

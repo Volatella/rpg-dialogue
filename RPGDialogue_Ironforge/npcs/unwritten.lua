@@ -1820,7 +1820,7 @@ P:NPC {
       },
     },
     silas = {
-      lines = { { id = "silas_default", text = "The master of the Faire, a gnome with a top hat and a grin, and a mystery even to those who work for him. He pays on time, which is more than I can say for some." } },
+      lines = { { id = "silas_default", text = "The master of the Faire, a gnome with a top hat and a grin, and a mystery even to those who work for him. He pays on time, and not everyone does." } },
       choices = {
         { text = "What's the mystery about him?", next = "mystery" },
         { text = "Back to what we were saying.", next = "BACK" },
@@ -2968,7 +2968,7 @@ P:NPC {
     },
   },
   topics = {
-    stromgarde = { { id = "ydonalo_tp_stromgarde", text = "Stromgarde was the proudest of the human kingdoms once. Thoradin's walls are still standing, which is more than you can say for its people." } },
+    stromgarde = { { id = "ydonalo_tp_stromgarde", text = "Stromgarde was the proudest of the human kingdoms once. Thoradin's walls are still standing, though its people have fared far worse." } },
     refuge_pointe = { { id = "ydonalo_tp_refuge_pointe", text = "Refuge Pointe is the League's camp in the highlands. It's small, and it holds." } },
 
     hall_of_arms = { { id = "tp_hall", text = "The dwarves have given us a corner of their hall to recruit in. I'm grateful, and I try not to complain about the beer." } },
@@ -5021,7 +5021,7 @@ P:NPC {
   
     yhired = {
       lines = {
-        { id = "ygreatf_yhired_d", text = "Lost my stake on a bad shipment out of Booty Bay, and Smokywood was hirin' seasonal. A goblin's gotta eat, pal, and they pay in advance, which is more than I can say for the Venture Company." },
+        { id = "ygreatf_yhired_d", text = "Lost my stake on a bad shipment out of Booty Bay, and Smokywood was hirin' seasonal. A goblin's gotta eat, pal, and they pay in advance. Try gettin' that outta the Venture Company." },
       },
       choices = {
         { text = "You worked for the Venture Company?", next = "yventure" },

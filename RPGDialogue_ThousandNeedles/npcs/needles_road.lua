@@ -297,7 +297,7 @@ P:NPC {
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     b2_1 = {
-      lines = { { id = "b2_1_l", text = "Cruel, but at least honest about being enemies, which is more than the Grimtotem offer. The Galak hold the canyon floors and raid anyone who comes near." } },
+      lines = { { id = "b2_1_l", text = "Cruel, but at least honest about being enemies, and the Grimtotem cannot claim that. The Galak hold the canyon floors and raid anyone who comes near." } },
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     b3_1 = {
@@ -379,7 +379,7 @@ P:NPC {
       lines = { { id = "xlock_default", text = "No, but power without the Earth Mother's blessing is power that goes astray. Magatha's followers forgot that, and now they kill their own kin for land that was never theirs to take." }, { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "No, but power without the Earth Mother's blessing goes astray, and I can feel it straining at your side even now. Magatha's followers forgot that blessing, and now they kill their own kin for land that was never theirs to take, so hold yours tighter than they hold theirs." } },
       choices = {
         { text = "Power is power, Motega. I'll use it wisely, in my own way.", next = "BACK", reply = "Then use it wisely, and remember those who forgot, because their road ends at Darkcloud Pinnacle.", fx = { align = { light = -1 } } },
-        { text = "You're right. I'll remember the Earth Mother.", next = "BACK", reply = "The Earth Mother will remember you too, which is more than she will do for Magatha's followers.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You're right. I'll remember the Earth Mother.", next = "BACK", reply = "The Earth Mother will remember you too, and Magatha's followers will not be so lucky.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -921,7 +921,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Him, or somebody he pays, because parts don't just walk off a gnome's workbench. I've started keeping my fuel injector under my pillow, and I'll tell you, it's not comfortable, but it's there in the morning." } },
+      lines = { { id = "xrogue_default", text = "Him, or somebody he pays, because parts don't just walk off a gnome's workbench. I've started keeping my fuel injector under my pillow, and believe me, it's not comfortable, but it's there in the morning." } },
       choices = {
         { text = "I'll help you catch the thief, honestly.", next = "BACK", reply = "Treasure, that's what you are, and I'll take my injector out from under my pillow the very moment you catch him.", fx = { align = { order = 1 } } },
         { text = "Steal one of his back. Fair's fair.", next = "BACK", reply = "Ooh, tempting, but I'd probably steal the wrong part and then have to give it back, so I'll leave that to you.", fx = { align = { order = -1 } } },

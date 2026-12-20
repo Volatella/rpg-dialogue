@@ -19,7 +19,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, outsider, and I am glad of it. Few of my own kind will even look at me, let alone come back." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. My own tribes have already cast me out, outsider, so your cold looks are hardly a new wound." },
-    { id = "g_hi", text = "You do not run from me. Good; then perhaps you will listen, which is more than my own people would do." },
+    { id = "g_hi", text = "You do not run from me. Good; then perhaps you will listen. My own people would not." },
     { id = "g_back", when = { metBefore = true }, text = "Returned, outsider? Have you thought on what I told you?" },
     { id = "g_active", when = { questActive = TODO_QUEST("The Pariah's Instructions") }, text = "What did you decide? Will you set foot on holy ground to help me forge one great centaur tribe?" },
     { id = "g_done", when = { questDone = TODO_QUEST("The Pariah's Instructions") }, text = "The amulet is mine, and the great task has begun. I hope that when we meet again, it will be on very different terms." },
@@ -449,7 +449,7 @@ P:NPC {
     },
     beasts_easy = {
       lines = {
-        { id = "beasts_easy_d", text = "The old kodo, always. They ask for water, shade and quiet, and they give you their whole trust in return, which is more than I can say for most of the travellers who ride them." },
+        { id = "beasts_easy_d", text = "The old kodo, always. They ask for water, shade and quiet, and they give you their whole trust in return, and few travellers who ride them give as much." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1792,7 +1792,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My bone {g:guy|gal}'s back! Pal, ya got no idea how good business has been since you started bringin' me the good stuff." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Bah. Ya got bones, I pay for bones, and if ya don't, I got a dead lady here who's better company." },
-    { id = "g_hi", text = "Bones! Ya got bones, pal? Well, ya look like somebody who could get bones, so come in, come in, and mind the dead lady, she's workin'." },
+    { id = "g_hi", text = "Bones! Ya got bones, pal? Well, ya look like somebody who could get bones, so get in here, and mind the dead lady, she's workin'." },
     { id = "g_back", when = { metBefore = true }, text = "Hey, it's my bone {g:guy|gal}! Tell me ya got some, pal, my feet are itchin'." },
     { id = "g_bones", when = { questActive = TODO_QUEST("Bone Collector") }, text = "Kodo Graveyard, friend, big bones lyin' right there in the dust. Just grab 'em and run, and I do mean run." },
     { id = "g_away", when = { away = 14 }, text = "{away}! I been dancin' on the spot the whole time. Look at the floor, I wore a groove." },
@@ -2189,7 +2189,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, you come back! Come in, dry off, and tell me what you be makin'. I give you de good thread today." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You drippin' on my floor again, mon. Buy what you need and get out." },
-    { id = "g_hi", text = "Come in, come in, don't stand dere drippin' on my thread. What you be makin', and what you be missin'?" },
+    { id = "g_hi", text = "In wit' you, don't stand dere drippin' on my thread. What you be makin', and what you be missin'?" },
     { id = "g_back", when = { metBefore = true }, text = "Hey, mon! You used it all up already, or you just like my company?" },
     { id = "g_away", when = { away = 14 }, text = "{away} gone, and my shelves been full de whole time. I nearly forgot how to count your coin." },
   },

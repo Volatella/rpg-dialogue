@@ -147,7 +147,7 @@ P:NPC {
           text = "The Dawn's stores are short on arrows again, {class}, so bring your own, and gather them up afterwards if you can." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "The Dawn's stores are open to any friend of the Dawn, and a druid who heals the land is about the best friend we could ask for." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman, at Chillwind! The Dawn's stores are open to you as to anyone who's earned them, though I'll ask you to keep your totems off my counter, as I've only just dusted it." },
-        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "The Dawn will trade with you if you've earned it, {name}. I'll tell you plainly, though, that a few of the knights at Light's Hope have asked me what you keep in that satchel." },
+        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "The Dawn will trade with you if you've earned it, {name}. Plainly, though, a few of the knights at Light's Hope have asked me what you keep in that satchel." },
       },
       again = {
         { id = "h_again", text = "How else can the Dawn's quartermaster help you today? I've the whole inventory memorised, all four hundred and twelve lines of it." },
@@ -177,7 +177,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "The Dawn trusts what you do, not what you are, and I keep the ledger that proves it. A rogue who stands against the Scourge earns the same standing as a paladin who does the same, and I've seen no reason to think otherwise." } },
       choices = {
         { text = "Deeds over titles. I'll earn my place.", next = "BACK", reply = "Good. The ledger can't tell a rogue from a knight, and that suits me fine.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Order needs ranks. Paladins should lead.", next = "BACK", reply = "Some knights would agree with you, and they're welcome to lead from the front. My column doesn't care either way.", fx = { align = { order = 1 } } },
+        { text = "Order needs ranks. Paladins should lead.", next = "BACK", reply = "Some knights think so, and they're welcome to lead from the front. My column doesn't care either way.", fx = { align = { order = 1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },

@@ -74,7 +74,7 @@ P:NPC {
       lines = { { id = "xro_default", text = "That's sweet of you, though Theodore will grumble that he's watching it himself, and he'll be asleep before the moon's up. If you sit out there in the dark, mind Blanchy, because she'll kick at anything she can't see." } },
       choices = {
         { text = "I'll guard your family, Verna. You have my word.", next = "BACK", reply = "Oh, you're good to us, and I'll sleep easier knowing it. Do mind Blanchy, though, she won't care whose side you're on.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "If anyone comes, they won't be leaving.", next = "BACK", reply = "Goodness, that sounds frightening, and I'll thank you not to tell Theodore. He'll want to stay up and watch.", fx = { align = { honor = -1 } } },
+        { text = "If anyone comes, they won't be leaving.", next = "BACK", reply = "Goodness, that sounds frightening, so please don't tell Theodore. He'll want to stay up and watch.", fx = { align = { honor = -1 } } },
         { text = "Is there anything else you need?", next = "BACK" },
       },
     },

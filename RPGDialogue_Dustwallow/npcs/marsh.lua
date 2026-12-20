@@ -10,7 +10,7 @@ P:NPC {
     third = "{name} met Tabetha, a reclusive mage living in the southern marshes of Dustwallow.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, come in, you've found your way back! Wipe your boots and sit, and I'll put the kettle back on for you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well now, you've found your way back! Wipe your boots and sit, and I'll put the kettle back on for you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmm. Wipe your boots and mind the kettle, and please don't touch anything that's bubbling." },
     { id = "g_journey", when = { questActive = TODO_QUEST("Journey to the Marsh") }, text = "Hush, please, I'm halfway through something delicate, so stand on the mat and don't breathe on the kettle for a moment." },
     { id = "g_main", text = "Come in, come in, and wipe your boots, though in this marsh I suppose there's little point, and mind the frog in the kettle, he's a guest." },
@@ -211,7 +211,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Not as much as living in Theramore did, with everyone wanting a spell for this and a ward for that. The marsh is lonely, true, but the loneliness is quiet, and out here I can finally hear myself think." } },
       choices = {
-        { text = "Theramore needs mages like you, Tabetha, not hermits.", next = "BACK", reply = "Maybe it does, and the Lady would agree with you. But I serve it better from here, I think.", fx = { align = { order = 1 } } },
+        { text = "Theramore needs mages like you, Tabetha, not hermits.", next = "BACK", reply = "Maybe it does, and the Lady tells me so often. But I serve it better from here, I think.", fx = { align = { order = 1 } } },
         { text = "Good for you. The wild suits a free mind.", next = "BACK", reply = "Then you understand. Come back if you ever need a quiet place to think.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I have another question for you, Tabetha.", next = "BACK" },
       },
@@ -333,7 +333,7 @@ P:NPC {
     third = "{name} met \"Swamp Eye\" Jarl at his house in the Dustwallow marsh.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you again, and I'm glad of it! Come in, come in, and I'll tell you who's been sneakin' through my swamp lately." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you again, and I'm glad of it! Pull up a stump; you'll want to hear who's been sneakin' through my swamp lately." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've got my eye on you, same as I've got it on everybody who comes pokin' round my swamp." },
     { id = "g_main", text = "Hold there! Who're you and what d'you want in my swamp?" },
     { id = "g_back", when = { metBefore = true }, text = "Hrm. Fine, come on in, I suppose." },
@@ -435,7 +435,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Ha! Those paladins are too busy guarding the Lady's walls, and nobody guards old Jarl. Swamp Eye sees what comes up from the south at night, and if they ever cared to ask him, he'd tell them, but they never do." } },
       choices = {
-        { text = "Then I'll ask, and I'll pass it on to Theramore.", next = "BACK", reply = "Would you? Swamp Eye would be glad of it, and so would I. Come sit, and I'll tell you what we've seen.", fx = { align = { order = 1 } } },
+        { text = "Then I'll ask, and I'll pass it on to Theramore.", next = "BACK", reply = "Would you? Swamp Eye would be glad of it, and so would I. Come sit, and hear what we've seen.", fx = { align = { order = 1 } } },
         { text = "You're right to keep it to yourself. Theramore ignores you.", next = "BACK", reply = "Well, somebody understands, anyhow. Swamp Eye and I will keep our own counsel, then.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -455,7 +455,7 @@ P:NPC {
           text = "You've a big sword and heavy boots, and Swamp Eye heard you coming a mile off, along with every crocolisk between here and the road." },
         { id = "h_huntcl", when = { class = "HUNTER" },
           text = "Bow and beast! Now you're someone who knows what it is to watch, so we'll get along fine, provided you don't watch my house." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest of the Light, out in my bit of swamp! I've watched folk come and go past my house for years, and I'll tell you true, not many of 'em were headed anywhere holy." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest of the Light, out in my bit of swamp! I've watched folk come and go past my house for years, and between us, not many of 'em were headed anywhere holy." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Spirit-talker, eh? You see the marsh with different eyes, I suppose, but mine see plenty, and I don't need spirits to tell me who's sneaking about." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "Holy sort, eh? Then maybe you'll believe me about the lights over the water, because the Theramore lot certainly don't, and they ought to." },
         { id = "h_default", key = true, text = "Name's Jarl, and they call me Swamp Eye because I see everything that moves out here. Nobody sneaks past my house without me knowing it, no matter what that Theramore lot thinks." },
@@ -827,7 +827,7 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE" }, text = "A mage on the north road? Good, because Archmage Tervosh is always on about sending us a ward for the tower, and you're the closest thing I've seen to one." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Keep that thing at your heel on a short leash, stranger. The lads on the tower have seen what comes out of the fog, and they don't need to see what comes out of you." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Bloodfen", min = 30 } }, text = "The lads on the tower say the raptor calls have gone quiet along the road, and I think we have you to thank. It's the first quiet night we've had in a month." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman. You'll be asking the stones what I saw, then, and I'll tell you what I told everyone else: nothing out of the ordinary." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman. You'll be asking the stones what I saw, then, and you'll get what everyone else got: nothing out of the ordinary." },
       },
       again = { { id = "h_again", text = "Anything else, citizen? State it plainly; I've a patrol log to keep and the deserters don't log themselves." }, { id = "h_again2", text = "Make it quick; I'm on watch." } },
       choices = {

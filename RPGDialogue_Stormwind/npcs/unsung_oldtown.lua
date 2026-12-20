@@ -348,7 +348,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "If it was already dead and nobody claimed it, yes, because leaving a good hide to rot is a waste, whatever your goddess says. If it was alive and you asked me nicely, I'd think about it, which is more than most would." } },
+      lines = { { id = "xdruid_default", text = "If it was already dead and nobody claimed it, yes, because leaving a good hide to rot is a waste, whatever your goddess says. If it was alive and you asked me nicely, I'd think about it, and most wouldn't." } },
       choices = {
         { text = "Waste nothing. A hide put to use is the sensible way.", next = "BACK", reply = "There's a druid with sense. I'll show you how to take a hide clean.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Some beasts should go back to the soil whole, Maris.", next = "BACK", reply = "I'll not teach you, love, and you'll not stop me. We'll each keep our own way.", fx = { align = { order = -1 } } },
@@ -883,7 +883,7 @@ P:NPC {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! You'll want a bag for bandages, I expect, because healers always run out of room before they run out of wounded." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! You'll want a stout bag for plate oil and spare straps, because they always break at the worst moment." },
-        { id = "h_default", text = "Alyssa Griffith. I sell bags, and I'll tell you for nothing that half of what goes wrong on the road goes wrong because somebody had to leave something behind." },
+        { id = "h_default", text = "Alyssa Griffith. I sell bags, and take this for nothing: half of what goes wrong on the road goes wrong because somebody had to leave something behind." },
         { id = "h_hunter", when = { class = "HUNTER" }, text = "A hunter! You'll want a quiver as well as a bag, and you'll need both bigger than you think." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "Rogues want a bag that doesn't rattle. I've a few lined with felt, and they're the quietest in the city." },

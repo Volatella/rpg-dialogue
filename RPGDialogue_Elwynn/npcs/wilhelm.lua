@@ -110,7 +110,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Patience under pressure, and how to keep your head when a gnoll's swinging at it, which is more than your books will teach you. The Light and the arcane aren't so different, because both ask you to hold steady when everything around you is breaking." } },
+      lines = { { id = "xmage_default", text = "Patience under pressure, and how to keep your head when a gnoll's swinging at it, and no book will teach you that. The Light and the arcane aren't so different, because both ask you to hold steady when everything around you is breaking." } },
       choices = {
         { text = "Steadiness is worth learning. I'll heed your lesson, Brother.", next = "BACK", reply = "You'll find it serves you in the tower as well as the field. Come and train with us.", fx = { align = { order = 1 } } },
         { text = "Books teach me well enough. I need no sermons.", next = "BACK", reply = "I'll not preach at you, friend. But a gnoll doesn't care how many books you've read.", fx = { align = { order = -1 } } },

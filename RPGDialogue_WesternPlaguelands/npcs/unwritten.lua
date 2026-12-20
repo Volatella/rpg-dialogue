@@ -125,7 +125,7 @@ P:NPC {
     },
     xcult = {
       lines = {
-        { id = "xc1", text = "The what? Lord Barov would never... no, he'd not have let such people into Caer Darrow. You've got your facts muddled, friend, and I'll thank you not to slander the family." },
+        { id = "xc1", text = "The what? Lord Barov would never... no, he'd not have let such people into Caer Darrow. You've got your facts muddled, friend, and you'll not slander the family in my hearing." },
       },
       choices = {
         { text = "The Barovs sold their people to the Scourge.", next = "BACK", reply = "That's a lie, and I'd strike you for it, if my arm would only move.", fx = { align = { honor = -1 } } },
@@ -725,7 +725,7 @@ P:NPC {
       choices = { { text = "Some habits outlast death. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     graveyard = {
-      lines = { { id = "graveyard_default", text = "A busy one, which is more than most villages in Lordaeron can say now. The dead here keep shop, brew potions and pour ale, so you may judge for yourself whether that is better or worse." } },
+      lines = { { id = "graveyard_default", text = "A busy one, and few villages in Lordaeron are now. The dead here keep shop, brew potions and pour ale, so you may judge for yourself whether that is better or worse." } },
       choices = { { text = "Better, I think. Something else.", next = "BACK" } },
     },
   

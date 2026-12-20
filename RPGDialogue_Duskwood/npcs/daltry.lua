@@ -63,10 +63,10 @@ P:NPC {
       },
     },
     xrogue = {
-      lines = { { id = "xro_default", text = "Moved, stolen or borrowed by Councilman Millstipe for one of his letters, it's all the same to my ledger. I'll thank you not to move any more of them, because I've only one good quill left." } },
+      lines = { { id = "xro_default", text = "Moved, stolen or borrowed by Councilman Millstipe for one of his letters, it's all the same to my ledger. Kindly don't move any more of them, because I've only one good quill left." } },
       choices = {
         { text = "Your records are safe from me, clerk.", next = "BACK", reply = "That's very kind of you, though it's exactly what someone planning to move them would say. I'll keep my good quill in my pocket anyway.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A ledger's only paper, and paper can be changed.", next = "BACK", reply = "Please don't say that within earshot of the council, because half of them would agree with you. I'll be counting my pages twice tonight.", fx = { align = { honor = -1 } } },
+        { text = "A ledger's only paper, and paper can be changed.", next = "BACK", reply = "Please don't say that within earshot of the council, because half of them think the same. I'll be counting my pages twice tonight.", fx = { align = { honor = -1 } } },
         { text = "Which records are missing?", next = "records_missing" },
       },
     },

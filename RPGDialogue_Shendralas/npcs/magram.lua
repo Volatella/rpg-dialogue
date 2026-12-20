@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_hated", when = { reputation = { faction = "Magram Clan Centaur", max = "hostile" } }, text = "You come into my valley with Magram blood still under your nails, outsider. Speak quickly, because the bones are listening and they remember faces." },
     { id = "g_magram", when = { all = { { questDone = TODO_QUEST("Khan Jehn") }, { questDone = TODO_QUEST("Return to Orgrul") } } }, text = "Welcome back to the valley, Magram." },
     { id = "g_gelkis", when = { any = { { killed = { name = "Gelkis", min = 30 } }, { reputation = { faction = "Magram Clan Centaur", min = "friendly" } } } }, text = "There is Gelkis blood on you, and plenty of it. Good; come closer." },
-    { id = "g_away", when = { away = 14 }, text = "Outsider, you have been gone {away}, and the bones did not wait for you, but the valley noticed your absence, which is more than it does for most." },
+    { id = "g_away", when = { away = 14 }, text = "Outsider, you have been gone {away}, and the bones did not wait for you, but the valley noticed your absence, and it rarely notices anyone." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You are stronger than when you last came to the valley, and since the Magram respect only strength, I would rather have you walking than in the dirt." },
     { id = "g_word_threat", when = { word = "intimidated" }, text = "One of the valley's people gave way to you, outsider, and it does not displease me, because strength is the only law in Shen'dralas." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "The valley says you were caught lying, outsider, and a lie that fails is only weakness wearing a mask, so be strong or be silent." },
@@ -212,7 +212,7 @@ P:NPC {
       },
       choices = {
         { text = "I did it for the clan. That's all.", next = "BACK", reply = "Good. Some born in this valley understand less. I will not ask you why; the answer would only spoil it.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "I did it for the reward. Don't make it more.", next = "BACK", reply = "Honest about your greed, at least, which is more than the Gelkis manage, and I prefer a mercenary who knows {g:his|her} price to a friend who does not.", fx = { align = { honor = -1 } } },
+        { text = "I did it for the reward. Don't make it more.", next = "BACK", reply = "Honest about your greed, at least, as the Gelkis never are, and I prefer a mercenary who knows {g:his|her} price to a friend who does not.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -389,7 +389,7 @@ P:NPC {
       },
       choices = {
         { text = "The Earth Mother would not want this alliance.", next = "BACK", reply = "The Earth Mother has wanted many things from my people, tauren, and given us very little, so her wishes weigh lightly in this valley.", fx = { align = { honor = 1 } } },
-        { text = "A use for each other is enough for now.", next = "BACK", reply = "Good, then we understand each other, which is more than I expected from a shu'halo. Let us both profit before we remember our grudges.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "A use for each other is enough for now.", next = "BACK", reply = "Good, then we understand each other, and I did not expect that from a shu'halo. Let us both profit before we remember our grudges.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -748,7 +748,7 @@ P:NPC {
     { id = "g_magram", when = { any = { { killed = { name = "Magram", min = 30 } }, { reputation = { faction = "Gelkis Clan Centaur", min = "friendly" } } } }, text = "You have been thinning the Magram, I see. The Earth Mother will remember it." },
     { id = "g_away", when = { away = 14 }, text = "After {away} away you return, outsider, and the Magram have raised more bones in that time than I like to count, so keep your voice low and listen." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Word among the Gelkis is that you helped us, outsider, and the Earth Mother remembers such things, as do I." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "They say you talked one of our people round, outsider, which is more than I can do with my own elders, so perhaps you should speak to Uthek for me." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "They say you talked one of our people round, outsider, and I cannot do that with my own elders, so perhaps you should speak to Uthek for me." },
   },
 
   notice = {

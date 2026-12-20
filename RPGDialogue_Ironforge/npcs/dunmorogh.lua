@@ -972,7 +972,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Follow the directions ye're given, an' ye'll do fine. Mine are excellent." } },
     frostmane = { { id = "tp_frostmane", text = "There's too many in that hold to count from outside, but I counted anyway.", next = "hold" } },
     troggs = { { id = "tp_troggs", text = "Troggs everywhere, up from the deep places, an' the quarry's full o' them. Ask anybody in Kharanos an' they'll tell ye the same, wi' more swearin'." } },
-    magni = { { id = "tp_magni", text = "The King's a good man an' a better dwarf, an' my brother would tell ye he's the best o' both. Grelin's never been wrong about the King, which is more than I can say about him on most things." } },
+    magni = { { id = "tp_magni", text = "The King's a good man an' a better dwarf, an' my brother would tell ye he's the best o' both. Grelin's never been wrong about the King, though he's wrong about most else." } },
     gnomeregan = { { id = "tp_gnomeregan", text = "The gnomes came up the road from Gnomeregan wi' nothin' but their goggles, an' Kharanos took them in. It was a hard night, an' I'm glad we were the kind o' town that opened the door." } },
     _none = { { id = "tp_none", text = "That's no' a matter fer an envoy. Try the distillery; they know everythin' after the third pint." } },
   },
@@ -1226,7 +1226,7 @@ P:NPC {
         { id = "dd_rg_cellar1", text = "Aye? Go on, then. The Barleybrews have been after our recipes since my grandfather's day, an' they've never once got a drop worth drinkin' out o' the stealin'. I'm more cross wi' Jarven than wi' whoever it was, if I'm honest." },
       },
       choices = {
-        { text = "It was me. Marleth paid well, and I'm sorry.", next = "BACK", reply = "Ha! Honest, at least, which is more than Marleth's ever been. Buy a round an' we'll call it square.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "It was me. Marleth paid well, and I'm sorry.", next = "BACK", reply = "Ha! Honest, at least; Marleth's never managed that. Buy a round an' we'll call it square.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I never went near your cellar, Ragnar.", next = "BACK", reply = "No, o' course ye didnae. Nobody ever does. Mind yer boots, though, for there's Thunderbrew mash on them.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

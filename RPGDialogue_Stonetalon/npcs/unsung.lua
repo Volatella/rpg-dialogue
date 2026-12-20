@@ -50,7 +50,7 @@ P:NPC {
       choices = { { text = "I see. Let me answer you, then.", next = "prej_teloren" }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     prej_teloren_calm = {
-      lines = { { id = "prej_teloren_calm_default", text = "I'd like that more than I can say. Go down to Windshear Crag and break a few of their machines, and I'll stop looking at your gloves." } },
+      lines = { { id = "prej_teloren_calm_default", text = "I'd like that very much. Go down to Windshear Crag and break a few of their machines, and I'll stop looking at your gloves." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xdsham = {
@@ -96,7 +96,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "No, because a portal can't see the Charred Vale burning from above, and a hippogryph's rider sees everything on the way. You'd be surprised how much of what the Keeper knows came to him from someone looking down out of the sky." } },
       choices = {
-        { text = "The old ways have a wisdom no spell replaces.", next = "BACK", reply = "The Keeper would agree with you. Look down as you fly, and you'll learn what the mountain is trying to say.", fx = { align = { order = 1 } } },
+        { text = "The old ways have a wisdom no spell replaces.", next = "BACK", reply = "The Keeper teaches the same. Look down as you fly, and you'll learn what the mountain is trying to say.", fx = { align = { order = 1 } } },
         { text = "Quicker roads will win out sooner or later, Teloren.", next = "BACK", reply = "Perhaps they will, and perhaps I'll be the last of the hippogryph masters. Until then, my birds still see more than any portal.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

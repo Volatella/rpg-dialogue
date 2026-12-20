@@ -654,7 +654,7 @@ P:NPC {
 
     xrefugee = {
       lines = {
-        { id = "xr_default", text = "Did you, now? Then it's turned round, hasn't it, because your lot fed mine once, and now we're the ones with the bread. Sit down, and I'll tell you which bakers in the Trade District give honest weight, since it's the least I owe Lordaeron." },
+        { id = "xr_default", text = "Did you, now? Then it's turned round, hasn't it, because your lot fed mine once, and now we're the ones with the bread. Sit down, and I'll point out which bakers in the Trade District give honest weight, since it's the least I owe Lordaeron." },
       },
       choices = {
         { text = "Thank you, Gilbert. That's kind.", next = "BACK", fx = { affinity = 2 } },
@@ -853,7 +853,7 @@ P:NPC {
         { id = "su_default", text = "From when the Well of Eternity tore itself apart ten thousand years ago and took our old capital down with it. Some of my people speak of it as a punishment for the Highborne's pride, some as a warning, and a few, still, as a wound.", fx = { learn = { "highborne" } } },
       },
       choices = {
-        { text = "Power like that should never be trusted again.", next = "BACK", reply = "Many of my people would agree with you, and they built Teldrassil on that belief. I am less sure.", fx = { align = { order = 1 } } },
+        { text = "Power like that should never be trusted again.", next = "BACK", reply = "Many of my people believe the same, and they built Teldrassil on that belief. I am less sure.", fx = { align = { order = 1 } } },
         { text = "Power isn't evil. Only those who misused it.", next = "BACK", reply = "That is a dangerous truth, and a true one. I hope you hold it carefully.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1169,7 +1169,7 @@ P:NPC {
         { id = "wl_default", text = "I like that it finishes at four bells and leaves me the rest of the light. The merchant says I've a fine hand and no ambition, and he's right on both counts, and I sleep very well." },
       },
       choices = {
-        { text = "Honest work is worth doing, even dull work.", next = "BACK", reply = "It pays for candles, which is more than ambition ever did for me.", fx = { align = { honor = 1 } } },
+        { text = "Honest work is worth doing, even dull work.", next = "BACK", reply = "It pays for candles. Ambition never bought me so much as a wick.", fx = { align = { honor = 1 } } },
         { text = "Life's too short to copy other men's ledgers.", next = "BACK", reply = "They pay my rent, though, and I read in the evenings to make up for it.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1734,7 +1734,7 @@ P:NPC {
     },
     why_rogues = {
       lines = {
-        { id = "wr_default", text = "The rogues want to look like nothing at all, which is the hardest look there is: black on black, and no buckle that catches the light. They pay promptly, too, which I appreciate more than I can say." },
+        { id = "wr_default", text = "The rogues want to look like nothing at all, which is the hardest look there is: black on black, and no buckle that catches the light. They pay promptly, too, and I do appreciate that." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },

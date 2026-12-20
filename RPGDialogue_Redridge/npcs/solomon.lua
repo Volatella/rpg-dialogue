@@ -755,7 +755,7 @@ P:NPC {
       },
       choices = {
         { text = "It was. Know your enemy, Magistrate.", next = "warlock_enemy" },
-        { text = "Power isn't evil. It's how a man uses it.", next = "BACK", reply = "Morganth would agree with you, which ought to trouble you more than it does. I'll be watching how you use yours.", fx = { affinity = -2, align = { light = -1 } } },
+        { text = "Power isn't evil. It's how a man uses it.", next = "BACK", reply = "Morganth would say the same, which ought to trouble you more than it does. I'll be watching how you use yours.", fx = { affinity = -2, align = { light = -1 } } },
         { text = "Morganth's arts are a sickness. I mean to end him.", next = "BACK", reply = "The court will thank you, and I'll write it in the book myself. Go, and finish it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -868,7 +868,7 @@ P:NPC {
       { id = "gv1", text = "This court has formed an opinion of you, and it was not formed lightly. I am afraid it is not a favourable one." },
       { id = "gv_prej", when = { grudge = "prejudice" }, text = "The law of Stormwind names demon-summoning a crime, and Lakeshire buried its dead the last time warlocks came down this valley. I will not set either fact aside for your convenience." },
       { id = "gv_wronged", when = { grudge = "wronged" }, text = "You addressed this court with less respect than I would expect from an orc under a flag of truce. I have entered it in the record, and the record does not forget." },
-      { id = "gv_town", when = { grudge = "town" }, text = "Lakeshire has complained of you, and Lakeshire is my court's first and only concern. When my people speak, I listen, which is more than Stormwind does for me." },
+      { id = "gv_town", when = { grudge = "town" }, text = "Lakeshire has complained of you, and Lakeshire is my court's first and only concern. When my people speak, I listen. Would that Stormwind did the same for me." },
     },
     amends = {
       { id = "am1", text = "Serve Lakeshire, and let the township speak for you before this court. Petitions on your behalf will be weighed fairly, as all petitions are." },

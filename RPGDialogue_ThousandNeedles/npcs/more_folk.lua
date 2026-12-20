@@ -1076,7 +1076,7 @@ P:NPC {
       lines = {
         { id = "h_default", text = "I am Jawn Highmesa, and everything on this mesa that was not born here came up the lift and across my mat. Rope, water, torches, and news from the canyon floor at no extra charge." },
         { id = "h_tauren", when = { race = "Tauren" }, text = "I am Jawn Highmesa. You will be bound for Whitereach or the Flats, I expect, so let me tell you now that there is no water between here and either, and sell you some." },
-        { id = "h_scourge", when = { race = "Scourge" }, text = "I am Jawn Highmesa. We do not see many of the Forsaken up here, friend, and I will say this for you: the heat does not seem to trouble you, which is more than I can say for the orcs." },
+        { id = "h_scourge", when = { race = "Scourge" }, text = "I am Jawn Highmesa. We do not see many of the Forsaken up here, friend, and I will say this for you: the heat does not seem to trouble you, and the orcs cannot say the same." },
       },
       again = {
         { id = "h_again", text = "This mesa isn't going anywhere, friend, and neither am I." },

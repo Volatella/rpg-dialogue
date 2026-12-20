@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_nelf", when = { race = "NightElf" }, priority = 5,
       text = "Come in, come in, and mind your head, love, because this door wasn't made for anyone your height! There's always a pot on, though I've no idea whether your people eat stew." },
     { id = "g_op_leave_go", when = { opinion = { topic = "westfall_leave", stance = "go" } }, text = "There you are! I told Theodore you said go while there's a road, and he looked so relieved I gave him a second bowl." },
-    { id = "g_welcome", text = "Come in, come in! There's always a pot on." },
+    { id = "g_welcome", text = "Don't stand in the door, dear! There's always a pot on." },
     { id = "g_stew", when = { questActive = TODO_QUEST("Westfall Stew") }, text = "Here on stew business? Good, because the pot's getting impatient." },
     { id = "g_after", when = { questDone = TODO_QUEST("Westfall Stew") }, text = "There's my stew-gatherer! Sit down and eat something, you're far too thin." },
     { id = "g_away", when = { away = 14 }, text = "Not a proper meal in {away}, by the look of you! Sit down, because the pot's on." },
@@ -219,7 +219,7 @@ P:NPC {
       },
       choices = {
         { text = "They chose the mask. They're not our lads anymore.", next = "BACK",
-          reply = "Could be, and Saldean would agree with you over his pitchfork. I'll still feed the hungry one who comes down from the hills at night, and I'll not stop.",
+          reply = "Could be, and Saldean would say the same over his pitchfork. I'll still feed the hungry one who comes down from the hills at night, and I'll not stop.",
           fx = { align = { light = -1 } } },
         { text = "Then I'll tell them otherwise in the city, Salma.", next = "BACK",
           reply = "Would you? Tell them about the stew, too, because nobody ever believes a farmer about the soup.",

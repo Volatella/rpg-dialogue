@@ -464,7 +464,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Only on myself, and only a very little, and I couldn't feel my left foot for a week. The goblins laughed, but I learned that the stone begins at the skin and works inward, which is more than anyone in Gadgetzan knew before." } },
+      lines = { { id = "xapala_default", text = "Only on myself, and only a very little, and I couldn't feel my left foot for a week. The goblins laughed, but I learned that the stone begins at the skin and works inward, and nobody in Gadgetzan knew that before." } },
       choices = {
         { text = "Science is worth a numb foot. Keep at it.", next = "BACK", reply = "Oh, I intend to, and I've already found a volunteer for the other foot, which is my right foot, so the volunteer is also me.", fx = { align = { order = -1 } } },
         { text = "Be careful, Curgle. No discovery is worth your life.", next = "BACK", reply = "I'll take that kindly, and I'll be careful, though I can't promise I'll be sensible, which isn't quite the same thing at all.", fx = { align = { order = 1 } } },
@@ -651,7 +651,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Ask for 'em? They buy charms for 'em, friend, because a charm comes with a receipt. Most of this town believes in the Cartel first and luck second, though I'll tell you, when the Wastewanderers raid, everybody suddenly remembers a god or two." } },
+      lines = { { id = "xapriest_default", text = "Ask for 'em? They buy charms for 'em, friend, because a charm comes with a receipt. Most of this town believes in the Cartel first and luck second, though when the Wastewanderers raid, mark my words, everybody suddenly remembers a god or two." } },
       choices = {
         { text = "Selling charms to frightened folk is a cheap trick, Jabbey.", next = "BACK", reply = "Cheap? Pal, Jabbey's charms are priced very reasonably, and a frightened fellow with a charm sleeps better than a brave one without.", fx = { align = { honor = 1 } } },
         { text = "If a charm calms them, sell it. Comfort is comfort.", next = "BACK", reply = "Now that's the kind of thinking that keeps a stall open, friend, and if you want one yourself, the blue ones are on special.", fx = { affinity = 1, align = { honor = -1 } } },

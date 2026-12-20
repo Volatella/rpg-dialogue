@@ -1868,7 +1868,7 @@ P:NPC {
       },
       choices = {
         { text = "You dropped it in the lake?", next = "w_lantern2" },
-        { text = "Remulos must trust you.", next = "BACK", reply = "He trusts the lantern more than me, I think. It has never once failed, which is more than I can say for my hands." },
+        { text = "Remulos must trust you.", next = "BACK", reply = "He trusts the lantern more than me, I think. It has never once failed, and my hands have, more than once." },
       },
     },
     w_lantern2 = {

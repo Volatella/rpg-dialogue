@@ -347,7 +347,7 @@ P:NPC {
     admire = {
       success = {
         { id = "s1", text = "The Deathguard isn't accustomed to thanks, least of all from those passing through. I'll accept it on behalf of my soldiers, since they earned it in the fields." },
-        { id = "s2", text = "You notice the work, which is more than the magistrate does. That's well said, and I'll remember who said it." },
+        { id = "s2", text = "You notice the work, and the magistrate never has. That's well said, and I'll remember who said it." },
       },
       fail = {
         { id = "f1", text = "I've no use for compliments, and less for those who think I can be bought with them. If you've a report, give it, and if you haven't, the road is behind you." },
@@ -444,7 +444,7 @@ P:NPC {
     humans = { { id = "tp_humans", text = "The Scarlet Crusade calls itself the last pure men of Lordaeron, and the rest of humanity simply wants us burned by somebody else. I keep the Deathguard on the walls, and I don't take prisoners for conversation." } },
     knows = {
       { id = "tp_knows", text = "Reports reach me from every field and road in Tirisfal. Ask what you need, and keep it brief." },
-      { id = "tp_knows_warm", when = { disposition = { min = 65 } }, text = "You've served Brill well, so I'll tell you what the reports actually say, rather than what we announce." },
+      { id = "tp_knows_warm", when = { disposition = { min = 65 } }, text = "You've served Brill well, so you'll hear what the reports actually say, rather than what we announce." },
       { id = "tp_knows_cold", when = { disposition = { max = 34 } }, text = "I'll answer, because the Dark Lady expects it of me. Do not mistake that for a welcome." },
     },
     scarlet_crusade = { { id = "tp_crusade", text = "Every Crusader we kill is one fewer torch at our door. I keep count." } },
@@ -653,7 +653,7 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "I keep most of them, because a magistrate who doesn't know what his town is whispering won't be magistrate for long. Marion Call trains your sort in the Gallows' End, and she tells me when something matters, which is more than the deathstalkers ever do." },
+        { id = "xrogue_default", text = "I keep most of them, because a magistrate who doesn't know what his town is whispering won't be magistrate for long. Marion Call trains your sort in the Gallows' End, and she tells me when something matters. The deathstalkers never bother." },
         { id = "xrogue_scourge", when = { race = "Scourge" }, text = "I dealt with cutpurses when Brill still had a harvest fair, and I'll tell you plainly that the Dark Lady's laws are no softer than the king's were. Keep your fingers out of Brill's pockets and in the Crusade's, and we'll get along." },
       },
       choices = {
@@ -681,7 +681,7 @@ P:NPC {
     forsaken = { { id = "tp_forsaken", text = "The Forsaken are citizens of a nation now, with laws and a magistrate and all the dull business that keeps a town from falling down. You would be surprised how much of the Dark Lady's war is paperwork." } },
     lordaeron = { { id = "tp_lordaeron", text = "Brill was a market town of Lordaeron, with fairs in the autumn and quarrels over boundary stones. We took it back from the mindless dead, and I mean to make it a proper town again, even if it's a colder one." } },
     scourge = { { id = "tp_scourge", text = "When I came back to Brill, the Scourge's mindless filled every house and the inn, and we cleared them room by room. I keep the ledger of what we lost in my desk, and I don't care to open it often." } },
-    sylvanas = { { id = "tp_sylvanas", text = "The Dark Lady appointed me, and she reads my reports, which is more than any magistrate in Lordaeron could say of King Terenas. I'd rather not disappoint her." } },
+    sylvanas = { { id = "tp_sylvanas", text = "The Dark Lady appointed me, and she reads my reports. No magistrate in Lordaeron could say that of King Terenas. I'd rather not disappoint her." } },
     thrall = { { id = "tp_thrall", text = "The orcish Warchief is an ally, by the Dark Lady's arrangement, and his envoys pass through Brill on their way to the zeppelin tower. They're polite enough, and they don't linger." } },
     _none = { { id = "tp_none", text = "That's not a matter for the town hall." } },
   },
@@ -698,7 +698,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my best helper! Come in, come in, mind the bottles, and let me show you what I've brewed since you were last in Brill." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my best helper! Welcome, welcome, mind the bottles, and let me show you what I've brewed since you were last in Brill." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "In my laboratory again, are you? Careful where you put your hands, and don't touch anything, because I've little patience for clumsy helpers today." },
     { id = "g_lab", text = "Careful where you put your hands. Some of these bottles are only mostly safe." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, my helper. Have you brought me something that still twitches?" },
@@ -1103,7 +1103,7 @@ P:NPC {
   },
 
   topics = {
-    forsaken = { { id = "tp_forsaken", text = "I'm Forsaken, if you like, though I'd say I was forgotten first and then forsaken afterwards. The Dark Lady at least remembered we existed, which is more than the Agamands did." } },
+    forsaken = { { id = "tp_forsaken", text = "I'm Forsaken, if you like, though I'd say I was forgotten first and then forsaken afterwards. The Dark Lady at least remembered we existed. The Agamands never did." } },
     lordaeron = { { id = "tp_lordaeron", text = "I worked the Agamand mills when Lordaeron still bought flour, and the old family sat up on the hill and counted sacks. When the plague came they told us to stand and defend their mill, so we did, and here we are." } },
     scourge = { { id = "tp_scourge", text = "The Scourge got into the grain long before it got into us. You didn't see it coming because it came in the bread, and that's the wickedest thing I ever heard of." } },
     arthas = { { id = "tp_arthas", text = "My cousin served in the prince's company when it went north to Stratholme, and he wrote home that the prince had gone strange. We laughed, because we thought princes were always strange." } },
@@ -1600,7 +1600,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my pupil! The fire's lit and the kettle's warm, so sit and tell me where your road has taken you since we last met." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Good day. No, I'm still not with the Crusade, and I'll thank you not to look at me as though I were." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Good day. No, I'm still not with the Crusade, so don't look at me as though I were." },
     { id = "g_camp", text = "Good day. Before you ask: no, I'm not with the Crusade. I'm only passing through, on my way to the next stretch of wilderness." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, my pupil! The fire's lit, so sit, if you like." },
   },
@@ -1678,7 +1678,7 @@ P:NPC {
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman, out on the Tirisfal road! You'll know more about fire than I do, I expect, though I'd still like to see how you build one." },
         { id = "h_druidcl", when = { race = "Tauren", class = "DRUID" }, text = "A tauren druid, a long way from Mulgore! You'll find Tirisfal's woods sadder than your plains, though I've learned to love them a little." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior on the Tirisfal road, good! You'll know how to stand a watch, I expect, and that's half of keeping a good camp." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "You hunt? Then you know the woods better than most who come down this road, and you'll have eaten well, which is more than I can say." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "You hunt? Then you know the woods better than most who come down this road, and you'll have eaten well. I can't say the same these days." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "You're a priest, and not one of the Crusade's, I can see that plainly. I'll say it before you ask: neither am I." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "Warlock, you'll know a campfire draws attention, so I'll teach you to build one that doesn't." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin of the Forsaken. I'm not with the Crusade, before you ask, and I'll admit I've never been so relieved to see the Light in someone's hands as I am now that it isn't theirs." },

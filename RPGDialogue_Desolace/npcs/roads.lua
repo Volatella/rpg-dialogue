@@ -337,7 +337,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Sacred stones bound for Shadowprey Village, once, and a crate of totems from the Barrens that nobody ever signed for. I counted them twice and never opened the crate, because I've seen what happens to folk who rattle the wrong box." } },
       choices = {
-        { text = "Good. Sacred things should arrive untouched.", next = "BACK", reply = "That's how I see it too, and the shaman at Shadowprey thanked me for it, which is more than most people do.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Good. Sacred things should arrive untouched.", next = "BACK", reply = "That's how I see it too, and the shaman at Shadowprey thanked me for it, and that doesn't happen much.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A quick look inside never hurt anyone.", next = "BACK", reply = "I've heard stories of what's in some of those crates, so I'll leave the lid on.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -375,7 +375,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Very, but only if you're doing it wrong, and you're doing it wrong if you get kicked. The Kombobulator makes them docile, mostly, but an old bull can still flatten a fella, so you'll want plate and a cheerful attitude." } },
       choices = {
-        { text = "I'll do it, but the old kodos deserve better than a sale.", next = "BACK", reply = "Deserve? Pal, they get grass, water and a job, which is more than most goblins get, so I call that a good home.", fx = { align = { honor = 1 } } },
+        { text = "I'll do it, but the old kodos deserve better than a sale.", next = "BACK", reply = "Deserve? Pal, they get grass, water and a job, and most goblins don't get that much, so I call that a good home.", fx = { align = { honor = 1 } } },
         { text = "A job's a job, Smeed. Point me at the kodos.", next = "BACK", reply = "Now we're talkin', pal, and the Kombobulator's on the cart, so mind the bull with the bent horn.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1041,7 +1041,7 @@ P:NPC {
       narr = "Misha lifts her great head from her paws and looks at your companion for a long moment before settling again.",
       lines = {
         { id = "rb_default", text = "You walk with a beast, so we have something to speak of, you and I. I was taught by no trainer in any city, so I will tell you only what the wilds taught me, and you can weigh it against what the halls of Orgrimmar say." },
-        { id = "rb_pet", when = { pet = { type = "Beast" } }, text = "Misha has looked at {pet} and decided it is worth her time, which is more than she decides about most hunters. Ask what you would, and I will answer as one who walks with beasts to another." },
+        { id = "rb_pet", when = { pet = { type = "Beast" } }, text = "Misha has looked at {pet} and decided it is worth her time, and she rarely decides that about hunters. Ask what you would, and I will answer as one who walks with beasts to another." },
       },
       again = {
         { id = "rb_again", text = "Misha is patient, and I am learning to be." },
@@ -1082,7 +1082,7 @@ P:NPC {
     lonely = {
       lines = {
         { id = "lo_default", text = "Kin is a word for people who stay. My father's people were few when I was born and fewer when I left them, and I've stopped looking for another face like mine on the road." },
-        { id = "lo_warm", when = { disposition = { min = 70 } }, text = "I'll tell you something, since Misha's decided you're worth the trouble. Some nights I wonder whether there's another Mok'Nathal left anywhere at all, and I've never said that aloud to anyone who walks on two legs." },
+        { id = "lo_warm", when = { disposition = { min = 70 } }, text = "Hear this, since Misha's decided you're worth the trouble. Some nights I wonder whether there's another Mok'Nathal left anywhere at all, and I've never said that aloud to anyone who walks on two legs." },
       },
       choices = {
         { text = "Misha's kin enough, I'd say.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -1137,7 +1137,7 @@ P:NPC {
       },
     },
     ds_blade = {
-      lines = { { id = "dsb_default", text = "They hide in Thunder Axe Fortress and call things up from the Nether, and they're orcs, which shames me more than I can say, because I saw what the old Horde became after it drank that poison. I'd kill them all myself if Misha could stand the stink of them." } },
+      lines = { { id = "dsb_default", text = "They hide in Thunder Axe Fortress and call things up from the Nether, and they're orcs, and that shames me deeply, because I saw what the old Horde became after it drank that poison. I'd kill them all myself if Misha could stand the stink of them." } },
       choices = {
         { text = "Then I'll help you thin them out.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1338,7 +1338,7 @@ P:NPC {
       { id = "gt2", text = "I'll not speak of that. Earn Misha's trust first, and mine may follow." },
     },
     knows = {
-      { id = "tp_knows", text = "The road brings me things, mostly from people who don't know I'm listening. Ask, and I'll tell you what I know." },
+      { id = "tp_knows", text = "The road brings me things, mostly from people who don't know I'm listening. Ask, and I'll share what I know." },
       { id = "tp_knows_cold", when = { disposition = { max = 34 } }, text = "Misha doesn't trust you yet, so neither do I, but I'll answer a question or two if you keep it short." },
     },
     thrall = {

@@ -27,7 +27,7 @@ P:Pool {
         { id = "h_default", text = "Stamp the snow off your boots before you go inside, and keep your weapons on your back while you're in town, because the Cartel charges for damages. What do you want, pal?" },
         { id = "h_horde", when = { faction = "Horde" }, text = "Horde, all the way up here? The wind doesn't care whose side you're on and neither does the Cartel, so keep your axe cold and your coin warm. What do you need?" },
         { id = "h_alliance", when = { faction = "Alliance" }, text = "Alliance, all the way up here? The wind doesn't care whose side you're on and neither does the Cartel, so keep your sword cold and your coin warm. What do you need?" },
-        { id = "h_rep", when = { reputation = { faction = "Everlook", min = "honored" } }, text = "Hey, it's Everlook's favourite visitor! Folks inside say good things about you, which is more than they say about me, so what can I do for you?" },
+        { id = "h_rep", when = { reputation = { faction = "Everlook", min = "honored" } }, text = "Hey, it's Everlook's favourite visitor! Folks inside say good things about you, and they don't say that about me, so what can I do for you?" },
       },
       again = {
         { id = "a_cold", text = "Talk fast, buddy, my teeth are chattering and I'm not paid by the word." },

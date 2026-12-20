@@ -256,7 +256,7 @@ P:NPC {
     },
     ne_hippo2 = {
       lines = {
-        { id = "nhp2_default", text = "Beasts remember more than we credit, and hippogryphs more than most. Aviana's children were never fools, and they have kept faith with us through everything we have done to the world, which is more than we deserve." },
+        { id = "nhp2_default", text = "Beasts remember more than we credit, and hippogryphs more than most. Aviana's children were never fools, and they have kept faith with us through everything we have done to the world, and we have not deserved it." },
       },
       choices = { { text = "Then I'll treat them as allies.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -656,7 +656,7 @@ P:NPC {
     hr_feign = {
       lines = {
         { id = "jhf_default", text = "Soon, if you live long enough to learn it, which is the joke every trainer in Darnassus tells. When you are ready, I will teach you to fall as though struck and lie as still as a log, and to trust your companion to keep the wolves off while you do." },
-        { id = "jhf_has", when = { minLevel = 30 }, text = "You already know how, so I'll tell you what most hunters learn too late: falling is easy, and getting up again at the right moment is the art. Wait for the enemy to turn away, and wait a breath longer than feels right." },
+        { id = "jhf_has", when = { minLevel = 30 }, text = "You already know how, so listen to what most hunters learn too late: falling is easy, and getting up again at the right moment is the art. Wait for the enemy to turn away, and wait a breath longer than feels right." },
       },
       choices = {
         { text = "A breath longer than feels right.", next = "BACK", fx = { affinity = 1 } },

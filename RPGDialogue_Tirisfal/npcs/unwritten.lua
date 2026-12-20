@@ -396,7 +396,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "Jamie Nore. I don't have a post, exactly; I make myself useful by knowing things before the people who ought to know them." } },
-      again = { { id = "h_again", text = "I've a little of everything this week." }, { id = "h_again2", text = "Keep it quiet, and I'll tell you." } },
+      again = { { id = "h_again", text = "I've a little of everything this week." }, { id = "h_again2", text = "Keep it quiet, and I'll show you the rest." } },
       choices = {
         { text = "What does the magistrate want?", next = "xmag" },
         { text = "Who do you sell your news to?", next = "xsell" },
@@ -996,7 +996,7 @@ P:NPC {
     },
     xwant = {
       lines = {
-        { id = "xwa1", text = "They tolerate us, which is more than I expected. Their Deathguard and I stand watch a hundred paces apart and nod to each other at dawn, and that's as close to friendship as the north allows." },
+        { id = "xwa1", text = "They tolerate us, and I expected less. Their Deathguard and I stand watch a hundred paces apart and nod to each other at dawn, and that's as close to friendship as the north allows." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },

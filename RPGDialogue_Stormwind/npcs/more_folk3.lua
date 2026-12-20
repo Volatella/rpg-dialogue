@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. You again. Picks are on the rack an' flux is in the bin; take what ye need an' leave me be." },
     { id = "g_default", text = "Well met! Picks, lamps and flux, and every handle on that rack's been across my knee and held." },
     { id = "g_2", when = { metBefore = true }, text = "Did the pick hold, or did ye find the one bad rock in Elwynn?" },
-    { id = "g_3", when = { race = "Dwarf" }, text = "Ach, a proper face at last! Come in, come in, and tell me what the mountain's saying." },
+    { id = "g_3", when = { race = "Dwarf" }, text = "Ach, a proper face at last! Out o' the cold, and tell me what the mountain's saying." },
   },
   notice = {
     { id = "n_1", cat = "craft", when = { profession = "Mining" },
@@ -338,7 +338,7 @@ P:NPC {
     },
     q7_why = {
       lines = {
-        { id = "q7_why_l0", text = "I came down wi' the masons when the city was rebuilt, to forge the hinges and bars for the new gates, and I stayed when the work was done. The crown paid its dwarves, I'll say that for it, which is more than it did for its own masons, an' ye've seen what came o' that in Westfall." },
+        { id = "q7_why_l0", text = "I came down wi' the masons when the city was rebuilt, to forge the hinges and bars for the new gates, and I stayed when the work was done. The crown paid its dwarves, I'll say that for it, though not its own masons, an' ye've seen what came o' that in Westfall." },
       },
       choices = {
         { text = "The Stonemasons became the Defias, didn't they?", next = "q7_why2", fx = { learn = { "defias" } } },
@@ -584,7 +584,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. Step around the blue wire, please, and keep your lesson as brief as possible." },
     { id = "g_default", text = "Hello, hello! Don't step on the blue wire, it's live, or it was a minute ago, and I haven't checked since." },
     { id = "g_2", when = { metBefore = true }, text = "Hello again, and you've all your fingers! That's a ninety percent retention rate among my pupils this month." },
-    { id = "g_3", when = { race = "Gnome" }, text = "Oh, a gnome! Come in, come in, mind the dwarf-sized step, and tell me which level you lived on." },
+    { id = "g_3", when = { race = "Gnome" }, text = "Oh, a gnome! Step inside, mind the dwarf-sized step, and tell me which level you lived on." },
   },
   notice = {
     { id = "n_1", cat = "craft", when = { profession = "Engineering" },
@@ -1211,7 +1211,7 @@ P:NPC {
     hp = {
       hub = true,
       lines = {
-        { id = "hp_default", text = "Three things, mostly. A beast ye've kept alive long enough tae trust ye, a trap laid where the quarry will run, an' the sense tae drop and play dead when all else fails. Learn those and ye'll grow old, which is more than most of my pupils managed." },
+        { id = "hp_default", text = "Three things, mostly. A beast ye've kept alive long enough tae trust ye, a trap laid where the quarry will run, an' the sense tae drop and play dead when all else fails. Learn those and ye'll grow old, an' most o' my pupils never did." },
       },
       again = { { id = "hp_again", text = "Good. Now, what's next? Ask it, an' I'll tell ye where the scar is that taught me." } },
       choices = {
@@ -2453,7 +2453,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Glad you're here. Your name's come up in my reports, and only for the right reasons." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. My guards have your name, and they'll be watching where you go." },
     { id = "g_default", text = "Citizen. Keep the peace and you'll have no quarrel with my guards." },
-    { id = "g_2", when = { metBefore = true }, text = "Still clean, I see. No complaints against you yet, which is more than I can say for most." },
+    { id = "g_2", when = { metBefore = true }, text = "Still clean, I see. No complaints against you yet, and most can't say as much." },
     { id = "g_3", when = { origin = "human_city_guard" }, text = "That stance gives you away; you've worn the tabard. It's good to see one of ours." },
   },
   notice = {
@@ -2939,7 +2939,7 @@ P:NPC {
     },
     e3_patrol2 = {
       lines = {
-        { id = "e3_patrol2_l0", text = "To the second, and I'll thank you not to tell him, because those nine seconds are the only reason the spybot can cross the path unseen. If the Keep ever orders him to stop dawdling, the entire operation falls apart, which is a sobering thought about lilacs." },
+        { id = "e3_patrol2_l0", text = "To the second, and don't you dare tell him, because those nine seconds are the only reason the spybot can cross the path unseen. If the Keep ever orders him to stop dawdling, the entire operation falls apart, which is a sobering thought about lilacs." },
       },
       choices = {
         { text = "The kingdom saved by lilacs. Something else.", next = "BACK" },

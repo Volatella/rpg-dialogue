@@ -725,7 +725,7 @@ P:NPC {
       },
     },
     mc_de_hang = {
-      lines = { { id = "mcdehang_default", text = "The Westfall magistrates would agree with you, if there were any left who weren't too frightened to sit. I'd settle for catching them first, because a hanged thief doesn't give me back my linen." } },
+      lines = { { id = "mcdehang_default", text = "The Westfall magistrates would say the same, if there were any left who weren't too frightened to sit. I'd settle for catching them first, because a hanged thief doesn't give me back my linen." } },
       choices = {
         { text = "Catch them first, then hang them.", next = "BACK", reply = "In that order, aye. You'd make a decent provost, soldier." },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -814,7 +814,7 @@ P:NPC {
       },
     },
     kin = {
-      lines = { { id = "k_default", text = "Distant, and I'll thank you not to bring up the Stonefields, because I've heard that feud argued at every wedding since I was four. I left the farm for the army, and it was the quietest choice I ever made." } },
+      lines = { { id = "k_default", text = "Distant, and don't bring up the Stonefields, because I've heard that feud argued at every wedding since I was four. I left the farm for the army, and it was the quietest choice I ever made." } },
       choices = {
         { text = "What started the feud with the Stonefields?", next = "feud" },
         { text = "Quieter than a Maclure supper? Something else.", next = "BACK", fx = { affinity = 1 } },

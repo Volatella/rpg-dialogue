@@ -772,7 +772,7 @@ P:NPC {
       },
     },
     song = {
-      lines = { { id = "so_default", text = "An old lullaby from Darnassus about the moon walking the forest to check that every creature is asleep. My mother sang it to me, and I sing it badly, but the sabers have never once complained about my voice, which is more than Kimlya can say." } },
+      lines = { { id = "so_default", text = "An old lullaby from Darnassus about the moon walking the forest to check that every creature is asleep. My mother sang it to me, and I sing it badly, but the sabers have never once complained about my voice. Kimlya complains every night." } },
       choices = {
         { text = "The Warsong's axes are the real trouble, though.", next = "axes" },
         { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "elune" } } },

@@ -683,7 +683,7 @@ P:NPC {
     friendship = {
       { id = "fr_1", text = "I do, {name}, and I'd put you on the roster as a friend of the Watch, which is the highest honour Darkshire can give. It comes with no pay and long nights, so you'll feel right at home." },
       { id = "fr_2", text = "Aye, a friend, and I'd stand beside you against anything those woods could throw at us. I've said that to very few people, and most of them are buried on Raven Hill." },
-      { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A friend, and a light in a dark place, which is more than most folk can claim in Duskwood. Keep shining, {name}; we need every lamp we can get." },
+      { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A friend, and a light in a dark place, and Duskwood has precious few. Keep shining, {name}; we need every lamp we can get." },
     },
     never_told = {
       { id = "nt_1", text = "When I was first given command, I went to Lord Ello and asked him to send for someone older. He refused me flat, and he's never told a soul I asked, and I've never once thanked him for either." },
@@ -695,7 +695,7 @@ P:NPC {
       { id = "gt2", text = "I'll not talk about that with you, {class}, not yet. Stand a few nights with us and I may change my mind." },
     },
     knows = {
-      { id = "tp_knows", text = "My watchers bring me every report from the woods, and none of them are pleasant. Ask me about any of this, and I'll tell you plainly." },
+      { id = "tp_knows", text = "My watchers bring me every report from the woods, and none of them are pleasant. Ask me about any of this, and you'll get it plainly." },
     },
     background = { { id = "tp_bg", text = "I command the Night Watch. I don't have a story so much as a roster, and every name on it matters more than mine." } },
     advice = { { id = "tp_ad", text = "Keep to the roads by day and the lamps by night, and never follow a light into the trees, whoever seems to be holding it." } },

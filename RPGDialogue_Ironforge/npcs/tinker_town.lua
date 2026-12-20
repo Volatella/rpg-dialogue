@@ -16,7 +16,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite visitor, back at last! Come in, come in, and you may touch the small prototypes today, which I don't say to many." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite visitor, back at last! Step inside, and you may touch the small prototypes today, which I don't say to many." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You again. Please don't pick anything up, or pat anything, and please do remember what happened to poor Techbot." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "Ah, a human! Please don't pick anything up, and please don't pat anything, myself included; I've had a trying week." },
@@ -228,7 +228,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Repaired, if I had my way, for he was good once and the fault's somewhere in his memory core. But the Assembly says he's dangerous, and they're not wrong, so I've asked for his brain and left the rest to whoever goes down there." } },
       choices = {
         { text = "If he can be saved, he should be. That's justice.", next = "BACK", reply = "Oh, I'm so glad you think so, and I'll put it in my petition to the Assembly, with your name at the bottom if you don't mind.", fx = { align = { light = 1 } } },
-        { text = "A dangerous machine is a dangerous machine. Shut it down.", next = "BACK", reply = "The Assembly would agree with you, and they're probably right, but I'd still like to try the repair once before anyone pulls the lever.", fx = { align = { light = -1 } } },
+        { text = "A dangerous machine is a dangerous machine. Shut it down.", next = "BACK", reply = "You sound like the Assembly, and they're probably right, but I'd still like to try the repair once before anyone pulls the lever.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Tinkmaster.", next = "BACK" },
       },
     },
@@ -804,7 +804,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite visitor! Come in, come in, I've made a tiny improvement to the crucible, and you're the only one patient enough to admire it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite visitor! Quick, I've made a tiny improvement to the crucible, and you're the only one patient enough to admire it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah! You're back. Please don't touch the crucible, or the anvil, or that, and especially not that, and then we'll get on fine." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human! Don't touch the crucible, please, and no, it isn't a toy, though thank you for asking before you didn't ask, if you see what I mean." },

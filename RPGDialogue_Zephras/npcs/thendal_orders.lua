@@ -722,7 +722,7 @@ P:NPC {
     },
     books = {
       lines = {
-        { id = "do_bo_default", text = "Older than the village, and a few are older than Zephras as a home to us, which is why I'd thank you not to lean on that pile. The great tree keeps them dry, and the High Order keeps them from going the way of everything else we've lost." },
+        { id = "do_bo_default", text = "Older than the village, and a few are older than Zephras as a home to us, which is why you mustn't lean on that pile. The great tree keeps them dry, and the High Order keeps them from going the way of everything else we've lost." },
       },
       choices = {
         { text = "May I read some of them?", next = "books2" },
@@ -782,7 +782,7 @@ P:NPC {
     },
     xley2 = {
       lines = {
-        { id = "do_x2_default", text = "Perhaps, if we understood them better, which is precisely why Falorne has the young ones out reading them. I'll tell you what I tell all my students: write down everything strange you feel when you cast, because one day those notes may matter more than the spell." },
+        { id = "do_x2_default", text = "Perhaps, if we understood them better, which is precisely why Falorne has the young ones out reading them. My advice to all my students is this: write down everything strange you feel when you cast, because one day those notes may matter more than the spell." },
       },
       choices = {
         { text = "I'll keep notes, then.", next = "BACK", fx = { affinity = 1, trait = { curious = 1 } } },

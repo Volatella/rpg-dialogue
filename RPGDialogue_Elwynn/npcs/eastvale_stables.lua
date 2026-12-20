@@ -311,7 +311,7 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You fight on foot, warrior? You'll ride well, I think, because your sort already know how to stay upright while something tries to throw you." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Ah, you've a beast with you. You'll want to ride with your beast trotting alongside, I suppose, and that takes a calm horse and a calmer rider." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "They tell me you're a druid, and the first night elf to come to my yard. I don't suppose you need lessons, if you can turn into something with four legs yourself." },
-        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "I'll be honest with you, rogue. You'll want to learn to ride quietly, I expect, and I'll tell you now there's no such thing on a horse." },
+        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "I'll be honest with you, rogue. You'll want to learn to ride quietly, I expect, but there's no such thing on a horse." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Heels down! Oh, you're not mounted; you're a shaman, then. Do your spirits ride, or do they just float alongside?" },
       },
       again = { { id = "h_again", text = "More questions? Good, because questions now are cheaper than falls later." } },

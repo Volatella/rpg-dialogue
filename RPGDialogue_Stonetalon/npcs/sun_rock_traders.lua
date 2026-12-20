@@ -217,7 +217,7 @@ P:NPC {
 
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome, friend. Tell me what you make, and I'll find the best of everything for you." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome, {class}. Tell me what you need, and I'll tell you what it costs." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome, {class}. Tell me what you need, and I'll name the price." },
     { id = "g_default", text = "Welcome, {class}. Tell me what you make, and I'll tell you what you need, which is not always the same thing." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back to my corner. Good; I've new thread from Thunder Bluff, and it's finer than the last." },
   },

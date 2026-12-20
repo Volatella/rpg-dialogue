@@ -123,7 +123,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "I've often thought an enchantment and a blessing are close cousins, though the Cathedral would never forgive me for saying so." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "I've enchanted a few hammers for your order, and I'll tell you what I told them: the enchantment holds only as long as the arm behind it." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "I've enchanted a few hammers for your order, and I warned them as I'm warning you: the enchantment holds only as long as the arm behind it." },
         { id = "h_default", text = "Lucan Cordell. I teach enchanting, and since Dalaran fell, much of the enchanted work sold in this city has passed through this shop first. It's more responsibility than I asked for, but someone had to take it." },
         { id = "h_nightelf", when = { race = "NightElf" }, text = "A kaldorei. Your people distrust the arcane, I know, and I won't try to argue you out of it. Enchanting is a careful craft, and I think even your elders would find little in it to fear." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
@@ -289,9 +289,9 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Vials, mostly, and the occasional rod for some brother who's taken an interest in enchanting. They pay promptly, which is more than the Mage Quarter does." } },
+      lines = { { id = "xapriest_default", text = "Vials, mostly, and the occasional rod for some brother who's taken an interest in enchanting. They pay promptly, unlike the Mage Quarter." } },
       choices = {
-        { text = "Then the Church keeps faith in small things too.", next = "BACK", reply = "Which is more than I can say for the Mage Quarter. I'll take the Church's coin happily, and they always pay on time.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then the Church keeps faith in small things too.", next = "BACK", reply = "The Mage Quarter could learn from them. I'll take the Church's coin happily, and they always pay on time.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Church has more gold than prayers, it seems.", next = "BACK", reply = "More gold than prayers, maybe, but they pay on time. That's a kind of faith.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -315,7 +315,7 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "A rogue in an enchanting shop is usually after something shiny, so I'll keep the cases locked. Ask, though, and I'll show you anything." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. I'll sell you rods and dust, but not opinions, because Lucan has enough of those for the whole family." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. You'll be wanting something to make the arrows fly truer, I suppose, and I'll tell you now that most of what's sold for that is nonsense." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. You'll be wanting something to make the arrows fly truer, I suppose, and you should know that most of what's sold for that is nonsense." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "You'll not be wanting dust or essences, so I'll ask you to step aside for the paying customers, kindly." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "You've come from the Lamb, haven't you? I'll sell you rods and vials, but I'll ask you not to try out anything near Lucan's formulae, because that cellar's residue ruins a week's work." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Lucan's busy, but if you need supplies I'll help, so long as your spirits don't bother the apprentices." },
@@ -494,7 +494,7 @@ P:NPC {
           text = "Don't freeze my canal, please; the last mage who tried it thought he'd catch fish easier through a hole in the ice." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, with a fishing question? Don't look so sheepish; the whole Barracks fishes on its day off, and they're better at it than they let on." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! I suppose you'll want bait for the pike in Stonewatch, or you'll want to tell me you can catch them with your hands." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid at the bait counter. Arnold says your people never use bait, only patience, and I'd thank you not to say so loudly near my stock." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid at the bait counter. Arnold says your people never use bait, only patience, so kindly keep that quiet near my stock." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Candle wax on your cuffs, and buying fishing line? I've sold stranger things to stranger folk, and the fish don't care either way." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman by the canal! My prices are the best in the city. Do your spirits fish?" },
       },
@@ -666,7 +666,7 @@ P:NPC {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Another priest! I'll find you something that doesn't make you look like a sack of flour, if you'll stand still long enough." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! You'll want a tabard that doesn't ride up under the plate, and the Cathedral's tailors never get that right." },
-        { id = "h_default", text = "Lisbeth Schneider. Rema sews, Corbett carries, and I sell the finished pieces and fit you properly, which is more than the market stalls will do. Lately half the city wants padding under its coats." },
+        { id = "h_default", text = "Lisbeth Schneider. Rema sews, Corbett carries, and I sell the finished pieces and fit you properly, and the market stalls won't bother with that. Lately half the city wants padding under its coats." },
         { id = "h_priest", when = { class = "PRIEST" }, text = "The Cathedral sends us all its novices, and they come in looking like sacks of flour tied in the middle. Let me find you something that fits." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "Let me guess: everything you own has a scorch mark on the left sleeve, because you cast with your right hand." },

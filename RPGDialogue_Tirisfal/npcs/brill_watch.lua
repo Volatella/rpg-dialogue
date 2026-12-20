@@ -273,7 +273,7 @@ P:NPC {
     company = {
       lines = { { id = "cm_default", text = "Hardly anyone. The couriers for the Bulwark ride through at a gallop without a word, and Gordo comes plodding along for his gloom weed and waves a hand the size of a shovel. I've grown fond of him, since he's the only one who slows down." } },
       choices = {
-        { text = "An abomination for company. That's Tirisfal.", next = "BACK", reply = "He asks after my feet, which is more than the magistrate does. I'll take the company I'm given." },
+        { text = "An abomination for company. That's Tirisfal.", next = "BACK", reply = "He asks after my feet. The magistrate never has. I'll take the company I'm given." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -546,6 +546,6 @@ P:NPC {
     lordaeron = { { id = "tp_lord", text = "This was the fairest kingdom of men, and I was born in it. You are standing in its corpse and calling yourselves its heirs." } },
     scourge = { { id = "tp_scourge", text = "You say you are not the Scourge. The plague made both of you, and I was not taught to tell one rot from another." } },
     holy_light = { { id = "tp_light", text = "The Light is all I have left down here. I'll thank you not to speak of it with that mouth." } },
-    _none = { { id = "tp_none", text = "I'll tell you nothing, about that or anything else." } },
+    _none = { { id = "tp_none", text = "You'll get nothing from me, about that or anything else." } },
   },
 }

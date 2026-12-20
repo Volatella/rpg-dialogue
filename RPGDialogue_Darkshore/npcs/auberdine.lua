@@ -181,7 +181,7 @@ P:NPC {
       },
       choices = {
         { text = "Then find its source and burn it out.", next = "BACK", reply = "If we find it, perhaps. But fire is how the Highborne solved their problems, and look at the ruins they left along this shore.", fx = { align = { order = 1 } } },
-        { text = "Some things heal on their own, given time.", next = "BACK", reply = "Tharnariun would agree with you. I am older and less patient than he is, I fear.", fx = { align = { order = -1 } } },
+        { text = "Some things heal on their own, given time.", next = "BACK", reply = "You sound like Tharnariun. I am older and less patient than he is, I fear.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Elder.", next = "BACK" },
       },
     },
@@ -1670,7 +1670,7 @@ P:NPC {
         { id = "ddm2_default", text = "Oh, I know it, and so does Sentinel Glynda. The Greymist have lived on that coast longer than Auberdine has stood, and they'll find a new brute to follow. But not this week, and in Darkshore one good week is worth celebrating." },
       },
       choices = {
-        { text = "Then the Sentinels should drive them off the coast for good.", next = "BACK", reply = "Glynda would agree with you, though she hasn't the spears for it. I'll pass your words along when she comes in for her supper.", fx = { align = { light = -1 } } },
+        { text = "Then the Sentinels should drive them off the coast for good.", next = "BACK", reply = "Glynda wants the same, though she hasn't the spears for it. I'll pass your words along when she comes in for her supper.", fx = { align = { light = -1 } } },
         { text = "It's their coast too. Just keep them from the boats.", next = "BACK", reply = "Spoken gently, and you may be right. I'd still not tell the fishermen that while they're drinking.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

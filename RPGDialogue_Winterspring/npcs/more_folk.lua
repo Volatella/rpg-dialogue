@@ -355,7 +355,7 @@ P:NPC {
     third = "{name} met Blixxrak, the light armor merchant of Everlook.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Oh, it's you! Come in, come in, friend, and let me fix what you're wearing for nothing!" },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Oh, it's you! Step right up, friend, and let me fix what you're wearing for nothing!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh. A customer. Come in, I suppose, but don't touch anything until I say." },
     { id = "g_default", text = "Oh good, a customer! Come in, come in, and look at what you're wearing, pal, you'll catch your death in that." },
     { id = "g_2", when = { metBefore = true }, text = "Hey, still got all your toes? Then the boots worked, and I told ya they would." },

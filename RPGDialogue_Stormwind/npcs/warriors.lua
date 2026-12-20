@@ -85,7 +85,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "Where to put your feet when the beast gets past the arrows, which it will. A hunter with good footing can back away and keep shooting, and a hunter with bad footing falls over and gets eaten." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Where to put your feet when the beast gets past the arrows, which it will. Your {pet} has better footing than most of my recruits, I'll tell you that. Watch how it moves, and learn." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Where to put your feet when the beast gets past the arrows, which it will. Your {pet} has better footing than most of my recruits. Watch how it moves, and learn." },
       },
       choices = {
         { text = "I'll learn the footwork. It might save my life.", next = "BACK", reply = "It might, and in my experience it will, on the day you least expect it. Come and practise with me before then.", fx = { align = { order = 1 } } },
@@ -489,7 +489,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I think it's furious, and you've been keeping it on a leash because somebody told you balance was everything. Let it out once in a while, recruit, and see how much better you feel afterwards." } },
       choices = {
-        { text = "Balance keeps the bear from hurting the wrong people.", next = "BACK", reply = "Fair point, and Ander would agree with you, which annoys me. Just don't keep it so tight the bear forgets how to bite.", fx = { align = { order = 1 } } },
+        { text = "Balance keeps the bear from hurting the wrong people.", next = "BACK", reply = "Fair point, and Ander would say so too, which annoys me. Just don't keep it so tight the bear forgets how to bite.", fx = { align = { order = 1 } } },
         { text = "You're right. Sometimes the bear should run loose.", next = "BACK", reply = "There we go! Let it out, recruit, and see how fast your enemies remember what a bear is.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

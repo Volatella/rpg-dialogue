@@ -325,7 +325,7 @@ P:NPC {
     },
     gnomes = {
       lines = {
-        { id = "b_gnomes_default", text = "Sure they do, and they pay on time, and they read the instructions, which is more than I can say for my own side. Don't spread that around the goblin pit crew, though, or I'll be drinking alone." },
+        { id = "b_gnomes_default", text = "Sure they do, and they pay on time, and they read the instructions, and my own side never does. Don't spread that around the goblin pit crew, though, or I'll be drinking alone." },
       },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK" },

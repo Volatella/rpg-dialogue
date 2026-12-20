@@ -42,7 +42,7 @@ P:NPC {
       },
     },
     op_r1 = {
-      lines = { { id = "op_r1_default", text = "Many of the Sentinels would agree with you, and quickly. I only wish the Forsaken were the worst thing walking in the east." } },
+      lines = { { id = "op_r1_default", text = "Many of the Sentinels think so, and would say it quickly. I only wish the Forsaken were the worst thing walking in the east." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     op_r2 = {

@@ -27,7 +27,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Bolyun. This camp is mine, and Harlown's, and we chose it because nobody walks this way. Most of the folk who do want something from us." },
-        { id = "h_druid", when = { class = "DRUID" }, text = "A druid, at least. You'll know how to walk softly in the woods, which is more than I can say for most visitors." },
+        { id = "h_druid", when = { class = "DRUID" }, text = "A druid, at least. You'll know how to walk softly in the woods, and most visitors stomp." },
       },
       again = {
         { id = "h_again", text = "Be quick about it, before someone follows you up here." },
@@ -183,7 +183,7 @@ P:NPC {
     hd_well = {
       lines = { { id = "hdwell_default", text = "There is a small well, half-buried, on the north side of these hills, that the Sentinels have forgotten. I take a single flask each season and leave something in thanks. Bolyun keeps watch while I do, because he says I talk to the water, and I suppose I do." } },
       choices = {
-        { text = "I won't tell anyone where it is.", next = "BACK", reply = "Good. Then I'll tell you which hides take the colour best.", fx = { affinity = 1 } },
+        { text = "I won't tell anyone where it is.", next = "BACK", reply = "Good. Then I'll show you which hides take the colour best.", fx = { affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -554,7 +554,7 @@ P:NPC {
     ygap_move = {
       narr = "Gapp glances at the elves walking past and lowers his voice to a stage whisper.",
       lines = {
-        { id = "yygap_move_d", text = "Better than this? Pal, nobody yells here, nobody shoves, and the elves say thank you when they buy somethin', which is more than I can say for Ratchet. I kinda like it. Smokywood offered me Ironforge next year, and I'm thinkin' about sayin' no." },
+        { id = "yygap_move_d", text = "Better than this? Pal, nobody yells here, nobody shoves, and the elves say thank you when they buy somethin'. Try gettin' that in Ratchet. I kinda like it. Smokywood offered me Ironforge next year, and I'm thinkin' about sayin' no." },
       },
       choices = {
         { text = "Would Smokywood let you stay?", next = "ygap_stay" },
@@ -849,7 +849,7 @@ P:NPC {
       },
       choices = {
         { text = "You did not call them. You are not to blame.", next = "BACK", reply = "You are kind, young one. I will try to believe it, before I go.", fx = { align = { light = 1 } } },
-        { text = "You laughed at the warnings. That is a sin.", next = "BACK", reply = "Yes. Teronis would agree with you. Perhaps I will tell him, when I see him.", fx = { align = { light = -1 } } },
+        { text = "You laughed at the warnings. That is a sin.", next = "BACK", reply = "Yes. Teronis would say the same. Perhaps I will tell him, when I see him.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1457,7 +1457,7 @@ P:NPC {
       },
     },
     drive = {
-      lines = { { id = "d_default", text = "The Sentinels would agree with you, and Astranaar would welcome your blade. We are druids, though, and we would rather the forest healed than burned again." } },
+      lines = { { id = "d_default", text = "The Sentinels would cheer to hear it, and Astranaar would welcome your blade. We are druids, though, and we would rather the forest healed than burned again." } },
       choices = {
         { text = "Healing is wiser than war.", next = "BACK", fx = { align = { order = -1 } } },
         { text = "Some wounds need a blade first.", next = "BACK", fx = { align = { order = 1 } } },
@@ -1669,7 +1669,7 @@ P:NPC {
       },
     },
     fh_na_keep = {
-      lines = { { id = "fhnk_default", text = "Sentimental, for one of the living. But I suppose a name is like a root, and if you leave it in the ground, something might grow from it next season. I'll think on it, which is more than I promised the last one who asked." } },
+      lines = { { id = "fhnk_default", text = "Sentimental, for one of the living. But I suppose a name is like a root, and if you leave it in the ground, something might grow from it next season. I'll think on it. The last one who asked didn't get even that." } },
       choices = {
         { text = "That's all I ask.", next = "BACK", fx = { affinity = 1 } },
         { text = "Something else, then.", next = "BACK" },
@@ -1953,7 +1953,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Friend! Good to see you; keep up, I've news to share, and I'd rather share it with you than anyone else on this road." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Not now, not now! I've orders to carry and no time to stop, so say it fast or say it to someone else." },
     { id = "g_default", text = "Make it fast, friend. I've orders to carry, and the elves shoot at anything that stands still." },
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You, friend! I'll tell you the news as I run. Quick, keep up!" },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You, friend! You'll get the news as I run. Quick, keep up!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Make it fast. I've orders to carry." },
   },
   start = "hello",

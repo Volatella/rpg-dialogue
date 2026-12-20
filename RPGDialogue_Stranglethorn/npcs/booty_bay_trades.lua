@@ -796,7 +796,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite customer, and I mean top five this time, sweetheart! Come in, come in, and let me see who's been tailoring you while I wasn't lookin'." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for more, are ya? I'll teach you, sweetheart, because your coin's as good as anyone's, but I won't enjoy a stitch of it." },
     { id = "g_shop", text = "Welcome to A Tailor to Cities, the finest establishment of its kind between Undermine and anywhere, and yes, sweetheart, the name is on purpose. Grarnik Goodstitch, master tailor, head of the family and very expensive." },
-    { id = "g_back", when = { metBefore = true }, text = "My favorite returning customer, or one of the top forty, anyway! Come in, come in, and don't drip on the silk." },
+    { id = "g_back", when = { metBefore = true }, text = "My favorite returning customer, or one of the top forty, anyway! Get in here, and don't drip on the silk." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and look at the state of those sleeves! I'd weep if weeping didn't ruin the velvet." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde colors! Bold choice, sweetheart, very bold, and I can make them bolder for a modest fee." },
   },
@@ -1458,7 +1458,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "Tinker Town engineer, inventor of the Crowd Pummeler, wrongly banished, now teaching in Booty Bay among the goblins.", next = "exile" } },
     advice = { { id = "tp_ad", text = "Never buy fuel from a goblin with no eyebrows, my friend, because that's a goblin who knows exactly how good it is." } },
     gnomeregan = { { id = "tp_gnomeregan", text = "My Pummeler walks those halls still, and I try very hard not to calculate who's still down there with it." } },
-    steamwheedle = { { id = "tp_steam", text = "The Cartel lets me work, which is more than my own council ever did, and they only take a modest share of everything." } },
+    steamwheedle = { { id = "tp_steam", text = "The Cartel lets me work. My own council never did, and the Cartel only takes a modest share of everything." } },
     _none = { { id = "tp_none", text = "Not my field, my friend, and if it isn't engineering, I'm not convinced it's anybody's." } },
   },
 }

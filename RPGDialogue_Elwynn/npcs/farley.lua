@@ -195,7 +195,7 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "Welcome, welcome! I don't mind telling you I count the spoons at night, and it's nothing against you, it's only habit." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Welcome, warrior! Sit yourself down; I'll not ask what you've been hitting, but my chairs are older than you, so go gently on them." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman at the Lion's Pride! Sit, sit. I'll tell you now, I've never watered a drink in my life, and your spirits can check if they like." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman at the Lion's Pride! Sit, sit. For the record, I've never watered a drink in my life, and your spirits can check if they like." },
       },
       again = {
         { id = "h_again", text = "So much to do, friend, and here I am talking instead. What can I get you?" },
@@ -603,7 +603,7 @@ P:NPC {
       { id = "gt2", text = "Ah, I'd rather keep that one behind the bar for now, friend. Some things I only share with regulars." },
     },
     knows = {
-      { id = "tp_knows", text = "An innkeeper hears everything sooner or later, friend, usually after the second ale. Ask me about any of this and I'll tell you what's going round the common room." },
+      { id = "tp_knows", text = "An innkeeper hears everything sooner or later, friend, usually after the second ale. Ask me about any of this and you'll hear what's going round the common room." },
     },
     background = { { id = "tp_bg", text = "Fredrik Farley, of the Lion's Pride, like my father and his before him. The inn's the real story; I just pour.", next = "inn" } },
     advice = { { id = "tp_ad", text = "Eat something hot, sleep somewhere dry, and never pick a fight in another man's inn, especially mine." } },
@@ -618,7 +618,7 @@ P:NPC {
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "When the Darkmoon Faire camps by Goldshire, I don't see my own bed for a week, and I wouldn't change it. Silas Darkmoon's folk pay in good coin and sing better than my regulars." } },
     lordaeron = { { id = "tp_lordaeron", text = "My brother Frandis guarded caravans to Lordaeron, and his last one went north just as the plague came. He didn't come home, friend, and I still keep his cup on the top shelf." } },
     scourge = { { id = "tp_scourge", text = "Travellers from the north talk about the Scourge over their third ale, and the whole inn goes quiet every time. I'd rather hear about Hogger, and that tells you something." } },
-    varian = { { id = "tp_varian", text = "King Varian took ship and never came back, and every soul in this inn has a theory about it. I don't, and I'll thank you not to start one at my bar." } },
+    varian = { { id = "tp_varian", text = "King Varian took ship and never came back, and every soul in this inn has a theory about it. I don't, and I'd rather you didn't start one at my bar." } },
     prestor = { { id = "tp_prestor", text = "The nobles say Lady Prestor is the cleverest head at court, and the farmers say she's never set foot on a farm. I serve both kinds, so I keep my mouth shut and the cups full." } },
     heroes_vigil = { { id = "tp_heroes_vigil", text = "The stone on the lake island remembers the folk who died when the orcs burned Goldshire, my own great-grandfather's folk among them. Rogue wizards sit there now, and that's a sin in my book." } },
     thrall = { { id = "tp_thrall", text = "They say there's an orc warchief across the sea now who talks of peace and means some of it. My father would have spat at that, but then my father also rebuilt this inn twice." } },

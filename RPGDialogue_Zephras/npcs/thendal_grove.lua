@@ -690,7 +690,7 @@ P:NPC {
     },
     dal_main2 = {
       lines = {
-        { id = "dal_main2_1", text = "Then the elementals must live on the mainland still, which is more than they do here. That's a comfort and a sorrow at once, because it means they could have stayed with us and chose not to." },
+        { id = "dal_main2_1", text = "Then the elementals must live on the mainland still, though they no longer live here. That's a comfort and a sorrow at once, because it means they could have stayed with us and chose not to." },
       },
       choices = {
         { text = "Perhaps they'll come back. Something else.", next = "BACK" },

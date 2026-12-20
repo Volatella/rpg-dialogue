@@ -24,7 +24,7 @@ P:NPC {
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word on the ridge is that someone caught you in a lie, and I play enough games with the centaur to know what that costs. Lie to them if you must, but don't lie to the people holding this post with you." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I've buried soldiers the Burning Blade sent back to me in pieces, and every one of those cultists started with a summoning circle. Keep your hands where I can see them." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "You'll be watched while you're in my camp. Take that as an order rather than an insult, though I'd not blame you for taking it as both." },
-    { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've done my garrison more good than harm, which is more than I expected of you. I'm still watching, mind." },
+    { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've done my garrison more good than harm, and I expected less of you. I'm still watching, mind." },
   },
 
   notice = {
@@ -374,7 +374,7 @@ P:NPC {
       { id = "gt2", text = "The answer's mine to keep, for now. Out here I'm careful about who learns what." },
     },
     knows = {
-      { id = "tp_knows", text = "Keeping three clans at each other's throats means knowing what each one is up to. Ask, and I'll tell you what's safe to tell." },
+      { id = "tp_knows", text = "Keeping three clans at each other's throats means knowing what each one is up to. Ask, and you'll get what's safe to tell." },
     },
     background = { { id = "tp_ba", text = "I'm Stormwind Army, with a long string of postings nobody else wanted. This is the dustiest, though it isn't the worst." } },
     advice = { { id = "tp_ad", text = "Never let a centaur clan see you leaving another clan's camp. Leave by the back; there's always a back." } },
@@ -741,7 +741,7 @@ P:NPC {
     },
     xlock = {
       big = true,
-      lines = { { id = "xlock_default", text = "Soul shards I'll not touch, an' I'll thank ye not to leave any lyin' about, but I've candles, chalk an' good thick string, which is more than ye'll find down in the valley. The Burning Blade at Thunder Axe have their own suppliers, an' I'd like to keep it that way." }, { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Soul shards I'll not touch, an' I'll thank ye to keep yer demon from pokin' at my shelves, for it's had its nose in the candles twice already. I've chalk an' good thick string besides, but the Burning Blade at Thunder Axe have their own suppliers, an' I'm happy tae leave them to it." } },
+      lines = { { id = "xlock_default", text = "Soul shards I'll not touch, an' dinnae leave any lyin' about, but I've candles, chalk an' good thick string, an' ye'll not find that down in the valley. The Burning Blade at Thunder Axe have their own suppliers, an' I'd like to keep it that way." }, { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Soul shards I'll not touch, an' I'll thank ye to keep yer demon from pokin' at my shelves, for it's had its nose in the candles twice already. I've chalk an' good thick string besides, but the Burning Blade at Thunder Axe have their own suppliers, an' I'm happy tae leave them to it." } },
       choices = {
         { text = "I'll buy honestly and keep my business tidy.", next = "BACK", reply = "That's all I ask, an' I'll throw in an extra candle for the courtesy.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My business is mine. Sell me the chalk and ask nothing.", next = "BACK", reply = "Suit yerself, friend, but I'll still be watchin' for soul shards, an' I'll not be shy about askin' then.", fx = { align = { order = -1 } } },
@@ -1301,7 +1301,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "Travelers bring news from both ends of the valley to this hearth. Ask, and I'll tell you what I've heard." },
+      { id = "tp_knows", text = "Travelers bring news from both ends of the valley to this hearth. Ask, and what I've heard is yours." },
     },
     background = { { id = "tp_ba", text = "I have a hearth, a broom, and travellers who need both, and I don't need more of a story than that." } },
     advice = { { id = "tp_ad", text = "Shake out your boots every morning. Desolace has scorpions, and scorpions like boots." } },
@@ -1839,7 +1839,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "The thunder lizards on the plains, if you have the stomach for it, and the kodo herds if you have the patience. My people don't hunt the old kodos that walk toward the Graveyard, though, and I'd ask the same of you." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The thunder lizards on the plains, if you have the stomach for it, and the kodo herds if you have the patience. {pet} has the look of a beast that knows the land it's walking on. That's more than I can say for most hunters who come through this post." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The thunder lizards on the plains, if you have the stomach for it, and the kodo herds if you have the patience. {pet} has the look of a beast that knows the land it's walking on. Few hunters who come through this post can say the same." },
       },
       choices = {
         { text = "The old kodos walk in peace. I'll leave them be.", next = "BACK", reply = "My elders will be grateful, if they ever hear of it.", fx = { align = { honor = 1 } } },
@@ -2059,7 +2059,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "I've spent a long time in this dusty land, and I've learned more than I expected to. Ask, and I'll tell you." },
+      { id = "tp_knows", text = "I've spent a long time in this dusty land, and I've learned more than I expected to. Ask, and I will answer." },
     },
     grimtotem = { { id = "tp_grimtotem", text = "My brother writes about the Grimtotem, when he writes. He worries; he always worried more than me." } },
     background = { { id = "tp_ba", text = "Thunder Bluff posted me to Desolace, and my brother worries too much about it. That's about all of it.", next = "brother" } },

@@ -503,7 +503,7 @@ P:NPC {
     },
     intimidate = {
       success = {
-        { id = "s1", text = "Oh dear, please, there's no call for that, and do mind the stack by the door. I'll tell you what you want to know, only kindly step back from the folios." },
+        { id = "s1", text = "Oh dear, please, there's no call for that, and do mind the stack by the door. You'll have what you want to know, only kindly step back from the folios." },
         { id = "s2", text = "Scholarship has never required bravery, you understand, and I've never claimed any. Ask your question, and I'll answer it as fully as I can, if you'll stop looking at me like that." },
       },
       fail = {
@@ -526,7 +526,7 @@ P:NPC {
     regard = {
       { id = "rg_1", text = "It's been months since anyone asked me a question and stayed for the whole answer, which, as you've noticed, can be quite a long time. That alone puts you very high in my estimation." },
       { id = "rg_2", text = "Reliable, {name}, that's what you are, and in my experience it's far rarer than brilliance. Brilliant people lose essays in swamps, and reliable people bring them back." },
-      { id = "rg_mage", when = { class = "MAGE" }, text = "I think you've a proper respect for what's written down, which is more than I can say for half the Academy. Khadgar always said a mage who won't read is just a candle with ambitions." },
+      { id = "rg_mage", when = { class = "MAGE" }, text = "I think you've a proper respect for what's written down, and half the Academy can't claim that. Khadgar always said a mage who won't read is just a candle with ambitions." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "There's a sort of calm about you that I don't often meet among people who carry swords. I find I stop fretting for nearly a whole minute when you're in the library." },
       { id = "rg_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "I like you, honestly I do, but you've the look of someone who's read a few books I'd rather keep locked up. Please tell me you haven't, or at least tell me you were careful." },
     },

@@ -543,7 +543,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! Come in, come in, and mind the papers; actually, stand wherever you like, for you've always been very careful." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! Do come in, and mind the papers; actually, stand wherever you like, for you've always been very careful." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm? Oh, it's you. Stand there and don't move, please, because you knocked a stack of papers over last time." },
     { id = "g_busy", text = "Hm? Yes, yes, come in, and mind the papers, and those papers too... actually, just stand there, would you?" },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it's you; I remember you, because you stood very still last time, and I appreciated that." },
@@ -1312,7 +1312,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you're from Stormwind, I've a list, and if you've come to waste my time, I've a longer one." },
     { id = "g_op_watch_holding", when = { gossip = { topic = "night_watch", stance = "holding" } }, text = "The Lord Mayor tells me you think the Watch is enough, and he told me in that voice he uses when he's lost an argument. I've been enjoying it all week." },
     { id = "g_council", text = "If you're from Stormwind, I have a list for you, and if you're from anywhere else, a shorter one." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back, good, which is more than the last three Stormwind envoys managed." },
+    { id = "g_back", when = { metBefore = true }, text = "You came back, good. The last three Stormwind envoys didn't." },
   },
 
   notice = {

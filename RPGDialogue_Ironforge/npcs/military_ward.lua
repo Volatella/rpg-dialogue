@@ -660,7 +660,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "I've tried, and the results were inconsistent, which annoys me more than I can say. A priest healed one of my students from very nearly dead in four seconds, and I've no formula for that, so I've filed it under 'anomalies, beneficial'." } },
+      lines = { { id = "xapriest_default", text = "I've tried, and the results were inconsistent, which annoys me enormously. A priest healed one of my students from very nearly dead in four seconds, and I've no formula for that, so I've filed it under 'anomalies, beneficial'." } },
       choices = {
         { text = "Some things can't be measured, Bilban. That's what faith means.", next = "BACK", reply = "That's precisely the sort of thing a priest says, and it drives me mad, though I'll admit the four seconds were very impressive.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Keep measuring. Everything has a formula, given time.", next = "BACK", reply = "At last someone sensible! I'll keep measuring until the Light gives me consistent results or a very clear headache.", fx = { align = { light = -1 } } },

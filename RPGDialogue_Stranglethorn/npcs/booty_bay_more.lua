@@ -431,7 +431,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Spare armor, old trophies and heirloom swords from regiments that don't exist anymore, a good many of them from Stromgarde, and some of it's worth more than the warrior who owns it. I keep it all oiled, too, because rust is bad for business and worse for my reputation." } },
       choices = {
-        { text = "Heirlooms belong in a vault, kept safe and honored.", next = "BACK", reply = "Polished and dry, I keep 'em, which is more than their regiments did. Honor's a fine thing to store, and it doesn't rust.", fx = { align = { order = 1 } } },
+        { text = "Heirlooms belong in a vault, kept safe and honored.", next = "BACK", reply = "Polished and dry, I keep 'em, better'n their regiments ever did. Honor's a fine thing to store, and it doesn't rust.", fx = { align = { order = 1 } } },
         { text = "A blade belongs in a fight, not gathering dust.", next = "BACK", reply = "Then come and claim yours, friend, and take it back to work. Storage fees are calculated to the day, though.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -498,7 +498,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "I charged the druid extra for storing a plant, naturally, and then I moved it to a shelf with a window, because I'm not a monster. It's three feet tall now and I've grown fond of it, which I'd thank you not to tell the other bankers." } },
+      lines = { { id = "xdruid_default", text = "I charged the druid extra for storing a plant, naturally, and then I moved it to a shelf with a window, because I'm not a monster. It's three feet tall now and I've grown fond of it, so not a word to the other bankers." } },
       choices = {
         { text = "Then water it and don't charge for it. It's earned its keep.", next = "BACK", reply = "Earned its keep? It doesn't pay rent, friend, it just grows, which is the worst kind of tenant. I'll water it, but I'm still charging.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Business is business. Charge the druid for every foot it grows.", next = "BACK", reply = "Spoken like a true customer! Every inch is billable, and the druid's going to get quite a statement.", fx = { align = { honor = -1 } } },
@@ -921,7 +921,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, buying steel? I sell to the faithful as readily as anyone, and I'll tell you plainly that a good mace beats a sermon when the Bloodsail board your ship." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, buying steel? I sell to the faithful as readily as anyone, and plainly put, a good mace beats a sermon when the Bloodsail board your ship." },
         { id = "h_apaladin", when = { class = "PALADIN", faction = "Alliance" }, text = "A customer worth having, that's what you are, because you'll actually use what you buy instead of hanging it on a wall to impress the sailors." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "You'll want a mace or an axe, shaman, because I've seen your lot swing both, and you swing them like you mean it." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "Most priests want a mace and an apology, and I only sell the mace." },
@@ -1025,7 +1025,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Chum, you're back! You're lookin' more like a buccaneer every visit, and I like to think I deserve the credit, and the commission." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hah. You. Look the part all you like, chum, but you'll never look the part of somebody I like." },
-    { id = "g_hats", text = "Come in, come in, pal! I sell everything a fearsome buccaneer needs except the ship and the nerve, and I can get you a very good price on the nerve, in bottles." },
+    { id = "g_hats", text = "Step right up, pal! I sell everything a fearsome buccaneer needs except the ship and the nerve, and I can get you a very good price on the nerve, in bottles." },
   },
 
   notice = {
@@ -1300,7 +1300,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "It's business, friend, mostly, but I'll tell you a secret: I'd do it for nothing if the Baron didn't charge me rent. A sailor off a long voyage looks at a hot plate like it's a miracle, and I suppose that makes me a miracle-seller, at a reasonable price." } },
+      lines = { { id = "xapriest_default", text = "It's business, friend, mostly, but here's a secret: I'd do it for nothing if the Baron didn't charge me rent. A sailor off a long voyage looks at a hot plate like it's a miracle, and I suppose that makes me a miracle-seller, at a reasonable price." } },
       choices = {
         { text = "A full belly is a blessing. You do the Light's work.", next = "BACK", reply = "Aw, a kind thing to say, friend, and I'll take it to heart. A full belly's a little miracle every night.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A miracle at a price is still just a sale.", next = "BACK", reply = "Sure, friend, but even a sale can be a kindness. The Baron takes his cut, and I take my satisfaction.", fx = { align = { light = -1 } } },

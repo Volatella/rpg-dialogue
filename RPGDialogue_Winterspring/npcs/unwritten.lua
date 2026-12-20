@@ -190,7 +190,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Shut the door, friend! Come in, sit by me, and I'll pour ye a warm one, on me!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Shut the door behind ye. It's cold out there, and it's not much warmer in here for ye." },
     { id = "g_default", text = "Shut the door behind ye, if ye can find it! It's cold enough out there to freeze a beard solid." },
-    { id = "g_dwarf", when = { race = "Dwarf" }, text = "A dwarf! In Winterspring! Come in, come in, there's a fire and nobody's usin' half of it." },
+    { id = "g_dwarf", when = { race = "Dwarf" }, text = "A dwarf! In Winterspring! Get in here, there's a fire and nobody's usin' half of it." },
   },
   start = "hello",
   nodes = {
@@ -485,7 +485,7 @@ P:NPC {
     },
     x8_hb2 = {
       lines = {
-        { id = "x8_hb2_1", text = "Ten thousand years she has remembered, every day, which is more than I could do. I come once a year and go away again, and she has never once left, and that is a kind of penance even an old Sentinel must respect." },
+        { id = "x8_hb2_1", text = "Ten thousand years she has remembered, every day, as I never could. I come once a year and go away again, and she has never once left, and that is a kind of penance even an old Sentinel must respect." },
       },
       choices = {
         { text = "Then perhaps that's forgiveness.", next = "BACK", reply = "Perhaps it is. I have not yet decided to call it that." },

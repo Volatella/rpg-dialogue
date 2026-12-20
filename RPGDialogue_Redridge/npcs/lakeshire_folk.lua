@@ -843,7 +843,7 @@ P:NPC {
     },
     xorig_lake2 = {
       lines = {
-        { id = "xol2_default", text = "Well, you've got the inn, at least, and the inn remembers everyone who ever sat at the wobbly table. Come by of an evening and I'll tell you who's still about, though only the nice parts." },
+        { id = "xol2_default", text = "Well, you've got the inn, at least, and the inn remembers everyone who ever sat at the wobbly table. Come by of an evening to hear who's still about, though only the nice parts." },
       },
       choices = {
         { text = "I'd like that, Darcy.", next = "BACK", fx = { affinity = 2, standing = { lakeshire = 1 } } },
@@ -1033,7 +1033,7 @@ P:NPC {
     },
     xorig_home2 = {
       lines = {
-        { id = "xoh2_default", text = "We all learned it, dear, and some of us learned it at a graveside. But you came back, which is more than Stormwind ever does, so I'll put that in the garden's favour." },
+        { id = "xoh2_default", text = "We all learned it, dear, and some of us learned it at a graveside. But you came back, and Stormwind never does, so I'll put that in the garden's favour." },
       },
       choices = {
         { text = "Someone has to remember this place.", next = "BACK", fx = { affinity = 2, standing = { lakeshire = 1 } } },
@@ -1254,7 +1254,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The Blackrock camps eat everything that walks, and what they don't eat the gnolls do, so the deer have gone up past Stonewatch where nobody follows. Sherman brings me what he can, but a butcher can't cut what nobody can catch." } },
       choices = {
-        { text = "Hunt only what the hills can spare, or nothing will be left.", next = "BACK", reply = "That's wise, and Sherman would agree with you. I'll stretch what we've got.", fx = { align = { order = 1 } } },
+        { text = "Hunt only what the hills can spare, or nothing will be left.", next = "BACK", reply = "That's wise, and Sherman says it every season. I'll stretch what we've got.", fx = { align = { order = 1 } } },
         { text = "Your soldiers come first. Take whatever the hills have.", next = "BACK", reply = "First and always, and I'll take whatever Sherman brings. The hills can recover later.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

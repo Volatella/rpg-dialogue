@@ -600,8 +600,8 @@ P:NPC {
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "I've never been to the Darkmoon Faire, because a king can't just go to a faire, apparently. I've heard there's a man who juggles fire, and I'd give anything to see it." } },
     tyrande = { { id = "tp_tyrande", text = "Tyrande Whisperwind is the high priestess of the night elves, and she's thousands of years old. I asked if she remembered the beginning of the world, and the ambassador went very quiet." } },
     knows = {
-      { id = "tp_knows", text = "I hear a lot at council, because everyone forgets I'm there. Ask me about any of it and I'll tell you, as long as it isn't a secret." },
-      { id = "tp_knows_warm", when = { disposition = { min = 70 } }, text = "You can ask me about anything here, and I'll tell you the parts Bolvar skips, too." },
+      { id = "tp_knows", text = "I hear a lot at council, because everyone forgets I'm there. Ask me about any of it; if it isn't a secret, it's yours." },
+      { id = "tp_knows_warm", when = { disposition = { min = 70 } }, text = "You can ask me about anything here, and you'll hear the parts Bolvar skips, too." },
     },
     westfall = { { id = "tp_westfall", text = "I asked about Westfall at council and everyone went quiet, so that's how I know it's bad." } },
     defias = { { id = "tp_defias", text = "Bolvar won't say much about them when I'm in the room, but I hear anyway. I'm small, not deaf." } },

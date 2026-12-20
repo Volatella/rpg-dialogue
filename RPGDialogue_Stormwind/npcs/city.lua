@@ -1115,7 +1115,7 @@ P:NPC {
       },
     },
     surena = {
-      lines = { { id = "s_default", text = "She was a good student, better than good, and that's what made it hurt. I'd thank you not to bring her up again." } },
+      lines = { { id = "s_default", text = "She was a good student, better than good, and that's what made it hurt. Don't bring her up again." } },
       choices = {
         { text = "She ran off with a Defias thief.", next = "surena_erlan", fx = { affinity = -1 } },
         { text = "I won't, then. Let's talk about something else.", next = "BACK", fx = { affinity = 1 } },
@@ -1409,7 +1409,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They do, quietly, and they tip well and break nothing, though they usually leave their companions down at the Lamb rather than bringing them up to my bar. I'd ask that yours keeps its distance from the hearth, love, because the last time a room smelled of sulphur I had it scrubbed twice and it still lingered." },
       },
       choices = {
-        { text = "No circles on your floorboards, Allison. You have my word.", next = "BACK", reply = "Good enough for me, love, and I'll thank you not to prove me wrong.", fx = { align = { order = 1 } } },
+        { text = "No circles on your floorboards, Allison. You have my word.", next = "BACK", reply = "Good enough for me, love, so don't go proving me wrong.", fx = { align = { order = 1 } } },
         { text = "Your floorboards will survive, Allison. Probably.", next = "BACK", reply = "Probably, is it? Mind you're right, love, because I'll be checking under the rug in the morning.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Allison.", next = "BACK" },
       },

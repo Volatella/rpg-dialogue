@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Greetin's, my friend! The beasts are glad tae see ye, an' so am I. Come, meet the new hatchlin'." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Ach, it's you. The beasts are restless today, an' so am I." },
     { id = "g_default", text = "Greetin's! How can I be of service tae ye, or tae whatever's followin' ye?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Come in, come in, an' mind the hatchlings underfoot." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again! Careful, now, an' mind the hatchlings underfoot." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}! Two gryphon chicks hatched while ye were away, an' both o' them bit me." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've grown, like a chick out o' the nest. Ye'll be ready tae fly on yer own soon enough." },
     { id = "g_food", when = { questActive = TODO_QUEST("Food for Baby") }, text = "Bring me five Silvermane stalker flanks, raw an' juicy, for yer egg's gettin' close!" },

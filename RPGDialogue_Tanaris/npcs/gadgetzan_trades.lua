@@ -122,7 +122,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Anything that comes out of Zul'Farrak, for a start, because the trolls put curses on things the way other folk put locks. I sell them all the same, at a premium, but I write 'buyer beware' on the tag, and I mean it." } },
       choices = {
-        { text = "Selling cursed goods is wrong, warning or not.", next = "BACK", reply = "Wrong, maybe, pal, but legal in Gadgetzan, and the tag's honest, which is more than you'll get from the fellow who sold it to me.", fx = { align = { light = 1 } } },
+        { text = "Selling cursed goods is wrong, warning or not.", next = "BACK", reply = "Wrong, maybe, pal, but legal in Gadgetzan, and the tag's honest. The fellow who sold it to me never gave me one.", fx = { align = { light = 1 } } },
         { text = "A warning's fair. Buyers can decide for themselves.", next = "BACK", reply = "My view exactly, friend, and if every buyer read the tag like you would, I'd never have another angry ghost in my back room again.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -350,7 +350,7 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR" },
           text = "No beast with that sword arm, which makes you my favorite kind of visitor today, buddy. You're not going to ask me to board a horse in this heat, are you?" },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "You've got no beast for me, paladin, I suppose, unless that charger of yours needs stabling, and I'll warn you it'd hate the heat as much as you do." },
-        { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue at my stables. If you're thinking of taking a beast that isn't yours, I'll tell you now that they all bite, and the scorpids do worse." },
+        { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue at my stables. If you're thinking of taking a beast that isn't yours, fair warning: they all bite, and the scorpids do worse." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "The beasts here, priest, don't care for prayers, but they do like a calm voice, and you look like you've got one." },
       },
       again = {
@@ -692,7 +692,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Maybe, but nobody ever got arrested for mining a thorium vein, pal, and nobody ever got rich picking locks. Course, the ogres in the hills might disagree, since they think every rock in Tanaris is theirs, and they're just as quick to crack your head for it." } },
       choices = {
-        { text = "Honest work is still the best kind.", next = "BACK", reply = "The best kind, friend, and the kind that doesn't end with a Bruiser at your door, which is more than I can say for lockpicking.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Honest work is still the best kind.", next = "BACK", reply = "The best kind, friend, and the kind that doesn't end with a Bruiser at your door. Lockpicking always does.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Honest work doesn't pay as well.", next = "BACK", reply = "Maybe not, pal, but it pays every time, and it doesn't come with a noose at the end, so I'd call it a decent rate.", fx = { align = { honor = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -809,7 +809,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_ba", text = "I dug for the Cartel before I taught for it, and teaching pays almost as well without the cave-ins or the blasting accidents." } },
     advice = { { id = "tp_ad", text = "Sell your ore raw if you're in a hurry, pal, but smelt it if you want to get paid properly." } },
-    gadgetzan = { { id = "tp_gadgetzan", text = "Gadgetzan's surrounded by good rock, pal, if you know where to dig. I know where, and I'll tell you for a price." } },
+    gadgetzan = { { id = "tp_gadgetzan", text = "Gadgetzan's surrounded by good rock, pal, if you know where to dig. I know where, and the map's yours for a price." } },
     zul_farrak = { { id = "tp_zul_farrak", text = "The trolls of Zul'Farrak are sitting on a mountain of good ore, pal, and they don't even mine it. What a waste." } },
     uldaman = { { id = "tp_uldaman", text = "Uldaman's got the oldest mines in the world, pal, I hear, and the dwarves are digging them up as fast as they can. I'd love to see the veins down there." } },
     silithid = { { id = "tp_silithid", text = "The bugs to the west dig better than any miner I know, pal, and they don't even get paid. I'd hire them if they didn't eat people." } },

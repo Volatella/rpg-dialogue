@@ -771,7 +771,7 @@ P:NPC {
     },
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "I'll not say, and I'll thank you not to ask again. The Defias are noisy prisoners and the walls hold, mostly, and that's all you need to know." } },
+      lines = { { id = "xdsham_default", text = "I'll not say, so don't ask again. The Defias are noisy prisoners and the walls hold, mostly, and that's all you need to know." } },
       choices = {
         { text = "Then the walls should be made to hold properly, Warden.", next = "BACK", reply = "I've asked for exactly that, and the Keep sends me a letter saying the matter is under review.", fx = { align = { order = 1 } } },
         { text = "The Defias have reasons for their anger. Hear them out.", next = "BACK", reply = "Hear them? I hear them every night, through every wall in this place. That's rather the problem.", fx = { align = { order = -1 } } },
@@ -993,7 +993,7 @@ P:NPC {
   topics = {
     the_stockade = {
       { id = "tp_the_stockade", text = "The Stockade holds the worst of Stormwind, and right now it holds them very poorly. The prisoners took the place in a riot, and it still turns my stomach, so please don't ask." },
-      { id = "tp_the_stockade2", when = { questDone = TODO_QUEST("The Stockade Riots") }, text = "You went in after the ringleaders and came out again, which is more than my own guards managed. I'll be writing your name in a letter to the Keep, and I've not done that for anyone in years." },
+      { id = "tp_the_stockade2", when = { questDone = TODO_QUEST("The Stockade Riots") }, text = "You went in after the ringleaders and came out again, and my own guards couldn't manage that. I'll be writing your name in a letter to the Keep, and I've not done that for anyone in years." },
     },
     deadmines = { { id = "tp_deadmines", text = "The Defias I've got locked up seem to know the way to Moonbrook's mines better than their own names. I've asked, and they just smile, and that's worse than any answer." } },
     syndicate = { { id = "tp_syndicate", text = "We've had a Syndicate man or two in the Stockade, all very polite and very well-dressed. They never stay long, and I've stopped asking who pays their way out." } },

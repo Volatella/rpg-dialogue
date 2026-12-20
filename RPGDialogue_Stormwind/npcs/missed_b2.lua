@@ -521,7 +521,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", text = "Wilhelm Strang. Mail is my side of the family trade, and I'll tell you plainly it's the better half, because it bends where a body bends and you can mend it by a campfire with a pair of pliers." },
+        { id = "h_default", text = "Wilhelm Strang. Mail is my side of the family trade, and plainly, it's the better half, because it bends where a body bends and you can mend it by a campfire with a pair of pliers." },
       },
       again = {
         { id = "h_again", text = "One link, two links... ask while I count, and if I stop talking, I've found a bad one." },
@@ -575,7 +575,7 @@ P:NPC {
     },
     x_family2 = {
       lines = {
-        { id = "x_family2_l0", text = "He forged for Lothar's army through the Second War and died in his bed after, which is more than most smiths of that war can say. He left one hauberk that neither of us will sell." },
+        { id = "x_family2_l0", text = "He forged for Lothar's army through the Second War and died in his bed after, and few smiths of that war were so lucky. He left one hauberk that neither of us will sell." },
       },
       choices = {
         { text = "Why not?", next = "x_family3" },

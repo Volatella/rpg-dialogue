@@ -126,7 +126,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Holy vestments, how nice! I've nothing tested for prayers, I'm afraid, but my bandage clamps are tested twice, and they've helped a few engineers who didn't test their own work." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Ah, a holy knight! I'll tell you now my parts aren't rated for being hit with a hammer, so please don't." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Ah, a holy knight! Fair warning: my parts aren't rated for being hit with a hammer, so please don't." },
         { id = "h_default", key = true,
           text = "Gearcutter Cogspinner, engineering supplies, and every part in this shop is tested twice before it's sold. If something of mine blows up, it's because you meant it to, and that's the only kind of explosion I'll stand behind." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },

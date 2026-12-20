@@ -154,7 +154,7 @@ P:NPC {
     why = {
       lines = { { id = "w_default", text = "The raceway pays well, and nobody else wanted to walk the flats all day under An'she's full glare. Thunder Bluff gave me my tracking, and the goblins give me my coin, and I don't see why I can't keep both." } },
       choices = {
-        { text = "Coin is coin. Smart choice.", next = "BACK", reply = "It keeps me fed, and the goblins pay on time, which is more than I can say for some hunts I have walked.", fx = { align = { honor = -1 } } },
+        { text = "Coin is coin. Smart choice.", next = "BACK", reply = "It keeps me fed, and the goblins pay on time, and some hunts I have walked paid nothing at all.", fx = { align = { honor = -1 } } },
         { text = "Your people might need that skill more.", next = "BACK", reply = "Perhaps they might, and the thought follows me across the flats every evening, so I will not tell you that you are wrong.", fx = { align = { honor = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

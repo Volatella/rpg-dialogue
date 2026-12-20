@@ -401,7 +401,7 @@ P:NPC {
     admire = {
       success = {
         { id = "s1", text = "Well, that's decently said, and I'll not pretend an old armorer doesn't like to hear it. Every plate on that wall was hammered to keep some soldier breathing, and it's good when folk see that." },
-        { id = "s2", text = "You know good plate when you see it, then, which is more than most who come through that door. I'll take the word kindly, {g:lad|lass}." },
+        { id = "s2", text = "You know good plate when you see it, then, and most who come through that door don't. I'll take the word kindly, {g:lad|lass}." },
       },
       fail = {
         { id = "f1", text = "I've been buttered up by quartermasters from here to Lordaeron, and it never once knocked a copper off the steel. Say what you need and say it plainly." },
@@ -449,7 +449,7 @@ P:NPC {
     },
     confide = {
       { id = "cf_1", text = "I keep my brother Edric's helm on the top shelf behind the counter, dented where the axe took him. Folk think it's for sale, and I let them ask, because it gives me a reason to say his name." },
-      { id = "cf_2", text = "I guarded a camp for three years after the Second War, and I'll tell you true, most of those orcs were too sick to fight anyone. It didn't change how I felt, but it changed how I slept." },
+      { id = "cf_2", text = "I guarded a camp for three years after the Second War, and truth is, most of those orcs were too sick to fight anyone. It didn't change how I felt, but it changed how I slept." },
       { id = "cf_3", text = "Half the plate I send Lewis at Sentinel Hill, I make at night after the shop's shut. My hands aren't what they were, and the night work's slow, but those lads need it more than any noble's son needs a fancy breastplate." },
     },
     trust = {
@@ -504,7 +504,7 @@ P:NPC {
       { id = "gt2", text = "I'll not talk about that with you, not yet. A man's allowed to keep a few things behind the counter." },
     },
     knows = {
-      { id = "tp_knows", text = "I know armor, and I know the war, and I know Old Town better than most. Ask, and I'll tell you what I think, which isn't always what you'll want to hear." },
+      { id = "tp_knows", text = "I know armor, and I know the war, and I know Old Town better than most. Ask, and you'll get what I think, which isn't always what you'll want to hear." },
     },
     background = { { id = "tp_bg", text = "Old Town born, Lordaeron raised for a few hard years, a soldier after that and an armorer since. It's a short story with too much fighting in it.", next = "war" } },
     advice = { { id = "tp_ad", text = "Double the left shoulder. An orc swings right-handed nine times in ten, and it's the shoulder that saves you." } },

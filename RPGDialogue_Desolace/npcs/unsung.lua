@@ -128,7 +128,7 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue, browsing my shelves with both hands in plain sight. I appreciate the courtesy, because in Desolace most thieves can't be bothered to pretend." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "You're a conjurer, aren't you? I don't suppose you could conjure me a shipment that arrives on time, because the caravan certainly can't." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Plate armour in Desolace? You'll want more water than you think and less armor than you're wearing, though I don't expect you'll take my advice on the second." },
-        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Browsing my shelves with those ink-black fingers? Soul shards I don't stock, and I'll thank you not to ask where I'd even get them." },
+        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Browsing my shelves with those ink-black fingers? Soul shards I don't stock, and don't ask where I'd even get them." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "You'd appreciate this, druid: I've seeds for sale, if you think there's anywhere down in Desolace they might take, though I've never sold a packet to anyone who came back to tell me it worked." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman! You can ask the dust where it all comes from, because I've been sweeping it for three years and it just keeps coming." },
       },
@@ -223,7 +223,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "There you are, dear! Sit down; the bread is warm, and I won't let you go hungry." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bread's warm. Pay first, please, and then you can go." },
-    { id = "g_kitchen", text = "Bread's warm and the water's clean, which is more than you'll find down the mountain, dear." },
+    { id = "g_kitchen", text = "Bread's warm and the water's clean. Try finding either down the mountain, dear." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, you're back! Come in and eat something; you look like Desolace chewed you up." },
   },
 

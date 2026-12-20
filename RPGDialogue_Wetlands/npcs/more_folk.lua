@@ -346,7 +346,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Somethin' more? I've nowhere tae be till the next tide." },
-        { id = "h_again2", text = "Talk's free, which is more than I can say for the flux." },
+        { id = "h_again2", text = "Talk's free. The flux isn't." },
         { id = "h_again3", text = "Aye? I'm listenin', an' watchin' the door, as always." },
       },
       choices = {
@@ -1499,7 +1499,7 @@ P:NPC {
         { id = "h_again3", text = "Yeah? Make it quick and maybe buy somethin' after." },
       },
       choices = {
-        { text = "A potion seller should say plainly what's in the bottle.", next = "BACK", reply = "Plainly? Pal, that's bad for business, but fine, I'll tell you, for a valued customer.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A potion seller should say plainly what's in the bottle.", next = "BACK", reply = "Plainly? Pal, that's bad for business, but fine, you get the recipe, for a valued customer.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Swamp water with a bit of colour sells just as well.", next = "BACK", reply = "Smart thinkin', buddy, though I'd keep it quiet near the guards.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you're selling.", next = "BUSINESS" },
         { text = "An empty road seems a strange place to set up.", next = "road" },
@@ -1571,7 +1571,7 @@ P:NPC {
       },
     },
     herbs = {
-      lines = { { id = "he_default", text = "Half of it grows within a stone's throw, which is the beauty of the location. I got a couple of local kids from Menethil who pick for me by the bundle, and I pay 'em fair, meanin' I pay 'em, which is more than the marsh does." } },
+      lines = { { id = "he_default", text = "Half of it grows within a stone's throw, which is the beauty of the location. I got a couple of local kids from Menethil who pick for me by the bundle, and I pay 'em fair, meanin' I pay 'em. The marsh never paid anybody." } },
       choices = {
         { text = "Kids, picking herbs among crocolisks?", next = "herbs_kids" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1953,7 +1953,7 @@ P:NPC {
       lines = { { id = "w8_cast_a", text = "Only a little, and only to light a candle when the damp has beaten my matches, which is nearly every evening. I studied in Stormwind for a year before I realised I liked the reagents more than the spells, and the spells did not like me at all." } },
       choices = {
         { text = "What went wrong with the spells?", next = "w8_cast2" },
-        { text = "A good merchant is worth more than a bad mage.", next = "BACK", reply = "My old master would agree with you, loudly. He still gets a box of candles from me every winter." },
+        { text = "A good merchant is worth more than a bad mage.", next = "BACK", reply = "You sound like my old master, and he said it loudly. He still gets a box of candles from me every winter." },
         { text = "I'm a mage. I'd say you chose wisely.", next = "w8_cast2_g", when = { class = "MAGE" } },
         { text = "Let's speak of something else, Falkan.", next = "BACK" },
       },
@@ -2464,7 +2464,7 @@ P:NPC {
     },
     dp_wages = {
       lines = {
-        { id = "dp_wages_1", text = "The harbor does, through First Mate Fitzsimmons, and he pays on time, which is more than I can say for the captains. Every ship that ties up owes the dock a fee, and some of them argue it like it's coming out of their own teeth." },
+        { id = "dp_wages_1", text = "The harbor does, through First Mate Fitzsimmons, and he pays on time. The captains? Not so much. Every ship that ties up owes the dock a fee, and some of them argue it like it's coming out of their own teeth." },
       },
       choices = {
         { text = "Fitzsimmons sounds like a fair man.", next = "dp_fitz" },
@@ -2991,7 +2991,7 @@ P:NPC {
       choices = { { text = "He sounds like he'd make a good one.", next = "BACK", fx = { affinity = 1 } }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     happen = {
-      lines = { { id = "hp_default", text = "A rat, in the autumn. I named him Sergeant and he left after a week, which is more than the real one's ever done. Apart from that, I hear the tide through the wall, and I've come to like it." } },
+      lines = { { id = "hp_default", text = "A rat, in the autumn. I named him Sergeant and he left after a week. The real one never has. Apart from that, I hear the tide through the wall, and I've come to like it." } },
       choices = { { text = "It sounds almost peaceful.", next = "BACK", fx = { affinity = 1 } }, { text = "I had something else on my mind.", next = "BACK" } },
     },
     oldest = {
@@ -3172,7 +3172,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm so glad! Come in out of the damp; the stew's on, and you're always welcome at my table." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. I thought for a moment you might be Ardin, but you're not, and I've a batch on the boil." },
-    { id = "g_done", when = { questDone = TODO_QUEST("Heartwoven") }, text = "It's you! He's promised he's on his way, and I've put the stew back on. Come in, come in." },
+    { id = "g_done", when = { questDone = TODO_QUEST("Heartwoven") }, text = "It's you! He's promised he's on his way, and I've put the stew back on. Do come in!" },
     { id = "g_active", when = { questActive = TODO_QUEST("Lost in the Thicket Things") }, text = "Have you found him? No, I can see you haven't yet. Forgive me, I ask everyone who comes through the door." },
     { id = "g_hi", text = "Oh! I thought you might be Ardin. Never mind me, come in out of the damp." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again. I'm sorry about the smell, I've a batch on the boil and nobody here to tell me it's ready." },

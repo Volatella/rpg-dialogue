@@ -188,7 +188,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "dr_road", text = "The road runs the same for a druid raised in Stormwind as for one raised under Teldrassil, only with more boats in it. Ask about whichever stretch you like." },
-        { id = "dr_road_hi", when = { minLevel = 40 }, text = "You've walked most of the road already, and you still come back to sit in a human park. Ask what you like, and I'll tell you what the trees and I have noticed." },
+        { id = "dr_road_hi", when = { minLevel = 40 }, text = "You've walked most of the road already, and you still come back to sit in a human park. Ask what you like; the trees and I have noticed a good deal." },
       },
       again = {
         { id = "dr_road_again", text = "Another stretch of the road? The bell won't ring for a while yet." },
@@ -242,7 +242,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr_stone", text = "Not to the forest, though it matters to some in the Enclave, who think a druid taught among stones has learned the lessons backwards. I think a druid raised among walls learns that nature is everywhere, and a druid raised among trees sometimes forgets it." } },
       choices = {
-        { text = "Stone or tree, the balance is the same.", next = "BACK", reply = "The old druids in Moonglade would agree with you, even if the young ones in Darnassus don't.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Stone or tree, the balance is the same.", next = "BACK", reply = "The old druids in Moonglade hold the same, even if the young ones in Darnassus don't.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll go to Darnassus and learn it properly.", next = "BACK", reply = "Go, and give Mathrengyl my greetings. Come back and tell me if the Enclave taught you anything I didn't.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else, Sheldras?", next = "BACK" },
       },
@@ -263,7 +263,7 @@ P:NPC {
       lines = { { id = "cw_default", text = "Mostly. The children ask whether I sleep in the trees, and the guards ask whether my cat bites. Some of the older folk remember that elves meant the quel'dorei, and they look at me as if I've come to the wrong house." } },
       choices = {
         { text = "The Alliance is stronger with you here.", next = "BACK", reply = "I believe it too, most days. Even the guards have stopped asking whether my cat bites.", fx = { affinity = 2, align = { order = 1 } } },
-        { text = "Every people should keep to its own lands.", next = "BACK", reply = "Some of my own people would agree with you, and they would tell me to go home. But Teldrassil is far, and here the trees need tending.", fx = { affinity = -2, align = { order = -1 } } },
+        { text = "Every people should keep to its own lands.", next = "BACK", reply = "Some of my own people say so, and they would tell me to go home. But Teldrassil is far, and here the trees need tending.", fx = { affinity = -2, align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -484,7 +484,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. You've trampled two of my seedlings already, so stand still and tell me what you want." },
-        { id = "h_default", text = "Shylamiir. I train herbalists, when they can be trained, and in between I study what grows here, which is more than you would think for a park the humans planted only a few lifetimes ago." },
+        { id = "h_default", text = "Shylamiir. I train herbalists, when they can be trained, and in between I study what grows here; there is more of it than you would think for a park the humans planted only a few lifetimes ago." },
         { id = "h_sample", key = true, tags = { "news" }, when = { questBefore = TODO_QUEST("A Green Sample"), minLevel = 40 },
           text = "If you're going to bother me, you can make yourself useful. Dalaran has a surprising interest in botany for a city of mages, and I'd very much like a sample of whatever grows in their central garden." },
         { id = "h_sample_active", tags = { "news" }, when = { questActive = TODO_QUEST("A Green Sample") },

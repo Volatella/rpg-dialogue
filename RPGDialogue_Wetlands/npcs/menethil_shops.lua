@@ -468,7 +468,7 @@ P:NPC {
     },
     xmage = {
       lines = {
-        { id = "xma_default", text = "Not a thing, I'm sorry to say; the reagent sellers keep to Ironforge and Stormwind. Though I'll tell you, the gnome mages through here came out of Gnomeregan with nothing, and they've learned to make do." },
+        { id = "xma_default", text = "Not a thing, I'm sorry to say; the reagent sellers keep to Ironforge and Stormwind. Mind you, the gnome mages through here came out of Gnomeregan with nothing, and they've learned to make do." },
         { id = "xma_gnome", when = { race = "Gnome" }, text = "Not a thing, I'm sorry to say, though you'd know better than me how your people manage. Most of the gnomes through here came out of Gnomeregan with nothing, and they've learned to make do with what's on my shelves." },
       },
       choices = {
@@ -552,7 +552,7 @@ P:NPC {
         { id = "bu_default", text = "Slow, with the Dragonmaw on the roads and the Dark Irons on the Thandol Span, but people still need bread. Lordaeron fell, and the Third Fleet lies drowned in the bay, and we're still here selling, because Menethil folk are as stubborn as the barnacles on the pier." },
       },
       choices = {
-        { text = "That's a stubborn sort of courage.", next = "BACK", reply = "Stubborn's the word, and my wife would agree with you. Menethil's been here a long time, and I'd like it to stay a while yet.", fx = { align = { order = 1 }, affinity = 1, learn = { "dragonmaw" } } },
+        { text = "That's a stubborn sort of courage.", next = "BACK", reply = "Stubborn's the word, and my wife says it about me daily. Menethil's been here a long time, and I'd like it to stay a while yet.", fx = { align = { order = 1 }, affinity = 1, learn = { "dragonmaw" } } },
         { text = "Sounds like you should try somewhere else.", next = "BACK", reply = "And go where? Stormwind's full, Lordaeron's gone, and Ironforge doesn't want a human grocer. I'll stay with my bread.", fx = { align = { order = -1 }, learn = { "dragonmaw" } } },
       },
     },
@@ -676,7 +676,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Some come from the marsh and some from further off, and I find it best not to say which. I'll tell you this much: the Wetlands are generous with things that kill, and stingy with almost everything else." } },
+      lines = { { id = "xdruid_default", text = "Some come from the marsh and some from further off, and I find it best not to say which. This much I'll say: the Wetlands are generous with things that kill, and stingy with almost everything else." } },
       choices = {
         { text = "Poison is a coward's tool. You profit from cruelty.", next = "BACK", reply = "Cruelty is a strong word for a jar of spider venom, friend. I only sell what the marsh already makes in abundance.", fx = { align = { honor = 1 } } },
         { text = "Nature poisons freely, so we should too.", next = "BACK", reply = "An unusual philosophy for a druid, but I won't argue with a customer. The marsh is generous, and so am I, for a price.", fx = { affinity = 1, align = { honor = -1 } } },

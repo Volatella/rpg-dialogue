@@ -112,7 +112,7 @@ P:NPC {
         { id = "x_stance_l0", text = "Some people say so, and some of them are clergy. I think a thing forgotten is a thing that can surprise you, and I would rather be bored by a catalogue than surprised by a demon." },
       },
       choices = {
-        { text = "A library should keep everything, however dangerous.", next = "BACK", reply = "Master Mazen would agree with you, though he'd still lock the shelf.", fx = { align = { order = -1 } } },
+        { text = "A library should keep everything, however dangerous.", next = "BACK", reply = "Master Mazen thinks so too, though he'd still lock the shelf.", fx = { align = { order = -1 } } },
         { text = "Dangerous books belong under lock and the Church's eye.", next = "BACK", reply = "We keep that very rule, and I think it's a fair one.", fx = { align = { order = 1 } } },
       },
     },

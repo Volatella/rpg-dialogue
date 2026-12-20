@@ -893,7 +893,7 @@ P:NPC {
     },
   },
   topics = {
-    knows = { { id = "tp_knows", text = "De dead, de wounded, and de mojo dat keeps one from becomin' the other, dat be my trade. Ask, mon, and I'll tell you what be safe to tell." } },
+    knows = { { id = "tp_knows", text = "De dead, de wounded, and de mojo dat keeps one from becomin' the other, dat be my trade. Ask, mon, and you get what be safe to tell." } },
     background = { { id = "tp_background", text = "I be Darkspear. De Warchief's Legion marched to de desert, and dey needed someone who could talk to what don't breathe." } },
     silithid_hives = { { id = "tp_silithid_hives", text = "Hive'Regal be de one we watch. It hums at night, mon, like a big drum under de ground, and I don't like de rhythm." } },
     ahn_qiraj = { { id = "tp_ahn_qiraj", text = "Behind de wall? De spirits go very quiet when I ask about dat. I've learned to stop askin'." } },

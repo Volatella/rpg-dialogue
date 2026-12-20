@@ -53,7 +53,7 @@ P:NPC {
           text = "You'll understand better than anyone why a gnome takes work in a human wizard's tower. When your own city's full of poison and troggs, a damp tower in Elwynn feels like a palace." },
       },
       again = {
-        { id = "h_again", text = "I'm in no hurry to go back up those stairs, I'll tell you that." },
+        { id = "h_again", text = "I'm in no hurry to go back up those stairs, that's certain." },
         { id = "h_again2", text = "Talking takes my mind off the gnolls, so please, keep going!" },
       },
       choices = {

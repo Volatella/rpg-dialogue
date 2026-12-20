@@ -195,7 +195,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and no shelf-bitten fingers this time. Come in; Rupert hasn't frightened you off, which is more than I can say for most." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and no shelf-bitten fingers this time. Come in; Rupert hasn't frightened you off, and he frightens off most." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "At my shelf again? Hands off it, buy what you mean to buy, and let me get back to my books." },
     { id = "g_default", text = "Keep your hands off the shelf unless you mean to buy. Some of these books bite, and the rest are worse." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "A warlock, and a customer, I hope. I was beginning to think Rupert had frightened all the custom away." },
@@ -480,7 +480,7 @@ P:NPC {
       lines = { { id = "c2_default", text = "From the curious, mostly, and the apothecaries, who look at a sealed door the way a hungry man looks at a pie. Some rest is owed, even here. Don't you think so?" } },
       choices = {
         { text = "They've earned their rest. Leave them be.", next = "BACK", reply = "Then we agree, and the door stays shut. Not everyone who comes up from the earth wants to.", fx = { align = { light = 1 } } },
-        { text = "The dead should serve the Dark Lady. All of them.", next = "BACK", reply = "Maybe you're right, and the Dark Lady would agree with you. But not this door, not while I'm keeping it.", fx = { align = { light = -1 } } },
+        { text = "The dead should serve the Dark Lady. All of them.", next = "BACK", reply = "Maybe you're right, and the Dark Lady thinks the same. But not this door, not while I'm keeping it.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -594,7 +594,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Deathguard Terrence. I walk this road from Brill to the city gates and back again, and I see everyone who uses it, which is more than they'd like." },
+        { id = "h_default", key = true, text = "Deathguard Terrence. I walk this road from Brill to the city gates and back again, and I see everyone who uses it, whether they like it or not." },
         { id = "h_before", tags = { "news" }, when = { questBefore = TODO_QUEST("The Argent Emissary") },
           text = "Not sure if you heard, but two emissaries of the Argent Dawn just passed through here. Both Forsaken, which doesn't make me any less nervous about them poking around Tirisfal unsupervised." },
         { id = "h_active", when = { questActive = TODO_QUEST("The Argent Emissary") },
@@ -894,7 +894,7 @@ P:NPC {
       big = true,
       lines = { { id = "du_default", text = "Duty is what's left when the rest is gone, {class}. I can't taste, I can't sleep, I can't remember my mother's face, but I can stand my post, and I do it properly." } },
       choices = {
-        { text = "Then you stand it well. Brill is safer for it.", next = "BACK", reply = "I'll thank you not to tell the others I liked hearing that.", fx = { align = { order = 1 } } },
+        { text = "Then you stand it well. Brill is safer for it.", next = "BACK", reply = "Don't tell the others I liked hearing that.", fx = { align = { order = 1 } } },
         { text = "A post isn't a life. You could want more.", next = "BACK", reply = "Perhaps, if I could remember what more looked like. Until then, I'll stand here.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1353,7 +1353,7 @@ P:NPC {
     },
     w3_rat = {
       lines = {
-        { id = "w3_rat_1", text = "He comes out from behind the third cask at closing and sits on the bottom stair, and he never touches a barrel, which is more than I can say for the Deathguard. I've named him Sergeant, because he outranks half the town in discipline." },
+        { id = "w3_rat_1", text = "He comes out from behind the third cask at closing and sits on the bottom stair, and he never touches a barrel. The Deathguard can't say as much. I've named him Sergeant, because he outranks half the town in discipline." },
       },
       choices = {
         { text = "You talk to him, don't you?", next = "w3_talk" },
@@ -3350,7 +3350,7 @@ P:NPC {
       },
     },
     shore2 = {
-      lines = { { id = "so2_default", text = "I did, the week I could walk straight. Nobody else wanted it, and I'll tell you something, friend, standing on your own spot does more for a body than all the Shadow Priest's speeches. Clyde turned up a month after, and he's never said so, but I think he came for the same reason." } },
+      lines = { { id = "so2_default", text = "I did, the week I could walk straight. Nobody else wanted it, and between us, friend, standing on your own spot does more for a body than all the Shadow Priest's speeches. Clyde turned up a month after, and he's never said so, but I think he came for the same reason." } },
       choices = {
         { text = "Then the two of you kept the shore alive.", next = "BACK", reply = "Alive's a strong word for it. We kept it open, and that's as good as this country gets.", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -3524,7 +3524,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Shelene Rhobart, and I teach leatherworking. My husband Rand does the skinning and teaches that, so between us a pupil can take a hide off a beast in the morning and be wearing it by the week's end." },
-        { id = "h_lw", when = { profession = "Leatherworking" }, text = "Shelene Rhobart. You've made a start on the craft already, so we can skip the part where I explain which side of the hide is the outside. Tell me what you can do, and I'll tell you what comes next." },
+        { id = "h_lw", when = { profession = "Leatherworking" }, text = "Shelene Rhobart. You've made a start on the craft already, so we can skip the part where I explain which side of the hide is the outside. Tell me what you can do, and we'll settle what comes next." },
         { id = "h_back", when = { metBefore = true }, text = "Shelene Rhobart, and there's a stool free if you've come to work. Rand's out the back, talking to a hide, so you've caught the house on a quiet day." },
       },
       again = {
@@ -3602,7 +3602,7 @@ P:NPC {
     scarlet_crusade = { { id = "tp_scarlet", text = "Their patrols have come within sight of this house twice. Rand keeps the big knife by the door, and I keep the awl, and so far we've needed neither." } },
     forsaken = { { id = "tp_forsaken", text = "Most of us came back alone, to nothing. I came back to a husband and a trade, and I try to remember how rare that is when my pupils are being slow." } },
     advice = { { id = "tp_ad", text = "Measure twice, cut once, and wax your thread. It was true when I was alive and nobody's repealed it." } },
-    lordaeron = { { id = "tp_lord", text = "We had a tannery by the river, and Rand's father had it before him. The river's still there, which is more than can be said for the rest." } },
+    lordaeron = { { id = "tp_lord", text = "We had a tannery by the river, and Rand's father had it before him. The river's still there. The rest of it isn't." } },
     trade = { { id = "tp_trade", text = "Eliza Callen in Brill sells what my pupils make, and Rand supplies the hides. If you want to buy leather, go to her, and if you want to make it, sit down." } },
     _none = { { id = "tp_none", text = "I couldn't say. Ask Rand, he talks to everyone who passes while he's meant to be scraping." } },
   },
@@ -3640,7 +3640,7 @@ P:NPC {
   nodes = {
     w3_knife = {
       lines = {
-        { id = "w3_knife_1", text = "It was my father's, and his father's before him, and it's been sharpened so often there's only half the blade left. I found it in the house when I woke, exactly where I'd left it, which is more than I can say for most things." },
+        { id = "w3_knife_1", text = "It was my father's, and his father's before him, and it's been sharpened so often there's only half the blade left. I found it in the house when I woke, exactly where I'd left it. Precious little else was." },
       },
       choices = {
         { text = "Will you ever replace it?", next = "w3_replace" },

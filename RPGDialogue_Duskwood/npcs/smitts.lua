@@ -104,7 +104,7 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "Morbent Fel's name gets whispered at the bar more nights than not, and I pour a little faster when it does. If you're asking because you mean to stop him, I'll tell you what I hear, and if you're asking for another reason, I'll pour you a juice." } },
       choices = {
-        { text = "To stop him. Fel's work ends here.", next = "BACK", reply = "Sit down, and I'll tell you everything I've heard, and pour it neat. Fel's name has been spoken too long at this bar.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "To stop him. Fel's work ends here.", next = "BACK", reply = "Sit down, and you'll have everything I've heard, poured neat. Fel's name has been spoken too long at this bar.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "To learn from him, before he's gone.", next = "BACK", reply = "I'll pour you a juice, then, and I'll not say another word. Some knowledge stays in Duskwood for good reason.", fx = { align = { light = -1 } } },
         { text = "What rumours are going round?", next = "rumors" },
       },
@@ -129,7 +129,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Sit, paladin, and I'll tell you about the murders, because I've told everyone else and none of them carried a hammer." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Sit, paladin, and hear about the murders, because I've told everyone else and none of them carried a hammer." },
         { id = "h_default", text = "The name's Smitts. I pour, I listen, and I keep a record of what this town would rather forget, because somebody should." },
         { id = "h_haggard", key = true, when = { heardLine = "haggard.h_raven" },
           text = "Haggard asked after me, did he, the old goat? He and his lads used to fill that corner every night, so tell him I still keep his mug." },

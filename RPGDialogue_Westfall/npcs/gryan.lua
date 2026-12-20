@@ -76,7 +76,7 @@ P:NPC {
     },
     xcl_stocks = {
       big = true,
-      lines = { { id = "xcl_stocks_default", text = "Good, though I'll tell you plainly that Westfall won't feel it. The men in that prison have been out of the fight for years, and the ones burning our farms are still out there, so a quiet Stockade means a quiet city and nothing more for us." } },
+      lines = { { id = "xcl_stocks_default", text = "Good, though plainly, Westfall won't feel it. The men in that prison have been out of the fight for years, and the ones burning our farms are still out there, so a quiet Stockade means a quiet city and nothing more for us." } },
       choices = {
         { text = "Justice in the city still matters, Gryan. It's a start.", next = "BACK", reply = "A start it is, and I'll not sneer at it, because the law has to begin somewhere. I only wish it would walk a little further west.", fx = { align = { order = 1 } } },
         { text = "You're right. Westfall needs swords here, not jailers there.", next = "BACK", reply = "Glad you see it that way. Bring that sword up the hill, and we'll put it where the farms need it.", fx = { affinity = 1, align = { order = -1 } } },
@@ -350,7 +350,7 @@ P:NPC {
     },
     lordaeron = {
       big = true,
-      lines = { { id = "lo_default", text = "I was at Stratholme, and that's all I'll say of it, which is more than I tell most." } },
+      lines = { { id = "lo_default", text = "I was at Stratholme, and that's all I'll say of it. Most folk don't hear even that." } },
       choices = {
         { text = "Then I won't ask again.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "If you ever want to set it down, I'm a priest.", next = "BACK", when = { class = "PRIEST" },
@@ -440,7 +440,7 @@ P:NPC {
       choices = {
         { text = "Both matter.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } },
         { text = "Then the farms come first.", next = "BACK", reply = "Good, because that's what I'm fighting for. Wiley can lose sleep for both of us.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Whatever's under Moonbrook matters more than any field.", next = "BACK", reply = "Wiley would agree with you. But a farmer can't eat a secret.", fx = { align = { light = -1 } } },
+        { text = "Whatever's under Moonbrook matters more than any field.", next = "BACK", reply = "Wiley thinks so too. But a farmer can't eat a secret.", fx = { align = { light = -1 } } },
       },
     },
     masons = {
@@ -770,7 +770,7 @@ P:NPC {
 
     gr_people = {
       lines = {
-        { id = "gxp_default", text = "I've a captain who was a farmer, a scout who never sleeps and a tower full of volunteers, and I'd not trade one of them for a company of the King's regulars. Ask me about any of them, or about the folk beyond the hill, and I'll tell you true." },
+        { id = "gxp_default", text = "I've a captain who was a farmer, a scout who never sleeps and a tower full of volunteers, and I'd not trade one of them for a company of the King's regulars. Ask me about any of them, or about the folk beyond the hill, and you'll have it straight." },
       },
       choices = {
         { text = "Tell me about your captain.", next = "gr_danuvin" },

@@ -169,7 +169,7 @@ P:NPC {
     },
     xgnome = {
       lines = {
-        { id = "xgn_default", text = "Ye can talk tae him in that quick gnomish o' yours, which is more than I can. He nods at my jokes, but I think he's only bein' polite, an' the polite ones are the worst." },
+        { id = "xgn_default", text = "Ye can talk tae him in that quick gnomish o' yours; I cannae. He nods at my jokes, but I think he's only bein' polite, an' the polite ones are the worst." },
       },
       choices = {
         { text = "I'll sit with him a while.", next = "BACK", fx = { affinity = 2 } },

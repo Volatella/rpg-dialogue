@@ -339,7 +339,7 @@ P:NPC {
       lines = { { id = "pr_default", text = "Walk the wall at dusk, when the watch changes, and say whatever priests say. They'll pretend not to listen, but they'll listen." } },
       choices = {
         { text = "I'll be there at dusk.", next = "BACK", reply = "They'll pretend not to notice, and they'll stand straighter for it. Thank you.", fx = { affinity = 2, align = { light = 1 }, standing = { stormwind = 1 } } },
-        { text = "The watch has heard enough sermons, so I'll let them be.", next = "BACK", reply = "Your choice. Most of them would agree with you, but it doesn't hurt to have someone there.", fx = { align = { light = -1 } } },
+        { text = "The watch has heard enough sermons, so I'll let them be.", next = "BACK", reply = "Your choice. Most of them feel the same, but it doesn't hurt to have someone there.", fx = { align = { light = -1 } } },
       },
     },
     duty = {
@@ -379,7 +379,7 @@ P:NPC {
       },
     },
     sentinels = {
-      lines = { { id = "sentinels_l", text = "So I hear, and I hear they do it well. Your Sentinels are all volunteers and all soldiers, which is more than I can say of the Watch; I'd learn from them if Darnassus weren't so far." } },
+      lines = { { id = "sentinels_l", text = "So I hear, and I hear they do it well. Your Sentinels are all volunteers and all soldiers, and the Watch can't claim either; I'd learn from them if Darnassus weren't so far." } },
       choices = {
         { text = "They'd teach you, if you asked.", next = "sentinels_ask" },
         { text = "I had something else on my mind, General.", next = "BACK" },
@@ -506,7 +506,7 @@ P:NPC {
     },
     valley_of_heroes = {
       { id = "tp_valley_of_heroes", text = "The Valley of Heroes is Stormwind's front door, and I've stood guard over it since the day the statues went up. Those heroes gave everything, and I'll not let anyone pass beneath them who means the city harm." },
-      { id = "tp_valley_of_heroes2", when = { disposition = { min = 65 } }, text = "I knew some of the people those statues are carved for, and they weren't marble then, only tired soldiers. I walk the Valley at dawn to say good morning to them, and I'd thank you not to tell anyone." },
+      { id = "tp_valley_of_heroes2", when = { disposition = { min = 65 } }, text = "I knew some of the people those statues are carved for, and they weren't marble then, only tired soldiers. I walk the Valley at dawn to say good morning to them, and I'd sooner nobody knew it." },
     },
     second_war = { { id = "tp_second_war", text = "In the Second War I was a captain, and I watched the Horde break against Lordaeron's walls. We won, and we paid for it in lives I can still count, and I still count them." } },
     the_stockade = { { id = "tp_the_stockade", text = "The prisoners have the Stockade, and I've told the Keep that I can take it back in an afternoon if they'll let me. They won't let me, and I'm told it's for reasons above my rank." } },
@@ -983,7 +983,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Better than any almanac, though it complains about everything. Maybe your spirits and my foot are kin, eh?" } },
       choices = {
         { text = "A baker who sells yesterday's loaf as fresh ought to be shamed.", next = "BACK", reply = "Too right, friend. I'm up before the bells every morning, and my bread proves it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "If nobody can tell it's stale, it's as good as fresh.", next = "BACK", reply = "The fellow at the other end of the street says the same, and I'll thank you not to buy from him.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "If nobody can tell it's stale, it's as good as fresh.", next = "BACK", reply = "The fellow at the other end of the street says the same, so don't you go buying from him.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'd take your kindness over any almanac, Thomas.", next = "BACK", reply = "You're very kind, friend, and my foot agrees. It's grumbling about the rain already.", fx = { align = { light = 1 } } },
         { text = "Your foot's a fine prophet. Charge for it.", next = "BACK", reply = "Charge for it? Light, my wife would love that, but my customers would never believe a word.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },

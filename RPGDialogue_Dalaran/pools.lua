@@ -182,7 +182,7 @@ P:Pool {
       text = "Oh! You're... Horde. The archmage said there might be some of you about. I'm sure you're very nice." },
   },
   choices = {
-    { text = "Some knowledge should stay locked away.", next = "END", reply = "My master would agree with you. I'm not sure I do, but I'll keep the forbidden shelf shut.", fx = { align = { light = 1 } } },
+    { text = "Some knowledge should stay locked away.", next = "END", reply = "You sound just like my master. I'm not sure I do, but I'll keep the forbidden shelf shut.", fx = { align = { light = 1 } } },
     { text = "Knowledge is for everyone. Read it all.", next = "END", reply = "Exactly! Don't tell my master I said so.", fx = { align = { light = -1 } } },
     { text = "Good luck with your studies.", next = "END" } },
   topics = {

@@ -845,7 +845,7 @@ P:NPC {
     },
     jek_sto2 = {
       lines = {
-        { id = "jek_sto2_1", text = "I admire anyone who keeps an honest column in a war, and his are honest, which is more than I can say for half the Undercity's. If the valley ever falls quiet, I should like to compare ledgers with him, though I expect he would decline." },
+        { id = "jek_sto2_1", text = "I admire anyone who keeps an honest column in a war, and his are honest, unlike half the Undercity's. If the valley ever falls quiet, I should like to compare ledgers with him, though I expect he would decline." },
       },
       choices = {
         { text = "He would, I think. Back to other matters.", next = "BACK" },

@@ -760,7 +760,7 @@ P:NPC {
     },
     weave_how = {
       lines = {
-        { id = "wh_default", text = "With the right materials and a room no one walks through, and I'll teach the rest to a tailor who can pay for it. I'll tell you this much for free: it won't take in a room with a window, and that's why I'm in a cellar." },
+        { id = "wh_default", text = "With the right materials and a room no one walks through, and I'll teach the rest to a tailor who can pay for it. Here's a hint for free: it won't take in a room with a window, and that's why I'm in a cellar." },
       },
       choices = {
         { text = "I thought it was because of the company.", next = "coven" },
@@ -972,7 +972,7 @@ P:NPC {
         { id = "h_lock", when = { class = "WARLOCK" }, text = "Another one for downstairs, is it? I don't ask and I don't tell, and I'd take it kindly if you didn't bring anything back up with you that wasn't there when you went down." },
         { id = "h_refugee", when = { origin = "human_lordaeron_refugee" }, text = "You've a northern way of holding a cup, friend, as if somebody might take it off you. I keep a little Lordaeron Lambic behind the bar for folk like you, and I don't charge what it's worth." },
         { id = "h_mage", when = { class = "MAGE" }, text = "A robe from up the hill, slumming it with the rest of us. Your masters drink at the Recluse, but I'll wager you'll find the company more honest in here, if not the company's intentions." },
-        { id = "h_dwarf", when = { race = "Dwarf" }, text = "A dwarf in the Lamb, and you're welcome; your kind drinks honest and pays honest, which is more than I get from the robes. I've a keg of Thunderbrew in the back, if you'll keep it quiet." },
+        { id = "h_dwarf", when = { race = "Dwarf" }, text = "A dwarf in the Lamb, and you're welcome; your kind drinks honest and pays honest, and the robes can't say the same. I've a keg of Thunderbrew in the back, if you'll keep it quiet." },
       },
       again = {
         { id = "h_again", text = "Anything else, friend? Your cup's still half full." },
@@ -1281,7 +1281,7 @@ P:NPC {
 
     cellar_worst = {
       lines = {
-        { id = "cw_default", text = "Two winters back, a young fellow went down with Gakin's lot, bright lad, always said thank you. He never came back up, and the next night Gakin paid his tab without my asking. I've not let myself wonder about it since, and I'd thank you not to ask me to start." },
+        { id = "cw_default", text = "Two winters back, a young fellow went down with Gakin's lot, bright lad, always said thank you. He never came back up, and the next night Gakin paid his tab without my asking. I've not let myself wonder about it since, so don't ask me to start." },
       },
       choices = {
         { text = "Someone should answer for that.", next = "BACK", reply = "Someone should, and nobody will, not while the Crown looks the other way.", fx = { align = { order = 1 } } },
@@ -1302,7 +1302,7 @@ P:NPC {
     },
     xlight = {
       lines = {
-        { id = "xli_default", text = "Maybe it does, and maybe I'd sleep better if somebody blessed the stairs. But I'll tell you plainly: the last priest who tried to preach in here went home with his robe on fire, and I had to pay for the curtains." },
+        { id = "xli_default", text = "Maybe it does, and maybe I'd sleep better if somebody blessed the stairs. But mark this: the last priest who tried to preach in here went home with his robe on fire, and I had to pay for the curtains." },
       },
       choices = {
         { text = "Then the Cathedral should shut this place down.", next = "BACK", reply = "It's tried, friend, and the cellar always comes back. I'll keep pouring.", fx = { align = { light = 1 } } },
@@ -1859,7 +1859,7 @@ P:NPC {
     hello = {
       hub = true,
       lines = {
-        { id = "h_default", text = "Lord Tony Romano, at your service, and I mean that more literally than most lords would. I teach the city's rogues their trade, and I'll tell you the first lesson for free: nobody ever won a war by playing fair." },
+        { id = "h_default", text = "Lord Tony Romano, at your service, and I mean that more literally than most lords would. I teach the city's rogues their trade, and here's the first lesson for free: nobody ever won a war by playing fair." },
         { id = "h_rogue", when = { class = "ROGUE" }, text = "Another blade for the shadows, and a sharp one by the look of you. Let's see what you've learned on the road, and let's see what the road's taught you wrong." },
         { id = "h_paladin", when = { class = "PALADIN" }, text = "A paladin, in my rooms. I'll assume you're lost, and I'll be charming about it, because you're carrying a very large hammer." },
       },

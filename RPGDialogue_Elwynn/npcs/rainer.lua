@@ -66,7 +66,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "South of the garrison, at the shallows, and their tracks lead toward Hogger's camp every time. If you could follow them back, I'd know how many we're facing, which is more than the Army's told me." },
+        { id = "xhuntcl_default", text = "South of the garrison, at the shallows, and their tracks lead toward Hogger's camp every time. If you could follow them back, I'd know how many we're facing. The Army hasn't told me that much." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "South of the garrison, at the shallows, and their tracks lead toward Hogger's camp every time. That {pet} will have their scent in no time, because gnolls smell worse than they look." },
       },
       choices = {

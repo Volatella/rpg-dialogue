@@ -50,7 +50,7 @@ P:NPC {
       },
     },
     x7_kin = {
-      lines = { { id = "x7_kin_l", text = "They work, and that is more than I can say for most cures. Kin'weelay knows things about the jungle venoms that no orc will ever learn, because the Darkspear have been bitten by them for longer than we have been on this world." } },
+      lines = { { id = "x7_kin_l", text = "They work, and few cures can claim that. Kin'weelay knows things about the jungle venoms that no orc will ever learn, because the Darkspear have been bitten by them for longer than we have been on this world." } },
       choices = {
         { text = "You said his favours take a long time.", next = "x7_kin2" },
         { text = "Then you should learn from him.", next = "x7_kin2" },
@@ -1640,7 +1640,7 @@ P:NPC {
     },
     have = {
       lines = {
-        { id = "have_1", text = "That's Galvan's judgement in the end, but I'll tell you how I make mine. Bring me to believe you'd sooner scrap a flawed piece than sell it, and that you mine or know your ore, and you'll have my word to carry north." },
+        { id = "have_1", text = "That's Galvan's judgement in the end, but this is how I make mine. Bring me to believe you'd sooner scrap a flawed piece than sell it, and that you mine or know your ore, and you'll have my word to carry north." },
         { id = "have_2", when = { questActive = TODO_QUEST("The Mithril Order") }, text = "You've my word already, and it's in your pack. Don't stand here polishing your case; the man you need to convince is at a forge in the jungle." },
       },
       choices = {
@@ -1952,7 +1952,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "hello_1", text = "Crosby's the name. They call me Cowardly, and I've decided to take it as a description of my business methods, which are cautious. I sell thread, cloth and patterns to anyone, and I mend sails for the Bloodsail so that they go on letting me." },
-        { id = "hello_2", when = { profession = "Tailoring" }, text = "Crosby, and you're of the trade, so I'll show you the good bolts. I'd sooner sell to a tailor than stitch another skull and crossbones, though I'd thank you not to repeat that near the tents." },
+        { id = "hello_2", when = { profession = "Tailoring" }, text = "Crosby, and you're of the trade, so I'll show you the good bolts. I'd sooner sell to a tailor than stitch another skull and crossbones, though I'd rather nobody repeated that near the tents." },
       },
       again = {
         { id = "hello_again1", text = "Was there something else? Quietly, if you would." },
@@ -2061,7 +2061,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You found the path again, which makes you my most reliable visitor by a wide margin! Come in, and step over the tripwire as a courtesy to the bell." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you found the path again. I'll be adjusting the camouflage netting after you leave, I think." },
     { id = "g_default", text = "Oh! A visitor! You found the path, which means either you're very observant or my camouflage netting has a fault, and I'd like to know which." },
-    { id = "g_2", when = { metBefore = true }, text = "You found it twice! That rules out luck, statistically. Come in, come in, mind the tripwire, it only rings a bell." },
+    { id = "g_2", when = { metBefore = true }, text = "You found it twice! That rules out luck, statistically. In you come, and mind the tripwire, it only rings a bell." },
     { id = "g_3", when = { profession = "Engineering" }, text = "Is that a gyromatic spanner on your belt? A colleague! Oh, this is splendid, I haven't talked torque with anyone in weeks." },
   },
   notice = {

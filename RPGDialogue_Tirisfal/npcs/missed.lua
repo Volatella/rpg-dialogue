@@ -41,7 +41,7 @@ P:NPC {
       },
       choices = {
         { text = "Old habits of the parish. Something else?", next = "BACK" },
-        { text = "Faith is a choice, Bartrand, dead or alive.", next = "BACK", reply = "Sarvis would agree with you, and so would the old priest, which would be the first time those two agreed on anything.", fx = { trait = { honest = 1 } } },
+        { text = "Faith is a choice, Bartrand, dead or alive.", next = "BACK", reply = "Sarvis would take your side, and so would the old priest, which would be the first time those two agreed on anything.", fx = { trait = { honest = 1 } } },
       },
     },
     x3_cave = {
@@ -1107,7 +1107,7 @@ P:NPC {
       choices = { { text = "Tell me something else.", next = "BACK" } },
     },
     miss = {
-      lines = { { id = "m_default", text = "I miss having a table to set and people worth setting it for. But the people are ash and the table is firewood, so I'll thank you not to be sentimental on my behalf." } },
+      lines = { { id = "m_default", text = "I miss having a table to set and people worth setting it for. But the people are ash and the table is firewood, so spare me the sentiment, if you please." } },
       choices = { { text = "As you wish. Something else.", next = "BACK" } },
     },
   },

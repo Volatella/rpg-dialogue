@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "thalos_human_soft" }, priority = 10,
       text = "There's my human friend! Ye've earned yer place at the fire, an' I'll say so tae any dwarf who grumbles." },
     { id = "g_pass", text = "Hold there. Nobody goes through the pass without a reason, an' a good one." },
-    { id = "g_back", when = { metBefore = true }, text = "Back through the tunnel, and still alive, I see, which is more than I can say fer some who've gone through." },
+    { id = "g_back", when = { metBefore = true }, text = "Back through the tunnel, and still alive, I see. Some who've gone through werenae so lucky." },
     { id = "g_obs", when = { questActive = TODO_QUEST("Senir's Observations") }, text = "Envoy Grelin's report fer Senir Whitebeard? Then ye've a reason, an' I'll no' stand in yer way." },
     { id = "g_adv", when = { questActive = TODO_QUEST("The Adventurer") }, text = "Ye've got that bundle fer the adventurer, then? He's camped just outside Kharanos, an' he'll be glad o' it." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' the tunnel hasn't got any friendlier. Welcome back tae the valley." },

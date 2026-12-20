@@ -713,7 +713,7 @@ P:NPC {
     third = "{name} met Tormus Deepforge, a smith at the Great Forge who makes grey iron weapons for proven warriors.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, ye're back, an' I'll gladly stop the hammer for ye. Ye've earned a place by my fire, which is more than most can say." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, ye're back, an' I'll gladly stop the hammer for ye. Ye've earned a place by my fire, an' no' many have." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "It's you. Stand back from the sparks an' say yer piece quick, for I've blades on the fire that matter more than this." },
     { id = "g_hi", text = "Stand off from the anvil an' state yer business. I've three blades on the fire an' no patience for idle talk." },
     { id = "g_back", when = { metBefore = true }, text = "Ach, company. If ye've come tae watch me work, stand back an' don't touch anythin'." },
@@ -901,7 +901,7 @@ P:NPC {
   nodes = {
     w2_best = {
       lines = {
-        { id = "w2_best_l0", text = "A chest of dwarven coin off a wreck near the Barrens coast, three generations lost, with the family's seal still on the lock. We found the family in the Commons and gave them their share, which is more than a goblin outfit would have done." },
+        { id = "w2_best_l0", text = "A chest of dwarven coin off a wreck near the Barrens coast, three generations lost, with the family's seal still on the lock. We found the family in the Commons and gave them their share, and a goblin outfit would have kept the lot." },
       },
       choices = {
         { text = "Were they grateful?", next = "w2_best_family" },
@@ -1960,7 +1960,7 @@ P:NPC {
       choices = { { text = "Fair enough. Something else.", next = "BACK" } },
     },
     fought = {
-      lines = { { id = "fo_default", text = "Have ye! Then ye've seen Dun Baldar wi' yer own eyes, which is more than I've managed since they gave me this post. Tell me true, how's the line holdin'?" } },
+      lines = { { id = "fo_default", text = "Have ye! Then ye've seen Dun Baldar wi' yer own eyes. I've no' seen it since they gave me this post. Tell me true, how's the line holdin'?" } },
       choices = {
         { text = "It holds, and the Guard fights well.", next = "BACK", reply = "I tell the crowd so every day, an' it's grand tae hear it from somebody who's been.", fx = { affinity = 1 } },
         { text = "It's a hard fight, and it isn't ending soon.", next = "BACK", reply = "Aye, I feared as much. I'll keep shoutin', then.", fx = { trait = { honest = 1 } } },

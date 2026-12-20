@@ -785,7 +785,7 @@ P:NPC {
     ----------------------------------------------------------------------------------------------
     news = {
       hub = true,
-      lines = { { id = "nw_default", text = "Ah, now you've found my real trade, friend, because nobody tells a beggar anything and everybody says it in front of one. Ask me about the king, Westfall, the Stockade, Redridge or the masons, and I'll tell you what the step has heard." } },
+      lines = { { id = "nw_default", text = "Ah, now you've found my real trade, friend, because nobody tells a beggar anything and everybody says it in front of one. Ask me about the king, Westfall, the Stockade, Redridge or the masons, and I'll share what the step has heard." } },
       again = {
         { id = "nw_again", text = "More news? It's a busy week on the step, friend." },
         { id = "nw_again2", text = "I've half of what the guards say and all of what the washerwomen say, so pick your gossip." },
@@ -1192,7 +1192,7 @@ P:NPC {
       },
     },
     xrogue2 = {
-      lines = { { id = "xr2_default", text = "Well, I'll tell you one thing for nothing, friend, since you're in the trade: the cheese shop on the corner gets a great many visitors who don't care for cheese. I've no idea what that means, and I'd sooner not find out." } },
+      lines = { { id = "xr2_default", text = "Well, here's one thing for nothing, friend, since you're in the trade: the cheese shop on the corner gets a great many visitors who don't care for cheese. I've no idea what that means, and I'd sooner not find out." } },
       choices = {
         { text = "Wise of you, Topper.", next = "BACK" },
         { text = "Tell me more about these visitors.", next = "d_cheese2" },
@@ -1323,7 +1323,7 @@ P:NPC {
       { id = "rg_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "You've got a dark edge to you, friend, like a field after the burn. But I've seen good wheat come up out of burnt ground, and I've not given up on you." },
     },
     confide = {
-      { id = "cf_1", text = "These eyes see fine, friend, and always have, though I'll thank you not to shout it down the Trade District. The squint's an act, and it pays better than honest begging by a good three coppers a day." },
+      { id = "cf_1", text = "These eyes see fine, friend, and always have, though don't go shouting it down the Trade District. The squint's an act, and it pays better than honest begging by a good three coppers a day." },
       { id = "cf_2", text = "I've only got nine toes, on account of a Goldshire carthorse outside the Lion's Pride, the very day I went courting my Elsie. She married me anyway, which tells you all you need about her judgement and her heart." },
       { id = "cf_3", text = "The orphans steal my hat every Monday and bring it back with something in it, a bun or a button or a copper. They think I don't know it's them, and I'd sooner lose the other nine toes than spoil it." },
     },

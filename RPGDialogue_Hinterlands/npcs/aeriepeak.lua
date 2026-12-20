@@ -862,7 +862,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Aye, tae yer own city an' nowhere else, an' ye arrive wi' yer stomach left behind. A gryphon'll take ye tae any aerie I name, an' a rider earns the sky every time he climbs on, which is more than any spell can say." } },
+      lines = { { id = "xmage_default", text = "Aye, tae yer own city an' nowhere else, an' ye arrive wi' yer stomach left behind. A gryphon'll take ye tae any aerie I name, an' a rider earns the sky every time he climbs on, an' no spell can claim that." } },
       choices = {
         { text = "Earned things matter more than easy ones.", next = "BACK", reply = "Ye'll feel the difference the first time ye fly. Come up an' see.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Easier is better. I'll take the spell, thank you.", next = "BACK", reply = "Easier it is, then, an' ye'll miss the best view in the world. Yer loss.", fx = { align = { honor = -1 } } },
@@ -911,7 +911,7 @@ P:NPC {
     xnightelf_sky = {
       narr = "He grunts, and for once he doesn't look past you toward the aeries.",
       lines = {
-        { id = "xnes_default", text = "Aye, we do, an' that's more than I can say for my Bronzebeard cousins, who'd roof over the sky if they could. They'll tell ye yer folk are stiff-necked an' proud, an' maybe ye are, but ye sleep under trees an' ride wild beasts, an' there's no' a dwarf in Ironforge who understands why a body would want tae." },
+        { id = "xnes_default", text = "Aye, we do, unlike my Bronzebeard cousins, who'd roof over the sky if they could. They'll tell ye yer folk are stiff-necked an' proud, an' maybe ye are, but ye sleep under trees an' ride wild beasts, an' there's no' a dwarf in Ironforge who understands why a body would want tae." },
       },
       choices = {
         { text = "Then the Wildhammer are closer kin to us than to Ironforge.", next = "BACK",

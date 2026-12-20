@@ -1523,7 +1523,7 @@ P:NPC {
     },
     prisoner_treat = {
       lines = {
-        { id = "pt_default", text = "Better than I'd feared, I'll admit; cold food an' colder stone, but no worse. Orcs keep their prisoners alive, it seems, which is more than I'd heard." },
+        { id = "pt_default", text = "Better than I'd feared, I'll admit; cold food an' colder stone, but no worse. Orcs keep their prisoners alive, it seems, though that's no' what I'd heard." },
       },
       choices = {
         { text = "Maybe orcs aren't the brutes we think.", next = "prisoner_orcs" },
@@ -1624,7 +1624,7 @@ P:NPC {
       },
     },
     q7_gryph2 = {
-      lines = { { id = "q7_gryph2_l", text = "Half right, an' I'll no' say which half. A mountain dwarf learns tae fly late an' badly, but he learns tae fly in snow, which is more than any Hinterlands show-off has had tae do. We keep the birds by the braziers in Dun Baldar's aerie, or their wings stiffen in the night." } },
+      lines = { { id = "q7_gryph2_l", text = "Half right, an' I'll no' say which half. A mountain dwarf learns tae fly late an' badly, but he learns tae fly in snow, an' no Hinterlands show-off has ever had tae do that. We keep the birds by the braziers in Dun Baldar's aerie, or their wings stiffen in the night." } },
       choices = {
         { text = "So you learned the hard way.", next = "BACK", reply = "Every lesson in this valley's the hard way, soldier. That's how ye know it took." },
         { text = "Let's talk about something else.", next = "BACK" },
@@ -2511,7 +2511,7 @@ P:NPC {
       },
       choices = {
         { text = "Use everything. The dead don't need it.", next = "BACK", reply = "You understand the clan's way, and the snow will not waste you either.", fx = { align = { light = -1 } } },
-        { text = "The fallen should be respected, even dwarves.", next = "BACK", reply = "Drek'Thar would agree with you. I respect them by using their iron well.", fx = { align = { light = 1 } } },
+        { text = "The fallen should be respected, even dwarves.", next = "BACK", reply = "Drek'Thar has said as much. I respect them by using their iron well.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else, smith?", next = "BACK" },
       },
     },
@@ -3917,7 +3917,7 @@ P:NPC {
       },
     },
     b2_1 = {
-      lines = { { id = "b21_d", text = "They say I pay on time, which is more than they can say about the quartermaster. That is all the reputation a gnome needs." } },
+      lines = { { id = "b21_d", text = "They say I pay on time, and nobody says that about the quartermaster. That is all the reputation a gnome needs." } },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -4537,7 +4537,7 @@ P:NPC {
       },
     },
     b2_1 = {
-      lines = { { id = "b21_d", text = "I trust their courage, and I trust their axes. That is more than I can say for some of the nobles in Stormwind." } },
+      lines = { { id = "b21_d", text = "I trust their courage, and I trust their axes. Some of the nobles in Stormwind have neither." } },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -4591,7 +4591,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to the pens, and the wolves remember you kindly. So do I, friend; come, sit with them a while." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, you came back. Mind your hands, for the young ones bite, and I am not in the mood to stop them." },
     { id = "g_default", text = "Welcome to the wolf pens. Mind your hands, for the young ones bite." },
-    { id = "g_back", when = { metBefore = true }, text = "Welcome, friend of the pack. The wolves remember you, which is more than I can say for most visitors." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, friend of the pack. The wolves remember you. Most visitors they forget by morning." },
     { id = "g_enemy", when = { faction = "Alliance" }, text = "Alliance, in the wolf pens! The wolves would like to meet you, but I will spare you that." },
   },
 
@@ -4896,7 +4896,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My best customer's back! Come in, come in, Zinfizzlex has got new machines, and for you, the price is almost fair." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My best customer's back! Step right up, Zinfizzlex has got new machines, and for you, the price is almost fair." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Great, it's you again. Look, pal, Zinfizzlex sells to anybody who pays, but that don't mean I like ya." },
     { id = "g_default", text = "Customer! Come in, come in! What can Zinfizzlex build for you today?" },
     { id = "g_back", when = { metBefore = true }, text = "Hey hey, a repeat customer! You like my machines, eh? Everybody likes my machines!" },
@@ -5671,7 +5671,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, {g:lad|lass}, an' mind the straw! The rams have missed ye, an' they dinnae miss just anybody." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Easy there. Mind yer step, the rams dinnae like ye, an' I'm no' sure I do either." },
     { id = "g_default", text = "Ye've come tae the stables, {g:lad|lass}. Mind yer step, the rams dinnae like strangers." },
-    { id = "g_back", when = { metBefore = true }, text = "Easy there, the rams are skittish today. The rams remember ye, which is more than they do for most." },
+    { id = "g_back", when = { metBefore = true }, text = "Easy there, the rams are skittish today. The rams remember ye, an' they don't bother wi' most." },
     { id = "g_enemy", when = { faction = "Horde" }, text = "A Frostwolf in my stables! The rams'll have yer hide before I do." },
   },
 
@@ -6513,7 +6513,7 @@ P:NPC {
       },
     },
     q7_watchmen2 = {
-      lines = { { id = "q7_watchmen2_l", text = "He's sharp-eyed, I'll give him that, an' he's never once fallen asleep on watch, which is more than I can say for the older lads. If he learns tae keep his mouth shut when the wolves come, he'll make sergeant before I'm grey." } },
+      lines = { { id = "q7_watchmen2_l", text = "He's sharp-eyed, I'll give him that, an' he's never once fallen asleep on watch. The older lads cannae claim that. If he learns tae keep his mouth shut when the wolves come, he'll make sergeant before I'm grey." } },
       choices = {
         { text = "You're fond of him.", next = "BACK", reply = "Dinnae tell him, or he'll be unbearable. More unbearable." },
         { text = "Let's talk of something else.", next = "BACK" },
@@ -7526,7 +7526,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, an' welcome! I've cloth an' leather fresh up from Ironforge, an' ye can have first look." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Och, it's yerself. Take yer cloth an' leather an' be off, an' don't go tellin' Jonivera I was civil." },
-    { id = "g_default", text = "Come in, come in! Cloth an' leather an' a fair word, friend. What'll it be?" },
+    { id = "g_default", text = "Out o' the wind wi' ye! Cloth an' leather an' a fair word, friend. What'll it be?" },
     { id = "g_back", when = { metBefore = true }, text = "There ye are again! I've bolts up from Ironforge ye've no' seen yet." },
     { id = "g_enemy", when = { faction = "Horde" }, text = "A Frostwolf? Nae cloth for ye, nor leather neither. Off wi' ye, back across the field." },
     { id = "yg_0", when = { race = "Dwarf" }, text = "A dwarf! Ironforge or Stormpike, it's all the same tae my prices. Come an' look." },
@@ -8111,7 +8111,7 @@ P:NPC {
       },
       choices = {
         { text = "An officer should keep every promise made to the troops.", next = "BACK", reply = "I try, I really do, though I promised them warm boots and that's gone rather poorly.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Promise the troops anything; most won't live to collect.", next = "BACK", reply = "What a horrible thing to say, and I'll thank you not to say it near my soldiers.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Promise the troops anything; most won't live to collect.", next = "BACK", reply = "What a horrible thing to say. Never say it near my soldiers.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Do you regret it?", next = "y_regret" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -12319,7 +12319,7 @@ P:NPC {
     },
     y_orcs = {
       lines = {
-        { id = "y_y_orcs", text = "The Frostwolves are honest killers. They do not pretend to like me, and I do not pretend to like the cold. We understand each other well enough, which is more than I can say for the living in Lordaeron." },
+        { id = "y_y_orcs", text = "The Frostwolves are honest killers. They do not pretend to like me, and I do not pretend to like the cold. We understand each other well enough; the living in Lordaeron never managed it." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },

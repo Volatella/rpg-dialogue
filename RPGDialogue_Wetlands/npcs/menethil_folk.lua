@@ -241,7 +241,7 @@ P:NPC {
     },
     fq_po_why = {
       lines = {
-        { id = "fqpw_default", text = "A potion lasts a moment and a bandage lasts nine hours! A healing potion costs silver, linen costs copper, and most sailors have copper. Also, no bandage has ever once exploded in anyone's pack, which is more than I can say for some of the flasks I've seen." },
+        { id = "fqpw_default", text = "A potion lasts a moment and a bandage lasts nine hours! A healing potion costs silver, linen costs copper, and most sailors have copper. Also, no bandage has ever once exploded in anyone's pack! Try saying that about some of the flasks I've seen." },
       },
       choices = {
         { text = "Fair points, all of them.", next = "BACK", reply = "They usually are. I measure them first." },
@@ -759,7 +759,7 @@ P:NPC {
     },
     bf_fair = {
       lines = {
-        { id = "bf_fair_1", text = "It's fair, for I've seen what the marsh does tae a beast left standin' in it. Feed it, dry it, check its feet, an' it'll carry ye through Dun Modr an' back, which is more than most people would do for ye." },
+        { id = "bf_fair_1", text = "It's fair, for I've seen what the marsh does tae a beast left standin' in it. Feed it, dry it, check its feet, an' it'll carry ye through Dun Modr an' back, an' that's more'n most folk would do for ye." },
       },
       choices = {
         { text = "Dry, fed, feet checked. Noted.", next = "bf_last" },
@@ -833,7 +833,7 @@ P:NPC {
   nodes = {
     x6_bait = {
       lines = {
-        { id = "x6_bait_l0", text = "Shiny for the snapper, smelly for the catfish up the river, and nothing at all for whatever's living out by the wreck, because you don't want what it wants. I sell all three kinds, and I'll tell you which to buy if you tell me where you're fishing." },
+        { id = "x6_bait_l0", text = "Shiny for the snapper, smelly for the catfish up the river, and nothing at all for whatever's living out by the wreck, because you don't want what it wants. I sell all three kinds, and I'll pick for you if you tell me where you're fishing." },
       },
       choices = {
         { text = "I fish. Off the dock, at dawn.", next = "x6_bait2", when = { profession = "Fishing" } },

@@ -483,7 +483,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha! Back again, an' this time ye've waited fer me! Pull up a cask, {class}, for Brewnall's the brighter fer seein' ye." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll pour ye a cup, {class}, for nobody leaves Brewnall dry. But ye'll drink it standin', an' ye'll drink it quick." },
-    { id = "g_default", text = "Come in, come in, {class}! Ye've a thirsty look, an' there's nae better village in Khaz Modan tae have one in." },
+    { id = "g_default", text = "Pull up a stool, {class}! Ye've a thirsty look, an' there's nae better village in Khaz Modan tae have one in." },
     { id = "g_drunk", when = { drunk = true }, text = "Ha! Ye started wi'out me, I see. Well, pull up a cask an' mind ye dinnae fall off it." },
     { id = "g_back", when = { metBefore = true }, text = "I knew ye'd be back. Naebody comes tae Brewnall only the once." },
   },
@@ -680,12 +680,12 @@ P:NPC {
       },
       choices = {
         { text = "Am I in the book?", next = "q4_tally2" },
-        { text = "That's a lot of counting for one village.", next = "BACK", reply = "Aye, a lot, an' ye're in it, {class}, as a stranger from the Kharanos road who stopped tae talk, which is more than most do." },
+        { text = "That's a lot of counting for one village.", next = "BACK", reply = "Aye, a lot, an' ye're in it, {class}, as a stranger from the Kharanos road who stopped tae talk, an' few enough do that." },
       },
     },
     q4_tally2 = {
       lines = {
-        { id = "q4_tally2_l", text = "Ye are, as a stranger, {class}, comin' from the Kharanos road an' stoppin' tae talk, which is more than most do. Would ye rather I wrote ye down as a friend, or will ye keep bein' a stranger a while?" },
+        { id = "q4_tally2_l", text = "Ye are, as a stranger, {class}, comin' from the Kharanos road an' stoppin' tae talk. Most folk dinnae bother. Would ye rather I wrote ye down as a friend, or will ye keep bein' a stranger a while?" },
       },
       choices = {
         { text = "Write me down as a friend.", next = "BACK", reply = "Done, then, an' in ink. Friends get counted twice when they come back.", fx = { affinity = 2 } },

@@ -815,7 +815,7 @@ P:NPC {
           text = "A rogue in my shop. Ye can admire the barding all ye like, but it weighs more than ye do, so dinnae get ideas." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "A mage? Ye'll be wantin' a staff, an' I'll tell ye now I dinnae make sticks, so come back when ye want a proper weapon." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Let me see that blade. Hm, someone's sharpened it with a cobblestone, and I'll thank you not to tell me it was you." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Let me see that blade. Hm, someone's sharpened it with a cobblestone, and please don't tell me it was you." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, in a blacksmith's shop. You'll be wanting arrowheads, I suppose, or an axe for the camp, because no smith alive makes a good bow." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid in my shop, an' ye've no use for half o' what I make, since ye grow yer own claws. Dinnae let that stop ye admirin' it, mind." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "There's a sour heat about ye that I know from bad iron. I'll no' forge for what ye keep, but I'll sell ye a dagger, an' that's as far as my anvil goes." },

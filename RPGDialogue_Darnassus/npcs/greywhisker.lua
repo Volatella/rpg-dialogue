@@ -25,7 +25,7 @@ P:NPC {
     { id = "g_found", when = { questDone = TODO_QUEST("The Absent Minded Prospector") }, text = "Remtravel's safe and his fossil's on its way to Ironforge, thanks to you. I may even forgive him for not writing." },
     { id = "g_away", when = { ["not"] = { questDone = TODO_QUEST("Trouble in Darkshore?") }, away = 14 }, text = "Back after {away}! Still no letter from Darkshore, so I'm glad of any face that's been somewhere." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've a bit more weight in your stride than when I sent you off to Auberdine. The League could use a {class} like you, if you ever fancy a dig." },
-    { id = "g_word_pleased", when = { word = "pleased" }, text = "Word is you've been making friends among the elves, which is more than I've managed in a year. Teach me the trick sometime." },
+    { id = "g_word_pleased", when = { word = "pleased" }, text = "Word is you've been making friends among the elves, and I haven't made one in a year. Teach me the trick sometime." },
   },
 
   notice = {

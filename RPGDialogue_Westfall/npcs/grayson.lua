@@ -70,7 +70,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Every night, and it looks right through me, which is more than most people manage. The murlocs see me too, and old Murk-Eye, their leader, looks up at me every night and grins." },
+        { id = "xhuntcl_default", text = "Every night, and it looks right through me. Most people won't look at all. The murlocs see me too, and old Murk-Eye, their leader, looks up at me every night and grins." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "It looks right through me, which is more than most people manage. Your {pet} hasn't stopped staring at me since you came up the path, so tell it I'm harmless, would you?" },
       },
       choices = {
@@ -283,7 +283,7 @@ P:NPC {
       },
     },
     skyborne2 = {
-      lines = { { id = "skyborne2_l", text = "Aye, maybe so. Tell me how it goes, someday, your way of saying goodbye, and I'll tell you if it's better than mine." } },
+      lines = { { id = "skyborne2_l", text = "Aye, maybe so. Tell me how it goes, someday, your way of saying goodbye, and I'll say if it's better than mine." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },

@@ -246,7 +246,7 @@ P:NPC {
       },
     },
     veins = {
-      lines = { { id = "ve_default", text = "That's the question, ain't it, and the answer costs extra, but I'll tell you the free part: the hills to the east and the caves the yetis live in. The yetis don't like visitors, so the ore's still there, and the ore bein' there is a thing I like very much." } },
+      lines = { { id = "ve_default", text = "That's the question, ain't it, and the answer costs extra, but the free part is this: the hills to the east and the caves the yetis live in. The yetis don't like visitors, so the ore's still there, and the ore bein' there is a thing I like very much." } },
       choices = {
         { text = "So you send miners into yeti caves?", next = "veins_yeti" },
         { text = "And the part that costs extra?", next = "veins_extra" },

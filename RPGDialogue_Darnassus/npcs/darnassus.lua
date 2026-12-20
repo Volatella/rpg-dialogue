@@ -496,7 +496,7 @@ P:NPC {
         { text = "The Archdruid?", next = "fandral" },
         { text = "Immortality at any price sounds a dangerous wish.", next = "immortal" },
         { text = "I'll help where I can.", next = "BACK", reply = "Welcome, then, to my city and to my thoughts. Start at Dolanaar, where the Gnarlpine have been bolder this season.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Kaldorei troubles are for the kaldorei to settle.", next = "BACK", reply = "Many would agree with you, and perhaps it ought to be so. Yet our troubles have a way of spilling into the world when we are left alone.", fx = { align = { light = -1 } } },
+        { text = "Kaldorei troubles are for the kaldorei to settle.", next = "BACK", reply = "Many among us say so, and perhaps it ought to be so. Yet our troubles have a way of spilling into the world when we are left alone.", fx = { align = { light = -1 } } },
       },
     },
     fandral = {
@@ -1375,7 +1375,7 @@ P:NPC {
     d_ask = {
       big = true,
       lines = {
-        { id = "dr_ask", text = "That you serve the Circle before your own curiosity, which is more than most of your generation can manage. Teldrassil must grow strong and Ashenvale must be held, and a druid who wanders off to admire the sea while the Warsong cut our trees is of no use to me." },
+        { id = "dr_ask", text = "That you serve the Circle before your own curiosity. Few of your generation manage it. Teldrassil must grow strong and Ashenvale must be held, and a druid who wanders off to admire the sea while the Warsong cut our trees is of no use to me." },
         { id = "dr_ask_sky", when = { race = "Skyborne" }, text = "That you serve the Circle before your winds, sky-folk, and before your own curiosity. Teldrassil must grow strong and Ashenvale must be held, and I have no use for a druid who stops to admire the weather." },
       },
       choices = {
@@ -1443,7 +1443,7 @@ P:NPC {
     },
     burden_no = {
       lines = {
-        { id = "bn_default", text = "I doubt nothing, and I will thank you not to repeat that sort of talk in the Enclave. Doubt is a luxury the Temple can afford and I cannot." },
+        { id = "bn_default", text = "I doubt nothing, and you will not repeat that sort of talk in the Enclave. Doubt is a luxury the Temple can afford and I cannot." },
         { id = "bn_priest", when = { class = "PRIEST" },
           text = "Save the confessional for your Cathedral, priest. I doubt nothing, and I have no need of a stranger to tell me otherwise." },
       },
@@ -1874,7 +1874,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "I have walked through Felwood, which was Ashenvale's green heart before the Legion's taint soaked into it, and the trees there still weep. Druids are healing it one grove at a time, and I'd thank you not to make us start over in Teldrassil." },
+        { id = "xlock_default", text = "I have walked through Felwood, which was Ashenvale's green heart before the Legion's taint soaked into it, and the trees there still weep. Druids are healing it one grove at a time, so do not make us start over in Teldrassil." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I have walked through Felwood, which was Ashenvale's green heart before the Legion's taint soaked into it, and the trees there still weep, and the moss where your servant stands is already turning grey. Druids are healing Felwood one grove at a time, and I'd thank you not to make us start over in Teldrassil." },
       },
       choices = {
@@ -1978,7 +1978,7 @@ P:NPC {
           text = "The Great Cat Spirit sets each generation its own trial. I can't tell you what yours will be, only that it plays before it bites." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "You smell of the arcane, {class}, like smoke caught in a cloak. Nobody will say anything, but the older druids will step a little to one side." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "Every bear I ever trained would smell what you are, and so do I. State your business, and do not call your servant up beneath these trees." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Welcome, warlock, after a fashion. You've given me no cause to put you out, which is more than I expected of a demon-caller. Ask your question." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Welcome, warlock, after a fashion. You've given me no cause to put you out, and I expected worse of a demon-caller. Ask your question." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "I trained bears for the Archdruid when he still listened to me, and every one of them would be growling at you now. Something about you smells wrong." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You walk the way the beasts do, hunter. Some of my students still crash through the underbrush like tauren, and they could stand to watch you." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "A rogue in the Enclave. The young druids tell me you came in by the side path, which is the one only they use when they're late." },
@@ -2936,7 +2936,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "My notes cover far more than I can say in one sitting, so choose where you would like me to begin." },
+      { id = "tp_knows", text = "My notes cover far more than one sitting allows, so choose where you would like me to begin." },
     },
     background = { { id = "tp_bg", text = "A priestess who reads more than she prays, the Temple would tell you. Some weeks they'd be right." } },
     advice = { { id = "tp_ad", text = "If it has more than four legs, assume it's cleverer than it looks." } },

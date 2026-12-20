@@ -18,7 +18,7 @@ P:NPC {
   greetings = {
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I watched something dark take hold of the Colonel's mind, and it started with power he couldn't resist. Keep your hands still and your demon farther off." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "You'll not take one step past that post with that thing at your heel. Say what you want from there." },
-    { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've fought for this camp and stayed yourself while you did it, which is more than the Colonel managed. I'll still keep an eye on you." },
+    { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've fought for this camp and stayed yourself while you did it; the Colonel couldn't do the same. I'll still keep an eye on you." },
     { id = "g_op_light", when = { gossip = { topic = "the_light", stance = "doubt" } }, text = "Brother Nimetz says you don't put much stock in prayer. I don't either, some days, but don't tell him I agreed with you; he takes it hard." },
     { id = "g_halt", text = "Stop there and state your business. If you're one of the Colonel's, you won't be walking out of this camp." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned. We've few enough friends this far from Stormwind." },
@@ -131,7 +131,7 @@ P:NPC {
         { id = "h_roll", when = { metBefore = true }, text = "Called the roll this morning, and we're two short. They'll walk in by dusk or they won't, and I've stopped guessing which." },
         { id = "h_after", tags = { "news" }, key = true, when = { questRecent = { TODO_QUEST("Colonel Kurzen"), days = 3 } },
           text = "The men keep asking me what he said at the end. I tell them it doesn't matter, and I'd like to believe that myself." },
-        { id = "h_kurzen_dead", when = { questDone = TODO_QUEST("Colonel Kurzen") }, text = "Lieutenant Doren. Kurzen's dead, and this camp is still standing, which is more than I'd have wagered on a month ago. His men are still out in that jungle, though, and they'll need a reason to stop." },
+        { id = "h_kurzen_dead", when = { questDone = TODO_QUEST("Colonel Kurzen") }, text = "Lieutenant Doren. Kurzen's dead, and this camp is still standing, though I'd not have wagered on it a month ago. His men are still out in that jungle, though, and they'll need a reason to stop." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf with totems. Kurzen's men started hearing things in this jungle too, so I'll have to ask what you're hearing." },
       },
       again = {

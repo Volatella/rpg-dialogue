@@ -113,7 +113,7 @@ P:NPC {
 
         { id = "h_default", text = "Ariena Stormfeather. I fly the mail and the wounded out of Lakeshire, and my birds carry anyone else who can pay the fare." },
         { id = "h_cond", when = { race = "Dwarf" }, text = "A dwarf! Your kin taught mine to fly these beasts, so you'll find no complaints from me about Wildhammer manners." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "My birds will carry you, warrior, and I'll tell you now, from the air I've seen the Blackrock gathering near Stonewatch, and there's a lot of them." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "My birds will carry you, warrior, and know this: from the air I've seen the Blackrock gathering near Stonewatch, and there's a lot of them." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You hunt, so you'll know a frightened animal when you see one, and you'll understand why my gryphons won't fly low over Stonewatch." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, thank the Light. I fly the wounded out, so I'd be grateful if you'd see to them before they go up." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "My birds will carry you, plate and all, though they'll complain the whole way." },
@@ -291,7 +291,7 @@ P:NPC {
         { id = "h_default", text = "Kimberly Hiett, fletcher. The watch shoots arrows into the gnolls faster than I can feather them, so if you've come to buy, you've come at a busy time." },
         { id = "h_cond", when = { class = "HUNTER" }, text = "Any hunter knows good fletching when you see it, so I'll not bother telling you mine's the best in Redridge. It is, though." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior won't want arrows, I suppose, but if you'd tell the gnolls to stop being shot so often, I'd be grateful for the rest." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! Now there's a customer, and I'll tell you before you ask: yes, I've got arrows, and no, I don't have enough." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! Now there's a customer, and before you ask: yes, I've got arrows, and no, I don't have enough." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "You'll not want arrows, priest, but if you'd bless the batch going up to the watch, I'll not say no." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "You'll not want arrows either, paladin, but you'll want the watch to have them, so bless my fingers while you're here." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "You'll forgive the feathers, druid, on the floor, since every goose in Redridge has given something to the war." },

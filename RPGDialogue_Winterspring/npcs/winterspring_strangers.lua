@@ -21,7 +21,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back! The spirits told me you might, and they were right; come in and close the door gently, friend." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. The spirits are uneasy around you, and so am I, so close the door gently and be brief." },
-    { id = "g_default", text = "Come in, come in, and close the door gently. The spirits around here are easily startled." },
+    { id = "g_default", text = "Enter, and close the door gently. The spirits around here are easily startled." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back. The spirits mentioned you might; they're often right about such things." },
     { id = "g_duke", when = { questDone = TODO_QUEST("Duke Nicholas Zverenhoff") }, text = "Gregor Greystone tells me my little book proved useful to the Argent Dawn. I'm glad; it was lonely on my shelf." },
   },

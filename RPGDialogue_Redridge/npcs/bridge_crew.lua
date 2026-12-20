@@ -112,7 +112,7 @@ P:NPC {
         { id = "h_default", text = "Dmitri, and I've built more bridges than anyone on this crew, the foreman included, though I'd not say so in front of him. This one is the hardest, because people keep trying to knock it down while we build it." },
         { id = "h_tools", when = { questDone = TODO_QUEST("The Lost Tools") }, text = "You brought the foreman's tools up from the lake bottom. Those chisels are older than Jess, and they cut truer than anything we could buy in Stormwind." },
         { id = "h_dwarf", when = { race = "Dwarf" }, text = "A dwarf, on my bridge! Your people built the Thandol Span, and I'd give a year's wages to know how they set those foundations." },
-        { id = "h_gnome", when = { race = "Gnome" }, text = "A gnome! You'll be thinking of some machine to lift these stones, I expect, and I'll tell you now the foreman doesn't trust machines." },
+        { id = "h_gnome", when = { race = "Gnome" }, text = "A gnome! You'll be thinking of some machine to lift these stones, I expect, but fair warning: the foreman doesn't trust machines." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "That's a pair of shoulders that'd carry a stone or two, though I'd guess you'd rather swing at the orcs who keep knocking our work down." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Hunters know the hills, and you'll know there's more than orcs out there watching us work." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "You'll bless the foundations, I hope, because I've done everything else I can think of to keep them standing." },

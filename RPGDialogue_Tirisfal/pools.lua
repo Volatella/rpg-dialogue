@@ -38,7 +38,7 @@ P:Pool {
     apothecaries = { { id = "yt_apoth", text = "The apothecaries in Brill brew things that make the cemetery bats fall out of the sky. Mind your drinks." } },
     knows = {
       { id = "t_kn1", text = "Brill hears from the fields, the graveyard and the Undercity road, and very little of it is cheerful. Here's what I know." },
-      { id = "t_kn_warm", when = { disposition = { min = 65 } }, text = "You've done well by Brill, so I'll tell you what the Deathguard say when Executor Zygand isn't listening." },
+      { id = "t_kn_warm", when = { disposition = { min = 65 } }, text = "You've done well by Brill, so here's what the Deathguard say when Executor Zygand isn't listening." },
       { id = "t_kn_cold", when = { disposition = { max = 34 } }, text = "I'll answer, though I've known corpses with better manners than yours." },
     },
     scarlet_crusade = { { id = "t_crusade", text = "Living fanatics who think we're the plague, when we were its victims. They never listen long enough to hear it." } },

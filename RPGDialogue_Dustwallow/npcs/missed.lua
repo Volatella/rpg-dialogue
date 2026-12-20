@@ -1426,7 +1426,7 @@ P:NPC {
     w7_crew2 = {
       lines = {
         { id = "w7_crew2_l1", text = "Every feast night, and he'd ask after their families by name. He was a hard man and he went too far at the end, but he was never too proud to sit on a barrel and eat a cook's pie." },
-        { id = "w7_crew2_l2", when = { faction = "Alliance" }, text = "Every feast night. You'll have heard both sides of him here, I'm sure. I'll only say he never once complained about my cooking, and that's more than I can say for the current garrison." },
+        { id = "w7_crew2_l2", when = { faction = "Alliance" }, text = "Every feast night. You'll have heard both sides of him here, I'm sure. I'll only say he never once complained about my cooking, and the current garrison complains about everything." },
       },
       choices = {
         { text = "That's a good memory.", next = "BACK", reply = "It's one I keep. Pass the ladle, would you?" },
@@ -1473,7 +1473,7 @@ P:NPC {
   topics = {
     uma = { { id = "ybdwanewertle3", text = "Uma sells me herbs, and charges too much for them. I'd pay double if I had to." } },
     morgan = { { id = "ydwanewertle3", text = "Morgan Stern at the inn. The cleverer cook, I'll admit, but not the harder worker." } },
-    jaina = { { id = "tp_ktjaina", text = "I set the Lady's table and say nothing, which is more than her father's crew would do." } },
+    jaina = { { id = "tp_ktjaina", text = "I set the Lady's table and say nothing. Her father's crew never could." } },
     background = { { id = "tp_bg", text = "I cooked on a ship of the Kul Tiras fleet all the way across the sea. A kitchen that doesn't roll is a luxury I've never got used to." } },
     _none = { { id = "tp_none", text = "Not my kitchen, not my business. Ask one of the officers." } },
   },

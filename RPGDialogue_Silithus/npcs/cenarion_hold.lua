@@ -535,7 +535,7 @@ P:NPC {
       { id = "sp_prej", when = { grudge = { worst = "prejudice" } }, text = "I think the Twilight's Hammer began with people very like you, who thought they could bind darkness and walk away. None of them walked away." },
     },
     knows = {
-      { id = "tp_knows", text = "Every scout's report crosses my table before it goes to Moonglade. I'll tell you what I can of any of these." },
+      { id = "tp_knows", text = "Every scout's report crosses my table before it goes to Moonglade. Ask about any of these, and I'll give what I can." },
       { id = "tp_knows_warm", when = { disposition = { min = 70 } }, text = "You've earned straight answers in this Hold. Ask about any of these, and I'll hold nothing back that I'm free to give." },
     },
     background = {
@@ -627,7 +627,7 @@ P:NPC {
     { id = "g_night", when = { timeOfDay = "night" }, text = "It's quieter at night, so ye can hear it properly. Shh, now." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, an' the hum's grown louder in that time, I'd swear it on my hammer an' my good name both. Come an' listen, an' tell me I'm wrong." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've grown a fair bit since ye last came by my crates, an' I can feel it the way I feel a seam o' good ore. The crystals might take notice o' ye now, so mind yerself near them." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Somebody tells me ye talked someone at the Hold round tae yer view, which is more than I've managed wi' the Circle about my crystals. Mebbe ye could put in a word for a dwarf wi' a feelin'." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Somebody tells me ye talked someone at the Hold round tae yer view, an' I've never managed that wi' the Circle about my crystals. Mebbe ye could put in a word for a dwarf wi' a feelin'." },
   },
 
   notice = {
@@ -1833,7 +1833,7 @@ P:NPC {
       },
       choices = {
         { text = "A beast like that had to be put down.", next = "BACK", reply = "The drivers are already talking about the southern road again. Silithus has plenty of other monsters, but one fewer is something.", fx = { align = { light = -1 } } },
-        { text = "It was only hunting. I'm sorry it came to that.", next = "BACK", reply = "A gentle way to see it, and the druids here would agree with you. Still, I'll admit I sleep easier knowing it won't be hunting my supply wagons.", fx = { align = { light = 1 } } },
+        { text = "It was only hunting. I'm sorry it came to that.", next = "BACK", reply = "A gentle way to see it, and the druids here would like you for it. Still, I'll admit I sleep easier knowing it won't be hunting my supply wagons.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind, Calandrath.", next = "BACK" },
       },
     },

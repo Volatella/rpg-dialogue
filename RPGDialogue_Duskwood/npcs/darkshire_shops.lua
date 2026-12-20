@@ -355,7 +355,7 @@ P:NPC {
       },
     },
     watch_fools = {
-      lines = { { id = "wf_default", text = "Only a fool walks into that forest at night with a lantern and a sword, and only a fool like that keeps the rest of us alive. I pay them in thread and say thank you, which is more than Stormwind does." } },
+      lines = { { id = "wf_default", text = "Only a fool walks into that forest at night with a lantern and a sword, and only a fool like that keeps the rest of us alive. I pay them in thread and say thank you. Stormwind does neither." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     buyers = {
@@ -399,7 +399,7 @@ P:NPC {
   nodes = {
     dd_morg_w = {
       lines = {
-        { id = "dd_morg_w_a", text = "So I see, and so I'll tell you what I tell every Watchman: go for the legs, because they leap, and a worgen that can't leap is only a big dog. Most folk aim for the throat and get their own torn out instead." },
+        { id = "dd_morg_w_a", text = "So I see, and so you'll get my advice to every Watchman: go for the legs, because they leap, and a worgen that can't leap is only a big dog. Most folk aim for the throat and get their own torn out instead." },
       },
       choices = {
         { text = "An armorer should say plainly when your plate won't hold.", next = "BACK", reply = "I tell every soul who walks in here, and most of them don't like it. Better a sour word from me than a ghoul finding the gap.", fx = { align = { honor = 1 } } }, -- dp_stance

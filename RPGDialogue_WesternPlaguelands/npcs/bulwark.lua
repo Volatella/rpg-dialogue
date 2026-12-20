@@ -305,7 +305,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll set the Crusade burning, and listen to them scream.", next = "BACK", reply = "Good. Bring me the ashes of a Scarlet camp and I'll buy you a drink you can't taste.", fx = { affinity = 2, align = { honor = -1 } } },
-        { text = "Some weapons cost more than they're worth, Executor.", next = "BACK", reply = "The Dawn would agree with you. I'll judge the cost after the camp is ash.", fx = { affinity = -1, align = { honor = 1 } } },
+        { text = "Some weapons cost more than they're worth, Executor.", next = "BACK", reply = "Spoken like the Dawn. I'll judge the cost after the camp is ash.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -765,7 +765,7 @@ P:NPC {
       },
     },
     xcl_scholo2 = {
-      lines = { { id = "xcl_scholo2_default", text = "The handwriting, mostly, for necromancers are terribly vain about their penmanship, and the same flourishes turn up on every scrap of cauldron notes I've ever pried loose. I keep a little collection of them, purely for reference, and I'd thank you not to mention it to Vandis." } },
+      lines = { { id = "xcl_scholo2_default", text = "The handwriting, mostly, for necromancers are terribly vain about their penmanship, and the same flourishes turn up on every scrap of cauldron notes I've ever pried loose. I keep a little collection of them, purely for reference, so please don't mention it to Vandis." } },
       choices = {
         { text = "Your secret's safe with me, Apothecary.", next = "BACK" },
       },
@@ -1148,7 +1148,7 @@ P:NPC {
         { text = "Who does the land belong to, Barov, if not the spirits?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "What would the Barovs have made of a Forsaken paladin, Alexi?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "I've been inside Caer Darrow, Alexi. Gandling is dead.", next = "xcl_scholo", when = { cleared = "Scholomance", faction = "Horde" } },
-        { text = "I'll look for the deeds.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("The Last Barov") } }, reply = "Splendid. Find them, and the house of Barov will remember you, which is more than it remembers most.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "I'll look for the deeds.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("The Last Barov") } }, reply = "Splendid. Find them, and the house of Barov will remember you, and it forgets most people.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Should the Barov lands be returned to the land itself?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "I won't do a Barov's dirty work, living or dead.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("The Last Barov") } }, reply = "Find dirtier work elsewhere, then. There's plenty of it in the Plaguelands.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "Enjoy the deeds, Alexi. They're yours now.", next = "END", when = { questDone = TODO_QUEST("The Last Barov") }, reply = "I shall, though I can't feel the paper any more, which takes some of the pleasure out of it.", fx = { affinity = 1, align = { honor = -1 } } },

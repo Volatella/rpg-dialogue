@@ -64,7 +64,7 @@ P:NPC {
     },
     opn_kirintor_r_alliance = {
       lines = {
-        { id = "opn_kirintor_r_alliance", text = "Founded among men, yes, and burned among them too. You're not wrong, and the Alliance would agree with you loudly, which is rather the trouble." },
+        { id = "opn_kirintor_r_alliance", text = "Founded among men, yes, and burned among them too. You're not wrong, and the Alliance says so loudly, which is rather the trouble." },
       },
       choices = {
         { text = "I'd like to talk about something else, Archmage.", next = "BACK" },
@@ -500,7 +500,7 @@ P:NPC {
       { id = "gt2", text = "I could tell you, but I won't, not yet. The Kirin Tor have learned at great cost to be careful with what we share." },
     },
     knows = {
-      { id = "tp_knows", text = "Most of what happens in this city crosses my desk sooner or later, usually later. Ask, and I'll tell you what I can." },
+      { id = "tp_knows", text = "Most of what happens in this city crosses my desk sooner or later, usually later. Ask, and I'll answer what I can." },
       { id = "tp_knows_cold", when = { disposition = { max = 34 } },
         text = "Ask, then, but keep it short. I have wards to see to, and I haven't decided what to make of you." },
     },

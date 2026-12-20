@@ -346,7 +346,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Both, and with good reason, since the Highborne who called the Legion into this world began as curious as you. I'll tell you plainly that if that thing at your heel so much as turns toward a student of mine, I'll have my blade in it before it finishes turning." },
+        { id = "xlock_default", text = "Both, and with good reason, since the Highborne who called the Legion into this world began as curious as you. Know this: if that thing at your heel so much as turns toward a student of mine, I'll have my blade in it before it finishes turning." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Both, and with good reason, since the Highborne who called the Legion into this world began as curious as you. Your demon is watching my students right now, and I'll tell you plainly that if it so much as turns toward one of them, I'll have my blade in it before it finishes turning." },
       },
       choices = {
@@ -399,7 +399,7 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "You aren't a rogue, so I can't teach you anything. You are a mage, though, and that makes you very easy to hear coming." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Something cold came into the Enclave with you. You're bolder than most of my students, and I don't mean that kindly." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "I don't teach warriors, and you make far too much noise in my alcove." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You know how to keep still, hunter, which is more than most. Most who come down these steps clatter like a cart full of pans." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You know how to keep still, hunter, and that is rare. Most who come down these steps clatter like a cart full of pans." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "You can't learn anything from me, druid, but your Circle ought to be listening harder to what Teldrassil's forests are trying to tell it." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "I speak to rogues, not to spirit-callers, but the forests suffer all the same, so tell me whether your spirits feel it." },
       },
@@ -541,7 +541,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "There is corruption, like the fel moss that has turned the Gnarlpine, and I would have you strike it wherever you find it. But a wolf that kills a deer is not evil, and I'd thank you not to judge it as if it were." } },
+      lines = { { id = "xapala_default", text = "There is corruption, like the fel moss that has turned the Gnarlpine, and I would have you strike it wherever you find it. But a wolf that kills a deer is not evil, so do not judge it as if it were." } },
       choices = {
         { text = "The balance is yours to keep, so I'll strike only corruption.", next = "BACK", reply = "I ask no more, and it is more than most paladins manage. Corruption is enemy enough for any blade.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Anything that preys on the helpless is evil, to my eyes.", next = "BACK", reply = "Evil to your eyes, perhaps, but the owl is not evil to the mouse it eats. Strike the fel moss and leave the hunt alone.", fx = { align = { order = -1 } } },
@@ -747,7 +747,7 @@ P:NPC {
     hr_road = {
       hub = true,
       lines = {
-        { id = "hr_default", text = "Further than you can see from Teldrassil's roots, and it will change you on the way. Ask me about what lies ahead, and I'll tell you what I tell every hunter of the Enclave who asks." },
+        { id = "hr_default", text = "Further than you can see from Teldrassil's roots, and it will change you on the way. Ask me about what lies ahead, and you'll hear what I tell every hunter of the Enclave who asks." },
         { id = "hr_far", when = { minLevel = 50 }, text = "You're near the end of what I can teach, and I'm glad of it. Ask what you will, and I'll tell you what little lies beyond." },
       },
       again = {
@@ -783,7 +783,7 @@ P:NPC {
         { id = "hrf_default", text = "Oh, you will. It's the strangest gift on the whole road: you fall, and stop breathing, and let your enemy believe it has won, and then you rise when it turns away. The Sentinels laughed when they first saw us do it, and then they asked us to teach them." },
       },
       choices = {
-        { text = "It's cunning, and cunning keeps a hunter alive.", next = "hr_road", reply = "The owl and the opossum would agree with you. Use it well.", fx = { align = { honor = -1 } } },
+        { text = "It's cunning, and cunning keeps a hunter alive.", next = "hr_road", reply = "Spoken like the owl and the opossum. Use it well.", fx = { align = { honor = -1 } } },
         { text = "It feels dishonest, falling without a wound.", next = "hr_road", reply = "Then use it only to save your companion or your friends, and never to save your pride. That is honour enough.", fx = { align = { honor = 1 } } },
         { text = "Does it ever fail?", next = "hr_feign2" },
       },
@@ -906,7 +906,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_r3 = {
-      lines = { { id = "op_r3_default", text = "A good answer for a gardener, and maybe the right one. Rellian would agree with you, if he ever stopped fussing over his timberlings long enough to say so." } },
+      lines = { { id = "op_r3_default", text = "A good answer for a gardener, and maybe the right one. Rellian would say the same, if he ever stopped fussing over his timberlings long enough to say so." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     op_r4 = {
@@ -1184,7 +1184,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "The Enclave is full of druids, and druids whisper beneath the boughs as freely as any gossip in a tavern. Ask, and I'll tell you what I've overheard." } },
+    knows = { { id = "tp_knows", text = "The Enclave is full of druids, and druids whisper beneath the boughs as freely as any gossip in a tavern. Ask, and I'll pass on what I've overheard." } },
     background = { { id = "tp_bg", text = "I teach the young druids before Mathrengyl takes them further. It's a gentle post, and I like it." } },
     advice = { { id = "tp_ad", text = "Listen to the forest before you speak for it. Most druids skip that step." } },
     cenarion_circle = { { id = "tp_circle", text = "We are the Circle, and we serve the balance. Our leaders disagree sometimes, but the duty doesn't change." } },

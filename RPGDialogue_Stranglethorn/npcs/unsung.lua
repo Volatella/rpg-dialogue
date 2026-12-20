@@ -769,7 +769,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Need anything else from the bins?" },
-        { id = "h_again2", text = "Whatever you want to know, I'll tell you straight." },
+        { id = "h_again2", text = "Whatever you want to know, you'll get it straight from me." },
       },
       choices = {
         { text = "Why do you think shamans care where the iron came from?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -1347,7 +1347,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "The grip tells you who taught them and whether they listened, which is more than they'd ever admit aloud. A soldier grips tight, a hunter grips loose, and a paladin grips like the weapon belongs to someone else. I've always found that curious." } },
+      lines = { { id = "xapala_default", text = "The grip tells you who taught them and whether they listened, though they'd never admit either aloud. A soldier grips tight, a hunter grips loose, and a paladin grips like the weapon belongs to someone else. I've always found that curious." } },
       choices = {
         { text = "It does. The Light lends me the strength to swing it.", next = "BACK", reply = "The Light chose well, and your grip says you listened. I'd sell you an axe any day.", fx = { align = { light = 1 } } },
         { text = "It's mine, and I swing it for my own reasons.", next = "BACK", reply = "Swing it well, then. Your reasons are your own business.", fx = { align = { light = -1 } } },
@@ -1356,7 +1356,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Not that anyone's admitted, but there was a very surprised panther that swore at a hunter in Darnassian last spring. Since then the men look twice before they loose, which is more than I've ever managed to teach them." } },
+      lines = { { id = "xdruid_default", text = "Not that anyone's admitted, but there was a very surprised panther that swore at a hunter in Darnassian last spring. Since then the men look twice before they loose. I never managed to teach them that." } },
       choices = {
         { text = "Then they've learned something. Hunters should look before they shoot.", next = "BACK", reply = "You'd think they'd have learned by now, wouldn't you? Hemet's rule is look twice and shoot once.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A druid who runs about as a panther takes that chance.", next = "BACK", reply = "I suppose, but I'd still rather not shoot a druid. The swearing's terrible.", fx = { align = { order = -1 } } },
@@ -1593,7 +1593,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman! I hear dwarves like a stew thick enough to stand a spoon in, so you must be dying for something better than ship's biscuit." },
       },
       again = {
-        { id = "h_again", text = "Name it, and I'll tell you how to cook it." },
+        { id = "h_again", text = "Name it, and I'll show you how to cook it." },
         { id = "h_again2", text = "Anything else, friend? The stew's simmering nicely and I'm in a mood to talk." },
       },
       choices = {
@@ -1781,7 +1781,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Gnaz Blunderflame, engineering supplies! I sell the gears, the powder and the bolts that every tinkerer from here to Gadgetzan needs, and I've only blown up the shop once this year, which is a personal record." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "Psst! I've got flash powder, smoke bombs and a little something that goes bang very quietly, if you know what I mean, and I'm sure you do." },
-        { id = "h_magecl", when = { class = "MAGE" }, text = "A mage! Now, I've heard your kind say engineering is just magic for people who can't cast spells, and I'll tell you right now that's not true." },
+        { id = "h_magecl", when = { class = "MAGE" }, text = "A mage! Now, I've heard your kind say engineering is just magic for people who can't cast spells, and that's flat wrong." },
         { id = "h_warcl", when = { class = "WARRIOR" }, text = "Ever thought of a stick of dynamite on your belt, friend, just for the moments when a sword's not quite loud enough?" },
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "I've got scopes, friend, real goblin ones, that'll put your shot through a tiger's eye at a hundred paces, more or less." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "I'll keep the powder away from you, friend, because I've a feeling you'd be the type to object to a perfectly good explosion." },
@@ -1862,7 +1862,7 @@ P:NPC {
     },
     work = {
       lines = {
-        { id = "w_default", text = "Most of it works, most of the time, which is more than you can say for magic, friend. A mage needs years of study, but give a tinkerer a bag of bolts and an afternoon and you'll get something useful, or at least something very loud." },
+        { id = "w_default", text = "Most of it works, most of the time, and magic can't promise that much, friend. A mage needs years of study, but give a tinkerer a bag of bolts and an afternoon and you'll get something useful, or at least something very loud." },
       },
       choices = {
         { text = "Magic's more reliable than you think.", next = "BACK", when = { class = { "MAGE", "WARLOCK" } }, fx = { trait = { skeptical = 1 } } },

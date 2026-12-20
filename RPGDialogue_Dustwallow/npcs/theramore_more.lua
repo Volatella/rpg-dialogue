@@ -318,7 +318,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xlock_default", text = "Once, and it ate a whole wheel of cheese before its master noticed, and then it tried to blame the cat. I made its master pay for the cheese and wash every pot, and he came back the next week to say sorry, which was nice of him." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Once, and it ate a whole wheel of cheese before its master noticed, and then it tried to blame the cat. Your {pet} is looking at my cheese right now, so I'll tell you what I told him, which is that you'll pay for anything it touches and you'll wash every pot." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Once, and it ate a whole wheel of cheese before its master noticed, and then it tried to blame the cat. Your {pet} is looking at my cheese right now, so hear what I told him: you'll pay for anything it touches and you'll wash every pot." },
       },
       choices = {
         { text = "I'll keep my little one out of your kitchen, Morgan.", next = "BACK", reply = "The cheese and I both appreciate it. The cat's still not forgiven anyone.", fx = { align = { order = 1 } } },

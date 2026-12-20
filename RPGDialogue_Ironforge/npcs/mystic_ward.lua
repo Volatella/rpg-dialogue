@@ -997,7 +997,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Ye've a hunter's tan an' a hunter's boots. Ye look as though ye've slept on the ground more than in a bed lately, so sit an' rest a while." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Ye're a druid, an' ye look tired, if ye don't mind my sayin'. Sit a while, for the Hall's open tae anyone, whatever they pray to." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Ye've ink on yer fingers, mage, an' ye look tired, I'd wager, like someone who's been readin' by candlelight again. Is there anythin' I can do for ye?" },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Ye walk wi' the spirits! Come in, come in, an' never mind that some o' the brothers'll scowl, but I'll help anyone through that door, an' I made that promise long before yer kind turned up." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Ye walk wi' the spirits! Come through, an' never mind that some o' the brothers'll scowl, but I'll help anyone through that door, an' I made that promise long before yer kind turned up." },
       },
       again = {
         { id = "h_again", text = "Is there anythin' else I can do for ye?" },
@@ -1809,7 +1809,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, come in, mind the frost, and I'll say it plainly: you're one of my favourite people to teach." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "In you come, mind the frost, and I'll say it plainly: you're one of my favourite people to teach." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "The floor's slick with frost, and mind your step, since I'm not in a teaching mood today." },
     { id = "g_advice", text = "Well met! Here's free advice, and I've run the numbers on it: make friends with a mage, because our sleeves are absolutely full of tricks, and roughly a third of them work as intended." },
     { id = "g_mage", when = { class = "MAGE" }, text = "Ah, one of us! Come in, come in, mind the frost on the floor; that was a demonstration." },
@@ -2027,7 +2027,7 @@ P:NPC {
       },
       choices = {
         { text = "Fire, then. Quick and certain.", next = "BACK", reply = "Fire is a splendid choice! I'd keep a bucket of water within arm's reach for the first year, though, and possibly the second.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "Frost. Control first, then everything else.", next = "BACK", reply = "Frost is very sensible, and very tidy, and you'll never set a library on fire, which is more than I can say for my fire students.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
+        { text = "Frost. Control first, then everything else.", next = "BACK", reply = "Frost is very sensible, and very tidy, and you'll never set a library on fire. My fire students can't promise that.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
         { text = "What does the arcane offer?", next = "study_arcane" },
       },
     },

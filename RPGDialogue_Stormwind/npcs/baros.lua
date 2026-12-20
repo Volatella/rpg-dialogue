@@ -108,7 +108,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Edwin did, and every mason who walked out with him, and they took the plans in their heads, so the Defias come and go under this city as they please. I gave SI:7 copies of the old plans, though I suspect Shaw had them before I did." } },
       choices = {
         { text = "Then the plans should be locked away, and the drains watched.", next = "BACK", reply = "As well as I can manage. Edwin knows those tunnels better than any guard, though, because he dug half of them.", fx = { align = { order = 1 } } },
-        { text = "Every city needs back doors. Leave some of them open.", next = "BACK", reply = "Edwin would agree with you, and look what he does with the ones he kept. I'll keep mine shut, thank you.", fx = { align = { order = -1 } } },
+        { text = "Every city needs back doors. Leave some of them open.", next = "BACK", reply = "Spoken like Edwin, and look what he does with the ones he kept. I'll keep mine shut, thank you.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -461,7 +461,7 @@ P:NPC {
       big = true,
       lines = { { id = "mason_child_l", text = "Then I knew him, likely, and I'm sorry, and I'm the man who took a salary from the same House that robbed him. Say it, if you want to; your father would have." } },
       choices = {
-        { text = "You took the post. He'd have called you a traitor.", next = "BACK", reply = "Aye, he'd have said it to my face, which is more than most do. I hear it in my own head every morning, friend.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "You took the post. He'd have called you a traitor.", next = "BACK", reply = "Aye, he'd have said it to my face, and precious few do that. I hear it in my own head every morning, friend.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Someone had to keep building. He'd understand.", next = "BACK", reply = "I'd like to think so, but I knew your father, and he was a harder man than that. Still, I'm grateful you'd say it.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "Would you know his work, if I told you his name?", next = "mason_name" },
       },

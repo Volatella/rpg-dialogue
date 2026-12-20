@@ -358,7 +358,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite pupil! Apron on, hands washed, and don't you dare touch Mother's spice jar." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "If you're here to learn, then listen this time. If you're not, out of my kitchen, please." },
-    { id = "g_default", text = "Come in, come in! Mind the pot, and don't touch the spice jar, it's my mother's." },
+    { id = "g_default", text = "Welcome! Mind the pot, and don't touch the spice jar, it's my mother's." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more lessons? Good, you've a cook's patience, I can see it." },
   },
 

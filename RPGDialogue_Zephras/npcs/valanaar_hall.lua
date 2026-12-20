@@ -122,7 +122,7 @@ P:NPC {
     },
     which = {
       lines = {
-        { id = "wh_default", text = "Whatever will have you. I won't tell you which beast to choose, because the right one usually chooses you, but I'll tell you this: the ones that are losing themselves to the fading winds won't bond with anyone, so look for clear eyes and an easy breath." },
+        { id = "wh_default", text = "Whatever will have you. I won't tell you which beast to choose, because the right one usually chooses you, but know this: the ones that are losing themselves to the fading winds won't bond with anyone, so look for clear eyes and an easy breath." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -700,7 +700,7 @@ P:NPC {
     },
     orchard = {
       lines = {
-        { id = "or_default", text = "Stormapples, mostly, the Red Delicious kind, and berries along the hedges. Nyalah the cook buys our apples for her kitchen, and I'll tell you that's the proudest thing about our lives, that a cook that good thinks we grow something worth eating." },
+        { id = "or_default", text = "Stormapples, mostly, the Red Delicious kind, and berries along the hedges. Nyalah the cook buys our apples for her kitchen, and that's the proudest thing about our lives, that a cook that good thinks we grow something worth eating." },
       },
       choices = {
         { text = "What else does the orchard give you?", next = "flutterfly" },
@@ -1174,7 +1174,7 @@ P:NPC {
       },
     },
     safe = {
-      lines = { { id = "sa_default", text = "Safe enough, if you keep to the surface seams and don't go tunnelling toward the underside. I'll tell you plainly that I don't know what holds us up, and neither does anyone else, so I'd rather not find out by cracking it." } },
+      lines = { { id = "sa_default", text = "Safe enough, if you keep to the surface seams and don't go tunnelling toward the underside. Honestly, I don't know what holds us up, and neither does anyone else, so I'd rather not find out by cracking it." } },
       choices = {
         { text = "The High Order says it's the ley lines.", next = "safe2" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -1458,7 +1458,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wh_default", text = "I've had my share of training, thank you, and my share of what comes after it. Up here I can rest my knees and still feel useful, which is more than most people my age can say." } },
+      lines = { { id = "wh_default", text = "I've had my share of training, thank you, and my share of what comes after it. Up here I can rest my knees and still feel useful, and few people my age can say that." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     past = {

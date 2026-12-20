@@ -209,7 +209,7 @@ P:NPC {
       },
       choices = {
         { text = "A boy king's promise is still a promise. Keep faith with it.", next = "BACK",
-          reply = "Never once have you waited for a ship that didn't come, I think. Still, the High Priestess would agree with you, and I'll not argue with her in her absence.",
+          reply = "Never once have you waited for a ship that didn't come, I think. Still, the High Priestess would side with you, and I'll not argue with her in her absence.",
           fx = { align = { honor = 1 } } },
         { text = "Then hold Feralas yourselves and let Stormwind keep its envoys.", next = "BACK",
           reply = "We do it, whatever Darnassus signs. The naga don't read treaties, and neither do I.",

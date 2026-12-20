@@ -312,7 +312,7 @@ P:NPC {
       },
     },
     venoms_make = {
-      lines = { { id = "vm_default", text = "That's between me, my brother and the vials, friend. I'll tell you this much: the result will be something no healer in Azeroth has a cure for, and Lord Ravenholdt will be very particular about who gets to use it." } },
+      lines = { { id = "vm_default", text = "That's between me, my brother and the vials, friend. This much I'll say: the result will be something no healer in Azeroth has a cure for, and Lord Ravenholdt will be very particular about who gets to use it." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
 

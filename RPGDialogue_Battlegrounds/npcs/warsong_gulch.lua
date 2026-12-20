@@ -469,7 +469,7 @@ P:NPC {
     },
     routes_roof = {
       lines = {
-        { id = "rr_default", text = "The archers would agree with you, but most warriors prefer the field. Bring a friend with a bow and stand up there with them." },
+        { id = "rr_default", text = "The archers say so too, but most warriors prefer the field. Bring a friend with a bow and stand up there with them." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },

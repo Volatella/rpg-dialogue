@@ -999,7 +999,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my dear! Ye wear my cloth so well that half the Ward has asked where ye got it, and I've told every one of them." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll sell ye cloth, for nobody should freeze in Dun Morogh. But I'll nae be fussin' over yer elbows today." },
-    { id = "g_default", text = "Come in, come in, {class}. Stand in the light and let me see what ye're wearin', for I can tell already it's nae warm enough for Dun Morogh." },
+    { id = "g_default", text = "In ye come, {class}. Stand in the light and let me see what ye're wearin', for I can tell already it's nae warm enough for Dun Morogh." },
     { id = "g_back", when = { metBefore = true }, text = "Hello, dear! Turn round and let me see how the last lot's wearin' at the elbows." },
   },
   notice = {

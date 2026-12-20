@@ -67,7 +67,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Something else? Ask it quietly." },
         { id = "h_again2", text = "I've a student waiting, but she can practise patience." },
-        { id = "h_again3", text = "Want to know more? I'll tell you what I can and nothing that would cost me." },
+        { id = "h_again3", text = "Want to know more? You'll get what I can spare and nothing that would cost me." },
       },
       choices = {
         { text = "What is it you send your students to Stormwind for?", next = "behest" },
@@ -451,7 +451,7 @@ P:NPC {
 
     xdwarf = {
       lines = {
-        { id = "xd_default", text = "Guilty. I'll tell you why, since you asked. Dwarves cut down my grove in Darkshore to shore up a trench, and every pair of dwarven boots I've seen since looks to me like it's measuring the ground for a shovel." },
+        { id = "xd_default", text = "Guilty, and since you asked, here is why. Dwarves cut down my grove in Darkshore to shore up a trench, and every pair of dwarven boots I've seen since looks to me like it's measuring the ground for a shovel." },
       },
       choices = {
         { text = "Dwarves farm and brew too. Barley doesn't grow in a mine.", next = "xdwarf_farm", fx = { align = { order = 1 } } },

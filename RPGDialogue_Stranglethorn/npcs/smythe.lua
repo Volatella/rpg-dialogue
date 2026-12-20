@@ -196,7 +196,7 @@ P:NPC {
       },
     },
     bruisers = {
-      lines = { { id = "br_default", text = "Big, green and very nearly honest, which is more than you can say for most of the port. Half of them can't read a word, so they bring me their wage slips and their sweethearts' letters, and in return nobody has tried to knife me in five years." } },
+      lines = { { id = "br_default", text = "Big, green and very nearly honest, and that puts them ahead of most of the port. Half of them can't read a word, so they bring me their wage slips and their sweethearts' letters, and in return nobody has tried to knife me in five years." } },
       choices = {
         { text = "You read their love letters for them?", next = "bruisers_letters" },
         { text = "Who else is up here?", next = "BACK" },
@@ -415,7 +415,7 @@ P:NPC {
       { id = "dp_gv", text = "You've been a poor sport, and I've witnessed it. Mind that." },
     },
     knows = {
-      { id = "tp_knows", text = "I know who owes whom on this landing, and what they swore to, and when. Ask me, and if it's not in my book, I'll tell you who's lying about it." },
+      { id = "tp_knows", text = "I know who owes whom on this landing, and what they swore to, and when. Ask me, and if it's not in my book, I can name who's lying about it." },
     },
     background = { { id = "tp_bg", text = "I was a purser's mate out of Stormwind until the Bloodsail took my ship, and then I was salvage, and now I'm a witness. It's been a strange sort of career.", next = "salvage" } },
     advice = { { id = "tp_ad", text = "Get it in writing, get it witnessed, and never sign anything a goblin hands you after dark." } },

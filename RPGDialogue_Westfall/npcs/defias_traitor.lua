@@ -65,7 +65,7 @@ P:NPC {
       },
     },
     xmage = {
-      lines = { { id = "xma_default", text = "They do: Pillagers, they call them, and they throw fire about like it costs nothing, which to them it doesn't. Where they learned it I never asked, but they've no love for Stormwind's towers, I'll tell you that for free." } },
+      lines = { { id = "xma_default", text = "They do: Pillagers, they call them, and they throw fire about like it costs nothing, which to them it doesn't. Where they learned it I never asked, but they've no love for Stormwind's towers, and that much is free." } },
       choices = {
         { text = "Then they've betrayed the craft as well as the kingdom.", next = "BACK", reply = "Betrayed it gladly, I'd say, and they'll tell you they had reasons. Most of them were turned away from the towers same as the masons were from their wages.", fx = { align = { order = 1 } } },
         { text = "Stormwind threw away a lot of good people. That's on the city.", next = "BACK", reply = "I'll not pretend otherwise, though it doesn't make me sleep any easier. The city left us, and then we left ourselves.", fx = { align = { order = -1 } } },

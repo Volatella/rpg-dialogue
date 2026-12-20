@@ -979,7 +979,7 @@ P:NPC {
     },
     x_st = {
       lines = {
-        { id = "xs1", text = "Warmly? We let them through our gates and into our temple, which is more than the elders would have done a century ago. Some of them still drop axes on our walkways." },
+        { id = "xs1", text = "Warmly? We let them through our gates and into our temple. The elders would never have allowed it a century ago. Some of them still drop axes on our walkways." },
       },
       choices = {
         { text = "Then teach them, and they'll learn your ways.", next = "BACK", reply = "Perhaps, though not quickly. Some of them never stop chopping things.", fx = { align = { order = -1 } } },

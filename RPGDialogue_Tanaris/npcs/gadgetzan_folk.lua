@@ -144,7 +144,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Not in the least, because gold is gold and a vault doesn't take sides. That's the whole point of Gadgetzan, friend: everyone's money is safe here, and so everyone's safe here, which is more than you can say for most places in Kalimdor." } },
+      lines = { { id = "xapala_default", text = "Not in the least, because gold is gold and a vault doesn't take sides. That's the whole point of Gadgetzan, friend: everyone's money is safe here, and so everyone's safe here. Try finding that anywhere else in Kalimdor." } },
       choices = {
         { text = "A neutral vault keeps the peace. That's worth respecting.", next = "BACK", reply = "You understand it, friend, and that's worth more than most deposits that come through my door.", fx = { align = { order = 1 } } },
         { text = "Some gold is bought with blood. You should care whose.", next = "BACK", reply = "Care costs extra, friend, and nobody's ever paid for it, so the vault stays blind and the peace stays kept.", fx = { align = { order = -1 } } },
@@ -199,7 +199,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid at the bank. Bears don't carry much gold, I'd have thought, but you're welcome to keep what you have here, safe behind the Bruisers." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Welcome to the bank, paladin. I'll keep your gold safe, friend, but I'll remind you that the Cartel's vault holds Horde gold too, and I won't hear any complaints about it." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Sulphur on your cuffs, friend, so I know your trade. I'll take your gold and keep it safe, but anything that glows, smokes or whispers stays out of my vault, by order of the Cartel." },
-        { id = "h_dd_rep", when = { reputation = { faction = "Gadgetzan", min = "revered" } }, text = "Ah, one of the Baron's very favourite customers, according to the books, and the books never lie, friend, which is more than I can say for the Baron. Your box is right where you left it, and I've personally checked the lock twice." },
+        { id = "h_dd_rep", when = { reputation = { faction = "Gadgetzan", min = "revered" } }, text = "Ah, one of the Baron's very favourite customers, according to the books, and the books never lie, friend, unlike a certain Baron. Your box is right where you left it, and I've personally checked the lock twice." },
       },
       again = {
         { id = "h_again", text = "Anything else, or shall I open your box? Opening's included, closing's included, and everything else is itemized." },
@@ -602,8 +602,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "They accept a beast that stands still and does not stare, which is more than most hunters manage. The dwarf's gryphons across the yard have learned it too, and so we keep the peace, birds and beasts and two flight masters both." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They accept a beast that stands still and does not stare, which is more than most hunters manage. {pet} has good manners, I see, for it knows not to look a wind rider in the eye." },
+        { id = "xhuntcl_default", text = "They accept a beast that stands still and does not stare. Few hunters learn that. The dwarf's gryphons across the yard have learned it too, and so we keep the peace, birds and beasts and two flight masters both." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They accept a beast that stands still and does not stare, and few hunters' beasts do. {pet} has good manners, I see, for it knows not to look a wind rider in the eye." },
       },
       choices = {
         { text = "Respect the old beasts' ways, and they'll respect yours.", next = "BACK", reply = "Wise words. The old beasts have been in this land longer than the Horde, and they know more about it than we do.", fx = { align = { honor = 1 } } },

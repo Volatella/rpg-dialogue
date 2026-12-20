@@ -751,7 +751,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = { { id = "xlock_default", text = "They wanted a crest wi' a burnin' eye, an' the whole Commons asked if the Legion had come back. They settled on a black candle after a week o' shoutin', an' folk calmed down, which is what a good crest should help them do." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They wanted a crest wi' a burnin' eye, an' the whole Commons asked if the Legion had come back, an' wi' yer demon starin' at my sketches I'm wonderin' the same myself. They settled on a black candle after a week o' shoutin', an' folk calmed down, which is more than I can say for my nerves this minute." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They wanted a crest wi' a burnin' eye, an' the whole Commons asked if the Legion had come back, an' wi' yer demon starin' at my sketches I'm wonderin' the same myself. They settled on a black candle after a week o' shoutin', an' folk calmed down. My nerves are another matter this minute." },
       },
       choices = {
         { text = "A crest should reassure folk. I'll choose something modest.", next = "BACK", reply = "That's sense, an' the Commons will thank ye for it, for they've only just stopped lookin' over their shoulders after the last one.", fx = { align = { light = 1 } } },

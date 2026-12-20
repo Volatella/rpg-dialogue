@@ -541,7 +541,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hungry, or here to learn? Pick one." },
     { id = "g_hello", text = "Hungry, or here to learn? I can help with both, though the second takes longer." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you're back. Did the last recipe go well, or did the smoke give you away?" },
-    { id = "g_cook", when = { profession = "Cooking" }, text = "A cook! Come in, come in, there's always room at this fire for another." },
+    { id = "g_cook", when = { profession = "Cooking" }, text = "A cook! Sit, sit, there's always room at this fire for another." },
   },
 
   notice = {
@@ -639,7 +639,7 @@ P:NPC {
     },
 
     small = {
-      lines = { { id = "sm_default", text = "Small, perhaps, but you'll use it every day of your life, which is more than I can say for most of what they teach on the Warrior's Terrace. And a good meal has ended more quarrels than any blade I know of." } },
+      lines = { { id = "sm_default", text = "Small, perhaps, but you'll use it every day of your life, and most of what they teach on the Warrior's Terrace can't claim that. And a good meal has ended more quarrels than any blade I know of." } },
       choices = { { text = "I'll take your word for it.", next = "BACK" } },
     },
     w_own = {
@@ -824,7 +824,7 @@ P:NPC {
       lines = { { id = "dr_woke2", text = "Not at first, and I am not ashamed to say it, because the Dream is the world as it should have been. Then I saw the young Sentinels on the slopes of Hyjal, and I understood what our sleeping had cost them." } },
       choices = {
         { text = "The Dream's watch was worth the cost.", next = "BACK", reply = "I want to believe it, and I tell my students so, though I tell them more quietly than I once did.", fx = { align = { order = 1 }, opinion = { druids = "admire" } } },
-        { text = "The Circle should never have slept so long.", next = "BACK", reply = "You may be right, and the Sentinels would agree with you. I try to be awake for both of us now.", fx = { align = { order = -1 }, opinion = { druids = "wary" } } },
+        { text = "The Circle should never have slept so long.", next = "BACK", reply = "You may be right, and the Sentinels have said so for years. I try to be awake for both of us now.", fx = { align = { order = -1 }, opinion = { druids = "wary" } } },
         { text = "Let me ask you about something else, shan'do.", next = "BACK" },
       },
     },
@@ -1056,7 +1056,7 @@ P:NPC {
   start = "hello",
   nodes = {
     loud = {
-      lines = { { id = "lo_default", text = "By day it's a forge with shouting, and I asked for somewhere else. But the Sentinels wanted the owls near, for luck, and so I have this corner behind Cylania's racks where the clatter is least. The birds have learned to sleep through Sildanair's recruits, which is more than I have." } },
+      lines = { { id = "lo_default", text = "By day it's a forge with shouting, and I asked for somewhere else. But the Sentinels wanted the owls near, for luck, and so I have this corner behind Cylania's racks where the clatter is least. The birds have learned to sleep through Sildanair's recruits. I never have." } },
       choices = {
         { text = "The owls deserve peace in the day.", next = "BACK", reply = "They do. Thank you.", fx = { align = { light = 1 } } },
         { text = "Owls should be trained to wake at any time.", next = "BACK", reply = "They will remember you said that.", fx = { align = { light = -1 } } },
@@ -1125,7 +1125,7 @@ P:NPC {
     },
 
     care = {
-      lines = { { id = "ca_default", text = "Let it sleep in the day and hunt at night, and don't keep it in a cage, whatever the humans tell you. Speak to it gently and it will come back to you, which is more than most companions do." } },
+      lines = { { id = "ca_default", text = "Let it sleep in the day and hunt at night, and don't keep it in a cage, whatever the humans tell you. Speak to it gently and it will come back to you, as few companions do." } },
       choices = {
         { text = "What do they eat?", next = "eat" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1186,7 +1186,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Fresh from the lake, friend, and I'll tell you true which it is." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Fresh from the lake, friend, and I'll be straight about which it is." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Fresh from the lake, or yesterday. Pay and find out." },
     { id = "g_hello", text = "Fresh from the lake this morning, or from Rut'theran yesterday. I'll tell you which, if you ask." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more? The fish haven't changed, and neither have I." },
@@ -1315,7 +1315,7 @@ P:NPC {
     advice = { { id = "tp_advice", text = "Buy the lake fish in the morning and the sea fish by noon, and never either one at dusk, whoever is selling." } },
     background = { { id = "tp_bg", text = "I sell fish in the Temple Gardens. I used to do something louder." } },
     warsong = { { id = "tp_warsong", text = "The orcs who cut the trees in Ashenvale. I've seen enough of them for one lifetime, and ours are long." } },
-    _none = { { id = "tp_none", text = "No idea, friend. Ask me which fish are fresh, and I'll tell you true." } },
+    _none = { { id = "tp_none", text = "No idea, friend. Ask me which fish are fresh, though; that I always answer honestly." } },
   },
 }
 
@@ -3050,7 +3050,7 @@ P:NPC {
       },
       choices = {
         { text = "Kindness makes better cooks than scolding does.", next = "BACK", reply = "So he holds, and the terrace eats well on it.", fx = { align = { order = -1 } } },
-        { text = "A burnt loaf should be called a burnt loaf.", next = "BACK", reply = "Eladriel, across the way, would agree with you. Her students are quicker, and they cry more.", fx = { align = { order = 1 } } },
+        { text = "A burnt loaf should be called a burnt loaf.", next = "BACK", reply = "Eladriel, across the way, teaches exactly that. Her students are quicker, and they cry more.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -4706,7 +4706,7 @@ P:NPC {
       },
       choices = {
         { text = "What does Denalan grow at the lake?", next = "w_pot2" },
-        { text = "You talk about it like a friend.", next = "BACK", reply = "A friend of a sort, yes. It has never once complained, which is more than I can say for my customers." },
+        { text = "You talk about it like a friend.", next = "BACK", reply = "A friend of a sort, yes. It has never once complained. My customers can't say the same." },
       },
     },
     w_pot2 = {

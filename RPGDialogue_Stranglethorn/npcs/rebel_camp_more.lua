@@ -19,7 +19,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again. You're in my ledger, and you're in it on the good page, which is more than most can say." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again. You're in my ledger, and you're in it on the good page. Most folk aren't." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Let me find you. You're in my ledger, and I'm still deciding which page to put you on, so mind yourself." },
     { id = "g_default", text = "Name and business, please, and spell the name, because I've had three Thomases this month and I'm not having a fourth." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again. You're in my ledger, so you're welcome, more or less." },

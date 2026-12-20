@@ -81,7 +81,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind, then.", next = "BACK" } },
     },
     op_tithe_3 = {
-      lines = { { id = "op_tithe_r3", text = "You've found a thought I hadn't had, and I've had most of them, sitting here. The Militia eat what they're given and say thank you, which is more than Stormwind Keep ever did." } },
+      lines = { { id = "op_tithe_r3", text = "You've found a thought I hadn't had, and I've had most of them, sitting here. The Militia eat what they're given and say thank you. Stormwind Keep never did." } },
       choices = { { text = "Let me take this another way, then.", next = "BACK" } },
     },
     xdsham = {
@@ -185,7 +185,7 @@ P:NPC {
       },
       choices = {
         { text = "The crown failed you. I'm ashamed of it.", next = "BACK",
-          reply = "Don't be ashamed, be useful, because shame never weeded a field. But I thank you for saying it, which is more than the last city man did.",
+          reply = "Don't be ashamed, be useful, because shame never weeded a field. But I thank you for saying it; the last city man never did.",
           fx = { align = { order = -1 }, opinion = { westfall = "abandoned" } } },
         { text = "The crown has a war's debts to pay. It isn't simple.", next = "BACK",
           reply = "Nothing's simple to a man with a full belly. Come back and tell me that in a dry month, and we'll see how simple you find it.",

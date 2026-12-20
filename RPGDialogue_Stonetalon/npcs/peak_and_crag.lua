@@ -166,7 +166,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I kept the stores at Astranaar before the Keeper asked for someone up here. The view is better, and the work is the same." } },
     advice = { { id = "tp_ad", text = "Carry water from the Peak. The springs below taste of ash." } },
-    sentinels = { { id = "tp_sent", text = "They keep the Peak safe and pay for their bread on time, which is more than the druids manage." } },
+    sentinels = { { id = "tp_sent", text = "They keep the Peak safe and pay for their bread on time, and the druids never do." } },
     _none = { { id = "tp_none", text = "No idea. Ask Faralia; everyone tells the innkeeper things they'd never tell a trader." } },
   },
 }
@@ -667,7 +667,7 @@ P:NPC {
       narr = "She crumbles a dry clod of earth between her fingers and lets it fall.",
       lines = { { id = "g1_default", text = "They fell the old trees of the Charred Vale and Windshear Crag for timber and burn what they cannot sell. The land is choking on their smoke, and the creatures of the forest grow sick and maddened from it." } },
       choices = {
-        { text = "Then the Venture Company must be driven out.", next = "BACK", reply = "Many of the Circle would agree with you, and the Sentinels more so. Speak to them, if you mean it.", fx = { align = { order = -1 } } },
+        { text = "Then the Venture Company must be driven out.", next = "BACK", reply = "Many of the Circle think so, and the Sentinels more so. Speak to them, if you mean it.", fx = { align = { order = -1 } } },
         { text = "Their timber feeds people, too. There's a balance.", next = "BACK", reply = "Balance is not one side taking everything, stranger. Still, I take your meaning.", fx = { align = { order = 1 } } },
       },
     },

@@ -307,7 +307,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "They cough every morning and they fight me when I steer them north over Jaedenar. Bloodvenom Post was built for the Horde's business here, and I do that business, but I'll tell you plain that if your Earth Mother could clear this sky, my beasts would thank her before I did." } },
+      lines = { { id = "xdruid_default", text = "They cough every morning and they fight me when I steer them north over Jaedenar. Bloodvenom Post was built for the Horde's business here, and I do that business, but plainly, if your Earth Mother could clear this sky, my beasts would thank her before I did." } },
       choices = {
         { text = "Then I'll help cleanse it. The beasts shouldn't suffer for us.", next = "BACK", reply = "Good. Clean that forest and my beasts will stop screaming every time we fly over it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Horde has its business here. The beasts will manage.", next = "BACK", reply = "The Horde has its business, aye, and I'll do it. But the beasts aren't the Horde's to waste.", fx = { align = { light = -1 } } },

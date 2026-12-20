@@ -17,7 +17,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Come in, friend! I saved dry socks for you, and a good torch." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come in. Bread, rope, torches. Pay, please." },
-    { id = "g_shop", text = "Come in, come in! Bread, flasks, rope and torches, and dry socks, which you'll want in this marsh." },
+    { id = "g_shop", text = "Come on in! Bread, flasks, rope and torches, and dry socks, which you'll want in this marsh." },
     { id = "g_back", when = { metBefore = true }, text = "There you are again! Still keeping your feet dry, I hope?" },
   },
 
@@ -557,7 +557,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Now and then, and they're always polite, unlike the sailors, though yours is the first to bring its demon to the counter. Hans won't serve you, but a blade's a blade, so I'll sell you what you like, if you'd just ask it to stop breathing on the whetstone." },
       },
       choices = {
-        { text = "You should ask. A smith shares the blame for his blades.", next = "BACK", reply = "Maybe I should, and maybe I will, now you've said it. Hans would agree with you, I think.", fx = { align = { order = 1 } } },
+        { text = "You should ask. A smith shares the blame for his blades.", next = "BACK", reply = "Maybe I should, and maybe I will, now you've said it. Hans has said as much, I think.", fx = { align = { order = 1 } } },
         { text = "You're right. A blade's a blade, Piter.", next = "BACK", reply = "Good. I'll not lose sleep over it. Thank you for not judging me, friend.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

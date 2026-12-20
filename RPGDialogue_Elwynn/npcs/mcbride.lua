@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_dusk", when = { timeOfDay = "dusk" }, text = "Quietly, recruit. The brothers are at their prayers." },
     { id = "g_count", when = { questObjective = { TODO_QUEST("Kobold Camp Cleanup"), left = { min = 1 } } }, text = "Your kobold count's not done yet, recruit." },
     { id = "g_echo", when = { questObjective = { TODO_QUEST("Skirmish at Echo Ridge"), left = { min = 1 } } }, text = "The kobolds in Echo Ridge Mine won't clear themselves, recruit." },
-    { id = "g_away", when = { away = 14 }, text = "Gone {away}, recruit, and you came back on your own feet. That's more than I can say for some." },
+    { id = "g_away", when = { away = 14 }, text = "Gone {away}, recruit, and you came back on your own feet. Some don't." },
     { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "You've been gone {away}, and you don't walk like a recruit any longer. I'll keep calling you one, mind, because that's my privilege." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've come a long way from the kobold camps since we last spoke, recruit. Northshire trained you well, and I'll take a little of the credit." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "A report reached me that someone in the valley caught you in a lie, recruit. Report to me straight, because a soldier who lies in his reports gets people killed." },
@@ -67,7 +67,7 @@ P:NPC {
       lines = { { id = "xpt_mcbride_default", text = "At length, and they'll also want you to stay for vespers. My own concern is simpler: so long as there are kobolds in Echo Ridge and Defias in the vineyards, I'll welcome anyone who can hold a blade." } },
       choices = {
         { text = "The monks' prayers do as much good as any blade.", next = "BACK", reply = "I'd never say otherwise in their hearing. But prayer doesn't stand watch on the vineyard wall at night, recruit, and my guards do.", fx = { align = { light = 1 } } },
-        { text = "Blades keep the abbey safe, Marshal. Prayer comes after.", next = "BACK", reply = "That's my view, though I'll thank you not to say it near Brother Sammuel. Keep your blade sharp and your mouth shut at vespers.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Blades keep the abbey safe, Marshal. Prayer comes after.", next = "BACK", reply = "That's my view, though don't say it near Brother Sammuel. Keep your blade sharp and your mouth shut at vespers.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },

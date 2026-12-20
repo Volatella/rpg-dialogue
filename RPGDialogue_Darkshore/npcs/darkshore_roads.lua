@@ -146,7 +146,7 @@ P:NPC {
     stay = {
       lines = { { id = "st_default", text = "Elissa will be cross, I know, and she'll be right to be. But the day I leave will be the day they do something worth seeing, and I'll have missed it." } },
       choices = {
-        { text = "Duty first. A report late is a report wasted.", next = "BACK", reply = "You are probably right, and Elissa would agree with you. I will send the report, and stay a little longer anyway.", fx = { align = { order = 1 } } },
+        { text = "Duty first. A report late is a report wasted.", next = "BACK", reply = "You are probably right, and Elissa would say so too. I will send the report, and stay a little longer anyway.", fx = { align = { order = 1 } } },
         { text = "You're right to stay. Trust your instincts.", next = "BACK", reply = "I hoped you would say so, though Elissa will be cross with both of us. I want to see what they do when they think no one is watching.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -314,7 +314,7 @@ P:NPC {
     pity = {
       lines = { { id = "pi_default", text = "Some days I do, because plenty of them were only servants and scribes who never chose anything. Other days I remember what Azshara's court did to the rest of us and I can't find much pity at all." } },
       choices = {
-        { text = "Servants or not, they shared the blame.", next = "BACK", reply = "Perhaps they did, and the Sentinels would agree with you. Still, I cannot help pitying the scribes.", fx = { align = { light = -1 }, learn = { "highborne" } } },
+        { text = "Servants or not, they shared the blame.", next = "BACK", reply = "Perhaps they did, and the Sentinels judge them so. Still, I cannot help pitying the scribes.", fx = { align = { light = -1 }, learn = { "highborne" } } },
         { text = "The dead deserve rest, whatever they did.", next = "BACK", reply = "I suppose, though the ruins will not let them have it. Some nights I hear them weeping from the road.", fx = { align = { light = 1 }, learn = { "highborne" } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },

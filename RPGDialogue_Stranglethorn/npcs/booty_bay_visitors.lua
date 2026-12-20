@@ -285,7 +285,7 @@ P:NPC {
     { id = "g_default", text = "Ah, a scholar! I can always tell, it's in the eyes, so step over and browse, and mind the ink, because it's still wet." },
     { id = "g_back", when = { metBefore = true }, text = "My favourite scholar returns! I've restocked since you were here, and I've drawn three new maps, one of which is very nearly accurate." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, scholar, and I was startin' to think you'd followed one of my treasure maps, which I'd advise against, legally speaking." },
-    { id = "g_horde", when = { faction = "Horde" }, text = "Horde scholars are still scholars, and your gold reads the same as anybody's. Come in, come in, I've got scrolls in Orcish too, mostly." },
+    { id = "g_horde", when = { faction = "Horde" }, text = "Horde scholars are still scholars, and your gold reads the same as anybody's. Browse away; I've got scrolls in Orcish too, mostly." },
   },
 
   notice = {

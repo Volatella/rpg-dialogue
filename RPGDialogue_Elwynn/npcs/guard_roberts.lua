@@ -45,7 +45,7 @@ P:NPC {
     },
     d6_gold2 = {
       lines = {
-        { id = "d6_gold2_a", text = "Fair and tired, and he's been tired since the army sailed north. He'll give you a straight answer and a hard job, and he'll remember your name after, which is more than most officers bother with." },
+        { id = "d6_gold2_a", text = "Fair and tired, and he's been tired since the army sailed north. He'll give you a straight answer and a hard job, and he'll remember your name after, and most officers don't bother." },
       },
       choices = {
         { text = "Dughan sounds like a good man to know.", next = "BACK" },
@@ -128,7 +128,7 @@ P:NPC {
       },
       choices = {
         { text = "The truth. Don't send men chasing ghosts.", next = "BACK", reply = "The truth, then, and I'll take the barracks' jokes on the chin. Better they laugh at me than some poor lads go tramping round the hills after bandits who were never there.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Say it was the Defias. Pride's worth a small lie.", next = "BACK", reply = "Bless you for saying it, and I'll thank you not to tell Dughan otherwise. A man's got to keep some dignity when he's been beaten by a lake.", fx = { align = { honor = -1 } } },
+        { text = "Say it was the Defias. Pride's worth a small lie.", next = "BACK", reply = "Bless you for saying it, and Dughan needn't hear otherwise. A man's got to keep some dignity when he's been beaten by a lake.", fx = { align = { honor = -1 } } },
         { text = "I'd rather not get involved.", next = "BACK" },
       },
     },

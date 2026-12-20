@@ -17,7 +17,7 @@ P:NPC {
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you. I'll not count the axes when you're around, and that's saying something." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'm counting the axes twice tonight, and I'm watching you while I do it." },
-    { id = "g_prej", when = { prejudiced = true }, text = "Westfall, is it? I can hear it in how you talk, and I'll tell you now that I count the axes every night, and I've counted fewer since the Defias came up the road from your country." },
+    { id = "g_prej", when = { prejudiced = true }, text = "Westfall, is it? I can hear it in how you talk, so be warned that I count the axes every night, and I've counted fewer since the Defias came up the road from your country." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "Ah, you. I had you down as one of the Westfall lot who'd run off with my axes, and instead you've done more honest work for this camp than my own crew." },
     { id = "g_busy", text = "Make it quick, will you, because that order won't fill itself." },
     { id = "g_bundles", when = { questActive = TODO_QUEST("A Bundle of Trouble") }, text = "Do you have my bundles? Then why are you standing there talking?" },

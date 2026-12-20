@@ -444,7 +444,7 @@ P:NPC {
       lines = { { id = "xxledger_d", text = "Aye, a bit, if I'm honest. Ledgers never bit anyone. But someone had to lead these lads, and some say a quartermaster's got no business with a sword." } },
       choices = {
         { text = "You earned it. Anyone who serves can lead.", next = "BACK", reply = "Kind of you. I'll tell that to the next lieutenant who sneers at my handwriting.", fx = { align = { order = -1 } } },
-        { text = "Leave command to trained officers. Every man has his place.", next = "BACK", reply = "The generals would agree with you. I'll take my orders and keep my head down.", fx = { align = { order = 1 } } },
+        { text = "Leave command to trained officers. Every man has his place.", next = "BACK", reply = "Spoken like a general. I'll take my orders and keep my head down.", fx = { align = { order = 1 } } },
       },
     },
     xdwarf = {
@@ -1154,7 +1154,7 @@ P:NPC {
   topics = {
     cenarion_hold = { { id = "tp_xcenarion_hold", text = "The Hold is the Circle's last strong place in this desert." } },
     qiraji_silk = { { id = "tp_xqiraji_silk", text = "Strong as steel, light as leaves. The insects make it, and I make use of it." } },
-    ashenvale = { { id = "y_tp_ash", text = "Ashenvale is where I learned my craft. I miss its shade more than I can say." } },
+    ashenvale = { { id = "y_tp_ash", text = "Ashenvale is where I learned my craft. I miss its shade still." } },
     warden_haro = { { id = "y_tp_haro", text = "Haro forges and I sew. His tea could strip paint, but his blades are true." } },
     _none = { { id = "tp_none", text = "I do not know, traveller. Ask the Commander." } } },
 }
@@ -2380,7 +2380,7 @@ P:NPC {
     xallies = {
       lines = { { id = "xxallies_d", text = "The Alliance, curse them, and the Cenarion Circle, and the dragons, if the rumours are true. Some in Orgrimmar say we should fight alone, and some say this war needs every blade, whatever banner it carries." } },
       choices = {
-        { text = "This war needs every blade, even Alliance ones.", next = "BACK", reply = "Hmph. You sound like Thrall. He would agree with you, and I follow Thrall.", fx = { align = { honor = 1 } } },
+        { text = "This war needs every blade, even Alliance ones.", next = "BACK", reply = "Hmph. You sound like Thrall. He thinks as you do, and I follow Thrall.", fx = { align = { honor = 1 } } },
         { text = "The Horde needs no one. Let us win alone.", next = "BACK", reply = "Proud words. I like them, though I doubt the bugs will care whose hand kills them.", fx = { align = { honor = -1 } } },
       },
     },

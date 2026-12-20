@@ -329,7 +329,7 @@ P:NPC {
         { id = "ws_default", text = "In the Shen'dar Highlands our apprentices studied the new ley lines, and the Windshapers called them scars and tried to heal them shut, and people died on both sides over it. I've heard their version, and I don't need to hear it again." },
       },
       choices = {
-        { text = "Blood on both sides. Someone has to forgive first.", next = "BACK", reply = "You sound like Ysa'bel, and she's kinder than I am, but I'll think on it, which is more than I've promised anyone else on the subject.", fx = { affinity = -1, align = { honor = 1 } } },
+        { text = "Blood on both sides. Someone has to forgive first.", next = "BACK", reply = "You sound like Ysa'bel, and she's kinder than I am, but I'll think on it, and I've promised nobody else that much on the subject.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "They brought it on themselves. Don't apologise for it.", next = "BACK", reply = "I didn't intend to, and I'm glad someone from outside the High Order can see it plainly, because our own elders keep wringing their hands.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "two_orders" } } },
       },
@@ -548,7 +548,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know a little of where we came from, and less of where we're going. Ask, and I'll tell you what the books say." } },
+    knows = { { id = "tp_knows", text = "I know a little of where we came from, and less of where we're going. Ask, and I'll find what the books say." } },
     background = { { id = "tp_bg", text = "A scholar of the High Order, and my grandmother's granddaughter. The rest I'm still reading about." } },
     advice = { { id = "tp_ad", text = "Learn where you come from before someone else tells you. They'll always tell it worse." } },
     highborne = { { id = "tp_hb", text = "Brilliant, proud, and very nearly the end of the world. I'm trying to decide how much of that I inherited." } },

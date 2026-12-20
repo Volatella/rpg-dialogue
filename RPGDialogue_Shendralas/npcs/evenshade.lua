@@ -825,7 +825,7 @@ P:NPC {
     scourge = { { id = "tp_scourge", text = "The Magram's dead are crude work, and I have heard that in the far north there is a far greater master of the craft. I have no wish to meet him, nor to compare notes." } },
     _none = { { id = "tp_none", text = "I have read most of the library below, and I do not recall that being in it. Perhaps it was in one of the volumes the satyrs burned." } },
     regard = {
-      { id = "rg_1", text = "You listen to an old scholar's long sentences without fidgeting, which is more than my own people have managed in the last thousand years. I find that I look forward to your visits." },
+      { id = "rg_1", text = "You listen to an old scholar's long sentences without fidgeting. My own people have not managed that in the last thousand years. I find that I look forward to your visits." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You have done Eldre'Thalas more good in a few seasons than I have managed in ten thousand years, and you never once asked why I did not. I am grateful, and a little ashamed." },
       { id = "rg_tone", when = { fondness = "tone" }, text = "You speak with courtesy, and courtesy is the last thing my people still value after everything else was lost. It is good to hear it again on this hill." },
       { id = "rg_honor", when = { fondness = "alignment", alignment = { axis = "honor", min = 30 } }, text = "You tell the truth even when it costs you, {name}. I watched too many of my peers choose the pleasant lie, and I find your honesty more precious than any tome in the library." },

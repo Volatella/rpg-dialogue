@@ -356,7 +356,7 @@ P:NPC {
     third = "{name} met Corbett Schneider, who runs deliveries for the Canal Tailor and Fit Shop.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, friend! Walk a bit with me, and I'll tell you what Rema's sewing this week." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, friend! Walk a bit with me, and hear what Rema's sewing this week." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Afternoon. Forgive me if I don't stop, for I've parcels to carry and no wish to chat." },
     { id = "g_default", text = "Good day, good day! Forgive me if I keep walking, for I've a parcel for Harlan Bagley and a wife who counts the minutes." },
     { id = "g_back", when = { metBefore = true }, text = "Hullo again! I'm on my way home this time, with any luck." },

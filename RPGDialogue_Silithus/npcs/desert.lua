@@ -473,7 +473,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Stay right where you are, stranger, and tell me who sent you." },
-    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you, back already. Come in, come in, and keep away from the cave mouth." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you, back already. Come in, then, and keep away from the cave mouth." },
     { id = "g_purpose", when = { questDone = TODO_QUEST("A Terrible Purpose") }, text = "Any word from the Circle? Have they burned the camps yet? I've been sleeping better, a little." },
   },
 
@@ -488,7 +488,7 @@ P:NPC {
   nodes = {
     op_cult = {
       lines = {
-        { id = "opc_q", text = "You know what I left behind me. Now I'll tell you what keeps me up at night, which is everyone else: what do you think of the Twilight's Hammer?" },
+        { id = "opc_q", text = "You know what I left behind me. Now here's what keeps me up at night, which is everyone else: what do you think of the Twilight's Hammer?" },
       },
       choices = {
         { text = "Madmen. The whole cult should be put down.", next = "op_cult_r1", fx = { affinity = 1, align = { light = -1 }, opinion = { twilights_hammer = "hate" } } },
@@ -562,7 +562,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Robes, a medallion, and the patience to chant at nothing for hours on end, which is more than I ever had. Get the words wrong once and they'll know you, so a rogue had best be a quick study." } },
+      lines = { { id = "xrogue_default", text = "Robes, a medallion, and the patience to chant at nothing for hours on end, and I never had that. Get the words wrong once and they'll know you, so a rogue had best be a quick study." } },
       choices = {
         { text = "A good disguise is worth a hundred swords.", next = "BACK", reply = "Worth a hundred, and if you need help with the chant, I can teach you the first verse, though I always forgot the second.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd rather face them openly than chant for them.", next = "BACK", reply = "Openly? Oh, you're braver than I'll ever be, and I'd only ask you not to mention where you heard about the camp.", fx = { align = { honor = 1 } } },

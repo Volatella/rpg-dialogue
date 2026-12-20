@@ -361,7 +361,7 @@ P:NPC {
       { id = "dp_gv", text = "You've given me cause to doubt you, and I've no patience for doubt on this bridge." },
     },
     knows = {
-      { id = "tp_knows", text = "Standing at this bridge all day, you hear a fair bit from the folk passing over. Ask me about any of this, and I'll tell you what I know." },
+      { id = "tp_knows", text = "Standing at this bridge all day, you hear a fair bit from the folk passing over. Ask me about any of this, and you're welcome to what I know." },
     },
     background = { { id = "tp_bg", text = "I'm Stormwind Army, and I go where I'm posted. I've been posted to this bridge, so this bridge is where you'll find me." } },
     advice = { { id = "tp_ad", text = "Don't follow the river north alone, because two good men did, on my orders." } },

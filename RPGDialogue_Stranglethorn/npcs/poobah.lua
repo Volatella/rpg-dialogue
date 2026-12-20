@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back! By the Earth Mother, I knew you would. Sit, and I'll tell you my latest message." },
+    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back! By the Earth Mother, I knew you would. Sit, and hear my latest message." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. I've written a bottle about you, and it's not flattering." },
     { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Message in a Bottle") } }, text = "Have you come to free me? Please say that you have, by the Earth Mother, because I've run out of bottles." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Message in a Bottle") }, metBefore = true }, text = "You've returned! Is that gorilla king dealt with yet, or have you simply come to admire my predicament?" },
@@ -123,7 +123,7 @@ P:NPC {
         { id = "ph_default", text = "Whatever you believe, I'm the one in the cage with the good manners, and he's the one eating fruit with his feet. That's what royalty comes down to, in the end." },
       },
       choices = {
-        { text = "Titles matter. You should be treated as one.", next = "BACK", reply = "You're kind to say it, and my mother would agree with you. Mukla, sadly, does not, and he has the key and the bigger arms.", fx = { align = { order = 1 } } },
+        { text = "Titles matter. You should be treated as one.", next = "BACK", reply = "You're kind to say it, and my mother thinks so too. Mukla, sadly, does not, and he has the key and the bigger arms.", fx = { align = { order = 1 } } },
         { text = "Titles mean nothing on an island like this.", next = "BACK", reply = "Nothing! They're all I have left out here besides a cage and a bottle, so I'll thank you to let me keep mine. The Earth Mother made me a princess and I intend to stay one.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

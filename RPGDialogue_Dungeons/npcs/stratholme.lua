@@ -99,7 +99,7 @@ P:NPC {
     },
     au_af_dawn = {
       lines = {
-        { id = "auad_default", text = "They take anyone who will stand against the Scourge, living or not, which is more than the old order could say. I would be one paladin among many there, and after so long alone, that sounds almost like rest." },
+        { id = "auad_default", text = "They take anyone who will stand against the Scourge, living or not, and the old order never could. I would be one paladin among many there, and after so long alone, that sounds almost like rest." },
       },
       choices = {
         { text = "I hope you find it.", next = "BACK", reply = "So do I. Now, the Baron first.", fx = { affinity = 1 } },

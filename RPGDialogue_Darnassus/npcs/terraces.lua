@@ -229,7 +229,7 @@ P:NPC {
     },
     war2 = {
       lines = {
-        { id = "w2b_default", text = "The druids counsel balance, which is an easy thing to counsel from the Enclave. Mathrengyl Bearwalker will tell you that a forest defended in hatred grows back crooked, and I'll tell you every orc we spare comes back with an axe, so hear him out and then tell me which of us sleeps better." },
+        { id = "w2b_default", text = "The druids counsel balance, which is an easy thing to counsel from the Enclave. Mathrengyl Bearwalker will tell you that a forest defended in hatred grows back crooked, and I say every orc we spare comes back with an axe, so hear him out and then tell me which of us sleeps better." },
       },
       choices = {
         { text = "Restraint kept the forest alive for ten thousand years.", next = "BACK",
@@ -330,7 +330,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "Reports cross my table from every border we hold. Ask, and I'll tell you what isn't sealed." } },
+    knows = { { id = "tp_knows", text = "Reports cross my table from every border we hold. Ask, and you'll have whatever isn't sealed." } },
     background = { { id = "tp_bg", text = "I command Sentinels. I've done it a long while, and I'll do it until someone better comes along." } },
     advice = { { id = "tp_ad", text = "Report what you saw, not what you think it meant. I can do the thinking." } },
     sentinels = { { id = "tp_sentinels", text = "We are the walls of Darnassus and the eyes of Ashenvale. Every one of us is needed, and every one we lose is felt." } },
@@ -700,7 +700,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "The Terrace hears what the patrols bring back. Ask, and I'll tell you if it's worth repeating." } },
+    knows = { { id = "tp_knows", text = "The Terrace hears what the patrols bring back. Ask, and I'll judge whether it's worth repeating." } },
     background = { { id = "tp_bg", text = "I train warriors and test the ones who think they're ready, and most of them aren't, yet." } },
     advice = { { id = "tp_ad", text = "Plant your feet before you swing, because everything else a warrior does comes from the ground up." } },
     centaur = { { id = "tp_centaur", text = "Centaur hit like a charging saber and keep coming. Brace your shield and let the earth carry their weight, not your arm." } },
@@ -730,7 +730,7 @@ P:NPC {
       text = "A human on the Warrior's Terrace! Tell me, do you know a good smith in Stormwind? I've a question about tempering that no kaldorei can answer." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "mathiel_human_soft" }, priority = 10,
       text = "My human friend! I've been telling the Terrace about you, and only one of my sisters has rolled her eyes." },
-    { id = "g_smith", text = "Come in, come in! Mind the coals; they bite harder than they look." },
+    { id = "g_smith", text = "Welcome to the forge! Mind the coals; they bite harder than they look." },
     { id = "g_back", when = { metBefore = true }, text = "There's a familiar face! Your gear holding up? Let me look at the edges." },
   },
 
@@ -772,7 +772,7 @@ P:NPC {
           reply = "Yes, that's exactly it, and I wish more of my people understood it.",
           fx = { align = { order = 1 }, opinion = { humans = "respect" } } },
         { text = "A thing made to break is careless, however strong.", next = "BACK",
-          reply = "There's truth in that, and my teacher would agree with you. I still think the work has its own kind of beauty.",
+          reply = "There's truth in that, and my teacher used to say the same. I still think the work has its own kind of beauty.",
           fx = { align = { order = -1 }, opinion = { humans = "careless" } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1075,7 +1075,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "A smith hears all sorts while the iron heats. Ask, and I'll tell you what came through the forge." } },
+    knows = { { id = "tp_knows", text = "A smith hears all sorts while the iron heats. Ask what came through the forge, then." } },
     background = { { id = "tp_bg", text = "I mend, I make, and I write long letters to dwarves about folding steel." } },
     advice = { { id = "tp_ad", text = "Have your gear seen to before it breaks, not after. It's cheaper, and you'll still be alive." } },
     gnomeregan = { { id = "tp_gnomeregan", text = "Klockmort's old home, overrun now. He writes about it as if it were a friend who'd fallen ill." } },
@@ -1532,7 +1532,7 @@ P:NPC {
         { id = "ka_default", text = "The Cenarion Circle wants explorers for the crater beyond Gadgetzan, and Feathermoon wants heroes for the old elven ruins in Feralas. There's never been a better time to be brave on our own continent." },
       },
       choices = {
-        { text = "Our own continent comes first.", next = "BACK", reply = "The Cenarion Circle would agree with you. Un'Goro and Feralas are our own concern.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Our own continent comes first.", next = "BACK", reply = "Spoken like the Cenarion Circle. Un'Goro and Feralas are our own concern.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "I'll go wherever the reward is.", next = "BACK", reply = "Oh, there's plenty of that, and plenty of coin besides. Feralas alone could keep you busy for a year.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
         { text = "What's in the Feralas ruins?", next = "kalimdor2" },
       },
@@ -1566,7 +1566,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "A crier knows a little of everything and the whole of nothing. Ask, and I'll tell you the latest." } },
+    knows = { { id = "tp_knows", text = "A crier knows a little of everything and the whole of nothing. Ask, and the latest is yours." } },
     background = { { id = "tp_bg", text = "I'm the crier. I walk, I call, and I make sure nobody can say they weren't told." } },
     advice = { { id = "tp_ad", text = "Listen to the proclamations, hero. Many a great adventure in Azeroth began with somebody shouting." } },
     rumors = { { id = "tp_rumors", text = "Officially, I only cry what's sealed and signed. Unofficially, the Sentinels say Ashenvale is busier than they'd like." } },
@@ -1934,7 +1934,7 @@ P:NPC {
         { id = "h_magecl", when = { ["not"] = { questDone = TODO_QUEST("Mortality Wanes") }, class = "MAGE", faction = "Alliance" }, text = "Heralath always said that a mage could send a letter across the sea in a heartbeat. Is that true, or is he teasing me again?" },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "My Heralath was no warrior, only a scholar, and I wish now that someone like you had gone south with him." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Heralath used to say hunters were the only people who understood how much there is to learn just by watching." },
-        { id = "h_lockcl", when = { ["not"] = { questDone = TODO_QUEST("Mortality Wanes") }, class = "WARLOCK", faction = "Alliance" }, text = "You've a cold look about you. If you mean to offer me some dark way of finding Heralath, I'll tell you now that I'd rather keep waiting." },
+        { id = "h_lockcl", when = { ["not"] = { questDone = TODO_QUEST("Mortality Wanes") }, class = "WARLOCK", faction = "Alliance" }, text = "You've a cold look about you. If you mean to offer me some dark way of finding Heralath, know now that I'd rather keep waiting." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Razorfen", min = 30 } },
           text = "You've fought the quilboar of the Razorfen, from the look of you, and a great many of them. Heralath went south to understand them, and I wonder sometimes whether understanding them was ever possible." },
         { id = "h_dshaman", when = { ["not"] = { questDone = TODO_QUEST("Mortality Wanes") }, class = "SHAMAN", faction = "Alliance" }, text = "My husband Heralath went south to study the quilboar, shaman, so if your spirits have any word of him, please, Elune keep you, tell me." },
@@ -2069,7 +2069,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Cloth, mostly, because Telonis says leather is for people who get stabbed, and priests are supposed to stand behind the people who get stabbed. But I've seen priestesses come back from Ashenvale with their robes in ribbons, so I wonder whether he's right." } },
       choices = {
         { text = "My faith is armor enough, Darianna.", next = "BACK", reply = "I am sure it is, but Telonis says a little cloth never hurts. Faith and cloth together, perhaps?", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A good leather jerkin would serve me better than faith.", next = "BACK", reply = "Telonis would agree with you, I think, though he would never say so to a priest. I will tell him you said it.", fx = { align = { light = -1 } } },
+        { text = "A good leather jerkin would serve me better than faith.", next = "BACK", reply = "Telonis thinks so too, I suspect, though he would never say so to a priest. I will tell him you said it.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

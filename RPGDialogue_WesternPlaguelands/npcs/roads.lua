@@ -13,7 +13,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back so soon, dearie? Come in, come in, and mind the bones. I've a little something brewing that I think you'll like." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back so soon, dearie? In you come, and mind the bones. I've a little something brewing that I think you'll like." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Come in if you must, dearie, but mind the bones, because there's always room for more of them." },
     { id = "g_hut", text = "Come in, come in, and mind the bones by the door; they're nobody you'd know." },
     { id = "g_back", when = { metBefore = true }, text = "Back so soon, dearie? Either my work pleased you or it frightened you, and I'm not sure which I'd prefer." },

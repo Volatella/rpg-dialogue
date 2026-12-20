@@ -502,7 +502,7 @@ P:NPC {
       },
     },
     druids_argue = {
-      lines = { { id = "da_default", text = "Whether Teldrassil is growing as it should, mostly, and whether to say so out loud. I keep beasts, not opinions, but I'll tell you that the sabers sleep badly on the nights the Circle argues longest." } },
+      lines = { { id = "da_default", text = "Whether Teldrassil is growing as it should, mostly, and whether to say so out loud. I keep beasts, not opinions, but know this: the sabers sleep badly on the nights the Circle argues longest." } },
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "teldrassil" } } } },
     },
     lost = {
@@ -717,7 +717,7 @@ P:NPC {
       },
     },
     portal_well = {
-      lines = { { id = "pwe_default", text = "I'm not going to answer that, and I'd thank you not to ask anyone else either. The water was very cold, and very holy, and I was very sorry." } },
+      lines = { { id = "pwe_default", text = "I'm not going to answer that, and kindly don't ask anyone else either. The water was very cold, and very holy, and I was very sorry." } },
       choices = { { text = "Your secret's safe with me. Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     watched = {

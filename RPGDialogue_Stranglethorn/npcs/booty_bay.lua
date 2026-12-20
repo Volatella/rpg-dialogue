@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "revilgaz_human_soft" }, priority = 10,
       text = "Ah, the human who settles accounts. Come up and stand where I can see you, friend; you're the only one of your kind in my ledger with a clean page." },
     { id = "g_op_trolls", when = { gossip = { topic = "trolls", stance = "hate" } }, text = "My Bruisers tell me you called the trolls savages, and to the Zandalari emissary's face. Brave of you, friend, and bad for business, so next time do it outside my harbor." },
-    { id = "g_op_venture", when = { opinion = { topic = "venture_company", stance = "useful" } }, text = "Ah, my friend with an eye for cheap lumber! Come in, come in; a person who knows a bargain is always welcome on my balcony." },
+    { id = "g_op_venture", when = { opinion = { topic = "venture_company", stance = "useful" } }, text = "Ah, my friend with an eye for cheap lumber! Pull up a chair; a person who knows a bargain is always welcome on my balcony." },
     { id = "g_balcony", text = "From this balcony I can count every ship in the cove and most of the coins coming off them, and my time up here runs about a gold piece a minute. So state your business, friend, and keep it profitable." },
     { id = "g_back", when = { metBefore = true }, text = "A returning customer? Good, good; repeat business is the only kind I trust, and it's the only kind that pays the overhead." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde colors on my balcony? That doesn't trouble me in the least, pal, because gold doesn't wear a tabard and neither does my ledger." },
@@ -539,7 +539,7 @@ P:NPC {
   persuade = {
     admire = {
       success = {
-        { id = "s1", text = "Flattery's the one commodity I'll take delivery of without checking the weight, friend, and yours came in at a decent grade. I've marked you up a line in the ledger, which is more than most visitors to this balcony ever manage." },
+        { id = "s1", text = "Flattery's the one commodity I'll take delivery of without checking the weight, friend, and yours came in at a decent grade. I've marked you up a line in the ledger, and most visitors to this balcony never get that far." },
         { id = "s2", text = "Why, that's a fair appraisal of the finest port south of anywhere, and I ought to know, because I did the building and the billing both. Keep talkin' like that and you'll find the Bay a friendlier place to do business." },
       },
       fail = {
@@ -581,7 +581,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "I make you out as an asset, friend, and I don't use that word lightly, because most people who climb my stairs end up in the expenses column. You're in the other one, and I check it twice a week just to enjoy the view." },
-      { id = "rg_earned", when = { fondness = "earned" }, text = "You've done right by this port when nobody was paying you to, and in Booty Bay that's practically a miracle. I've written it down in ink, friend, which is more than I do for most of the Cartel." },
+      { id = "rg_earned", when = { fondness = "earned" }, text = "You've done right by this port when nobody was paying you to, and in Booty Bay that's practically a miracle. I've written it down in ink, friend; most of the Cartel only rates a pencil." },
       { id = "rg_town", when = { fondness = "town" }, text = "My Bruisers like you, Skindle likes you, and even the parrot has stopped biting when you're on the balcony. That's a better credit report than most trade princes could show." },
       { id = "rg_al_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "Your word holds, and I've tested it more times than you know, through Krazek and a few Bruisers who owed me favors. A goblin can borrow against a name like yours, and I'd lend on it at a very decent rate." },
       { id = "rg_al_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "You bend the truth exactly as far as it'll go and not an inch further, which is the finest skill in commerce. If you were a goblin, friend, I'd have you running a branch office by spring." },
@@ -612,7 +612,7 @@ P:NPC {
       { id = "fv_2", text = "Sink a Bloodsail ship or two when you're passing, and tell Seahorn it was your idea. He enjoys it more when it isn't mine." },
     },
     friendship = {
-      { id = "fr_1", text = "In my line of work, friend is what you call a customer just before you charge him, and I've said it ten thousand times without meaning it once. With you I mean it, and I'll thank you not to tell the Cartel." },
+      { id = "fr_1", text = "In my line of work, friend is what you call a customer just before you charge him, and I've said it ten thousand times without meaning it once. With you I mean it, and if the Cartel hears so from you, I'll deny it." },
       { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "You've put more into this port than you've ever taken out, and I've the figures to prove it. That's the only kind of friendship a goblin truly believes in, and you're the only one in my books." },
       { id = "fr_al_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "We both know the rules are written by whoever owns the ink, friend. Of course you're a friend, because I'd hate to have you as competition." },
     },
@@ -637,7 +637,7 @@ P:NPC {
     },
     humans = { { id = "tp_humans", text = "Humans are the best customers in the cove and the worst debtors on the Great Sea. The Bloodsail are mostly humans too, friend, and they tried to collect on me with a knife." } },
     knows = {
-      { id = "tp_knows", text = "Everything that happens in this cove ends up in my ledger sooner or later. Ask, and I'll tell you what it says, within reason and within budget." },
+      { id = "tp_knows", text = "Everything that happens in this cove ends up in my ledger sooner or later. Ask, and I'll read you what it says, within reason and within budget." },
       { id = "tp_knows_warm", when = { disposition = { min = 70 } },
         text = "You've been good for business, so ask me anything you like; I'll even answer the ones I'd normally bill for, just this once, on account." },
       { id = "tp_knows_cold", when = { disposition = { max = 34 } },
@@ -692,7 +692,7 @@ P:NPC {
       text = "There's my honest human! Come up, come up; you're the only one of your kind on this deck I'd trust at my back, and the Earth Mother knows I've not said that often." },
     { id = "g_op_kirintor", when = { gossip = { topic = "kirin_tor", stance = "contempt" } }, text = "Ha! Catelyn told me you called the Dalaran wizards frightened old men under a glass bowl. She laughed so hard she spilled her grog, and she never spills her grog!" },
     { id = "g_deck", text = "Up the stairs and still breathing! That's a good start, for I've watched orcs come down those stairs headfirst." },
-    { id = "g_back", when = { metBefore = true }, text = "The tide's brought you back! I like a sailor who can find the way home, which is more than this old bull ever managed with Mulgore." },
+    { id = "g_back", when = { metBefore = true }, text = "The tide's brought you back! I like a sailor who can find the way home; this old bull never managed it with Mulgore." },
     { id = "g_away", when = { away = 14 }, text = "The tide's brought you back after {away} away! I knew a good sailor would find the way home sooner or later." },
     { id = "g_word_scared", when = { word = "intimidated" }, text = "The dockhands say you put a scare into somebody down on the docks. Save it for the Bloodsail, because the Bay's on your side." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The whole cove's talking about what you did for us. That's the kind of talk a Fleet Master likes to hear." },
@@ -808,7 +808,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Easy, my friend: you only rob the people who'd rob you first, and you keep every bargain you strike with the Baron. The Bloodsail break their word as often as they break their masts, and that's the whole difference between us and them, as I see it." } },
       choices = {
-        { text = "A pirate's still a thief. Honor asks more than kept bargains.", next = "BACK", reply = "Maybe so, friend, and maybe the Light would agree with you. But the sea's a hard place for honor, and we do what we can.", fx = { align = { honor = 1 } } },
+        { text = "A pirate's still a thief. Honor asks more than kept bargains.", next = "BACK", reply = "Maybe so, friend, and maybe the Light's on your side of it. But the sea's a hard place for honor, and we do what we can.", fx = { align = { honor = 1 } } },
         { text = "Rob the robbers. That's as honest as the sea allows.", next = "BACK", reply = "Ha! That's the whole of the fleet's creed, friend, and I'd not put it better myself. Rob the robbers and keep your bargains.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1301,7 +1301,7 @@ P:NPC {
     bs_firallon = {
       lines = {
         { id = "bsf_default", text = "Fleet Master Firallon, a human with a beard he oils every morning and a temper he never bothers to. He keeps his captains close, Keelhaul and Stillwater the worst of them, and the three of them have sunk more honest cargo than the Cape's storms." },
-        { id = "bsf_dead", when = { questDone = TODO_QUEST("The Bloodsail Buccaneers") }, text = "Was, friend, Firallon was, and you'll know that better than I do, since you sent him to the crabs. I'll say this for him: he oiled his beard every morning, and he never once ran from a fight, which is more than his crews can say." },
+        { id = "bsf_dead", when = { questDone = TODO_QUEST("The Bloodsail Buccaneers") }, text = "Was, friend, Firallon was, and you'll know that better than I do, since you sent him to the crabs. I'll say this for him: he oiled his beard every morning, and he never once ran from a fight, and his crews can't claim the same." },
       },
       choices = {
         { text = "Tell me about Keelhaul and Stillwater.", next = "bs_captains", when = { ["not"] = { questDone = TODO_QUEST("The Bloodsail Buccaneers") } } },
@@ -1467,7 +1467,7 @@ P:NPC {
     },
     humans = { { id = "tp_humans", text = "Half the Bloodsail are humans out of Kul Tiras and Stormwind's back alleys, so I've crossed more human cutlasses than I've shaken human hands. Then again, the best navigator I ever had was a Lordaeron girl, Earth Mother keep her." } },
     knows = {
-      { id = "tp_knows", text = "Every ship that sails these waters sends word back to me, one way or another! Ask, and I'll tell you what the sea's been saying." },
+      { id = "tp_knows", text = "Every ship that sails these waters sends word back to me, one way or another! Ask, and you'll hear what the sea's been saying." },
     },
     background = { { id = "tp_bg", text = "I was a plains calf who grew into a sea-going bull. The grass raised me, and the waves finished the job.", next = "why" } },
     advice = { { id = "tp_ad", text = "Respect the sea as you would the Earth Mother, laugh at the storm, and never, ever trust a red sail." } },
@@ -2449,7 +2449,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "Information is just another commodity, chum, and I deal in commodities. Ask, and I'll tell you what I'm willing to part with at today's rate." },
+      { id = "tp_knows", text = "Information is just another commodity, chum, and I deal in commodities. Ask, and I'll quote you what I'm willing to part with at today's rate." },
     },
     background = { { id = "tp_bg", text = "Bought my first crate at nine and sold it at ten for twice the price. I never looked back, mostly because I never had the time, and looking back doesn't pay." } },
     advice = { { id = "tp_ad", text = "Never let the client see the warehouse, kid, and never let the warehouse see the client." } },
@@ -2528,7 +2528,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They tell the biggest lies in the South Seas, and each one has very nearly killed King Bangalash. The ones from Nesingwary's camp come down for rum and a real bed and leave mud all over the Baron's stairs, which comes out of my wages. Keep {pet} by the hearth, and well away from the kitchen." },
       },
       choices = {
-        { text = "A hunter who lies about a kill dishonors the beast.", next = "BACK", reply = "The beasts would agree with you. Most hunters at my bar don't, mind.", fx = { align = { honor = 1 } } },
+        { text = "A hunter who lies about a kill dishonors the beast.", next = "BACK", reply = "The beasts would thank you for it. Most hunters at my bar would argue, mind.", fx = { align = { honor = 1 } } },
         { text = "A good story's worth a little embroidery, Skindle.", next = "BACK", reply = "A little embroidery, says you! Friend, I've heard tigers grow from cats to dragons in one telling.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -2738,7 +2738,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite listener! Sit down, sit down, friend, and I'll tell you about the sea giants, because you're the only one who listens." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back aboard, are you? Unless you've come with news of my chest or my crews, I've sea giants to brood on and no time for you." },
     { id = "g_giants", text = "Sea giants, three of 'em! You can ask me about them or not, for I'll tell you anyway." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, are you? If you've found my chest, my cutlass or my sash, out with it; if not, sit down and I'll tell you the whole sorry tale again." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again, are you? If you've found my chest, my cutlass or my sash, out with it; if not, sit down and hear the whole sorry tale again." },
   },
 
   notice = {
@@ -2752,7 +2752,7 @@ P:NPC {
   nodes = {
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Not alone, since Gorlash took my first ship in one swing, but a giant has knees like any other brute, and knees can be broken. Hold your ground in the shallows and the beast will come to you, which is more than my crew ever managed." } },
+      lines = { { id = "xwarcl_default", text = "Not alone, since Gorlash took my first ship in one swing, but a giant has knees like any other brute, and knees can be broken. Hold your ground in the shallows and the beast will come to you. My crew never held theirs." } },
       choices = {
         { text = "Patience and a steady shield will bring a giant down.", next = "BACK", reply = "Every morning I swear the same, friend. Patience and a shield, and maybe I'll have my revenge yet.", fx = { align = { order = 1 } } },
         { text = "I'd charge it head on and let fury do the rest.", next = "BACK", reply = "My first ship tried that, friend, and it's in pieces at the bottom of the bay. Fury doesn't work on giants.", fx = { align = { order = -1 } } },
@@ -2841,7 +2841,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Aye, something else? Ask away, for I've nowhere to be, nowhere at all." },
-        { id = "h_again2", text = "Your question first, and then I'll tell you about the giants again." },
+        { id = "h_again2", text = "Your question first, and then it's back to the giants." },
       },
       choices = {
         { text = "Have you ever thought of giving up?", next = "giveup" },
@@ -2951,7 +2951,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "I've sailed every inch of this coast hunting those giants, and I've learned a thing or two along the way. Ask, and I'll tell you." },
+      { id = "tp_knows", text = "I've sailed every inch of this coast hunting those giants, and I've learned a thing or two along the way. Ask whatever you like; I've stories to spare." },
     },
     background = { { id = "tp_bg", text = "I've been captain of two ships and two crews, and both are at the bottom of that bay. That's my story, and I tell it every night.", next = "giveup" } },
     advice = { { id = "tp_ad", text = "Never sail where the water stands up. You'll know it when you see it, and you'll wish you hadn't." } },
@@ -3450,7 +3450,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "cr_default", text = "The Raiders? Best crews on the South Seas, and the only ones who'll sail into a Bloodsail cove on purpose. What do you want to know, and quick, because I've a watch to stand at the turn of the tide." },
-        { id = "cr_rep", when = { reputation = { faction = "Booty Bay", min = "honored" } }, text = "You've done right by the Bay, so I'll talk straight. Ask about the Raiders and I'll tell you what we're like below decks, not the stuff Seahorn tells the Cartel's accountants." },
+        { id = "cr_rep", when = { reputation = { faction = "Booty Bay", min = "honored" } }, text = "You've done right by the Bay, so I'll talk straight. Ask about the Raiders and you'll hear what we're like below decks, not the stuff Seahorn tells the Cartel's accountants." },
       },
       again = {
         { id = "cr_again", text = "More? Fine, but if it isn't about sinking somebody, keep it short." },
@@ -4186,7 +4186,7 @@ P:NPC {
       },
       choices = {
         { text = "I skin clean and waste nothing. The beast is owed that.", next = "BACK", reply = "A clean skinner, I like that, pal, and the hides show it. Bring me clean work and I'll pay you for it.", fx = { align = { honor = 1 } } },
-        { text = "I'll skin whatever pays best and leave the rest.", next = "BACK", reply = "Whatever pays best, pal, and I'll tell you what pays best today. Raptor's up, panther's steady.", fx = { align = { honor = -1 } } },
+        { text = "I'll skin whatever pays best and leave the rest.", next = "BACK", reply = "Whatever pays best, pal, so here's today's board. Raptor's up, panther's steady.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -4251,7 +4251,7 @@ P:NPC {
         { id = "h_boots", when = { metBefore = true },
           text = "Somebody ordered a pair of boots from me yesterday and paid in advance! In advance, pal! I almost fainted, so I'm making them extra gorgeous out of pure shock." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "You'll want leather that doesn't creak, and I'm the only goblin on this coast who can make it, so you've come to the right place." },
-        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Demon-friend, huh? I'll tell you now, I've never made anything for a demon, but I'd be willing to try for the right fee, as long as it holds still while I measure it." },
+        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Demon-friend, huh? Fair warning: I've never made anything for a demon, but I'd be willing to try for the right fee, as long as it holds still while I measure it." },
         { id = "h_warcl", when = { class = "WARRIOR" }, text = "A warrior in mail, and mail is all very well, but under it you want padded crocolisk leather, the finest in the South Seas, which happens to be mine." },
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "You've brought me hides, I hope, because I can turn a raptor skin into a jerkin that would make a Stormwind tailor faint dead away." },
       },
@@ -4421,7 +4421,7 @@ P:NPC {
           text = "People ask why I lived. I was in the galley, under a pot, a big pot, and that's the whole secret; it isn't a good story, but it's mine." },
         { id = "h_gone", tags = { "news" }, when = { questRecent = { TODO_QUEST("Facing Negolash"), days = 3 } },
           text = "Is it true he's gone? Then I'm going to sleep tonight, all night. You can wake me if the sea comes up, but it won't, not now." },
-        { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue. You'll be wanting to know where the Captain keeps his gold, I suppose, and I'll tell you that it's at the bottom of the sea with his ships." },
+        { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue. You'll be wanting to know where the Captain keeps his gold, I suppose, and the answer's simple: it's at the bottom of the sea with his ships." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Warlock, are you? The Captain's been talking about hiring a demon to kill those giants, and I'll ask you not to encourage him, because he's not thinking clearly." },
         { id = "h_warcl", when = { class = "WARRIOR" }, text = "The Captain could have used a fighter like you on the Revenge, though I doubt even you could have stopped what came up out of the water." },
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "Back on the ship I cooked whatever the shore parties brought me, and the hunters always brought the best meat, so you're welcome by my pot." },
@@ -5031,7 +5031,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "Everything that comes off a boat passes me first, and so does every scrap of news, and I've got a column for both. Ask, and I'll tell you what I've seen." },
+      { id = "tp_knows", text = "Everything that comes off a boat passes me first, and so does every scrap of news, and I've got a column for both. Ask, and I'll open the right column." },
     },
     background = { { id = "tp_bg", text = "I've been on these docks longer than most of the docks have, pal, and I've replaced every board twice, at the Cartel's expense, thank goodness." } },
     advice = { { id = "tp_ad", text = "Watch the people who aren't watching the ships, buddy. They're the ones to worry about, and the ones who never pay their fees." } },

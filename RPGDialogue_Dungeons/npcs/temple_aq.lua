@@ -323,7 +323,7 @@ P:NPC {
     },
     x6_kin2 = {
       lines = {
-        { id = "x6_kin2_l0", text = "They think I am sharp and tired, which is true, and they forgive me for it, which is more than I would do. When this is over, I will tell them so, in the Dream, where things like that are easier to say." },
+        { id = "x6_kin2_l0", text = "They think I am sharp and tired, which is true, and they forgive me for it, and I would not. When this is over, I will tell them so, in the Dream, where things like that are easier to say." },
       },
       choices = {
         { text = "Tell them sooner.", next = "BACK", reply = "Perhaps. You mortals always say that, as if time were short. For you, it is." },
@@ -570,7 +570,7 @@ P:NPC {
       lines = { { id = "ytl_default", text = "Some in the Brood would rather it be sealed in silence, so no fool ever comes looking for the Old God's power. Others say only memory keeps the world ready. Which is wiser, do you think, to tell or to hide?" } },
       choices = {
         { text = "Tell it. Ignorance invites the next swarm.", next = "BACK", reply = "Then tell it well, and tell it often.", fx = { align = { order = -1 } } },
-        { text = "Hide it. Some power must stay buried.", next = "BACK", reply = "Andorgos would agree with you. I am less certain.", fx = { align = { order = 1 } } },
+        { text = "Hide it. Some power must stay buried.", next = "BACK", reply = "Andorgos argues the same. I am less certain.", fx = { align = { order = 1 } } },
       },
     },
     ylong = {

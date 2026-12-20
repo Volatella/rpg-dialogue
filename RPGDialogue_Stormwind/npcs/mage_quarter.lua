@@ -417,7 +417,7 @@ P:NPC {
     jaina = { { id = "tp_jaina", text = "Jaina Proudmoore was the most gifted student of her generation, and she proved it when she led her people across the sea. I envy her talent, and I don't envy her burdens at all." } },
     burning_legion = { { id = "tp_burning_legion", text = "The Burning Legion is the source of all fel magic, and the warlocks under the Lamb know it as well as I do. I'd have them closed down, but the Regent says it's better to know where they are." } },
     knows = {
-      { id = "tp_knows", text = "The Sanctum hears from magi across the Alliance, and I read every letter, slowly. Ask, and I'll tell you what is known, and be honest about what is merely believed." },
+      { id = "tp_knows", text = "The Sanctum hears from magi across the Alliance, and I read every letter, slowly. Ask, and you'll hear what is known, and be honest about what is merely believed." },
     },
     background = { { id = "tp_bg", text = "I have studied the flows of magic all my life and written a book on them, which I recommend and nobody reads. That will do for a history." } },
     advice = { { id = "tp_ad", text = "Be wary of magic, for it burns the untrained. You may think you've heard that before; it bears repeating." } },
@@ -479,7 +479,7 @@ P:NPC {
     },
     el_blink = {
       big = true,
-      lines = { { id = "elb_default", text = "Every apprentice asks me that, and I'll tell you what my own teacher told me: you won't, because the spell refuses to set you down anywhere solid, and it will drop you short of the wall rather than inside it. What it won't refuse you is the edge of a roof, so look before you leap, as the humans say." } },
+      lines = { { id = "elb_default", text = "Every apprentice asks me that, and I give them my own teacher's answer: you won't, because the spell refuses to set you down anywhere solid, and it will drop you short of the wall rather than inside it. What it won't refuse you is the edge of a roof, so look before you leap, as the humans say." } },
       choices = {
         { text = "I'll trust the spell and learn by doing.", next = "BACK", reply = "Then do your learning in an open field, please, and not in my classroom.", fx = { align = { order = -1 } } },
         { text = "I'll measure every Blink before I cast it.", next = "BACK", reply = "You'll be slower than the others for a month and alive for a great deal longer. I approve.", fx = { align = { order = 1 } } },
@@ -876,7 +876,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Lost is a strong word, though there was an apprentice who arrived in Ironforge some hours after he left, and he never quite explained where he'd been. I'd prefer the Cathedral didn't hear about it, if you don't mind." } },
       choices = {
-        { text = "That should be reported, Larimaine. People must know the risks.", next = "BACK", reply = "It was reported, in very small writing. I'd thank you not to read it aloud.", fx = { align = { order = 1 } } },
+        { text = "That should be reported, Larimaine. People must know the risks.", next = "BACK", reply = "It was reported, in very small writing. Please don't read it aloud.", fx = { align = { order = 1 } } },
         { text = "Your secret's safe. The Cathedral needn't hear everything.", next = "BACK", reply = "I'm obliged. The Cathedral has quite enough opinions about my tower already.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1270,7 +1270,7 @@ P:NPC {
     kelthuzad = { { id = "tp_kelthuzad", text = "Kel'Thuzad traded his life for power, which is a poor bargain, as I'd have told him had he asked. I prefer to trade other people's lives, which keeps the books much more balanced." } },
     shadowfang = { { id = "tp_shadowfang", text = "Arugal's mistake was to summon what he couldn't control, and then to love it. I'd never make the second mistake, and I'm very careful with the first." } },
     knows = {
-      { id = "tp_knows", text = "A great many people pass through this tavern on their way somewhere they shouldn't go, and I listen to all of them. Ask, and I'll tell you what I can spare." },
+      { id = "tp_knows", text = "A great many people pass through this tavern on their way somewhere they shouldn't go, and I listen to all of them. Ask; whatever I can spare, you may have." },
     },
     background = { { id = "tp_bg", text = "I have a talent for making problems go quiet, and the Black Claw values that talent. The rest of it is nobody's affair, yours included." } },
     advice = { { id = "tp_ad", text = "Never wander a tavern looking for the privy. Ask the barkeep, like a civilised person, and you'll live a great deal longer." } },
@@ -1581,13 +1581,13 @@ P:NPC {
     gakin = {
       lines = { { id = "gakin_l", text = "He's clever, and soft, and too fond of the students who disappoint him. He still says Surena's name like a wound, and I've told him that's a weakness." } },
       choices = {
-        { text = "Or a kindness.", next = "BACK", reply = "Kindness is a weakness wearing a nicer robe, though Gakin would agree with you.", fx = { align = { light = 1 } } },
+        { text = "Or a kindness.", next = "BACK", reply = "Kindness is a weakness wearing a nicer robe, though Gakin would take your side.", fx = { align = { light = 1 } } },
         { text = "You're right. Sentiment gets warlocks killed.", next = "BACK", reply = "I've seen it happen, more than once. Tell Gakin that, would you, because he won't hear it from me.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "And Demisette?", next = "gakin_demi" },
       },
     },
     gakin_demi = {
-      lines = { { id = "gd_default", text = "Demisette is the only one down here I'd call my better, and I'd thank you not to repeat that to her. She teaches fear and I teach discipline, and her students and mine are the ones still breathing." } },
+      lines = { { id = "gd_default", text = "Demisette is the only one down here I'd call my better, and you'll not repeat that to her. She teaches fear and I teach discipline, and her students and mine are the ones still breathing." } },
       choices = { { text = "Your secret's safe. Something else.", next = "BACK" } },
     },
   },
@@ -1709,7 +1709,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "By being a very large amount of nothing in exactly the right place, which I think is very elegant. I've always said a good warrior and a good voidwalker have a lot in common, except the warrior can be reasoned with, mostly." } },
       choices = {
         { text = "Give me a living shield over a demon any day.", next = "BACK", reply = "Living shields complain, though, and voidwalkers never do. Still, I see your point.", fx = { align = { light = 1 } } },
-        { text = "A shield that never tires sounds useful to me.", next = "BACK", reply = "It is! A voidwalker never asks for a day off, which is more than I can say for my cousin.", fx = { align = { light = -1 } } },
+        { text = "A shield that never tires sounds useful to me.", next = "BACK", reply = "It is! A voidwalker never asks for a day off, Try getting that from my cousin!", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -1717,10 +1717,10 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "I tried, once, with my cousin's dog, and it learned to sit very still and stare at me in a disquieting way. I don't think it was the grimoire, though; I think it was just a very clever dog." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} is a much better listener than any imp I've known, I'll tell you that, because imps are dreadful listeners and they bite." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} is a much better listener than any imp I've known, believe me, because imps are dreadful listeners and they bite." },
       },
       choices = {
-        { text = "Beasts deserve better than demon tricks.", next = "BACK", reply = "My cousin's dog would agree with you, and loudly, and I've stopped experimenting on animals since.", fx = { align = { light = 1 } } },
+        { text = "Beasts deserve better than demon tricks.", next = "BACK", reply = "My cousin's dog made the same argument, and loudly, and I've stopped experimenting on animals since.", fx = { align = { light = 1 } } },
         { text = "If it works on an imp, it might work on my pet.", next = "BACK", reply = "It might, though I'd be very careful and stand well back, because my cousin's dog still stares.", fx = { align = { light = -1 } } },
         { text = "Let's move on.", next = "BACK" },
       },

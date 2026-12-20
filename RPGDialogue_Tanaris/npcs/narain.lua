@@ -16,7 +16,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "I knew you'd come back, I saw it in the tea leaves! Come in, come in, my favourite customer, I've a vision for you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "I knew you'd come back, I saw it in the tea leaves! Sit down, my favourite customer, I've a vision for you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you again. I predicted this, sadly, and I'm afraid the leaves didn't speak kindly of you this time." },
     { id = "g_default", text = "Narain Soothfancy, at your service! Retired engineer and master soothsayer! I can tell your future before it even happens!" },
     { id = "g_back", when = { metBefore = true }, text = "Don't tell me! You've come back! Ha, I knew it, I saw it in the tea leaves, or possibly the coffee." },

@@ -83,10 +83,10 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "None that I know of, and I'll tell you that plainly instead of inventing something to please you. Our ancestors owed everything to the wind spirits, and since they vanished, most of us are still working out what we believe, so a guest so certain of their faith is something of a curiosity here." } },
+      lines = { { id = "xapala_default", text = "None that I know of, and I'd rather say so plainly than invent something to please you. Our ancestors owed everything to the wind spirits, and since they vanished, most of us are still working out what we believe, so a guest so certain of their faith is something of a curiosity here." } },
       choices = {
         { text = "Faith takes time. I hope your people find their own.", next = "BACK", reply = "So do I, and I'm grateful you'd wish it for us. Winds be with you on your road.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Better to trust your own strength than any power above.", next = "BACK", reply = "Many of the young would agree with you, and I can't say they're wrong. Only remember that our ancestors did not reach this isle on their own strength; the winds carried them.", fx = { align = { light = -1 } } },
+        { text = "Better to trust your own strength than any power above.", next = "BACK", reply = "Many of the young think as you do, and I can't say they're wrong. Only remember that our ancestors did not reach this isle on their own strength; the winds carried them.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

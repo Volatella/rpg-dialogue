@@ -161,7 +161,7 @@ P:NPC {
         { id = "et_default", text = "And then I find the one who made them and I end him, so that no one is foolish enough to try it again. The Sentinels can't guard every lake, but they can make an example." },
       },
       choices = {
-        { text = "An example is exactly what's needed.", next = "BACK", reply = "Good. You understand what the Sentinels are for, which is more than most outsiders do.", fx = { align = { light = -1 } } },
+        { text = "An example is exactly what's needed.", next = "BACK", reply = "Good. You understand what the Sentinels are for, as few outsiders do.", fx = { align = { light = -1 } } },
         { text = "Justice, yes, but not a show of it.", next = "BACK", reply = "A show is what keeps the next fool at home, outsider. I'll make it quick, but I'll make it seen.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

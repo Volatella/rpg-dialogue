@@ -289,7 +289,7 @@ P:NPC {
     bg_spire = {
       big = true,
       narr = "He sets his mug down very carefully and doesn't pick it up again.",
-      lines = { { id = "bgsp_default", text = "You've walked over the ground where my squad died, and you came out, which is more than they managed. I don't need to know what's in there now, only whether the orcs still hold it, and whether you made them pay for it." } },
+      lines = { { id = "bgsp_default", text = "You've walked over the ground where my squad died, and you came out. They never did. I don't need to know what's in there now, only whether the orcs still hold it, and whether you made them pay for it." } },
       choices = {
         { text = "They paid, Harry. For your lads and for mine.", next = "BACK", reply = "I'll drink to that, tonight and every night. Thank you, {class}.", fx = { affinity = 3, align = { honor = 1 } } },
         { text = "I went for the gold, not for revenge.", next = "BACK", reply = "Honest, at least, and the dead don't care why you went. I'll drink to them anyway.", fx = { align = { honor = -1 } } },
@@ -314,7 +314,7 @@ P:NPC {
     dark_portal = { { id = "tp_dark_portal", text = "I stood in the Black Morass the day the expedition marched through the Dark Portal, and I watched good men walk into that red light and never come back. That's a story for another night, and another round." } },
     valley_of_heroes = { { id = "tp_valley_of_heroes", text = "The statues in the Valley of Heroes are of men and women I fought beside, and they were all a good deal less handsome in person. I'll tell you which ones snored, if you buy the next round." } },
     gurubashi_arena = { { id = "tp_gurubashi_arena", text = "I've heard of an arena in Stranglethorn where they fight for gold, and I've sent a few of my students there to learn. Most of them came back, and the ones that did were better for it." } },
-    knows = { { id = "tp_knows", text = "Old soldiers drink here, and they talk when they drink. Ask me, and I'll tell you what I've heard over the rim of a mug." } },
+    knows = { { id = "tp_knows", text = "Old soldiers drink here, and they talk when they drink. Ask me what I've heard over the rim of a mug." } },
     background = { { id = "tp_bg", text = "A soldier long enough to know better, and a teacher now. That's the whole of it, and I'll not dress it up.", next = "soldiering" } },
     advice = { { id = "tp_ad", text = "Keep your guard up even when you're winning, especially then. That's when they get you." } },
     _none = { { id = "tp_none", text = "Can't say I know it, and I've heard most things in this tavern." } },
@@ -492,7 +492,7 @@ P:NPC {
     bb_bruise = {
       big = true,
       lines = {
-        { id = "bbb_default", text = "Course I did, I'm a pikeman, and a pikeman hits like a falling cart. You stood up under it, though, all low and sulky in that new stance of yours, and I'll tell you what I told Harry: that one'll do." },
+        { id = "bbb_default", text = "Course I did, I'm a pikeman, and a pikeman hits like a falling cart. You stood up under it, though, all low and sulky in that new stance of yours, and I said it to Harry then: that one'll do." },
         { id = "bbb_dwarf", when = { race = "Dwarf" }, text = "Course I did, and you took it like a wall, which is what I get for fighting a dwarf. Harry's never sent me one before, and I'll be asking him not to again, because my knuckles are still singing." },
       },
       choices = {
@@ -905,10 +905,10 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "I said I'm just a cook, and I meant it, but I'll tell you this much: I learned to use a knife a long time before I learned to use it on onions. Leave it there, {class}." } },
+      lines = { { id = "xapala_default", text = "I said I'm just a cook, and I meant it, but this much is true: I learned to use a knife a long time before I learned to use it on onions. Leave it there, {class}." } },
       choices = {
         { text = "I'll leave it there. A man's past is his own business.", next = "BACK", reply = "Not many people do.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A man should own what he's done, Stephen, good or bad.", next = "BACK", reply = "I own it every day, in my own way. I'd thank you not to ask how.", fx = { align = { honor = -1 } } },
+        { text = "A man should own what he's done, Stephen, good or bad.", next = "BACK", reply = "I own it every day, in my own way. Don't ask me how.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -979,7 +979,7 @@ P:NPC {
     si7 = { { id = "tp_si7", text = "I'm just a cook, and SI:7 is just the building next door. If you've any other questions about it, I'd ask them somewhere else." } },
     gurubashi_arena = { { id = "tp_gurubashi_arena", text = "The Gurubashi Arena is a pit full of fools fighting for gold, and I've no interest in it. I've done enough fighting for one life, if you take my meaning, and now I do ribs." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Darkmoon Faire sells ribs that would make a dwarf weep, and I've been trying to make them for years. I'm close, I think, though the secret's probably in the smoke." } },
-    knows = { { id = "tp_knows", text = "Folk talk while they eat. Ask, and I'll tell you what came back with the plates." } },
+    knows = { { id = "tp_knows", text = "Folk talk while they eat. Ask me what came back with the plates." } },
     background = { { id = "tp_bg", text = "I'm a cook. You can ask again, but you'll get the same answer.", next = "past" } },
     advice = { { id = "tp_ad", text = "Learn to cook what you kill. You'll eat better on the road, and you'll waste less." } },
     _none = { { id = "tp_none", text = "I'm a cook, and that isn't cooking." } },

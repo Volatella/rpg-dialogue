@@ -299,7 +299,7 @@ P:NPC {
     },
     ez_ho_new = {
       lines = {
-        { id = "ezhn_default", text = "Behind, you say, as though de world were a race and de Zandalar were slow in it. Molthor would agree with you, I think, for he likes your people's quick new ways more dan I do. But tell me, outsider, which of your young kingdoms will still remember Hakkar's name in ten thousand years?" },
+        { id = "ezhn_default", text = "Behind, you say, as though de world were a race and de Zandalar were slow in it. Molthor would side with you, I think, for he likes your people's quick new ways more dan I do. But tell me, outsider, which of your young kingdoms will still remember Hakkar's name in ten thousand years?" },
       },
       choices = {
         { text = "Perhaps none of them. That's a fair point.", next = "BACK" },

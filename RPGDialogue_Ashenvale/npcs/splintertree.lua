@@ -260,10 +260,10 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "What is it? I'm counting wagons, grunt, and you're not one of them, so speak fast or speak elsewhere." },
     { id = "g_gruff", text = "What is it? I'm counting wagons, so speak fast or speak elsewhere, grunt." },
     { id = "g_back", when = { metBefore = true }, text = "You. Fine; you're one of the few who doesn't waste my time." },
-    { id = "g_away", when = { away = 14 }, text = "Gone {away}, were you? I counted every wagon that came through while you were away, and I'll tell you now that most of them arrived in pieces." },
+    { id = "g_away", when = { away = 14 }, text = "Gone {away}, were you? I counted every wagon that came through while you were away, and most of them arrived in pieces." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've put on some real weight in the shoulders since I last saw you, the useful kind. Maybe now you could ride beside a wagon and make sure it gets where it's going." },
     { id = "g_word_threat", when = { word = "intimidated" }, text = "The ledger says you leaned on somebody here until they folded, and I've written that down too. Lean on the Sentinels next time, because they're the ones burning my wagons." },
-    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Somebody told me you talked them round to your way of thinking, which is more than I've managed with this camp in a year. If you've got words left over, try them on the quartermaster." },
+    { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Somebody told me you talked them round to your way of thinking. I've not managed that with this camp in a year. If you've got words left over, try them on the quartermaster." },
   },
 
   notice = {
@@ -325,7 +325,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Wagons break and kodos go lame, and once a whole load of timber rolled off a cart on a flat road with no wind at all. The grunts blamed the elves' spirits and I blamed the driver, and I'm still not sure which of us was right." } },
       choices = {
-        { text = "Respect the forest, and your wagons might roll easier, Mastok.", next = "BACK", reply = "Maybe I should, and the grunts would agree with you. I'll leave a little salt by the road, just in case.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Respect the forest, and your wagons might roll easier, Mastok.", next = "BACK", reply = "Maybe I should; the grunts keep telling me so. I'll leave a little salt by the road, just in case.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Spirits don't tip wagons. Sack the driver.", next = "BACK", reply = "Sacked him. The next one tipped too. Maybe there's something to it after all.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

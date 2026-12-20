@@ -65,7 +65,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Clear that road, and I'd have casks in a week and remember who to thank. The orcs hit the wagons on the Lakeridge Highway, and the drivers won't go out again till someone does." } },
       choices = {
         { text = "I'll clear the road. Lakeshire deserves its ale.", next = "BACK", reply = "Lakeshire does, and I'll drink to you when the casks roll in. Light knows the town needs a reason to cheer.", fx = { align = { honor = 1 } } },
-        { text = "I'll clear it, but I'll want the first cask.", next = "BACK", reply = "The first cask, eh? I'll tell you what, I'll raise the first glass in your name, which is the best a dry barkeep can offer.", fx = { align = { honor = -1 } } },
+        { text = "I'll clear it, but I'll want the first cask.", next = "BACK", reply = "The first cask, eh? Here's my offer: I'll raise the first glass in your name, which is the best a dry barkeep can offer.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Daniels.", next = "BACK" },
       },
     },
@@ -82,7 +82,7 @@ P:NPC {
       },
     },
     xrogue = {
-      lines = { { id = "xro_default", text = "Smugglers might, and I'd not ask too many questions if one turned up with a cask of Stormwind ale, I'll tell you that for free. But Bailiff Conacher drinks here, so keep your voice down when you say that word." } },
+      lines = { { id = "xro_default", text = "Smugglers might, and I'd not ask too many questions if one turned up with a cask of Stormwind ale. But Bailiff Conacher drinks here, so keep your voice down when you say that word." } },
       choices = {
         { text = "I'll keep it quiet. A barkeep needs his ale.", next = "BACK", reply = "Good, because I'd hate for Conacher to frown at me over his water. He's a fine man, just very attentive.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Conacher's right to watch. Laws matter here.", next = "BACK", reply = "Oh, they do, and I'd never say otherwise in front of him. I'll keep my mouth shut and my bar dry, then.", fx = { align = { honor = 1 } } },

@@ -512,7 +512,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite customer, back to make me rich! Come in, come in, buddy, and bring that charming face and something shiny." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite customer, back to make me rich! Step right in, buddy, and bring that charming face and something shiny." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hey, it's my favorite non-customer! If you're not here to make me rich, I've a budget to balance and no time to chat." },
     { id = "g_default", text = "Welcome, welcome, my friend! Are you here to make me rich? Please say yes, because I've already budgeted for it." },
     { id = "g_back", when = { metBefore = true }, text = "My favourite customer returns! Do you have anything shiny, buddy, or only your charming face, which I can't sell?" },
@@ -1449,7 +1449,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and with a libram, I hope. You have earned a little of my time, {race}, which is more than most can say." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and with a libram, I hope. You have earned a little of my time, {race}, and few have." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You are standing in my light again, {race}. Speak, or move aside, because I have work to do and you are not part of it." },
     { id = "g_default", text = "You are standing in my light, {race}; speak, or move aside and let me work." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and I wonder whether you've brought a libram or only more of my time to waste." },
@@ -1659,7 +1659,7 @@ P:NPC {
     },
     k_lock2 = {
       narr = "His fingers close on the edge of the libram until the knuckles whiten.",
-      lines = { { id = "xlk2_default", text = "They did, in Zin-Azshari, ten thousand years ago, and the ones who survived it were my ancestors, sent across the sea for loving magic too well. I know exactly whose sins sit at my door, warlock, and I'll thank you not to point at them." } },
+      lines = { { id = "xlk2_default", text = "They did, in Zin-Azshari, ten thousand years ago, and the ones who survived it were my ancestors, sent across the sea for loving magic too well. I know exactly whose sins sit at my door, warlock, so do not point at them." } },
       choices = {
         { text = "And yet you hunger as they did.", next = "k_lock3" },
         { text = "I meant no insult. Something else.", next = "BACK", fx = { affinity = 1 } },

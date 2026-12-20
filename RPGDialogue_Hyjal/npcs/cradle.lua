@@ -184,7 +184,7 @@ P:NPC {
     },
     what_teacher = {
       lines = {
-        { id = "wt_default", text = "The first of us learned from the one who was locked in the barrows under this very mountain for ten thousand years. Where he went after he was freed, I do not know and do not ask, and I would thank you not to say his name too loudly in the Cradle." },
+        { id = "wt_default", text = "The first of us learned from the one who was locked in the barrows under this very mountain for ten thousand years. Where he went after he was freed, I do not know and do not ask, and please do not say his name too loudly in the Cradle." },
       },
       choices = {
         { text = "Under this mountain?", next = "under" },

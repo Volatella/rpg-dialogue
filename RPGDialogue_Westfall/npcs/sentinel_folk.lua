@@ -798,7 +798,7 @@ P:NPC {
           text = "There are fewer red silks on the roads this week, and the ones that are left look nervous. I like them nervous." },
         { id = "h_gryan", when = { heardLine = "gryan.w_default" },
           text = "Gryan told you how Westfall went to ruin? We lived through it, every one of us on this hill, and that's why we stayed." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "The tower sees a lot, but it can't fight what it sees, so I'll tell you where to go and you'll go." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "The tower sees a lot, but it can't fight what it sees, so I point, and you go." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You'll see things on the ground the tower can't, and I'd like to know what you see." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Gryan will want you on the hill tonight, because we lose fewer men when someone's there to tend them." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "From up here your armor shines like a beacon, and I mean that kindly, though the Defias will see it too." },

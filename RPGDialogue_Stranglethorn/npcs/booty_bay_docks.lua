@@ -557,7 +557,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Faith in the Light, no, but faith in people, yes, very hard some days, because I've watched good sailors sell their friends for the price of a drink. Still, every so often a hunter comes back to thank me for a bow that saved his life, and that does me for another month." } },
       choices = {
-        { text = "People surprise you. Keep a little faith in them.", next = "BACK", reply = "I try, and some days they reward it, which is more than I'd say for the Bloodsail. Thank you for the reminder, friend.", fx = { align = { light = 1 } } },
+        { text = "People surprise you. Keep a little faith in them.", next = "BACK", reply = "I try, and some days they reward it. The Bloodsail never have. Thank you for the reminder, friend.", fx = { align = { light = 1 } } },
         { text = "Trust the bow, not the buyer. That's wisdom here.", next = "BACK", reply = "Safe enough here, and maybe the wise one. Still, I'd like to think a good bow makes a better man of whoever buys it.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

@@ -221,7 +221,7 @@ P:NPC {
       },
     },
     ytrouble2 = {
-      lines = { { id = "ytr2_default", text = "We keep a bag packed by the door, in case, with bread and a blanket and the deed to the house. Rob doesn't know I check it every night, and I'll thank you not to tell him." } },
+      lines = { { id = "ytr2_default", text = "We keep a bag packed by the door, in case, with bread and a blanket and the deed to the house. Rob doesn't know I check it every night, and I'd sooner he never found out." } },
       choices = { { text = "Your secret's safe. Something else.", next = "BACK" } },
     },
     yhealer = {
@@ -626,7 +626,7 @@ P:NPC {
     third = "{name} met Rinling, a troll with the Darkmoon Faire who collects engineering parts.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my good friend be back! Come in, come in, Rinling always be happy to see clever hands like yours, mon." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my good friend be back! Step on up, Rinling always be happy to see clever hands like yours, mon." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hah, look who come back to de booth, mon. Rinling be trading with anyone, but Rinling be countin' his parts twice while you be standin' here." },
     { id = "g_default", text = "Hey, come in, come in! Rinling be needin' clever hands and shiny parts, and you look like you got one or de other." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, my friend be back! Tell Rinling you brought somethin' dat whirrs, mon." },
@@ -739,7 +739,7 @@ P:NPC {
     silas = { { id = "yt_silas", text = "Silas Darkmoon be de boss of de Faire, mon. He laugh loud and pay fair, and Rinling like both." } },
     engineering = { { id = "yt_eng", text = "Gears and springs be de same everywhere, mon. Dey don't care who holds the wrench." } },
     background = { { id = "tp_bg", text = "Rinling go where de Faire go, and de Faire go everywhere. Home be a tent, and de tent be wherever it stands." } },
-    darkmoon_faire = { { id = "tp_dmf", text = "De best show in de world, mon, and it pays its trolls fair, which is more than I can say for most." } },
+    darkmoon_faire = { { id = "tp_dmf", text = "De best show in de world, mon, and it pays its trolls fair, which most don't, mon." } },
     _none = { { id = "tp_none", text = "Rinling don't know dat one, mon. Ask Sayge; he knows everythin', or he says he does." } },
   },
 }
@@ -1017,7 +1017,7 @@ P:NPC {
     },
     e3_ledger2 = {
       lines = {
-        { id = "e3_ledger2_l0", text = "Almost, yes, and I'll thank you not to spread it about the Faire. The dead are supposed to be past such things, and I prefer to be thought efficient rather than fond." },
+        { id = "e3_ledger2_l0", text = "Almost, yes, and kindly keep it from the rest of the Faire. The dead are supposed to be past such things, and I prefer to be thought efficient rather than fond." },
       },
       choices = {
         { text = "Your secret is kept. Something else.", next = "BACK" },

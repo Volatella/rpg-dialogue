@@ -103,7 +103,7 @@ P:NPC {
     },
     x_mage = {
       lines = {
-        { id = "x_mage_l0", text = "The best I've found, and she's patient with my list, which is more than most shopkeepers manage with two children in tow. Would you tell Gil sheep spells don't make rabbits? He won't hear it from me." },
+        { id = "x_mage_l0", text = "The best I've found, and she's patient with my list, and most shopkeepers lose theirs with two children in tow. Would you tell Gil sheep spells don't make rabbits? He won't hear it from me." },
       },
       choices = {
         { text = "I'll leave that mystery alone. Something else.", next = "BACK" },
@@ -401,7 +401,7 @@ P:NPC {
       },
     },
     does = {
-      lines = { { id = "d_default", text = "That's the part we do agree on, and so it's the part we've sworn not to tell anybody until it works. I will say that nobody will be turned into anything, which is more than some students of the Sanctum can promise." } },
+      lines = { { id = "d_default", text = "That's the part we do agree on, and so it's the part we've sworn not to tell anybody until it works. I will say that nobody will be turned into anything, and not every student of the Sanctum can promise that." } },
       choices = { { text = "That's reassuring. Something else.", next = "BACK" } },
     },
     outside = {

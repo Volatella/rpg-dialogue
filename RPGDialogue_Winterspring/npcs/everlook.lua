@@ -689,7 +689,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "In the Plaguelands at least, where the very soil has gone grey and the rivers carry it downstream. Some in the Dawn think it can be scrubbed clean in a generation, and others say it must be burned out and begun again." } },
       choices = {
         { text = "The land can be healed with patience.", next = "BACK", reply = "Pray it can, with all my heart, and the Cenarion folk say the same. It will take longer than any of us will live, but patience is cheaper than fire.", fx = { align = { light = 1 } } },
-        { text = "Burn it out. Some sickness can't be cured.", next = "BACK", reply = "Some in the Dawn would agree with you, and on the worst days I'm one of them. But burning the sickness out of a land leaves nothing for anyone to come home to.", fx = { align = { light = -1 } } },
+        { text = "Burn it out. Some sickness can't be cured.", next = "BACK", reply = "Plenty in the Dawn think so, and on the worst days I'm one of them. But burning the sickness out of a land leaves nothing for anyone to come home to.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

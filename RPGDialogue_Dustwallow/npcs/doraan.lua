@@ -59,7 +59,7 @@ P:NPC {
     },
     x7_beauty2 = {
       lines = {
-        { id = "x7_beauty2_l", text = "Ah. Then you have looked at the world at least once instead of through it, which is more than most of your kind manage. Hold on to that, small one; it lasts longer than you do." },
+        { id = "x7_beauty2_l", text = "Ah. Then you have looked at the world at least once instead of through it, and few of your kind ever do. Hold on to that, small one; it lasts longer than you do." },
         { id = "x7_beauty2_dr", when = { class = "DRUID" }, text = "Ah. A druid's answer, or near enough; your Circle would be pleased. Hold on to it, small one, for it lasts longer than you do." },
       },
       choices = {

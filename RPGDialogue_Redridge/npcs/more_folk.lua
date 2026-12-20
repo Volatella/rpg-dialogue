@@ -32,7 +32,7 @@ P:NPC {
   start = "hello",
   nodes = {
     q7_darcy = {
-      lines = { { id = "q7_darcy_l", text = "She is, every night, and she never drops a tray, which is more than I could do. When the inn shuts I walk her home along the lake road, because the fishermen get brave after their fourth ale and the gnolls get brave after dark." } },
+      lines = { { id = "q7_darcy_l", text = "She is, every night, and she never drops a tray, and I'd drop three. When the inn shuts I walk her home along the lake road, because the fishermen get brave after their fourth ale and the gnolls get brave after dark." } },
       choices = {
         { text = "Does she mind the escort?", next = "q7_darcy2" },
         { text = "Good of you. Something else.", next = "BACK" },
@@ -91,7 +91,7 @@ P:NPC {
       },
     },
     window = {
-      lines = { { id = "w_default", text = "The same three men every week, and they always apologise to Brianna in the morning. She's patient, which is more than I am." } },
+      lines = { { id = "w_default", text = "The same three men every week, and they always apologise to Brianna in the morning. She's more patient than I am." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     barricades = {
@@ -143,7 +143,7 @@ P:NPC {
     },
     e3_brianna = {
       lines = {
-        { id = "e3_brianna_l0", text = "Without once raising her voice, too, which is more than I can manage on a Friday. When a fisherman's had too many she just looks at him, and he puts the mug down, and I've stood there wondering what she knows that I don't." },
+        { id = "e3_brianna_l0", text = "Without once raising her voice, too, and I can't manage that on a Friday. When a fisherman's had too many she just looks at him, and he puts the mug down, and I've stood there wondering what she knows that I don't." },
       },
       choices = {
         { text = "Has she ever had to call the watch?", next = "e3_brianna2" },

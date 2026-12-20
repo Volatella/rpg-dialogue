@@ -145,7 +145,7 @@ P:NPC {
       },
       choices = {
         { text = "Business is business. I don't judge.", next = "BACK", reply = "Now that's what I call a valued customer, pal, and I'm writin' your name down for the good list. Want a beetle while you think about what else you need?", fx = { align = { light = -1 } } },
-        { text = "Dressing it up as art doesn't make it right.", next = "BACK", reply = "Ooh, a critic, and all the way out here on the mountain! Look, buddy, art is whatever somebody pays for, and the boss pays on time, which is more than the Steppes can say.", fx = { align = { light = 1 } } },
+        { text = "Dressing it up as art doesn't make it right.", next = "BACK", reply = "Ooh, a critic, and all the way out here on the mountain! Look, buddy, art is whatever somebody pays for, and the boss pays on time, and nothin' else in the Steppes does.", fx = { align = { light = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

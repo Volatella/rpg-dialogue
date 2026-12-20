@@ -113,7 +113,7 @@ P:NPC {
           text = "Nez'raz, zeppelin master! The ship from this tower drops off at Orgrimmar, and the sun here beats the dust there any day of the week. It's the best post on the line, if you ask me, and nobody ever does, so I've started chargin' for my opinions." },
         { id = "h_night", when = { timeOfDay = "night" },
           text = "Night runs are the quiet ones, pal, and the jungle down there sounds like it's eating itself. Up here you just hear the engine and the wind and the coins in the fare box, and that's how I like it." },
-        { id = "h_roguecl", when = { class = "ROGUE" }, text = "Now, the zeppelin's perfectly safe, pal, and I'll thank you not to go poking around the engine, because it doesn't like being poked." },
+        { id = "h_roguecl", when = { class = "ROGUE" }, text = "Now, the zeppelin's perfectly safe, pal, so quit poking around the engine, because it doesn't like being poked." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "Let me guess, you'll teleport to Orgrimmar, and leaving my zeppelin empty, which is a crying shame and a lost fare, pal." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior! Keep that axe sheathed on the deck, pal, because the last fellow who practiced his swings up there cut through a rope we really needed." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "Beasts ride free on my zeppelin, pal, but if yours gets airsick, you're the one cleaning the deck." },
@@ -228,7 +228,7 @@ P:NPC {
       },
     },
     w8_wet2 = {
-      lines = { { id = "w8_wet2_a", text = "I sing to them, old songs from the Valley of Spirits, and they settle when I do, which is more than the grunts do. Tell Durik that a raptor might learn some manners if he sang to his, and watch his face when you say it." } },
+      lines = { { id = "w8_wet2_a", text = "I sing to them, old songs from the Valley of Spirits, and they settle when I do. The grunts never settle at all. Tell Durik that a raptor might learn some manners if he sang to his, and watch his face when you say it." } },
       choices = {
         { text = "I'll tell him.", next = "BACK" },
         { text = "I'd like to talk about something else.", next = "BACK" },

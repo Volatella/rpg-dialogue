@@ -25,7 +25,7 @@ P:NPC {
     { id = "g_default", text = "If you're selling something, I've nothing to buy it with, and if you're from the Watch, you're a month late." },
     { id = "g_back", when = { metBefore = true }, text = "Hm, you. Well, sit if you're stopping; I don't like folk looming over me." },
     { id = "g_quest", when = { questActive = Q }, text = "Have you got them? Don't stand there with your hands empty and tell me how hard it was, I'll not hear it." },
-    { id = "g_after", when = { questDone = Q }, text = "Come in, come in. You're the one who went down there for my Mac, and I'll not forget it while I've breath." },
+    { id = "g_after", when = { questDone = Q }, text = "Come in, sit down. You're the one who went down there for my Mac, and I'll not forget it while I've breath." },
     { id = "g_away", when = { away = 14, questDone = Q }, text = "Gone {away}, and I'd begun to think the Stockade had swallowed you too. Sit down; you're thin." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've filled out since last time, and you carry yourself like the guards used to before the war took the good ones." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "The women at the pump say you've been decent to people round here. I'll judge that for myself, but it's a start." },

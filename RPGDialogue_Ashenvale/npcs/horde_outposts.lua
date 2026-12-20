@@ -1258,7 +1258,7 @@ P:NPC {
     close = {
       lines = { { id = "cl_default", text = "My riders are hungrier than their birds, and they know it. I don't pick those fights, but I don't forbid them either." } },
       choices = {
-        { text = "Good. The sky is ours to hold as well.", next = "BACK", reply = "Aye, and my riders would agree with you. I'll not hold them back.", fx = { align = { order = -1 } } },
+        { text = "Good. The sky is ours to hold as well.", next = "BACK", reply = "Aye, and my riders have said so for months. I'll not hold them back.", fx = { align = { order = -1 } } },
         { text = "Better to keep the peace up there.", next = "BACK", reply = "I'd not argue it. But you try telling a hungry rider that.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

@@ -519,7 +519,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "There's a chill come in with you that I don't like, and it's not the weather. Keep your distance from the mill, if you would." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Hunter, are you? Are you here for the bears? Say you're here for the bears, because I've a stack of bundles out in the woods with my name on them." },
-        { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf in a logging camp, and I can see by your face what you think of all these stumps. I'll not argue, but I'll tell you I leave the young ones standing." },
+        { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf in a logging camp, and I can see by your face what you think of all these stumps. I'll not argue, but you should know I leave the young ones standing." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A word, mage. Don't set any fires near my timber, because I've worked too hard on those beams to watch them go up in a flash." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Shaman, tell me something. Can your spirits make the supervisor smile? Because nothing else has worked." },
       },

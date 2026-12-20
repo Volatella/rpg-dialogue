@@ -28,7 +28,7 @@ P:NPC {
     { id = "g_vote", when = { heardLine = "barin_redstone.gv_default", ["not"] = { race = "Gnome" } },
       text = "Ye'll remember what I told ye last time, an' ye'll remember tae keep it tae yerself. Now, what is it?" },
     { id = "g_reports", when = { questActive = Q }, text = "Is that Senir Whitebeard's report? Hand it over, for it's the Senate that should be readin' it, no' the King's clerks." },
-    { id = "g_done", when = { questDone = Q }, text = "Ye brought Whitebeard's report up the proper way, through the Senate. That's more than I can say for his brother Grelin." },
+    { id = "g_done", when = { questDone = Q }, text = "Ye brought Whitebeard's report up the proper way, through the Senate. His brother Grelin could stand tae learn from ye." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, were ye? The Senate's sat eleven times since, an' got nothin' done in any o' them." },
   },
 
@@ -468,7 +468,7 @@ P:NPC {
       { id = "gt2", text = "Oh, I ken well enough, an' I'll keep it behind my teeth for now. A Senator doesnae hand out the mountain's business tae every stranger who asks." },
     },
     knows = {
-      { id = "tp_knows", text = "Every report that reaches the Senate crosses my desk, an' I read them, which is more than some o' my colleagues can say. Ask, an' I'll tell ye what's in them, or what should be." },
+      { id = "tp_knows", text = "Every report that reaches the Senate crosses my desk, an' I read them, unlike some o' my colleagues. Ask, an' I'll tell ye what's in them, or what should be." },
     },
     background = { { id = "tp_bg", text = "Redstones have sat in the Senate since Madoran's day, an' we've spent most o' that time sayin' no tae kings. It's a family trade, like smithin', only louder." } },
     advice = { { id = "tp_ad", text = "Put it in writin' an' send it through the proper channels. Ye'd be amazed what gets done that way, an' what doesnae get done the other." } },

@@ -270,7 +270,7 @@ P:NPC {
     },
     xlock = {
       big = true,
-      lines = { { id = "xl_default", text = "Prince Tortheldrin wished to drink from a demon world, and our ancestors died in the streets of Eldre'Thalas to stop him. I won't turn you out of the grove for your craft, guest, but I'd thank you not to practise it near the children." },
+      lines = { { id = "xl_default", text = "Prince Tortheldrin wished to drink from a demon world, and our ancestors died in the streets of Eldre'Thalas to stop him. I won't turn you out of the grove for your craft, guest, but do not practise it near the children." },
       },
       choices = {
         { text = "That's fair. What I practise stays out of sight.", next = "BACK", reply = "Our thanks, guest. The children will be none the wiser.", fx = { affinity = 1, align = { light = 1 } } },

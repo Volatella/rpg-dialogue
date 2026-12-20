@@ -142,7 +142,7 @@ P:NPC {
     },
     opn_gnomeregan_r_seal = {
       lines = {
-        { id = "opn_gnomeregan_r_seal", text = "Seal it with our own people still inside? No, no, I can't, and I'd thank you not to say that in Tinker Town, because they'd take it rather badly." },
+        { id = "opn_gnomeregan_r_seal", text = "Seal it with our own people still inside? No, no, I can't, and please don't say that in Tinker Town, because they'd take it rather badly." },
       },
       choices = {
         { text = "I have another question for you, High Tinker.", next = "BACK" },
@@ -303,7 +303,7 @@ P:NPC {
     },
     gnomeregan_word = {
       big = true,
-      lines = { { id = "gw_default", text = "You know how it sounds from the outside, which is more than I can manage from in here. When I stand up in front of them, do I tell them the order was mine as well as his, or do I let them have Thermaplugg, who's earned every bit of it?" } },
+      lines = { { id = "gw_default", text = "You know how it sounds from the outside; from in here, I honestly can't tell. When I stand up in front of them, do I tell them the order was mine as well as his, or do I let them have Thermaplugg, who's earned every bit of it?" } },
       again = { { id = "gw_again", text = "So, what do I tell them at the assembly? I've drafted both speeches, and I hate them equally." } },
       choices = {
         { text = "Tell them it was your hand too. They'll follow you further for it.", next = "gnomeregan_own",
@@ -658,7 +658,7 @@ P:NPC {
         { id = "s2", text = "Oh, very good, I'm writing that one down. If you can needle a High Tinker and make him laugh, you ought to meet my engineers, who've been trying for years." },
       },
       fail = {
-        { id = "f1", text = "I can take a joke about my height, my goggles or my inventions, but that one was aimed at my people, and they've lost enough. I'd thank you not to try it again." },
+        { id = "f1", text = "I can take a joke about my height, my goggles or my inventions, but that one was aimed at my people, and they've lost enough. So please don't try it again." },
         { id = "f2", text = "I've heard that sort of thing before, generally from people who've never built anything. It doesn't make me angry so much as tired, and I haven't the hours to spare for being tired." },
       },
     },
@@ -1170,7 +1170,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite explorer! Come in, come in, I've a new rubbing from Uldaman and you're the first I've wanted to show it to." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite explorer! Do come in! I've a new rubbing from Uldaman and you're the first I've wanted to show it to." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, back, are ye? Touch nothing with a label, an' nothing without one, an' tell me quickly what ye've come about." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human in the Hall of Explorers! Welcome, welcome, and please don't tell me the titans built Stormwind; I've heard it three times this month." },
@@ -1268,7 +1268,7 @@ P:NPC {
     },
     opn_league_r = {
       lines = {
-        { id = "opn_league_r_default", text = "Well, you've given it some thought, which is more than the Senate does." },
+        { id = "opn_league_r_default", text = "Well, you've given it some thought, and the Senate rarely bothers." },
       },
       choices = {
         { text = "Can we turn to something else, High Explorer?", next = "BACK" },
@@ -1681,7 +1681,7 @@ P:NPC {
       },
       choices = {
         { text = "Eagerness is how the Highborne ruined us. Mind it.", next = "BACK", reply = "I'll mind it, and I'd be glad to hear more of that warning some evening, because the League hasn't one good account of the Highborne between all of us.", fx = { align = { order = 1 } } },
-        { text = "Dig, then. Some of our history deserves remembering.", next = "BACK", reply = "That I'll take as a blessing, which is more than your Sentinels usually give my diggers in Darkshore.", fx = { align = { order = -1 } } },
+        { text = "Dig, then. Some of our history deserves remembering.", next = "BACK", reply = "That I'll take as a blessing, and your Sentinels seldom give my diggers one in Darkshore.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, High Explorer.", next = "BACK" },
       },
     },
@@ -1766,7 +1766,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Aye. Ye'd read the ground, see the troggs comin' an' bring down supper when the rations run out. An' that {pet} looks like it'd dig as fast as my crew, which isnae sayin' much." },
       },
       choices = {
-        { text = "I'll scout for the League, and gladly.", next = "BACK", reply = "Good! I'll make sure Magellas knows ye're the useful sort, which is more than I can say for my last scout.", fx = { align = { honor = 1 } } },
+        { text = "I'll scout for the League, and gladly.", next = "BACK", reply = "Good! I'll make sure Magellas knows ye're the useful sort. My last scout was nothin' o' the kind.", fx = { align = { honor = 1 } } },
         { text = "I'll scout, if the finds are shared with me.", next = "BACK", reply = "Shared, eh? Well, the League shares what it learns, but no' what it digs, so ye'll get knowledge an' no' a single relic.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -2371,7 +2371,7 @@ P:NPC {
     dw_voice = {
       lines = {
         { id = "dwv_default", text = "Ye dinnae need a seat o' yer own, for that's what the rest of us are for, or so the theory goes. Every great house sends a senator, an' the senators are meant tae speak for the miners an' the brewers an' the mountaineers as well, though half o' them havenae been down a shaft since they were beardless." },
-        { id = "dwv_miner", when = { origin = "dwarf_ironforge_miner" }, text = "A miner's family, aye, I can see it in yer hands, an' ye're right that no miner's ever sat in that chamber. I've been down a shaft or two, which is more than most o' my colleagues can say, an' I try tae remember the deeps when I vote." },
+        { id = "dwv_miner", when = { origin = "dwarf_ironforge_miner" }, text = "A miner's family, aye, I can see it in yer hands, an' ye're right that no miner's ever sat in that chamber. I've been down a shaft or two. Most o' my colleagues havenae, an' I try tae remember the deeps when I vote." },
       },
       choices = {
         { text = "Then the King should have the last word, not the Senate.", next = "dw_voice_king", fx = { align = { order = 1 } } },

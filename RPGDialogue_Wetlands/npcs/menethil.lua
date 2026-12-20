@@ -835,7 +835,7 @@ P:NPC {
     },
     mead = {
       lines = {
-        { id = "md_default", text = "Would you? A flagon of Helbrek's dwarven mead, then, and none of the watered stuff he sells sailors. Then I'll tell you the rest of it." },
+        { id = "md_default", text = "Would you? A flagon of Helbrek's dwarven mead, then, and none of the watered stuff he sells sailors. Then you'll hear the rest of it." },
       },
       choices = {
         { text = "One flagon first, then the tale.", next = "BUSINESS", fx = { affinity = 2, trait = { generous = 1 } } },
@@ -2114,7 +2114,7 @@ P:NPC {
       choices = {
         { text = "Maybe they just don't care for your ale.", next = "ne_ale" },
         { text = "Let them be. Not everyone needs ale to be good company.", next = "BACK",
-          reply = "Aye, aye, ye're right, an' they pay, an' they never break a stool, which is more than I can say for the marines. I'd just like tae hear one laugh, the once, before I die.",
+          reply = "Aye, aye, ye're right, an' they pay, an' they never break a stool, unlike the marines. I'd just like tae hear one laugh, the once, before I die.",
           fx = { align = { light = 1 }, opinion = { night_elves = "respect" } } },
         { text = "Cold, proud folk. A dry tavern suits them.", next = "BACK",
           reply = "Ha! Cold as the bay in winter an' twice as wet. Still, I'll no' turn them out, for a stool by the window's no' doin' anybody harm.",

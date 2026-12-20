@@ -142,7 +142,7 @@ P:NPC {
     },
     librarian_kept = {
       lines = {
-        { id = "lk_default", text = "Milton would agree with you, and he'd buy you an ale for saying it. I keep a master copy of every scroll I've ever written, locked up behind the counter, so I'm not quite the vandal I pretend to be." },
+        { id = "lk_default", text = "You and Milton both, and he'd buy you an ale for saying it. I keep a master copy of every scroll I've ever written, locked up behind the counter, so I'm not quite the vandal I pretend to be." },
       },
       choices = {
         { text = "May I see the master copies?", next = "masters" },
@@ -243,7 +243,7 @@ P:NPC {
       },
       choices = {
         { text = "A good lie never hurt anyone.", next = "BACK", reply = "I wouldn't go so far as that, but a good story has sold more Intellect scrolls than any honest description ever has, and the scrolls do work.", fx = { align = { honor = -1 } } },
-        { text = "You shouldn't tell customers stories like that.", next = "BACK", reply = "My mother would agree with you. But nobody ever bought a scroll of Intellect because it was described accurately.", fx = { align = { honor = 1 } } },
+        { text = "You shouldn't tell customers stories like that.", next = "BACK", reply = "My mother used to say that too. But nobody ever bought a scroll of Intellect because it was described accurately.", fx = { align = { honor = 1 } } },
       },
     },
 
@@ -386,7 +386,7 @@ P:NPC {
         { id = "s2", text = "That's impudent, and quite fair. I came south from Dalaran for two years and I'm still here blotting my cuffs, so I can hardly object to being laughed at." },
       },
       fail = {
-        { id = "f1", text = "I'll thank you not to sneer at honest copying in my own shop. Every one of those scrolls took an evening and a steady hand, which is more than your wit did." },
+        { id = "f1", text = "Don't sneer at honest copying in my own shop. Every one of those scrolls took an evening and a steady hand, and your wit can't claim the same." },
         { id = "f2", text = "Mind the shelves, mind the ink, and mind your tongue, please, in that order. I've turned apprentice mages out of this shop for less." },
       },
     },

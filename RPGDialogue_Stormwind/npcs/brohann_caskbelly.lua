@@ -277,7 +277,7 @@ P:NPC {
       },
     },
     stories_zf = {
-      lines = { { id = "sz_default", text = "I got as far as the gate an' no further, fer the Sandfury had a mind tae add my skull tae the decorations. I took one rubbin' off the outer wall an' ran, an' that rubbin' hangs in the Hall o' Explorers wi' my name under it, which is more than most get.",
+      lines = { { id = "sz_default", text = "I got as far as the gate an' no further, fer the Sandfury had a mind tae add my skull tae the decorations. I took one rubbin' off the outer wall an' ran, an' that rubbin' hangs in the Hall o' Explorers wi' my name under it. Not many can boast o' that.",
           fx = { learn = { "zul_farrak" } } },
       },
       choices = {

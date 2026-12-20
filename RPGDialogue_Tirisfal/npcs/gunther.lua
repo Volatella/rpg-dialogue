@@ -222,7 +222,7 @@ P:NPC {
     forsaken = { { id = "tp_forsaken", text = "The Forsaken are a curious people, and I count myself among them now, though they'd rather I didn't. I spent too long alone to trust a crowd." } },
     dalaran = { { id = "tp_dalaran", text = "I studied in Dalaran, in the old days, among the finest libraries in the world. The city is rising again, I'm told, but I doubt the Kirin Tor would care to see me at its gates." } },
     kirin_tor = { { id = "tp_kirin_tor", text = "The Kirin Tor taught me to read the stars and keep my books dry, and then they forgot I existed. I return the favor most days." } },
-    kelthuzad = { { id = "tp_kelthuzad", text = "I knew of Kel'Thuzad when he was a magus of the Kirin Tor with odd ideas about death. Everyone thought him an eccentric, and I'll tell you that I thought the same, to my shame." } },
+    kelthuzad = { { id = "tp_kelthuzad", text = "I knew of Kel'Thuzad when he was a magus of the Kirin Tor with odd ideas about death. Everyone thought him an eccentric, and to my shame, so did I." } },
     _none = { { id = "tp_none", text = "I've been on this island too long to know about that. Ask someone in Brill, if Brill is still there." } },
   },
 }

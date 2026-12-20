@@ -17,7 +17,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, champion, and the sands are glad of it. Few mortals walk so steadily through the hours given them." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return to the caverns. Time judges all things in the end, mortal, and I have not yet finished judging you." },
-    { id = "g_default", text = "Ah, you have arrived. You are neither early nor late, which is more than most mortals manage." },
+    { id = "g_default", text = "Ah, you have arrived. You are neither early nor late. Few mortals manage that." },
     { id = "g_brood", when = { reputation = { faction = "Brood of Nozdormu", min = "friendly" } }, text = "Champion. The sands have spoken of you, and for once they spoke kindly." },
     { id = "yg_0", when = { race = "Gnome" }, text = "A gnome. Your people measure time in gears and springs. Mine measure it in what must not be changed." },
     { id = "yg_1", when = { class = "MAGE" }, text = "You feel it, mage, do you not, the stillness around these caverns? Do not reach for it." },

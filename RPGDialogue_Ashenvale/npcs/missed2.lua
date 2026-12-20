@@ -1067,7 +1067,7 @@ P:NPC {
     },
     x5_ask2 = {
       lines = {
-        { id = "x5_ask2_default", text = "Wiser than most of the living who walk past here. Fear keeps you alert, and alert keeps you alive, which is more than I can say for myself." },
+        { id = "x5_ask2_default", text = "Wiser than most of the living who walk past here. Fear keeps you alert, and alert keeps you alive. I wish it had done as much for me." },
       },
       choices = {
         { text = "Fear is useful, then.", next = "BACK" },

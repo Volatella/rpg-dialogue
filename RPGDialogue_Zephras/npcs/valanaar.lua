@@ -441,7 +441,7 @@ P:NPC {
       },
     },
     w8_reg2 = {
-      lines = { { id = "w8_reg2_a", text = "Not in my lifetime, and I hope they never do, because they tip better when they're both sure they're right. As for the refugees, a bed's a bed, and an empty one earns nothing either way, so I'll thank you not to call it soft where Swimmers can hear." } },
+      lines = { { id = "w8_reg2_a", text = "Not in my lifetime, and I hope they never do, because they tip better when they're both sure they're right. As for the refugees, a bed's a bed, and an empty one earns nothing either way, so don't call it soft where Swimmers can hear." } },
       choices = {
         { text = "Your secret's safe.", next = "BACK" },
         { text = "Let me ask you about something else.", next = "BACK" },

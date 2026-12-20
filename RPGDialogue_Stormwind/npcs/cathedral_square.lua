@@ -40,7 +40,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Grief, mostly, and most of it from Darkshire, where the dead do not rest. If your spirits know how to comfort the restless, I'd sooner learn than judge." } },
       choices = {
         { text = "Comfort is holy work, Bishop, whoever does it.", next = "BACK", reply = "Those are words the Light would bless, my friend. Darkshire would welcome any comfort you could bring.", fx = { align = { light = 1 } } },
-        { text = "The restless dead need a blade more than comfort.", next = "BACK", reply = "They need both, I think, and the blade first, more often than I'd like. Commander Ebonlocke would agree with you.", fx = { align = { light = -1 } } },
+        { text = "The restless dead need a blade more than comfort.", next = "BACK", reply = "They need both, I think, and the blade first, more often than I'd like. Commander Ebonlocke tells me so every week.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1201,7 +1201,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "The children will want a story with the Light in it, {class}, and I'll want you to make it one with a happy ending." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Some of my oldest boys would follow you into the Burning Steppes if you let them, {class}, so I'll thank you not to." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Some of my oldest boys would follow you into the Burning Steppes if you let them, {class}, so please don't." },
         { id = "h_default", text = "There are costs to war, {class}, and the ones people forget are the children. Those with no one else come here, to us, and stay until they can fend for themselves. I'm Matron Nightingale, and this is their home." },
         { id = "h_letter", key = true, tags = { "news" }, when = { questActive = TODO_QUEST("Remember That I Love You") },
           text = "Heartweaver... oh, little Jeremy Heartweaver! He came to us years ago, after Lordaeron fell, with both his parents lost, and he hardly said a word the whole time he was here." },

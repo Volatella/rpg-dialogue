@@ -267,7 +267,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "Much of what happens in Astranaar reaches me sooner or later. Ask, and I'll tell you what a Sentinel may." },
+      { id = "tp_knows", text = "Much of what happens in Astranaar reaches me sooner or later. Ask, and you'll have what a Sentinel may share." },
     },
     background = { { id = "tp_bg", text = "The Sisterhood posted me to Astranaar. My story is the watch, and the watch has no end." } },
     advice = { { id = "tp_ad", text = "Don't cross Lake Iris at night without a lantern, because the Sentinels on the bridge shoot first at shadows." } },
@@ -296,7 +296,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ishnu-alah, friend! The birds are eager today. Fly before the wind turns, and fly well." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "The birds are ready. Pay and go. The wind will turn soon." },
     { id = "g_default", text = "Ishnu-alah. The birds are ready if you are, and I'd go before the wind turns." },
-    { id = "g_back", when = { metBefore = true }, text = "Back among the hippogryphs, are you? The birds remember you, which is more than they do for most." },
+    { id = "g_back", when = { metBefore = true }, text = "Back among the hippogryphs, are you? The birds remember you, and they forget most riders." },
   },
 
   notice = {

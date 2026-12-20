@@ -1109,7 +1109,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     name = {
-      lines = { { id = "n_default", text = "I sailed with the worst crews on the South Seas and I came home every time, which is more than the sharks can say. A sailor who always comes back gets a name, and mine's the Sea Wolf." } },
+      lines = { { id = "n_default", text = "I sailed with the worst crews on the South Seas and I came home every time, to the sharks' lasting disappointment. A sailor who always comes back gets a name, and mine's the Sea Wolf." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     mean = {

@@ -325,7 +325,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Plenty, especially the Forsaken ones, who say a bullet saves mana. I don't judge, I just oil the barrels so they fire in the cold, and the yetis out there don't much care whose prayers come after." } },
       choices = {
         { text = "I'd rather mend wounds than make them.", next = "BACK", reply = "Good for you, pal, mend away, and I'll keep making the work for you. Between the two of us, everybody stays busy.", fx = { align = { light = 1 } } },
-        { text = "A bullet's a fine prayer for a yeti.", next = "BACK", reply = "Ha! A prayer with a muzzle velocity, I like it, friend, and the Forsaken would agree with you. Shot's on the left, powder's on the right.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "A bullet's a fine prayer for a yeti.", next = "BACK", reply = "Ha! A prayer with a muzzle velocity, I like it, friend, and the Forsaken would drink to it. Shot's on the left, powder's on the right.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -391,7 +391,7 @@ P:NPC {
       },
     },
     cold_secret = {
-      lines = { { id = "cs_default", text = "Nice try, pal! I'll tell you it doesn't freeze, and that it smells terrible, and that's all a paying customer needs to know." } },
+      lines = { { id = "cs_default", text = "Nice try, pal! You get this much: it doesn't freeze, and that it smells terrible, and that's all a paying customer needs to know." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     buyers = {
@@ -619,7 +619,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Come in, friend! Shut the gate behind you, and your beast can have the warmest stall." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come in, but shut the gate. The beasts have the only warm spot, and they won't share with you." },
-    { id = "g_default", text = "Come in, come in, but shut the gate, pal! The beasts have the only warm straw in Winterspring, and at what I paid for it, I'm not heating the whole valley." },
+    { id = "g_default", text = "Step in, but shut the gate, pal! The beasts have the only warm straw in Winterspring, and at what I paid for it, I'm not heating the whole valley." },
   },
 
   notice = {
@@ -644,7 +644,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "He talked to his horse like it was a soldier and to me like I was a stable boy, and I'll tell you which one of us he paid more attention to. The horse was a fine beast, though, and if you treat yours like a friend rather than a servant, we'll get along well." } },
       choices = {
-        { text = "A charger is a companion. I treat mine as one.", next = "BACK", reply = "A better rider than most, pal, and I'll tell you a secret: the horse can tell. A charger knows when it's loved, and it carries you farther for it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A charger is a companion. I treat mine as one.", next = "BACK", reply = "A better rider than most, pal, and between us, the horse can tell. A charger knows when it's loved, and it carries you farther for it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A warhorse is a tool of war. It doesn't need coddling.", next = "BACK", reply = "Sure, and that's how you end up with a horse that bites, pal. I've got three teeth marks on this arm from a warhorse nobody coddled.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

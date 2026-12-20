@@ -295,7 +295,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "If you're here about the caravan, it's late. If you're here to make it later, you can walk back the way you came." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The last time I saw a felhound, it was eating one of my drivers on the road to Nethergarde. I'll keep my hand to myself." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Nethergarde stands where it stands to keep your sort of friends on the far side of the Portal. If you've business, say it." },
-    { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've carried my crates without losing one, which is more than I expected. I still don't like what walks with you." },
+    { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've carried my crates without losing one; I'll admit I didn't expect it. I still don't like what walks with you." },
     { id = "g_default", text = "If you're here about the caravan, it's late. If you're not, it's still late." },
     { id = "g_back", when = { metBefore = true }, text = "Good. People I've met twice are worth more to me than wagons." },
     { id = "g_crate", when = { questActive = TODO_QUEST("Supplies for Nethergarde") }, text = "Why are you still here? Those stones are losing their charge while we talk!" },
@@ -321,7 +321,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Safer, at least, which is more than I can say now. The road east runs through Deadwind Pass, past things I'd rather not name, and every crate that arrives keeps Quartermaster Lungertz's soldiers fed and armed against the Dark Portal." } },
+      lines = { { id = "xwarcl_default", text = "Safer, at least, than it is now. The road east runs through Deadwind Pass, past things I'd rather not name, and every crate that arrives keeps Quartermaster Lungertz's soldiers fed and armed against the Dark Portal." } },
       choices = {
         { text = "I'll guard the road. Nethergarde needs those supplies.", next = "BACK", reply = "Lungertz will thank you, though he'll never know your name. Watch the pass.", fx = { align = { order = 1 } } },
         { text = "Nethergarde's a long way. I'll fight closer to home.", next = "BACK", reply = "Duskwood needs fighting too, I'll grant you. But if the keep falls, home won't be home much longer.", fx = { align = { order = -1 } } },
@@ -361,7 +361,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Comfort, mostly, since the men on that wall stare at the Dark Portal all day and the mages tell me it gets into their sleep. I send what crates I can, but you can't crate a blessing." } },
       choices = {
         { text = "Then one day I'll carry my prayers to Nethergarde myself.", next = "BACK", reply = "They'd be glad of it, believe me. Pack warm; it's colder there than you'd think.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Men who guard the Portal knew the risk they took.", next = "BACK", reply = "They stand anyway, which is more than most do. But a blessing wouldn't hurt.", fx = { align = { light = -1 } } },
+        { text = "Men who guard the Portal knew the risk they took.", next = "BACK", reply = "They stand anyway, and few would. But a blessing wouldn't hurt.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Watchmaster.", next = "BACK" },
       },
     },
@@ -545,7 +545,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there's my favourite face! Pull up a stool, friend, and we'll keep our voices low like a pair of old conspirators." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Coin first. I'll pour what you pay for, but there's nothing under the counter for you, and there never will be." },
-    { id = "g_default", text = "Come in, come in, and have something to drink, friend. Darkshire's grim enough without dry throats." },
+    { id = "g_default", text = "Sit yourself down and have something to drink, friend. Darkshire's grim enough without dry throats." },
     { id = "g_psst", text = "Lean in a moment. There's a new jug under the counter, if you take my meaning." },
     { id = "g_back", when = { metBefore = true }, text = "There's a face I remember! That's either a compliment to you or a warning about my memory." },
     { id = "g_dry", when = { questActive = TODO_QUEST("Dry Times") }, text = "Daniels sent you from Lakeshire, didn't he? I can smell a barkeep's errand a mile off." },
@@ -766,7 +766,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I roll my eyes at every warning, but I love her. Your spirits might agree with her more than I do." } },
       choices = {
-        { text = "Fortunes should be told true, even when they're grim.", next = "BACK", reply = "Grandmother would agree with you, and that's why half her customers leave in tears. I'd sooner sell them a candle and a bit of hope.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Fortunes should be told true, even when they're grim.", next = "BACK", reply = "That's Grandmother's view exactly, and that's why half her customers leave in tears. I'd sooner sell them a candle and a bit of hope.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Tell folk what they want to hear and take their coin.", next = "BACK", reply = "Don't you dare say that where Grandmother can hear it; she'd put a hex on your boots. Though I'll admit the candle trade would be easier.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Love her and listen. That's honest, Alyssa.", next = "BACK", reply = "I try to, mostly. She's right sometimes, which is the annoying part.", fx = { align = { honor = 1 } } },
         { text = "Ignore her warnings and buy a better lock.", next = "BACK", reply = "Ha! I tell her the same, and she laughs at me. Good locks never fail me.", fx = { align = { honor = -1 } } },
@@ -1228,7 +1228,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "I'm afraid of most things lately, so you're in good company, but I'll tell you plainly what frightens me most. Somebody is raising the dead out there, and you're the first person I've met who might understand how, which makes me wonder whether you'd stop it or take notes." },
+        { id = "xlock_default", text = "I'm afraid of most things lately, so you're in good company, but what frightens me most is plain enough. Somebody is raising the dead out there, and you're the first person I've met who might understand how, which makes me wonder whether you'd stop it or take notes." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I'm afraid of most things lately, so you're in good company, though that creature at your side is doing nothing to help. Somebody is raising the dead out there, and you're the first person I've met who might understand how, which makes me wonder whether you'd stop it or take notes." },
       },
       choices = {
@@ -1442,7 +1442,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "They mind the flash and the crackle, but they get over it, which is more than they ever do with the howling from the woods. What they really hate is a rider who's frightened, so if you're going to light a fire in your hand on the road to Raven Hill, at least don't look surprised when you do it." },
+        { id = "xmage_default", text = "They mind the flash and the crackle, but they get over it, though they never get over the howling from the woods. What they really hate is a rider who's frightened, so if you're going to light a fire in your hand on the road to Raven Hill, at least don't look surprised when you do it." },
       },
       choices = {
         { text = "I'll keep calm on the road and spare the horses.", next = "BACK", reply = "That's all I ask, and the horses will thank you. Keep your face calm.", fx = { align = { order = 1 } } },

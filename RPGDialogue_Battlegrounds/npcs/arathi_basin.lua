@@ -23,7 +23,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "On your feet still, I see. Keep your blade up near the hall, and keep your words short, because I'm on watch." },
     { id = "dp_rep_la", when = { rep = { faction = "League of Arathor", min = "Honored" } }, text = "The League honours you, and Arathor remembers its friends. Stand with us." },
     { id = "g_default", text = "Keep your blade up near the hall, {class}. The Defilers like to test the road from the Stables when they think we're all out at the flags." },
-    { id = "g_back", when = { metBefore = true }, text = "Still standing, and on your own feet, which is more than I can say for half the lads who rode out with you last time." },
+    { id = "g_back", when = { metBefore = true }, text = "Still standing, and on your own feet. Half the lads who rode out with you last time came back on stretchers." },
     { id = "g_horde", when = { faction = "Horde" }, text = "The Den's a long way off, Horde, and you'll find no welcome at Trollbane Hall. Say your piece quickly." },
     { id = "g_honored", when = { reputation = { faction = "League of Arathor", min = "honored" } }, text = "The Hall knows your name, friend, and so do the Defilers, I'd wager. Come in out of the wind a moment." },
   },
@@ -212,7 +212,7 @@ P:NPC {
     { id = "g_default", text = "Another body for the basin, {class}. Try to keep yours in one piece, since the apothecaries are busy enough." },
     { id = "g_back", when = { metBefore = true }, text = "Still breathing, or still walking, at any rate. Either will do for the Dark Lady's purposes." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "How bold of you, wandering up to the Den. I'd tell you to turn back, but I'd rather you kept coming so I could watch." },
-    { id = "g_honored", when = { reputation = { faction = "The Defilers", min = "honored" } }, text = "Ah, one of the useful ones. The Den remembers its friends, which is more than the living can say." },
+    { id = "g_honored", when = { reputation = { faction = "The Defilers", min = "honored" } }, text = "Ah, one of the useful ones. The Den remembers its friends. The living forget theirs." },
   },
 
   notice = {
@@ -251,7 +251,7 @@ P:NPC {
 
     command = {
       lines = {
-        { id = "co_default", text = "Lord Varimathras, by the Dark Lady's will, and that is all a soldier needs to know. He was a dreadlord of the Scourge once, and now he bends the knee to Sylvanas, which pleases me more than I can say." },
+        { id = "co_default", text = "Lord Varimathras, by the Dark Lady's will, and that is all a soldier needs to know. He was a dreadlord of the Scourge once, and now he bends the knee to Sylvanas, which pleases me no end." },
       },
       choices = {
         { text = "You trust a dreadlord?", next = "command_trust" },
@@ -465,7 +465,7 @@ P:NPC {
       lines = { { id = "xde_default", text = "Dead Lordaeronians digging up Arathor's barrows for their apothecaries, and calling it a war. Some of them might have been my neighbours once, and that's the part I try not to think about." } },
       choices = {
         { text = "Then give them no mercy. They chose the Dark Lady.", next = "BACK", reply = "Aye, that's what I tell the new lads, and it helps them sleep.", fx = { align = { light = -1 } } },
-        { text = "Pity them, even as you fight them.", next = "BACK", reply = "Quietly, and I'd thank you not to tell the men.", fx = { align = { light = 1 } } },
+        { text = "Pity them, even as you fight them.", next = "BACK", reply = "Quietly, and don't tell the men.", fx = { align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

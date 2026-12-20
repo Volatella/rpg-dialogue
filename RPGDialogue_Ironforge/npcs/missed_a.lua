@@ -333,7 +333,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good day, {class}. Yer account is in excellent order, as always, and it's a pleasure to serve a customer who keeps it so." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yer account is in order, which is more than I can say for yer name around the Vault. State yer business, please." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yer account is in order, even if yer name around the Vault isnae. State yer business, please." },
     { id = "g_default", text = "Good day to ye, {class}. State yer business plainly and I'll see to it properly, for that's how the Vault has always been run." },
     { id = "g_back", when = { metBefore = true }, text = "Yer account is in order, as it was when ye left it. What will it be today?" },
   },

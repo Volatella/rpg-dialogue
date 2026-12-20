@@ -332,7 +332,7 @@ P:NPC {
     },
     mortal_answer = {
       lines = {
-        { id = "ma_default", text = "I tell them that Priestess A'moora names the lost by the pool every night, and that Elune hears every name. Some nights that is enough for them, and some nights it is not enough for me, though I'd thank you not to repeat that to the High Priestess." },
+        { id = "ma_default", text = "I tell them that Priestess A'moora names the lost by the pool every night, and that Elune hears every name. Some nights that is enough for them, and some nights it is not enough for me, though please keep that from the High Priestess." },
       },
       choices = { { text = "It stays with me.", next = "BACK", fx = { affinity = 3, trait = { discreet = 1 } } } },
     },
@@ -472,7 +472,7 @@ P:NPC {
       { id = "gt1", text = "That is not something I would share with one who is still a stranger to this Temple. Come to me again when we know one another better." },
       { id = "gt2", text = "I must keep my own counsel on that for the present. A priestess learns which things are spoken only among those she trusts." },
     },
-    knows = { { id = "tp_knows", text = "A teacher in this Temple hears much from the young priests who pass through it. Ask, and I'll tell you what I can in good conscience." } },
+    knows = { { id = "tp_knows", text = "A teacher in this Temple hears much from the young priests who pass through it. Ask, and I'll share what I can in good conscience." } },
     background = { { id = "tp_bg", text = "I teach Elune's priests, and some of the Light's, when Laurena sends them. Mostly it means teaching young priests not to fidget through the long hymns." } },
     advice = { { id = "tp_ad", text = "Heal the one in front of you before you worry about the one across the sea. Prayer can wait a breath; bleeding can't." } },
     sisterhood_of_elune = { { id = "tp_sister", text = "We've healed and guarded our people since before the Sundering. Ask me about it properly and I'll tell you more.", next = "sisterhood" } },
@@ -487,7 +487,7 @@ P:NPC {
     scourge = { { id = "tp_scourge", text = "I've read the reports from the human lands, of whole towns rising as the dead. If there's one thing our priests are for, it's that." } },
     _none = { { id = "tp_none", text = "That is outside what a priestess of the Temple can speak to. The Sentinels or the Enclave might know more." } },
     regard = {
-      { id = "rg_1", text = "You come to the Temple quietly and you leave it the same way, which is more than most young people manage. I have come to look forward to your visits." },
+      { id = "rg_1", text = "You come to the Temple quietly and you leave it the same way. Few young people do. I have come to look forward to your visits." },
       { id = "rg_tone", when = { fondness = "tone" }, text = "You speak gently under this roof, as one ought to in Elune's house. It is a small courtesy, and it tells me a great deal about you." },
       { id = "rg_values", when = { fondness = "values" }, text = "You heal before you ask what it will cost, and you pray when no one is watching. I teach priests every day, and I wish more of them were like you." },
       { id = "rg_light", when = { fondness = "alignment", alignment = { axis = "light", min = 30 } }, text = "Elune's light sits easily on you, {name}, and I have taught long enough to know the difference between those who wear it and those who carry it." },
@@ -863,7 +863,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Mind your mana before you change shape, because every shift costs you, and a bear with nothing left can't become a healer again in time. I've watched druids win the fight and lose the Sentinel beside them that way." } },
       choices = {
         { text = "I'll heal first and fight second, whatever the fight looks like.", next = "BACK", reply = "A healer's choice, and I am glad you make it. Every shape has its place.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Ending a fight quickly saves more lives than any healing.", next = "BACK", reply = "Sometimes, yes, and the Sentinels would agree with you. But someone still has to heal the ones who were hit while you ended it.", fx = { align = { order = -1 } } },
+        { text = "Ending a fight quickly saves more lives than any healing.", next = "BACK", reply = "Sometimes, yes, and every Sentinel thinks as you do. But someone still has to heal the ones who were hit while you ended it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1016,7 +1016,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Only a little, and I don't mind, because moonlight on steel tells me something too. It tells me there's someone on the Terrace tonight who would stand against whatever troubles the night, which is more than the water can do." } },
+      lines = { { id = "xapala_default", text = "Only a little, and I don't mind, because moonlight on steel tells me something too. It tells me there's someone on the Terrace tonight who would stand against whatever troubles the night. The water can only show it." } },
       choices = {
         { text = "I'll stand against it, whatever it is.", next = "BACK", reply = "The night is a little safer for your being here. I will tell the pool so.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'm only passing through, so don't count on me.", next = "BACK", reply = "Then I will not count on you, but I will still be glad you passed by. The night can use every bright thing.", fx = { align = { honor = -1 } } },
@@ -1163,7 +1163,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I watch more than I speak, so I've gathered a little here and there. Ask, and I'll tell you what the water and the travellers have shown me." } },
+    knows = { { id = "tp_knows", text = "I watch more than I speak, so I've gathered a little here and there. Ask, and you may hear what the water and the travellers have shown me." } },
     background = { { id = "tp_bg", text = "I teach priests and watch the pool. I'm content with both." } },
     advice = { { id = "tp_ad", text = "Look longer than you think you need to. Most people miss things by being in a hurry." } },
     elune = { { id = "tp_elune", text = "Elune's light falls on the pool every night, and I watch it. Sometimes it's all the prayer I need to make." } },
@@ -1217,7 +1217,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Much harder, because the prayers are simple enough but the faith behind them has to be real, and some days I'm not sure mine is. The priestesses say doubt is part of it, and I hope they're right." } },
       choices = {
-        { text = "Doubt is part of it, and your faith will grow.", next = "BACK", reply = "Do you really think so? Thank you, because I needed to hear that today more than I can say.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Doubt is part of it, and your faith will grow.", next = "BACK", reply = "Do you really think so? Thank you, because I needed to hear that today, more than you know.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Faith is overrated, and a steady hand heals just as well.", next = "BACK", reply = "Oh, don't say that where the priestesses can hear you! They would make me copy prayers until dawn for listening.", fx = { align = { light = -1 } } },
         { text = "Good luck with your studies.", next = "BACK" },
       },
@@ -1435,7 +1435,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "Nobody minds a sister in the halls, so I hear everything the priestesses say. Ask, and I'll tell you what I've picked up." } },
+    knows = { { id = "tp_knows", text = "Nobody minds a sister in the halls, so I hear everything the priestesses say. Ask, and I'll pass along what I've picked up." } },
     background = { { id = "tp_bg", text = "I'm a sister of the Temple, studying to be a priestess. I'm not very far along yet, but I'm trying." } },
     advice = { { id = "tp_ad", text = "Be kind to anyone who is hurting, even if it's a spider. Especially if it's a spider, A'moora would say." } },
     sisterhood_of_elune = { { id = "tp_sister", text = "We've guided and healed our people since before the Sundering. I'm the newest and least of us, but I'm part of it." } },

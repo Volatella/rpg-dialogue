@@ -193,8 +193,8 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Carryin' one o' mine, I see! Come in, {g:lad|lass}, an' let's hear what it's brought down." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's yerself. I'll sell ye a gun, since that's my trade, but I'll nae be wishin' ye good huntin' with it." },
-    { id = "g_x1", when = { class = "HUNTER" }, text = "Ha! A body who appreciates a good barrel! Come in, come in, and tell me what ye've been shooting with, so I can tell ye what's wrong with it." },
-    { id = "g_default", text = "Come in, come in! Every gun on this wall was made by a dwarf or checked by one, and that's the only promise worth making." },
+    { id = "g_x1", when = { class = "HUNTER" }, text = "Ha! A body who appreciates a good barrel! In ye come, and tell me what ye've been shooting with, so I can tell ye what's wrong with it." },
+    { id = "g_default", text = "Don't stand in the door, have a look! Every gun on this wall was made by a dwarf or checked by one, and that's the only promise worth making." },
     { id = "g_back", when = { metBefore = true }, text = "Back for another look? I knew it. Once ye've held a proper rifle, a bow feels like a twig." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter! Now there's someone who knows the value of a good barrel. Let's see what ye're carrying." },
   },
@@ -504,7 +504,7 @@ P:NPC {
       },
       choices = {
         { text = "So Erich earns his keep after all.", next = "q7_erich2" },
-        { text = "Water and lemon. That's cheeky.", next = "BACK", reply = "It's honest water, and honestly served, which is more than the Lamb could say." },
+        { text = "Water and lemon. That's cheeky.", next = "BACK", reply = "It's honest water, and honestly served, and you'll not get that at the Lamb." },
       },
     },
     q7_erich2 = {
@@ -558,7 +558,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite head returns! I've had an idea about a brim since you were last in, and you're just the one to try it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. The hats are on the stands, and you may try them on, provided you put them back straight." },
     { id = "g_x1", when = { class = { "MAGE", "WARLOCK", "PRIEST" } }, text = "Come in, come in. You've the bearing for a proper hat, and I can't say that of everyone who wears a robe." },
-    { id = "g_default", text = "A new head! Come in, come in, let me look at you. Oh, yes, I think we can do something here." },
+    { id = "g_default", text = "A new head! Sit, sit, let me look at you. Oh, yes, I think we can do something here." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! I remember the shape of your head, you know; I never forget a head." },
   },
   notice = {
@@ -1531,7 +1531,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "hello_1", text = "Lieutenant Jackspring, weapons quartermaster. Everything on these racks was made for an officer and tested by me personally, within the limits of my reach, which I've extended with a very good stepladder." },
-        { id = "hello_2", when = { pvpRank = { min = 6 } }, text = "Lieutenant Jackspring, weapons quartermaster, and you're cleared to purchase. Tell me how you fight and I'll tell you what to carry, to within a tolerance of one weapon." },
+        { id = "hello_2", when = { pvpRank = { min = 6 } }, text = "Lieutenant Jackspring, weapons quartermaster, and you're cleared to purchase. Tell me how you fight and I'll name what you should carry, to within a tolerance of one weapon." },
       },
       again = {
         { id = "hello_again1", text = "Anything further? I've calibrations pending, but they're not urgent." },
@@ -1658,7 +1658,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are again! Sit, sit, I've a cloak put by that's exactly your colours, I'm almost certain." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. The kit's on the shelves, priced and labelled, so you won't need me to explain it." },
-    { id = "g_default", text = "Come in, come in! Mind the step, sit if you like, and tell me what you're after. Insignia, cloaks, trinkets, I've the lot." },
+    { id = "g_default", text = "Welcome, welcome! Mind the step, sit if you like, and tell me what you're after. Insignia, cloaks, trinkets, I've the lot." },
     { id = "g_2", when = { metBefore = true }, text = "There you are again! I've put by a cloak in your colours, on the off chance." },
     { id = "g_3", when = { pvpRank = false }, text = "No rank yet? Never mind, never mind. Have a look round, and you'll know what you're fighting toward." },
   },
@@ -2380,7 +2380,7 @@ P:NPC {
     third = "{name} met Guard Hammon, the senior guard at the door of Stormwind's Champions' Hall.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again. Boots wiped already, I see, which is more than most of the officers manage." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again. Boots wiped already, I see. Half the officers never bother." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Evening, {g:lad|lass}. Boots, manners, and no trouble, and I'll be watching for all three." },
     { id = "g_y1", when = { timeOfDay = "night" }, text = "Evening. Night watch on this door is the easy one; it's the officers who can't sleep, and they only want a nod." },
     { id = "g_default", text = "Good day to you. Champions' Hall. Wipe your boots, mind your manners, and you'll have no trouble from me." },
@@ -3245,7 +3245,7 @@ P:NPC {
     },
     e3_harlan = {
       lines = {
-        { id = "e3_harlan_l0", text = "Fair, friend, and careful with a copper in a way that would make a dwarf weep with envy. He's never once sold a piece he hadn't paid for in full, which is more than most shop owners in the Trade District can say." },
+        { id = "e3_harlan_l0", text = "Fair, friend, and careful with a copper in a way that would make a dwarf weep with envy. He's never once sold a piece he hadn't paid for in full, and few shop owners in the Trade District can say that." },
       },
       choices = {
         { text = "Does he take a side in your argument with Lara?", next = "e3_harlan2" },
@@ -4773,7 +4773,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and I'll bet those heels are worn through already! Sit down, and let me have a look at them." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. The boots are on the shelf, and you can try them on yourself." },
-    { id = "g_default", text = "Come in, come in, and let me see what you're walking on. Oh dear, you had better sit down." },
+    { id = "g_default", text = "Don't stand in the door; let me see what you're walking on. Oh dear, you had better sit down." },
     { id = "g_2", when = { metBefore = true }, text = "There you are, and how are the heels? Lift one up and show me." },
     { id = "g_3", when = { class = { "WARRIOR", "PALADIN" } }, text = "A soldier's feet, flat and sore, I'll wager. Sit yourself down before you fall down, {class}." },
   },

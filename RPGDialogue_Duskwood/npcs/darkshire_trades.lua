@@ -12,7 +12,7 @@ P:NPC {
     third = "{name} met Felicia Maline, Darkshire's gryphon master.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "The birds know your step by now. They settle when you're near, which is more than they do for most." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "The birds know your step by now. They settle when you're near, and they don't for most." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "The gryphons don't like you, and I've learned to trust their judgement. Pay your fare and climb on." },
     { id = "g_default", text = "Flying out? I don't blame you. The birds are always glad to leave, too." },
     { id = "g_back", when = { metBefore = true }, text = "Back in Duskwood? You're braver than most, or you've a short memory." },
@@ -87,8 +87,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Now and then, wrapped and strapped, to families in Stormwind who'd rather bury their own. The birds go quiet on those flights, even the noisy ones, and I've never had to tell them why." } },
       choices = {
-        { text = "That's a kindness, Felicia. The dead deserve to go home.", next = "BACK", reply = "The families write back sometimes, which is more than Stormwind does. Thank you for understanding.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Bury them here. The living need those birds more.", next = "BACK", reply = "That's practical, I suppose, and a few families would agree with you. But I'll not refuse a mother her son.", fx = { align = { light = -1 } } },
+        { text = "That's a kindness, Felicia. The dead deserve to go home.", next = "BACK", reply = "The families write back sometimes; Stormwind never has. Thank you for understanding.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Bury them here. The living need those birds more.", next = "BACK", reply = "That's practical, I suppose, and a few families feel the same. But I'll not refuse a mother her son.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Felicia.", next = "BACK" },
       },
     },
@@ -238,7 +238,7 @@ P:NPC {
         { id = "xrogue_default", text = "They'll bite, if you put them in the right place, which is under the arm or behind the knee, and not in the back like your lot always want to. A worgen's back is all muscle and fur, and the last man who tried it is buried up by the cemetery road." },
       },
       choices = {
-        { text = "Then I'll face it and go for the knee.", next = "BACK", reply = "Face first, knee first, and you'll come back, which is more than the last one did.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll face it and go for the knee.", next = "BACK", reply = "Face first, knee first, and you'll come back. The last one didn't.", fx = { align = { honor = 1 } } },
         { text = "The back has always served me, Gavin.", next = "BACK", reply = "Against men, I'm sure. Worgen are another matter, and I'll say a word at your grave.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Gavin.", next = "BACK" },
       },

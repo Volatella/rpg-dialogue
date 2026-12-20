@@ -555,7 +555,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll heal you if you're hurt, for that's my vow. Beyond that, I'd rather keep my distance." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I've spent too many nights healing novices your fellows burned by mistake. Keep your creature away from the wounded, or I'll call the guard." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I'll heal any soul who comes to me hurt, but I won't pretend I'm glad to see you. Say what you need." },
-    { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've never brought me a burned novice yet, which is more than I can say for your teachers. Go on, then, but carefully." },
+    { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've never brought me a burned novice yet. Your teachers can't say as much. Go on, then, but carefully." },
     { id = "g_default", text = "Light be with you. If you're hurt, say so; that's what I'm walking about for." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again, and standing upright, praise the Light." },
   },
@@ -591,7 +591,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "I've done it once, for a cub caught in a snare by the vineyard, and the Brothers scolded me for a week. The Light doesn't ask whether you've got fur, as far as I can tell, though I keep that opinion out of the chapel." } },
       choices = {
         { text = "Mercy for every creature. The Light and the land agree.", next = "BACK", reply = "I think so too, though I'll not say it in the chapel. Brother Sammuel already thinks I'm half a druid.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "The Brothers were right. Recruits come first, wolves last.", next = "BACK", reply = "The Brothers would agree with you. Still, I don't think the Light ever had to choose between them, and I'd rather not either.", fx = { align = { honor = -1 } } },
+        { text = "The Brothers were right. Recruits come first, wolves last.", next = "BACK", reply = "The Brothers have said so for years. Still, I don't think the Light ever had to choose between them, and I'd rather not either.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

@@ -10,7 +10,7 @@ P:NPC {
     third = "{name} met Gregan Brewspewer, a dwarven brewer camped in the wilds of Feralas.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favorite nose, {g:lad|lass}! Come in, come in, an' let me tell ye about the batch I've got brewin', for it's a beauty." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favorite nose, {g:lad|lass}! In ye come, an' let me tell ye about the batch I've got brewin', for it's a beauty." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ach, it's yerself. Mind the mash, an' mind yer manners, for I've no time for folk who don't appreciate a good brew." },
     { id = "g_main", text = "Well met, well met! Sit a moment, if ye can stand the smell of the mash." },
     { id = "g_back", when = { metBefore = true }, text = "Followed the smell, did ye, {g:lad|lass}? Ye've a nose for a good brew, I'll give ye that." },

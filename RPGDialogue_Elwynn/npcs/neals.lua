@@ -279,7 +279,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You're good company, which is more than I can say for most of the brothers. Don't tell them." },
+      { id = "dp_rg", text = "You're better company than most of the brothers. Don't tell them." },
     },
     grievance = {
       { id = "dp_gv", text = "You've been disrespectful in the Light's house, and in my bell tower. I'll not forget it." },

@@ -159,7 +159,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Cruelty, no, for I take my game clean and quick, though there's those in Stormwind who'd call it sport and turn up their noses. A hunt's a kind of respect, I'd say, between the hunter and the hunted, and the great cat understands that better than most men." } },
       choices = {
         { text = "Killing for a trophy isn't respect. Hunt only what you need.", next = "BACK", reply = "You've a good heart, priest, and I'll not laugh at it. But a hunter's trophy is a way of remembering, and I remember every one.", fx = { align = { light = 1 } } },
-        { text = "The jungle's a hunt. The strong take what they will.", next = "BACK", reply = "Strong words, and the jungle would agree with you. But the strong take clean, or they're just the jungle with a gun.", fx = { align = { light = -1 } } },
+        { text = "The jungle's a hunt. The strong take what they will.", next = "BACK", reply = "Strong words, and the jungle lives by them. But the strong take clean, or they're just the jungle with a gun.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -244,7 +244,7 @@ P:NPC {
     hn_tame = {
       big = true,
       lines = {
-        { id = "hnt_default", text = "I've thought about it, on long nights, and I'll tell you honestly I haven't the patience. A tamed cat is a friend for life, and I've seen hunters walk out of this camp with a tiger at their heel that I'd been tracking for a month, and I was glad for them and sorry for me." },
+        { id = "hnt_default", text = "I've thought about it, on long nights, and honestly, I haven't the patience. A tamed cat is a friend for life, and I've seen hunters walk out of this camp with a tiger at their heel that I'd been tracking for a month, and I was glad for them and sorry for me." },
         { id = "hnt_pet", when = { pet = { type = "Beast" } }, text = "Like your {pet}, you mean? I've thought about it on long nights, and I haven't the patience, for a tamed beast is a friend for life and I've only ever known how to be its enemy. You've chosen the harder road, and I'll not pretend otherwise." },
       },
       choices = {
@@ -528,7 +528,7 @@ P:NPC {
       { id = "sp_values", when = { grudge = "values" }, text = "I think you're a butcher with a bow, and the jungle will remember you for it. It always does, sooner or later." },
     },
     knows = {
-      { id = "tp_knows", text = "I've hunted every corner of this jungle, and I know it better than any map. Ask, and I'll tell you what I've learned." },
+      { id = "tp_knows", text = "I've hunted every corner of this jungle, and I know it better than any map. Ask, and I'll share what I've learned." },
     },
     background = { { id = "tp_bg", text = "Soldier, then hunter, then writer, Light help us all. Barnil does the spelling.", next = "hero" } },
     advice = { { id = "tp_ad", text = "Shoot what's charging you first, then shoot what's watching you, and then have a drink." } },
@@ -579,7 +579,7 @@ P:NPC {
         { id = "dd_barnil_b_a", text = "Writing about it? He's written a whole chapter, {g:lad|lass}, and it's mostly about how the great cat moved through the grass, and very little about you. That's Hemet; the hunt's the story, and the hunter's only the one who was lucky enough to be there." },
       },
       choices = {
-        { text = "That's how it should be. Bangalash deserves the chapter.", next = "dd_barnil_b2", fx = { align = { honor = 1 } }, reply = "Aye, Hemet would agree with you, and buy you an ale for saying it. Your name's in there too, mind, somewhere near the end." },
+        { text = "That's how it should be. Bangalash deserves the chapter.", next = "dd_barnil_b2", fx = { align = { honor = 1 } }, reply = "Aye, Hemet thinks the same, and he'd buy you an ale for saying it. Your name's in there too, mind, somewhere near the end." },
         { text = "I'd like my name in there, at least once.", next = "dd_barnil_b2", fx = { align = { honor = -1 } } },
       },
     },

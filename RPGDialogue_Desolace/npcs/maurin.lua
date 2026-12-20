@@ -126,7 +126,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     ne_both = {
-      lines = { { id = "neb_default", text = "Good. Watch me closely, then, and you may learn something, which is more than the orcs here manage." } },
+      lines = { { id = "neb_default", text = "Good. Watch me closely, then, and you may learn something, and the orcs here never do." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     ne_undead = {

@@ -121,7 +121,7 @@ P:NPC {
       big = true,
       lines = { { id = "sd_default", text = "Stormwind trusts nobody who sits down with the Forsaken, and the Dawn does, at the Bulwark, every day. Personally, I think they're the only sensible people in these lands, but I'm not paid for my opinions." } },
       choices = {
-        { text = "Working with the Forsaken against the Scourge is wise.", next = "BACK", reply = "Wise, and I'll thank you not to repeat that in Stormwind. Bolvar has enough people telling him what he wants to hear.", fx = { align = { order = -1 } } },
+        { text = "Working with the Forsaken against the Scourge is wise.", next = "BACK", reply = "Wise, but don't repeat that in Stormwind. Bolvar has enough people telling him what he wants to hear.", fx = { align = { order = -1 } } },
         { text = "Stormwind's right. The Dawn should pick a side.", next = "BACK", reply = "Stormwind would agree with you, and the Scourge would thank you both. The Dawn's the only thing holding this country together.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "argent_dawn" } } },
       },

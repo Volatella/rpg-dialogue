@@ -359,7 +359,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Friend, come in! I've a stave of Elwynn yew drying in the back with your name all but carved on it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. Yes. Welcome, I suppose. The bows are on the rack, and I'll thank you not to bend them for fun." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. Yes. Welcome, I suppose. The bows are on the rack, and kindly don't bend them for fun." },
     { id = "g_default", text = "Bows and arrows, friend, the finest yew this side of the Greymane Wall!" },
     { id = "g_back", when = { metBefore = true }, text = "Did that bow serve you well? Of course it did." },
   },
@@ -406,7 +406,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "To pull a single guard away from his friends, of course, which I learned from a lady in black who bought six. She never told me her name, though she paid in good coin and smiled the whole time." } },
       choices = {
         { text = "Better to face the guard than lure him off.", next = "BACK", reply = "Brave of you, friend. I'd still keep a bow handy, though.", fx = { align = { honor = 1 } } },
-        { text = "Luring one away is just good sense, Frederick.", next = "BACK", reply = "Just so, friend! The lady in black would agree with you.", fx = { align = { honor = -1 } } },
+        { text = "Luring one away is just good sense, Frederick.", next = "BACK", reply = "Just so, friend! Spoken like the lady in black herself.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

@@ -465,7 +465,7 @@ P:NPC {
     xwarlock = {
       big = true,
       lines = {
-        { id = "xwarlock_default", text = "For the imps, I'm told, though I've never seen one eat, and I've never had the courage to ask. Polite customers, though, always polite, which is more than I could say for the Scourge that used to wander through here." },
+        { id = "xwarlock_default", text = "For the imps, I'm told, though I've never seen one eat, and I've never had the courage to ask. Polite customers, though, always polite, unlike the Scourge that used to wander through here." },
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "For the imps, I'm told, though yours hasn't touched a crumb and only stares at the loaves, which I find worse. Polite customers, though, always polite, so I'll wrap your bread and not ask {pet} what it wants with it." },
       },
       choices = {
@@ -500,14 +500,14 @@ P:NPC {
         { text = "Do you think the dead should still say grace, Joshua?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Not today.", next = "END" },
       },
-      again = { { id = "h_again", text = "Anything else, friend? The shelves are still here, which is more than you can say for most of Deathknell." } },
+      again = { { id = "h_again", text = "Anything else, friend? The shelves are still standing, and that's rare enough in Deathknell." } },
     },
     eat = {
       lines = { { id = "e_default", text = "The apothecaries say food and drink help the flesh hold together and the wounds close faster. I can't taste a thing anymore, mind, but I eat my bread every day, because I like having all my fingers." } },
       choices = { { text = "That's grim, but fair.", next = "BACK", fx = { affinity = 1 } } },
     },
     past = {
-      lines = { { id = "p_default", text = "I kept a little shop near the old capital, selling candles and thread to farmers. Now I sell the same things to corpses, and I'll tell you this: corpses complain less about prices." } },
+      lines = { { id = "p_default", text = "I kept a little shop near the old capital, selling candles and thread to farmers. Now I sell the same things to corpses, and truth is, corpses complain less about prices." } },
       choices = { { text = "You must remember some of your old customers.", next = "past_people" } },
     },
     past_people = {
@@ -1242,11 +1242,11 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Zachariah Post, and I sell undead horses to the Forsaken of Brill. They don't eat, they don't sleep, and they don't spook at a bit of plague, which is more than you can say for a living horse." },
-        { id = "h_other", when = { ["not"] = { race = "Scourge" } }, text = "Zachariah Post, and I sell undead horses, mostly to the Forsaken. You're not one of us, so I'll tell you plainly that you'd need to earn the Undercity's respect before I'll sell you one." },
+        { id = "h_other", when = { ["not"] = { race = "Scourge" } }, text = "Zachariah Post, and I sell undead horses, mostly to the Forsaken. You're not one of us, so plainly put, you'd need to earn the Undercity's respect before I'll sell you one." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Far from the Barrens, aren't you, shaman? You'll have your own mounts back in Durotar or Mulgore, I expect, and I'll admit my horses are cold to sit on, and they drop bits." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "I see a druid looking at my horses with that face. Yes, they're dead, and no, they don't mind it." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "For a fighter, you'll want a mount that doesn't flinch when the swords come out, and mine never flinch at anything." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "Go on, hunter: you'll be comparing my horses to your beasts, I expect, so I'll tell you now that mine don't need feeding and never wander off." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "Go on, hunter: you'll be comparing my horses to your beasts, I expect, so let's be clear: mine don't need feeding and never wander off." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "Put your hands down, priest! My horses don't need blessing, mind, since they're past all that, but I'll not stop you if you want to try." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "Spells for travel, mage? You'll teleport home, I suppose, but a skeletal horse goes where your spells don't." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin of the Forsaken! Now you'll want a proper charger, I expect, and I'll tell you plainly that my skeletal horses don't flinch at the Light, or at much of anything else." },
@@ -1315,7 +1315,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xwarlock_default", text = "So I've heard, and very fine they are, all fire and fel, but they vanish when you're done and mine are still here in the morning. When your summoning fails you on the road to the Bulwark, you'll think of me kindly." },
-        { id = "xwarlock_orc", when = { race = "Orc" }, text = "An orc who'd rather summon a horse than ride a wolf is a thing I never expected to see in Brill. Mine don't bite, either, which is more than your people's wolves can promise." },
+        { id = "xwarlock_orc", when = { race = "Orc" }, text = "An orc who'd rather summon a horse than ride a wolf is a thing I never expected to see in Brill. Mine don't bite, either, and your people's wolves can't promise that." },
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "So I've heard, and your demon is giving my horses a look they don't care for at all. Your steeds vanish when you're done with them, but mine are still here in the morning, so when your summoning fails you on the road to the Bulwark, you'll think of me kindly." },
       },
       choices = {

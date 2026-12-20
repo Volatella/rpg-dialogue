@@ -1973,7 +1973,7 @@ P:NPC {
     },
     w7_careless2 = {
       lines = {
-        { id = "w7_careless2_l1", text = "Only his eyebrows and his pride, and both grew back in time. He went home a far better alchemist than he arrived, which is more than I can say for the shelf." },
+        { id = "w7_careless2_l1", text = "Only his eyebrows and his pride, and both grew back in time. He went home a far better alchemist than he arrived. The shelf never recovered." },
         { id = "w7_careless2_l2", when = { race = "Gnome" }, text = "Only his eyebrows, and you may know him, for he talks of it still in Tinker Town. He wrote me afterward, very formally, with a corrected measurement. I keep the letter beside the new shelf." },
       },
       choices = {
@@ -2026,7 +2026,7 @@ P:NPC {
     },
     herbs_best = {
       lines = {
-        { id = "herbs_best_default", text = "Sungrass, wherever the canopy breaks and lets the light through. It keeps its strength for weeks after cutting, which is more than I can say for anything that grows under the boughs of Teldrassil." },
+        { id = "herbs_best_default", text = "Sungrass, wherever the canopy breaks and lets the light through. It keeps its strength for weeks after cutting, unlike anything that grows under the boughs of Teldrassil." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },

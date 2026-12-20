@@ -429,7 +429,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Troggs, if ye've the stomach, an' the spiders that nest in the old shafts, which I'd shoot on sight. Yer {pet} would fill a tunnel wall tae wall, though, so keep it tae the wide shafts or it'll panic." },
       },
       choices = {
-        { text = "I'll keep to the wide shafts and go carefully.", next = "BACK", reply = "Then ye'll come back wi' yer beast in one piece, which is more than the last hunter managed in the narrow ones.", fx = { align = { order = 1 } } },
+        { text = "I'll keep to the wide shafts and go carefully.", next = "BACK", reply = "Then ye'll come back wi' yer beast in one piece. The last hunter tried the narrow ones an' came back alone.", fx = { align = { order = 1 } } },
         { text = "Narrow or wide, I'll go where the quarry goes.", next = "BACK", reply = "Then ye'll find out what a narrow shaft does tae a big beast, an' I'll no' be the one diggin' it out.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -859,7 +859,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Mild spices an' a pinch o' salt, an' no' a grain more, for boar's got its own flavour if ye let it. Yer {pet} would like a bit o' seasonin' too, I'd wager, though most beasts are happy wi' what ye kill raw." },
       },
       choices = {
-        { text = "Keep it simple. Let the meat speak for itself.", next = "BACK", reply = "Simple, aye. Ye'll taste the boar as it ought tae be, which is more than Daryl's students ever do.", fx = { align = { order = 1 } } },
+        { text = "Keep it simple. Let the meat speak for itself.", next = "BACK", reply = "Simple, aye. Ye'll taste the boar as it ought tae be. Daryl's students never get the chance.", fx = { align = { order = 1 } } },
         { text = "Drown it in spice. The more the better.", next = "BACK", reply = "Ha, ye'd get on wi' my brother, then, an' I'll sell ye the nutmeg, but I'll no' be eatin' at yer fire.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1078,7 +1078,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xlock_default", text = "Some o' yer sort do, an' I've patched up a few dwarves who came out o' a fight paler than they went in. A bandage costs ye nothin' but a strip o' cloth, an' it costs nobody else a thing." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Some o' ye do, an' I've patched up a few dwarves who came out o' a fight paler than they went in, so ye'll understand why I've put my cot between yer demon an' my patients. A bandage costs ye nothin' but a strip o' cloth, an' it costs nobody else a thing, which is more than I can say for that one." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Some o' ye do, an' I've patched up a few dwarves who came out o' a fight paler than they went in, so ye'll understand why I've put my cot between yer demon an' my patients. A bandage costs ye nothin' but a strip o' cloth, an' it costs nobody else a thing. That one's a different bill entirely." },
       },
       choices = {
         { text = "A bandage it is, Nissa. I'll leave your patients be.", next = "BACK", reply = "Thank ye, for my patients have enough troubles wi'out somebody drawin' on them while they're lyin' still.", fx = { align = { light = 1 } } },

@@ -425,7 +425,7 @@ P:NPC {
       },
       choices = {
         { text = "Useful today, criminal tomorrow. Honesty matters.", next = "BACK", reply = "Could be. Tomorrow's tomorrow, though, and the orcs are today. I'll worry about honesty later.", fx = { align = { honor = 1 }, affinity = -1 } },
-        { text = "Agreed. A clever hand serves the kingdom too.", next = "BACK", reply = "Exactly. My friends in Stormwind would agree with you, though they'd never say so out loud.", fx = { align = { honor = -1 }, affinity = 2 } },
+        { text = "Agreed. A clever hand serves the kingdom too.", next = "BACK", reply = "Exactly. My friends in Stormwind think likewise, though they'd never say so out loud.", fx = { align = { honor = -1 }, affinity = 2 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1168,7 +1168,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Hunting keeps you out in the hills more than anyone in town, so you can tell me what's growing and what's been trampled flat." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Healers and herbalists ought to be friends, so mind you don't pull my peacebloom up by the roots." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "You paladins tread heavy, so mind my beds as you go." },
-        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "A rogue! You'll want to know which herbs put a body to sleep, I expect, and I'll tell you which ones to leave well alone." },
+        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "A rogue! You'll want to know which herbs put a body to sleep, I expect, and you'll learn which ones to leave well alone." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Mind you, shaman, don't pull my plants up by the roots, and tell me, do your earth spirits know how to treat a garden?" },
       },
       again = {

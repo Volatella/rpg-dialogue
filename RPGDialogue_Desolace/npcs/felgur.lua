@@ -133,7 +133,7 @@ P:NPC {
         { id = "ea_default", text = "Proof. I can't count dead centaur from here, and I don't trust a story without something in the bag. If it's ugly, so is Desolace." },
       },
       choices = {
-        { text = "War is ugly. I'll bring the ears anyway.", next = "BACK", reply = "War is war, and the ears keep the count honest, which is more than most stories do. Bring them in a bag, not on a string.", fx = { align = { light = -1 } } },
+        { text = "War is ugly. I'll bring the ears anyway.", next = "BACK", reply = "War is war, and the ears keep the count honest, which stories rarely do. Bring them in a bag, not on a string.", fx = { align = { light = -1 } } },
         { text = "I'll kill them, but I won't cut trophies.", next = "BACK", reply = "Then bring me something else, a banner, a bow, I don't care, as long as I can count it.", fx = { align = { light = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

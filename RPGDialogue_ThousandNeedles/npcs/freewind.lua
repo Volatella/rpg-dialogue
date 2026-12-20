@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "The canyon gave you back, good. Last week it kept a kodo and half a cart of hides." },
     { id = "g_walk", when = { origin = "tauren_long_migration" }, text = "You were a calf on the long walk, I'd guess, with the centaur at our backs the whole way. Their Galak cousins hold these canyons now, so from this mesa I mean to see them first for once." },
     { id = "g_grim", when = { origin = "tauren_grimtotem_born" }, text = "Grimtotem by birth, the post says, and Bloodhoof by choice. Your old kin camp in these canyons and throw spears at Freewind when it suits them, so if they come for you up here, they'll come through me first." },
-    { id = "g_away", when = { away = 14 }, text = "The canyon gave you back after {away}, which is more than it does for most. I watched for you from up here more than once." },
+    { id = "g_away", when = { away = 14 }, text = "The canyon gave you back after {away}, and it gives back few. I watched for you from up here more than once." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You came up to Freewind a youngster, and now you look like someone the centaur ought to worry about. The canyon has made you hard, and I'm glad of it." },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "One look from you made someone on the mesas back down, I'm told. Save it for the centaur, because they're the ones who need to learn it." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I watch the cliffs for centaur, and I watch you as well. Do not give me a reason to choose between the two." },
@@ -126,7 +126,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "A rogue could walk into their camps below and count their spears before they ride, which is more than my scouts manage from up here. The centaur see a tauren coming from a mile off, but they might never see you." } },
+      lines = { { id = "xrogue_default", text = "A rogue could walk into their camps below and count their spears before they ride, and my scouts can't do that from up here. The centaur see a tauren coming from a mile off, but they might never see you." } },
       choices = {
         { text = "Knowing the enemy wins wars. I'll scout for you.", next = "BACK", reply = "Go quietly, and come back with numbers. Count the tents, not the riders; riders come and go, but a centaur never moves his tent without a reason.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Scouting is slow. Better to cut down their chiefs.", next = "BACK", reply = "Cut down a chief and another rises angrier, but I will not refuse you if you find one alone.", fx = { align = { order = -1 } } },
@@ -789,7 +789,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I study the centaur from up here, and the Circle's teachers taught me to listen before I study anything." } },
     advice = { { id = "tp_ad", text = "Never fight the Galak on open ground. Make them come up to you; centaur hate a slope." } },
-    cenarion_circle = { { id = "tp_circle", text = "Hamuul's teachers. I owe them more than I can say; the land speaks to me because they taught me to listen." } },
+    cenarion_circle = { { id = "tp_circle", text = "Hamuul's teachers. I owe them a great deal; the land speaks to me because they taught me to listen." } },
     centaur = { { id = "tp_centaur", text = "The Galak carvings tell a story older than the tauren, older than the centaur's own memory of it. I want to read every line before the Galak decide I've read too much." } },
     maraudon = { { id = "tp_maraudon", text = "The centaur say they were born in Maraudon, in Desolace, from a son of Cenarius and a princess of the earth. I believe their carvings, and I hope to walk its halls before I'm old." } },
     cairne = { { id = "tp_cairne", text = "Cairne understands the value of the past, and he lets me study it. I only wish he could come and see these carvings for himself." } },
@@ -989,7 +989,7 @@ P:NPC {
       lines = { { id = "hs2_default", text = "I'm the last tauren who should say it, chasing an egg myself, but the Freewind elders say a serpent that hatches in a hunter's hand never learns the wind, and grows up strange. What do you think a hunter owes the nest?" } },
       choices = {
         { text = "A hunter takes grown beasts and leaves the young.", next = "BACK", reply = "The old way, and I believe it, mostly, even while I go egg hunting. I'll try to be a better tauren tomorrow.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A beast raised from the egg is the most loyal of all.", next = "BACK", reply = "The Darkspear would agree with you, with their raptors. I suppose the wind serpents haven't been asked.", fx = { align = { order = -1 } } },
+        { text = "A beast raised from the egg is the most loyal of all.", next = "BACK", reply = "The Darkspear think the same, with their raptors. I suppose the wind serpents haven't been asked.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1302,7 +1302,7 @@ P:NPC {
     cairne = { { id = "tp_cairne", text = "Cairne knows what the Grimtotem are doing, I think, and he hasn't stopped them. I don't understand it, but I don't understand much since my friend was taken." } },
     earth_mother = {
       { id = "tp_earth_mother", text = "The Earth Mother sees everything, and she saw what the Grimtotem did. I hope she remembers, because I won't forget." },
-      { id = "tp_earth_mother2", when = { disposition = { min = 65 } }, text = "You ask as a friend, so I'll tell you I haven't prayed since they took her. The Earth Mother saw it happen, and I'm still waiting for her to explain herself." },
+      { id = "tp_earth_mother2", when = { disposition = { min = 65 } }, text = "You ask as a friend, so here is the truth: I haven't prayed since they took her. The Earth Mother saw it happen, and I'm still waiting for her to explain herself." },
     },
     _none = { { id = "tp_none", text = "I don't care about that, not today, not while Lakota's still on that pinnacle." } },
   },

@@ -162,7 +162,7 @@ P:NPC {
       },
     },
     elune_moon = {
-      lines = { { id = "elm_default", text = "The sun asks nothing of you, and the moon asks you to look up in the dark. My people lived ten thousand years by her light, and when the World Tree's gift left us she was still there, which is more than can be said for most promises.",
+      lines = { { id = "elm_default", text = "The sun asks nothing of you, and the moon asks you to look up in the dark. My people lived ten thousand years by her light, and when the World Tree's gift left us she was still there, and few promises last so well.",
         fx = { learn = { "elune" } } } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
@@ -455,7 +455,7 @@ P:NPC {
       big = true,
       lines = { { id = "xn_default", text = "Their father thinks a merchant's coin should buy a lord's manners, and I can't say he's wrong. There are old houses on the hill with their silver pawned and their roofs leaking, poorer than he is now, and you'd know that better than I would, I expect." } },
       choices = {
-        { text = "Birth still counts for something. Coin can't buy everything.", next = "BACK", reply = "My mother would agree with you. Still, I've seen birth count for very little when the rent is due.", fx = { align = { order = 1 } } },
+        { text = "Birth still counts for something. Coin can't buy everything.", next = "BACK", reply = "You sound like my mother. Still, I've seen birth count for very little when the rent is due.", fx = { align = { order = 1 } } },
         { text = "Good. The old houses grew fat and lazy anyway.", next = "BACK", reply = "Hush now, not so loud by the well, the old houses have long ears! Though I'll admit some of them could stand a hard winter.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

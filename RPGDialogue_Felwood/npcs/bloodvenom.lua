@@ -273,7 +273,7 @@ P:NPC {
       { id = "tp_forsaken2", when = { race = "Scourge" }, text = "Ah, a fellow survivor of the grave! Don't let the living stare at you too long, darling, they always want to know what it's like and never like the answer." },
     },
     sylvanas = { { id = "tp_sylvanas", text = "The Dark Lady freed us from the Lich King, and I'd follow her into any swamp she pleased. She doesn't care much for cats, but nobody's perfect." } },
-    scourge = { { id = "tp_scourge", text = "The Scourge are what we were before the Dark Lady's gift, mindless and dreary. I won't say I miss it, and I'll thank you not to ask again." } },
+    scourge = { { id = "tp_scourge", text = "The Scourge are what we were before the Dark Lady's gift, mindless and dreary. I won't say I miss it, and you needn't ask again." } },
     thrall = { { id = "tp_thrall", text = "The Warchief lets us into the Horde, and I'm grateful in my way, which isn't a very warm way. The orcs eye my potions like they might bite, which is fair." } },
     new_plague = { { id = "tp_new_plague", text = "The apothecaries are working on something, darling, and I'm not to talk about it. *cackles* Ask me again when I've had a drink." } },
     _none = { { id = "tp_none", text = "No idea! *laughs* Isn't that exciting? Being dead has made me ever so fond of not knowing things." } },

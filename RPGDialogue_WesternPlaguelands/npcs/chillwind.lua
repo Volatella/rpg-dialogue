@@ -74,7 +74,7 @@ P:NPC {
     },
     xpt_company = {
       big = true,
-      lines = { { id = "xpt_company_default", text = "Then I'll tell you what I tell every company: stay together north of the river, don't split to chase a straggler, and burn what you kill, because what you leave lying here gets up by morning. The Scourge would sooner take one of you than kill all five, since one of you is a new soldier for them." } },
+      lines = { { id = "xpt_company_default", text = "Then mark what I tell every company: stay together north of the river, don't split to chase a straggler, and burn what you kill, because what you leave lying here gets up by morning. The Scourge would sooner take one of you than kill all five, since one of you is a new soldier for them." } },
       choices = {
         { text = "No one gets left behind. We bring back our own.", next = "BACK", reply = "Good. That's the rule I'd have every company swear to, and it's kept more of my soldiers alive than any sword.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If one falls, the rest press on. The fight comes first.", next = "BACK", reply = "I've heard that before, {class}, usually from someone I later wrote a letter about. Press on if you must, but count heads first.", fx = { align = { honor = -1 } } },
@@ -404,7 +404,7 @@ P:NPC {
     },
     x_dwarf = {
       lines = {
-        { id = "xd_default", text = "Ironforge has a stake in every fight that comes south, and I'd take a company of your mountaineers tomorrow if the King would send them. I'll settle for you, and I'll tell you what I tell every dwarf who comes through: the plague doesn't care how thick your blood is." },
+        { id = "xd_default", text = "Ironforge has a stake in every fight that comes south, and I'd take a company of your mountaineers tomorrow if the King would send them. I'll settle for you, and here's my warning to every dwarf who comes through: the plague doesn't care how thick your blood is." },
       },
       choices = {
         { text = "Dwarven blood's thicker than most, Commander.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -1462,7 +1462,7 @@ P:NPC {
   topics = {
     knows = {
       { id = "tp_knows", text = "Nobody living knows my family's business better than I do, which isn't a large field these days. Ask me about any of this, quietly." },
-      { id = "tp_knows_cold", when = { disposition = { max = 34 } }, text = "I'll tell you only what anyone in this mud camp could, and keep your hands where I can see them while I do." },
+      { id = "tp_knows_cold", when = { disposition = { max = 34 } }, text = "You'll get only what anyone in this mud camp could tell you, and keep your hands where I can see them while I do." },
     },
     background = { { id = "tp_ba", text = "The Barovs of Caer Darrow are down to one living member, and you're talking to him. Whatever else you've heard was put about by my brother.", next = "darrow" } },
     advice = { { id = "tp_ad", text = "Never sign anything a necromancer hands you, however good the terms look. It's the only family wisdom I have left." } },
@@ -1992,7 +1992,7 @@ P:NPC {
 
   topics = {
     knows = {
-      { id = "tp_knows", text = "I've not been back long, but I've asked about everything that touches my father's mill. Ask me about any of these and I'll tell you what I've learned." },
+      { id = "tp_knows", text = "I've not been back long, but I've asked about everything that touches my father's mill. Ask me about any of these and you'll have what I've learned." },
     },
     background = { { id = "tp_ba", text = "My father milled grain at Northridge, I grew up in Stormwind, and now I've come home to a place that doesn't want me back.", next = "family" } },
     advice = { { id = "tp_ad", text = "Don't drink from the rivers up here, however clear they look. The plague's in the water as much as the soil." } },

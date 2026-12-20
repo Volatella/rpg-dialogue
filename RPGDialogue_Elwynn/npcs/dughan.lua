@@ -109,7 +109,7 @@ P:NPC {
       lines = { { id = "xcl_stocks_default", text = "Some of them will, when their sentences run out, because a cell never cured a hungry man of stealing. I've a handful of guards for a whole county, and I'd sooner folk believed the Defias are a nuisance than a war, since a frightened town is harder to keep than an angry one." } },
       choices = {
         { text = "People have a right to the truth, Marshal, frightened or not.", next = "BACK", reply = "If I had men enough to face it, I'd tell them. Until then I'll keep the town planting.", fx = { align = { honor = 1 } } },
-        { text = "Keep them calm, Marshal. A little quiet is worth a little lying.", next = "BACK", reply = "It's not lying, friend, it's keeping the peace with what I've got. I'll thank you not to call it that in the street.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Keep them calm, Marshal. A little quiet is worth a little lying.", next = "BACK", reply = "It's not lying, friend, it's keeping the peace with what I've got. Don't go calling it that in the street.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "What becomes of a thief after the Stockade, Marshal?", next = "xcl_stocks2" },
       },
     },
@@ -426,7 +426,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "You'll be from the cellar under the Lion's Pride, I expect, which I've been told isn't there and which I'm told to leave alone. Keep your voice down in my square." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "A warlock in my square, out in the daylight. Say your business plainly, and then go back down to that cellar where I don't have to look at you." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Back in Goldshire, I see. I've stopped reaching for my sword when you walk in, which is more than I can say for the rest of that cellar's lot." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Back in Goldshire, I see. I've stopped reaching for my sword when you walk in, though I still do it for the rest of that cellar's lot." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, in Goldshire. Light's sake, the last shamans I saw were burning farms for the Horde, but I need hands, and yours look steady." },
       },
       again = {
@@ -1109,7 +1109,7 @@ P:NPC {
       { id = "cf_3", text = "Marshal McBride and I don't always see eye to eye, but I'd trust him with my life. Don't tell him I said so; he'd be insufferable for a month." },
     },
     trust = {
-      { id = "tr_1", text = "Trust Farley at the Lion's Pride; he knows everyone and lies to no one, which is more than I can say for his regulars. Trust Guard Thomas on the eastern bridge with anything." },
+      { id = "tr_1", text = "Trust Farley at the Lion's Pride; he knows everyone and lies to no one, and I wouldn't vouch for his regulars. Trust Guard Thomas on the eastern bridge with anything." },
       { id = "tr_2", text = "Trust Marshal McBride up at Northshire, though he'll see an army behind every bush. And trust the Brotherhood at the Abbey, who've never once asked me for a favour they didn't need." },
       { id = "tr_3", text = "Not Remy, not with your coin and not with your secrets, though he's harmless enough otherwise. A man who talks that much eventually says something he's been paid to say." },
     },
@@ -1152,7 +1152,7 @@ P:NPC {
     },
     background = { { id = "tp_bg", text = "I'm Marshal of Goldshire, with too much forest, too few guards and a desk I see more of than my bed.", next = "army" } },
     advice = { { id = "tp_ad", text = "Scout before you fight and report before you rest, and never believe a rumor until a soldier's seen it, even one of Remy's." } },
-    defias = { { id = "t_defias", text = "They're thieves, Westfall's thieves, and I'd thank you not to say otherwise in the inn.", fx = { hear = "defias_common_thieves" } } },
+    defias = { { id = "t_defias", text = "They're thieves, Westfall's thieves, and you'll not say otherwise in the inn.", fx = { hear = "defias_common_thieves" } } },
     hogger = { { id = "t_hogger", text = "There's a bounty on Hogger, so bring me proof, not stories." } },
     murlocs_east = { { id = "t_murlocs", text = "Murlocs in the east are rumors, until Guard Thomas tells me otherwise." } },
     the_collector = { { id = "t_collector", text = "Where did you hear that name? Don't repeat it in the inn." } },

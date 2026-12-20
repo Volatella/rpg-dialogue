@@ -120,7 +120,7 @@ P:NPC {
     yhides = {
       lines = {
         { id = "yhi_default", text = "Always, if they're clean and whole. Bring me boar or wolf from the Redridge hills, and if your beast didn't chew them first, we'll talk. You'll want to sell them in Lakeshire, mind; I've no coin to spare up here." },
-        { id = "yhi_dwarf", when = { race = "Dwarf" }, text = "Always, if they're clean. A dwarf hunter knows how to skin a beast properly, which is more than I can say for most. Sell them in Lakeshire, mind; I've no coin to spare up here." },
+        { id = "yhi_dwarf", when = { race = "Dwarf" }, text = "Always, if they're clean. A dwarf hunter knows how to skin a beast properly, and most hunters can't. Sell them in Lakeshire, mind; I've no coin to spare up here." },
       },
       choices = { { text = "I'll keep it in mind. Something else.", next = "BACK" } },
     },

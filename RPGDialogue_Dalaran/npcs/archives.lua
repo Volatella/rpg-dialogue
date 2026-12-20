@@ -67,7 +67,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I've a teapot to polish, but it has waited years and can wait a little longer." },
-        { id = "h_again2", text = "Questions keep the place alive, which is more than dust does." },
+        { id = "h_again2", text = "Questions keep the place alive. Dust only buries it." },
       },
       choices = {
         { text = "Whose things were these?", next = "antonidas" },
@@ -240,7 +240,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, come in, an' welcome, friend! Come an' pick somethin' up, for ye've the steadiest hands o' any visitor I've ever had." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Ye can look, but I'd rather ye didnae pick anythin' up this time, after what happened tae the last one." },
-    { id = "g_default", text = "Come in, come in! Pick somethin' up, it's allowed in here." },
+    { id = "g_default", text = "In ye come! Pick somethin' up, it's allowed in here." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "Well met, cousin! A dwarven face in the Exhibit always cheers me." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more history, are ye? Good, there's plenty of it." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, and I've put up two new cases since. Come and have a look, and mind the elbows." },
@@ -554,7 +554,7 @@ P:NPC {
         { id = "gu_default", text = "Some days it does, and some days I remember that I was a scholar and not a queen. My people reached for more than the world could hold, and the sea took the rest; whether every one of us deserved it is a question I stopped asking long ago." },
       },
       choices = {
-        { text = "Not every Highborne was Azshara. You needn't carry her guilt.", next = "BACK", reply = "You're kind, and the cats would agree with you, though I suspect they'd say anything for a warm lap, so I'll weigh your words a little more carefully than theirs.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Not every Highborne was Azshara. You needn't carry her guilt.", next = "BACK", reply = "You're kind, and the cats would take your side, though I suspect they'd say anything for a warm lap, so I'll weigh your words a little more carefully than theirs.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Your people drowned a world. Some guilt is earned.", next = "BACK", reply = "I'll not quarrel with you, because I have had ten thousand years to quarrel with myself on the same point, and the argument never ends in my favour.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

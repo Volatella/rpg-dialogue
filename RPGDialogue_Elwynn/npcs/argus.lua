@@ -209,7 +209,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     dwarf = {
-      lines = { { id = "dw_default", text = "There it is, from every one of you: too fast, too cold, too human. I'll tell you what I tell them, which is show me your blade, then tell me about mine." } },
+      lines = { { id = "dw_default", text = "There it is, from every one of you: too fast, too cold, too human. My answer to them is the same: show me your blade, then tell me about mine." } },
       choices = {
         { text = "Fair enough. Yours is good work, for a human.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
         { text = "Mine's better.", next = "BACK", fx = { affinity = -1, trait = { stern = 1 } } },

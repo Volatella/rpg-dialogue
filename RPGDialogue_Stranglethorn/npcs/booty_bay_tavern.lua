@@ -288,7 +288,7 @@ P:NPC {
     horde_students = {
       lines = {
         { id = "hs_default", text = "Coin is coin, and a blade in the Barrens doesn't care who trained the hand holding it. I teach anyone who comes to my table and leaves the war at the door, and if that's treason, I'll be judged by somebody who's met fewer orcs than I have." },
-        { id = "hs_horde", when = { faction = "Horde" }, text = "You came, you paid, and you didn't draw on me, which is more than some of my own countrymen manage. A blade in the Barrens doesn't care who trained the hand holding it. Neither do I." },
+        { id = "hs_horde", when = { faction = "Horde" }, text = "You came, you paid, and you didn't draw on me. Some of my own countrymen can't manage all three. A blade in the Barrens doesn't care who trained the hand holding it. Neither do I." },
       },
       choices = {
         { text = "A trainer should serve his own people first.", next = "BACK", reply = "I heard that argument in Stormwind, right before they ran me out of it. My people are whoever pays and listens.", fx = { align = { order = 1 } } },
@@ -477,7 +477,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "Who came in tonight, who left early and who paid, I know all of it. Ask, and I'll tell you the part that's safe to say aloud." } },
+    knows = { { id = "tp_knows", text = "Who came in tonight, who left early and who paid, I know all of it. Ask, and I'll share the part that's safe to say aloud." } },
     background = { { id = "tp_bg", text = "Stormwind docks, then a Blackwater ship, then this corner, and I've no plans to change the order.", next = "origin" } },
     advice = { { id = "tp_ad", text = "Find the exits, sit with your back to a wall, and never count your coin where anyone can watch you do it." } },
     defias = { { id = "tp_defias", text = "Red bandanas in pockets, asking who buys Stormwind silver. Kebok answers them, and I don't." } },
@@ -1047,7 +1047,7 @@ P:NPC {
     paladin = {
       hub = true,
       lines = {
-        { id = "pa_default", text = "Now why would you think a thing like that, just because I wear plate and carry a sword and stand about looking noble? Everyone knows night elves keep to Elune, though I'll tell you a secret: the Light doesn't check your ears." },
+        { id = "pa_default", text = "Now why would you think a thing like that, just because I wear plate and carry a sword and stand about looking noble? Everyone knows night elves keep to Elune, though, between us, the Light doesn't check your ears." },
         { id = "pa_nelf", when = { race = "NightElf" }, text = "You of all people know our kind keep to Elune, so the question is a cheeky one, and I like you better for asking it. Still, I'll tell you what I tell the humans: the Light doesn't check your ears." },
       },
       again = {
@@ -1161,7 +1161,7 @@ P:NPC {
     who_vows = {
       lines = { { id = "wv_default", text = "I listen best while walking, and the priestesses asked me to stay in one place and listen. Elune's light reaches the road as well as the temple. I think she forgave me for it long before my teachers did." } },
       choices = {
-        { text = "Vows matter. You should have kept to the temple.", next = "BACK", reply = "The priestesses would agree with you. But Elune never once complained about where I knelt.", fx = { align = { order = 1 } } },
+        { text = "Vows matter. You should have kept to the temple.", next = "BACK", reply = "Spoken like a priestess of the temple. But Elune never once complained about where I knelt.", fx = { align = { order = 1 } } },
         { text = "Elune walks with wanderers too. You chose well.", next = "BACK", reply = "She does, and I'm glad you see it. A wanderer's prayers reach the moon as easily as a priestess's.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1175,7 +1175,7 @@ P:NPC {
     },
 
     why_here = {
-      lines = { { id = "wy_default", text = "The moon over this cove is the brightest I've seen outside Ashenvale, and the sea under it changes every night, which is more than you can say for a forest. And Booty Bay is the one town in the world where nobody asks a night elf why there are no trees." } },
+      lines = { { id = "wy_default", text = "The moon over this cove is the brightest I've seen outside Ashenvale, and the sea under it changes every night, and no forest can claim as much. And Booty Bay is the one town in the world where nobody asks a night elf why there are no trees." } },
       choices = {
         { text = "What do you make of the people here?", next = "bay" },
         { text = "You could always go home to Darnassus.", next = "why_home" },

@@ -140,7 +140,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Watch the ruins from the high ground and tell me when the Dark Irons move. {pet} could sit on the ridge and smell them coming, and I'd sleep better for it, if I slept at all." },
       },
       choices = {
-        { text = "I'll watch and warn you, and hold my fire.", next = "BACK", reply = "A keen eye and a steady hand is exactly what I need, not another sword in the mud. Warn me in time and I'll owe you more than I can say.", fx = { align = { order = 1 } } },
+        { text = "I'll watch and warn you, and hold my fire.", next = "BACK", reply = "A keen eye and a steady hand is exactly what I need, not another sword in the mud. Warn me in time and I'll owe you a debt I can't easily repay.", fx = { align = { order = 1 } } },
         { text = "I'll pick off their scouts before they can gather.", next = "BACK", reply = "Thin their scouts and they'll come at us blind, which I'd not mind at all. Just don't get yourself spotted doing it, or they'll come at you instead.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

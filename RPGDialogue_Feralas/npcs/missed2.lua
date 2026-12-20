@@ -281,7 +281,7 @@ P:NPC {
     },
     ysag_plains = {
       lines = {
-        { id = "yysag_plains_d", text = "Hard, young one, harder than the braves know. We followed the kodo from grazing to grazing, and the centaur followed us, and many nights I slept with my spear in my hand. But the sky was wide, and the Earth Mother was close, and I miss it more than I can say." },
+        { id = "yysag_plains_d", text = "Hard, young one, harder than the braves know. We followed the kodo from grazing to grazing, and the centaur followed us, and many nights I slept with my spear in my hand. But the sky was wide, and the Earth Mother was close, and I miss it still, every day." },
       },
       choices = {
         { text = "Do you regret coming to Feralas?", next = "ysag_regret" },

@@ -276,7 +276,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and welcome. The cheddar remembers you, and so do I, fondly in both cases, which is more than most get." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and welcome. The cheddar remembers you, and so do I, fondly in both cases, and they don't remember everyone." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hands where I can see them. The cheese is on the shelves, and the prices are marked, and I'll be watching you while you choose." },
     { id = "g_cheese", text = "Good day. If you're here for cheese, you're in the right place, and if you're here for anything else, you're still buying cheese." },
     { id = "g_back", when = { metBefore = true }, text = "Back for cheddar? It remembers you, and so do I." },
@@ -308,7 +308,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Everyone's does sooner or later, and yours would get there first. I'll tell you what I tell them, which is that the stairs are steep and the cheese is down here." } },
+      lines = { { id = "xdruid_default", text = "Everyone's does sooner or later, and yours would get there first. What I tell them is that the stairs are steep and the cheese is down here." } },
       choices = {
         { text = "If something's hidden up there, the guards ought to know of it.", next = "BACK", reply = "They do know, dear. That's rather the point of the stairs.", fx = { align = { order = 1 } } },
         { text = "Your stairs are your own business, Elaine. I trust you.", next = "BACK", reply = "Good. You'd be surprised how few people do.", fx = { affinity = 1, align = { order = -1 } } },
@@ -327,7 +327,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "I mind anyone who frightens the other customers, and the little things that follow your sort frighten them. But Elling says the Lamb's people pay on time and tell no tales, which is more than he can say for some of the nobles." },
+        { id = "xlock_default", text = "I mind anyone who frightens the other customers, and the little things that follow your sort frighten them. But Elling says the Lamb's people pay on time and tell no tales, which some of the nobles never manage." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I mind anyone who frightens the other customers, and three of them walked straight back out when your demon came in behind you. Elling says the Lamb's people pay on time and tell no tales, so I'll serve you, but I'll ask it to wait in the street while I do." },
       },
       choices = {
@@ -871,7 +871,7 @@ P:NPC {
     silver_hand = { { id = "tp_silver_hand", text = "The knights of the Silver Hand carried hammers that were balanced for the Light, I'm told, and I've tried to make one. It's very heavy, and it doesn't glow, so I suppose I failed." } },
     second_war = { { id = "tp_second_war", text = "The orcs carried axes in the Second War that were all weight and no balance, and still they cut through everything. I've spent my life making blades that do the opposite." } },
     gurubashi_arena = { { id = "tp_gurubashi_arena", text = "The fighters at the Gurubashi Arena buy weapons from anyone who'll sell them, and I've sold a few. I've heard most of them don't come back to complain." } },
-    knows = { { id = "tp_knows", text = "Folk talk while they test an edge. Ask what you like, and I'll tell you if I've heard it over the whetstone." } },
+    knows = { { id = "tp_knows", text = "Folk talk while they test an edge. Ask what you like; if it's crossed the whetstone, I've heard it." } },
     background = { { id = "tp_bg", text = "I sell steel with Marda, by the auction house. That's the part of my life anybody needs to hear about." } },
     advice = { { id = "tp_ad", text = "Hold it before you buy it, and swing it before you trust it. Shine never saved anybody." } },
     _none = { { id = "tp_none", text = "Couldn't tell you. If it doesn't take an edge, it never comes through my door." } },
@@ -1539,7 +1539,7 @@ P:NPC {
       },
     },
     william_goldshire = {
-      lines = { { id = "wg_default", text = "I miss the crickets at night and the smell of the bread ovens. I don't miss the inn's ale or the stories William tells over it, and I'd thank you not to repeat that to him." } },
+      lines = { { id = "wg_default", text = "I miss the crickets at night and the smell of the bread ovens. I don't miss the inn's ale or the stories William tells over it, so don't repeat that to him." } },
       choices = { { text = "Not a word.", next = "BACK", fx = { affinity = 1 } } },
     },
 
@@ -1695,7 +1695,7 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "It's cloth for you, and Carla will measure you properly. Don't let her talk you into anything with brass buttons, because they spark." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Lara has leather in every cut a hunter could want, and I'll count the coin, which is the part of the trade I'm best at." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Business is better than it's ever been, and even your people are buying leather now, which worries me more than I can say." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Business is better than it's ever been, and even your people are buying leather now, and that worries me no end." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Scorched cuffs, in an armory? I've cloth and a little leather, and I'll not ask what scorched your last robe." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Business has never been better, and it worries me. Do your spirits know why?" },
       },

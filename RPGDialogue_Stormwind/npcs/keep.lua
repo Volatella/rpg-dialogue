@@ -125,7 +125,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "I can tell what you are, and I'll not pretend otherwise in my own chamber. You're welcome to speak, though, because the Light has never closed its ears to anyone." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "Your practice is no secret to me, and I'll name it plainly in my own chamber: demonology, and a sin. You may speak, but you'll get no blessing from me." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You return to the Cathedral. You've been honest with me, which is more than I expected, so sit, though the Church's judgement hasn't changed." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You return to the Cathedral. You've been honest with me, and I hadn't expected it, so sit, though the Church's judgement hasn't changed." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "I'm sure you've opinions on how the kingdom's soldiers are spent, and I'm sure no one here has asked for them." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "I'll ask you to keep your animal close; some of the nobles here startle easily, and complain longer." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A druid at court, so let me lower my voice, because everyone in this hall reports to someone. The Church is glad of the kaldorei, whatever the nobles mutter." },
@@ -171,7 +171,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "dm_default", text = "Of course I am. A secret told to everyone who asks isn't a secret, and some secrets keep people alive. If that troubles you, you're welcome to decline the work." },
-        { id = "dm_warm", when = { disposition = { min = 70 } }, text = "I am, and I'm sorry for it, because you've earned better. I'll tell you this much: if I'm right about who is missing, the whole kingdom will feel it when it's known, so I pray it never needs to be." },
+        { id = "dm_warm", when = { disposition = { min = 70 } }, text = "I am, and I'm sorry for it, because you've earned better. This much I can say: if I'm right about who is missing, the whole kingdom will feel it when it's known, so I pray it never needs to be." },
       },
       choices = {
         { text = "Secrets have their place, and I'll keep yours.", next = "BACK", reply = "You're welcome in my confidence, and I'll trust you with more as you earn it.", fx = { affinity = 2, align = { order = 1 } } },
@@ -610,7 +610,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else.", next = "BACK" } },
     },
     prej_calm = {
-      lines = { { id = "prej_calm_default", text = "No? Then you'll understand why I said I wonder, and not that I know. I'll try to remember the difference, which is more than I promise most people." } },
+      lines = { { id = "prej_calm_default", text = "No? Then you'll understand why I said I wonder, and not that I know. I'll try to remember the difference, and I don't promise most people that much." } },
       choices = { { text = "Let's speak of something else.", next = "BACK" } },
     },
     xdsham = {
@@ -783,7 +783,7 @@ P:NPC {
       choices = {
         { text = "The Sanctum fights the same rot, quietly.", next = "mage2" },
         { text = "You're right. The Quarter turns a blind eye.", next = "BACK", reply = "Exactly, exactly! Finally a mage with eyes in {g:his|her} head. Tell your Sanctum friends what you've told me, and loudly.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Your speech is about your bar tab, my lord.", next = "BACK", reply = "My bar tab is my own concern, and I'll thank you not to bring it up in front of the Regent's clerks.", fx = { affinity = -2, align = { order = -1 } } },
+        { text = "Your speech is about your bar tab, my lord.", next = "BACK", reply = "My bar tab is my own concern, and not one to air in front of the Regent's clerks.", fx = { affinity = -2, align = { order = -1 } } },
       },
     },
     mage2 = {
@@ -798,7 +798,7 @@ P:NPC {
     burning_legion = { { id = "tp_burning_legion", text = "The Burning Legion is what the warlocks under the Slaughtered Lamb are trafficking with, and I've told the House as much. They laughed, and I'll be laughing when the demons come for them first." } },
     dark_portal = { { id = "tp_dark_portal", text = "The warlocks opened the Dark Portal and let the orcs into our world, and we let their kind keep a cellar in Stormwind. I'll not rest until it's sealed, and I'll not drink at the Lamb again until it is, mostly." } },
     knows = {
-      { id = "tp_knows", text = "I've sat in the House long enough to know everyone's secrets, and in most of the city's taverns for longer. Ask, and I'll tell you what I know, and what I suspect." },
+      { id = "tp_knows", text = "I've sat in the House long enough to know everyone's secrets, and in most of the city's taverns for longer. Ask me; you'll get what I know and what I merely suspect." },
     },
     background = { { id = "tp_bg", text = "A lord of the House of Nobles with a good voice and a long memory. That's all the background a man needs in the Keep." } },
     advice = { { id = "tp_ad", text = "Never go down a tavern staircase you didn't come up. That's free, and it's the best advice you'll get in this chamber." } },

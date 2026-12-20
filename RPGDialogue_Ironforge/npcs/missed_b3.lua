@@ -683,7 +683,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Nothin' but dust tae grind here, so ask away." },
         { id = "h_again2", text = "Aye, go on, an' if my beard starts glowin' again, tell me quick." },
-        { id = "h_again_x0", when = { profession = "Enchanting" }, text = "Come in, come in, an' see what I've broken down today." },
+        { id = "h_again_x0", when = { profession = "Enchanting" }, text = "Step in an' see what I've broken down today." },
       },
       choices = {
         { text = "What have you learned so far?", next = "learned" },

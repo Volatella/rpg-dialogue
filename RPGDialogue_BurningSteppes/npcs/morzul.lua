@@ -244,7 +244,7 @@ P:NPC {
     xpaladin = {
       big = true,
       lines = {
-        { id = "xpa_default", text = "Abomination is a word for what frightens you, holy one. My students bind demons and ride them against the Legion's own servants, which is more than your sermons have managed lately." },
+        { id = "xpa_default", text = "Abomination is a word for what frightens you, holy one. My students bind demons and ride them against the Legion's own servants. What have your sermons managed lately?" },
       },
       choices = {
         { text = "Demons can't be tamed. You'll learn that too late.", next = "BACK", reply = "Perhaps I will, and you may come and gloat over my bones if you live so long. Until then, my dreadsteeds will keep riding where your Light does not reach.", fx = { align = { order = 1 } } },

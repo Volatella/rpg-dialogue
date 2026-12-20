@@ -143,7 +143,7 @@ P:NPC {
         { id = "c_default", text = "Oh, I'm the wrong one to ask, because I'd choose all of them if they'd let me! Most folk pick a gathering trade to feed a making trade, herbs for alchemy or ore for the forge, but some like the freedom of two gathering trades and selling what they find. What sort are you?" },
       },
       choices = {
-        { text = "A planner. I'll pick two that work together.", next = "BACK", reply = "Oh, splendid, a planner! Herbs and alchemy, or ore and the forge, and you'll never be short of what you need, which is more than I can say for my own scattered workbench.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A planner. I'll pick two that work together.", next = "BACK", reply = "Oh, splendid, a planner! Herbs and alchemy, or ore and the forge, and you'll never be short of what you need. My own scattered workbench could learn from you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll take what the road gives me and sell it.", next = "BACK", reply = "A wanderer's answer, and a perfectly good one, because the auctioneers in the Undercity are always hungry. Just keep a full pack and a sharp knife, and the road will be generous.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -484,7 +484,7 @@ P:NPC {
       choices = { { text = "I'll keep it close, Margaret. Something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
     past = {
-      lines = { { id = "pa_default", text = "Have I? Perhaps my hands remember things I'd rather leave where I left them. I'll tell you this much, dear, and no more: they knew needle and thread long before they knew a knife." } },
+      lines = { { id = "pa_default", text = "Have I? Perhaps my hands remember things I'd rather leave where I left them. This much, dear, and no more: they knew needle and thread long before they knew a knife." } },
       choices = {
         { text = "A seamstress, then? Is that the Weaver in your name?", next = "past2" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -957,7 +957,7 @@ P:NPC {
   nodes = {
     w3_mend = {
       lines = {
-        { id = "w3_mend_1", text = "Lay walls in my head, the way I did when I couldn't sleep as a mason. I've built the whole of Deathknell twice over since I lay down here, stone by stone, and I've put a proper gate on it, which is more than the real one has." },
+        { id = "w3_mend_1", text = "Lay walls in my head, the way I did when I couldn't sleep as a mason. I've built the whole of Deathknell twice over since I lay down here, stone by stone, and I've put a proper gate on it. The real one still hasn't got one." },
       },
       choices = {
         { text = "What's wrong with the real gate?", next = "w3_gate" },

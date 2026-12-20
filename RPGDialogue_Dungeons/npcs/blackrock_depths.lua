@@ -1318,7 +1318,7 @@ P:NPC {
   key = "dg_tobias", id = 9679, name = "Tobias Seecher", role = "prisoner", tier = "service",
   temper = { "wry", "weary" }, values = { "loyal" },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "So you returned for me, which is more than Windsor's lot ever expected anyone to do. I'm very glad to see you, friend." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "So you returned for me, and Windsor's lot never expected anyone to. I'm very glad to see you, friend." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'd hoped for a jailer with a heart, and I've got the next worst thing." },
     { id = "g_default", text = "Easy, I'm not one of the dangerous ones, whatever the guards have told you. Is that a key, or are you just glad to see me?" },
   },
@@ -1802,7 +1802,7 @@ P:NPC {
     },
     x6_test2 = {
       lines = {
-        { id = "x6_test2_l0", text = "They are given the rites and a clean death, which is more than the plague would give them. Some weep, some curse, and some thank us, and I remember the ones who thanked us longest of all." },
+        { id = "x6_test2_l0", text = "They are given the rites and a clean death, and the plague would give them neither. Some weep, some curse, and some thank us, and I remember the ones who thanked us longest of all." },
       },
       choices = {
         { text = "That's a terrible thing to remember.", next = "BACK" },

@@ -108,7 +108,7 @@ P:NPC {
       lines = { { id = "fu_default", text = "Corruption, the druids say, though they're still arguing about where it comes from. The Blackwood were good neighbours once, and now Sentinel Glynda sends people to cull them like wolves." } },
       choices = {
         { text = "It's sad. They were your friends.", next = "BACK", reply = "I'll not pretend otherwise. But my shields don't know the difference.", fx = { align = { light = 1 } } },
-        { text = "A threat is a threat. Cull them.", next = "BACK", reply = "Glynda would agree with you. I'm not sure I do, but I'll sell you the shield.", fx = { align = { light = -1 } } },
+        { text = "A threat is a threat. Cull them.", next = "BACK", reply = "You and Glynda both. I'm not sure I do, but I'll sell you the shield.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -222,7 +222,7 @@ P:NPC {
       },
     },
     inn = {
-      lines = { { id = "in_default", text = "Every morning, dear. Innkeeper Shaussiy takes two baskets before the first boat, and Taldan pours the drink to go with them. Between the three of us and Allyndia at her stall, nobody leaves Auberdine hungry, which is more than I can say for where they're going." } },
+      lines = { { id = "in_default", text = "Every morning, dear. Innkeeper Shaussiy takes two baskets before the first boat, and Taldan pours the drink to go with them. Between the three of us and Allyndia at her stall, nobody leaves Auberdine hungry, though I can't promise the same of where they're going." } },
       choices = {
         { text = "Fresh bread every morning is a gift to this town.", next = "BACK", reply = "It's my small part, dear. Thank you for saying so.", fx = { align = { light = 1 } } },
         { text = "Bread's bread. Doesn't matter who bakes it.", next = "BACK", reply = "Bake your own, then. Pay, please.", fx = { align = { light = -1 } } },
@@ -304,7 +304,7 @@ P:NPC {
     },
     w_wait = {
       lines = {
-        { id = "w_wait_default", text = "My husband, dear, though I'll thank you not to tell the whole town. He sailed for Menethil two seasons ago to buy a proper oven from the dwarves, and his letters stopped coming in the spring, and every ship that comes in might be his." },
+        { id = "w_wait_default", text = "My husband, dear, though the whole town needn't know. He sailed for Menethil two seasons ago to buy a proper oven from the dwarves, and his letters stopped coming in the spring, and every ship that comes in might be his." },
       },
       choices = {
         { text = "What do the captains say?", next = "w_wait2" },
@@ -2134,7 +2134,7 @@ P:NPC {
         { id = "elves_default", text = "Never, not once in ten thousand years sittin' on top o' it. I asked one why, and she said the earth gives what it wishes to, and when I said it wishes a deal faster wi' a pick, she didnae laugh. They're grand folk, but ye'll no' get a joke about rocks past them." },
       },
       choices = {
-        { text = "They've a point. Take only what's needed.", next = "BACK", reply = "Aye, well, I need a fair bit. But I fill my holes after, which is more than some.", fx = { align = { order = 1 } } },
+        { text = "They've a point. Take only what's needed.", next = "BACK", reply = "Aye, well, I need a fair bit. But I fill my holes after, an' some don't.", fx = { align = { order = 1 } } },
         { text = "Ore in the ground helps no one. Dig.", next = "BACK", reply = "Ha! I'll have that carved over the door.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

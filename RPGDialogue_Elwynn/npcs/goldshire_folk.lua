@@ -32,7 +32,7 @@ P:NPC {
   nodes = {
     dd_hogger = {
       lines = {
-        { id = "dd_hogger_a", text = "I'd heard as much, and I'll tell you true, half the hunters who've drunk here this year went after that gnoll and came back on a cart. What was he like, up close?" },
+        { id = "dd_hogger_a", text = "I'd heard as much, and truth be told, half the hunters who've drunk here this year went after that gnoll and came back on a cart. What was he like, up close?" },
       },
       choices = {
         { text = "Big, mean and smarter than a gnoll should be.", next = "dd_hogger_2" },
@@ -1042,7 +1042,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Nothing at all, and I'd starve if everyone fought like you, so I'll thank you not to spread it about. I once sold a set of iron claws to a Westfall man who wanted to look fierce, and he cut himself putting them on." } },
+      lines = { { id = "xdruid_default", text = "Nothing at all, and I'd starve if everyone fought like you, so keep that quiet. I once sold a set of iron claws to a Westfall man who wanted to look fierce, and he cut himself putting them on." } },
       choices = {
         { text = "Every fighter should master a proper weapon first.", next = "BACK", reply = "Music to a smith's ears, and you'll keep me in business saying it. I'll have something on the rack for when you want it.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "There's no right weapon. Fight with whatever works.", next = "BACK", reply = "Whatever works, until it doesn't and you're left holding a broken claw. I'll keep the rack stocked for the day you change your mind.", fx = { align = { order = -1 } } },
@@ -1575,7 +1575,7 @@ P:NPC {
     _none = { { id = "tp_none", text = "If it doesn't eat hay, I'm the wrong person." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Faire brings strange beasts to Goldshire, and every horse in my stable sulks for the whole week. I don't blame them, because I've seen what the Faire feeds those things." } },
     wildhammer = { { id = "tp_wildhammer", text = "The dwarves up in the Hinterlands keep gryphons the way I keep horses, and they say the Wildhammer talk to them like family. I talk to mine too, but they don't answer." } },
-    dark_riders = { { id = "tp_dark_riders", text = "I've heard of riders in Duskwood on black horses that never tire, and I'll tell you now, no living horse goes like that. Whatever they're riding, I don't want it in my stable." } },
+    dark_riders = { { id = "tp_dark_riders", text = "I've heard of riders in Duskwood on black horses that never tire, and take it from me, no living horse goes like that. Whatever they're riding, I don't want it in my stable." } },
   },
 }
 
@@ -1692,7 +1692,7 @@ P:NPC {
           text = "Let me see your hands. Your lot bring me the strangest wounds I treat, because half of them you've done to yourselves." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Warrior? I'll have you in my chair before the week's out, I expect. Your lot always come back." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Listen, hunter. Your wounds are usually teeth marks, and teeth marks go bad quickly, so clean them." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! I've heard your kind can close a wound with a word, so I suppose you'll want to skip my lesson, and I'll tell you now I'd rather you didn't." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! I've heard your kind can close a wound with a word, so I suppose you'll want to skip my lesson, but I'd rather you didn't." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Mage, sit down! Learn to wrap a bandage, will you? Your kind always think a spell will fix everything, until the mana runs dry and the bleeding doesn't stop." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Tell me, shaman: can you bandage? Spirits might heal, but I've seen more lives saved by clean linen than by prayer." },
       },
@@ -1840,7 +1840,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "I would rather be watched, paladin. Every warlock you drive out of Goldshire goes somewhere you'll never find them. This was here before you swore your oath, and what we bind stays bound, which is more than can be said of what roams Duskwood at night." } },
+      lines = { { id = "xapala_default", text = "I would rather be watched, paladin. Every warlock you drive out of Goldshire goes somewhere you'll never find them. This was here before you swore your oath, and what we bind stays bound, and you can't say that of what roams Duskwood at night." } },
       choices = {
         { text = "The law should decide your fate, Crowe, not my hammer.", next = "BACK", reply = "The law has had years to decide, paladin, and Marshal Dughan has decided we're less trouble here than anywhere else. Take it up with him, if you like.", fx = { align = { order = 1 } } },
         { text = "I'll decide what's darkness here, not some magistrate.", next = "BACK", reply = "Then decide carefully, paladin. A man who appoints himself judge had better be right every time.", fx = { align = { order = -1 } } },
@@ -1969,7 +1969,7 @@ P:NPC {
       },
     },
     debt_you = {
-      lines = { { id = "debt_you_l", text = "Once, and I'm still paying, which is why I teach in a cellar instead of a tower. I'll tell you this much and no more." } },
+      lines = { { id = "debt_you_l", text = "Once, and I'm still paying, which is why I teach in a cellar instead of a tower. That much you may have, and no more." } },
       choices = {
         { text = "What did it cost you?", next = "debt_cost" },
         { text = "Then I won't pry. Something else.", next = "BACK", fx = { affinity = 1 } },
@@ -2565,7 +2565,7 @@ P:NPC {
           text = "You've the cellar's chill on you. I hope you're not after pelts for anything strange, because I've had requests I'd rather forget." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Big shoulders on you. You'll have a few pelts in your pack from the road, I'd wager, and none of them skinned properly." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, at last! Now we'll understand each other; you take them clean and I'll show you how to take the coat clean too." },
-        { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf, and a druid, by the way you're eyeing my drying racks. I'll tell you what I tell everyone, which is that nothing here was killed for sport." },
+        { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf, and a druid, by the way you're eyeing my drying racks. Rest easy: nothing here was killed for sport." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Hear this, mage. Fire ruins a hide, so if you're going to bring me anything, bring it frozen or bring it whole." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Shaman, that knife won't do for skinning, spirits or not. Let me see it properly." },
       },

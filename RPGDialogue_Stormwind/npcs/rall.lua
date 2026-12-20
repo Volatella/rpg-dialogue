@@ -97,7 +97,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Every gift asks a debt, and yours is heavier than many, because you're given the strength of the wild and must answer to the wild for how you use it. I'd not want to be tested by a forest, I'll tell you that." } },
+      lines = { { id = "xdruid_default", text = "Every gift asks a debt, and yours is heavier than many, because you're given the strength of the wild and must answer to the wild for how you use it. I'd not want to be tested by a forest, and that's the truth." } },
       choices = {
         { text = "Every gift is a debt, and I mean to repay mine.", next = "BACK", reply = "A better answer than most paladins I've trained could give. Go and pay it in the open.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "My gifts are mine. I owe nobody for them.", next = "BACK", reply = "Mine, you say? I've heard paladins say the same of the Light, and none of them kept it long.", fx = { align = { honor = -1 } } },

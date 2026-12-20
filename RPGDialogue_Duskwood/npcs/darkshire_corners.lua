@@ -367,7 +367,7 @@ P:NPC {
     },
     x6_ask = {
       lines = {
-        { id = "x6_ask_l0", text = "Not any more, and I'll tell you why, since you've asked. I asked once, years back, and a man told me, and two weeks later the Watch carried a body past my corner, and I knew whose it was before they lifted the sheet." },
+        { id = "x6_ask_l0", text = "Not any more, and since you've asked, here's why. I asked once, years back, and a man told me, and two weeks later the Watch carried a body past my corner, and I knew whose it was before they lifted the sheet." },
       },
       choices = {
         { text = "Then you'd rather not know.", next = "x6_ask2" },

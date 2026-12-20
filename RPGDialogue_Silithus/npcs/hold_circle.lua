@@ -599,7 +599,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Things that look like nothing much, mostly, which is what makes them such a nuisance to make. They want tools that don't scar the land and blades that don't shine in the sun, and once a whole crate of bronze stakes for the Hold's tents, which still puzzles me." } },
       choices = {
         { text = "Make what they ask. The Circle knows its business.", next = "BACK", reply = "I suppose so, though I'll admit I sometimes wonder why they want a spade that makes no sound.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Ask why. A craftsman should know what his work is for.", next = "BACK", reply = "I do ask, and they tell me about half of it, which is more than most craftsmen get, so I count myself lucky.", fx = { align = { order = -1 } } },
+        { text = "Ask why. A craftsman should know what his work is for.", next = "BACK", reply = "I do ask, and they tell me about half of it, and most craftsmen get less, so I count myself lucky.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

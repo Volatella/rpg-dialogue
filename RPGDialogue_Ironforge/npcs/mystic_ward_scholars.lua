@@ -19,7 +19,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite patron, back again! Come in, come in, I've polished the cases in your honour, and one of them very nearly has something in it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite patron, back again! Welcome, welcome! I've polished the cases in your honour, and one of them very nearly has something in it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hello again. Please don't knock over the empty cases, because they used to be full and I'm still rather attached to them." },
     { id = "g_default", text = "A customer? A real one? Come in, come in, mind the empty cases, they used to be full and they will be again." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, my favorite patron, and very nearly my only one! What can Talvash del Kissel do for you today?" },
@@ -86,7 +86,7 @@ P:NPC {
       lines = { { id = "d0ge_default", text = "From the miners, mostly, who bring up bits of tigerseye and malachite with their copper and haven't the faintest notion what they're worth. The finer stones came up from the Badlands by caravan, or did, before everyone decided my work was cursed." } },
       choices = {
         { text = "Is the Badlands trade dangerous?", next = "d0_gems_badlands" },
-        { text = "Miners must be easy to bargain with.", next = "BACK", reply = "Easier than you'd think, and I pay them fairly anyway, which is more than some jewelers in this city can say." },
+        { text = "Miners must be easy to bargain with.", next = "BACK", reply = "Easier than you'd think, and I pay them fairly anyway. Not every jeweler in this city does." },
       },
     },
     d0_gems_badlands = {

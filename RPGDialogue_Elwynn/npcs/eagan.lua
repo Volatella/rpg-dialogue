@@ -101,7 +101,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "My grandfather did, every one, and I thought it was soft until the year I stopped and the wolves got bolder. Now I mutter something before I skin them, and I'll thank you not to tell my wife Helene, because she'd laugh." } },
+      lines = { { id = "xapriest_default", text = "My grandfather did, every one, and I thought it was soft until the year I stopped and the wolves got bolder. Now I mutter something before I skin them, and don't you dare tell my wife Helene, because she'd laugh." } },
       choices = {
         { text = "Every creature deserves a word at the end, Eagan.", next = "BACK", reply = "Grandfather would've liked you. Keep it between us, mind.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A wolf's a wolf. Save your prayers for people.", next = "BACK", reply = "I thought the same, until the wolves got bolder. Try it once and see.", fx = { align = { light = -1 } } },

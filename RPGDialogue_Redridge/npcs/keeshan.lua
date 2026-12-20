@@ -38,7 +38,7 @@ P:NPC {
   nodes = {
     dd_keeshan_g = {
       lines = {
-        { id = "dd_keeshan_g_a", text = "Then thank you, and I mean it more than I can say properly. I used to lie awake in that cave imagining his face when the end came, and now it's come, and I find I only feel tired." },
+        { id = "dd_keeshan_g_a", text = "Then thank you, and I mean it more than words can carry. I used to lie awake in that cave imagining his face when the end came, and now it's come, and I find I only feel tired." },
       },
       choices = {
         { text = "That's grief, Corporal. Let it come. Your men deserve it.", next = "dd_keeshan_g2", fx = { align = { light = 1 } } },

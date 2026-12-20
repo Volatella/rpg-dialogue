@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've brought back more supplies than trouble, and the ledger doesn't lie. I'll smile at you, then, but I'll count the crates after." },
     { id = "g_op_arcane", when = { gossip = { topic = "arcane_magic", stance = "dangerous" } }, text = "Mahar Ba's been muttering that you think the mages should lock their books away. He's taken it as a challenge, and I've had three requisitions for new shelves since." },
     { id = "g_default", text = "Don't trip on the crates, friend, and don't mind the shouting; the sergeant lost at dice again, and the recruits are paying for it." },
-    { id = "g_back", when = { metBefore = true }, text = "You made it, then? Come in, come in, and tell me you've brought something I can write down." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it, then? Good, now tell me you've brought something I can write down." },
     { id = "g_supplies", when = { questDone = TODO_QUEST("Supplies for Nethergarde") }, text = "My powerstone runner! The mages still talk about the day that crate came in glowing." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Cold enough to freeze the ink tonight. Shut the door behind you, would you?" },
     { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "That's {away} of crates through that gate, and I've written down every one of them. Come in and give me something new to write." },
@@ -345,7 +345,7 @@ P:NPC {
     },
     k_hunter = {
       lines = {
-        { id = "xhu_default", text = "Not from out there, it doesn't, and I'll thank you not to bring any in. The beasts in these wastes have drunk the Portal's water so long that Drazial bottles them for strength, and I'm not feeding that to a garrison." },
+        { id = "xhu_default", text = "Not from out there, it doesn't, and don't bring any in. The beasts in these wastes have drunk the Portal's water so long that Drazial bottles them for strength, and I'm not feeding that to a garrison." },
         { id = "xhu_pet", when = { pet = { type = "Beast" } },
           text = "Not from out there, and keep your companion from eating anything it finds, either. The beasts in these wastes have drunk the Portal's water too long, and I've seen what it does to a hound's temper." },
       },
@@ -727,7 +727,7 @@ P:NPC {
     khadgar_hope = {
       big = true,
       lines = {
-        { id = "kh_default", text = "Haven't I? Perhaps not. The essays argue that a world on the far side of a sealed door doesn't simply end, and I read every page looking for a reason to believe the five could still be alive over there, which is not science, I know, and which I'd thank you not to repeat upstairs." },
+        { id = "kh_default", text = "Haven't I? Perhaps not. The essays argue that a world on the far side of a sealed door doesn't simply end, and I read every page looking for a reason to believe the five could still be alive over there, which is not science, I know, and which I'd ask you not to repeat upstairs." },
       },
       choices = {
         { text = "Your secret's safe, Watcher.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
@@ -881,7 +881,7 @@ P:NPC {
       { id = "rg_1", text = "Nobody more interesting has come up these stairs in a year, and I've been taking notes, I'm afraid. Don't be alarmed; I take notes on everything I like." },
       { id = "rg_tone", when = { fondness = "tone" }, text = "You speak to me as if a scholar's time were worth something, and after years of soldiers rolling their eyes, I can't tell you what that means to me." },
       { id = "rg_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "There's a brightness about you that I feel in my scrying glass even when you're on the other side of the Keep. Khadgar wrote that the Light leaves its mark on the faithful, and I think I finally understand what he meant." },
-      { id = "rg_mage", when = { class = "MAGE" }, text = "You handle the arcane with care and you don't show off, which is more than I can say for half the Kirin Tor. I'd have been glad of you as a study partner in Dalaran." },
+      { id = "rg_mage", when = { class = "MAGE" }, text = "You handle the arcane with care and you don't show off, unlike half the Kirin Tor. I'd have been glad of you as a study partner in Dalaran." },
     },
     confide = {
       { id = "cf_1", text = "I've read everything Khadgar left here twice, and some of it I've read so many times I can recite it. I sometimes talk to his old chair when I'm stuck, and it has never once laughed at me." },
@@ -1530,7 +1530,7 @@ P:NPC {
           text = "I'd ask whose blood you've been trained to spill, warrior, though I suspect the answer is orcs, and I'd suggest very gently that the orcs are not the ones building altars south of this keep." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" },
           text = "You've been looking at me the way a hunter looks at a trail, wondering where it leads. It leads south, if you'd like to know, toward the cultists nobody here cares to talk about." },
-        { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue. You'll be wondering who I really work for, I expect, and I'll tell you what I tell the captain: someone who would rather you lived." },
+        { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue. You'll be wondering who I really work for, I expect, and my answer is the one I gave the captain: someone who would rather you lived." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "Any mage worth the robes knows, as I do, that Dalaran was not the Legion's first target, and it will not be the last." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I have argued for years that the Legion is coming, and here stands proof that some would rather open the door than bar it. I will speak with you, because I must." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Few who swear they hate the Legion have done as much against it here as you. Very well, I am listening." },
@@ -2105,7 +2105,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite rider! The birds woke from their nap the moment they heard your voice, and that's a rare honour in this heat." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You'll get a gryphon, since I'm paid to give you one, but don't expect me to pick the gentle one." },
     { id = "g_default", text = "Need a gryphon? Keep your voice down near the roost; they're napping off the heat." },
-    { id = "g_back", when = { metBefore = true }, text = "Welcome to the roost. The birds remember you, which is more than they do for most." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome to the roost. The birds remember you, and that's a rare honour." },
   },
 
   notice = {
@@ -2431,7 +2431,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" },
           text = "A hunter! I don't suppose you've brought anything fresh in from the wastes, because I've served bread and cheese so long the men have started dreaming about meat." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "Every soldier's business in this keep crosses my counter, rogue, so if you're after gossip you've come to the right counter, and if you're after the cheese, you haven't." },
-        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "You won't be buying bread, I suppose, being a mage who can make your own, though I'll tell you now, conjured bread is no match for a proper loaf." },
+        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "You won't be buying bread, I suppose, being a mage who can make your own, though, if you ask me, conjured bread is no match for a proper loaf." },
         { id = "h_default", key = true,
           text = "Bernie Heisten, food and drink for the finest and grimmest garrison in the Alliance. Bread, cheese and water, mostly, because that's what survives the road from Darkshire." },
         { id = "h_caravan", when = { questRecent = { TODO_QUEST("Deliver the Shipment"), days = 7 } },

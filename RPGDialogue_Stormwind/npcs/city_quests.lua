@@ -416,7 +416,7 @@ P:NPC {
       lines = { { id = "wd_default", text = "Teldrassil is young, and the old forests of Ashenvale fall to the orcs' axes, and our elders argue still over whether the new tree was wisely planted. I will not say which side I take, here among strangers, but I will say that the arguing is loud." } },
       choices = {
         { text = "Planting a new world tree was a bold choice. Good.", next = "BACK", reply = "Bold, yes, and some of our elders still call it too bold. I hope you are right, for we have nothing else to stand upon.", fx = { align = { order = -1 }, learn = { "teldrassil" } } },
-        { text = "Some things shouldn't be rushed, even trees.", next = "BACK", reply = "The archdruids would agree with you, though they will not say so where Fandral can hear. Young trees, like young people, grow strangely when hurried.", fx = { align = { order = 1 }, learn = { "teldrassil" } } },
+        { text = "Some things shouldn't be rushed, even trees.", next = "BACK", reply = "Many archdruids think the same, though they will not say so where Fandral can hear. Young trees, like young people, grow strangely when hurried.", fx = { align = { order = 1 }, learn = { "teldrassil" } } },
         { text = "The orcs are cutting Ashenvale?", next = "ashenvale" },
       },
     },
@@ -517,7 +517,7 @@ P:NPC {
   },
 
   topics = {
-    teldrassil = { { id = "tp_teldrassil", text = "Teldrassil is our new home, and still a little strange to me. I miss the old forests more than I can say." } },
+    teldrassil = { { id = "tp_teldrassil", text = "Teldrassil is our new home, and still a little strange to me. I miss the old forests every day." } },
     _none = { { id = "tp_none", text = "This city is still strange to me, and I do not know. Ask one of the humans; they seem to know everything, or say they do." } },
   },
 }

@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Gorn's friend returns! Come in, come in, and warm yourself by the fires; the tribe is glad of you, and so is Gorn." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Gorn's friend returns! Come close and warm yourself by the fires; the tribe is glad of you, and so is Gorn." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back. Gorn sees you, and Gorn will listen, but the tribe does not yet speak your name at the fires." },
 
 

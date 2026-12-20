@@ -65,7 +65,7 @@ P:NPC {
     },
 
     w9_beetle2 = {
-      lines = { { id = "w9_beetle2_d", text = "Only the scraps, never the patterns, and I think they know the difference, which is more than some of my old apprentices did. The druids have offered, but I told them the dead should not be choosy about their neighbours, and the beetles at least never ask why I came back." } },
+      lines = { { id = "w9_beetle2_d", text = "Only the scraps, never the patterns, and I think they know the difference, and some of my old apprentices never learned it. The druids have offered, but I told them the dead should not be choosy about their neighbours, and the beetles at least never ask why I came back." } },
       choices = {
         { text = "Then I'll mind where I step.", next = "BACK", reply = "The small brown ones are the oldest, and the least nimble, so they will be grateful." },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -105,7 +105,7 @@ P:NPC {
       lines = { { id = "cs_default", text = "Slowly, with patience the living rarely have, and with the reverence you would give any hide. The beasts of this land took everything from Southwind, and I take a little back, stitch by stitch." } },
       choices = {
         { text = "Take back what you can. They owe you that.", next = "BACK", reply = "They owe Southwind a great deal more than hides, little one, but I take no joy in the taking, and you would not either if you had seen what I saw.", fx = { align = { light = -1 } } },
-        { text = "Even craft shouldn't carry vengeance. Let it rest, Aendel.", next = "BACK", reply = "You speak gently, and the Earth Mother would agree with you, but my hands remember the village even when my heart tries to forget.", fx = { align = { light = 1 } } },
+        { text = "Even craft shouldn't carry vengeance. Let it rest, Aendel.", next = "BACK", reply = "You speak gently, and the Earth Mother would bless the thought, but my hands remember the village even when my heart tries to forget.", fx = { align = { light = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

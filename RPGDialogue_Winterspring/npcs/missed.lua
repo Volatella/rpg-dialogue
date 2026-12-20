@@ -791,7 +791,7 @@ P:NPC {
     },
     ylonely = {
       lines = {
-        { id = "yylonely_d", text = "The tauren keeps me company, and she does not flinch, which is more than most living do. Some of my kind would say I've grown soft. Others would say I've remembered something worth keeping." },
+        { id = "yylonely_d", text = "The tauren keeps me company, and she does not flinch, as most of the living do. Some of my kind would say I've grown soft. Others would say I've remembered something worth keeping." },
       },
       choices = {
         { text = "Friendship is worth keeping, even dead.", next = "BACK", reply = "Yes, I suspect so, though I'd never say it in the Undercity.", fx = { align = { light = 1 } } },
@@ -876,7 +876,7 @@ P:NPC {
     },
 
     hello = {
-      lines = { { id = "h_default", text = "Vi'el, exotic reagents, sole proprietor and, I regret to say, sole employee. I've got rods, runes and things in jars that would make your alchemist faint, and I can't stop myself buying whatever you put on the counter either, which is a curse I'd thank you not to abuse." } },
+      lines = { { id = "h_default", text = "Vi'el, exotic reagents, sole proprietor and, I regret to say, sole employee. I've got rods, runes and things in jars that would make your alchemist faint, and I can't stop myself buying whatever you put on the counter either, which is a curse I beg you not to abuse." } },
       again = {
         { id = "h_again", text = "Well? Buy, sell or ask, but do one of them!" },
         { id = "h_again2", text = "Yes, yes, what now?" },

@@ -430,7 +430,7 @@ P:NPC {
       },
     },
     xorc = {
-      lines = { { id = "xxorc_d", text = "Served one last month. He ate like a soldier and paid like a gentleman, which is more than I can say for our own garrison. What do you think, should the Lady keep the door open?" } },
+      lines = { { id = "xxorc_d", text = "Served one last month. He ate like a soldier and paid like a gentleman, and our own garrison does neither. What do you think, should the Lady keep the door open?" } },
       choices = {
         { text = "Yes. Bread and peace go together.", next = "BACK", reply = "That's my thinking too. A full belly picks fewer fights, whatever colour it is.", fx = { align = { honor = 1 } } },
         { text = "No. Theramore should look after its own first.", next = "BACK", reply = "Well, you'll find plenty of the garrison who'd agree with you. I just cook, and the Lady decides.", fx = { align = { honor = -1 } } },
@@ -988,7 +988,7 @@ P:NPC {
     reports = {
       lines = {
         { id = "r_default", text = "Orcs seen near the Shady Rest, and some of the men are calling for blood. The Lady wants it looked into before anyone draws steel, and I'm of the same mind." },
-        { id = "r_orc", when = { questDone = TODO_QUEST("The Orc Report") }, text = "Your report on the orcs reached the captain. He read it twice, which is more than he does for mine." },
+        { id = "r_orc", when = { questDone = TODO_QUEST("The Orc Report") }, text = "Your report on the orcs reached the captain. He read it twice. Mine he barely reads once." },
       },
       choices = {
         { text = "Peace with the Horde is worth keeping.", next = "BACK", reply = "Lady Proudmoore thinks so, and I follow her.", fx = { align = { order = 1 } } },
@@ -1024,7 +1024,7 @@ P:NPC {
     xdo = {
       lines = { { id = "xxdo_d", text = "I'd rather hear what you'd do, honestly, since I've argued it with myself all week." } },
       choices = {
-        { text = "Desertion is betrayal. They should hang.", next = "BACK", reply = "The law says so, and Captain Vimes would agree with you. I'll put it in the report.", fx = { align = { order = 1 } } },
+        { text = "Desertion is betrayal. They should hang.", next = "BACK", reply = "The law says so, and Captain Vimes is of the same mind. I'll put it in the report.", fx = { align = { order = 1 } } },
         { text = "Offer them a way home. Theramore needs every sword.", next = "BACK", reply = "A soft answer, and I half believe it. The Lady might too.", fx = { align = { order = -1 } } },
       },
     },
@@ -1507,7 +1507,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "You've come by again? I've not found where those tracks end yet, but I will." },
   },
   notice = {
-    { id = "n_hunter", cat = "class", when = { class = "HUNTER" }, text = "A hunter, good. You'll know a fresh print from an old one, which is more than half the Guard can say." },
+    { id = "n_hunter", cat = "class", when = { class = "HUNTER" }, text = "A hunter, good. You'll know a fresh print from an old one, and half the Guard can't." },
   },
   start = "hello",
   nodes = {

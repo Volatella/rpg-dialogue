@@ -562,8 +562,8 @@ P:NPC {
     },
     xlock = {
       big = true,
-      lines = { { id = "xlock_default", text = "A little, aye, for Lordaeron fell with a lot of whispering in cellars first, and I watched it happen from this side of the mountains. Still, you're paying for your stew, which is more than some of the soldiers manage." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "A little, aye, for Lordaeron fell with a lot of whispering in cellars first, and that thing beside you looks like it came up out of one of them. Still, you're paying for your stew, which is more than some of the soldiers manage, so it can stay, as long as it stays by the door." },
+      lines = { { id = "xlock_default", text = "A little, aye, for Lordaeron fell with a lot of whispering in cellars first, and I watched it happen from this side of the mountains. Still, you're paying for your stew, and some of the soldiers never do." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "A little, aye, for Lordaeron fell with a lot of whispering in cellars first, and that thing beside you looks like it came up out of one of them. Still, you're paying for your stew, unlike some of the soldiers, so it can stay, as long as it stays by the door." },
       },
       choices = {
         { text = "I'll never be one of those cultists, Vincent.", next = "BACK", reply = "That's a relief, and I believe you, mostly. Just keep the whispering out of my common room.", fx = { affinity = 1, align = { light = 1 } } },
@@ -843,7 +843,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "I tell them the trees are taller than Stormwind's cathedral and the moon shines brighter on the far side of the sea, and that any of them could make a new life there. Half of that's true, and I'd thank you not to tell them which half." } },
+      lines = { { id = "xdruid_default", text = "I tell them the trees are taller than Stormwind's cathedral and the moon shines brighter on the far side of the sea, and that any of them could make a new life there. Half of that's true, and you'll keep mum about which half." } },
       choices = {
         { text = "Tell them the truth. They deserve to know where they're sailing.", next = "BACK", reply = "The truth? Why, friend, the truth is the best sales pitch I've got! Taller trees and brighter moons, every word of it.", fx = { align = { honor = 1 } } },
         { text = "Every sailor stretches a tale. Let them dream a little.", next = "BACK", reply = "A little dream goes a long way, friend, and it gets them on the boat. I'll take your advice.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -889,7 +889,7 @@ P:NPC {
 
     kalimdor = {
       lines = {
-        { id = "k_default", text = "Forests older than kingdoms, deserts, mountains, and towns built by brave folk with their own hands. There's room there, friend, room to make a name, which is more than you'll find in a harbour full of rain." },
+        { id = "k_default", text = "Forests older than kingdoms, deserts, mountains, and towns built by brave folk with their own hands. There's room there, friend, room to make a name. All you'll find in a harbour full of rain is more rain." },
       },
       choices = {
         { text = "You haven't mentioned the dangers.", next = "kalimdor_danger" },
@@ -962,7 +962,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, an' I'm glad! Come in, come in, for ye're the only one who's ever helped me wi'out askin' too many questions." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, an' I'm glad! In ye come, for ye're the only one who's ever helped me wi'out askin' too many questions." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Have ye got my bag, or are ye just here tae poke yer nose in where it doesnae belong?" },
     { id = "g_default", text = "Oh! Oh, ye're a sturdy-lookin' sort. Ye don't happen to fight oozes, do ye?" },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Digging Through the Ooze") }, metBefore = true }, text = "Back, are ye? Have ye got my bag, or are ye just visitin'?" },
@@ -1223,7 +1223,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take the patience lesson gladly.", next = "BACK", reply = "Good on you, and the fish will thank you for your manners. Watch for the crocs on the far bank, though, because they don't have any.", fx = { align = { order = 1 } } },
-        { text = "I prefer prey that runs. Fish don't give much chase.", next = "BACK", reply = "True, but they don't bite back either, which is more than I can say for a raptor. Each to his own, I suppose.", fx = { align = { order = -1 } } },
+        { text = "I prefer prey that runs. Fish don't give much chase.", next = "BACK", reply = "True, but they don't bite back either, and a raptor surely does. Each to his own, I suppose.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1626,7 +1626,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "They seem to like you, which is more than they think of most dwarves. A horse doesn't care about the Light or the elements, only whether your hands are steady and your voice is calm. If the spirits give you both, then I've no quarrel with your spirits." } },
+      lines = { { id = "xdsham_default", text = "They seem to like you, and they don't think much of most dwarves. A horse doesn't care about the Light or the elements, only whether your hands are steady and your voice is calm. If the spirits give you both, then I've no quarrel with your spirits." } },
       choices = {
         { text = "A horse breeder should tell you every fault in the animal.", next = "BACK", reply = "I always do, friend. A horse is a companion for life, and nobody deserves a surprise.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Every horse is perfect until the buyer finds out otherwise.", next = "BACK", reply = "Not in my stables. My name rides with every horse I sell, and I'll keep it clean.", fx = { align = { honor = -1 } } }, -- dp_stance

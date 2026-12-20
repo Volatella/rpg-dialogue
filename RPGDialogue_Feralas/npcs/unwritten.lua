@@ -115,7 +115,7 @@ P:NPC {
     },
     w7_old3 = {
       lines = {
-        { id = "w7_old3_l1", text = "I will die, certainly, and perhaps alone. But I will die having lived, which is more than any of my people in that city can say." },
+        { id = "w7_old3_l1", text = "I will die, certainly, and perhaps alone. But I will die having lived, and none of my people in that city can say so." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1468,7 +1468,7 @@ P:NPC {
     },
     xdiff = {
       narr = "He scratches behind one ragged ear and looks around to make sure nobody is listening.",
-      lines = { { id = "xxdiff_d", text = "Miblon is smaller, and Miblon talks too much, and Miblon does not like fighting. The others call Miblon soft, but Miblon is not dead yet, which is more than some." } },
+      lines = { { id = "xxdiff_d", text = "Miblon is smaller, and Miblon talks too much, and Miblon does not like fighting. The others call Miblon soft, but Miblon is not dead yet, and some of them are." } },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
       },

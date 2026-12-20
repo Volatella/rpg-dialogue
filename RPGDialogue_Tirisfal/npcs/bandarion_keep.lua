@@ -145,7 +145,7 @@ P:NPC {
     },
     syl_truth = {
       lines = {
-        { id = "st_default", text = "Some nights, yes. She has said she may one day decide we're not worth tolerating, and she meant every word, so I build this order as though each season could be our last. I don't tell the recruits that, and I'd thank you not to either." },
+        { id = "st_default", text = "Some nights, yes. She has said she may one day decide we're not worth tolerating, and she meant every word, so I build this order as though each season could be our last. I don't tell the recruits that, and neither will you." },
       },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK", fx = { affinity = 2 } },
@@ -379,7 +379,7 @@ P:NPC {
       { id = "sp_values", when = { grudge = "values" }, text = "I think you'd have worn Scarlet red very comfortably, and I don't say that lightly. I knew those people, and I've buried some of them." },
     },
     knows = {
-      { id = "t_kn", text = "Letters reach me from Brill, the Undercity and Light's Hope, and the murlocs bring the rest. Ask, and I'll tell you what I can." },
+      { id = "t_kn", text = "Letters reach me from Brill, the Undercity and Light's Hope, and the murlocs bring the rest. Ask, and you'll have what I can give." },
       { id = "t_kn_warm", when = { disposition = { min = 65 } }, text = "You've done right by this keep, so I'll tell you what I don't put in my letters." },
     },
     scarlet_crusade = { { id = "tp_crusade", text = "They wield the Light with hatred in their hearts, and they call us the abomination. I knew some of them in life, and I pray for them, though I'd still not turn my back on one." } },
@@ -1229,7 +1229,7 @@ P:NPC {
     },
     matter = {
       lines = {
-        { id = "ma_default", text = "Oh, that. One of the farmhands here slipped me water when the others weren't looking, and I wanted to leave something on his doorstep so he'd know the monster he helped was grateful. That's all I'll say, and I'd thank you not to tell the Executor." },
+        { id = "ma_default", text = "Oh, that. One of the farmhands here slipped me water when the others weren't looking, and I wanted to leave something on his doorstep so he'd know the monster he helped was grateful. That's all I'll say, and the Executor needn't hear it from you." },
       },
       choices = {
         { text = "That was kind of you.", next = "BACK", fx = { affinity = 1 } },
@@ -1335,7 +1335,7 @@ P:NPC {
       },
       choices = {
         { text = "I haul them up. Nobody stands alone.", next = "BACK", reply = "Soft, but the right kind of soft, and Danitha would keep you for it. I'd only shout at you a little.", fx = { align = { light = 1 } } },
-        { text = "They rise alone. That's how they learn.", next = "BACK", reply = "Hard, and fair. You'd last a season on my yard, which is more than most of them manage.", fx = { align = { light = -1 } } },
+        { text = "They rise alone. That's how they learn.", next = "BACK", reply = "Hard, and fair. You'd last a season on my yard. Most of them don't.", fx = { align = { light = -1 } } },
         { text = "Which is the right answer?", next = "x3_test2" },
       },
     },

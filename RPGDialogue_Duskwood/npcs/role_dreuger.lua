@@ -117,7 +117,7 @@ P:NPC {
       },
       choices = {
         { text = "Work through the council. Break it, and you've nothing.", next = "BACK", reply = "Sensible, and I hate that it's right. A broken council would leave Darkshire with nothing but me and a stack of unsigned orders.", fx = { align = { order = 1 } } },
-        { text = "Act. The dead don't wait for a vote.", next = "BACK", reply = "You'd make a poor councilman and a fine deputy, which is more than I can say for half the town hall. I'll think on it, and not for as long as they would.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Act. The dead don't wait for a vote.", next = "BACK", reply = "You'd make a poor councilman and a fine deputy, and half the town hall is neither. I'll think on it, and not for as long as they would.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "That's for you to decide.", next = "BACK" },
       },
     },
@@ -166,7 +166,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You get things done, which is more than the council does. I wish I had ten of you on the payroll." },
+      { id = "dp_rg", text = "You get things done. The council only talks about them. I wish I had ten of you on the payroll." },
     },
     grievance = {
       { id = "dp_gv", text = "You've been nothing but trouble for this hall, and I have enough trouble already. Mind yourself." },

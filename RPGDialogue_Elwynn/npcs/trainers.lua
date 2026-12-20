@@ -53,7 +53,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I've wondered, because the Brothers who tend the vineyard pray better than the ones who never leave the library. Whether that's the Light in the soil or just fresh air I couldn't tell you, but I send the recruits outside before I send them to prayers." } },
       choices = {
-        { text = "Faith needs discipline and books, not only fresh air.", next = "BACK", reply = "Brother Sammuel would agree with you, and loudly. I've never seen a book stop a fever, though, and I'll keep sending them outside.", fx = { align = { order = 1 } } },
+        { text = "Faith needs discipline and books, not only fresh air.", next = "BACK", reply = "You sound like Brother Sammuel, though he says it louder. I've never seen a book stop a fever, though, and I'll keep sending them outside.", fx = { align = { order = 1 } } },
         { text = "The land teaches what no library can. Send them out more.", next = "BACK", reply = "I'll tell the Brothers you said so, and they'll give me that look. Still, I think the vineyard does the recruits more good than a sermon.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -248,7 +248,7 @@ P:NPC {
       big = true,
       lines = { { id = "khw_default", text = "Carry a flask, then, and see how you feel on the second day when it runs dry. More than that, the first spell that makes something instead of breaking something is the one that teaches you what magic is for. Every student I've sent on to Goldshire learned the water before the fireball, and I'll not have it otherwise." } },
       choices = {
-        { text = "Mastery of the arcane comes from years of honest study.", next = "BACK", reply = "Exactly so, and Dalaran would agree with you. Shortcuts in magic end in scorch marks.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Mastery of the arcane comes from years of honest study.", next = "BACK", reply = "Exactly so, and Dalaran teaches the same. Shortcuts in magic end in scorch marks.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Don't study for years when a stolen tome works faster.", next = "BACK", reply = "I'd not advise it. Stolen tomes have a way of being trapped, and the trap is usually fire.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Making before breaking. I like that.", next = "BACK", reply = "Good, then you've understood the lesson before I finished it, which almost never happens. Conjure me a cup, and we'll see how it tastes.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I came here for the fireball, Khelden.", next = "BACK", reply = "Everyone does, and everyone learns the water first anyway, because I don't teach fireballs to the thirsty.", fx = { align = { light = -1 } } },
@@ -1180,7 +1180,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "They need someone to tell them it's all right to be afraid, and I'm not the one to do it, because they'd never trust my orders again. Priestess Josetta comes down from the inn some evenings and sits with the ones who've had a bad day, and I pretend I haven't noticed." } },
       choices = {
-        { text = "Fear is no shame. They need comfort as much as drills.", next = "BACK", reply = "Josetta would agree with you, and so would I, quietly. I'll keep pretending not to notice.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Fear is no shame. They need comfort as much as drills.", next = "BACK", reply = "You and Josetta both, and me too, quietly. I'll keep pretending not to notice.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A coddled soldier breaks. Let them face their fear alone.", next = "BACK", reply = "Some do break, and I'll not pretend otherwise. But the ones who break alone break worse.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Du Lac.", next = "BACK" },
       },
@@ -1899,7 +1899,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "That's my business, but I'll tell you this much: I've been watching you over the top of it since you came in." } },
+      lines = { { id = "xdsham_default", text = "That's my business, but here's what I'll share: I've been watching you over the top of it since you came in." } },
       choices = {
         { text = "Even a spy should keep faith with the crown he serves.", next = "BACK", reply = "Especially a spy. Nobody watches us but ourselves, and that's the hard part.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A spy's loyalty belongs to whoever pays him most.", next = "BACK", reply = "There are a few like that, and I keep a list. You'd not want to be on it.", fx = { align = { honor = -1 } } }, -- dp_stance

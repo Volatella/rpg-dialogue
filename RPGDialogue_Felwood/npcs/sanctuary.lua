@@ -280,7 +280,7 @@ P:NPC {
     },
     seeds_hope = {
       lines = {
-        { id = "sh_default", text = "Never, traveler, and I'd thank you not to put the thought in my head. Felwood has enough poison in it already." },
+        { id = "sh_default", text = "Never, traveler, and please don't put the thought in my head. Felwood has enough poison in it already." },
       },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
@@ -508,7 +508,7 @@ P:NPC {
   topics = {
     knows = {
       { id = "tp_knows", text = "I'll speak only of what the Circle knows for certain, and these I know. Ask me, and stay on the path." },
-      { id = "tp_knows_cold", when = { disposition = { max = 34 } }, text = "I'll tell you what any traveler might learn here, and I'll be watching while I do." },
+      { id = "tp_knows_cold", when = { disposition = { max = 34 } }, text = "What any traveler might learn here, you may learn too, and I'll be watching while you do." },
     },
     background = { { id = "tp_ba", text = "I'm a daughter of Mulgore who followed the Circle north. Some days I think I'll go home, and then I see one clean spring, and I stay." } },
     advice = { { id = "tp_ad", text = "If something here offers you strength, ask what it wants back. It always wants something back.", next = "tempt" } },
@@ -1073,7 +1073,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Do one good thing a day here, only one, and then do it again tomorrow, because that's how this works.", next = "harder" } },
     cenarion_circle = { { id = "tp_circle", text = "We are the Circle's hands in this forest, where few others would come." } },
     emerald_dream = { { id = "tp_emerald_dream", text = "The Dream shows Felwood healthy, every leaf of it, and I refuse to believe that can't be made real. The Circle calls me stubborn for it, and they're right." } },
-    timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw kept their minds when the rest of their people fell, and I admire that more than I can say. We work with them where we can." } },
+    timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw kept their minds when the rest of their people fell, and I admire them deeply for it. We work with them where we can." } },
     nordrassil = { { id = "tp_nordrassil", text = "The World Tree gave up its blessing to end Archimonde, and my people began to age that night. I'd make the same choice, and I still feel it in my knees.", next = "years" } },
     burning_legion = { { id = "tp_burning_legion", text = "The Legion's fel is in the soil, the water and the trees. I'll pull it out root by root if I have to." } },
     tyrande = { { id = "tp_tyrande", text = "The High Priestess sends her Sentinels to Ashenvale, but nobody to Felwood. I don't blame her, but I'd like a few more hands." } },

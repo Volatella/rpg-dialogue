@@ -67,7 +67,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else, my lady?", next = "BACK" } },
     },
     op_bolvar_5 = {
-      lines = { { id = "op_bolvar_r5", text = "Does he? Then he listens to someone sensible, which is more than can be said for most of this city. Run along now, before you say something you can't take back." } },
+      lines = { { id = "op_bolvar_r5", text = "Does he? Then he listens to someone sensible, a rare habit in this city. Run along now, before you say something you can't take back." } },
       choices = { { text = "Let me take this another way, my lady.", next = "BACK" } },
     },
     xpt_katrana = {
@@ -415,7 +415,7 @@ P:NPC {
     admire = {
       success = {
         { id = "s1", text = "How charming, and how well delivered. Most who try that in this court trip over their own tongues, darling, so do go on standing where I can see you." },
-        { id = "s2", text = "You have manners, which is more than I can say for half the House of Nobles. I shall remember your face, and you may count that a rare thing." },
+        { id = "s2", text = "You have manners. Half the House of Nobles could take lessons. I shall remember your face, and you may count that a rare thing." },
       },
       fail = {
         { id = "f1", text = "Flattery, and such clumsy flattery. I have heard it done properly by dukes, little hero, and it did them no good either." },

@@ -369,7 +369,7 @@ P:NPC {
     },
     x6_complain2 = {
       lines = {
-        { id = "x6_complain2_l0", text = "Hard but fair, and he pays on the day, which is more than I can say for some in Stormwind. He knows every stone in that wall, and he knows I do too, so we argue about them like old friends." },
+        { id = "x6_complain2_l0", text = "Hard but fair, and he pays on the day, which some in Stormwind never learned. He knows every stone in that wall, and he knows I do too, so we argue about them like old friends." },
       },
       choices = {
         { text = "A fair captain is worth the mud.", next = "BACK" },
@@ -627,7 +627,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     loch = {
-      lines = { { id = "l_default", text = "Up through the tunnels an' out above the loch, then down tae Thelsamar, where there's a bed an' a proper mug. It's a long climb, but it's dry, which is more than I can say for where ye're standin'." } },
+      lines = { { id = "l_default", text = "Up through the tunnels an' out above the loch, then down tae Thelsamar, where there's a bed an' a proper mug. It's a long climb, but it's dry, an' where ye're standin' isnae." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     wet = {

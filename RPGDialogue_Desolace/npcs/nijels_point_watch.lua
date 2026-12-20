@@ -317,7 +317,7 @@ P:NPC {
         { id = "wf_default", text = "Zaetar's own sons. The keepers have never forgiven it, though Keeper Marandis says the children were born mad and were not to blame. I think a mad child is still a child, and a murderer is still a murderer, and I cannot decide which matters more." },
       },
       choices = {
-        { text = "They were born wrong. They're not to blame.", next = "BACK", reply = "Marandis would agree with you, and perhaps you are both kinder than I am, but I have seen the bodies.", fx = { align = { honor = 1 } } },
+        { text = "They were born wrong. They're not to blame.", next = "BACK", reply = "Marandis says as much, and perhaps you are both kinder than I am, but I have seen the bodies.", fx = { align = { honor = 1 } } },
         { text = "Murder is murder. Their blood answers for it.", next = "BACK", reply = "I hold the same view, though it grieves me, because they are the children of a keeper.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

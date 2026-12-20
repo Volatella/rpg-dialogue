@@ -39,7 +39,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "Hadric Harlson, of the Argent Dawn. I know what you are, and I'll be plain: the cultists I hunt out here started by calling on the same things you do, so give me cause to trust you." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Along my road again? I've stopped expecting you to turn on me, which is more than I can say for most who carry the shadow. Keep low; the cult is close." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Along my road again? I've stopped expecting you to turn on me, and I can't say that of most who carry the shadow. Keep low; the cult is close." },
         { id = "h_default", key = true,
           text = "Hadric Harlson, of the Argent Dawn. Keep your voice down, {class}, because there are Cult of the Damned skulking around the outskirts of the city, and I want them to hear nothing until we're on them." },
         { id = "h_emissary", tags = { "news" }, when = { questActive = TODO_QUEST("The Argent Emissary") },
@@ -753,7 +753,7 @@ P:NPC {
       },
       choices = {
         { text = "Good. They've earned a second look.", next = "BACK", reply = "It costs us nothing to give it, either. I'd rather be wrong about them than wrong about Billmuth.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "One good deed doesn't make the Light trustworthy.", next = "BACK", reply = "It doesn't, and I'll not be preaching for them anytime soon. But it made me ask the question, which is more than the priests ever did.", fx = { align = { light = -1 } } },
+        { text = "One good deed doesn't make the Light trustworthy.", next = "BACK", reply = "It doesn't, and I'll not be preaching for them anytime soon. But it made me ask the question, and the priests never once managed that.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

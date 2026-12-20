@@ -732,7 +732,7 @@ P:NPC {
       },
     },
     xnot = {
-      lines = { { id = "xxnot_d", text = "Tark would agree with you, and Lana, and the Captain, and every Blue I've ever knocked down. Go on, what wins a fight, then?" } },
+      lines = { { id = "xxnot_d", text = "Tark says so, and Lana, and the Captain, and every Blue I've ever knocked down. Go on, what wins a fight, then?" } },
       choices = {
         { text = "Discipline. Strength without discipline breaks in a long fight.", next = "BACK", reply = "Hmph. You sound like Captain Andrews. Maybe I'll listen this time.", fx = { align = { order = 1 } } },
         { text = "Hit first and hit hardest. That's all there is.", next = "BACK", reply = "Ha! There, finally someone who talks sense in this yard.", fx = { align = { order = -1 } } },
@@ -787,7 +787,7 @@ P:NPC {
     x7_lady2 = {
       lines = { { id = "x7_lady2_l", text = "She sent down a note asking whether Kahil was all right, and another asking that the rail be mended. The captain kept the first one, and I think he sleeps with it under his pillow." } },
       choices = {
-        { text = "She cares for her guards, then.", next = "BACK", reply = "She knows every one of our names, which is more than some captains manage." },
+        { text = "She cares for her guards, then.", next = "BACK", reply = "She knows every one of our names. Some captains never learn a single one." },
         { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },

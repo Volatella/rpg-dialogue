@@ -136,7 +136,7 @@ P:NPC {
       },
       again = {
         { id = "cr_again", text = "My lot? I can talk about them till the tide comes in." },
-        { id = "cr_again2", text = "They're a rough crowd, but they're mine, and I'll tell you more." },
+        { id = "cr_again2", text = "They're a rough crowd, but they're mine, and there's more to tell." },
       },
       choices = {
         { text = "Who's the man that's missing?", next = "crew_mathers", when = { ["not"] = { questDone = Q_REWARD } } },

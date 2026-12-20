@@ -91,7 +91,7 @@ P:NPC {
       },
     },
     d_tauren = {
-      lines = { { id = "dr_thta_default", text = "Not yet, but I'd take one in a heartbeat if you could keep up on the slopes. Hamuul's druids are patient and strong, and the owls like the way you smell, which is more than I can say for half the Circle." } },
+      lines = { { id = "dr_thta_default", text = "Not yet, but I'd take one in a heartbeat if you could keep up on the slopes. Hamuul's druids are patient and strong, and the owls like the way you smell. Half the Circle can't say the same." } },
       choices = { { text = "Back to the Circle.", next = "d_road", fx = { affinity = 2 } } },
     },
     op_ask = {
@@ -363,7 +363,7 @@ P:NPC {
       },
       choices = {
         { text = "An honest bargain is worth respecting.", next = "BACK", reply = "Azzleby's earned it, though I'd never tell him so, because then he'd find a way to charge me for the compliment.", fx = { align = { honor = 1 } } },
-        { text = "A goblin who asks nothing is hiding something.", next = "BACK", reply = "I've looked, and all I found was a goblin who likes gold more than questions, which is more than I can say for most visitors.", fx = { align = { honor = -1 } } },
+        { text = "A goblin who asks nothing is hiding something.", next = "BACK", reply = "I've looked, and all I found was a goblin who likes gold more than questions. Most visitors are the other way round.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -515,7 +515,7 @@ P:NPC {
       { id = "gt2", text = "No, that one's not for strangers. Do something for the mountain first, and then we'll see." },
     },
     knows = {
-      { id = "tp_knows", text = "I've flown over most of this mountain, and what I haven't flown over, the owls have. Ask, and I'll tell you what I'd want to know in your boots." },
+      { id = "tp_knows", text = "I've flown over most of this mountain, and what I haven't flown over, the owls have. Ask, and you'll get what I'd want to know in your boots." },
       { id = "tp_knows_cold", when = { disposition = { max = 34 } }, text = "Ask, then, but don't expect me to hold your hand through the answer." },
     },
     background = { { id = "tp_bg", text = "I was born under Nordrassil's shade and trained under the Skylord, and I've spent every year since getting into trouble on this mountain's behalf." } },

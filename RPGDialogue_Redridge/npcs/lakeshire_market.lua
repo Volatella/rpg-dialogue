@@ -303,7 +303,7 @@ P:NPC {
         { id = "h_dwarf", when = { race = "Dwarf" }, text = "A dwarf! Good, then you'll not try to tell me that copper and tin are the same thing, like the last three humans did." },
         { id = "h_bridge", when = { questDone = TODO_QUEST("The Everstill Bridge") }, text = "So it was you who got Oslow's iron back from the gnolls. Good work, because I'd no more to sell him, and he'd been looking at my anvil." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "If you know how to swing a weapon, you might know how to swing a hammer too, and I'd respect you twice as much." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You'll be wanting ammunition for that gun, hunter, and I'll tell you now Henry Chapal's the man for shot, but I've the best whetstones for arrowheads." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You'll be wanting ammunition for that gun, hunter, and honestly, Henry Chapal's the man for shot, but I've the best whetstones for arrowheads." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Holy robes, among the picks and coal? You'll want nothing here, I'd guess, but you're welcome to warm your hands at the brazier." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Now there's someone who knows what a hammer does to your shoulder by sundown, and I respect you for it already." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "You druids won't want to hear about mining, I'd guess, since I'm told your folk think a hole in a hill is a wound." },
@@ -867,7 +867,7 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "Those are a rogue's eyes. The knives on this block are mine, friend, and I count them every night." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Mage, you couldn't keep my meat cold, could you? The ice house was the first thing the gnolls broke into." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Don't ask me for anything strange, mind. I sell boar, bear and condor, and that's all, whatever you've heard." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Sit down, shaman; I'll tell you about the hills' wildlife while I cut. The cleaver does the punctuating." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Sit down, shaman, and hear about the hills' wildlife while I cut. The cleaver does the punctuating." },
       },
       again = {
         { id = "h_again", text = "Anything more before I get back to this side of pork?" },

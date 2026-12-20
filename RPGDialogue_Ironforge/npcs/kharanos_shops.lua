@@ -417,7 +417,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, come in! Ye wear my mail better than anyone in Kharanos, an' I'll say so tae anyone who'll listen." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my best advertisement! Ye wear my mail better than anyone in Kharanos, an' I'll say so tae anyone who'll listen." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "The mail's for sale an' so's the plate. Pick yer piece, pay for it, an' dinnae linger by the door." },
     { id = "g_default", text = "Come in, come in! Ye look like ye could use a bit more iron about ye." },
     { id = "g_back", when = { metBefore = true }, text = "There's my customer! Did the mail keep the teeth out?" },
