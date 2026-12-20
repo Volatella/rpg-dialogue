@@ -176,7 +176,7 @@ end
 Mock.Reset()
 DEFAULT_CHAT_FRAME = { AddMessage = function(_, msg) Mock.chat[#Mock.chat + 1] = msg end }
 for _, n in ipairs({ "GameFontNormal", "GameFontNormalSmall", "GameFontNormalLarge", "GameFontHighlight",
-  "GameFontHighlightSmall", "GameFontHighlightLarge", "GameFontDisable", "QuestFont" }) do
+  "GameFontHighlightSmall", "GameFontHighlightLarge", "GameFontDisable", "QuestFont", "ChatFontNormal" }) do
   _G[n] = { GetFont = function() return "Fonts\\FRIZQT__.TTF", 12, "" end }
 end
 STANDARD_TEXT_FONT = "Fonts\\FRIZQT__.TTF"

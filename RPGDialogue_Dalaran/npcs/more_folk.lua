@@ -1111,7 +1111,7 @@ P:NPC {
   greetings = {
     { id = "g_default", text = "Halt and be identified. You are recorded as a visitor in good standing, and you may proceed." },
     { id = "g_mage", when = { class = "MAGE" }, text = "A practitioner of the arcane is recognised. Your signature has been noted against the city's wards." },
-    { id = "g_night", when = { tod = "night" }, text = "The hour is late, and the watch continues. This unit does not require rest." },
+    { id = "g_night", when = { timeOfDay = "night" }, text = "The hour is late, and the watch continues. This unit does not require rest." },
   },
 
   start = "hello",

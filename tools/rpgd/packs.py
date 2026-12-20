@@ -16,7 +16,8 @@ CORE = os.path.join(ROOT, "RPGDialogue")
 # ---------------------------------------------------------------------------
 def condition_spec(root=ROOT):
     """{ key: {'weight': int, 'kind': 'hinge'|'gate', 'sys': str|None} } from Conditions.lua."""
-    src = open(os.path.join(root, "RPGDialogue", "Core", "Conditions.lua"), encoding="utf-8").read()
+    with open(os.path.join(root, "RPGDialogue", "Core", "Conditions.lua"), encoding="utf-8") as fh:
+        src = fh.read()
     spec = {}
     for m in re.finditer(r'\bdef\("(\w+)",\s*(\d+),\s*"(\w+)",\s*(nil|"(\w+)")', src):
         spec[m.group(1)] = {"weight": int(m.group(2)), "kind": m.group(3), "sys": m.group(5)}

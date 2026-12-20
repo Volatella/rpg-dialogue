@@ -101,8 +101,8 @@ end
 -- so they weigh less (45/40) and a combo line can win over them (DESIGN.md §3.3).
 ---------------------------------------------------------------------------
 -- Q, or a list of them (any of): questActive = { TODO_QUEST("A"), TODO_QUEST("B") }.
-local function questStateIs(states, weightKey)
-  def(weightKey[1], weightKey[2], "hinge", nil, function(ctx, v, env)
+local function questStateIs(states)
+  return function(ctx, v, env)
     local refs = (type(v) == "table" and v.todo == nil and v[1] ~= nil) and v or { v }
     local st
     for _, ref in ipairs(refs) do
@@ -110,12 +110,12 @@ local function questStateIs(states, weightKey)
       if states[st or ""] then return true, "quest " .. show(ref) .. " is " .. st end
     end
     return false, "quest " .. show(v) .. " is " .. tostring(st or "unresolved")
-  end)
+  end
 end
-questStateIs({ before = true }, { "questBefore", 45 })
-questStateIs({ active = true, ready = true }, { "questActive", 60 })
-questStateIs({ ready = true }, { "questReady", 60 })
-questStateIs({ done = true, recent = true }, { "questDone", 40 })
+def("questBefore", 45, "hinge", nil, questStateIs({ before = true }))
+def("questActive", 60, "hinge", nil, questStateIs({ active = true, ready = true }))
+def("questReady", 60, "hinge", nil, questStateIs({ ready = true }))
+def("questDone", 40, "hinge", nil, questStateIs({ done = true, recent = true }))
 
 -- { Q, left = { min, max } }: objectives still outstanding (sum of need - have).
 def("questObjective", 60, "hinge", nil, function(ctx, v, env)
@@ -726,6 +726,7 @@ end)
 -- { town = , min = , max = } or { town = , tier = "Liked" }
 def("townStanding", 20, "hinge", nil, function(ctx, v, env)
   local town = v.town or v[1] or (env.info and env.info.communities and env.info.communities[1])
+  if not town then return false, "no town for this NPC" end
   local val = spoofOr(ctx, "townStanding", (ns.char.towns[town] and ns.char.towns[town].value) or 0)
   if v.tier then
     local tier = ns.Effects and ns.Effects.TierName(val) or "Stranger"
@@ -818,13 +819,13 @@ local function healthShare(ctx)
   if not cur or not max or max <= 0 then return nil end
   return cur / max
 end
-for _, key in ipairs({ "health", "hp" }) do
-  def(key, 15, "hinge", nil, function(ctx, v)
-    local h = healthShare(ctx)
-    if not h then return false, "health unknown" end
-    return inRange(h, v), ("health %.2f"):format(h)
-  end)
+local function checkHealth(ctx, v)
+  local h = healthShare(ctx)
+  if not h then return false, "health unknown" end
+  return inRange(h, v), ("health %.2f"):format(h)
 end
+def("health", 15, "hinge", nil, checkHealth)
+def("hp", 15, "hinge", nil, checkHealth)
 
 -- { max = 0.25 } (ratio 0..1)
 def("durability", 15, "hinge", nil, function(ctx, v)

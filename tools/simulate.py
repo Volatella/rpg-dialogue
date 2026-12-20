@@ -257,7 +257,10 @@ def main():
                 continue
             for nid, i, ch in P.iter_choices(tbl):
                 if ch.get("tag") in P.SPECIAL_TAGS:
-                    defined_specials.append((tbl.get("key"), nid, ch.get("text")))
+                    label = ch.get("text")
+                    if isinstance(label, LTable):
+                        label = label.get("normal") or label.get("polite") or label.get("blunt")
+                    defined_specials.append((tbl.get("key"), nid, label))
     # Thread beats (gathered by the M4 thread engine; listed so unreachable ones show up).
     beats = []
     for pack in all_packs:

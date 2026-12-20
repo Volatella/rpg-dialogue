@@ -1980,10 +1980,10 @@ P:NPC {
 }
 
 P:NPC {
-  key = "mackinley", id = TODO_NPC("\"Sea Wolf\" MacKinley"), name = "\"Sea Wolf\" MacKinley",
+  key = "mackinley", id = TODO_NPC("\"Sea Wolf\" MacKinley"), name = "\"Sea Wolf\" MacKinley", gender = "male",
   bible = "bibles/stranglethorn.md", role = "citizen", tier = "quest",
   communities = { "booty_bay" }, temper = { "menacing" }, values = { "cunning", "practical" },
-  notices = { "purse", "drink", "lock_stones" },
+  notices = { "class", "purse", "drink", "lock_stones" },
 
   impression = {
     first = "I mean to stay out of his debt.",
@@ -1995,6 +1995,10 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Pull up a crate if you like, but don't expect a friendly game, because I'm not in a friendly mood." },
     { id = "g_crate", text = "Pull up a crate, then. Are you any good at knucklebones? It doesn't matter much, since I'm better." },
     { id = "g_back", when = { metBefore = true }, text = "Look who it is! You don't owe me a thing, not yet anyway." },
+    { id = "dock_dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ahoy, me trusted matey! There's nobody in Booty Bay I'd sooner send after a debt, and that's high praise from an old sea wolf." },
+    { id = "dock_dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye again. I've jobs for them as keep their word, matey, and I'm not yet sure ye're one of them." },
+    { id = "dock_g_default", text = "Ahoy, matey! Ye've the look of someone who can collect a debt and keep {g:his|her} mouth shut after, and old MacKinley's got just the job." },
+    { id = "dock_g_back", when = { metBefore = true }, text = "Hey, perfect timing, there's always another debt to collect in this town." },
   },
 
   notice = {
@@ -2004,6 +2008,8 @@ P:NPC {
       text = "You're three sheets gone. Sit down before you bet something you'll miss in the morning." },
     { id = "n_lock_stones", cat = "lock_stones", when = { carrying = { 5512, 19004, 19005, 5511, 19006, 19007, 5509, 19008, 19009, 5510, 19010, 19011, 9421, 19012, 19013 } },
       text = "That green stone in your pocket is a warlock's healthstone, and I've watched men bet one at knucklebones and lose it to a fellow who needed it more by morning. A life's a stake like any other, friend, but I'd never take one of those off a table." },
+    { id = "dock_n_rogue", cat = "class", when = { class = "ROGUE" },
+      text = "Ye've a light step, matey, and a lighter touch, I'd wager. That's handy in my line of work." },
   },
 
   start = "hello",
@@ -2142,6 +2148,7 @@ P:NPC {
         { text = "I'd guess druids are too much trouble for your ledger, MacKinley.", next = "xdruid", when = { class = "DRUID" } },
         { text = "Do you really trust a paladin's word more than a pirate's, MacKinley?", next = "xapala", when = { class = "PALADIN" } },
         { text = "I'll keep my purse closed, thanks.", next = "END" },
+        { text = "How did a sailor like you end up collecting debts?", next = "dock", when = { ["not"] = { questDone = TODO_QUEST("Scaring Shaky") } } },
       },
     },
 
@@ -2211,20 +2218,168 @@ P:NPC {
         { text = "I'll keep watching your hands all the same.", next = "BACK", fx = { affinity = -1, trait = { skeptical = 1 } } },
       },
     },
+
+    w8_bs = {
+      lines = { { id = "dock_w8_bs_a", text = "Crossed 'em, fought 'em and once drank with 'em, matey, though not all on the same night. The Bloodsail weren't always the mad dogs they are now; they used to take a ship's cargo and leave the crew alive to sail home poorer." } },
+      choices = {
+        { text = "What changed them?", next = "w8_bs2" },
+        { text = "You drank with pirates? I'm not surprised.", next = "BACK", reply = "Aye, matey, back when a Bloodsail captain would share a bottle before he searched your hold. Those days are long gone." },
+        { text = "Kul Tiras would hang every one of them.", next = "w8_bs2_g", when = { race = "Human" } },
+        { text = "I have another question for you, MacKinley.", next = "BACK" },
+      },
+    },
+    w8_bs2 = {
+      lines = {
+        { id = "dock_w8_bs2_a", text = "Greed and the Baron's tolls, matey, and a new crop of captains who'd sooner burn a ship than search it. That's what poor Shaky ran into, and I'll not pretend I don't understand why he jumps at every creak." },
+      },
+      choices = {
+        { text = "You're softer on Shaky than you let on.", next = "BACK", reply = "Soft? Never say that where the docks can hear ye, matey. A debt's a debt, and I'll have my coin, but I'll have it from a living man." },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    w8_bs2_g = {
+      lines = {
+        { id = "dock_w8_bs2_hu", text = "Aye, and they'd hang me alongside 'em for some of the company I kept, so I'll stay in Booty Bay where the rope's cheaper. That's what poor Shaky ran into out there, the new Bloodsail, and I understand why he jumps at every creak." },
+      },
+      choices = {
+        { text = "You're softer on Shaky than you let on.", next = "BACK", reply = "Soft? Never say that where the docks can hear ye, matey. A debt's a debt, and I'll have my coin, but I'll have it from a living man." },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+
+    d6_scare = {
+      lines = { { id = "dock_d6_scare_a", text = "The man can't abide anything from the jungle, so bring me a sack of giblets from the gorillas up in Mistvale, matey. I'll leave it on his doorstep with a note, and he'll come to me with his purse open before the flies have finished." } },
+      choices = {
+        { text = "That's a cruel joke on a frightened man.", next = "d6_scare2" },
+        { text = "I could collect from Shaky myself, for a cut.", next = "d6_scare2_g", when = { class = "ROGUE" } },
+        { text = "Can we turn to something else, Sea Wolf?", next = "BACK" },
+      },
+    },
+    d6_scare2 = {
+      lines = {
+        { id = "dock_d6_scare2_a", text = "Cruel would be breakin' his fingers, which is what some in this port would do. A sack of giblets breaks nothin' but his nerve, and his nerve was broken long before I met him, so I'm only remindin' him where he left it." },
+      },
+      choices = {
+        { text = "Fine. Gorillas it is.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    d6_scare2_g = {
+      lines = {
+        { id = "dock_d6_scare2_rogue", text = "Ha! Ye'd take a cut and then he'd owe ye too, and he'd tremble on the docks for two of us instead of one. No, the giblets will do, and you'll keep yer cut of nothin', since I like ye well enough not to cheat ye." },
+      },
+      choices = {
+        { text = "Fine. Gorillas it is.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    d6_debts = {
+      lines = { { id = "dock_d6_debts_a", text = "Half the Salty Sailor and a fair share of the docks, but most of them pay when they're asked twice. It's only Shaky who's made a career of runnin', and I respect the effort, even if I won't forgive the sum." } },
+      choices = {
+        { text = "How do you keep track of it all?", next = "d6_debts2" },
+        { text = "You must not be well loved in this town.", next = "BACK", reply = "Loved? Matey, nobody loves the man who remembers their debts, but they all come back when they need another loan." },
+        { text = "I'd like to talk about something else, Sea Wolf.", next = "BACK" },
+      },
+    },
+    d6_debts2 = {
+      lines = { { id = "dock_d6_debts2_a", text = "All of it up here, matey, behind the eyes, where no Bruiser can confiscate it and no fire can burn it. Every name, every sum and every week of interest, and I've never yet forgotten a debt, though I've forgotten a few wives." } },
+      choices = {
+        { text = "I'll be sure never to borrow from you.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+
+    dock = {
+      lines = { { id = "dock_h_default", text = "They call me the Sea Wolf, on account of my years on the sea, though these days I prefer to hunt men who owe me money. Shaky Phillipe, for one, owes me plenty, and he's not been in any hurry to pay." } },
+      again = { { id = "dock_h_again", text = "Aye, what else, matey? Ask fast, because there's debts to collect before the tide turns." } },
+      choices = {
+        { text = "What does Shaky owe you?", next = "dock_shaky" },
+        { text = "How did you get the name Sea Wolf?", next = "name" },
+        { text = "Hunting debtors seems a mean trade.", next = "mean" },
+        { text = "What did you do before hunting debtors?", next = "xsea" },
+        { text = "What did Shaky borrow the money for?", next = "xowe" },
+        { text = "Do you ever forgive a debt?", next = "xforgive" },
+        { text = "Are you a sailor from Kul Tiras?", next = "BACK", when = { race = "Human" }, reply = "Kul Tiras, Stormwind, the bottom of the sea, I've called them all home at one time or another. These days it's Booty Bay, Light help me." },
+        { text = "How exactly do you mean to scare Shaky?", next = "d6_scare" },
+        { text = "Who else in this port owes you money?", next = "d6_debts" },
+        { text = "Did you ever cross the Bloodsail when you sailed?", next = "w8_bs" },
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    dock_shaky = {
+      lines = { { id = "dock_s_default", text = "Enough to buy a ship, if ye count the interest, and I always count the interest. The man jumps at his own shadow, so a little fright should loosen his purse, and the gorillas up at Mistvale Valley are fine for frightening." } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
+    },
+    name = {
+      lines = { { id = "dock_n_default", text = "I sailed with the worst crews on the South Seas and I came home every time, which is more than the sharks can say. A sailor who always comes back gets a name, and mine's the Sea Wolf." } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
+    },
+    mean = {
+      lines = { { id = "dock_m_default", text = "Mean? He made the bet, matey, I only hold him to it. In Booty Bay a man's word is the only coin that never runs out, and when he breaks it, he pays the price." } },
+      choices = {
+        { text = "A debt is a debt. He should pay.", next = "BACK", reply = "Ha! A true Booty Bay {g:man|woman}! I like ye already.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Scaring a nervous man is just cruelty.", next = "BACK", reply = "Cruelty, business, ye say potato. He'll live, matey.", fx = { align = { honor = -1 } } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    xsea = {
+      lines = {
+        { id = "dock_xxsea_0", text = "I sailed with the merchant fleets and later with men who didn't care much for flags. Twenty years on deck will put salt in your blood and a scowl on your face for good." },
+      },
+      choices = {
+        { text = "What brought you ashore?", next = "xashore" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    xashore = {
+      lines = {
+        { id = "dock_xxashore_0", text = "Knees went, and the captain who owed me wages went down with his ship. I decided I'd rather collect money on land than lose it at sea." },
+      },
+      choices = {
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    xowe = {
+      lines = {
+        { id = "dock_xxowe_0", text = "Enough to buy a small boat, which he did, and then lost it. He's been dodging me ever since, and I'm tired of watching him tremble on the docks every time I walk by." },
+      },
+      choices = {
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    xforgive = {
+      lines = {
+        { id = "dock_xxforgive_0", text = "Once, for a friend who died before he could pay. Shaky's no friend, though. Some say a man who's lost everything should be let off. What's your view on it?" },
+      },
+      choices = {
+        { text = "A debt's a debt, MacKinley. Collect it.", next = "BACK", reply = "Aye, that's how the sea taught me, and the sea's never wrong.", fx = { align = { honor = 1 } } },
+        { text = "He's lost his ship already. Show some mercy.", next = "BACK", reply = "Mercy? Hmph. Maybe. When he's paid half, I'll think about mercy.", fx = { align = { honor = -1 } } },
+      },
+    },
   },
 
   topics = {
+    shaky_phillipe = { { id = "dock_tp_xshaky_phillipe", text = "A coward and a debtor, but I'll admit he's a fine sailor when he's sober and calm." } },
     knows = {
       { id = "tp_knows", text = "I make it my business to know things about people, mostly what they owe. Ask, and we'll see what it costs you." },
     },
-    background = { { id = "tp_bg", text = "Sailor, gambler, collector. I was very bad at the first two before I got very good at the third." } },
+    background = {
+      { id = "tp_bg", text = "Sailor, gambler, collector. I was very bad at the first two before I got very good at the third." },
+      { id = "dock_tp_bg", text = "Sailed and gambled out o' Booty Bay all my life, and now I'm retired from the sea but not from collectin'." },
+    },
     advice = { { id = "tp_ad", text = "Don't borrow what you can't pay back, and if you do, don't borrow it from me." } },
-    booty_bay = { { id = "tp_booty_bay", text = "I've lived in Booty Bay longer than I've lived anywhere, and it suits a man who keeps a ledger. Everybody here owes somebody, and that keeps everybody polite." } },
+    booty_bay = {
+      { id = "tp_booty_bay", text = "I've lived in Booty Bay longer than I've lived anywhere, and it suits a man who keeps a ledger. Everybody here owes somebody, and that keeps everybody polite." },
+      { id = "dock_tp_xbooty_bay", text = "A goblin port that floats on other people's debts. Suits me fine." },
+    },
     gurubashi_arena = { { id = "tp_gurubashi_arena", text = "I've won more on the Arena than I've lost, which puts me in very select company. The trick is to bet on the fighter nobody's watching." } },
     bloodsail = { { id = "tp_bloodsail", text = "The Bloodsail have more ships than sense, and they're after Booty Bay as surely as the tide comes in. I sleep with my ledgers locked and my cutlass handy." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "I won a whole cart of tickets at the Darkmoon Faire one year, and I still don't know what I traded them for. Silas Darkmoon is the only man alive who's ever gotten the better of me." } },
     second_war = { { id = "tp_second_war", text = "I was at sea during the Second War, running cargo past the orc fleet, and I made more money that year than any since. I'm not proud of it, but I'm not sorry either." } },
-    _none = { { id = "tp_none", text = "Does it owe me money? Then I don't care about it." } },
+    _none = {
+      { id = "tp_none", text = "Does it owe me money? Then I don't care about it." },
+      { id = "dock_tp_none", text = "Never heard of it, matey. Ask at the Salty Sailor." },
+    },
   },
 }
 
@@ -2965,10 +3120,10 @@ P:NPC {
 }
 
 P:NPC {
-  key = "shaky", id = TODO_NPC("\"Shaky\" Phillipe"), name = "\"Shaky\" Phillipe",
+  key = "shaky", id = TODO_NPC("\"Shaky\" Phillipe"), name = "\"Shaky\" Phillipe", gender = "male",
   bible = "bibles/stranglethorn.md", role = "citizen", tier = "quest",
   communities = { "booty_bay" }, temper = { "nervous" }, values = { "cautious" },
-  notices = { "kit", "lock_shadow" },
+  notices = { "class", "kit", "lock_shadow" },
 
   impression = {
     first = "Someone large with a gambling habit is clearly looking for him.",
@@ -2979,6 +3134,10 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! Thank goodness, I mean, really, you're the only face I'm actually glad to see around here." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah! Oh, it's you. I thought you were somebody else, and I'm still not sure I'm glad you aren't." },
     { id = "g_jump", text = "Ah! Oh, it's only you; I thought you were... well, nobody, nobody in particular, so hello there." },
+    { id = "dock_dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, thank goodness, a friendly face for once! You can come up behind me any time, really, well, nearly any time." },
+    { id = "dock_dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh no, it's you again. Please, whatever you want, say it from over there, and don't make any sudden moves." },
+    { id = "dock_g_default", text = "Oh! Oh, you startled me, please don't come up behind a fellow like that, my heart can't take much more of this town." },
+    { id = "dock_g_back", when = { metBefore = true, ["not"] = { questDone = TODO_QUEST("Scaring Shaky") } }, text = "Oh, it's only you! You're not here for MacKinley, are you? Please say you're not here for MacKinley." },
   },
 
   notice = {
@@ -2986,6 +3145,8 @@ P:NPC {
       text = "Is that blood, and is it yours? No, don't tell me, and please don't come any closer either." },
     { id = "n_lock_shadow", cat = "lock_shadow", when = { class = "WARLOCK" },
       text = "Your shadow's falling the wrong way, isn't it? The lantern's over there, so it ought to fall that way, and it doesn't, and I'm going to stand over here now, if that's all right with you." },
+    { id = "dock_n_warrior", cat = "class", when = { class = { "WARRIOR", "PALADIN" } },
+      text = "You look like you could stop a gorilla with your bare hands, which is wonderful, really, as long as you're on my side." },
   },
 
   start = "hello",
@@ -3110,6 +3271,7 @@ P:NPC {
         { text = "Who's looking for you, Shaky, and why should a druid care?", next = "xdruid", when = { ["not"] = { questDone = TODO_QUEST("Scaring Shaky") }, class = "DRUID" } },
         { text = "Paying your debts was the honest thing, Phillipe.", next = "END", when = { questDone = TODO_QUEST("Scaring Shaky") }, reply = "Wasn't it? I feel lighter, and poorer, but mostly lighter.", fx = { align = { honor = 1 } } },
         { text = "Calm down, Phillipe. Nobody's after you.", next = "END", fx = { affinity = 1, trait = { kind = 1 } } },
+        { text = "How did you come by the name Shaky?", next = "dock" },
       },
     },
     debt = {
@@ -3200,19 +3362,136 @@ P:NPC {
         { text = "Then pay him, Shaky.", next = "BACK", fx = { trait = { stern = 1 } } },
       },
     },
+
+    w8_hide = {
+      lines = { { id = "dock_w8_hide_a", text = "Up on the top floor of the Salty Sailor, at the back, where I can see the whole bay and nobody can come up the stairs without me hearing. The innkeeper charges me for the chair, but it's the best money I spend, honest." } },
+      choices = {
+        { text = "You can't hide from MacKinley forever.", next = "w8_hide2" },
+        { text = "That sounds like a sensible spot.", next = "w8_hide2" },
+        { text = "Let me ask you about something else, Phillipe.", next = "BACK" },
+      },
+    },
+    w8_hide2 = {
+      lines = { { id = "dock_w8_hide2_a", text = "Yes, yes, he always finds me, and then he just stands there smiling and saying the number, and the number keeps getting bigger! If he ever sends somebody after me with something from the jungle, I think I'll just jump in the bay and be done with it." } },
+      choices = {
+        { text = "Don't jump. Nobody's worth that.", next = "BACK", fx = { trait = { kind = 1 } } },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    w8_kind = {
+      lines = { { id = "dock_w8_kind_a", text = "The barmaid at the Salty Sailor saves me the corner seat, and she never drops a tray behind me, which is a real kindness in this town. And the Bruisers mostly leave me be, because I'm too nervous to cause any trouble, I suppose." } },
+      choices = {
+        { text = "Then you have more friends than you think.", next = "w8_kind2" },
+        { text = "The Bruisers ignore you? That's not kindness.", next = "w8_kind2" },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    w8_kind2 = {
+      lines = { { id = "dock_w8_kind2_a", text = "Maybe, maybe, though in Booty Bay a friend is just somebody who hasn't sold you yet. Still, it's nice to hear somebody say it, and you said it without creeping up on me, so thank you." } },
+      choices = {
+        { text = "Take care of yourself, Phillipe.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+
+    dock = {
+      lines = { { id = "dock_h_default", text = "I'm Phillipe, and yes, everyone calls me Shaky, and yes, I know why, so there's no need to say it. I sailed for years without a fright, but one bad voyage and a few bad debts will change a man." } },
+      again = { { id = "dock_h_again", text = "W-what else? Just, please, keep your voice down." } },
+      choices = {
+        { text = "How did you survive that voyage?", next = "voyage" },
+        { text = "MacKinley says you owe him money.", next = "dock_debt", when = { ["not"] = { questDone = TODO_QUEST("Scaring Shaky") } } },
+        { text = "You should face your fears.", next = "fear" },
+        { text = "Who attacked your ship?", next = "xvoyage2" },
+        { text = "Is there any way out of your debt?", next = "xout", when = { ["not"] = { questDone = TODO_QUEST("Scaring Shaky") } } },
+        { text = "Do you miss the sea?", next = "xmiss" },
+        { text = "I can tell a frightened man. You're safe now.", next = "BACK", when = { class = "PRIEST" }, reply = "Bless you. I'll take that, even from a stranger, because nobody else in this town says it." },
+        { text = "Where do you hide when it all gets too much?", next = "w8_hide", when = { ["not"] = { questDone = TODO_QUEST("Scaring Shaky") } } },
+        { text = "Is anyone in Booty Bay kind to you?", next = "w8_kind" },
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    voyage = {
+      lines = { { id = "dock_v_default", text = "Bloodsail pirates, at night, with no warning, and I hid in a barrel of salt fish while they did terrible things to my crewmates. I haven't had a good night's sleep since, and I can't stand the smell of fish." } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
+    },
+    dock_debt = {
+      lines = { { id = "dock_d_default", text = "I do, I do, and I mean to pay it, honest! But every time I get a few coins together, something happens, and MacKinley keeps sending people to scare me, which only makes it worse." } },
+      choices = {
+        { text = "Pay him, Shaky. A debt is a debt.", next = "BACK", reply = "I know, I know, and I will. Just not today.", fx = { align = { honor = 1 } } },
+        { text = "Skip town. MacKinley can whistle for it.", next = "BACK", reply = "And go where? The jungle? No, no, I'll take MacKinley over the trolls.", fx = { align = { honor = -1 } } },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    fear = {
+      lines = { { id = "dock_f_default", text = "Face them? I face them every single day, they're all over this town! Every creak on the dock is a Bloodsail, and every knock on the door is MacKinley's thugs." } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
+    },
+    xvoyage2 = {
+      lines = {
+        { id = "dock_xxvoyage2_0", text = "A storm, a reef and a ship full of Bloodsail Buccaneers who thought we were carrying gold. We weren't. They didn't believe us until half the crew was over the side." },
+      },
+      choices = {
+        { text = "How did you survive?", next = "xsurvive" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    xsurvive = {
+      lines = {
+        { id = "dock_xxsurvive_0", text = "I hid in a barrel of salt fish for two days. Two days, friend, and I still can't smell fish without shaking. Some sailors call it cowardice. Maybe it was." },
+      },
+      choices = {
+        { text = "Was it cowardice?", next = "xcoward" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    xcoward = {
+      lines = {
+        { id = "dock_xxcoward_0", text = "Some say a man ought to fight to the end, and others say living is the whole point. I've argued it with myself every night since. What do you say?" },
+      },
+      choices = {
+        { text = "Living isn't cowardice. You did what you had to.", next = "BACK", reply = "I'll sleep a bit better tonight, I think.", fx = { align = { honor = -1 } } },
+        { text = "A sailor stands by his crew, whatever comes.", next = "BACK", reply = "Aye. That's what I tell myself, too, and it's why I can't sleep.", fx = { align = { honor = 1 } } },
+      },
+    },
+    xout = {
+      lines = {
+        { id = "dock_xxout_0", text = "Pay MacKinley, I suppose, but I'd need a ship and a cargo and some luck for that. Or I could leave town, though then I'd never sail from Booty Bay again." },
+      },
+      choices = {
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    xmiss = {
+      lines = {
+        { id = "dock_xxmiss_0", text = "Every day. The sea was the only place I wasn't afraid, before. Now it's the place I'm most afraid of, and I miss it anyway. Funny, isn't it?" },
+      },
+      choices = {
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
   },
 
   topics = {
+    sea_wolf_mackinley = { { id = "dock_tp_xsea_wolf_mackinley", text = "He means well, I think, in a frightening sort of way. Please don't tell him where I am." } },
     knows = {
       { id = "tp_knows", text = "I don't know anything, honestly! Well, maybe a few things, if you promise nobody's listening." },
     },
-    background = { { id = "tp_bg", text = "Nobody! I'm nobody at all, so please ask someone more interesting, please?" } },
+    background = {
+      { id = "tp_bg", text = "Nobody! I'm nobody at all, so please ask someone more interesting, please?" },
+      { id = "dock_tp_bg", text = "I was a sailor once, a brave one, believe it or not. Now I just try to get through each day." },
+    },
     advice = { { id = "tp_ad", text = "Never play knucklebones with a man called Wolf. Any kind of wolf." } },
     booty_bay = { { id = "tp_booty_bay", text = "I like Booty Bay, I do, there are lots of corners to stand in, and lots of crowds to stand behind. The trouble is that everybody else knows the corners too." } },
     gurubashi_arena = { { id = "tp_gurubashi_arena", text = "I've never been to the Arena, never, and if anyone says they saw me placing a bet there, they're mistaken. Who's been saying that? Nobody? Good." } },
-    bloodsail = { { id = "tp_bloodsail", text = "The Bloodsail are bad people, very bad, and I don't owe them anything, I swear it, not a copper. Why would you ask me that?" } },
+    bloodsail = {
+      { id = "tp_bloodsail", text = "The Bloodsail are bad people, very bad, and I don't owe them anything, I swear it, not a copper. Why would you ask me that?" },
+      { id = "dock_tp_xbloodsail", text = "Don't say that name too loud. They have friends in town." },
+    },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "I lost a little money once at the Darkmoon Faire, just a little, and then a little more, and then I had to leave town. It was a very nice Faire though." } },
-    _none = { { id = "tp_none", text = "Me? Nothin' about anything, I swear! Is this about money?" } },
+    _none = {
+      { id = "tp_none", text = "Me? Nothin' about anything, I swear! Is this about money?" },
+      { id = "dock_tp_none", text = "Nothin'! I know nothin' about that, honest! Please don't tell anyone I said so." },
+    },
   },
 }
 

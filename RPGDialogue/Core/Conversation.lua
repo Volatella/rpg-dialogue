@@ -103,7 +103,7 @@ function Conv.Identify(unit, ctx, interactionName)
   if not npcID and not name then return nil end
   local info = { npcID = npcID, unitName = name, subtitle = ctx.npcSubtitle or nil }
   -- A dead NPC never speaks their own lines, only the corpse pool (DetectRole).
-  local def = not C.UnitDead(unit) and ns.Data.FindNPC(npcID, name)
+  local def = not C.UnitDead(unit) and ns.Data.FindNPC(npcID, name, ctx.zone, ctx.subzone)
   if def then
     info.def = def
     info.key = def.key
@@ -186,6 +186,7 @@ end
 local adoptWindow -- defined with the game pages below
 
 local function present(s, v)
+  s.page, s.pageQuestID, s.itemsPending, s.itemRefresh = nil, nil, nil, nil
   s.lastView = v
   if s.view == "dui" and ns.UI.DUIView.Show(v) == false then
     s.view = nil
@@ -905,26 +906,31 @@ function Conv.ShowNode(nodeId, reply, replyNarr)
     narr = Conv.Narration(winner.line.narr, ctx, env)
     if not narr and not (returning and not node.rotating) then narr = Conv.Narration(node.narr, ctx, env) end
   end
-  Conv.Shown(winner)
-  s.lastLine = winner and winner.gid or s.lastLine
-
   -- Noticing moment: only on the first node, at most once per conversation.
-  local before, after
+  local before, after, notice
   local isStart = nodeId == startId
   if isStart and not s.noticeDone then
     s.noticeDone = true
-    local notice = s.pendingNotice
+    notice = s.pendingNotice
     if notice == nil then notice = Engine.PickNotice(info, ctx, env) end
     s.pendingNotice = nil
     if notice then
       Engine.UseNotice(notice, info, env)
-      Conv.Shown(notice)
-      local text = Tokens.Render(notice.line.text, ctx, env, notice.line.when)
-      local place = notice.line.place or "before"
-      if place == "replace" then main = text; narr = replyNarr
-      elseif place == "after" then after = text
-      else before = text end
+      -- Resolve replacements before committing memory, pacing and story effects.
+      -- The displaced line is still eligible on a later visit.
+      if notice.line.place == "replace" then
+        winner, notice = notice, nil
+        main = Tokens.Render(winner.line.text, ctx, env, winner.line.when)
+        narr = replyNarr
+      end
     end
+  end
+  Conv.Shown(winner)
+  s.lastLine = winner and winner.gid or s.lastLine
+  if notice then
+    Conv.Shown(notice)
+    local text = Tokens.Render(notice.line.text, ctx, env, notice.line.when)
+    if notice.line.place == "after" then after = text else before = text end
   end
 
   -- Innkeepers (and other listed roles) may pass on a rumor on the first node.
@@ -952,7 +958,6 @@ function Conv.ShowNode(nodeId, reply, replyNarr)
     if scrambled ~= body then body, linked = scrambled, nil end
   end
 
-  s.page = nil
   Conv.Log("narr", narr)
   Conv.Log("npc", body)
   local said = s.said
@@ -2091,12 +2096,14 @@ function Conv.ShowGamePage(kind)
   adoptWindow(s)
   s.rewardChoice = nil
   s.page = kind == "gossip" and "gossip" or questStage
+  s.itemRefresh = nil
+  s.pageQuestID = kind == "quest" and C.QuestFrameText().questID or nil
   -- No asking on the game's pages (the box hides its Ask button): close the list too.
   if ns.UI.AskAbout then ns.UI.AskAbout.Hide() end
   local text, entries, subtitle, spoken = buildPage(s, kind)
   s.choiceEntries = entries
   -- Item names the game hasn't sent yet show as "..." and are filled in when they come.
-  s.itemsPending = s.page ~= "gossip" and itemsLoading()
+  s.itemsPending = kind == "quest" and s.page ~= "greeting" and itemsLoading()
   ns.UI.Dialogue.Show({
     name = s.info.name, subtitle = subtitle, unit = s.unit, text = stripLinks(text), linkedText = text,
     choices = toChoices(entries), canAsk = false,
@@ -2109,7 +2116,9 @@ end
 -- typing where it was, the chosen reward stays chosen).
 function Conv.RefreshItems()
   local s = Conv.session
-  if not s or s.mode ~= "full" or not s.itemsPending or s.page == "gossip" or not ns.UI.Dialogue.IsShown() then return end
+  if not s or s.mode ~= "full" or not s.itemsPending or s.kind ~= "quest" or not s.page
+      or s.page ~= questStage or s.questAnswered or not ns.UI.Dialogue.IsShown() then return end
+  if s.pageQuestID and s.pageQuestID ~= C.QuestFrameText().questID then return end
   local kind = "quest"
   local text, entries = buildPage(s, kind)
   s.choiceEntries = entries
@@ -2118,13 +2127,17 @@ function Conv.RefreshItems()
   ns.UI.Dialogue.SetChoices(toChoices(entries))
 end
 
-local refreshQueued = false
 local function queueRefresh()
   local s = Conv.session
-  if refreshQueued or not (s and s.itemsPending) then return end
-  refreshQueued = true
+  if not s or not s.itemsPending or s.itemRefresh then return end
+  local request = {}
+  s.itemRefresh = request
   -- Several items often arrive together: one redraw for all of them.
-  C.After(0.05, function() refreshQueued = false; Conv.RefreshItems() end)
+  C.After(0.05, function()
+    if Conv.session ~= s or s.itemRefresh ~= request then return end
+    s.itemRefresh = nil
+    Conv.RefreshItems()
+  end)
 end
 ns.On("GET_ITEM_INFO_RECEIVED", queueRefresh)
 ns.On("QUEST_ITEM_UPDATE", queueRefresh)

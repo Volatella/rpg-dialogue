@@ -37,6 +37,21 @@ function Loader.Load(addon, ns, base)
   return ns
 end
 
+-- Discover shipped packs from their manifests, excluding the test fixtures.
+function Loader.ContentPacks()
+  local packs = {}
+  local dirs = assert(io.popen('ls -1 "' .. ROOT .. '"'))
+  for name in dirs:lines() do
+    if name:match("^RPGDialogue_[%w_]+$") then
+      local _, meta = Loader.TocFiles(name)
+      if meta["X-RPGD-Pack"] then packs[#packs + 1] = name end
+    end
+  end
+  dirs:close()
+  assert(#packs > 0, "No content packs found")
+  return packs
+end
+
 -- Registers a content pack addon with the mock client (so the core can discover and
 -- load it on demand).
 function Loader.RegisterPack(addon, base)
@@ -61,6 +76,28 @@ function Loader.Boot(opts)
   Mock.Fire("PLAYER_ENTERING_WORLD", true, false)
   Mock.RunTimers()
   return ns
+end
+
+-- Follow an available action through the real buttons, including paged replies.
+-- Reply order depends on the player and on which branches have been visited.
+function Loader.ClickReply(ns, target)
+  local s = assert(ns.Conversation.session)
+  local visited = {}
+  while not visited[s.replyPage or 1] do
+    visited[s.replyPage or 1] = true
+    local more
+    for i, entry in ipairs(s.choiceEntries) do
+      if entry.more then more = i end
+      if not entry.locked and entry.choice and entry.choice.next == target then
+        assert(ns.UI.Dialogue.Frame().buttons[i]:IsShown(), "hidden reply for " .. target)
+        ns.UI.Dialogue.Click(i)
+        return true
+      end
+    end
+    if not more then break end
+    ns.UI.Dialogue.Click(more)
+  end
+  return false
 end
 
 return Loader

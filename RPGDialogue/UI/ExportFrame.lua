@@ -85,6 +85,7 @@ function X.Refresh()
 end
 
 function X.Show(m)
+  if m ~= "sheet" and ns.readOnly then ns.Print(L.SV_READ_ONLY); return end
   if not frame then create() end
   mode, checked = m, nil
   local game = Theme.IsGame()
@@ -131,7 +132,13 @@ function X.Action()
     checked = payload
     frame.hint:SetText(L.IMPORT_OK:format(tostring(payload.name or "?")))
   else
-    ns.Export.Apply(checked)
+    local ok, why = ns.Export.Apply(checked)
+    if not ok then
+      checked = nil
+      frame.hint:SetText(L.IMPORT_BAD:format(why))
+      X.Refresh()
+      return
+    end
     frame:Hide()
     ns.Print(L.IMPORT_DONE)
   end

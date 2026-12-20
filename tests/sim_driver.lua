@@ -12,8 +12,11 @@ local SEED = tonumber(arg[2]) or 1
 
 local function out(...) io.write(table.concat({ ... }, "\t"), "\n") end
 
-local ns = Loader.Boot({ packs = { "RPGDialogue_World", "RPGDialogue_Elwynn", "RPGDialogue_Westfall", "RPGDialogue_Stormwind", "RPGDialogue_Zephras", "RPGDialogue_Redridge", "RPGDialogue_Duskwood", "RPGDialogue_Ironforge", "RPGDialogue_Wetlands", "RPGDialogue_Moonglade", "RPGDialogue_Darnassus", "RPGDialogue_ThunderBluff", "RPGDialogue_Barrens", "RPGDialogue_Ashenvale", "RPGDialogue_Hillsbrad", "RPGDialogue_Darkshore", "RPGDialogue_Orgrimmar", "RPGDialogue_Undercity", "RPGDialogue_LochModan", "RPGDialogue_Stonetalon", "RPGDialogue_Stranglethorn", "RPGDialogue_ThousandNeedles", "RPGDialogue_Durotar", "RPGDialogue_Mulgore", "RPGDialogue_Tirisfal", "RPGDialogue_Teldrassil", "RPGDialogue_Silverpine", "RPGDialogue_Desolace", "RPGDialogue_Tanaris", "RPGDialogue_Dustwallow", "RPGDialogue_Feralas", "RPGDialogue_SwampOfSorrows", "RPGDialogue_Arathi", "RPGDialogue_Hinterlands", "RPGDialogue_Badlands", "RPGDialogue_UnGoro", "RPGDialogue_Winterspring", "RPGDialogue_Felwood", "RPGDialogue_SearingGorge", "RPGDialogue_EasternPlaguelands", "RPGDialogue_Riverglades", "RPGDialogue_WesternPlaguelands", "RPGDialogue_BurningSteppes", "RPGDialogue_BlastedLands", "RPGDialogue_Azshara", "RPGDialogue_Silithus" } })
+local ns = Loader.Boot({ packs = Loader.ContentPacks() })
 ns.Packs.LoadAll()
+for _, pack in ipairs(ns.Packs.List()) do
+  assert(pack.loaded, "Failed to load " .. pack.addon)
+end
 local U = ns.Util
 local rng = U.NewRNG(SEED)
 local function pick(list) return list[rng.int(1, #list)] end
@@ -201,7 +204,7 @@ local function talk(info, spoof, charIndex, mem)
     for i, entry in ipairs(ns.Engine.Choices(node, ctx, env)) do
       local ch = entry.choice
       local ok = ns.Engine.IsSpecial(ch) and (ns.Engine.CheckChoice(ch, ctx, env) and "pass" or "fail") or "-"
-      out("choice", who, nodeId, i, ch.text, ch.tag or "-", ok)
+      out("choice", who, nodeId, i, ns.Engine.BaseText(ch), ch.tag or "-", ok)
     end
   end
   local g = ns.Engine.PickGreeting(info, ctx, env)

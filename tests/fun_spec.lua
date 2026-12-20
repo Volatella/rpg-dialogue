@@ -101,15 +101,15 @@ describe("Spirit healers", function()
     Mock.state.ghost = true
     ns.Slash.Handle("die trivial")
     talkTo("Spirit Healer", 6491, "Northshire Valley")
-    ns.UI.Dialogue.Click(4)                     -- Stay with me a moment.
-    ns.UI.Dialogue.Click(2)                     -- Ask me something.
+    ok(Loader.ClickReply(ns, "talk"))
+    ok(Loader.ClickReply(ns, "quiz"))
     eq(ownChoices(ns), 4, "three answers to this question, plus the refusal")
     ns.UI.Dialogue.Click(1)                     -- the first answer, whichever question it was
     ok(not text(ns):find("No answer is also an answer", 1, true), "the reply matches the answer")
     local opinions = 0
     for topic in pairs(ns.char.opinions) do if topic:find("^healer_") then opinions = opinions + 1 end end
     eq(opinions, 1, "the answer is remembered as an opinion")
-    ns.UI.Dialogue.Click(1)                     -- Your turn. What would you say?
+    ok(Loader.ClickReply(ns, "quiz_own"))
     ok(not text(ns):find("still working on it", 1, true), "the healer answers the same question")
     leave(ns)
   end)
@@ -119,9 +119,9 @@ describe("Spirit healers", function()
     Mock.state.ghost = true
     ns.Slash.Handle("die trivial")
     talkTo("Spirit Healer", 6491, "Northshire Valley")
-    ns.UI.Dialogue.Click(4)                     -- Stay with me a moment.
-    ns.UI.Dialogue.Click(3)                     -- Tell me about someone who came through.
-    ns.UI.Dialogue.Click(1)                     -- Someone who came back wrong.
+    ok(Loader.ClickReply(ns, "talk"))
+    ok(Loader.ClickReply(ns, "tales"))
+    ok(Loader.ClickReply(ns, "tale_wrong"))
     eq(ownChoices(ns), 3, "one follow-up for the story told, another, thanks")
     ns.UI.Dialogue.Click(1)                     -- the story's own follow-up
     ok(not text(ns):find("shorter than the people in them", 1, true), "the follow-up matches the story")
@@ -133,13 +133,13 @@ describe("Spirit healers", function()
     Mock.state.ghost = true
     ns.Slash.Handle("die trivial")
     talkTo("Spirit Healer", 6491, "Northshire Valley")
-    ns.UI.Dialogue.Click(4)                     -- Stay with me a moment.
-    ns.UI.Dialogue.Click(4)                     -- Let's argue about something.
-    ns.UI.Dialogue.Click(1)                     -- Is a life that never ends really a life?
-    ns.UI.Dialogue.Click(1)                     -- It's a life. I still change and grow.
-    ns.UI.Dialogue.Click(1)                     -- I learn something each time, even there.
+    ok(Loader.ClickReply(ns, "talk"))
+    ok(Loader.ClickReply(ns, "debate"))
+    ok(Loader.ClickReply(ns, "dv_endless"))
+    ok(Loader.ClickReply(ns, "dv_endless_grow"))
+    ok(Loader.ClickReply(ns, "dv_endless_win"))
     contains(text(ns), "you win this one")
-    ns.UI.Dialogue.Click(1)                     -- You have a file?
+    ok(Loader.ClickReply(ns, "own_file"))
     contains(text(ns), "I keep one for myself")
     leave(ns)
     talkTo("Spirit Healer", 6491, "Goldshire")

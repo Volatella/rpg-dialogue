@@ -149,9 +149,10 @@ commands.mem = function()
 end
 
 commands.reset = function(args)
+  if ns.readOnly then ns.Print(L.SV_READ_ONLY); return end
   if args[1] ~= "confirm" then ns.Print(L.RESET_CONFIRM); return end
-  ns.SavedData.ResetCharacter()
-  ns.Print(L.RESET_DONE)
+  local ok, why = ns.SavedData.ResetCharacter()
+  ns.Print(ok and L.RESET_DONE or why)
 end
 
 commands.talk = function()

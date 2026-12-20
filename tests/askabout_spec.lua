@@ -47,14 +47,12 @@ describe("Ask about: hearing topics", function()
     contains(raw(ns), "Brotherhood of the Horse")
   end)
 
-  it("types plain text, then shows the links when typing finishes", function()
+  it("displays clickable links immediately, even with the old typewriter setting", function()
     local ns = boot({ typewriter = true })
     talk("Demar Brant", 91001)
-    ok(not raw(ns):find("|H", 1, true), "no half-typed link codes while typing")
-    ok(ns.UI.Dialogue.Frame().textClick:IsShown(), "click-to-finish cover while typing")
-    ns.UI.Dialogue.FinishText()
-    ok(raw(ns):find("|Hrpgdtopic:", 1, true), "links once typing is done")
-    ok(not ns.UI.Dialogue.Frame().textClick:IsShown(), "cover gone, so links can be clicked")
+    ok(raw(ns):find("|Hrpgdtopic:brotherhood_horse|h", 1, true))
+    local frame = ns.UI.Dialogue.Frame()
+    ok(not frame.textClick or not frame.textClick:IsShown(), "no cover blocking the links")
   end)
 
   it("clicking a topic word asks about it", function()
@@ -155,11 +153,8 @@ describe("Ask about: answers lead somewhere", function()
       if s.node == "fern" then break end
     end
     eq(s.node, "fern", "one of Demar's answers about Fern opens that subject")
-    local labels = {}
-    for _, b in ipairs(ns.UI.Dialogue.Frame().buttons) do
-      if b:IsShown() then labels[#labels + 1] = b.label:GetText() end
-    end
-    contains(table.concat(labels, "|"), "Could she have lived?")
+    ok(Loader.ClickReply(ns, "fern_lived"))
+    eq(s.node, "fern_lived")
   end)
 
   it("the list marks what you've already asked this person, and keys skip headers", function()
@@ -215,7 +210,7 @@ describe("The lost of Farholde (throughline)", function()
     leave(ns)
     Mock.state.subzone = "Farholde Keep"
     talk("Demar Brant", 91001)
-    contains(raw(ns), "Gray came up to the keep")
+    eq(ns.Conversation.session.lastLine, "demar.h_fern_resolved")
   end)
 
   it("telling Gray to let her rest sours it, and he stops talking about her", function()

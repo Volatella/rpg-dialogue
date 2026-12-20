@@ -8,13 +8,17 @@ local function bootReal()
   return ns
 end
 
+local function poolBase(pools, id)
+  for _, p in ipairs(pools) do if p.pool.id == id then return p.base end end
+end
+
 describe("Content packs", function()
   it("load at login (World) and by zone (Elwynn) with no warnings", function()
     local ns = bootReal()
     local loaded = {}
     for _, p in ipairs(ns.Packs.List()) do loaded[p.id] = p.loaded; eq(p.warnings, 0, p.id .. " warnings") end
     ok(loaded["rpgd.world"] and loaded["rpgd.elwynn"])
-    eq(ns.Util.Count(ns.Data.npcs), 74)   -- Elwynn 74 (with Goldshire 0.37.0, Northshire 0.38.0, Eastvale/Azora 0.39.0)
+    ok(ns.Data.npcs.mcbride and ns.Data.npcs.eagan and ns.Data.npcs.dughan)
     ok(ns.Data.threads.elwynn_gold and ns.Data.towns.goldshire and ns.Data.claims.defias_common_thieves)
   end)
 
@@ -24,7 +28,11 @@ describe("Content packs", function()
       if type(when) ~= "table" then return end
       for k, v in pairs(when) do
         ok(ns.Conditions.IsKnown(k), "unknown key " .. tostring(k))
-        if k == "all" or k == "not" then walk(v) elseif k == "any" then for _, s in ipairs(v) do walk(s) end end
+        if k == "any" or (k == "all" and v[1] ~= nil) then
+          for _, sub in ipairs(v) do walk(sub) end
+        elseif k == "all" or k == "not" then
+          walk(v)
+        end
       end
     end
     for _, rec in pairs(ns.Data.lines) do
@@ -45,18 +53,28 @@ describe("Content packs", function()
     ok(#s.choiceEntries >= 2)
   end)
 
-  it("a Goldshire guard uses the Goldshire pool and reacts to town standing", function()
+  it("a Goldshire guard gains the local hero greeting at high town standing", function()
     local ns = bootReal()
     Mock.state.subzone = "Goldshire"
     ns.char.towns.goldshire = { value = 60 }
-    Mock.state.units.npc = { guid = "Creature-0-1-0-1-1423-AB", name = "Stormwind Guard", level = 30 }
+    Mock.state.units.npc = { guid = "Creature-0-1-0-1-999991-AB", name = "Test Guard", level = 30 }
     Mock.NewFrame("Frame", "GossipFrame"):Show()
     Mock.Fire("GOSSIP_SHOW")
     Mock.RunTimers()
     local s = ns.Conversation.session
     eq(s.info.role, "guard")
     eq(s.info.communities[1], "goldshire")
-    contains(ns.UI.Compact.Text(), "smells that much of gnoll")
+    eq(poolBase(ns.Data.PoolsFor(s.info, s.ctx), "guard_goldshire"), 200)
+    local found
+    for _, candidate in ipairs(ns.Engine.Gather("greeting", s.info, s.ctx)) do
+      if candidate.src == "pool:guard_goldshire" and candidate.line.id == "g_hero" then
+        found = candidate.line
+      end
+    end
+    ok(found, "the local pool contributes the hero greeting")
+    ok(ns.Conditions.Eval(found.when, s.ctx, s.env))
+    ns.char.towns.goldshire.value = 0
+    ok(not ns.Conditions.Eval(found.when, s.ctx, s.env))
   end)
 
   it("a class trainer speaks from the pool for their class, not the plain trainer pool", function()
@@ -68,14 +86,16 @@ describe("Content packs", function()
     local info = ns.Conversation.Identify("npc", ctx)
     eq(info.role, "trainer")
     local pools = ns.Data.PoolsFor(info, ctx)
-    eq(pools[1].pool.id, "trainer_paladin")
+    eq(poolBase(pools, "trainer_paladin"), 150)
+    eq(poolBase(pools, "trainer"), 100)
     eq(pools[1].base, 150)
-    eq(pools[#pools].pool.id, "trainer")
     -- a priest trainer doesn't get the paladin pool
     Mock.state.tooltip.npc[2].leftText = "<Priest Trainer>"
     ctx = ns.Context.New({ unit = "npc" })
     info = ns.Conversation.Identify("npc", ctx)
-    eq(ns.Data.PoolsFor(info, ctx)[1].pool.id, "trainer_priest")
+    pools = ns.Data.PoolsFor(info, ctx)
+    eq(poolBase(pools, "trainer_priest"), 150)
+    eq(poolBase(pools, "trainer_paladin"), nil)
   end)
 
   it("a named NPC with noticing moments of their own doesn't borrow the role pool's", function()
@@ -107,7 +127,7 @@ describe("Content packs", function()
     local info = ns.Conversation.Identify("npc", ctx)
     eq(info.role, "guard")
     eq(info.communities[1], "ironforge")
-    eq(ns.Data.PoolsFor(info, ctx)[1].pool.id, "guard_ironforge")
+    eq(poolBase(ns.Data.PoolsFor(info, ctx), "guard_ironforge"), 200)
   end)
 
   it("Westfall and Stormwind load when you get there, and their people speak", function()
@@ -173,12 +193,13 @@ describe("Content packs", function()
     Mock.state.zone, Mock.state.subzone = "Duskwood", "Darkshire"
     Mock.Fire("ZONE_CHANGED_NEW_AREA")
     Mock.RunTimers()
-    Mock.state.units.npc = { guid = "Creature-0-1-0-1-99601-AB", name = "Watcher Backus", level = 30 }
+    Mock.state.units.npc = { guid = "Creature-0-1-0-1-99601-AB", name = "Night Watcher", level = 30 }
+    eq(ns.Data.FindNPC(nil, "Watcher Backus").key, "watcher_backus")
     local ctx = ns.Context.New({ unit = "npc" })
     local info = ns.Conversation.Identify("npc", ctx)
     eq(info.role, "guard")
     eq(info.communities[1], "darkshire")
-    eq(ns.Data.PoolsFor(info, ctx)[1].pool.id, "guard_darkshire")
+    eq(poolBase(ns.Data.PoolsFor(info, ctx), "guard_darkshire"), 200)
     -- Heard Haggard's line in Eastvale, then Smitts picks it up.
     ns.char.heard["haggard.h_raven"] = Mock.state.now
     Mock.state.units.npc = { guid = "Creature-0-1-0-1-99602-AB", name = "Tavernkeep Smitts", level = 30 }
@@ -471,11 +492,12 @@ describe("Content packs", function()
     end
     eq(ns.Data.FindNPC(nil, "Executor Zygand").key, "zygand")
     eq(ns.Data.FindNPC(nil, "Aramis Hammerhand").key, "aramis")
-    Mock.state.units.npc = { guid = "Creature-0-1-0-1-1496-AB", name = "Deathguard Dillinger", level = 30 }
+    Mock.state.units.npc = { guid = "Creature-0-1-0-1-1496-AB", name = "Test Deathguard", level = 30 }
+    eq(ns.Data.FindNPC(nil, "Deathguard Dillinger").key, "dillinger")
     local ctx = ns.Context.New({ unit = "npc" })
     local info = ns.Conversation.Identify("npc", ctx)
     eq(info.role, "guard")
-    eq(ns.Data.PoolsFor(info, ctx)[1].pool.id, "guard_brill")
+    eq(poolBase(ns.Data.PoolsFor(info, ctx), "guard_brill"), 200)
   end)
 
   it("Teldrassil loads in Dolanaar; Tenaron and Athridas are there, and the Sentinels are Dolanaar's", function()

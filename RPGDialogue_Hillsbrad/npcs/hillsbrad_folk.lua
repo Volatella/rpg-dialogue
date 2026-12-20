@@ -1173,7 +1173,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Good evening. Hillsbrad keeps its doors open to honest travellers, so long as they keep their weapons sheathed in my town." },
-    { id = "g_day", when = { tod = "day" }, text = "Good day to you. If you've business with the town, you'll find me here, and if you've news from Tarren Mill, I'll want it first." },
+    { id = "g_day", when = { timeOfDay = "day" }, text = "Good day to you. If you've business with the town, you'll find me here, and if you've news from Tarren Mill, I'll want it first." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Friendly ground is a long way behind you. Say what you came to say, and then I'd ask you to be on your way." },
   },
 
@@ -1271,7 +1271,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Yes, yes, one moment. There, that's the barley tithe settled. Now, what can the town clerk do for you?" },
-    { id = "g_night", when = { tod = "night" }, text = "Working late, I'm afraid. The ledgers don't care what hour it is, and neither does the magistrate." },
+    { id = "g_night", when = { timeOfDay = "night" }, text = "Working late, I'm afraid. The ledgers don't care what hour it is, and neither does the magistrate." },
   },
 
   start = "hello",
