@@ -2,6 +2,10 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.76.0 (2026-12-20): Three Sides to a Story
+- Ten innkeepers and 30 witnesses have new stories to tell. Follow the clues in any order, compare them at the inn and hear the consequences of each of the 30 endings.
+- **Fully restart the game** to load the new `mysteries.lua` file.
+
 ## 1.75.0 (2026-12-20): The Roads Between Us
 - Eight favors connect 24 people across both factions. Each outcome has a different letter and a conversation with someone who saw what happened. The writers have 56 responses to your replies, including ones specific to your class, race or profession.
 - **Restart the game fully after updating** to load the new `favors.lua` file.

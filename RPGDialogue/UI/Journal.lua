@@ -346,10 +346,65 @@ local function matchingStories(rows, needle)
   return out
 end
 
+-- Use the same text the player heard. A partly finished interview shows
+-- only its first answer, and an unseen outcome never enters the search.
+local function mysteryStory(add, c, item, said, ctx)
+  local def, rec, ending = item.def, item.rec, item.ending
+  add(def.title, "section")
+  add(def.name .. " · " .. def.place, "dim")
+  if ending then
+    add(L.J_MYSTERY_CLOSED:format(when(rec.done)), "place")
+    add(voiceText(ending.journal, ctx))
+  else
+    local count, total = ns.Mysteries.Count(def, rec), #def.witnesses
+    add(L.J_MYSTERY_OPEN:format(count, total), "place")
+    if count >= 2 then
+      add((count == total and L.J_MYSTERY_ALL or L.J_MYSTERY_DECIDE):format(def.name))
+    end
+  end
+  add(def.opening, "note")
+  for _, w in ipairs(def.witnesses) do
+    local a = rec.accounts[w.npc]
+    if a then
+      add(w.name, "head")
+      add(w.first, "note")
+      if a.detail then add(w.detail, "note")
+      elseif not ending then add(L.J_MYSTERY_PRESS:format(w.name), "place") end
+      if a.extra and w.extra then
+        add(said:format(w.extra.ask), "note")
+        add(w.extra.reply, "note")
+      end
+    elseif not ending then
+      add(L.J_MYSTERY_ASK:format(w.name), "place")
+    end
+    if not ending and rec.lead == w.npc then add(w.hint, "note") end
+  end
+  if not ending then return end
+  add(def.name, "head")
+  add(said:format(ending.text), "note")
+  add(ending.reply, "note")
+  local name = def._witnesses[ending.npc].name
+  if c.onceSeen[ending.echo._gid] then
+    add(name, "head")
+    add(ending.echo.text, "note")
+    if rec.followed then
+      add(said:format(ending.echo.ask), "note")
+      add(ending.echo.reply, "note")
+    end
+  else
+    add(L.J_ERRAND_NEWS:format(name), "place")
+  end
+end
+
 local function stories(add, c)
   local third = ns.db.settings.journalVoice == "third"
   local said = third and L.J_ERRAND_SAID_3 or L.J_ERRAND_SAID
   local wrote = third and L.J_ERRAND_ANSWER_3 or L.J_ERRAND_ANSWER
+  local ctx = ns.Context.New({ spoof = {} })
+  local mysteries = ns.Mysteries and ns.Mysteries.List() or {}
+  for _, item in ipairs(mysteries) do
+    if not item.ending then mysteryStory(add, c, item, said, ctx) end
+  end
   for _, favor in ipairs(ns.Errands.Pending()) do
     add(favor.title or L.J_ERRAND_FOR:format(favor.name), "section")
     if favor.home then add(favor.home, "dim")
@@ -373,7 +428,6 @@ local function stories(add, c)
     if oa ~= ob then return oa < ob end
     return (a.t.lastT or 0) > (b.t.lastT or 0)
   end)
-  local ctx = ns.Context.New({ spoof = {} })
   for _, s in ipairs(list) do
     local state = s.t.state
     add(s.def.title or s.def.id, "section")
@@ -404,6 +458,9 @@ local function stories(add, c)
         add(DIM .. L.J_STORY_BEAT:format(who, when(e.at)) .. "|r " .. NOTE .. "\"" .. ns.Tokens.Render(e.b.text or "", ctx, { info = { name = who } }) .. "\"|r", "note")
       end
     end
+  end
+  for _, item in ipairs(mysteries) do
+    if item.ending then mysteryStory(add, c, item, said, ctx) end
   end
   for _, e in ipairs(ns.Errands.Finished()) do
     local def, r, a = e.def, e.rec, e.answer

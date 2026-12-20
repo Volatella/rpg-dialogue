@@ -6,7 +6,7 @@ Everything is pre-written and ships with the addon. Nothing is sent anywhere, an
 
 ## Install
 
-Download the latest zip from the [Releases page](https://github.com/Volatella/rpg-dialogue/releases) and unzip it into `World of Warcraft/<your Forever folder>/Interface/AddOns/`. Fully restart the game on first install and whenever an update adds files or folders. Version 0.138.0 adds a file to the World pack.
+Download the latest zip from the [Releases page](https://github.com/Volatella/rpg-dialogue/releases) and unzip it into `World of Warcraft/<your Forever folder>/Interface/AddOns/`. Fully restart the game on first install and whenever an update adds files or folders. Version 0.139.0 adds files to both the core and the World pack.
 
 Or, from a copy of this repository, copy these folders into `World of Warcraft/<your Forever folder>/Interface/AddOns/`:
 
@@ -77,6 +77,25 @@ The shared World pack loads at login. Zone packs load as you travel and stay in 
 - Click the book on your screen to open the journal. You can drag the book or hide it in settings. Search **People** or **Heard of** for a quote you remember, even if you've since logged in somewhere else. Quotes saved before 0.136.0 may still need the speaker's zone pack to load.
 - **Stories** keeps track of unfinished favors and decisions. Try talking to Galgar after Galgar's Cactus Apple Surprise in Durotar. These favors stay in the addon's journal and can change how people feel about you. They grant no game items or experience.
 - `/rpgd` lists every command. `/rpgd settings` opens the settings.
+
+### Three Sides to a Story
+
+Ask an innkeeper about something odd and hear them out before you commit. **Journal → Stories** lists the locals to talk to. Ask each person a follow-up question to get the full account. Some characters have an extra question based on their class, race or profession. Those details are optional.
+
+| Faction | Level | Innkeeper | Town | Mystery |
+| --- | ---: | --- | --- | --- |
+| Alliance | 5 | Belm | Kharanos, Dun Morogh | Three Knocks Below |
+| Alliance | 5 | Keldamyr | Dolanaar, Teldrassil | The Darkest Bend |
+| Alliance | 10 | Heather | Sentinel Hill, Westfall | The Blunt Arrow |
+| Alliance | 15 | Brianna | Lakeshire, Redridge Mountains | A Penny for the Fiddler |
+| Horde | 5 | Grosk | Razor Hill, Durotar | The Borrowed Shields |
+| Horde | 5 | Kauth | Bloodhoof Village, Mulgore | Tracks in the Ash |
+| Horde | 5 | Renee | Brill, Tirisfal Glades | The Man in Room Four |
+| Horde | 10 | Boorand Plainswind | The Crossroads, The Barrens | A Flag for No Clan |
+| Both | 25 | Skindle | Booty Bay, Stranglethorn Vale | The Captain's Cut |
+| Both | 35 | Fizzgrimble | Gadgetzan, Tanaris | The Cold Cup |
+
+Return to the inn to compare what you've heard. Two accounts give you two ways to settle the matter. To keep investigating, choose the reply that names the last witness. Finish that interview to unlock a third option. **Each decision is final for that character.** Check Stories afterward to find out who has news. The consequences stay in the addon.
 
 ### The Roads Between Us
 

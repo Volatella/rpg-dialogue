@@ -111,6 +111,7 @@ SD.CHAR_DEFAULTS = {
   originsApplied = {},
   places = {},
   errands = {},
+  mysteries = {},   -- mystery id -> interview progress and the chosen ending
   letters = {},      -- letter id -> { sent, due, arrived, read, burned }
   lettersRandomAt = 0, -- when the last random letter was sent
   arrived = {},      -- zone -> when the diary's arrival entry was written

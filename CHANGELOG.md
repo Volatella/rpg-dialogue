@@ -2,6 +2,14 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.139.0 (2026-12-20): Three Sides to a Story
+
+- **Ten inn mysteries** bring 40 people into conversation. Ask Belm in Kharanos about the knocking under the floorboards, or Renee in Brill why a guest has paid for the same room twice. Both factions can also investigate in Booty Bay and Gadgetzan.
+- Interview the locals in any order. After two full accounts, the innkeeper can recap what you learned and offer two ways to settle things. Ask about the last witness to open a third ending. Each of the 30 endings leads to a different conversation afterward.
+- **30 optional questions** draw on your class, race or profession. Every character can reach all three endings of a mystery.
+- **Journal → Stories** remembers where you stopped mid-interview. Search the accounts, your decision and the follow-up from any zone.
+- **Fully restart the game after updating.** The core and World pack both add new files.
+
 ## 0.138.0 (2026-12-20): The Roads Between Us
 
 - **Eight new favors** take you across zone lines, four for each faction. Ask Innkeeper Farley about yesterday's bread or Master Gadrin about a song the children can't finish. Hear the request before you decide whether to help.
