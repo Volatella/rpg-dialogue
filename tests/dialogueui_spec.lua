@@ -205,6 +205,44 @@ local function names(dui)
 end
 
 describe("Inside DialogueUI's window (default)", function()
+  it("compares three interviews and settles a mystery above the inn's services", function()
+    local dui
+    local ns = Loader.Boot({
+      packs = { "RPGDialogue_World", "RPGDialogue_Ironforge" },
+      setup = function(s)
+        s.zone, s.subzone, s.mapID, s.units.player.level = "Dun Morogh", "Kharanos", nil, 5
+        table.insert(s.addons, { name = "DialogueUI", meta = {}, loaded = true })
+        dui = fakeWindow()
+      end,
+    })
+    local def = ns.Data.mysteries.belm_knock
+    local record = { started = Mock.state.now, accounts = {} }
+    for _, w in ipairs(def.witnesses) do record.accounts[w.npc] = { asked = 1, detail = 2 } end
+    ns.char.mysteries[def.id] = record
+    Mock.state.gossipOptions = { { gossipOptionID = 87, name = "Make this inn my home" } }
+    local function pick(text)
+      for _, b in ipairs(dui.buttons) do
+        if b.name:find(text, 1, true) then b.onClickFunc(b); return end
+      end
+      error("missing " .. text)
+    end
+    visit(dui, def.name)
+    eq(ns.Conversation.session.view, "dui")
+    pick(ns.L.MYSTERY_RECAP)
+    for _, w in ipairs(def.witnesses) do contains(dui.text, w.recap) end
+    pick(def.weigh)
+    for _, e in ipairs(def.endings) do contains(names(dui), e.text) end
+    pick(ns.L.MYSTERY_WAIT)
+    eq(record.ending, nil)
+    pick(def.weigh)
+    pick(def.endings[3].text)
+    eq(record.ending, "thaw")
+    contains(dui.text, def.endings[3].reply)
+    eq(dui.log.native, 0)
+    pick("Make this inn my home")
+    eq(called("SelectOption"), 87)
+  end)
+
   it("lets you hear Farley out and decline without losing the inn's services", function()
     local dui
     local ns = Loader.Boot({

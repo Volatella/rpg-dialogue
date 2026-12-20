@@ -105,7 +105,7 @@ def main():
 
     # ---- pass 1: collect everything --------------------------------------------------
     npcs, pools, generic = {}, [], []
-    defs = {k: {} for k in ("Thread", "Claim", "Topic", "Town", "Origin", "Rumors", "Book", "Errand", "Letter")}
+    defs = {k: {} for k in ("Thread", "Claim", "Topic", "Town", "Origin", "Rumors", "Book", "Errand", "Letter", "Mystery")}
     arrivals = []
     key_lines, all_lines = {}, {}
     for pack in packs:
@@ -531,6 +531,52 @@ def main():
         for entry in P.arr(tbl.get("quests")):
             if isinstance(entry, LTable) and 1 in entry:
                 check_ref(pack, f, entry.line, "quest", entry[1], f"town {tid} quests")
+    for mid, (pack, tbl, f, line) in defs["Mystery"].items():
+        where = f"mystery {mid}"
+
+        def check_words(row, fields, choices=()):
+            for key in fields:
+                check_text(pack, f, row, f"{where}.{key}", is_choice=key in choices, text=row.get(key, ""))
+
+        host = npcs.get(tbl.get("host"))
+        if not host or host[1].get("name") != tbl.get("name"):
+            rep.error(pack, f, line, f"{where}: unknown host or mismatched name")
+        check_when(pack, f, line, tbl.get("when"), where)
+        check_words(tbl, ("title", "place", "ask", "opening", "accept", "leads", "later", "weigh", "question"),
+                    ("ask", "accept", "weigh"))
+        witnesses, endings = P.arr(tbl.get("witnesses")), P.arr(tbl.get("endings"))
+        if len(witnesses) != 3 or len(endings) != 3:
+            rep.error(pack, f, line, f"{where}: expected three witnesses and three endings")
+        if any(not isinstance(row, LTable) for row in witnesses + endings):
+            rep.error(pack, f, line, f"{where}: invalid witness or ending")
+            continue
+        people = set()
+        for w in witnesses:
+            key = w.get("npc")
+            if key in people or key == tbl.get("host") or key not in npcs:
+                rep.error(pack, f, w.line, f"{where}: missing or repeated witness {key!r}")
+            elif npcs[key][1].get("name") != w.get("name") or (host and npcs[key][0] != host[0]):
+                rep.error(pack, f, w.line, f"{where}: check the name and zone pack of {key!r}")
+            people.add(key)
+            check_words(w, ("ask", "first", "probe", "detail", "recap", "hint"), ("ask", "probe"))
+            extra = w.get("extra")
+            if isinstance(extra, LTable):
+                check_when(pack, f, extra.line, extra.get("when"), where)
+                check_words(extra, ("ask", "reply"), ("ask",))
+        ids = set()
+        if sum(bool(e.get("all")) for e in endings) != 1:
+            rep.error(pack, f, line, f"{where}: exactly one ending should require all accounts")
+        for e in endings:
+            if not e.get("id") or e["id"] in ids or e.get("npc") not in people:
+                rep.error(pack, f, e.line, f"{where}: each ending needs a distinct ID and a witness")
+            ids.add(e.get("id"))
+            check_words(e, ("text", "reply"), ("text",))
+            check_fx(pack, f, e.line, e.get("fx"), where)
+            if not isinstance(e.get("journal"), LTable) or not isinstance(e.get("echo"), LTable):
+                rep.error(pack, f, e.line, f"{where}: missing journal or follow-up")
+                continue
+            check_journal(pack, f, e.line, e["journal"], where)
+            check_words(e["echo"], ("text", "ask", "reply"), ("ask",))
     for lid, (pack, tbl, f, line) in defs["Letter"].items():
         replies = P.arr(tbl.get("replies"))
         if not any(isinstance(r, LTable) and "response" in r for r in replies):

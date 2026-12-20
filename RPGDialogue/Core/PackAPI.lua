@@ -12,6 +12,7 @@ local Data = {
   pools = {},     -- list
   generic = {},   -- list
   threads = {}, claims = {}, topics = {}, towns = {}, origins = {}, rumors = {}, books = {}, errands = {}, letters = {},
+  mysteries = {}, mysteriesByNpc = {},
   views = {},     -- topic id -> list of things the player can say back (0.82.0)
   directions = {}, -- town id -> list of "Where is...?" entries (several packs may add to one town)
   arrivals = {},  -- zone name -> list of diary entries for a first arrival (first match wins)
@@ -254,6 +255,43 @@ end
 kinds.Claim = simpleKind("claims")
 kinds.Topic = simpleKind("topics")
 kinds.Book = simpleKind("books")
+-- Index only the four people involved. Their actual NPC definitions stay in
+-- the zone pack, while the interview text is readable anywhere in Stories.
+function kinds.Mystery(pack, def)
+  if not def.id or not def.host or Data.mysteries[def.id] or type(def.witnesses) ~= "table"
+      or type(def.endings) ~= "table" or #def.witnesses ~= 3 or #def.endings ~= 3 then
+    return warn(pack, "invalid or duplicate mystery " .. tostring(def.id))
+  end
+  -- Check the cast and outcome keys before publishing any of the indexes.
+  local witnesses, endings = {}, {}
+  for _, w in ipairs(def.witnesses) do
+    if type(w) ~= "table" or not w.npc or w.npc == def.host or witnesses[w.npc] then
+      return warn(pack, "invalid witness in " .. def.id)
+    end
+    witnesses[w.npc] = w
+  end
+  for _, e in ipairs(def.endings) do
+    if type(e) ~= "table" or not e.id or endings[e.id] or not witnesses[e.npc] or type(e.echo) ~= "table" then
+      return warn(pack, "invalid ending in " .. def.id)
+    end
+    endings[e.id] = e
+  end
+  def._witnesses, def._endings = witnesses, endings
+  def._pack = pack.id
+  Data.mysteries[def.id] = def
+  local function link(key)
+    local index = Data.mysteriesByNpc
+    index[key] = index[key] or {}
+    table.insert(index[key], def)
+  end
+  link(def.host)
+  for _, w in ipairs(def.witnesses) do link(w.npc) end
+  for _, e in ipairs(def.endings) do
+    e.echo.once = true
+    indexLine(e.echo, "mystery:" .. def.id .. "." .. e.id, e.npc, "line")
+  end
+end
+
 local registerErrand = simpleKind("errands")
 function kinds.Errand(pack, def)
   registerErrand(pack, def)

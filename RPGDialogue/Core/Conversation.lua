@@ -1005,6 +1005,11 @@ function Conv.BuildChoices(node, isStart)
       entries[#entries + 1] = { choice = { text = e.text }, errand = e.errand, action = e.action, answer = e.answer }
     end
   end
+  if isStart and ns.Mysteries and s.info.key and ns.Data.mysteriesByNpc[s.info.key] then
+    for _, e in ipairs(ns.Mysteries.ChoicesFor(s.info.key, ctx, env)) do
+      entries[#entries + 1] = e
+    end
+  end
   -- Explored in an earlier conversation: what was shown then, not counting this one.
   local explored = {}
   for id in pairs(s.prevNodes or {}) do explored[id] = true end
@@ -1088,19 +1093,26 @@ function Conv.Choose(index)
   if not s or s.mode ~= "full" then return end
   local entry = s.choiceEntries and s.choiceEntries[index]
   if not entry or entry.locked then return end
-  if entry.errand then
-    local reply = ns.Errands.Act(entry.errand, entry.action, s.env, entry.answer)
+  if not entry.more then
+    if not entry.mystery then s.env.considering = nil end
+    if not entry.errand then s.env.askingFavor = nil end
+  end
+  if entry.errand or entry.mystery then
+    local reply
+    if entry.mystery then reply = ns.Mysteries.Act(entry, s.env)
+    else reply = ns.Errands.Act(entry.errand, entry.action, s.env, entry.answer) end
     if not reply then return end
     s.replyPage = nil
     Conv.ClearMarkCache()
     local text = Tokens.Render(reply, s.ctx, s.env)
     Conv.Log("you", entry.choice.text)
     Conv.Log("npc", text)
-    View(s).ShowAnswer(text)
+    View(s).ShowAnswer(text, nil, Conv.Hear(text), ns.db.settings.echoReply ~= false and entry.choice.text or nil)
     View(s).SetChoices(Conv.BuildChoices(s.nodeDef, true))
+    local J = ns.Journal
+    if J and J.IsShown() and J.Current() == "stories" then J.Show("stories", true) end
     return
   end
-  if not entry.more then s.env.askingFavor = nil end
   if entry.intrusive then
     View(s).ShowAnswer(L.INSANITY_RESPONSE)
     return

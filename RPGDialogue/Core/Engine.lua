@@ -67,7 +67,8 @@ Engine.BEAT_BASE = 480
 
 local function followUp(key)
   if not key then return end
-  return (ns.Errands and ns.Errands.News(key)) or (ns.Letters and ns.Letters.News(key))
+  return (ns.Mysteries and ns.Mysteries.News(key)) or
+    (ns.Errands and ns.Errands.News(key)) or (ns.Letters and ns.Letters.News(key))
 end
 
 -- slot: "line" | "greeting" | "notice" | "react"
@@ -299,6 +300,11 @@ function Engine.HasNews(info, ctx, env)
   local def = info.def
   local news = followUp(info.key)
   if news then return true, news._gid end
+  if ns.Mysteries and info.key and ns.Data.mysteriesByNpc[info.key] then
+    for _, step in ipairs(ns.Mysteries.ChoicesFor(info.key, ctx, env)) do
+      if not step.quiet then return true, step.mystery end
+    end
+  end
   if ns.Errands then
     for _, step in ipairs(ns.Errands.ChoicesFor(info, ctx, env)) do
       if not step.quiet then return true, step.errand end

@@ -1,8 +1,8 @@
 ## Interface: 16001, 16002
-## Title: RPG Dialogue |cff8a8a8a0.138.0|r
+## Title: RPG Dialogue |cff8a8a8a0.139.0|r
 ## Notes: Branching, reactive conversations with the people of Azeroth.
 ## Author: RPG Dialogue
-## Version: 0.138.0
+## Version: 0.139.0
 ## IconTexture: Interface\AddOns\RPGDialogue\Media\Logo
 ## SavedVariables: RPGDialogueDB
 ## SavedVariablesPerCharacter: RPGDialogueCharDB
@@ -41,6 +41,7 @@ Systems\Insight.lua
 Systems\Barks.lua
 Systems\Overheard.lua
 Systems\Errands.lua
+Systems\Mysteries.lua
 Systems\Diary.lua
 Systems\Letters.lua
 Systems\Origins.lua
