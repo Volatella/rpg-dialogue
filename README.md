@@ -80,7 +80,11 @@ The shared World pack loads at login. Zone packs load as you travel and stay in 
 
 ### In Your Own Words
 
-Ask Grosk why there's a spoon nailed to the wall or ask Farley who the extra place is for. You'll have three ways to respond, sometimes a fourth based on your class, race or profession. What you say can change how they feel about you. Come back later to hear what they remember.
+When you bring Milly her grapes, ask where she wants the crates or suggest she grow something lighter next year. She answers right away. You can also go straight to **Hand in**. Only the game's quest button turns in the quest.
+
+These optional replies appear when **Kobold Camp Cleanup**, **Milly's Harvest**, **Dwarven Outfitters**, **A Friend in Need**, **Lazy Peons**, **Rite of Strength**, **The Chill of Death** or **The Mindless Ones** is ready to turn in.
+
+For a longer chat, ask Grosk why there's a spoon nailed to the wall or ask Farley who the extra place is for. You'll have three ways to respond, sometimes a fourth based on your class, race or profession. What you say can change how they feel about you. If you happen to meet again, they may mention it.
 
 | Starting region | People to talk to |
 | --- | --- |

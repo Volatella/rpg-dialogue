@@ -20,6 +20,9 @@ How to write dialogue for RPG Dialogue, for people and for AI sessions. Read it 
 
 ## 2. The voice
 
+- **Write for a short visit.** Usually a stranger arrives, does a few quests and moves on. Start with something the player can see or a job the NPC needs done. The first meeting and the turn-in should each work on their own. A later visit can add a detail, but the player should get a satisfying answer now.
+- **Let the player bring the personality.** Offer a straightforward reply alongside one with a little character. Someone returning Milly's grapes might ask where she wants the crates or suggest she grow something lighter next year. Both players did the same quest. Neither owes Milly another visit. Save familiarity, private jokes and references to earlier conversations for characters who have earned them.
+
 - **Make the exchange clear on the first read.** Include the situation in the spoken lines, even with narration off. Read each question together with its answer. A player should be able to tell what they're agreeing to, who is involved and why it matters. Put a clue in a reply only after the character has learned it.
 - **Give the player a reason to choose each line.** At Farley's table, sharing supper with a hungry guest, finding him work and giving him a chance to sneak a slice of pie express three different ideas about helping. Give each one its own response. Let the NPC disagree when it suits them.
 - Use everyday words for the important details. A speaker's accent, trade and old grudges can come through in the rest of the exchange. If a line takes two readings to understand, simplify it.
@@ -106,6 +109,9 @@ For every quest an NPC would care about, consider all four:
 Tag fresh reactions `tags = { "news" }`: they open the full conversation on an otherwise compact repeat visit. Quest references use `TODO_QUEST("Exact Title")` until capture data gives the ID; `import_capture.py --resolve` swaps them.
 
 ## 7. Repeat visits
+
+- Use `questReady` for optional remarks about a finished objective. Keep the normal hand-in available before and after a remark. If the NPC has an in-progress reminder, exclude the ready state from it because `questActive` also matches ready quests.
+- A casual callback can use `once = true`, `npcFlagBefore` and `priority = 32`. That places it below ordinary quest lines. Leave off the news tag so it won't reopen the full window on a quick trip to a vendor.
 
 - `greetings` are the compact-bar lines: short, varied, can carry conditions (quest progress, standing, time of day).
 - Service NPCs (vendors, trainers, flight masters, bankers, stable masters) default to compact. They should still have one or two lines that make the full conversation worth opening.

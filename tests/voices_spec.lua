@@ -44,14 +44,70 @@ local function row(s, field)
 end
 
 describe("In Your Own Words", function()
+  -- These are optional comments to the quest giver. The game alone takes
+  -- the items and completes the quest through its original hand-in row.
+  for _, case in ipairs({
+    { 1, "mcbride", "Kobold Camp Cleanup" },
+    { 1, "milly", "Milly's Harvest" },
+    { 2, "sten", "Dwarven Outfitters" },
+    { 3, "dirania", "A Friend in Need" },
+    { 4, "thazzril", "Lazy Peons" },
+    { 5, "hawkwind", "Rite of Strength" },
+    { 6, "gretchen", "The Chill of Death" },
+    { 6, "sarvis", "The Mindless Ones" },
+  }) do
+    it(case[3] .. " leaves the hand-in available before and after one optional reply", function()
+      local home, key, title = unpack(case)
+      local ns = boot(homes[home])
+      local quest = { title = title, ready = false }
+      Mock.state.questLog[9007] = quest
+      local function options(s)
+        local reports, handIn = {}, nil
+        for i, entry in ipairs(s.choiceEntries) do
+          local fx = entry.choice.fx
+          if fx and fx.npcFlag == key .. "_report" then reports[#reports + 1] = i end
+          if entry.game and entry.game.questID == 9007 then handIn = i end
+        end
+        return reports, handIn
+      end
+      local s = visit(ns, key)
+      eq(#options(s), 0)
+      -- A personal answer is due, but the current job comes first.
+      for _, line in ipairs(s.nodeDef.lines) do
+        if line.when and line.when.npcFlagBefore and line.id:match("^voice_") then
+          s.mem.flags[line.when.npcFlagBefore] = Mock.state.now
+          break
+        end
+      end
+      quest.ready = true
+      Mock.state.gossipActive = { { title = title, questID = 9007, isComplete = true } }
+      s = visit(ns, key)
+      local reports, handIn = options(s)
+      eq(#reports, 2)
+      ok(ns.UI.Dialogue.Frame().buttons[handIn]:IsShown())
+      ok(ns.Data.lines[s.lastLine].when.questReady)
+      local choice = s.choiceEntries[reports[2]].choice
+      ns.UI.Dialogue.Click(reports[2])
+      eq(s.lastText, choice.reply)
+      reports, handIn = options(s)
+      eq(#reports, 0)
+      ok(ns.UI.Dialogue.Frame().buttons[handIn]:IsShown())
+      eq(ns.Compat.QuestState(9007), "ready")
+      eq(#options(visit(ns, key)), 0)
+    end)
+  end
+
   for _, home in ipairs(homes) do
     it(home[2] .. " offers three public answers, a personal answer and a silent way back", function()
       local ns = boot(home)
       for key in home[3]:gmatch("%S+") do
         local s = visit(ns, key)
         local def = s.info.def
-        local hook = def.nodes[def.start].choices[1]
-        ok(hook.next:match("^voice_"), key)
+        local hook
+        for _, choice in ipairs(def.nodes[def.start].choices) do
+          if choice.next and choice.next:match("^voice_") then hook = choice; break end
+        end
+        ok(hook, key)
         ok(Loader.ClickReply(ns, hook.next), key)
         local node = s.nodeDef
         contains(s.lastText, node.lines[1].text)
@@ -92,6 +148,19 @@ describe("In Your Own Words", function()
       end
     end)
   end
+
+  it("leaves a casual memory for the next full conversation in compact mode", function()
+    local ns = boot(homes[4])
+    local s = visit(ns, "kaltunk")
+    ok(Loader.ClickReply(ns, "voice_scar"))
+    ns.UI.Dialogue.Click(2)
+    ns.db.settings.openMode = "compact"
+    s = visit(ns, "kaltunk")
+    eq(s.mode, "compact")
+    ok(not ns.char.onceSeen["kaltunk.voice_scar_claim"])
+    ns.Conversation.OpenFull("talk")
+    contains(s.lastText, "vulture accepts your surrender")
+  end)
 
   it("remembers the player's joke after logout, then lets it rest", function()
     local ns = boot(homes[4])

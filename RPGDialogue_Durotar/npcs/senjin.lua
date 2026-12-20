@@ -177,13 +177,13 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "voice_shell_meal", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "gadrin_shell_meal" },
+        { id = "voice_shell_meal", once = true, priority = 32, when = { npcFlagBefore = "gadrin_shell_meal" },
           text = "A crab no bigger than my thumb dragged that fish halfway to the door. Had to help him over the sill." },
-        { id = "voice_shell_watch", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "gadrin_shell_watch" },
+        { id = "voice_shell_watch", once = true, priority = 32, when = { npcFlagBefore = "gadrin_shell_watch" },
           text = "I sat up half the night for a crab. He took hold of my stick and wouldn't give it back." },
-        { id = "voice_shell_invite", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "gadrin_shell_invite" },
+        { id = "voice_shell_invite", once = true, priority = 32, when = { npcFlagBefore = "gadrin_shell_invite" },
           text = "The little fellow came out of his shell when I gave my name. I never did learn how a crab says his." },
-        { id = "voice_shell_song", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "gadrin_shell_song" },
+        { id = "voice_shell_song", once = true, priority = 32, when = { npcFlagBefore = "gadrin_shell_song" },
           text = "I sang the long verse and a little crab came walkin' out. Seems he belongs to the half that sinks the boat." },
         { id = "h_dd_drowned", when = { deathCause = "drowning" },
           text = "You come back to me smellin' of brine, and I know dat look on a face, mon. The water between here and the Echo Isles takes more Darkspear than Zalazane ever did, so don't you try to swim it again without your breath." },
@@ -213,7 +213,7 @@ P:NPC {
         { id = "h_echo", when = { origin = "troll_echo_isles" }, text = "You born on the isles, child, I remember, and you cry the whole way across the water when we leave. Now you come back with a weapon on your back, and Gadrin think maybe the isles be crying for you instead." },
       },
       choices = {
-        { text = "You keep putting that shell back in the sand.", next = "voice_shell",
+        { text = "Is that shell by your door some kind of charm?", next = "voice_shell",
           when = { ["not"] = { npcFlag = "gadrin_shell" } } },
         { text = "What do you make of humans, Master Gadrin?", next = "hu_view" },
         { text = "I've died more than once, Master. Does it change me?", next = "dd_deaths", when = { deaths = { min = 8 } } },

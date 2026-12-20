@@ -364,8 +364,8 @@ P:NPC {
     voice_watch = {
       rotating = true,
       lines = {
-        { id = "voice_watch_ask", narr = "The marshal steadies a bent brass pin with the tip of his thumbnail.",
-          text = "Two families have asked for a guard tonight. One saw a bandit's red scarf in the trees, and the other won't say a word in front of the children. I've one man to send." },
+        { id = "voice_watch_ask", narr = "Dughan moves a brass pin between two farms on his map.",
+          text = "Both, and I've one man to send. One family saw a bandit's red scarf in the trees. The other won't say what's wrong in front of the children." },
       },
       choices = {
         { text = "Send him to the quiet house. I know that sort of silence.", next = "BACK",
@@ -374,8 +374,8 @@ P:NPC {
         { text = "Let the bandits settle in at the first farm. Then grab the whole lot.", next = "BACK",
           reply = "And if they're comfortable enough to go inside? You can set a snare with your own family in it if you like.",
           fx = { affinity = -1, trait = { cruel = 1 }, npcFlag = { set = { "dughan_watch", "dughan_watch_bait" } } } },
-        { text = "You've got two men, Marshal. Give me the pin and buckle your sword on.", next = "BACK",
-          reply = "You can put that pin right back. I know the way to both farms, and I can still do up my own belt.",
+        { text = "I count two guards, Marshal. Your sword still fits that belt, doesn't it?", next = "BACK",
+          reply = "It does, and I can still buckle it myself. I'll take the house with the children.",
           fx = { affinity = 1, trait = { stern = 1 }, npcFlag = { set = { "dughan_watch", "dughan_watch_marshal" } } } },
         { text = "I'd look for a boot print before I sent anyone chasing scarves.", next = "BACK", when = { class = "HUNTER" },
           reply = "Then you'll appreciate this. The boy who saw it says the same branch was red the day before, in the same wind.",
@@ -385,13 +385,13 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "voice_watch_children", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "dughan_watch_children" },
+        { id = "voice_watch_children", once = true, priority = 32, when = { npcFlagBefore = "dughan_watch_children" },
           text = "The little girl let our man in by the dairy door. She'd put a stool up against the latch so she could reach." },
-        { id = "voice_watch_bait", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "dughan_watch_bait" },
+        { id = "voice_watch_bait", once = true, priority = 32, when = { npcFlagBefore = "dughan_watch_bait" },
           text = "That family slept in the barn. I've had your little plan going through my head every time I pass it." },
-        { id = "voice_watch_marshal", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "dughan_watch_marshal" },
+        { id = "voice_watch_marshal", once = true, priority = 32, when = { npcFlagBefore = "dughan_watch_marshal" },
           text = "Farley says I walked past his door at dawn with straw in my hair. One word from you and you're on stable duty." },
-        { id = "voice_watch_trail", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "dughan_watch_trail" },
+        { id = "voice_watch_trail", once = true, priority = 32, when = { npcFlagBefore = "dughan_watch_trail" },
           text = "I sent a tracker round by daylight. That scarf had been tied to a branch to frighten birds off the peas." },
         { id = "hum_h1", when = { race = "Human" },
           text = "Our own folk don't need Goldshire explained to them, and that's a mercy, because I've no time to explain it. Tell me what you need, and tell me straight, the way we do in Elwynn." },
@@ -470,7 +470,7 @@ P:NPC {
         { id = "h_tone_blunt", when = { chance = 0.5, tone = "blunt" }, text = "You've a short way of talking, friend. I'll answer, but I earned this rank the hard way, and a 'Marshal' now and then wouldn't hurt." },
       },
       choices = {
-        { text = "Marshal, why keep moving that pin between two farms on your map?", next = "voice_watch",
+        { text = "Which of those two farms needs a guard, Marshal?", next = "voice_watch",
           when = { ["not"] = { npcFlag = "dughan_watch" } } },
         { text = { normal = "McBride's kobolds won't trouble Northshire for a while, Marshal.",
                  polite = "If it pleases you, Marshal, McBride's kobolds won't trouble Northshire for a while.",

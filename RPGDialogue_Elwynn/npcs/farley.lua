@@ -181,13 +181,13 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "voice_supper_company", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "farley_supper_company" },
+        { id = "voice_supper_company", once = true, priority = 32, when = { npcFlagBefore = "farley_supper_company" },
           text = "He came in early to ask whether you'd be eating here again. I've left the window table clear." },
-        { id = "voice_supper_work", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "farley_supper_work" },
+        { id = "voice_supper_work", once = true, priority = 32, when = { npcFlagBefore = "farley_supper_work" },
           text = "The mugs are spotless, if you'd care to inspect them. He sings the whole time he works, all three verses of everything." },
-        { id = "voice_supper_theft", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "farley_supper_theft" },
+        { id = "voice_supper_theft", once = true, priority = 32, when = { npcFlagBefore = "farley_supper_theft" },
           text = "My pie dish turned up on the step, scrubbed clean. Whoever stole supper has better manners than half my paying guests." },
-        { id = "voice_supper_mistake", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "farley_supper_mistake" },
+        { id = "voice_supper_mistake", once = true, priority = 32, when = { npcFlagBefore = "farley_supper_mistake" },
           text = "You played the fish business so well, the cook's been up at Crystal Lake every morning since." },
         { id = "dd_escape", tags = { "news" }, when = { questDone = TODO_QUEST("The Escape") },
           text = "The whole common room says the Maclure girl and the Stonefield boy have run off together, and that somebody with a steady hand helped them. I'm not asking who, but I did notice you came in smiling." },

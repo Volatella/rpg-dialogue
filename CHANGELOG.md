@@ -4,7 +4,8 @@ All notable changes to RPG Dialogue. The core and each content pack get their ow
 
 ## 0.140.0 (2026-12-20): In Your Own Words
 
-- **24 new conversations across six starting regions.** Tell McBride you're scared too, talk your way out of Grosk's pepper stew or sit by the fire with Gretchen. Each person remembers your answer and brings it up on a later visit.
+- **Eight quests offer two optional replies each at turn-in.** Ask Milly where she wants the crates or suggest she grow something lighter next year. You get an answer right away and can still turn in the quest as usual.
+- **24 new conversations across six starting regions.** Tell McBride you're scared too, talk your way out of Grosk's pepper stew or sit by the fire with Gretchen. If you visit again, casual memories give way to quest updates and leave compact mode alone.
 - Choose from three replies in each scene. Your class, race or profession can open a fourth. Each of the 96 replies has its own immediate answer and a later reaction. You can also step away and decide later.
 - Ask familiar questions again to hear a new detail. Everyday conversations about work, advice, rumors and personal stories have fresh replies, including 48 reactions specific to the speaker's race.
 - **All ten inn mysteries** let you bring up evidence you've actually heard. The innkeeper responds to that detail. Stories keeps the exchange you chose, including the original wording of older decisions.

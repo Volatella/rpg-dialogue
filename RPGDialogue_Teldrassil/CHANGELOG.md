@@ -3,6 +3,7 @@
 The pack's own version is `version` in `pack.lua`; bump both together.
 
 ## 1.51.0 (2026-12-20): In Your Own Words
+- Tell Dirania that Iverron is alive or ask her how to make the antidote right away.
 - Share a path with a spider, help Dirania practice a scolding, catch Syral drawing during a meeting or listen to Keldamyr's roof sing. Your answer follows you into a later conversation.
 
 ## 1.50.0 (2026-12-19): Words in Their Own Mouths

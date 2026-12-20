@@ -941,13 +941,13 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "voice_spoon_dare", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "grosk_spoon_dare" },
+        { id = "voice_spoon_dare", once = true, priority = 32, when = { npcFlagBefore = "grosk_spoon_dare" },
           text = "There you are. Another traveler wants the bowl you asked for, and I've told him he can wait until it cools." },
-        { id = "voice_spoon_milk", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "grosk_spoon_milk" },
+        { id = "voice_spoon_milk", once = true, priority = 32, when = { npcFlagBefore = "grosk_spoon_milk" },
           text = "I charge for milk now. Every time I pour a cup I think of you with great affection." },
-        { id = "voice_spoon_no", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "grosk_spoon_no" },
+        { id = "voice_spoon_no", once = true, priority = 32, when = { npcFlagBefore = "grosk_spoon_no" },
           text = "You can have a seat in the kitchen again. I've had enough of watching grown orcs weep over supper." },
-        { id = "voice_spoon_frost", once = true, tags = { "news" }, priority = 90, when = { npcFlagBefore = "grosk_spoon_frost" },
+        { id = "voice_spoon_frost", once = true, priority = 32, when = { npcFlagBefore = "grosk_spoon_frost" },
           text = "I've had a request for your ice trick. Would it work on a whole cask of ale?" },
         { id = "h_dd_benedict", tags = { "news" }, when = { killed = { name = "Benedict" } },
           text = "The grunts came in last night drinking to Lieutenant Benedict's death, and your name kept coming up between rounds. I can't tell if that makes you a hero or the reason my ale ran dry, but in an inn it's the same thing." },

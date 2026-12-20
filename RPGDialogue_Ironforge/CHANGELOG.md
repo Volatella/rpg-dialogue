@@ -3,6 +3,7 @@
 The pack's own version is `version` in `pack.lua`; bump both together.
 
 ## 1.61.0 (2026-12-20): In Your Own Words
+- When the wolf meat is ready, ask Sten about the fit of your gloves or tell him who hunted whom.
 - Decide who deserves Sten's letter, propose a toast at Belm's inn, listen to Ozzie's invention or help Shelby outwit a ram. Each of them remembers your answer.
 
 ## 1.60.0 (2026-12-19): Words in Their Own Mouths
