@@ -27,6 +27,17 @@ function M.News(key)
   end
 end
 
+-- A player can only cite a witness after the second question. Once settled,
+-- use the recorded version, so older journals keep their original exchange.
+function M.Wording(e, rec)
+  if e.heard then
+    if rec.ending then return rec.cited and e.heard or e end
+    local account = rec.accounts[e.npc]
+    if account and account.detail then return e.heard end
+  end
+  return e
+end
+
 local function choices(def, key, ctx, env, out)
   local id = def.id
   local rec = ns.char.mysteries[id]
@@ -55,7 +66,7 @@ local function choices(def, key, ctx, env, out)
       if count >= 1 then add("recap", ns.L.MYSTERY_RECAP, nil, true) end
     elseif count >= 2 then
       for _, e in ipairs(def.endings) do
-        if not e.all or count == #def.witnesses then add("settle", e.text, e.id) end
+        if not e.all or count == #def.witnesses then add("settle", M.Wording(e, rec).text, e.id) end
       end
       if missing then add("lead", ns.L.MYSTERY_LEAD:format(missing.name), missing.npc) end
       add("wait", ns.L.MYSTERY_WAIT)
@@ -87,7 +98,11 @@ function M.Act(entry, env)
   local id, action = entry.mystery, entry.action
   local valid
   for _, step in ipairs(M.ChoicesFor(key, env.ctx, env)) do
-    if step.mystery == id and step.action == action and step.answer == entry.answer then valid = true; break end
+    if step.mystery == id and step.action == action and step.answer == entry.answer then
+      if action == "settle" and (not entry.choice or entry.choice.text ~= step.choice.text) then return end
+      valid = true
+      break
+    end
   end
   if not valid then return end
   local now = ns.Compat.Now()
@@ -121,10 +136,12 @@ function M.Act(entry, env)
     return def.later
   elseif action == "settle" then
     local e = def._endings[entry.answer]
+    local words = M.Wording(e, rec)
+    rec.cited = words == e.heard or nil
     rec.ending, rec.done = e.id, now
     ns.Effects.Apply(e.fx, env)
     ns.Effects.Journal(e.journal, env.ctx, env)
-    return e.reply
+    return words.reply
   elseif action == "follow" then
     rec.followed = now
     return def._endings[rec.ending].echo.reply

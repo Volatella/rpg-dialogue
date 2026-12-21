@@ -261,7 +261,7 @@ function Conv.Start(kind, unit, interactionName)
         s.faded = true
         ns.UI.Blocker.Cover(frame)
       end
-      if s.nodeDef then View(s).SetChoices(Conv.BuildChoices(s.nodeDef, s.node == ((s.info.def and s.info.def.start) or "hello"))) end
+      if s.nodeDef then View(s).SetChoices(Conv.BuildChoices(s.nodeDef)) end
     end
     -- A quest was just accepted, declined or handed in from the box and the game reopened
     -- the NPC's menu: back to the conversation where it was, with their options refreshed,
@@ -271,7 +271,7 @@ function Conv.Start(kind, unit, interactionName)
       if Conv.KeepPages(s) then s.following = true end
       adoptWindow(s)
       local v = s.lastView
-      v.choices = Conv.BuildChoices(s.nodeDef, s.node == ((s.info.def and s.info.def.start) or "hello"))
+      v.choices = Conv.BuildChoices(s.nodeDef)
       v.said = nil
       present(s, v)
       return
@@ -283,7 +283,7 @@ function Conv.Start(kind, unit, interactionName)
       s.duiQuest = nil
       s.mode = "full"
       local v = s.lastView
-      v.choices = Conv.BuildChoices(s.nodeDef, s.node == ((s.info.def and s.info.def.start) or "hello"))
+      v.choices = Conv.BuildChoices(s.nodeDef)
       v.said = nil
       present(s, v)
       return
@@ -791,6 +791,34 @@ function Conv.IdentityTag(when, ctx)
   return nil
 end
 
+-- Old packs wrote menu controls as speech. Only collapse bare, exact matches.
+-- BACK can also deliver a promise, a rebuke, a skill check or a journal entry.
+local backLabels = {
+  ["[Back]"] = true,
+  ["Let me take this in another direction."] = true,
+  ["I'd like to talk about something else."] = true,
+  ["Can we turn to something else?"] = true,
+  ["I have another question for you."] = true,
+  ["Let me ask you about something else."] = true,
+  ["Let's speak of something else for a moment."] = true,
+  ["I had something else on my mind."] = true,
+  ["I would rather hear about something else."] = true,
+  ["Let me ask about something else."] = true,
+  ["Let's talk about something else."] = true,
+  ["Let me ask something else."] = true,
+  ["I'll ask about something else."] = true,
+  ["Let's talk of something else."] = true,
+  ["Let's speak of something else."] = true,
+}
+
+local function silentBack(choice)
+  if choice.next ~= "BACK" or not backLabels[choice.text] then return false end
+  for key in pairs(choice) do
+    if key ~= "text" and key ~= "next" then return false end
+  end
+  return true
+end
+
 local function choiceLabel(entry)
   local choice = entry.choice
   local s0 = Conv.session
@@ -967,7 +995,7 @@ function Conv.ShowNode(nodeId, reply, replyNarr)
   s.said = nil
   present(s, {
     name = Ins and Ins.Name(info.name, env.seed) or info.name, subtitle = info.subtitle, unit = s.unit,
-    text = body, linkedText = linked, narr = narr, choices = Conv.BuildChoices(node, isStart),
+    text = body, linkedText = linked, narr = narr, choices = Conv.BuildChoices(node),
     said = (ns.db.settings.echoReply ~= false) and said or nil,
     lineGid = winner and winner.gid, canAsk = ns.Topics and ns.Topics.Any(),
     askCount = ns.Topics and ns.Topics.Count(), disposition = Conv.DispositionView(s),
@@ -990,8 +1018,11 @@ C.TTSEvents(ns.On)
 -- they come a page at a time (s.replyPage) with a "more" row before the exits, which shows
 -- the next page (the last wraps to the first). Paging is not a choice: nothing is said,
 -- visited, counted or shifted, and the NPC's line stays as it is.
-function Conv.BuildChoices(node, isStart)
+function Conv.BuildChoices(node)
   local s = Conv.session
+  -- Rebuilding after directions, opinions or paging must keep the same story
+  -- options as the original page, including a custom start node.
+  local isStart = s.node == ((s.info.def and s.info.def.start) or "hello")
   local ctx, env = s.ctx, s.env
   local entries = {}
   -- Just answered something: what the player can say back comes first (0.82.0).
@@ -1022,8 +1053,9 @@ function Conv.BuildChoices(node, isStart)
   local opts = { visited = s.visited, explored = explored, hubs = hubs, rotating = rotating, stance = stances and stances[s.node] }
   opts.max, opts.page = math.max(2, Engine.MAX_CHOICES - #entries), s.replyPage
   local page, pages = Engine.Choices(node, ctx, env, opts)
-  local more = pages > 1 and { choice = { text = L.MORE_REPLIES }, more = pages, isStart = isStart } or nil
+  local more = pages > 1 and { choice = { text = L.MORE_REPLIES }, more = pages } or nil
   for _, e in ipairs(page) do
+    if silentBack(e.choice) then e.back = true end
     if more and e.exit then entries[#entries + 1] = more; more = nil end
     entries[#entries + 1] = e
   end
@@ -1050,8 +1082,9 @@ function Conv.LabelChoices(s)
     if entry.game then
       choices[i] = { text = entry.choice.text, game = true, gap = entry.firstGame and i > 1, icon = entry.choice.icon }
     else
+      local control = entry.back and L.BACK or entry.more and L.MORE_REPLIES
       choices[i] = {
-        text = Conv.Slur(choiceLabel(entry), ctx.drunk, env.seed + i),
+        text = control or Conv.Slur(choiceLabel(entry), ctx.drunk, env.seed + i),
         locked = entry.locked, special = entry.choice and Engine.IsSpecial(entry.choice),
         explored = entry.explored, view = entry.view and true or nil,
       }
@@ -1108,7 +1141,7 @@ function Conv.Choose(index)
     Conv.Log("you", entry.choice.text)
     Conv.Log("npc", text)
     View(s).ShowAnswer(text, nil, Conv.Hear(text), ns.db.settings.echoReply ~= false and entry.choice.text or nil)
-    View(s).SetChoices(Conv.BuildChoices(s.nodeDef, true))
+    View(s).SetChoices(Conv.BuildChoices(s.nodeDef))
     local J = ns.Journal
     if J and J.IsShown() and J.Current() == "stories" then J.Show("stories", true) end
     return
@@ -1120,7 +1153,11 @@ function Conv.Choose(index)
   if entry.more then
     -- The next page of this node's replies; the same node, nothing said or counted.
     s.replyPage = (s.replyPage or 1) % entry.more + 1
-    View(s).SetChoices(Conv.BuildChoices(s.nodeDef, entry.isStart))
+    View(s).SetChoices(Conv.BuildChoices(s.nodeDef))
+    return
+  end
+  if entry.back then
+    Conv.ShowNode(s.hub or (s.info.def and s.info.def.start) or "hello")
     return
   end
   if entry.view then Conv.SayView(entry.view, entry.topic); return end
@@ -1128,7 +1165,7 @@ function Conv.Choose(index)
   if entry.whereMore then Conv.AskWhere((s.wherePage or 0) + 1); return end
   if entry.whereDone then
     s.wherePage = nil
-    View(s).SetChoices(Conv.BuildChoices(s.nodeDef, false))
+    View(s).SetChoices(Conv.BuildChoices(s.nodeDef))
     return
   end
   if entry.action then
@@ -1393,7 +1430,7 @@ end
 
 -- "Where is...?" (Daggerfall-style): a lead-in, then the town's places and people as
 -- replies, a page at a time. Picking one gives the way there (and a TomTom waypoint when
--- TomTom is loaded); "That's all I needed." goes back to the conversation.
+-- TomTom is loaded). Back restores the conversation.
 function Conv.AskWhere(page)
   local s = Conv.session
   if not s then return end
@@ -1494,7 +1531,7 @@ function Conv.Ask(topic)
     if s.mem then s.mem.nodes = s.mem.nodes or {}; s.mem.nodes[nextId] = true end
     if node.hub then s.hub = nextId end
     s.viewTopic = nil
-    View(s).SetChoices(Conv.BuildChoices(node, false))
+    View(s).SetChoices(Conv.BuildChoices(node))
   elseif w and not brushoff and ns.db.settings.views ~= false and s.nodeDef then
     -- Speak your mind (0.82.0): a few things to say back to what they just told you.
     s.viewTopic = topic
@@ -1629,7 +1666,7 @@ end
 -- The replies for the current node (plus any views on offer). Inside DialogueUI the topic
 -- list stays open and the views are listed above it.
 function Conv.OfferChoices(s)
-  local choices = Conv.BuildChoices(s.nodeDef, false)
+  local choices = Conv.BuildChoices(s.nodeDef)
   local v = View(s)
   if v.ShowViews then v.ShowViews(choices) else v.SetChoices(choices) end
 end

@@ -2,6 +2,10 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.77.0 (2026-12-20): In Your Own Words
+- All ten inn mysteries let you quote what a witness told you. The innkeeper answers that detail, and Stories remembers the exchange. Cases finished on older versions keep their original wording.
+- The people you ask about work, advice, rumors and personal stories have more ways to answer. A goblin, a night elf and a troll can hear the same remark quite differently.
+
 ## 1.76.0 (2026-12-20): Three Sides to a Story
 - Ten innkeepers and 30 witnesses have new stories to tell. Follow the clues in any order, compare them at the inn and hear the consequences of each of the 30 endings.
 - **Fully restart the game** to load the new `mysteries.lua` file.

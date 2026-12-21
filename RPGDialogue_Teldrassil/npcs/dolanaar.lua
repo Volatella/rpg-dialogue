@@ -933,8 +933,38 @@ P:NPC {
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
+    voice_margin = {
+      rotating = true,
+      lines = {
+        { id = "voice_margin_ask", narr = "Syral folds the bottom edge of the order over a surprisingly good likeness of Zenn Foulhoof.",
+          text = "The Council made me sit through the list of charges against Zenn Foulhoof three times. By the third reading I'd drawn him a hat. What would you put on his head?" },
+      },
+      choices = {
+        { text = "Give him antlers. Let's see him get through his own front door.", next = "BACK",
+          reply = "He would have to turn sideways and stoop. Thank you, I can see precisely how to draw that.",
+          fx = { affinity = 1, trait = { witty = 1 }, npcFlag = { set = { "syral_margin", "syral_margin_antlers" } } } },
+        { text = "Write the charges above him. I'd like to know what he's done.", next = "BACK",
+          reply = "As would the next three people who have to read this. Leave me a little room above the horns.",
+          fx = { affinity = 1, trait = { stern = 1 }, npcFlag = { set = { "syral_margin", "syral_margin_charge" } } } },
+        { text = "A crown of briars, pulled down tight over his ears.", next = "BACK",
+          reply = "I was trying to stay awake. If I wanted to see him suffer, I would ask him to sit through the reading.",
+          fx = { affinity = -1, trait = { cruel = 1 }, npcFlag = { set = { "syral_margin", "syral_margin_crown" } } } },
+        { text = "A very small owl, looking down at him in judgment.", next = "BACK", when = { class = "DRUID" },
+          reply = "I knew a druid would understand. Can you hold your head at that angle for a moment longer?",
+          fx = { affinity = 1, trait = { witty = 1 }, npcFlag = { set = { "syral_margin", "syral_margin_bird" } } } },
+        { text = "[Back]", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
+        { id = "voice_margin_antlers", once = true, priority = 32, when = { npcFlagBefore = "syral_margin_antlers" },
+          text = "I had to hide the drawing inside a very dull report. Somebody has since added a door." },
+        { id = "voice_margin_charge", once = true, priority = 32, when = { npcFlagBefore = "syral_margin_charge" },
+          text = "The charges fit on one line in the end. I wish I could say the same for his excuses." },
+        { id = "voice_margin_crown", once = true, priority = 32, when = { npcFlagBefore = "syral_margin_crown" },
+          text = "I cut your crown out of the margin. I found I didn't much care to look at it while I ate." },
+        { id = "voice_margin_bird", once = true, priority = 32, when = { npcFlagBefore = "syral_margin_bird" },
+          text = "The owl was recognized at once. I have been asked, very politely, to change the beak." },
         { id = "o_fandral_doubt", tags = { "news" }, when = { opinion = { topic = "fandral", stance = "doubt" } },
           text = "Word is you'd follow neither the High Priestess nor the Archdruid. Keep thinking for yourself; the Council could use more of it." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "The Council's orders are mostly for blades and bows, priest, but there is always someone on the list who needs mending more than fighting." },
@@ -954,14 +984,17 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Welcome, shaman. I have more orders than hands, and I sort them by which ones will get someone hurt if they wait, so perhaps your spirits can carry one or two." },
       },
       again = {
+        { id = "voice_margin_again", text = "I can give you until the ink dries, provided you keep your fingers off the seal." },
         { id = "h_again", text = "There are always more orders. Ask yours." },
         { id = "h_again2", text = "Tell me what you need, and I'll find you something useful." },
       },
       choices = {
+        { text = "Did the Council order you to draw that little satyr?", next = "voice_margin",
+          when = { ["not"] = { npcFlag = "syral_margin" } } },
         { text = "Should Zenn Foulhoof be allowed to stay?", next = "op_ask" },
-        { text = "What is the Council of the Forest?", next = "council" },
+        { text = "Whose orders am I following when the Council sends you?", next = "council" },
         { text = "Who is Denalan?", next = "denalan", when = { questActive = TODO_QUEST("Denalan's Earth") } },
-        { text = "Who is Zenn Foulhoof?", next = "zenn", when = { any = { { questActive = TODO_QUEST("Seek Redemption!") }, { questActive = TODO_QUEST("Zenn's Bidding") }, { questDone = TODO_QUEST("Zenn's Bidding") } } } },
+        { text = "I've heard several names for Zenn. Which ones has he earned?", next = "zenn", when = { any = { { questActive = TODO_QUEST("Seek Redemption!") }, { questActive = TODO_QUEST("Zenn's Bidding") }, { questDone = TODO_QUEST("Zenn's Bidding") } } } },
         { text = "I'm an herbalist, and the plants here look strange to me.", next = "herbs", when = { profession = "Herbalism" } },
         { text = "Has the Council any orders for a priest?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "I'd hope the Council trusts a paladin's oath, Syral.", next = "xapala", when = { class = "PALADIN" } },
@@ -978,7 +1011,11 @@ P:NPC {
       },
     },
     council = {
-      lines = { { id = "c_default", text = "Those who speak for the forest around Dolanaar. I carry their word to anyone who'll act on it." } },
+      lines = {
+        { id = "c_default", key = true, text = "The Council speaks for the forest around Dolanaar. I carry their orders so the people who protect these woods can stay at their posts." },
+        { id = "c_default_more", once = true, when = { heardLine = "syral.c_default" },
+          text = "The people charged with protecting the forest around Dolanaar sit on the Council. I carry their orders, and most days I hear your objections before they do." },
+      },
       choices = {
         { text = "Who sits on it?", next = "council2" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -993,7 +1030,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     zenn = {
-      lines = { { id = "z_default", text = "A satyr by the road who asks young ones for favours and calls it business. The Council keeps track of who helps him." } },
+      lines = { { id = "z_default", text = "I'd call him a cheat. He's the satyr by the road who talks young travelers into doing him favors. The Council keeps track of who helps him." } },
       choices = {
         { text = "I helped him. I didn't know.", next = "zenn2", when = { questDone = TODO_QUEST("Zenn's Bidding") } },
         { text = "I'll stay away from him.", next = "BACK", reply = "Wise, and the Council will be glad of it. He is not worth the trouble.", fx = { affinity = 1, align = { order = 1 } } },
@@ -1169,8 +1206,38 @@ P:NPC {
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
+    voice_roof = {
+      rotating = true,
+      lines = {
+        { id = "voice_roof_ask", narr = "A long, low note trembles in the rafters. Keldamyr holds up one finger.",
+          text = "Listen to the wind. When it whistles through the roof, something at the far end of the hall answers. A guest swears she knew that tune as a child, long before this tree grew." },
+      },
+      choices = {
+        { text = "I know the next note, and I couldn't tell you how.", next = "BACK",
+          reply = "Would you hum it for me? I have been waiting for the wind to rise again, and the trees have gone quite still.",
+          fx = { affinity = 1, trait = { reserved = 1 }, npcFlag = { set = { "keldamyr_roof", "keldamyr_roof_lullaby" } } } },
+        { text = "Leave a cup out for the singer. I'd hate to offend a spirit.", next = "BACK",
+          reply = "I can spare a little tea. Would you set it on the sill while I fasten the shutter?",
+          fx = { affinity = 1, trait = { pious = 1 }, npcFlag = { set = { "keldamyr_roof", "keldamyr_roof_ghost" } } } },
+        { text = "I bet you a night's sleep it's a crack in the shutter.", next = "BACK",
+          reply = "You have excellent ears. I shall wedge a cloth in the crack, though I fear I have just lost a customer upstairs.",
+          fx = { trait = { skeptical = 1 }, npcFlag = { set = { "keldamyr_roof", "keldamyr_roof_repair" } } } },
+        { text = "We used to sing that crossing the water to Auberdine.", next = "BACK", when = { race = "NightElf" },
+          reply = "Of course, the stroke of the oars gives it the beat I was missing. Will you tap it out for me once?",
+          fx = { affinity = 1, trait = { curious = 1 }, npcFlag = { set = { "keldamyr_roof", "keldamyr_roof_shore" } } } },
+        { text = "[Back]", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
+        { id = "voice_roof_lullaby", once = true, priority = 32, when = { npcFlagBefore = "keldamyr_roof_lullaby" },
+          text = "I hummed your note while I was sweeping and a guest sang a whole verse over it. The words were about the sea." },
+        { id = "voice_roof_ghost", once = true, priority = 32, when = { npcFlagBefore = "keldamyr_roof_ghost" },
+          text = "The tea was gone by morning. There were two perfect little paw prints on the rim of the cup." },
+        { id = "voice_roof_repair", once = true, priority = 32, when = { npcFlagBefore = "keldamyr_roof_repair" },
+          text = "I mended the shutter. The guest above it has asked if she might have the old one back." },
+        { id = "voice_roof_shore", once = true, priority = 32, when = { npcFlagBefore = "keldamyr_roof_shore" },
+          text = "An old boatman heard me singing your tune. It seems I have been asking the starboard side to row backwards." },
         { id = "h_dd_ursal", tags = { "news" }, when = { questDone = TODO_QUEST("Ursal the Mauler") }, text = "Athridas sat by my fire last night longer than he has in a year, and he told me Ursal the Mauler is dead. He said a traveler did it, and from the way he described you, I think that traveler is standing at my counter." },
         { id = "h_dd_melenas", tags = { "news" }, when = { questDone = TODO_QUEST("Twisted Hatred") }, text = "Tallonkai carried that satyr's head through half of Dolanaar before anyone could talk him out of it, which is not like him at all. The Sentinels drank to whoever brought down Lord Melenas, and I gather it was you." },
         { id = "h_dd_deaths", when = { deaths = { min = 8 } }, text = "I would guess you have woken at the spirit healer's feet more than once, friend. Sit by the fire, and don't tell me how many times, because I would only worry." },
@@ -1196,13 +1263,16 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "You're far from home, shaman. Sit and have some tea, for nobody here will ask why you look tired, and your spirits may rest beneath the leaves as well." },
       },
       again = {
+        { id = "voice_roof_again", text = "There's a seat over here where the draught won't find you." },
         { id = "h_again", text = "Anything else I can do for you? There's tea, if you'd like some, though I'd skip the moonberry; it's gone a bit fizzy." },
       },
       choices = {
+        { text = "Does the roof always sing like that?", next = "voice_roof",
+          when = { ["not"] = { npcFlag = "keldamyr_roof" } } },
         { text = "I take it you heard about Ursal.", next = "dd_ursal", when = { questDone = TODO_QUEST("Ursal the Mauler") } },
         { text = "Make this my home.", next = "BUSINESS" },
-        { text = "Who stops at your inn?", next = "inn" },
-        { text = "I'd guess you hear all the road's news in here.", next = "road" },
+        { text = "Who else comes here looking for a quiet corner?", next = "inn" },
+        { text = "What are they whispering over their cups today?", next = "road" },
         { text = "Is a mage welcome under your roof?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Do many warriors stop here on the way to Darnassus?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Do hunters stay at the inn, or sleep in the woods?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
@@ -1218,7 +1288,9 @@ P:NPC {
     },
     inn = {
       lines = {
-        { id = "i_guests", text = "Young elves on their way to Darnassus, Sentinels off watch, and now and then a druid who forgets to change back before coming in. I've learned to keep the door wide." },
+        { id = "i_guests", key = true, text = "Young elves on their way to Darnassus, Sentinels off watch, and the occasional druid who forgets to turn back into an elf before coming in. I've learned to keep the door wide." },
+        { id = "i_guests_more", once = true, when = { heardLine = "keldamyr.i_guests" },
+          text = "The Sentinels like the corner by the fire after a watch. The young ones on their way to Darnassus sit close enough to hear every word." },
       },
       choices = {
         { text = "A druid, forgetting?", next = "druids_k" },
@@ -1230,7 +1302,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     road = {
-      lines = { { id = "r_default", text = "The Gnarlpine grow bolder every week, and that's most of the news. Ask any Sentinel resting by the fire, and she'll tell you plainly." } },
+      lines = { { id = "r_default", text = "The Gnarlpine furbolgs are getting bolder by the week. The Sentinels by the fire have been comparing notes about the roads, and I've seen very little tea go down." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     ne_old = {

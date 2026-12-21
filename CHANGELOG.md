@@ -2,6 +2,16 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.140.0 (2026-12-20): In Your Own Words
+
+- **Eight quests offer two optional replies each at turn-in.** Ask Milly where she wants the crates or suggest she grow something lighter next year. You get an answer right away and can still turn in the quest as usual.
+- **24 new conversations across six starting regions.** Tell McBride you're scared too, talk your way out of Grosk's pepper stew or sit by the fire with Gretchen. If you visit again, casual memories give way to quest updates and leave compact mode alone.
+- Choose from three replies in each scene. Your class, race or profession can open a fourth. Each of the 96 replies has its own immediate answer and a later reaction. You can also step away and decide later.
+- Ask familiar questions again to hear a new detail. Everyday conversations about work, advice, rumors and personal stories have fresh replies, including 48 reactions specific to the speaker's race.
+- **All ten inn mysteries** let you bring up evidence you've actually heard. The innkeeper responds to that detail. Stories keeps the exchange you chose, including the original wording of older decisions.
+- **[Back]** and **[More replies]** keep simple navigation out of your character's speech and history. Asking for directions or offering an opinion no longer hides stories and favors on the opening page.
+- Updating from 0.139.0 adds no new game files. If you're coming from 0.138.0 or earlier, fully restart the game after installing.
+
 ## 0.139.0 (2026-12-20): Three Sides to a Story
 
 - **Ten inn mysteries** bring 40 people into conversation. Ask Belm in Kharanos about the knocking under the floorboards, or Renee in Brill why a guest has paid for the same room twice. Both factions can also investigate in Booty Bay and Gadgetzan.

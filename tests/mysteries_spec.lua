@@ -116,8 +116,10 @@ describe("Inn mysteries", function()
           ok(not find(s, "lead", last.npc))
         end
         local before, affinity = #ns.char.journal, s.mem.affinity
+        local words = rec.accounts[e.npc] and e.heard or e
         local reply, row = pick(ns, "settle", e.id)
-        eq(reply, e.reply)
+        eq(row.choice.text, words.text)
+        eq(reply, words.reply)
         eq(rec.ending, e.id)
         eq(ns.Mysteries.Act(row, s.env), nil)
         eq(#ns.char.journal, before + 1)
@@ -125,9 +127,9 @@ describe("Inn mysteries", function()
         local townId, change = next(e.fx.standing)
         eq(ns.char.towns[townId].value, change)
         contains(ns.Journal.Text("chronicle"), e.journal.first)
-        page = ns.Journal.Text("stories", e.text)
+        page = ns.Journal.Text("stories", words.text)
         contains(page, first.detail)
-        contains(page, e.reply)
+        contains(page, words.reply)
         ok(not page:find(e.echo.text, 1, true))
         if branch ~= 3 then ok(not page:find(last.detail, 1, true)) end
         eq(ns.Mysteries.News(e.npc), e.echo)
@@ -144,6 +146,50 @@ describe("Inn mysteries", function()
 end)
 
 describe("Evidence and return visits", function()
+  it("restores the story after directions and views only on the opening page", function()
+    local ns, def = boot(towns[5], true)
+    local C = ns.Conversation
+    local s = meet(ns, def.host)
+    local function directions()
+      C.Ask("whereis")
+      for i, entry in ipairs(s.choiceEntries) do
+        if entry.whereDone then C.Choose(i); return end
+      end
+      error("missing return from directions")
+    end
+    directions()
+    ok(find(s, "hear"))
+    s.viewTopic = "advice"
+    C.OfferChoices(s)
+    ok(find(s, "hear"))
+    C.ShowNode("voice_spoon")
+    directions()
+    ok(not find(s, "hear"))
+    eq(s.node, "voice_spoon")
+  end)
+
+  it("only cites complete accounts and preserves the original dialogue of old saves", function()
+    local ns, def = boot(towns[7], true)
+    local rec = start(ns, def)
+    local e = def.endings[1]
+    interview(ns, def.witnesses[2])
+    interview(ns, def.witnesses[3])
+    meet(ns, e.npc)
+    pick(ns, "ask")
+    local s = meet(ns, def.host)
+    pick(ns, "weigh")
+    local _, old = find(s, "settle", e.id)
+    eq(old.choice.text, e.text)
+    rec.accounts[e.npc].detail = Mock.state.now
+    eq(ns.Mysteries.Act(old, s.env), nil)
+    eq(rec.ending, nil)
+    rec.ending, rec.done = e.id, Mock.state.now
+    local page = ns.Journal.Text("stories", def.title)
+    contains(page, e.text)
+    contains(page, e.reply)
+    ok(not page:find(e.heard.reply, 1, true))
+  end)
+
   it("requires a willing, eligible player and accepts the same request on a later visit", function()
     local ns, def = boot(towns[1])
     local player = Mock.state.units.player
@@ -199,7 +245,8 @@ describe("Evidence and return visits", function()
     pick(ns, "settle", e.id)
     reload("Orgrimmar")
     ns.db.settings.journalVoice = "third"
-    contains(ns.Journal.Text("stories", e.text), "They said,")
+    contains(ns.Journal.Text("stories", e.heard.text), "They said,")
+    contains(ns.Journal.Text("stories", e.heard.text), e.heard.reply)
     eq(ns.Mysteries.News(e.npc)._gid, e.echo._gid)
     reload()
     eq(meet(ns, e.npc).lastText, e.echo.text)

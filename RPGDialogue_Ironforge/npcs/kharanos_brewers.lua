@@ -764,8 +764,38 @@ P:NPC {
         { text = "Can we turn to something else, Ozzie?", next = "BACK" },
       },
     },
+    voice_knob = {
+      rotating = true,
+      lines = {
+        { id = "voice_knob_ask", narr = "Ozzie clamps both hands over a brass cylinder. The ticking continues.",
+          text = "Oh, splendid, you can hear it too! I was beginning to worry about my left ear. Would you mind telling me what happens when I turn this little wheel?" },
+      },
+      choices = {
+        { text = "I'll tell you from outside. How thick is that wall?", next = "BACK",
+          reply = "Eight inches of stone, except where the last wheel went through it. Stand a little to your left, please.",
+          fx = { affinity = 1, trait = { cautious = 1 }, npcFlag = { set = { "dm_ozzie_knob", "dm_ozzie_knob_door" } } } },
+        { text = "Go on, give it a good turn. I'll catch whatever comes off.", next = "BACK",
+          reply = "You'll need both hands for the flywheel. Oh, wait, hang on, I've still got my sleeve in there!",
+          fx = { trait = { brave = 1 }, npcFlag = { set = { "dm_ozzie_knob", "dm_ozzie_knob_faster" } } } },
+        { text = "There's a second tick between the loud ones. Can you hear it?", next = "BACK",
+          reply = "That's my watch! Oh, my goodness, I've spent three days taking this apart to find a fault in my waistcoat.",
+          fx = { affinity = 1, trait = { curious = 1 }, npcFlag = { set = { "dm_ozzie_knob", "dm_ozzie_knob_listen" } } } },
+        { text = "Those gears are turning the wrong way. Give me that wheel.", next = "BACK", when = { profession = "Engineering" },
+          reply = "I copied the plans from their reflection in a copper plate. Oh, of all the mistakes to make twice!",
+          fx = { affinity = 1, trait = { stern = 1 }, npcFlag = { set = { "dm_ozzie_knob", "dm_ozzie_knob_ratchet" } } } },
+        { text = "[Back]", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
+        { id = "voice_knob_door", once = true, priority = 32, when = { npcFlagBefore = "dm_ozzie_knob_door" },
+          text = "I took your point about the wall. The wheel's on the outside now, and I'm coming round to join you." },
+        { id = "voice_knob_faster", once = true, priority = 32, when = { npcFlagBefore = "dm_ozzie_knob_faster" },
+          text = "Razzle's asking whether you'd be willing to catch things on a more regular basis. He can offer you a very handsome pair of mittens." },
+        { id = "voice_knob_listen", once = true, priority = 32, when = { npcFlagBefore = "dm_ozzie_knob_listen" },
+          text = "I've left the watch at home. Would you listen once more, please? I rather liked having a second pair of ears." },
+        { id = "voice_knob_ratchet", once = true, priority = 32, when = { npcFlagBefore = "dm_ozzie_knob_ratchet" },
+          text = "You'll be pleased to know I've stamped LEFT on the new wheel. Could you check which way it's facing?" },
         { id = "h_default", key = true,
           text = "Ozzie Togglevolt, inventor, and that's my partner Razzle muttering at the Recombobulator. We're working on a cure for the sickness that took Gnomeregan, or possibly the recipe for a very powerful rum, and we won't know which until we test it." },
         { id = "h_dayafter", tags = { "news" }, when = { questActive = TODO_QUEST("The Day After") },
@@ -780,14 +810,17 @@ P:NPC {
           text = "You've been fighting the leper gnomes outside Gnomeregan, I can tell; you've got that greenish sort of grime on your boots. I don't blame you, they'll bite, but please remember they were gnomes like me once, and they still might be again." },
       },
       again = {
+        { id = "voice_knob_again", text = "Keep talking at exactly that volume, please. I can hear you over the pump." },
         { id = "h_again", text = "Talk while I tighten this; I can do both at once." },
         { id = "h_again2", text = "The gearbox can wait. No, it can't. Never mind, it'll have to, so let's hear it." },
       },
       choices = {
+        { text = "Am I supposed to be able to hear that ticking?", next = "voice_knob",
+          when = { ["not"] = { npcFlag = "dm_ozzie_knob" } } },
         { text = "I've had to kill a lot of leper gnomes, Ozzie.", next = "dd_oz_leper", when = { killed = { name = "Leper Gnome", min = 30 } } },
-        { text = "What exactly is Gnogaine?", next = "gnogaine" },
+        { text = "What can a bottle of Gnogaine do for a city that size?", next = "gnogaine" },
         { text = "What happened in Gnomeregan?", next = "gnomeregan" },
-        { text = "How do you and Razzle work together?", next = "razzle" },
+        { text = "How do you and Razzle agree on which lever to pull?", next = "razzle" },
         { text = "Can the leper gnomes really be cured?", next = "cure" },
         { text = "I lost my workshop in the city too.", next = "workshop", when = { race = "Gnome" } },
         { text = "Could magic scrub the radiation instead?", next = "magic", when = { class = { "MAGE", "WARLOCK" } } },
@@ -799,7 +832,11 @@ P:NPC {
     },
 
     gnogaine = {
-      lines = { { id = "gn_default", text = "A compound of my own design that soaks up radiation the way a sponge soaks up gravy. Pour it on the fallout and the fallout gets quieter, and if we can get enough of it into the city, the city gets quieter too." } },
+      lines = {
+        { id = "gn_default", key = true, text = "It's a mixture I invented to soak up radiation the way a sponge soaks up gravy. The trouble is making enough to clean a whole city. Have you any idea how many bottles that takes?" },
+        { id = "gn_default_more", once = true, when = { heardLine = "dm_ozzie.gn_default" },
+          text = "The part I'm proud of is how it traps the radiation. Once the Gnogaine soaks it up we can carry it out of Gnomeregan in sealed bottles, provided nobody drops one." },
+      },
       choices = {
         { text = "And the gnomes still inside?", next = "cure" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -838,7 +875,7 @@ P:NPC {
       },
     },
     razzle = {
-      lines = { { id = "ra_default", text = "Razzle has the ideas and I make them work, mostly, or I have the ideas and Razzle tells me why they won't work, and then I make them work anyway. We once turned a turnip into a slightly different turnip, and we're still arguing about whose idea that was." } },
+      lines = { { id = "ra_default", text = "We seldom agree, so I put labels on the levers. Razzle changes the labels when I'm out. We once turned a turnip into a slightly different turnip and we're still arguing about whose idea that was." } },
       choices = {
         { text = "That sounds like a good partnership.", next = "BACK", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -908,23 +945,56 @@ P:NPC {
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
+    voice_glove = {
+      rotating = true,
+      lines = {
+        { id = "voice_glove_ask", narr = "The ram tips his head. The glove slips a little farther down.",
+          text = "A wee gnome left it here. Every time I reach for it he backs up, an' every time I turn away he comes close enough to breathe down my collar." },
+      },
+      choices = {
+        { text = "He's winning, Shelby. I'd like to put a silver on the ram.", next = "BACK",
+          reply = "I've been at this since breakfast, an' now ye're takin' bets? Give me a price worth puttin' my boots on for.",
+          fx = { trait = { witty = 1 }, npcFlag = { set = { "dm_shelby_glove", "dm_shelby_glove_play" } } } },
+        { text = "He's found a way to keep you near him. I'd let him wear it.", next = "BACK",
+          reply = "Och, he used to share this stall wi' an old mare. I could sit here a while an' do my mendin'.",
+          fx = { affinity = 1, trait = { kind = 1 }, npcFlag = { set = { "dm_shelby_glove", "dm_shelby_glove_lonely" } } } },
+        { text = "Hold the horn steady. I can tug it free.", next = "BACK",
+          reply = "You'll split the seam if you pull that hard. The poor gnome's had to knit that thumb twice already.",
+          fx = { trait = { stern = 1 }, npcFlag = { set = { "dm_shelby_glove", "dm_shelby_glove_horn" } } } },
+        { text = "Show him the other glove. He'll want to sniff it.", next = "BACK", when = { class = "HUNTER" },
+          reply = "That's how ye get a fox to give up a sock, isn't it? There's a spare mitten in my pocket that'll do.",
+          fx = { affinity = 1, trait = { curious = 1 }, npcFlag = { set = { "dm_shelby_glove", "dm_shelby_glove_trade" } } } },
+        { text = "[Back]", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
+        { id = "voice_glove_play", once = true, priority = 32, when = { npcFlagBefore = "dm_shelby_glove_play" },
+          text = "The gnome came back, whistled once an' got his glove. I reckon that makes the gnome the winner." },
+        { id = "voice_glove_lonely", once = true, priority = 32, when = { npcFlagBefore = "dm_shelby_glove_lonely" },
+          text = "I sat wi' him till he fell asleep. Woke up myself an hour later wi' the glove in my lap." },
+        { id = "voice_glove_horn", once = true, priority = 32, when = { npcFlagBefore = "dm_shelby_glove_horn" },
+          text = "Our friend got his glove back in one piece. Now he wants to know who stretched it wide enough for a dwarf." },
+        { id = "voice_glove_trade", once = true, priority = 32, when = { npcFlagBefore = "dm_shelby_glove_trade" },
+          text = "The mitten did the trick. Would ye happen to know how to get a mitten back?" },
         { id = "h_default", key = true,
           text = "Shelby Stoneflint, stable master o' Kharanos. I keep hunters' beasts warm an' fed while their masters go off an' get themselves bitten, an' I've never yet lost a beast to the cold." },
         { id = "h_hunter", when = { class = "HUNTER" },
           text = "Ye've a beast at yer heel, so ye'll be a hunter. Leave it with me whenever ye need, for the snow's hard on paws an' I've a warm stall an' a bucket o' boar scraps." },
       },
       again = {
+        { id = "voice_glove_again", text = "Scratch him between the ears if ye like. Mind ye don't stop too soon." },
         { id = "h_again", text = "Anythin' else? The ram wants his supper." },
         { id = "h_again2", text = "Never mind the smell. I can talk an' muck out at the same time." },
       },
       choices = {
+        { text = "Should that ram be wearing a glove on his horn?", next = "voice_glove",
+          when = { ["not"] = { npcFlag = "dm_shelby_glove" } } },
         { text = "I need to stable a beast.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "Whose bear cub is that?", next = "cub" },
-        { text = "What's the hardest beast you've kept?", next = "hardest" },
+        { text = "Which beast gave you the most trouble?", next = "hardest" },
         { text = "That ram's been eyeing my pockets since I walked in.", next = "ram" },
-        { text = "How do you keep beasts alive through a Dun Morogh winter?", next = "winter" },
+        { text = "I'm freezing in my boots. How do the beasts manage?", next = "winter" },
         { text = "Did my cat give you trouble too?", next = "elf", when = { race = "NightElf" } },
         { text = "Would you stable a mechanostrider?", next = "strider", when = { race = "Gnome" } },
         { text = "Which beast should a new hunter tame here?", next = "tame", when = { class = "HUNTER" } },
@@ -959,7 +1029,7 @@ P:NPC {
     },
 
     winter = {
-      lines = { { id = "wi_default", text = "Straw a foot deep, a brazier that never goes out, an' a warm mash o' oats an' boar fat every night. The cold's nae the worst of it, though; it's the ice between the toes an' the wolves that come down from the ridge when the snow's deep." } },
+      lines = { { id = "wi_default", text = "I give them a foot of straw, a good fire and a warm mash of oats and boar fat. Check their toes for ice every night, and keep an ear out for wolves when the snow gets deep." } },
       choices = {
         { text = "Wolves come down this far?", next = "wi_wolves" },
         { text = "I have another question for you.", next = "BACK" },
@@ -996,7 +1066,11 @@ P:NPC {
     },
 
     hardest = {
-      lines = { { id = "ha_default", text = "A night elf's nightsaber, come all the way from Teldrassil, an' it would not stop yowlin' at the snow. I wrapped it in a blanket an' it ate the blanket, an' then it slept on top o' the brazier till its owner came back." } },
+      lines = {
+        { id = "ha_default", key = true, text = "A night elf brought me a nightsaber from Teldrassil that wouldn't stop yowling at the snow. I wrapped it in a blanket and it ate the blanket. We finally agreed it could sleep beside the fire." },
+        { id = "ha_default_more", once = true, when = { heardLine = "dm_shelby.ha_default" },
+          text = "That nightsaber from Teldrassil still turns up in my dreams. I can hear it yowling every time it snows, and I live in Dun Morogh." },
+      },
       choices = {
         { text = "Cats and snow don't mix.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },

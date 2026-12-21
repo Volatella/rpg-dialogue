@@ -6,7 +6,7 @@ Everything is pre-written and ships with the addon. Nothing is sent anywhere, an
 
 ## Install
 
-Download the latest zip from the [Releases page](https://github.com/Volatella/rpg-dialogue/releases) and unzip it into `World of Warcraft/<your Forever folder>/Interface/AddOns/`. Fully restart the game on first install and whenever an update adds files or folders. Version 0.139.0 adds files to both the core and the World pack.
+Download the latest zip from the [Releases page](https://github.com/Volatella/rpg-dialogue/releases) and unzip it into `World of Warcraft/<your Forever folder>/Interface/AddOns/`. Fully restart the game on first install and whenever an update adds files or folders. Version 0.140.0 uses the same game files as 0.139.0. Restart if you skipped 0.139.0.
 
 Or, from a copy of this repository, copy these folders into `World of Warcraft/<your Forever folder>/Interface/AddOns/`:
 
@@ -78,7 +78,28 @@ The shared World pack loads at login. Zone packs load as you travel and stay in 
 - **Stories** keeps track of unfinished favors and decisions. Try talking to Galgar after Galgar's Cactus Apple Surprise in Durotar. These favors stay in the addon's journal and can change how people feel about you. They grant no game items or experience.
 - `/rpgd` lists every command. `/rpgd settings` opens the settings.
 
+### In Your Own Words
+
+When you bring Milly her grapes, ask where she wants the crates or suggest she grow something lighter next year. She answers right away. You can also go straight to **Hand in**. Only the game's quest button turns in the quest.
+
+These optional replies appear when **Kobold Camp Cleanup**, **Milly's Harvest**, **Dwarven Outfitters**, **A Friend in Need**, **Lazy Peons**, **Rite of Strength**, **The Chill of Death** or **The Mindless Ones** is ready to turn in.
+
+For a longer chat, ask Grosk why there's a spoon nailed to the wall or ask Farley who the extra place is for. You'll have three ways to respond, sometimes a fourth based on your class, race or profession. What you say can change how they feel about you. If you happen to meet again, they may mention it.
+
+| Starting region | People to talk to |
+| --- | --- |
+| Elwynn Forest | Marshal McBride, Milly Osworth, Marshal Dughan, Innkeeper Farley |
+| Dun Morogh | Sten Stoutarm, Innkeeper Belm, Ozzie Togglevolt, Shelby Stoneflint |
+| Teldrassil | Conservator Ilthalaine, Dirania Silvershine, Syral Bladeleaf, Innkeeper Keldamyr |
+| Durotar | Kaltunk, Foreman Thazz'ril, Master Gadrin, Innkeeper Grosk |
+| Mulgore | Chief Hawkwind, Baine Bloodhoof, Ahab Wheathoof, Innkeeper Kauth |
+| Tirisfal Glades | Undertaker Mordo, Shadow Priest Sarvis, Gretchen Dedmar, Innkeeper Renee |
+
+Use **[More replies]** to look through the choices. **[Back]** lets you leave one of these exchanges without committing to an answer. Neither button puts words in your mouth.
+
 ### Three Sides to a Story
+
+The wording of an ending can change after you hear the full account of the person involved. In Brill, for instance, Coleman can tell you why a guest's wife kept paying for his room. Once you know that, you can bring it up with Renee. **Journal → Stories** remembers the exchange you chose.
 
 Ask an innkeeper about something odd and hear them out before you commit. **Journal → Stories** lists the locals to talk to. Ask each person a follow-up question to get the full account. Some characters have an extra question based on their class, race or profession. Those details are optional.
 
