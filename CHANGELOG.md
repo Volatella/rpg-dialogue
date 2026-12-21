@@ -2,6 +2,14 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.141.0 (2026-12-21): There and Back
+
+- **40 people across six zones** have two ways to answer when you meet and two more when you bring the results of a quest. Each of the 160 replies gets an immediate answer. You can still go straight to the normal hand-in.
+- **What you said can come back at turn-in.** Ask Verna if Blanchy could find Sentinel Hill after eating your map, and she'll remember the map when you bring the oats. Skip the introduction and she'll ask what you've brought the mare to eat.
+- Challenge Daryl to name you after your hunt, offer to sit with Mankrik or help Hilary clasp her necklace. You can meet someone for the first time at hand-in without hearing about a conversation you never had.
+- Short remarks leave room for other replies on busy pages. Thork and Mebok now point you to the right enemies, and Mankrik stops asking you to search once you've found Olgra.
+- Updating from 0.139.0 or 0.140.0 adds no new game files. Fully restart the game if you're updating from 0.138.0 or earlier.
+
 ## 0.140.0 (2026-12-20): In Your Own Words
 
 - **Eight quests offer two optional replies each at turn-in.** Ask Milly where she wants the crates or suggest she grow something lighter next year. You get an answer right away and can still turn in the quest as usual.

@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.51.0 (2026-12-21): There and Back
+- Five people in Auberdine have new first meetings and turn-ins. Ask Cerellean if he'd like Anaya to hear his name again, or tell Gubber the crab's a better fisherman. Gwennyth's reminders cover both searches called Washed Ashore.
+
 ## 1.50.0 (2026-12-19): Words in Their Own Mouths
 - NPC answers no longer echo the player's question in one stock shape.
 

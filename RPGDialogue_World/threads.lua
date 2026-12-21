@@ -96,14 +96,14 @@ P:Thread {
     },
     {
       id = "b3_danuvin", npc = "danuvin",
-      when = { thread = { id = "westfall_left", notBeat = "b3_danuvin" } },
-      text = "You came from Elwynn. Did anyone there say they were sorry? No, they never do.",
+      when = { thread = { id = "westfall_left", notBeat = "b3_danuvin" }, ["not"] = { questReady = TODO_QUEST("Patrolling Westfall") } },
+      text = "Stormwind left us to guard these roads ourselves. If you've come to lend a hand, I could use it against the gnolls.",
       fx = { thread = { id = "westfall_left", beat = "b3_danuvin", state = "unfolding" }, hear = "stormwind_abandoned_westfall" },
     },
     {
       id = "b4_salma", npc = "salma",
-      when = { thread = { id = "westfall_left", notBeat = "b4_salma" } },
-      text = "The city forgot us, and fine, let it; we'll remember for both of us what this land's for. Here, eat something.",
+      when = { thread = { id = "westfall_left", notBeat = "b4_salma" }, ["not"] = { questReady = TODO_QUEST("Goretusk Liver Pie") } },
+      text = "Stormwind may have forgotten Westfall, but I still feed anyone who comes to my door. Do you like goretusk liver pie?",
       fx = { thread = { id = "westfall_left", beat = "b4_salma", state = "unfolding" } },
     },
     {

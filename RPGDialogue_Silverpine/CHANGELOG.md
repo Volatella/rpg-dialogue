@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.49.0 (2026-12-21): There and Back
+- Six people have new first meetings and turn-ins. Help Quinn with his potion, bring Allister the pendant from Pyrewood or take a seat at Faerleia's ambush. Hadrec and Dalar give clearer instructions about Nightlash and the Whitescalps.
+
 ## 1.48.0 (2026-12-19): Words in Their Own Mouths
 - NPC answers no longer echo the player's question in one stock shape.
 

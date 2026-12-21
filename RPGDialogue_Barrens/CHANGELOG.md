@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.57.0 (2026-12-21): There and Back
+- Fourteen people have new first meetings and turn-ins. Ask Gazrog what a raptor would buy with stolen silver, or offer to sit with Mankrik when you return. Thork now directs you to the Razormane and Mebok asks for horns from Sunscale Scytheclaws.
+
 ## 1.56.0 (2026-12-20): A Longer Memory
 - Beneris's answer about Gor'mak now has its own line ID.
 
