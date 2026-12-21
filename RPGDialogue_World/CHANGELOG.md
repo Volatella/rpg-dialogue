@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.78.0 (2026-12-21): There and Back
+- Captain Danuvin and Salma Saldean talk about the gnolls and the pie when they tell you how Stormwind left Westfall on its own. The same first replies work with either greeting, and their quest turn-ins get the first word when you return.
+
 ## 1.77.0 (2026-12-20): In Your Own Words
 - All ten inn mysteries let you quote what a witness told you. The innkeeper answers that detail, and Stories remembers the exchange. Cases finished on older versions keep their original wording.
 - The people you ask about work, advice, rumors and personal stories have more ways to answer. A goblin, a night elf and a troll can hear the same remark quite differently.

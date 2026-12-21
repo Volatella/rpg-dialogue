@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.47.0 (2026-12-21): There and Back
+- Five people have new first meetings and turn-ins. Challenge Daryl to name you after the hunt, or learn how to spot a blastencapper before you go looking for Bingles' tools.
+
 ## 1.46.0 (2026-12-19): Words in Their Own Mouths
 - NPC answers no longer echo the player's question in one stock shape.
 

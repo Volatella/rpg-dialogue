@@ -6,7 +6,7 @@ Everything is pre-written and ships with the addon. Nothing is sent anywhere, an
 
 ## Install
 
-Download the latest zip from the [Releases page](https://github.com/Volatella/rpg-dialogue/releases) and unzip it into `World of Warcraft/<your Forever folder>/Interface/AddOns/`. Fully restart the game on first install and whenever an update adds files or folders. Version 0.140.0 uses the same game files as 0.139.0. Restart if you skipped 0.139.0.
+Download the latest zip from the [Releases page](https://github.com/Volatella/rpg-dialogue/releases) and unzip it into `World of Warcraft/<your Forever folder>/Interface/AddOns/`. Fully restart the game on first install and whenever an update adds files or folders. Version 0.141.0 uses the same game files as 0.139.0 and 0.140.0. Restart if you're updating from 0.138.0 or earlier.
 
 Or, from a copy of this repository, copy these folders into `World of Warcraft/<your Forever folder>/Interface/AddOns/`:
 
@@ -77,6 +77,21 @@ The shared World pack loads at login. Zone packs load as you travel and stay in 
 - Click the book on your screen to open the journal. You can drag the book or hide it in settings. Search **People** or **Heard of** for a quote you remember, even if you've since logged in somewhere else. Quotes saved before 0.136.0 may still need the speaker's zone pack to load.
 - **Stories** keeps track of unfinished favors and decisions. Try talking to Galgar after Galgar's Cactus Apple Surprise in Durotar. These favors stay in the addon's journal and can change how people feel about you. They grant no game items or experience.
 - `/rpgd` lists every command. `/rpgd settings` opens the settings.
+
+### There and Back
+
+When Verna Furlbrow warns you that her hungry mare might get into your bag, ask where to find oats or try **“If she eats my map, can she take me to Sentinel Hill?”** Either way, Verna answers on the spot. Make the joke and she'll remember it when you return with the oats.
+
+You can also skip the conversation, come back with the quest ready and choose what to say then. Each pair of replies is optional. Picking one gives you the NPC's answer and retires the pair. **Hand in** stays available. Only the game takes your quest items or gives you rewards.
+
+| Zone | People to meet | One quest to try |
+| --- | --- | --- |
+| Westfall | Verna and Farmer Furlbrow, Farmer and Salma Saldean, Scout Galiaan, Captain Danuvin, Captain Grayson | Poor Old Blanchy |
+| Loch Modan | Vidra Hearthstove, Bingles Blastenheimer, Daryl the Youngling, Magmar Fellhew, Captain Rugelfuss | A Hunter's Boast |
+| Darkshore | Gwennyth Bly'Leggonde, Cerellean Whiteclaw, Gershala Nightwhisper, Gorbold Steelhand, Gubber Blump | For Love Eternal |
+| Redridge Mountains | Hilary, Foreman Oslow, Verner Osgood | Hilary's Necklace |
+| The Barrens | Sergra Darkthorn, Mankrik, Thork, Apothecary Helbrim, Darsok Swiftdagger, Gazrog, Regthar Deathgate, Korran, Grub, Tatternack Steelforge, Mangletooth, Gann Stonespire, Mebok Mizzyrix, Crane Operator Bigglefuzz | Raptor Thieves |
+| Silverpine Forest | Quinn Yorick, High Executor Hadrec, Apothecary Renferrel, Dalar Dawnweaver, Shadow Priest Allister, Deathstalker Faerleia | Return to Quinn |
 
 ### In Your Own Words
 

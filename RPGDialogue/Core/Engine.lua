@@ -406,7 +406,9 @@ function Engine.Choices(node, ctx, env, opts)
         entry = { choice = choice, locked = true }
       end
       if entry then
-        entry.exit = exit and true or nil
+        -- A one-off remark can return to this hub without taking a pinned
+        -- exit slot on every page. Its eligibility still follows BACK.
+        entry.exit = exit and not (target == "BACK" and choice.paged) or nil
         entry.explored = (not exit and explored[target]) or nil
         out[#out + 1] = entry
       end

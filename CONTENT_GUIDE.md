@@ -111,6 +111,8 @@ Tag fresh reactions `tags = { "news" }`: they open the full conversation on an o
 ## 7. Repeat visits
 
 - Use `questReady` for optional remarks about a finished objective. Keep the normal hand-in available before and after a remark. If the NPC has an in-progress reminder, exclude the ready state from it because `questActive` also matches ready quests.
+- For a first meeting with two quick replies, see Verna Furlbrow in Westfall. Give the opening line a key. Check both `metBefore = false` and `heardLine` so the replies fit what the player actually heard. On a busy hub, `paged = true` lets a spoken `BACK` share the usual reply pages. Leave navigation and farewells pinned.
+- Save one shared NPC flag for the decision and a second for the chosen line. A one-time `questReady` greeting can use `npcFlagBefore` to recall that line. Always write a greeting for someone who missed the opener. Give the two reports their own shared flag, independent of the first meeting.
 - A casual callback can use `once = true`, `npcFlagBefore` and `priority = 32`. That places it below ordinary quest lines. Leave off the news tag so it won't reopen the full window on a quick trip to a vendor.
 
 - `greetings` are the compact-bar lines: short, varied, can carry conditions (quest progress, standing, time of day).

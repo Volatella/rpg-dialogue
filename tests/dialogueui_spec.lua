@@ -528,13 +528,12 @@ describe("Our windows in DialogueUI's style", function()
 end)
 
 describe("Handing in from the conversation in DialogueUI", function()
-  it("keeps Milly's quest separate from the player's optional comment about the crates", function()
+  local function checkComment(pack, zone, subzone, npc, title, remark, answer, other)
     local dui
-    local title = "Milly's Harvest"
     Loader.Boot({
-      packs = { "RPGDialogue_World", "RPGDialogue_Elwynn" },
+      packs = { "RPGDialogue_World", "RPGDialogue_" .. pack },
       setup = function(s)
-        s.zone, s.subzone, s.mapID = "Elwynn Forest", "Northshire Valley", nil
+        s.zone, s.subzone, s.mapID = zone, subzone, nil
         s.questLog[9007] = { title = title, ready = true }
         s.gossipActive = { { title = title, questID = 9007, isComplete = true } }
         table.insert(s.addons, { name = "DialogueUI", meta = {}, loaded = true })
@@ -547,15 +546,26 @@ describe("Handing in from the conversation in DialogueUI", function()
       end
       error("missing " .. text)
     end
-    visit(dui, "Milly Osworth")
+    visit(dui, npc)
     contains(names(dui), title)
     Mock.calls = {}
-    pick("grow something lighter")
-    contains(dui.text, "row of peas")
+    contains(names(dui), other)
+    pick(remark)
+    contains(dui.text, answer)
     ok(not called("SelectActiveQuest"))
-    ok(not names(dui):find("Where do you want the crates?", 1, true))
+    ok(not names(dui):find(other, 1, true))
     pick(title)
     eq(called("SelectActiveQuest"), 9007)
+  end
+
+  it("keeps Milly's quest separate from the player's optional comment about the crates", function()
+    checkComment("Elwynn", "Elwynn Forest", "Northshire Valley", "Milly Osworth", "Milly's Harvest",
+      "grow something lighter", "row of peas", "Where do you want the crates?")
+  end)
+
+  it("keeps both reports visible with Faerleia's other exits and hands in after a reply", function()
+    checkComment("Silverpine", "Silverpine Forest", "Pyrewood Village", "Deathstalker Faerleia", "Pyrewood Ambush",
+      "leave before the village", "sight of the windows", "The Council is dead")
   end)
 
   it("picks the quest in the game when the hand-in row is clicked", function()

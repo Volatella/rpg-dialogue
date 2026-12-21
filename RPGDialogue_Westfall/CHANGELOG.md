@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.54.0 (2026-12-21): There and Back
+- Seven people have new first meetings and turn-ins. Ask Verna whether Blanchy can read a map, offer to wind Farmer Furlbrow's watch or try to earn the first slice of Salma's pie.
+
 ## 1.53.0 (2026-12-19): Words in Their Own Mouths
 - NPC answers no longer echo the player's question in one stock shape.
 
