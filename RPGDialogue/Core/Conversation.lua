@@ -102,10 +102,15 @@ function Conv.Identify(unit, ctx, interactionName)
   local name = ctx.npcName or nil
   if not npcID and not name then return nil end
   local info = { npcID = npcID, unitName = name, subtitle = ctx.npcSubtitle or nil }
-  -- A dead NPC never speaks their own lines, only the corpse pool (DetectRole).
-  local def = not C.UnitDead(unit) and ns.Data.FindNPC(npcID, name, ctx.zone, ctx.subzone)
+  -- A quest body can have its own observations on the talk key. A slain NPC
+  -- still uses the corpse pool, never the dialogue it had in life.
+  local def = ns.Data.FindNPC(npcID, name, ctx.zone, ctx.subzone)
+  if def and C.UnitDead(unit) and not (def.role == "corpse" and def.nonverbal) then def = nil end
+  -- A hunter may have named their own companion after a wild beast.
+  if def and def.role == "beast" and ctx.npcMine then def = nil end
   if def then
     info.def = def
+    info.nonverbal = def.nonverbal
     info.key = def.key
     info.name = def.name or name
     info.role = def.role
@@ -300,7 +305,7 @@ function Conv.Start(kind, unit, interactionName)
 
   local ctx = ns.Context.New({ unit = unit })
   -- A body with a window of its own (a quest left on a dead courier): their page in the box,
-  -- never the corpse pool or anyone's lines. Only the talk key opens the corpse pool.
+  -- never the corpse pool or anyone's lines. Only the talk key opens observations.
   if kind ~= "talk" and C.UnitDead(unit) then return Conv.StartMenuOnly(kind, unit, ctx, guid, mode) end
   if C.UnitDead(unit) and ns.db.settings.talkToDead == false then return end
   local info = Conv.Identify(unit, ctx, interactionName)
@@ -891,7 +896,7 @@ function Conv.ShowReplyEnd(text, narr)
     name = info.name, subtitle = info.subtitle, unit = s.unit,
     text = text, linkedText = linked, narr = narr, choices = { { text = L.FAREWELL } },
     said = (ns.db.settings.echoReply ~= false) and said or nil,
-    canAsk = ns.Topics and ns.Topics.Any(), askCount = ns.Topics and ns.Topics.Count(),
+    canAsk = not info.nonverbal and ns.Topics and ns.Topics.Any(), askCount = ns.Topics and ns.Topics.Count(),
     disposition = Conv.DispositionView(s), tone = Conv.ToneView(s),
   })
   if ns.db.settings.tts then Conv.Speak(s, text) end
@@ -997,7 +1002,7 @@ function Conv.ShowNode(nodeId, reply, replyNarr)
     name = Ins and Ins.Name(info.name, env.seed) or info.name, subtitle = info.subtitle, unit = s.unit,
     text = body, linkedText = linked, narr = narr, choices = Conv.BuildChoices(node),
     said = (ns.db.settings.echoReply ~= false) and said or nil,
-    lineGid = winner and winner.gid, canAsk = ns.Topics and ns.Topics.Any(),
+    lineGid = winner and winner.gid, canAsk = not info.nonverbal and ns.Topics and ns.Topics.Any(),
     askCount = ns.Topics and ns.Topics.Count(), disposition = Conv.DispositionView(s),
     tone = Conv.ToneView(s),
   })
@@ -1342,7 +1347,7 @@ end
 
 -- Disposition for the box: { value, name, why } (nil when the setting is off).
 function Conv.DispositionView(s)
-  if not s or not ns.Disposition or ns.db.settings.showDisposition == false then return nil end
+  if not s or (s.info and s.info.nonverbal) or not ns.Disposition or ns.db.settings.showDisposition == false then return nil end
   local value, why = ns.Disposition.Compute(s.info, s.mem, s.ctx)
   return { value = value, name = ns.Disposition.TierName(value), why = why }
 end
@@ -1372,6 +1377,7 @@ end
 -- nil when nothing was linked). exclude: a topic that shouldn't link to itself.
 function Conv.Hear(text, exclude)
   local s = Conv.session
+  if s and s.info and s.info.nonverbal then return nil end
   if not ns.Topics or type(text) ~= "string" then return nil end
   local hex = ns.UI and ns.UI.Theme and ns.UI.Theme.Hex("topic") or nil
   local linked, found = ns.Topics.Hear(text, s and s.env, exclude, hex)
@@ -1488,6 +1494,7 @@ end
 
 function Conv.Ask(topic)
   local s = Conv.session
+  if s and s.info and s.info.nonverbal then return end
   -- Not on one of the game's pages: an answer there replaced its Accept/Complete rows.
   if not s or s.mode ~= "full" or s.page then return end
   if topic == "knows" then Conv.AskKnows(); return end
@@ -1596,6 +1603,7 @@ function Conv.Persuade(action)
   local s = Conv.session
   local P = ns.Persuasion
   if not s or s.mode ~= "full" or not P or not s.mem or not P.EFFECT[action] then return end
+  if s.info and s.info.nonverbal then return end
   local env, ctx = s.env, s.ctx
   local hex = ns.UI and ns.UI.Theme and ns.UI.Theme.Hex("dim") or "|cff888888"
   if not P.CanUse(s.mem, action) then
@@ -1658,6 +1666,7 @@ function Conv.PersuadeState(s)
   s = s or Conv.session
   local P = ns.Persuasion
   if not s or not P or not s.mem or ns.db.settings.persuasion == false or s.page then return nil end
+  if s.info and s.info.nonverbal then return nil end
   local out = {}
   for _, a in ipairs(P.ACTIONS) do out[a] = { usable = P.CanUse(s.mem, a), last = P.LastTry(s.mem, a) } end
   return out

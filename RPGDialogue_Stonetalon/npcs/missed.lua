@@ -323,3 +323,174 @@ P:NPC {
   },
 }
 
+-- Cenarion Druid
+P:NPC {
+  key = "road_cenarion_druid", id = TODO_NPC("Cenarion Druid"), name = "Cenarion Druid",
+  role = "druid", tier = "service",
+  impression = {
+    first = "A bruised leaf rests in an open palm.",
+    third = "{name} spoke with Cenarion Druid.",
+  },
+  greetings = {
+    { id = "g_first", text = "Look at the edge of this leaf." },
+    { id = "g_back", when = { metBefore = true }, text = "I know your step now, friend." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Look at the edge of this leaf. The brown has crept halfway to the stem since the smoke came." },
+        { id = "h_return", when = { metBefore = true }, narr = "A bruised leaf rests in an open palm.", text = "I know your step now, friend." },
+      },
+      again = { { id = "h_again", text = "What else brings you here?" }, { id = "h_more", text = "I am listening." } },
+      choices = {
+        { text = "Can the tree recover?", next = "detail" },
+        { text = "What brings the Circle here?", next = "place" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "If the roots still draw clean water, yes. I shall know more when the next buds open." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "The sound of axes travels a long way through Stonetalon. Word of a dying grove travels farther." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I would sooner keep silent than lead you astray." } } },
+}
+
+-- Mirkfallon Keeper
+P:NPC {
+  key = "road_mirkfallon_keeper", id = TODO_NPC("Mirkfallon Keeper"), name = "Mirkfallon Keeper",
+  role = "guard", tier = "service",
+  impression = {
+    first = "Antlers part the hanging vines.",
+    third = "{name} spoke with Mirkfallon Keeper.",
+  },
+  greetings = {
+    { id = "g_first", text = "Tread lightly in the Talon Den." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Tread lightly in the Talon Den. A sleeper beneath these roots is aware of more than you might think." },
+        { id = "h_return", when = { metBefore = true }, narr = "Antlers part the hanging vines.", text = "I remember you. Come a little closer." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "What disturbs the sleepers?", next = "detail" },
+        { text = "Is the lake still peaceful?", next = "place" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Axes above, careless feet below and the smell of smoke on a visitor's cloak. I ask you to leave haste outside." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "At dawn the water is quiet enough to hold a reflection. Lately that peace lasts a very short while." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}
+
+-- Stonetalon Grunt
+P:NPC {
+  key = "road_stonetalon_grunt", id = TODO_NPC("Stonetalon Grunt"), name = "Stonetalon Grunt",
+  role = "guard", tier = "service",
+  impression = {
+    first = "Pine resin sticks to the axe haft.",
+    third = "{name} spoke with Stonetalon Grunt.",
+  },
+  greetings = {
+    { id = "g_first", text = "Take the bend wide on your way out." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it back. Speak, then." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Take the bend wide on your way out. A rider hugging the rock won't see who's coming down until their tusks meet." },
+        { id = "h_return", when = { metBefore = true }, narr = "Pine resin sticks to the axe haft.", text = "You made it back. Speak, then." },
+      },
+      again = { { id = "h_again", text = "My ears are open." }, { id = "h_more", text = "Say what you came to say." } },
+      choices = {
+        { text = "Who comes down that fast?", next = "detail" },
+        { text = "How do you fight them here?", next = "place" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Peons with news of harpies. I used to laugh till I saw what came after them." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Stand with your back to the cliff. Let them find out how much room a pair of wings needs." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Take that to someone who knows." } } },
+}
+
+-- Rynthariel the Keymaster
+P:NPC {
+  key = "road_rynthariel_the_keymaster", id = TODO_NPC("Rynthariel the Keymaster"), name = "Rynthariel the Keymaster",
+  role = "guard", tier = "service",
+  impression = {
+    first = "A ring of keys hangs perfectly still.",
+    third = "{name} spoke with Rynthariel the Keymaster.",
+  },
+  greetings = {
+    { id = "g_first", text = "You may look about the Talon Den." },
+    { id = "g_back", when = { metBefore = true }, text = "I know your step now, friend." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "You may look about the Talon Den. Leave anything you find beneath a seal exactly where it rests." },
+        { id = "h_return", when = { metBefore = true }, narr = "A ring of keys hangs perfectly still.", text = "I know your step now, friend." },
+      },
+      again = { { id = "h_again", text = "What else brings you here?" }, { id = "h_more", text = "I am listening." } },
+      choices = {
+        { text = "What do your keys open?", next = "detail" },
+        { text = "Do you carry every key?", next = "place" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "A few things the druids put away because even a well-meaning hand could wake something dangerous." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "No. Some doors open only to a voice that has long since fallen silent, and I am content to leave them so." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I would sooner keep silent than lead you astray." } } },
+}

@@ -468,3 +468,46 @@ P:NPC {
     _none = { { id = "tp_none", text = "That is a thing of the quick world, small one, and it moves too fast for my roots to follow. Ask someone with legs." } },
   },
 }
+
+-- Lunar Festival Sentinel
+P:NPC {
+  key = "road_lunar_festival_sentinel", id = TODO_NPC("Lunar Festival Sentinel"), name = "Lunar Festival Sentinel",
+  role = "guard", tier = "service",
+  impression = {
+    first = "A garland of silver leaves circles the spearhead.",
+    third = "{name} spoke with Lunar Festival Sentinel.",
+  },
+  greetings = {
+    { id = "g_first", text = "Peace holds in Nighthaven during the Lunar Festival." },
+    { id = "g_back", when = { metBefore = true }, text = "I know your step now, friend." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Peace holds in Nighthaven during the Lunar Festival. You may walk beside a stranger here without a hand on your weapon." },
+        { id = "h_return", when = { metBefore = true }, narr = "A garland of silver leaves circles the spearhead.", text = "I know your step now, friend." },
+      },
+      again = { { id = "h_again", text = "What else brings you here?" }, { id = "h_more", text = "I am listening." } },
+      choices = {
+        { text = "What happens if old enemies meet?", next = "detail" },
+        { text = "Can you see the fireworks on duty?", next = "place" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I ask them which elders they came to honour. More often than you might guess I hear the same name twice." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "I see every one reflected in the lake. The little ones come and sit beside me when the noise frightens them." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I would sooner keep silent than lead you astray." } } },
+}

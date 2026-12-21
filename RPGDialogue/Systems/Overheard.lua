@@ -279,7 +279,7 @@ local function present(now)
       nearby[guid] = nil
     else
       local info, ctx = infoFor(n.unit)
-      if info and info.role ~= "quiet" and info.role ~= "corpse" then out[#out + 1] = { info = info, ctx = ctx } end
+      if info and not info.nonverbal and info.role ~= "quiet" and info.role ~= "corpse" then out[#out + 1] = { info = info, ctx = ctx } end
     end
   end
   return out
@@ -323,7 +323,7 @@ function Over.TryRemark(unit, force)
   local now = C.Now()
   if not force and now - lastRemark < Over.REMARK_SECONDS then return false end
   local info, ctx = infoFor(unit)
-  if not info or info.role == "quiet" or info.role == "corpse" then return false end
+  if not info or info.nonverbal or info.role == "quiet" or info.role == "corpse" then return false end
   if not force and math.random() > Over.REMARK_CHANCE then lastRemark = now - Over.REMARK_SECONDS / 2; return false end
   local s = store()
   local env = ns.Engine.NewEnv(info, ctx, ns.Memory.Get(ns.Memory.Key(info)) or {})

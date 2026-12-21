@@ -1644,3 +1644,192 @@ P:NPC {
     steamwheedle_cartel = { { id = "tp_xsteamwheedle_cartel", text = "They own everything. You learn to live with it." } },
     _none = { { id = "tp_none", text = "Never heard of it, and that means nobody's selling it here." } } },
 }
+
+-- Elder Dreamseer: an ancestor spirit honoured during the Lunar Festival. In Classic he keeps his vigil in Gadgetzan, Tanaris, far from the plains.
+P:NPC {
+  key = "mul_elder_dreamseer", id = 15586, name = "Elder Dreamseer", gender = "male",
+  role = "questgiver", tier = "quest",
+  temper = { "serene", "patient" }, values = { "ancestors", "tradition" },
+  notices = { "race", "travel" },
+  impression = {
+    first = "His eyes are half shut, as if he is listening to something far away.",
+    third = "{name} paid respects to Elder Dreamseer, an elder spirit honoured at the Lunar Festival.",
+  },
+  greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the dreamer returns to the dreamer. I dreamed of you again, young one, and in the dream you were welcome here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Dreamer, you return. I saw you in a dream, but it was not a kind one, so speak, and we will see whether it was true." },
+    { id = "g_default", text = "Ah, a dreamer comes to the dreamer. Sit, if the wind allows it, and tell me what you have seen." },
+    { id = "g_festival", when = { holiday = "lunar" }, text = "The new moon of the year has risen over the dunes, dreamer, and it has carried me back among the living. You came a long way through the sand to find an old seer, and I dreamed that you would." },
+    { id = "g_back", when = { metBefore = true }, text = "You came back, which I dreamed you might. The dreams are not always wrong." },
+    { id = "g_done", when = { questDone = TODO_QUEST("Dreamseer the Elder") }, text = "Your respect has been paid, and my coin rests with you. May your sleep be kind tonight." },
+  },
+  notice = {
+    { id = "n_race", cat = "race", when = { race = "Tauren" }, text = "The Earth Mother sends you dreams too, child, whether you listen to them or not." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      narr = "The spirit tilts his great head, as if something only he can hear has spoken.",
+      lines = { { id = "h_default", text = "I am Elder Dreamseer, and in life I read the dreams of my people for the signs the Earth Mother gave them. Now, for a few nights in the new year, I am the one who visits their sleep." } },
+      again = { { id = "h_again", text = "I am listening, dreamer, even when my eyes are closed." } },
+      choices = {
+        { text = "Can dreams be trusted, Elder?", next = "ds_trust" },
+        { text = "Who were you, in life?", next = "life" },
+        { text = "What is the Lunar Festival, Elder?", next = "festival" },
+        { text = "I have come to pay my respects.", next = "respects" },
+        { text = "The spirits speak to me as well, Elder.", next = "kin", when = { class = "SHAMAN" } },
+        { text = "Tell me something no one remembers.", next = "ymem" },
+        { text = "Should the elders be remembered forever?", next = "yforget" },
+        { text = "What happens when the festival ends?", next = "ymoon" },
+        { text = "Do you dream, even now?", next = "w7_dream" },
+        { text = "Rest well, Elder.", next = "END" },
+      },
+    },
+    ds_trust = {
+      lines = {
+        { id = "dst_default", narr = "The spirit smiles, and the sand at his hooves stirs in a breeze that isn't there.", text = "Dreams never lie, young one. But they rarely tell the truth plainly, either. A dream of fire may mean a war, or a hearth, or only that you slept too near the coals. The dream is honest. The dreamer is the one who gets it wrong." },
+      },
+      choices = {
+        { text = "What did you dream of me?", next = "ds_tr_me" },
+        { text = "How do you know which meaning is true?", next = "ds_tr_how" },
+        { text = "Dreams are the Earth Mother's voice. Heed them.", next = "ds_tr_heed", fx = { align = { order = 1 } } },
+        { text = "Dreams are just dreams. Trust what you can see.", next = "ds_tr_see", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ds_tr_me = {
+      lines = {
+        { id = "dstm_default", text = "A road through tall grass, and you walking it alone, and then not alone. I do not know who joined you. Perhaps you will tell me, next festival." },
+      },
+      choices = {
+        { text = "I'll come back and tell you.", next = "BACK", reply = "Good. An old spirit likes to know how his dreams end.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ds_tr_how = {
+      lines = {
+        { id = "dsth_default", text = "You wait. The true meaning reveals itself in time, usually just after it would have been useful. That is the great joke of dreaming. The Earth Mother has a fine sense of humor." },
+      },
+      choices = {
+        { text = "That's frustrating.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ds_tr_heed = {
+      lines = {
+        { id = "dsthe_default", narr = "He nods, pleased.", text = "The world will speak to you more than you knew. Keep a stone by your bed, and hold it when you wake, so you remember what you saw before the morning steals it." },
+      },
+      choices = {
+        { text = "I'll try that.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ds_tr_see = {
+      lines = {
+        { id = "dsts_default", text = "Ha! A practical one. That is no bad thing. But one night you will dream something you cannot explain, and it will come true, and you will remember an old spirit in the desert who told you so." },
+      },
+      choices = {
+        { text = "We'll see.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    w7_dream = {
+      lines = {
+        { id = "w7_dream_l1", text = "Always, dreamer. The dead dream more than the living, I think, because we have nothing else to do. I dream of the herds crossing the Barrens, and of young ones I never met, and lately of a great dark tree whose roots go down into fire." },
+      },
+      choices = {
+        { text = "What does the tree mean?", next = "w7_dream2" },
+        { text = "Dreams are only dreams.", next = "w7_dream3" },
+        { text = "Let me ask you about something else, Elder.", next = "BACK" },
+      },
+    },
+    w7_dream2 = {
+      lines = {
+        { id = "w7_dream2_l1", text = "I do not know, and I have stopped pretending to. In life I would have read it for the chieftain and given him an answer. In death I have learned that some dreams are only questions, and the honest seer leaves them so." },
+        { id = "w7_dream2_l2", when = { class = { "SHAMAN", "DRUID" } }, text = "I do not know. You walk with the spirits, so perhaps you will dream it too, someday. If you do, do not hurry to read it. Some dreams wait years to be understood." },
+      },
+      choices = {
+        { text = "I'll remember it.", next = "BACK", reply = "Remember it softly. Dreams do not like to be held too tight." },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    w7_dream3 = {
+      lines = {
+        { id = "w7_dream3_l1", text = "So the young shaman tell me, and they may be right. But they still wake in the night and wonder." },
+      },
+      choices = {
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    life = {
+      lines = { { id = "l_default", text = "In the old tribes I was a seer, and the hunters came to me before a long hunt to know if the herd would run true. I saw the coming of the green-skinned strangers in a dream long before Cairne ever met their Warchief." } },
+      choices = {
+        { text = "And what holds you here now?", next = "holds" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    holds = {
+      lines = { { id = "ho_default", text = "The dreams hold me, child, and the ones who still dream of me. When a tauren wakes and remembers an old voice telling them to be careful, that was probably me." } },
+      choices = {
+        { text = "The old ways deserve honour. I'm glad they're kept.", next = "BACK", reply = "You will dream well, child. The old ways are only dreams that many people agreed to keep.", fx = { align = { order = 1 } } },
+        { text = "The dead should rest. The living make their own way.", next = "BACK", reply = "The living dream of us whether they mean to or not. Ask your own sleep tonight and see.", fx = { align = { order = -1 } } },
+      },
+    },
+    festival = {
+      lines = { { id = "f_default", text = "The Lunar Festival marks the turning of the year, when Mu'sha's light is full and the veil between the living and their elders is thin. We are honoured with lanterns and red envelopes, and in return we offer what wisdom we kept." } },
+      choices = {
+        { text = "Is it true the elders all gather in Moonglade?", next = "moonglade" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    moonglade = {
+      lines = { { id = "m_default", text = "In Moonglade the druids light the great festival, and the Moonclaw sleep there under the moon. Every elder who is honoured feels the pull of it, the way a herd feels the rain coming." } },
+      choices = { { text = "Then I'll look for you there. Something else.", next = "BACK" } },
+    },
+    respects = {
+      lines = { { id = "r_default", text = "Your respect is a good dream, and I thank you for it. Take this coin of my line, and when you are troubled, remember that an old seer once thought kindly of you." } },
+      choices = {
+        { text = "Your memory will be kept, Elder.", next = "END", fx = { affinity = 1 } },
+        { text = "Something else first.", next = "BACK" },
+      },
+    },
+    kin = {
+      lines = { { id = "k_default", text = "Then we are of one craft, shaman. Listen most when they are quietest, because a spirit that shouts is usually lying." } },
+      choices = { { text = "I'll remember that. Something else.", next = "BACK" } },
+    },
+
+    ymem = {
+      lines = {
+        { id = "yelderd_ymem_d", text = "I dreamed once of a great tree burning, and of a people who walked out of the fire with green skin and wolves at their side. I told the elders, and they laughed. Then the orcs came, and Thrall with them." },
+        { id = "yelderd_ymem_v0", when = { race = "Tauren" }, text = "I dreamed once of a great tree burning, and of a people who walked out of the fire with green skin and wolves at their side. You carry the same blood, child, so carry the memory for me as well." },
+      },
+      choices = {
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    yforget = {
+      lines = {
+        { id = "yelderd_yforget_d", text = "There are young shaman who say dreams are only dreams, and that the old seers spoke too much of things they could not prove. Others say the dreams are the Earth Mother's own voice." },
+      },
+      choices = {
+        { text = "Remember them. The elders guide the living.", next = "BACK", reply = "A little longer in your waking, then, and gladly. You have given an old dreamer a reason to stay.", fx = { align = { light = 1 } } },
+        { text = "Let the dead go. The young need room to grow.", next = "BACK", reply = "Perhaps. But every dream the young have was dreamed first by someone older, child, and they do not know whose sleep they borrow.", fx = { align = { light = -1 } } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ymoon = {
+      lines = {
+        { id = "yelderd_ymoon_d", text = "When the festival ends, I sink back into the long dream, where the living are only shapes on the edge of sleep. Each year I dream that someone will wake me, and each year I wonder whether the dream will be true." },
+      },
+      choices = {
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    dreams = { { id = "yelderd_tp_dreams", text = "Dreams are the Earth Mother speaking slowly, for she knows we are slow to listen." } },
+    thrall = { { id = "yelderd_tp_thrall", text = "I dreamed of him before he came. A green-skinned chieftain with a hammer, and a storm at his back." } },
+
+    _none = { { id = "tp_none", text = "I have not dreamed of that, child. Ask me again after you have slept." } },
+  },
+}

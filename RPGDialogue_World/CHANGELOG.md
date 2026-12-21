@@ -2,6 +2,10 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## Unreleased
+
+- The Lunar Festival, Winter Veil, Midsummer, the Darkmoon Faire and other travelling visitors have more to say. **Fully restart the game** to load the new files under `events/`.
+
 ## 1.77.0 (2026-12-20): In Your Own Words
 - All ten inn mysteries let you quote what a witness told you. The innkeeper answers that detail, and Stories remembers the exchange. Cases finished on older versions keep their original wording.
 - The people you ask about work, advice, rumors and personal stories have more ways to answer. A goblin, a night elf and a troll can hear the same remark quite differently.

@@ -2072,3 +2072,91 @@ P:NPC {
     _none = { { id = "tp_none", text = "I couldn't say; Desolace doesn't bring much news, and the wind here carries more dust than words." } },
   },
 }
+
+-- Nijel's Point Guard
+P:NPC {
+  key = "road_nijels_point_guard", id = TODO_NPC("Nijel's Point Guard"), name = "Nijel's Point Guard",
+  role = "guard", tier = "service",
+  impression = {
+    first = "Grey dust coats the guard's boots.",
+    third = "{name} spoke with Nijel's Point Guard.",
+  },
+  greetings = {
+    { id = "g_first", text = "Stay a while at Nijel's Point before you go down into Desolace." },
+    { id = "g_back", when = { metBefore = true }, text = "Back this way again? Keep your eyes open." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Stay a while at Nijel's Point before you go down into Desolace. Fill every skin you can carry." },
+        { id = "h_return", when = { metBefore = true }, narr = "Grey dust coats the guard's boots.", text = "Back this way again? Keep your eyes open." },
+      },
+      again = { { id = "h_again", text = "I can spare a moment." }, { id = "h_more", text = "Keep to this side where I can see you." } },
+      choices = {
+        { text = "Is the water that scarce?", next = "detail" },
+        { text = "What do you see from up here?", next = "place" },
+        { text = "Could you give me directions?", next = "BUSINESS" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "It's finding water you can drink that's difficult. I've watched a thirsty horse back away from a full pool." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Centaurs kicking up dust in the distance. When the cloud splits in two I call the next watch early." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "You'll have to ask somebody off duty." } } },
+}
+
+-- Tamed Kodo
+P:NPC {
+  key = "road_tamed_kodo", id = TODO_NPC("Tamed Kodo"), name = "Tamed Kodo",
+  role = "beast", tier = "service",
+  nonverbal = true,
+  impression = {
+    first = "A trail of deep prints ends at your heels.",
+    third = "{name} paused beside Tamed Kodo.",
+  },
+  greetings = {
+    { id = "g_first", text = "*The kodo stops when you stop.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*A familiar scent draws a second look.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*The kodo stops when you stop. A great puff of warm breath lifts the back of your cloak.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*A familiar scent draws a second look.*" },
+      },
+      again = { { id = "h_again", text = "*An ear twitches.*" }, { id = "h_more", text = "*The animal waits.*" } },
+      choices = {
+        { text = "I take a careful step forward.", next = "detail" },
+        { text = "I look towards the caravan.", next = "place" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*One huge foot comes down in the space you just left. The beast waits for the next step.*" } },
+      choices = {
+        { text = "I turn my attention elsewhere.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*At the sound of other kodos the great head goes up and a low call rolls across Desolace.*" } },
+      choices = {
+        { text = "I look again.", next = "BACK" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*Only the steady sound of breathing answers you.*" } } },
+}

@@ -1905,3 +1905,750 @@ P:NPC {
     scourge = { { id = "xtp_scourge", text = "The plague of the Lich King, and the reason I will never stop fighting. Every corpse is a soldier waiting to rise." } },
     _none = { { id = "tp_none", text = "I know only the Light and the evils it opposes. Ask me of those or ask me nothing." } } },
 }
+
+-- Elder Morndeep — Morndeep the Elder
+P:NPC {
+  key = "road_elder_morndeep", id = TODO_NPC("Elder Morndeep"), name = "Elder Morndeep",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "The old spirit holds out sootless hands.",
+    third = "{name} paid respects to Elder Morndeep.",
+  },
+  greetings = {
+    { id = "g_first", text = "I used to judge a furnace by the heat against my cheeks." },
+    { id = "g_back", when = { metBefore = true }, text = "Aye, I know that step. Come closer to the light." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "I used to judge a furnace by the heat against my cheeks. Here in the Depths I could stand in the fire and learn nothing." },
+        { id = "h_return", when = { metBefore = true }, text = "I'd know that footfall even over the sound of the anvils. Sit here by the fire." },
+      },
+      again = { { id = "h_again", text = "An old stone has a tale or two left in it." }, { id = "h_more", text = "Ask away while the lanterns burn." } },
+      choices = {
+        { text = "What do you miss about the forge?", next = "detail" },
+        { text = "What is a Coin of Ancestry worth?", next = "place" },
+        { text = "Must I know a prayer?", next = "story" },
+        { text = "May I offer a blessing in return?", next = "closer", when = { class = "PRIEST" } },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The lad who brought our water. He sang so badly the whole shift would join in to drown him out." } },
+      choices = {
+        { text = "Do you remember the song?", next = "more" },
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "In Moonglade, the Starsongs will show you the festival goods they keep for those who have honoured the elders." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Say the name of someone who taught you a kindness. That is a good beginning." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "I remember every word. I wish I could remember his face half as well." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Speak it aloud, priest. Let those still on the road hear a friendly voice." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Even a long life leaves a few mysteries." } } },
+}
+
+-- Hate'rel
+P:NPC {
+  key = "road_haterel", id = TODO_NPC("Hate'rel"), name = "Hate'rel",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "The shade's fists never unclench.",
+    third = "{name} spoke with Hate'rel.",
+  },
+  greetings = {
+    { id = "g_first", text = "I know that look." },
+    { id = "g_back", when = { metBefore = true }, text = "You venture here again, mortal?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "I know that look. Ye came to see what sort of dwarf could bring a mountain down on his own kin." },
+        { id = "h_return", when = { metBefore = true }, text = "Have ye heard what the others say of me? I'd wager they left their own names out." },
+      },
+      again = { { id = "h_again", text = "Speak while you may." }, { id = "h_more", text = "I await your question." } },
+      choices = {
+        { text = "Do you blame the other six?", next = "detail" },
+        { text = "What holds you here?", next = "place" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I could name every fault among them and still have my own two hands to answer for." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "There are names I need only hear to feel the old fire again. Six of them stand within earshot." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That knowledge is denied you." } } },
+}
+
+-- Anger'rel
+P:NPC {
+  key = "road_angerrel", id = TODO_NPC("Anger'rel"), name = "Anger'rel",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "A boot beats an impatient rhythm on stone.",
+    third = "{name} spoke with Anger'rel.",
+  },
+  greetings = {
+    { id = "g_first", text = "Choose yer words while there's still a stone between us." },
+    { id = "g_back", when = { metBefore = true }, text = "You venture here again, mortal?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Choose yer words while there's still a stone between us. I've had a long time to nurse a quarrel." },
+        { id = "h_return", when = { metBefore = true }, text = "You're still in reach of my axe. I was beginning to wonder about your judgement." },
+      },
+      again = { { id = "h_again", text = "Speak while you may." }, { id = "h_more", text = "I await your question." } },
+      choices = {
+        { text = "With whom?", next = "detail" },
+        { text = "Who speaks for you?", next = "place" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "With every fool who comes to our tomb thinking seven dead dwarves will be easier to pass than one live one." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Doom'rel will hear yer challenge. I'll be listening for my turn." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That knowledge is denied you." } } },
+}
+
+-- Vile'rel
+P:NPC {
+  key = "road_vilerel", id = TODO_NPC("Vile'rel"), name = "Vile'rel",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "A smile lingers after the face fades.",
+    third = "{name} spoke with Vile'rel.",
+  },
+  greetings = {
+    { id = "g_first", text = "What did they tell ye up above about the Seven?" },
+    { id = "g_back", when = { metBefore = true }, text = "You venture here again, mortal?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "What did they tell ye up above about the Seven? They always leave out the cheering." },
+        { id = "h_return", when = { metBefore = true }, text = "Go on, ask another of the Seven for the truth. Ye'll have a fine collection by the end." },
+      },
+      again = { { id = "h_again", text = "Speak while you may." }, { id = "h_more", text = "I await your question." } },
+      choices = {
+        { text = "Who would cheer a summoning?", next = "detail" },
+        { text = "Do you regret it?", next = "place" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The same folk who thought their enemies would burn first. There were plenty of willing hands that day." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "I'd give a good deal to see the faces of the ones who called us heroes before the ground split." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That knowledge is denied you." } } },
+}
+
+-- Gloom'rel
+P:NPC {
+  key = "road_gloomrel", id = TODO_NPC("Gloom'rel"), name = "Gloom'rel",
+  role = "scholar", tier = "service",
+  impression = {
+    first = "The ghost rubs invisible grit between two fingers.",
+    third = "{name} spoke with Gloom'rel.",
+  },
+  greetings = {
+    { id = "g_first", text = "If it's the secret of smelting Dark Iron ye want, show me ye know the worth of a miner's labour." },
+    { id = "g_back", when = { metBefore = true }, text = "There ye are again. How's the road treating ye?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "If it's the secret of smelting Dark Iron ye want, show me ye know the worth of a miner's labour." },
+        { id = "h_return", when = { metBefore = true }, text = "Have ye come to put something in the chalice, or to hear a little more about the forge?" },
+      },
+      again = { { id = "h_again", text = "Aye, what else is on yer mind?" }, { id = "h_more", text = "Go on, then. I'm listening." } },
+      choices = {
+        { text = "How do I prove it?", next = "detail" },
+        { text = "Can any forge take Dark Iron?", next = "place" },
+        { text = "Why ask a miner for gems?", next = "story" },
+        { text = "Safe travels to you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "A tribute at the spectral chalice will speak for ye. Bring gold and truesilver bars and a pair of star rubies." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Only the Black Forge has the heat ye need. A fine long walk that makes for a smith with a pack full of ore." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "Safe travels to you.", next = "END" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Any fool can bring up rock. It takes a patient hand to free a ruby without breaking it." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Ye've got the wrong dwarf for that one." } } },
+}
+
+-- Seeth'rel
+P:NPC {
+  key = "road_seethrel", id = TODO_NPC("Seeth'rel"), name = "Seeth'rel",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "The stone beneath the shade looks almost molten.",
+    third = "{name} spoke with Seeth'rel.",
+  },
+  greetings = {
+    { id = "g_first", text = "Hear the rock grinding under our feet?" },
+    { id = "g_back", when = { metBefore = true }, text = "You venture here again, mortal?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Hear the rock grinding under our feet? That's the sound I remember just before the fire came." },
+        { id = "h_return", when = { metBefore = true }, text = "Stand still a moment. There's another tremor coming up through the stone." },
+      },
+      again = { { id = "h_again", text = "Speak while you may." }, { id = "h_more", text = "I await your question." } },
+      choices = {
+        { text = "What followed the fire?", next = "detail" },
+        { text = "Do the others hear it?", next = "place" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "A silence that made me think I'd gone deaf. Then I heard a dwarf beside me calling for his mother." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Ask them. Each of the Seven remembers a different sound when the mountain stirs." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That knowledge is denied you." } } },
+}
+
+-- Doom'rel
+P:NPC {
+  key = "road_doomrel", id = TODO_NPC("Doom'rel"), name = "Doom'rel",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "Six shadows turn as the seventh speaks.",
+    third = "{name} spoke with Doom'rel.",
+  },
+  greetings = {
+    { id = "g_first", text = "Speak for your company, stranger." },
+    { id = "g_back", when = { metBefore = true }, text = "You venture here again, mortal?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Speak for your company, stranger. I would know what brings the living to the tomb of the Seven." },
+        { id = "h_return", when = { metBefore = true }, text = "Have your companions agreed on an answer, or do you come before the Seven alone?" },
+      },
+      again = { { id = "h_again", text = "Speak while you may." }, { id = "h_more", text = "I await your question." } },
+      choices = {
+        { text = "Who are the Seven?", next = "detail" },
+        { text = "What lies beyond your tomb?", next = "place" },
+        { text = "Could you have stopped him?", next = "story" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "We stood with Thaurissan when he called upon the powers beneath the earth. Ragnaros answered, and ye stand inside the answer." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "A road through the mountain for those strong enough to take it. A challenge given here binds every soul who came with ye." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "I stood close enough to take his arm. Instead I raised my voice with his." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That knowledge is denied you." } } },
+}
+
+-- Dope'rel
+P:NPC {
+  key = "road_doperel", id = TODO_NPC("Dope'rel"), name = "Dope'rel",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "The shade leans forward to count the visitors.",
+    third = "{name} spoke with Dope'rel.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep yer party together." },
+    { id = "g_back", when = { metBefore = true }, text = "You venture here again, mortal?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep yer party together. I once lost count in a summoning and the others have never let me hear the end of it." },
+        { id = "h_return", when = { metBefore = true }, text = "Aye, I counted ye in. I'd take care to see the same number go out." },
+      },
+      again = { { id = "h_again", text = "Speak while you may." }, { id = "h_more", text = "I await your question." } },
+      choices = {
+        { text = "What were you counting?", next = "detail" },
+        { text = "Did that change the spell?", next = "place" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The strokes before we spoke as one. There's a terrible moment when ye can hear yer own voice alone." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "The Firelord came all the same. Ye can take the matter of my timing up with him." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That knowledge is denied you." } } },
+}
+
+-- Plugger Spazzring
+P:NPC {
+  key = "road_plugger_spazzring", id = TODO_NPC("Plugger Spazzring"), name = "Plugger Spazzring",
+  role = "vendor", tier = "service",
+  impression = {
+    first = "A rag works endlessly around the same mug.",
+    third = "{name} spoke with Plugger Spazzring.",
+  },
+  greetings = {
+    { id = "g_first", text = "Mind the barrels, friend." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. Have you come to trade?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Mind the barrels, friend. I can mend a stool but I can't sweep good ale back into a keg." },
+        { id = "h_return", when = { metBefore = true }, text = "You found your way back to my bar. Have you brought the empty mug with you?" },
+      },
+      again = { { id = "h_again", text = "Take your time looking things over." }, { id = "h_more", text = "What else can I do for you?" } },
+      choices = {
+        { text = "Who's the big fellow by the door?", next = "detail" },
+        { text = "What does Rocknot drink?", next = "place" },
+        { text = "Pour me a drink.", next = "BUSINESS" },
+        { text = "Good day to you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Phalanx keeps order. His idea of a quiet evening is one where he can still get the door shut." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Dark Iron Ale, as long as somebody else is buying. I keep a clean mug ready on the chance he finds a generous soul." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "Good day to you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I keep my mind on my trade." } } },
+}
+
+-- Phalanx
+P:NPC {
+  key = "road_phalanx", id = TODO_NPC("Phalanx"), name = "Phalanx",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "A metal head pivots towards the loudest table.",
+    third = "{name} spoke with Phalanx.",
+  },
+  greetings = {
+    { id = "g_first", text = "Patrons must leave the doorway clear." },
+    { id = "g_back", when = { metBefore = true }, text = "Returning patron detected." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Patrons must leave the doorway clear. Furniture is to remain inside the Grim Guzzler." },
+        { id = "h_return", when = { metBefore = true }, text = "The doorway must remain clear at all times. This includes your second visit." },
+      },
+      again = { { id = "h_again", text = "The door must remain clear." }, { id = "h_more", text = "State your request." } },
+      choices = {
+        { text = "What counts as furniture?", next = "detail" },
+        { text = "What happens if a fight breaks out?", next = "place" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Tables, benches and stools remain the property of the establishment, even when broken into smaller pieces." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Order will be restored. Patrons wishing to retain their current shape should stand well clear." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That matter is outside my duties." } } },
+}
+
+-- Private Rocknot — Rocknot's Ale
+P:NPC {
+  key = "road_private_rocknot", id = TODO_NPC("Private Rocknot"), name = "Private Rocknot",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "He has lined up the empty mugs by height.",
+    third = "{name} spoke with Private Rocknot.",
+  },
+  greetings = {
+    { id = "g_first", text = "Is that Dark Iron Ale I smell?" },
+    { id = "g_back", when = { metBefore = true }, text = "Ye found yer way back to the bar, then?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Is that Dark Iron Ale I smell? Pull up a chair and bring the mug with ye." },
+        { id = "h_return", when = { metBefore = true }, text = "I was keeping a seat for ye. Sit down before somebody takes the chair away." },
+      },
+      again = { { id = "h_again", text = "Speak up over the din." }, { id = "h_more", text = "What else have ye heard?" } },
+      choices = {
+        { text = "How many have you had?", next = "detail" },
+        { text = "Does Nagmara know you're here?", next = "place" },
+        { text = "What are you celebrating?", next = "story" },
+        { text = "Shall I fetch another round?", next = "closer", when = { questActive = TODO_QUEST("Rocknot's Ale") } },
+        { text = "I'll leave you in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I was keeping count till Plugger took the empties away. A very dishonest way to run a bar." } },
+      choices = {
+        { text = "Could you count the rings on the table?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "She knows where I sit. Once she smiled at me across the room and I missed my mouth entirely." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "A night off my feet in a room where nobody expects me to hold a spear straight." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Half of those are mine from yesterday. I like this table." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll leave you in peace.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Aye, if ye can get Plugger's attention. One more and I might work up the nerve to speak to her." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll leave you in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Ask down the far end of the bar." } } },
+}
+
+-- Ribbly Screwspigot
+P:NPC {
+  key = "road_ribbly_screwspigot", id = TODO_NPC("Ribbly Screwspigot"), name = "Ribbly Screwspigot",
+  role = "citizen", tier = "service",
+  impression = {
+    first = "He keeps one eye on the door.",
+    third = "{name} spoke with Ribbly Screwspigot.",
+  },
+  greetings = {
+    { id = "g_first", text = "If you're here for a drink, pull up a chair." },
+    { id = "g_back", when = { metBefore = true }, text = "Back for a better price, friend?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "If you're here for a drink, pull up a chair. If somebody paid you to find me, let's discuss a better offer." },
+        { id = "h_return", when = { metBefore = true }, text = "If you're back to talk numbers, turn round a moment so I can see who followed you." },
+      },
+      again = { { id = "h_again", text = "Go ahead, the first question's free." }, { id = "h_more", text = "I'm listening, pal." } },
+      choices = {
+        { text = "Who'd pay to find you?", next = "detail" },
+        { text = "Why hide in the Grim Guzzler?", next = "place" },
+        { text = "Good luck with business.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "A few former associates with an inflated idea of what I owe 'em. The price goes up every time they tell the story." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Anybody who's paid to come this far is already over budget. That puts me in a pretty good position to bargain." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "Good luck with business.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That information would cost me more than I could charge you." } } },
+}
+
+-- Grim Patron
+P:NPC {
+  key = "road_grim_patron", id = TODO_NPC("Grim Patron"), name = "Grim Patron",
+  role = "citizen", tier = "service",
+  impression = {
+    first = "A mug sits untouched between scarred hands.",
+    third = "{name} spoke with Grim Patron.",
+  },
+  greetings = {
+    { id = "g_first", text = "Ye can have the seat if ye can get the last owner's axe out of it." },
+    { id = "g_back", when = { metBefore = true }, text = "Ye found yer way back to the bar, then?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Ye can have the seat if ye can get the last owner's axe out of it." },
+        { id = "h_return", when = { metBefore = true }, text = "Ye're welcome to the seat. I've given up on seeing that axe move." },
+      },
+      again = { { id = "h_again", text = "Speak up over the din." }, { id = "h_more", text = "What else have ye heard?" } },
+      choices = {
+        { text = "What happened to the owner?", next = "detail" },
+        { text = "Does Plugger allow this?", next = "place" },
+        { text = "I'll leave you in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "He went to borrow a bigger axe. I'm keeping his ale safe till he gets back." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Plugger charges for a new bench every time. That one's paid for itself three times over." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll leave you in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Ask down the far end of the bar." } } },
+}
+
+-- Guzzling Patron
+P:NPC {
+  key = "road_guzzling_patron", id = TODO_NPC("Guzzling Patron"), name = "Guzzling Patron",
+  role = "citizen", tier = "service",
+  impression = {
+    first = "Ale runs down both sides of the mug.",
+    third = "{name} spoke with Guzzling Patron.",
+  },
+  greetings = {
+    { id = "g_first", text = "Hold the end of the bench steady, will ye?" },
+    { id = "g_back", when = { metBefore = true }, text = "Ye found yer way back to the bar, then?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Hold the end of the bench steady, will ye? I'm trying to finish this before the foam gets away." },
+        { id = "h_return", when = { metBefore = true }, text = "Watch this mug for me while I catch my breath, will ye?" },
+      },
+      again = { { id = "h_again", text = "Speak up over the din." }, { id = "h_more", text = "What else have ye heard?" } },
+      choices = {
+        { text = "What's the hurry?", next = "detail" },
+        { text = "Does that happen often?", next = "place" },
+        { text = "I'll leave you in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The last time I put a mug down some clever fellow filled it up with water." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Only when I sit with the lads from my shift. Best friends a dwarf could have till the second round." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll leave you in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Ask down the far end of the bar." } } },
+}
+
+-- Hammered Patron
+P:NPC {
+  key = "road_hammered_patron", id = TODO_NPC("Hammered Patron"), name = "Hammered Patron",
+  role = "citizen", tier = "service",
+  impression = {
+    first = "One boot is missing and nobody seems concerned.",
+    third = "{name} spoke with Hammered Patron.",
+  },
+  greetings = {
+    { id = "g_first", text = "If ye see a boot go by with a buckle on it, tell it I'm ready to go home." },
+    { id = "g_back", when = { metBefore = true }, text = "Ye found yer way back to the bar, then?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "If ye see a boot go by with a buckle on it, tell it I'm ready to go home." },
+        { id = "h_return", when = { metBefore = true }, text = "Ye look familiar. Were there two of ye last time as well?" },
+      },
+      again = { { id = "h_again", text = "Speak up over the din." }, { id = "h_more", text = "What else have ye heard?" } },
+      choices = {
+        { text = "How did you lose a boot?", next = "detail" },
+        { text = "Which beam was it?", next = "place" },
+        { text = "I'll leave you in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I bet a fellow I could kick the beam without getting up. He owes me a drink if I can find him." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "The lower of the two, unless there's only one. Close one eye and tell me what ye see." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll leave you in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Ask down the far end of the bar." } } },
+}
+
+-- Ribbly's Crony
+P:NPC {
+  key = "road_ribblys_crony", id = TODO_NPC("Ribbly's Crony"), name = "Ribbly's Crony",
+  role = "guard", tier = "service",
+  impression = {
+    first = "The guard shifts to block your view of Ribbly.",
+    third = "{name} spoke with Ribbly's Crony.",
+  },
+  greetings = {
+    { id = "g_first", text = "There's room to drink at the other end." },
+    { id = "g_back", when = { metBefore = true }, text = "Back this way again? Keep your eyes open." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "There's room to drink at the other end. This table's taken and the boss likes his privacy." },
+        { id = "h_return", when = { metBefore = true }, text = "You're back at our table again. Ribbly's starting to notice." },
+      },
+      again = { { id = "h_again", text = "I can spare a moment." }, { id = "h_more", text = "Keep to this side where I can see you." } },
+      choices = {
+        { text = "Is Ribbly expecting trouble?", next = "detail" },
+        { text = "How much does he pay you?", next = "place" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Ribbly expects a profit. Trouble generally follows it in through the door." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Enough to keep me standing here while he sits. You're welcome to guess which of us pays for the drinks." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "You'll have to ask somebody off duty." } } },
+}

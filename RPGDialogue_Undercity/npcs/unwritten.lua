@@ -1,132 +1,8 @@
--- Undercity folk no earlier pass reached: holiday visitors (Darkcaller Yanka, the Copperpinches, the Midsummer
+-- Undercity folk no earlier pass reached: holiday visitors (the Copperpinches, the Midsummer
 -- merchant), battlemasters, the War Effort recruiter, the wandering apothecaries and others.
 -- Voice: bibles/townsfolk.md (Forsaken dry chill; goblins sell; orcs plain).
 local P = RPGDialogueAPI:Pack("rpgd.undercity")
 local TODO_NPC, TODO_QUEST = P.TODO_NPC, P.TODO_QUEST
-
--- Darkcaller Yanka: Hallow's End, the Ruins of Lordaeron and the zeppelin towers.
-P:NPC {
-  key = "uc_darkcaller_yanka", id = TODO_NPC("Darkcaller Yanka"), name = "Darkcaller Yanka", gender = "female",
-  bible = "bibles/townsfolk.md", role = "questgiver", tier = "quest",
-  communities = { "undercity" }, temper = { "grim", "proud" }, values = { "loyal", "ambitious" },
-  impression = {
-    first = "Darkcaller Yanka wears the black and orange of Hallow's End as if it were a uniform, and she speaks of the Wickerman the way a priest speaks of a cathedral.",
-    third = "{name} met Darkcaller Yanka, who calls the Forsaken to the burning of the Wickerman at Hallow's End.",
-  },
-  greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return for Hallow's End! You remember the day we broke the Lich King's chains, {class}, and I honour you for it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the Wickerman? Keep well away from it, and from me, until you show you understand what this festival means." },
-    { id = "g_default", text = "Hallow's End is upon us, {class}. Tonight the Forsaken remember the day we threw off the Lich King's chains, and the Wickerman burns for it." },
-    { id = "g_alliance", when = { faction = "Alliance" }, text = "A living thing from the south, at our festival? Keep well away from the Wickerman, or the guardians will make kindling of you." },
-  },
-  start = "hello",
-  nodes = {
-    w3_wands = {
-      lines = {
-        { id = "w3_wands_1", text = "Hallowed wands, sold by the innkeepers, that turn a friend into a bat or a skeleton or a ghost for a short while. The young ones in the city love them, and I'll admit there's a certain joy in turning a Deathguard into a pirate and watching him try to stay dignified." },
-      },
-      choices = {
-        { text = "A pirate? On Hallow's End?", next = "w3_pirate" },
-        { text = "Childish tricks, for a sacred night.", next = "BACK", reply = "Childish, yes. We were robbed of childish things by the plague, though, and if we take a few back on our night, I'll not stop us." },
-        { text = "I have another question for you.", next = "BACK" },
-      },
-    },
-    w3_pirate = {
-      lines = {
-        { id = "w3_pirate_1", text = "Don't ask me, {class}, I only light the fire. Some wandmaker in Booty Bay must have had a sense of humour, and now the Trade Quarter is full of parrots every autumn, and I've stopped trying to explain them to the Dark Lady's guards." },
-      },
-      choices = {
-        { text = "Fair enough. Something else.", next = "BACK" },
-      },
-    },
-    ylife = {
-      lines = { { id = "ylife_x", text = "A farmer's wife near Brill, who carved turnip lanterns every autumn and set them on the gate to scare off the spirits. Then I became the spirit. I still carve the lanterns, out of spite more than tradition." } },
-      choices = {
-        { text = "Do you miss the old festival?", next = "yold" },
-        { text = "I have another question for you.", next = "BACK" },
-      },
-    },
-    yold = {
-      lines = { { id = "yold_x", text = "Miss it? The old festival was the living hiding from the dead. Ours is the dead laughing back. I like ours better, though I'll admit I miss the smell of the bread." } },
-      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
-    },
-    ywicker = {
-      lines = { { id = "ywicker_x", text = "It's the night we burned our bonds. The Lich King held us, and the Dark Lady broke his grip, and so every year we build him in wicker and set him alight. The Scarlets see it from their walls, and I hope they shiver." } },
-      choices = {
-        { text = "Some say it mocks the living's holy day.", next = "ymock" },
-        { text = "I had something else on my mind.", next = "BACK" },
-      },
-    },
-    ymock = {
-      lines = { { id = "ymock_x", text = "Some say that, aye, mostly priests from Stormwind who never set foot in Tirisfal. Should we keep their festival as they kept it, or make it ours?" } },
-      choices = {
-        { text = "Make it yours. You paid for it in death.", next = "BACK", reply = "Exactly so. You'll have a good seat at the burning.", fx = { align = { light = -1 } } },
-        { text = "Keep some of the old prayers. They meant something.", next = "BACK", reply = "Perhaps. I'll say one for the farmer's wife, if no one's listening.", fx = { align = { light = 1 } } },
-        { text = "Let me ask you about something else.", next = "BACK" },
-      },
-    },
-    ylady = {
-      lines = { { id = "ylady_x", text = "She lets it happen, which for the Dark Lady is the same as approval. I've never seen her at the fire, though I've heard she watches the smoke from the Royal Quarter. I'd like to think so." } },
-      choices = { { text = "Can we turn to something else?", next = "BACK" } },
-    },
-    hello = {
-      lines = {
-        { id = "h_default", text = "I am Darkcaller Yanka, and I keep the rites of Hallow's End for the Dark Lady's people. The humans made this a night of candles and sweets, but for us it is the night we were set free." },
-        { id = "yh_human", when = { race = "Human" }, text = "A living human, here for Hallow's End? You've come to the right fire. Mind you don't stand too close." },
-      },
-      again = { { id = "h_again", text = "The fire won't light itself, and neither will I, so what more of the festival?" }, { id = "h_again2", text = "Say it before the fires are lit, if there is more." } },
-      choices = {
-        { text = { normal = "What is the Wickerman?", polite = "Would you tell me what the Wickerman is?", blunt = "What's the Wickerman?" }, next = "wicker" },
-        { text = "Hallow's End is a human festival.", next = "human" },
-        { text = "How can I help with the celebration?", next = "help" },
-        { text = "Are you ready for the Wickerman's burning?", next = "ready", when = { questActive = TODO_QUEST("A Time to Build Up") } },
-        { text = "Who were you before you died?", next = "ylife" },
-        { text = "What does the Wickerman mean to you?", next = "ywicker" },
-        { text = "Does the Dark Lady approve of all this?", next = "ylady" },
-        { text = "What are those wands everyone's waving tonight?", next = "w3_wands" },
-        { text = "I'll come back when the fires burn.", next = "END" },
-      },
-    },
-    wicker = {
-      lines = { { id = "w_default", text = "A great figure of wood and straw that stands outside the Undercity, built by Forsaken hands. When we set it alight, every one of us remembers the moment our wills came back to us, and the Scourge's grip burned away." } },
-      choices = {
-        { text = "Do the Alliance know of it?", next = "alliance" },
-        { text = "I have another question for you.", next = "BACK" },
-      },
-    },
-    alliance = {
-      lines = { { id = "a_default", text = "They know, and they send their soldiers from Southshore to douse it with their little buckets. The Wickerman guardians are there to see that they don't, and they do it with great enthusiasm." } },
-      choices = {
-        { text = "Let them try. They'll learn.", next = "BACK", reply = "Ha, one of us, through and through. I'll tell the guardians to save one for you.", fx = { align = { honor = -1 } } },
-        { text = "A festival shouldn't be a battlefield.", next = "BACK", reply = "Then tell that to Southshore, {class}, because we didn't start the custom.", fx = { align = { honor = 1 } } },
-      },
-    },
-    human = {
-      lines = { { id = "hu_default", text = "Once, and most of us were human when it was. We have kept what we liked of it and burned the rest, which is how the Forsaken deal with most of what we inherited." } },
-      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
-    },
-    help = {
-      lines = { { id = "he_default", text = "Every flame needs fuel, and every celebration needs hands. Speak to the innkeepers across the Horde's lands; they keep treats for those who carry the season's message, and I've a task or two of my own." } },
-      choices = {
-        { text = "What sort of task?", next = "task" },
-        { text = "Let me ask you about something else.", next = "BACK" },
-      },
-    },
-    task = {
-      lines = { { id = "t_default", text = "The Wickerman must be built up before it can be burned, and the shipments of wood and straw have a way of going astray between here and Brill. Bring me what I ask for, and you will have your place at the fire." } },
-      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
-    },
-    ready = {
-      lines = { { id = "r_default", text = "Nearly, if you have brought what I asked. Once it's built, you'll stand with us when it burns, and you will understand why we celebrate as we do." } },
-      choices = { { text = "Can we turn to something else?", next = "BACK" } },
-    },
-  },
-  topics = {
-    hallows_end = { { id = "ytp_he", text = "Hallow's End is ours now. We died for it, after all." } },
-    wickerman = { { id = "ytp_wm", text = "The Wickerman burns at Brill. Come and watch, and bring a mask." } },
-    _none = { { id = "tp_none", text = "Ask me again after the burning. Tonight I've thought only for the fire." } },
-  },
-}
 
 -- Harbinger Balthazad: wandering herald of the Undercity.
 P:NPC {
@@ -1724,148 +1600,6 @@ P:NPC {
   },
 }
 
----------------------------------------------------------------------------
--- Spoops: a little Hallow's End ghost in the Undercity. Playful, a bit lonely,
--- delighted by the festival that celebrates the Forsaken's freedom.
----------------------------------------------------------------------------
-P:NPC {
-  key = "uc_spoops", id = 15309, name = "Spoops",
-  role = "citizen", tier = "service",
-  communities = { "undercity" }, temper = { "playful", "mischievous" }, values = { "fun", "the festival" },
-  impression = {
-    first = "A small, pale spirit bobs in the air and giggles, as if it has just pulled a prank on someone and is waiting for them to notice.",
-    third = "{name} met Spoops, a mischievous little ghost who haunts the Undercity at Hallow's End.",
-  },
-  greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Boo! Oh, it's you! You always pretend to jump, and you're my very favourite for it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. It's you. I'm not booing you today, and you can't make me." },
-    { id = "g_default", text = "Boo! Oh, you didn't jump. Nobody down here ever jumps, and it isn't fair at all." },
-    { id = "g_hallows", when = { holiday = "hallowsend" }, text = "It's Hallow's End! Everybody's dressing up as something scary, and I'm already scary, so I win." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! Did you bring sweets? Ghosts can't eat them, but I like to look at them." },
-  },
-  start = "hello",
-  nodes = {
-    w3_scariest = {
-      lines = {
-        { id = "w3_scariest_1", text = "The big demon in the throne room, the one with the wings that folds them up like an umbrella! I floated in there once to say boo and he looked right at me, and nobody ever looks right at me, and I went through three walls before I stopped." },
-      },
-      choices = {
-        { text = "Varimathras saw you?", next = "w3_vari" },
-        { text = "Even ghosts get frightened, then.", next = "BACK", reply = "Only of him! And of the priest with all the words. And maybe a little bit of the big rat under the bank, but don't tell Lord Whiskers." },
-        { text = "Let's speak of something else for a moment.", next = "BACK" },
-      },
-    },
-    w3_vari = {
-      lines = {
-        { id = "w3_vari_1", text = "He smiled, I think, only demons smile wrong, with too many teeth in the wrong places. I don't go to the throne room any more, I go to the bank and scare the bankers instead, and they don't even look up from their counting, which is rude but safer." },
-      },
-      choices = {
-        { text = "Stay away from him, Spoops.", next = "BACK", reply = "I will! I promise, cross my heart, if I had one, which I don't, which is sad." },
-        { text = "Let me take this in another direction.", next = "BACK" },
-      },
-    },
-    yfriends = {
-      lines = { { id = "yfriends_x", text = "The rats, mostly. And the bats in the Ruins, but they're rude. There's an old lady ghost in the Royal Quarter who hums, and she lets me listen if I don't giggle. I always giggle." } },
-      choices = {
-        { text = "Who was the old lady?", next = "ylady" },
-        { text = "Let me take this in another direction.", next = "BACK" },
-      },
-    },
-    ylady = {
-      lines = { { id = "ylady_x", text = "She says she was the old queen's nurse, but I don't know if ghosts lie. She hums the same song over and over. I think it's about a little prince. It makes her sad, so I play pranks to cheer her up." } },
-      choices = {
-        { text = "That's kind of you, Spoops.", next = "BACK", reply = "Kind? Hee hee, don't tell anyone, I'll lose my reputation!", fx = { affinity = 1 } },
-        { text = "Let me take this in another direction.", next = "BACK" },
-      },
-    },
-    ywhere = {
-      lines = { { id = "ywhere_x", text = "Down in the canals, where the green water glows. Sometimes I float through the Apothecarium walls and make the vials rattle. The apothecaries hate it! Should I stop? They said they'd catch me in a jar." } },
-      choices = {
-        { text = "Keep it up. They deserve a scare.", next = "BACK", reply = "Hee hee! I knew you'd say that. Rattle, rattle!", fx = { align = { order = -1 } } },
-        { text = "Stop. The apothecaries' work is important.", next = "BACK", reply = "Aww. Fine. I'll only rattle the little ones.", fx = { align = { order = 1 } } },
-        { text = "A jar? Can they do that?", next = "yjar" },
-        { text = "Let's speak of something else for a moment.", next = "BACK" },
-      },
-    },
-    yjar = {
-      lines = { { id = "yjar_x", text = "Can ghosts go in jars? I don't want to find out. Promise you won't let them, if they try? Hee. I'll haunt you nicely if you promise." } },
-      choices = { { text = "I promise, Spoops.", next = "BACK", reply = "Yay! You're my favourite now. Don't tell the rats.", fx = { affinity = 1 } } },
-    },
-    hello = {
-      lines = {
-        { id = "h_default", key = true, text = "I'm Spoops. I float about the city when the Wicker Man is burning, and I try to scare people. The Forsaken are terribly hard to scare, though; they've seen worse than me." },
-        { id = "yh_tauren", when = { race = "Tauren" }, text = "Ooh, you're big! Can I sit on your horns? I'm not heavy. I'm not anything, really. Hee hee!" },
-      },
-      again = { { id = "h_again", text = "Do you want to hear another secret? I know lots of them, mostly about rats, and one about a banker." } },
-      choices = {
-        { text = "Who were you, before you were a ghost?", next = "before" },
-        { text = "What is Hallow's End to you?", next = "hallows" },
-        { text = "Want to try scaring me again?", next = "scare" },
-        { text = "What secrets do you know about rats?", next = "sp_rats" },
-        { text = "Are you lonely, Spoops?", next = "sp_lonely" },
-        { text = "I'm dead too, you know. Boo.", next = "BACK", when = { race = "Scourge" }, reply = "Eek! Oh, you got me! Nobody ever gets me. Do it again!" },
-        { text = "Do you have any friends, Spoops?", next = "yfriends" },
-        { text = "Where do you go when nobody's looking?", next = "ywhere" },
-        { text = "What's the scariest thing in the whole city?", next = "w3_scariest" },
-        { text = "Goodbye, Spoops.", next = "END" },
-      },
-    },
-    before = {
-      lines = { { id = "be_default", text = "I don't remember, really. I think there was a house and a dog. Now there's this, and it's quite a lot more interesting, so I try not to be sad about it." } },
-      choices = { { text = "Can we turn to something else?", next = "BACK" } },
-    },
-    hallows = {
-      lines = { { id = "ha_default", text = "The grown-up dead burn the Wicker Man to show they're free of the Lich King. I don't really understand that part. I just like the fire, and the masks, and the living people who come to stare." } },
-      choices = {
-        { text = "Freedom from the Scourge is worth a celebration.", next = "BACK", reply = "The big ghosts say that too. Then they shout a lot.", fx = { align = { order = -1 } } },
-        { text = "The dead should rest, not throw parties.", next = "BACK", reply = "Rest is boring. I tried it once.", fx = { align = { order = 1 } } },
-        { text = "Let me ask you about something else.", next = "BACK" },
-      },
-    },
-    scare = {
-      lines = { { id = "sc_default", text = "All right, close your eyes. Now open them. Boo! Did that work? It didn't work, did it." } },
-      choices = {
-        { text = "Oh no, I'm terrified!", next = "BACK", reply = "Ha! I knew it! Wait until I tell the rats.", fx = { affinity = 1 } },
-        { text = "Let's speak of something else for a moment.", next = "BACK" },
-      },
-    },
-    sp_rats = {
-      lines = { { id = "sp_r_default", text = "The big grey one under the bank is called Lord Whiskers, and he steals coins from the vault. The little ones in the Apothecarium glow at night because they drink from the green puddles. Don't tell the apothecaries. They'd want them back." } },
-      choices = {
-        { text = "Do the rats ever see you?", next = "sp_rats2" },
-        { text = "Let me ask you about something else.", next = "BACK" },
-      },
-    },
-    sp_rats2 = {
-      lines = { { id = "sp_r2_default", text = "Oh yes, rats can see ghosts. They're the only ones in the city who still jump when I say boo, so they're my best friends. Lord Whiskers pretends he isn't scared, but his tail goes all puffy." } },
-      choices = {
-        { text = "Can we turn to something else?", next = "BACK" },
-      },
-    },
-    sp_lonely = {
-      lines = { { id = "sp_l_default", text = "A little, after the festival ends and everyone stops looking at the fire. The grown-up ghosts in the Royal Quarter are very gloomy and won't play hide and seek. They say they're haunting, but I think they're just sulking." } },
-      choices = {
-        { text = "Should ghosts like you be put to rest?", next = "sp_rest" },
-        { text = "Let me take this in another direction.", next = "BACK" },
-      },
-    },
-    sp_rest = {
-      lines = { { id = "sp_re_default", text = "A priest tried once. He said a lot of words, and I hid in a barrel until he went away. I don't want to rest. Resting is what you do when you're finished, and I'm not finished at all." } },
-      choices = {
-        { text = "Stay, Spoops. The city needs a bit of mischief.", next = "BACK", reply = "Yay! I'll tell the rats you said so.", fx = { align = { light = -1 } } },
-        { text = "Rest would be kinder, little one.", next = "BACK", reply = "Kinder for who? Not for me. Boo!", fx = { align = { light = 1 } } },
-        { text = "Let's speak of something else for a moment.", next = "BACK" },
-      },
-    },
-  },
-  topics = {
-    apothecarium = { { id = "ytp_apoth", text = "The Apothecarium smells funny and the vials go clinky. I love it there!" } },
-    royal_quarter = { { id = "ytp_rq", text = "The old lady ghost hums in the Royal Quarter. Shh, you have to be quiet to hear her." } },
-    background = { { id = "tp_background_x", text = "There was a house and a dog. Now there's the whole city to haunt!" } },
-    forsaken = { { id = "tp_forsaken_x", text = "The big dead people. They never jump, but they're nice when they think nobody's looking." } },
-    _none = { { id = "tp__none_x", text = "I don't know that one! Ask the rats. They know everything." } },
-  },
-}
 
 -- Sir Malory Wheeler
 P:NPC {
@@ -1924,4 +1658,610 @@ P:NPC {
     forsaken = { { id = "tp_forsaken", text = "We have a use for everyone in the Undercity. Even a knight who has mislaid his horse can find a willing infantryman." } },
     _none = { { id = "tp__none", text = "I fear you've mistaken the extent of my commission." } },
   },
+}
+
+-- Elenia Haydon — Dearest Elenia,
+P:NPC {
+  key = "event_elenia_haydon", id = TODO_NPC("Elenia Haydon"), name = "Elenia Haydon",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "She keeps the broken seals in a little tin.",
+    third = "{name} spoke with Elenia Haydon.",
+  },
+  greetings = {
+    { id = "g_first", text = "You can tell me who sent you, but let me open the letter myself." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are. Has there been any word?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "You can tell me who sent you, but let me open the letter myself. There are few enough surprises left in the Undercity." },
+        { id = "h_return", when = { metBefore = true }, text = "You'll laugh, but I recognised the sound of you coming even over the rattling of my tin." },
+      },
+      again = { { id = "h_again", text = "Go on, I'm listening." }, { id = "h_more", text = "You can ask me, if you like." } },
+      choices = {
+        { text = "What do you keep in the tin?", next = "detail" },
+        { text = "Do letters reach you often?", next = "place" },
+        { text = "Which do you like best?", next = "story" },
+        { text = "Is there a message to take back?", next = "closer", when = { questActive = TODO_QUEST("Dearest Elenia,") } },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The wax from each letter. There's a thumbprint in one that I could pick out in a crowd." } },
+      choices = {
+        { text = "You remember a thumbprint?", next = "more" },
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Only this time of year. The rest of the time it's bank notices and a bill for a dress I outlived." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "A letter with a little of the road still on it. Grass, dust, the smell of a fire, anything from above." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "When you've put a hand back together you remember every piece of it." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Tell the writer I'm keeping the letter. That will mean more than you think." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I wouldn't trust the gossip going round today." } } },
+}
+
+-- Fenstad Argyle — Dangerous Love
+P:NPC {
+  key = "event_fenstad_argyle", id = TODO_NPC("Fenstad Argyle"), name = "Fenstad Argyle",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "A pair of tongs holds a very damp card.",
+    third = "{name} spoke with Fenstad Argyle.",
+  },
+  greetings = {
+    { id = "g_first", text = "One of the guardians just sighed at me." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are. Has there been any word?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "One of the guardians just sighed at me. I want a closer look at those cards before another one tries to sing." },
+        { id = "h_return", when = { metBefore = true }, text = "Do come closer. I'd like a second opinion on the smell of this card." },
+      },
+      again = { { id = "h_again", text = "Go on, I'm listening." }, { id = "h_more", text = "You can ask me, if you like." } },
+      choices = {
+        { text = "What sort of card?", next = "detail" },
+        { text = "Who knows perfumes here?", next = "place" },
+        { text = "Who supplies the inn?", next = "story" },
+        { text = "Should I dry it first?", next = "closer", when = { questActive = TODO_QUEST("Dangerous Love") } },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "A Guardian's Moldy Card. The mould is familiar enough, but there's something very sweet underneath it." } },
+      choices = {
+        { text = "Is the mould dangerous?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Take a bottle of each scent to Apothecary Zinge. She has a better nose for these things than I do." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Norman can tell you who comes to his door with the bottles. Ask him before he tries any more." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Around here I'd be suspicious of a card without it." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Leave it exactly as you found it. I'll supply the tongs." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I wouldn't trust the gossip going round today." } } },
+}
+
+-- Mara Rennick — The Source Revealed
+P:NPC {
+  key = "event_mara_rennick", id = TODO_NPC("Mara Rennick"), name = "Mara Rennick",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "She cuts the scented thread away from a seam.",
+    third = "{name} spoke with Mara Rennick.",
+  },
+  greetings = {
+    { id = "g_first", text = "Norman wants to know about the perfume?" },
+    { id = "g_back", when = { metBefore = true }, text = "There you are. Has there been any word?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Norman wants to know about the perfume? I thought he'd come asking once his patrons started writing verses." },
+        { id = "h_return", when = { metBefore = true }, text = "If you've brought another bottle into my shop, kindly keep it corked." },
+      },
+      again = { { id = "h_again", text = "Go on, I'm listening." }, { id = "h_more", text = "You can ask me, if you like." } },
+      choices = {
+        { text = "Who supplied it?", next = "detail" },
+        { text = "Where can I find him?", next = "place" },
+        { text = "Did you sell much?", next = "story" },
+        { text = "Should I take him a sample?", next = "closer", when = { questActive = TODO_QUEST("The Source Revealed") } },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Staffron Lerent, an apothecary with an unusual interest in the affairs of the heart." } },
+      choices = {
+        { text = "Did he say what was in it?", next = "more" },
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "In the hills beyond Ravenholdt Manor. I suspect he likes to see his visitors coming." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Enough that the scent has got into every bolt in the shop. Even the mourning clothes smell inviting." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "He called it a trade secret. I've used that excuse myself when a hem came undone." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Take the bottle with the stopper in it. I'd welcome a little fresh air in here." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I wouldn't trust the gossip going round today." } } },
+}
+
+-- Elder Darkcore — Darkcore the Elder
+P:NPC {
+  key = "road_elder_darkcore", id = TODO_NPC("Elder Darkcore"), name = "Elder Darkcore",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "The spirit listens to the stone beneath the city.",
+    third = "{name} paid respects to Elder Darkcore.",
+  },
+  greetings = {
+    { id = "g_first", text = "There are two cities here if you have the ear for them." },
+    { id = "g_back", when = { metBefore = true }, text = "Aye, I know that step. Come closer to the light." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "There are two cities here if you have the ear for them. Let the noise of the Undercity pass for a moment." },
+        { id = "h_return", when = { metBefore = true }, text = "Come listen with me again. Somewhere above us the hour is turning." },
+      },
+      again = { { id = "h_again", text = "An old stone has a tale or two left in it." }, { id = "h_more", text = "Ask away while the lanterns burn." } },
+      choices = {
+        { text = "Can you still hear Lordaeron?", next = "detail" },
+        { text = "How should I honour the elders?", next = "place" },
+        { text = "Must I know a prayer?", next = "story" },
+        { text = "May I offer a blessing in return?", next = "closer", when = { class = "PRIEST" } },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I remember a bell that sent every pigeon on the roofs into the air. Sometimes a hammer below strikes just that note." } },
+      choices = {
+        { text = "What do you hear then?", next = "more" },
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Make the journey and greet each one in person. A coin is a little reminder of the road you shared." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Say the name of someone who taught you a kindness. That is a good beginning." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Wings, a great many wings, and the children in the square shouting up at them." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Speak it aloud, priest. Let those still on the road hear a friendly voice." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Even a long life leaves a few mysteries." } } },
+}
+
+-- Officer Gothena — One Commendation Signet
+P:NPC {
+  key = "event_officer_gothena", id = TODO_NPC("Officer Gothena"), name = "Officer Gothena",
+  title = "Undercity Commendations", role = "questgiver", tier = "quest",
+  impression = {
+    first = "A dry finger turns a brittle page.",
+    third = "{name} spoke with Officer Gothena.",
+  },
+  greetings = {
+    { id = "g_first", text = "The Undercity acknowledges service from either side of the grave." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the supply lines already?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "The Undercity acknowledges service from either side of the grave. Your signets, if you please." },
+        { id = "h_return", when = { metBefore = true }, text = "I wondered when our records would require your attention again." },
+      },
+      again = { { id = "h_again", text = "Go on, I can count and listen." }, { id = "h_more", text = "Mind the stacks behind you." } },
+      choices = {
+        { text = "Does anyone dispute a name?", next = "detail" },
+        { text = "Can I bring ten together?", next = "place" },
+        { text = "Can I earn one without a sword?", next = "story" },
+        { text = "Have we met before?", next = "closer", when = { metBefore = true } },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I had a man insist he was dead and therefore exempt from filling in his particulars." } },
+      choices = {
+        { text = "What did you tell him?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Of course. It saves a good deal of ink, though we take one at a time too." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Find the supply officers in Orgrimmar and ask what the next wagon lacks." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "I showed him my hand and asked what excuse that left me." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Indeed we have. It's good to see a familiar face among so many new ones." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That hasn't come up on any of my lists." } } },
+}
+
+-- Lieutenant Rukag — Investigate the Scourge of the Undercity
+P:NPC {
+  key = "event_lieutenant_rukag", id = TODO_NPC("Lieutenant Rukag"), name = "Lieutenant Rukag",
+  title = "The Argent Dawn", role = "soldier", tier = "quest",
+  impression = {
+    first = "An orc keeps watch over the ruined courtyard.",
+    third = "{name} spoke with Lieutenant Rukag.",
+  },
+  greetings = {
+    { id = "g_first", text = "The Forsaken at our side have chosen to stand here." },
+    { id = "g_back", when = { metBefore = true }, text = "Good to see you made it back in one piece." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "The Forsaken at our side have chosen to stand here. The dead outside the Undercity have no such choice." },
+        { id = "h_return", when = { metBefore = true }, text = "I recognised your step. Have you word from outside the courtyard?" },
+      },
+      again = { { id = "h_again", text = "What else do you need to know?" }, { id = "h_more", text = "Speak up while I have a moment." } },
+      choices = {
+        { text = "Can you tell them apart at a distance?", next = "detail" },
+        { text = "What should I gather?", next = "place" },
+        { text = "What am I looking for at the camp?", next = "story" },
+        { text = "Will the stones alone do?", next = "closer", when = { questActive = TODO_QUEST("Investigate the Scourge of the Undercity") } },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Our people know the watchword. I make a point of asking before I raise my axe." } },
+      choices = {
+        { text = "Does the watchword ever change?", next = "more" },
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Look for Dim Necrotic Stones on the invaders. Three should be enough for the Dawn to examine." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "A circle of glowing runes near the encampment. Get close enough to see the pattern, then report back." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Every time a scout fails to return. The Scourge can learn a great deal from a captive." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "I need an account of the circle too. Take another scout if the road looks bad." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "The Dawn has no report on that." } } },
+}
+
+-- Undercity Guardian
+P:NPC {
+  key = "road_undercity_guardian", id = TODO_NPC("Undercity Guardian"), name = "Undercity Guardian",
+  role = "guard", tier = "service",
+  impression = {
+    first = "A third hand volunteers directions of its own.",
+    third = "{name} spoke with Undercity Guardian.",
+  },
+  greetings = {
+    { id = "g_first", text = "You look lost." },
+    { id = "g_back", when = { metBefore = true }, text = "Back so soon? I lose track of the hours." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "You look lost. We can point the way, if you tell us which way you want." },
+        { id = "h_return", when = { metBefore = true }, narr = "A third hand volunteers directions of its own.", text = "Back so soon? I lose track of the hours." },
+      },
+      again = { { id = "h_again", text = "I've time enough." }, { id = "h_more", text = "What else troubles the living?" } },
+      choices = {
+        { text = "Do all those hands agree?", next = "detail" },
+        { text = "How do you remember these tunnels?", next = "place" },
+        { text = "Could you give me directions?", next = "BUSINESS" },
+        { text = "Farewell for now.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Most times they do. That little one points to the Apothecarium whenever it smells supper." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "We walk round and round. Everybody who gets lost comes back to us if we wait long enough." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "Farewell for now.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I seem to have forgotten. I do hope it stays forgotten." } } },
+}
+
+-- Royal Dreadguard
+P:NPC {
+  key = "road_royal_dreadguard", id = TODO_NPC("Royal Dreadguard"), name = "Royal Dreadguard",
+  role = "guard", tier = "service",
+  impression = {
+    first = "A dark blade rests across the entrance.",
+    third = "{name} spoke with Royal Dreadguard.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep your hands where I can see them in the Royal Quarter." },
+    { id = "g_back", when = { metBefore = true }, text = "Back so soon? I lose track of the hours." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep your hands where I can see them in the Royal Quarter. Her Majesty has heard enough excuses from armed visitors." },
+        { id = "h_return", when = { metBefore = true }, narr = "A dark blade rests across the entrance.", text = "Back so soon? I lose track of the hours." },
+      },
+      again = { { id = "h_again", text = "I've time enough." }, { id = "h_more", text = "What else troubles the living?" } },
+      choices = {
+        { text = "Who may approach the Dark Lady?", next = "detail" },
+        { text = "How long have you stood here?", next = "place" },
+        { text = "Farewell for now.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Those with business worth her time. Decide what yours is before you open your mouth." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Long enough to see a man practise his speech all the way down the hall and forget it at the door." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "Farewell for now.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I seem to have forgotten. I do hope it stays forgotten." } } },
+}
+
+-- Seeker Cromwell
+P:NPC {
+  key = "road_seeker_cromwell", id = TODO_NPC("Seeker Cromwell"), name = "Seeker Cromwell",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "A finger taps the wall at every turn.",
+    third = "{name} spoke with Seeker Cromwell.",
+  },
+  greetings = {
+    { id = "g_first", text = "Mind the corner." },
+    { id = "g_back", when = { metBefore = true }, text = "Back so soon? I lose track of the hours." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Mind the corner. We have a habit of meeting the same people twice on this circuit." },
+        { id = "h_return", when = { metBefore = true }, narr = "A finger taps the wall at every turn.", text = "Back so soon? I lose track of the hours." },
+      },
+      again = { { id = "h_again", text = "I've time enough." }, { id = "h_more", text = "What else troubles the living?" } },
+      choices = {
+        { text = "Are you looking for someone?", next = "detail" },
+        { text = "How can you tell I'm lost?", next = "place" },
+        { text = "Farewell for now.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Someone who knows these turns well enough to avoid the watch. That rules out most of the people I meet." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "You looked relieved to see me. That seldom happens otherwise." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "Farewell for now.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I seem to have forgotten. I do hope it stays forgotten." } } },
+}
+
+-- Seeker Nahr
+P:NPC {
+  key = "road_seeker_nahr", id = TODO_NPC("Seeker Nahr"), name = "Seeker Nahr",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "The Seeker pauses beside a dark arch.",
+    third = "{name} spoke with Seeker Nahr.",
+  },
+  greetings = {
+    { id = "g_first", text = "Listen to the echo before you take the next passage." },
+    { id = "g_back", when = { metBefore = true }, text = "Back so soon? I lose track of the hours." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Listen to the echo before you take the next passage. You can hear a crowd long before you round the corner." },
+        { id = "h_return", when = { metBefore = true }, narr = "The Seeker pauses beside a dark arch.", text = "Back so soon? I lose track of the hours." },
+      },
+      again = { { id = "h_again", text = "I've time enough." }, { id = "h_more", text = "What else troubles the living?" } },
+      choices = {
+        { text = "What's the busiest way through?", next = "detail" },
+        { text = "What do you listen for?", next = "place" },
+        { text = "Farewell for now.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Follow the clink of coin towards the bank. Even a dead man likes to know how much he has left." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Feet that stop when mine do. Stand here long enough and you may hear a pair." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "Farewell for now.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I seem to have forgotten. I do hope it stays forgotten." } } },
+}
+
+-- Seeker Thompson
+P:NPC {
+  key = "road_seeker_thompson", id = TODO_NPC("Seeker Thompson"), name = "Seeker Thompson",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "A faint line of chalk marks one glove.",
+    third = "{name} spoke with Seeker Thompson.",
+  },
+  greetings = {
+    { id = "g_first", text = "Don't rub that mark off the stone." },
+    { id = "g_back", when = { metBefore = true }, text = "Back so soon? I lose track of the hours." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Don't rub that mark off the stone. I've an interest in knowing who passes this way after me." },
+        { id = "h_return", when = { metBefore = true }, narr = "A faint line of chalk marks one glove.", text = "Back so soon? I lose track of the hours." },
+      },
+      again = { { id = "h_again", text = "I've time enough." }, { id = "h_more", text = "What else troubles the living?" } },
+      choices = {
+        { text = "How does a chalk mark help?", next = "detail" },
+        { text = "What's in the crate?", next = "place" },
+        { text = "Farewell for now.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Anyone carrying a large crate will brush the wall at this turn. Fresh chalk sticks very well to wood." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "I shall be delighted to find that out. I have a small wager with Cromwell on the subject." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "Farewell for now.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I seem to have forgotten. I do hope it stays forgotten." } } },
 }

@@ -789,3 +789,47 @@ P:NPC {
     naga = { { id = "tp_xnaga", text = "They come from the sea at night. Never sleep on the beach." } },
   },
 }
+
+-- The Threshwackonator 4100
+P:NPC {
+  key = "road_the_threshwackonator_4100", id = TODO_NPC("The Threshwackonator 4100"), name = "The Threshwackonator 4100",
+  title = "The First Mate", role = "quiet", tier = "service",
+  nonverbal = true,
+  impression = {
+    first = "Salt has crusted over a brass nameplate.",
+    third = "{name} paused beside The Threshwackonator 4100.",
+  },
+  greetings = {
+    { id = "g_first", text = "*The Threshwackonator stands at attention.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*You recognise the markings.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*The Threshwackonator stands at attention. A stiff little salute brings a shower of rust down its front.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*A spring rattles as the first mate attempts another salute.*" },
+      },
+      again = { { id = "h_again", text = "*You draw back for a better view.*" }, { id = "h_more", text = "*There is more to see.*" } },
+      choices = {
+        { text = "I look for a switch.", next = "detail" },
+        { text = "I read the plate.", next = "place" },
+        { text = "I step away.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*A socket shaped for a key sits behind a hinged plate. Someone has scratched a crude anchor beside it.*" } },
+      choices = {
+        { text = "I step back a little.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*Under a layer of salt the words First Mate are just legible. A gear clicks somewhere inside the machine.*" } },
+      choices = {
+        { text = "I take a closer look.", next = "BACK" },
+        { text = "I step away.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*Nothing here sheds light on that.*" } } },
+}

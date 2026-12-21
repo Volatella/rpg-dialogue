@@ -1380,3 +1380,112 @@ P:NPC {
     _none = { { id = "tp_none", text = "Ask the demons, child. They know everything, and they lie about all of it, and the trick is knowing which lie you can use." } },
   },
 }
+
+-- Elder Bellowrage — Bellowrage the Elder
+P:NPC {
+  key = "road_elder_bellowrage", id = TODO_NPC("Elder Bellowrage"), name = "Elder Bellowrage",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "A steady voice carries over the blasted plain.",
+    third = "{name} paid respects to Elder Bellowrage.",
+  },
+  greetings = {
+    { id = "g_first", text = "Save your breath in this red dust." },
+    { id = "g_back", when = { metBefore = true }, text = "Aye, I know that step. Come closer to the light." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Save your breath in this red dust. I spent enough of mine trying to make the far hills answer." },
+        { id = "h_return", when = { metBefore = true }, text = "Well now, a voice I recognise without waiting for the echo." },
+      },
+      again = { { id = "h_again", text = "An old stone has a tale or two left in it." }, { id = "h_more", text = "Ask away while the lanterns burn." } },
+      choices = {
+        { text = "Did they ever answer?", next = "detail" },
+        { text = "Where should I take the coins?", next = "place" },
+        { text = "Can you hear the fireworks?", next = "story" },
+        { text = "Do you fear the company I keep?", next = "closer", when = { class = "WARLOCK" } },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Aye, with a sound so like my own that I stood and argued with it half the afternoon." } },
+      choices = {
+        { text = "Who won the argument?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Take them to Nighthaven in Moonglade. Look for Valadar and Fariel Starsong among the lanterns." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Indeed I can. Every year some little soul asks whether the elders are hard of hearing, and sets off another just in case." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "A little lizard that walked between us and made me laugh. The hills laughed too." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "I fear what you might give up to keep it, child. Guard your own name well." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Even a long life leaves a few mysteries." } } },
+}
+
+-- Deathly Usher
+P:NPC {
+  key = "road_deathly_usher", id = TODO_NPC("Deathly Usher"), name = "Deathly Usher",
+  role = "citizen", tier = "service",
+  impression = {
+    first = "The air chills at the foot of the rise.",
+    third = "{name} spoke with Deathly Usher.",
+  },
+  greetings = {
+    { id = "g_first", text = "You have come to the foot of the Rise of the Defiler." },
+    { id = "g_back", when = { metBefore = true }, text = "You venture here again, mortal?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "You have come to the foot of the Rise of the Defiler. Consider what you mean to do when the earth falls away beneath you." },
+        { id = "h_return", when = { metBefore = true }, narr = "The air chills at the foot of the rise.", text = "You venture here again, mortal?" },
+      },
+      again = { { id = "h_again", text = "Speak while you may." }, { id = "h_more", text = "I await your question." } },
+      choices = {
+        { text = "What lies above?", next = "detail" },
+        { text = "Can I return by the same road?", next = "place" },
+        { text = "Take me to the top of the rise.", next = "BUSINESS" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Razelikh waits beyond the reach of an ordinary climb. Those who seek him should know his true name." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "I can offer passage to the height. Look to your companions for the journey back." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That knowledge is denied you." } } },
+}

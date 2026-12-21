@@ -73,6 +73,10 @@ letters\strangers_neutral.lua
 generic.lua
 pools.lua
 spirithealer.lua
+events\festivals.lua
+events\faire.lua
+events\invasion.lua
+events\travelers.lua
 gabbi.lua
 emissaries\warsong_gulch.lua
 emissaries\arathi_basin.lua

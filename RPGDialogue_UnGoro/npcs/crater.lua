@@ -963,3 +963,69 @@ P:NPC {
     _none = { { id = "tp_none", text = "No idea, friend, but if it's wet and warm, I bet I can bottle it." } },
   },
 }
+
+-- Dadanga — Dadanga is Hungry!
+P:NPC {
+  key = "road_dadanga", id = TODO_NPC("Dadanga"), name = "Dadanga",
+  role = "beast", tier = "quest",
+  nonverbal = true,
+  impression = {
+    first = "A long green stalk protrudes from her mouth.",
+    third = "{name} paused beside Dadanga.",
+  },
+  greetings = {
+    { id = "g_first", text = "*Dadanga chews with enormous concentration.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*A familiar scent draws a second look.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*Dadanga chews with enormous concentration. Her eyes follow your pack through every turn.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*Dadanga leans forward to sniff your pack for fresh sprouts.*" },
+      },
+      again = { { id = "h_again", text = "*An ear twitches.*" }, { id = "h_more", text = "*The animal waits.*" } },
+      choices = {
+        { text = "I inspect the chewed stalk.", next = "detail" },
+        { text = "I move the pack behind me.", next = "place" },
+        { text = "I offer a scratch under the chin.", next = "story" },
+        { text = "I check my supply of sprouts.", next = "closer", when = { questActive = TODO_QUEST("Dadanga is Hungry!") } },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*The leaves are broad and torn into strips. Crushed bloodpetal sprouts smell just like this.*" } },
+      choices = {
+        { text = "I look for more leaves nearby.", next = "more" },
+        { text = "I take a closer look.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*The kodo takes a patient step sideways. The pack comes back into view.*" } },
+      choices = {
+        { text = "I turn my attention elsewhere.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "*Her head settles heavily into your palm. It takes both hands to keep it there.*" } },
+      choices = {
+        { text = "I look again.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "*Every stalk within reach has been cropped right down to the ground.*" } },
+      choices = {
+        { text = "I step back a little.", next = "BACK" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "*A cavernous mouth opens, scattering bits of the last meal across your boots.*" } },
+      choices = {
+        { text = "I take a closer look.", next = "BACK" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*Only the steady sound of breathing answers you.*" } } },
+}

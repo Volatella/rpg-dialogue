@@ -1597,3 +1597,271 @@ P:NPC {
   
 },
 }
+
+-- Prince Tortheldrin
+P:NPC {
+  key = "road_prince_tortheldrin", id = TODO_NPC("Prince Tortheldrin"), name = "Prince Tortheldrin",
+  role = "noble", tier = "service",
+  impression = {
+    first = "He regards the ruined hall as a throne room.",
+    third = "{name} spoke with Prince Tortheldrin.",
+  },
+  greetings = {
+    { id = "g_first", text = "A stranger in the gardens of Eldre'Thalas ought to remember whose hospitality permits each further step." },
+    { id = "g_back", when = { metBefore = true }, text = "You venture here again, mortal?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "A stranger in the gardens of Eldre'Thalas ought to remember whose hospitality permits each further step." },
+        { id = "h_return", when = { metBefore = true }, text = "Again you seek an audience. The prince of Eldre'Thalas awaits your explanation." },
+      },
+      again = { { id = "h_again", text = "Speak while you may." }, { id = "h_more", text = "I await your question." } },
+      choices = {
+        { text = "What became of this city?", next = "detail" },
+        { text = "What did you save?", next = "place" },
+        { text = "How have you endured so long?", next = "story" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "We preserved what remained to us when the world broke. You see crumbling walls because stone was the least of our treasures." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "The learning of the Shen'dralar. Whole kingdoms have risen and vanished in the time we have spent upon a single question." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Power must be gathered and held. My people know the cost of allowing either duty to lapse." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That knowledge is denied you." } } },
+}
+
+-- Dreadsteed Spirit — Dreadsteed of Xoroth
+P:NPC {
+  key = "road_dreadsteed_spirit", id = TODO_NPC("Dreadsteed Spirit"), name = "Dreadsteed Spirit",
+  role = "beast", tier = "quest",
+  nonverbal = true,
+  impression = {
+    first = "Green fire rims the spectral hooves.",
+    third = "{name} paused beside Dreadsteed Spirit.",
+  },
+  greetings = {
+    { id = "g_first", text = "*The dreadsteed paws the floor of the circle.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*A familiar scent draws a second look.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*The dreadsteed paws the floor of the circle. A line of fel fire follows the arc of its hoof.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*The dreadsteed tosses a mane of living flame as you approach the circle again.*" },
+      },
+      again = { { id = "h_again", text = "*An ear twitches.*" }, { id = "h_more", text = "*The animal waits.*" } },
+      choices = {
+        { text = "I hold the creature's gaze.", next = "detail" },
+        { text = "I study the circle.", next = "place" },
+        { text = "I stand clear of the hooves.", next = "story" },
+        { text = "I speak the words of binding softly.", next = "closer", when = { class = "WARLOCK" } },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*Flame wells up behind its eyes. For a moment the stones of Dire Maul vanish in a vision of red skies.*" } },
+      choices = {
+        { text = "I refuse to look away.", next = "more" },
+        { text = "I look again.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*The marks left by the ritual glow brightest where the spirit presses against them.*" } },
+      choices = {
+        { text = "I step back a little.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "*The stallion rears and comes down without a sound. Heat rolls across the flagstones.*" } },
+      choices = {
+        { text = "I take a closer look.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "*The vision fades. The dreadsteed lowers its head until its burning eyes are level with yours.*" } },
+      choices = {
+        { text = "I turn my attention elsewhere.", next = "BACK" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "*One ear turns towards the familiar syllables. The restless hooves grow still as the spirit listens.*" } },
+      choices = {
+        { text = "I look again.", next = "BACK" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*Only the steady sound of breathing answers you.*" } } },
+}
+
+-- Ancient Equine Spirit — Blessed Arcanite Barding
+P:NPC {
+  key = "road_ancient_equine_spirit", id = TODO_NPC("Ancient Equine Spirit"), name = "Ancient Equine Spirit",
+  role = "beast", tier = "quest",
+  nonverbal = true,
+  impression = {
+    first = "Light glints on the outline of a vanished bridle.",
+    third = "{name} paused beside Ancient Equine Spirit.",
+  },
+  greetings = {
+    { id = "g_first", text = "*The horse stands free of the twisted roots at last.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*A familiar scent draws a second look.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*The horse stands free of the twisted roots at last. Its breath forms a silver mist in the still air.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*A shimmer of pale light takes the shape of a horse once more.*" },
+      },
+      again = { { id = "h_again", text = "*An ear twitches.*" }, { id = "h_more", text = "*The animal waits.*" } },
+      choices = {
+        { text = "I extend my hand.", next = "detail" },
+        { text = "I examine the barding.", next = "place" },
+        { text = "I let the spirit approach me.", next = "story" },
+        { text = "I kneel and speak a blessing.", next = "closer", when = { class = "PALADIN" } },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*A cool muzzle brushes your fingers. The spirit appears to be searching for the scent of familiar feed.*" } },
+      choices = {
+        { text = "I search my pack for the special feed.", next = "more" },
+        { text = "I take a closer look.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*Each edge of the arcanite catches the light of the spirit. Even the smallest rivets gleam.*" } },
+      choices = {
+        { text = "I turn my attention elsewhere.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "*The horse circles once, testing the empty space where Tendris Warpwood held it, then comes to your side.*" } },
+      choices = {
+        { text = "I look again.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "*At the rustle of the bag both ears rise. One hoof taps softly on the stone.*" } },
+      choices = {
+        { text = "I step back a little.", next = "BACK" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "*A warm light gathers on the metal. Lord Grayson Shadowbreaker would know the significance of such a sight.*" } },
+      choices = {
+        { text = "I take a closer look.", next = "BACK" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*Only the steady sound of breathing answers you.*" } } },
+}
+
+-- Ironbark the Redeemed
+P:NPC {
+  key = "road_ironbark_the_redeemed", id = TODO_NPC("Ironbark the Redeemed"), name = "Ironbark the Redeemed",
+  role = "guard", tier = "service",
+  impression = {
+    first = "New green wood shows beneath the broken bark.",
+    third = "{name} spoke with Ironbark the Redeemed.",
+  },
+  greetings = {
+    { id = "g_first", text = "The weight has lifted from my limbs." },
+    { id = "g_back", when = { metBefore = true }, text = "I know your step now, friend." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "The weight has lifted from my limbs. Stand back a little and let an old tree remember how to walk." },
+        { id = "h_return", when = { metBefore = true }, narr = "New green wood shows beneath the broken bark.", text = "I know your step now, friend." },
+      },
+      again = { { id = "h_again", text = "What else brings you here?" }, { id = "h_more", text = "I am listening." } },
+      choices = {
+        { text = "Do you know the way through?", next = "detail" },
+        { text = "Where will you go afterwards?", next = "place" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I remember every root beneath these stones. The door that kept you out was young when first I walked here." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "I would feel the rain on my leaves again, even if I must stretch a branch through the roof." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I would sooner keep silent than lead you astray." } } },
+}
+
+-- Shen'dralar Spirit
+P:NPC {
+  key = "road_shendralar_spirit", id = TODO_NPC("Shen'dralar Spirit"), name = "Shen'dralar Spirit",
+  role = "citizen", tier = "service",
+  impression = {
+    first = "The ghost looks upwards as if seeing the sky.",
+    third = "{name} spoke with Shen'dralar Spirit.",
+  },
+  greetings = {
+    { id = "g_first", text = "At last the prince's hold is broken." },
+    { id = "g_back", when = { metBefore = true }, text = "I know your step now, friend." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "At last the prince's hold is broken. I had forgotten there were sounds in Eldre'Thalas besides the hunger." },
+        { id = "h_return", when = { metBefore = true }, narr = "The ghost looks upwards as if seeing the sky.", text = "I know your step now, friend." },
+      },
+      again = { { id = "h_again", text = "What else brings you here?" }, { id = "h_more", text = "I am listening." } },
+      choices = {
+        { text = "What do you hear now?", next = "detail" },
+        { text = "Will you remain here?", next = "place" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Water passing beneath the stones and a friend laughing in the next hall. I had forgotten her laugh first of all." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Only until I have found that friend. I should like to leave this place in good company." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I would sooner keep silent than lead you astray." } } },
+}

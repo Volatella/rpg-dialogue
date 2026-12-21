@@ -1529,3 +1529,133 @@ P:NPC {
     _none = { { id = "tp_none", text = "Me just a peon. Ask the foreman." } },
   },
 }
+
+-- Watch Commander Zalaphil
+P:NPC {
+  key = "road_watch_commander_zalaphil", id = TODO_NPC("Watch Commander Zalaphil"), name = "Watch Commander Zalaphil",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "A salt-stained map lies open before him.",
+    third = "{name} spoke with Watch Commander Zalaphil.",
+  },
+  greetings = {
+    { id = "g_first", text = "Tiragarde still has a watch, as you can see." },
+    { id = "g_back", when = { metBefore = true }, text = "Back this way again? Keep your eyes open." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Tiragarde still has a watch, as you can see. Speak before I send the next relief up the stairs." },
+        { id = "h_return", when = { metBefore = true }, narr = "A salt-stained map lies open before him.", text = "Back this way again? Keep your eyes open." },
+      },
+      again = { { id = "h_again", text = "I can spare a moment." }, { id = "h_more", text = "Keep to this side where I can see you." } },
+      choices = {
+        { text = "Is the keep secure?", next = "detail" },
+        { text = "What news from the coast?", next = "place" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "We hold the stone under our boots. Every time I send a man outside I wait at this map till he comes back." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Only what we can see from the walls. I'd trade a week's pay for one clean signal from a friendly ship." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "You'll have to ask somebody off duty." } } },
+}
+
+-- Den Grunt
+P:NPC {
+  key = "road_den_grunt", id = TODO_NPC("Den Grunt"), name = "Den Grunt",
+  role = "guard", tier = "service",
+  impression = {
+    first = "The grunt checks the edge of a practice axe.",
+    third = "{name} spoke with Den Grunt.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep your weapon sheathed inside the Den." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it back. Speak, then." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep your weapon sheathed inside the Den. Outside you'll have plenty of chances to learn what it can do." },
+        { id = "h_return", when = { metBefore = true }, narr = "The grunt checks the edge of a practice axe.", text = "You made it back. Speak, then." },
+      },
+      again = { { id = "h_again", text = "My ears are open." }, { id = "h_more", text = "Say what you came to say." } },
+      choices = {
+        { text = "What should a new fighter learn first?", next = "detail" },
+        { text = "When am I ready to leave the Valley?", next = "place" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "How much room a swing takes. I've seen more blood drawn here by friends standing too close than by enemies." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "When you can come home with both your weapon and the fool who stood too close." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Take that to someone who knows." } } },
+}
+
+-- Razor Hill Grunt
+P:NPC {
+  key = "road_razor_hill_grunt", id = TODO_NPC("Razor Hill Grunt"), name = "Razor Hill Grunt",
+  role = "guard", tier = "service",
+  impression = {
+    first = "The grunt watches both roads at once.",
+    third = "{name} spoke with Razor Hill Grunt.",
+  },
+  greetings = {
+    { id = "g_first", text = "Dust on the northern road means riders from Orgrimmar." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it back. Speak, then." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Dust on the northern road means riders from Orgrimmar. Dust from the south means I check the gate." },
+        { id = "h_return", when = { metBefore = true }, narr = "The grunt watches both roads at once.", text = "You made it back. Speak, then." },
+      },
+      again = { { id = "h_again", text = "My ears are open." }, { id = "h_more", text = "Say what you came to say." } },
+      choices = {
+        { text = "What worries you to the south?", next = "detail" },
+        { text = "Where do the wounded go?", next = "place" },
+        { text = "Could you give me directions?", next = "BUSINESS" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Humans in the old keep and young fools who want to fight them alone. Sometimes I have to go after both." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Bring them into Razor Hill and call for a healer. Leave the boasting until the bleeding stops." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Take that to someone who knows." } } },
+}

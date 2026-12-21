@@ -1486,3 +1486,112 @@ P:NPC {
     _none = { { id = "tp__none", text = "I should need a different volume to give you a trustworthy answer." } },
   },
 }
+
+-- The Scourge Cauldron
+P:NPC {
+  key = "road_the_scourge_cauldron", id = TODO_NPC("The Scourge Cauldron"), name = "The Scourge Cauldron",
+  role = "quiet", tier = "service",
+  nonverbal = true,
+  impression = {
+    first = "A greasy film coats the nearest leaves.",
+    third = "{name} paused beside The Scourge Cauldron.",
+  },
+  greetings = {
+    { id = "g_first", text = "*A bubble breaks on the surface of the Scourge cauldron.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*You recognise the markings.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*A bubble breaks on the surface of the Scourge cauldron. The wind pushes the vapour out across the field.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*A fresh plume of vapour rolls down the side of the cauldron.*" },
+      },
+      again = { { id = "h_again", text = "*You draw back for a better view.*" }, { id = "h_more", text = "*There is more to see.*" } },
+      choices = {
+        { text = "I move upwind.", next = "detail" },
+        { text = "I inspect the fittings from a distance.", next = "place" },
+        { text = "I step away.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*The air clears a little. A dark line of residue marks the path the vapour takes through the crops.*" } },
+      choices = {
+        { text = "I look again.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*A heavy lock holds the mechanism in place. The metal around the keyhole has been rubbed bright.*" } },
+      choices = {
+        { text = "I step back a little.", next = "BACK" },
+        { text = "I step away.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*Nothing here sheds light on that.*" } } },
+}
+
+-- Lord Tirion Fordring — In Dreams
+P:NPC {
+  key = "road_lord_tirion_fordring", id = TODO_NPC("Lord Tirion Fordring"), name = "Lord Tirion Fordring",
+  title = "Order of the Silver Hand", role = "noble", tier = "quest",
+  impression = {
+    first = "His hand trembles against his son's armour.",
+    third = "{name} spoke with Lord Tirion Fordring.",
+  },
+  greetings = {
+    { id = "g_first", text = "Give me a moment here with Taelan." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Give me a moment here with Taelan. I have spent years choosing what to say to my son and now every word seems small." },
+        { id = "h_return", when = { metBefore = true }, text = "Stay with me a little longer, if you can spare the time. It helps to speak of him." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "Did he know you were coming?", next = "detail" },
+        { text = "What will you do now?", next = "place" },
+        { text = "What should I tell his friends?", next = "story" },
+        { text = "How do we serve the Light after this?", next = "closer", when = { class = "PALADIN" } },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I hoped to tell him myself. A father can be very foolish about the time he thinks he has left." } },
+      choices = {
+        { text = "What would you have said?", next = "more" },
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "There are others who still believe in the good my son sought. I have been absent from their company too long." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Tell them he found the courage to turn from a lie even when everyone around him called it truth." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "That I was proud of him. I should have found a way to say it long ago." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Stand beside the next soul who tries to turn back. No one should have to make that walk alone." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}

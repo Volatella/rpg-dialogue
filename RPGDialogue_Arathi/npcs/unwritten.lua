@@ -1816,3 +1816,96 @@ P:NPC {
     stromgarde = { { id = "xtp_sg", text = "Humans who won't stop coming. I'll give them that much." } },
   },
 }
+
+-- Prince Galen Trollbane
+P:NPC {
+  key = "road_prince_galen_trollbane", id = TODO_NPC("Prince Galen Trollbane"), name = "Prince Galen Trollbane",
+  role = "noble", tier = "service",
+  impression = {
+    first = "His hand rests on the arms of Stromgarde.",
+    third = "{name} spoke with Prince Galen Trollbane.",
+  },
+  greetings = {
+    { id = "g_first", text = "You stand in Stromgarde." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "You stand in Stromgarde. While a Trollbane holds these stones I expect a visitor to remember that." },
+        { id = "h_return", when = { metBefore = true }, narr = "His hand rests on the arms of Stromgarde.", text = "I remember you. Come a little closer." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "How much of the city do you hold?", next = "detail" },
+        { text = "What do your people need?", next = "place" },
+        { text = "Do you still walk the streets?", next = "story" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Less than my father left us, more than the Syndicate or the ogres would like. Our colours still fly over the keep." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Men who know these streets and women who can put an arrow through a gap in a shutter. Our enemies have learned both arts." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "A prince ought to know the length of the line he asks his people to hold. I walk it." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}
+
+-- Stromgarde Cavalryman
+P:NPC {
+  key = "road_stromgarde_cavalryman", id = TODO_NPC("Stromgarde Cavalryman"), name = "Stromgarde Cavalryman",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "Road dust has dulled the red of the saddlecloth.",
+    third = "{name} spoke with Stromgarde Cavalryman.",
+  },
+  greetings = {
+    { id = "g_first", text = "Give the horse a little room." },
+    { id = "g_back", when = { metBefore = true }, text = "Back this way again? Keep your eyes open." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Give the horse a little room. She's heard something over the rise and I'd sooner trust her ears than mine." },
+        { id = "h_return", when = { metBefore = true }, narr = "Road dust has dulled the red of the saddlecloth.", text = "Back this way again? Keep your eyes open." },
+      },
+      again = { { id = "h_again", text = "I can spare a moment." }, { id = "h_more", text = "Keep to this side where I can see you." } },
+      choices = {
+        { text = "Can you charge on these streets?", next = "detail" },
+        { text = "What's beyond the rise?", next = "place" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "There's room for a charge if you're sure of the turn at the end. I'm seldom that sure." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "An ambush often enough that I send a rider round the side before the rest of us show ourselves." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "You'll have to ask somebody off duty." } } },
+}

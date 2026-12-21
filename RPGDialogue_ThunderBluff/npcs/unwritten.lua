@@ -1326,3 +1326,263 @@ P:NPC {
     cairne = { { id = "tp_cairne", text = "Cairne Bloodhoof is our chieftain and our father. We would die for him without a moment's doubt." } },
     _none = { { id = "tp_none", text = "I do not know, traveller. Ask the elders." } }, _none = { { id = "tp_none", text = "That is not mine to answer." } } },
 }
+
+-- Temma of the Wells — Dearest Elenia,
+P:NPC {
+  key = "event_temma_of_the_wells", id = TODO_NPC("Temma of the Wells"), name = "Temma of the Wells",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "Dried grass scents the folds of the page.",
+    third = "{name} spoke with Temma of the Wells.",
+  },
+  greetings = {
+    { id = "g_first", text = "Will you take my letter to Elenia Haydon?" },
+    { id = "g_back", when = { metBefore = true }, text = "Have you been to the bank since we spoke?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Will you take my letter to Elenia Haydon? I have put a little of the plains inside it." },
+        { id = "h_return", when = { metBefore = true }, text = "A little of the sweet grass is left. Would you care to smell it?" },
+      },
+      again = { { id = "h_again", text = "We can speak freely here." }, { id = "h_more", text = "Did I forget something?" } },
+      choices = {
+        { text = "What did you put inside?", next = "detail" },
+        { text = "How do I reach Elenia?", next = "place" },
+        { text = "What are you hoping for?", next = "story" },
+        { text = "May I tell her about the wells?", next = "closer", when = { questActive = TODO_QUEST("Dearest Elenia,") } },
+        { text = "I'll leave you to it.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "A blade of sweet grass from beside the water. Crush it gently and the whole room smells of rain." } },
+      choices = {
+        { text = "Will it keep that long?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Look near the bank in the Undercity. There is little wind there to carry a scent away." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "She might come up to the bluffs and sit with me a while. I think she would like the view." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "The scent lasts through winter when the herds have eaten every green thing in sight." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll leave you to it.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Tell her how the sky looks in still water. I ran out of room on the page." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll leave you to it.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I haven't given it a moment's thought today." } } },
+}
+
+-- Elder Proudhorn — Proudhorn the Elder
+P:NPC {
+  key = "event_elder_proudhorn", id = TODO_NPC("Elder Proudhorn"), name = "Elder Proudhorn",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "The elder makes room at the rim of the bluff.",
+    third = "{name} paid respects to Elder Proudhorn.",
+  },
+  greetings = {
+    { id = "g_first", text = "Look down from Thunder Bluff with me." },
+    { id = "g_back", when = { metBefore = true }, text = "You remembered the way to me. Come and sit awhile." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Look down from Thunder Bluff with me. The herds still draw the same paths that my people followed on foot." },
+        { id = "h_return", when = { metBefore = true }, text = "I see you've made it back. Come look at the trails with me." },
+      },
+      again = { { id = "h_again", text = "The moon is still high enough for another tale." }, { id = "h_more", text = "What else would you carry with you?" } },
+      choices = {
+        { text = "Which trail was yours?", next = "detail" },
+        { text = "Does every elder carry a coin?", next = "place" },
+        { text = "Can you hear the fireworks?", next = "story" },
+        { text = "Do you fear the company I keep?", next = "closer", when = { class = "WARLOCK" } },
+        { text = "May we meet again next year.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The one that bends wide around the water. A small calf can keep its footing there even after rain." } },
+      choices = {
+        { text = "Who taught you the way?", next = "more" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Each of us has a Coin of Ancestry for those who come to honour us. Keep yours safe on the road to Moonglade." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Indeed I can. Every year some little soul asks whether the elders are hard of hearing, and sets off another just in case." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "My little sister found it while I was still trying to carry her across." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "May we meet again next year.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "I fear what you might give up to keep it, child. Guard your own name well." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "May we meet again next year.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That memory belongs to another elder, child." } } },
+}
+
+-- Officer Thunderstrider — One Commendation Signet
+P:NPC {
+  key = "event_officer_thunderstrider", id = TODO_NPC("Officer Thunderstrider"), name = "Officer Thunderstrider",
+  title = "Thunder Bluff Commendations", role = "questgiver", tier = "quest",
+  impression = {
+    first = "A long cord is knotted at intervals.",
+    third = "{name} spoke with Officer Thunderstrider.",
+  },
+  greetings = {
+    { id = "g_first", text = "Bring your signets into the light." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the supply lines already?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Bring your signets into the light. At Thunder Bluff we like to see the face behind a good deed." },
+        { id = "h_return", when = { metBefore = true }, text = "I have a new knot on the cord and an old friend on the path." },
+      },
+      again = { { id = "h_again", text = "Go on, I can count and listen." }, { id = "h_more", text = "Mind the stacks behind you." } },
+      choices = {
+        { text = "Do you remember every face?", next = "detail" },
+        { text = "Do I need a full set?", next = "place" },
+        { text = "Who issues these signets?", next = "story" },
+        { text = "Have we met before?", next = "closer", when = { metBefore = true } },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I remember the ones that come back. On the second visit I usually hear the whole story." } },
+      choices = {
+        { text = "What are the knots for?", next = "more" },
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "We keep a place in the book for a single signet as readily as for ten." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "The war effort collectors in Orgrimmar issue signets for supplies. Try the food stores or the smiths." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Each one marks a pack train that has started south. I untie it when the word comes back." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Indeed we have. It's good to see a familiar face among so many new ones." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That hasn't come up on any of my lists." } } },
+}
+
+-- Lieutenant Lisande — Investigate the Scourge of Thunder Bluff
+P:NPC {
+  key = "event_lieutenant_lisande", id = TODO_NPC("Lieutenant Lisande"), name = "Lieutenant Lisande",
+  title = "The Argent Dawn", role = "soldier", tier = "quest",
+  impression = {
+    first = "Her gaze follows the lift down the bluff.",
+    third = "{name} spoke with Lieutenant Lisande.",
+  },
+  greetings = {
+    { id = "g_first", text = "Mind the lift behind you." },
+    { id = "g_back", when = { metBefore = true }, text = "Good to see you made it back in one piece." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Mind the lift behind you. We've had word of Scourge activity on the approaches to Thunder Bluff." },
+        { id = "h_return", when = { metBefore = true }, text = "I saw you coming from the edge of the rise. What news of the plains?" },
+      },
+      again = { { id = "h_again", text = "What else do you need to know?" }, { id = "h_more", text = "Speak up while I have a moment." } },
+      choices = {
+        { text = "Can the dead reach us up here?", next = "detail" },
+        { text = "How many stones do you need?", next = "place" },
+        { text = "What am I looking for at the camp?", next = "story" },
+        { text = "What if I'm seen at the circle?", next = "closer", when = { questActive = TODO_QUEST("Investigate the Scourge of Thunder Bluff") } },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I won't wager the lives of the people on these rises against it. We need eyes on the plains." } },
+      choices = {
+        { text = "Where should the young ones go?", next = "more" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Bring back three Dim Necrotic Stones. You can leave the rest where they fall." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "A circle of glowing runes near the encampment. Get close enough to see the pattern, then report back." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Keep them with their kin and well back from the edge. Every child wants to see the danger." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Break away and find the nearest patrol. You can give me a report once you're clear." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "The Dawn has no report on that." } } },
+}

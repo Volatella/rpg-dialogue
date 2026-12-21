@@ -372,3 +372,119 @@ P:NPC {
     _none = { { id = "tp__none", text = "I missed that bit. I was watching the passage." } },
   },
 }
+
+-- Remains of a Paladin — Find the Gems
+P:NPC {
+  key = "road_remains_of_a_paladin", id = TODO_NPC("Remains of a Paladin"), name = "Remains of a Paladin",
+  role = "corpse", tier = "quest",
+  nonverbal = true,
+  impression = {
+    first = "A broken chain catches the torchlight.",
+    third = "{name} paused beside Remains of a Paladin.",
+  },
+  greetings = {
+    { id = "g_first", text = "*An armoured body lies among the stones of Uldaman.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*Nothing has disturbed the body since your last visit.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*An armoured body lies among the stones of Uldaman. A journal has slipped beneath the edge of the breastplate.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*Dust has begun to settle over the broken links of the necklace.*" },
+      },
+      again = { { id = "h_again", text = "*The body lies still.*" }, { id = "h_more", text = "*Silence settles over the spot.*" } },
+      choices = {
+        { text = "I study the chain.", next = "detail" },
+        { text = "I examine the journal.", next = "place" },
+        { text = "I lower my head in silence.", next = "story" },
+        { text = "I recall Talvash's description.", next = "closer", when = { questActive = TODO_QUEST("Back to Uldaman") } },
+        { text = "I pay my respects and leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*A setting hangs empty at the end of it. The little claws that held the stone are bent apart.*" } },
+      choices = {
+        { text = "I look for the missing stones.", next = "more" },
+        { text = "I look again.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*The writing runs close to the binding. Someone able to read the script might follow the paladin's last steps.*" } },
+      choices = {
+        { text = "I step back a little.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "*The sound of digging carries from another passage. For a moment the dust lies still.*" } },
+      choices = {
+        { text = "I take a closer look.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "*The dust beneath the chain holds no gems. The search will have to continue deeper in the halls.*" } },
+      choices = {
+        { text = "I turn my attention elsewhere.", next = "BACK" },
+        { text = "I pay my respects and leave.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "*This may be the paladin Talvash spoke of. The journal could explain where the necklace came apart.*" } },
+      choices = {
+        { text = "I look again.", next = "BACK" },
+        { text = "I pay my respects and leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*The dead keep their counsel.*" } } },
+}
+
+-- Lore Keeper of Norgannon
+P:NPC {
+  key = "road_lore_keeper_of_norgannon", id = TODO_NPC("Lore Keeper of Norgannon"), name = "Lore Keeper of Norgannon",
+  role = "scholar", tier = "service",
+  impression = {
+    first = "Stone lips move in exact time with the voice.",
+    third = "{name} spoke with Lore Keeper of Norgannon.",
+  },
+  greetings = {
+    { id = "g_first", text = "The record of the Earthen is available for examination." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "The record of the Earthen is available for examination. State which part of their making interests you." },
+        { id = "h_return", when = { metBefore = true }, narr = "Stone lips move in exact time with the voice.", text = "I remember you. Come a little closer." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "Who made them?", next = "detail" },
+        { text = "How did stone give way to flesh?", next = "place" },
+        { text = "Why preserve the record?", next = "story" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The creators shaped the Earthen for work in the deep places of this world. Their form was suited to that labour." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Changes appeared over the course of many generations. The record distinguishes several lines of descent from the earliest Earthen." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Those who come after the makers may seek to understand their own beginnings. Your presence here bears that out." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}

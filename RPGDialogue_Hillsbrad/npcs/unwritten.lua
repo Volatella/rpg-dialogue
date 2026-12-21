@@ -1864,124 +1864,6 @@ P:NPC {
   },
 }
 
--- Strange Snowman: outside Growless Cave at Winter Veil; a frozen Smokywood agent named Sacks.
-P:NPC {
-  key = "hb_strange_snowman", id = TODO_NPC("Strange Snowman"), name = "Strange Snowman",
-  bible = "bibles/missed.md", role = "questgiver", tier = "quest",
-  communities = { "alterac" }, temper = { "anxious", "loud" }, values = { "ambitious" },
-  impression = {
-    first = "The snowman outside Growless Cave has a goblin's nose poking out of its face and is, quite unmistakably, muttering.",
-    third = "{name} met a strange snowman in the Alterac Mountains, who turned out to be a goblin frozen in snow.",
-  },
-  greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Psst, pal, it's you! Thank the Cartel, you're the one person who ever stopped to help a goblin in a snowsuit. Come closer." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Psst. Oh, it's you. Keep walkin', pal, and don't tell anybody the snowman talks, 'cause I can't afford the bad press." },
-    { id = "g_default", text = "Psst! Hey, pal, yeah, you, the one with legs that work! Don't scream, I'm not a snowman, I just play one in a crisis." },
-  },
-  start = "hello",
-  nodes = {
-    hello = {
-      lines = { { id = "h_default", text = "Name's Sacks, Smokywood Pastures, field agent. I came up here lookin' for a missin' shipment of Winter Veil treats, and somethin' big and green and grumpy buried me in a snowdrift." } },
-      again = { { id = "h_again", text = "Quick, before my nose freezes off!" }, { id = "h_again2", text = "Talk faster, pal, I'm losin' feelin' in places." } },
-      choices = {
-        { text = { normal = "What buried you?", polite = "What buried you, if you don't mind me asking?", blunt = "What did this?" }, next = "greench" },
-        { text = "What shipment?", next = "shipment" },
-        { text = "I've dealt with the Greench.", next = "done", when = { questDone = TODO_QUEST("You're a Mean One...") } },
-        { text = "That is the worst disguise I've ever seen.", next = "disguise", when = { class = "ROGUE" } },
-        { text = "Dwarves don't hate dry kegs. We mourn them.", next = "keg", when = { race = "Dwarf" } },
-        { text = "How long have you been buried?", next = "ylong" },
-        { text = "Can you feel your feet?", next = "yfeet" },
-        { text = "What has the Greench got against Winter Veil?", next = "yhate" },
-        { text = "I'm a goblin. This is hilarious.", next = "ygob", when = { race = "Goblin" } },
-        { text = "Good luck with that.", next = "END" },
-      },
-    },
-    greench = {
-      lines = { { id = "greench_default", text = "The Abominable Greench, a big ugly brute who hates Winter Veil more than a dwarf hates a dry keg. He lives up in Growless Cave with all the stolen treats, and he don't share." } },
-      choices = {
-        { text = "I'll handle the Greench.", next = "handle" },
-        { text = "Let's speak of something else for a moment.", next = "BACK" },
-      },
-    },
-    handle = {
-      lines = { { id = "h2_default", text = "That's the spirit, buddy, and I'll owe ya one, which in goblin terms is a big deal. Bring back the treats, and Smokywood will make it worth your while." } },
-      choices = {
-        { text = "I'll do it for the holiday spirit.", next = "BACK", reply = "Aw, a sentimental type. Bless ya, pal.", fx = { align = { light = 1 } } },
-        { text = "I'll do it for the reward.", next = "BACK", reply = "Now you're talkin' my language, friend.", fx = { align = { light = -1 } } },
-      },
-    },
-    shipment = {
-      lines = { { id = "s_default", text = "Cookies, cocoa, gift wrap, the works, all bound for Smokywood's stalls across the cities. The whole season's margin was in those crates, and I ain't goin' home without it." } },
-      choices = {
-        { text = "Who's Smokywood Pastures, then?", next = "smokywood" },
-        { text = "Let's speak of something else for a moment.", next = "BACK" },
-      },
-    },
-    done = {
-      lines = { { id = "d_default", text = "You did? Sparks and sprockets, you're a hero! Now dig me out of here, 'cause I've been a snowman so long I'm startin' to like carrots." } },
-      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
-    },
-    smokywood = {
-      lines = { { id = "sm_default", text = "Only the finest seasonal goods outfit from here to Booty Bay, pal, sellin' to the Alliance and the Horde both, because cocoa don't care whose army you march in. Wulmort in Ironforge runs the show, and if I come back empty-handed he'll dock it from my wages till next Veil." } },
-      choices = {
-        { text = "Would he really dock a frozen goblin's pay?", next = "docked" },
-        { text = "Let me take this in another direction.", next = "BACK" },
-      },
-    },
-    docked = {
-      lines = { { id = "dk_default", text = "Would he? Buddy, he docked my cousin for the eyebrows he lost when a firework went off in the warehouse, on account of the eyebrows bein' company time. Lovely fella, Wulmort, but he reads the small print in his sleep." } },
-      choices = { { text = "Then let's get you paid. Something else.", next = "BACK" } },
-    },
-    disguise = {
-      lines = { { id = "di_default", text = "Hey, it fooled the Greench, didn't it, and he lives in a cave full of snow, so he's practically an expert. You sneaky types are hard to please, I'll tell ya that for free." } },
-      choices = { { text = "Fair point. Something else.", next = "BACK" } },
-    },
-    keg = {
-      lines = { { id = "kg_default", text = "Mourn 'em, huh? Well, put that on the list of things the Greench'll answer for, pal, because I'm pretty sure he drank the whole crate of Winter Veil brew we had bound for Ironforge." } },
-      choices = { { text = "Now it's personal. Something else.", next = "BACK" } },
-    },
-    ylong = {
-      lines = {
-        { id = "yylong_d", text = "Since yesterday mornin', maybe the day before. Time's funny when you're inside a snowdrift. I've counted every snowflake on my nose twice, and I'm now an expert in snow." },
-      },
-      choices = {
-        { text = "Let me ask you about something else.", next = "BACK" },
-      },
-    },
-    yfeet = {
-      lines = {
-        { id = "yyfeet_d", text = "Feet? I had feet once, I'm pretty sure. Right now everything below my nose is either very cold or very gone. Either way, I'm billing Smokywood Pastures for it." },
-      },
-      choices = {
-        { text = "Can we turn to something else?", next = "BACK" },
-      },
-    },
-    yhate = {
-      lines = {
-        { id = "yyhate_d", text = "Some say he's jealous, 'cause nobody ever gave him a present. Others say he's just a mean old troll-thing who likes stompin' on joy. Me, I think he just needs a hug and a club to the head." },
-      },
-      choices = {
-        { text = "Give him a present. Maybe he'll change.", next = "BACK", reply = "Ha! You're a softie. I like that. It won't work, but I like it.", fx = { align = { light = 1 } } },
-        { text = "Some creatures just need to be put down.", next = "BACK", reply = "Now you're talkin' my language, pal. Bring the club.", fx = { align = { light = -1 } } },
-      },
-    },
-    ygob = {
-      lines = {
-        { id = "yygob_v0", when = { race = "Goblin" }, text = "Don't you dare laugh, cousin. I remember every face, and especially goblin faces that laugh at a goblin stuck in snow." },
-        { id = "yygob_d", text = "Don't you dare laugh, cousin. I'll be out of here soon, and I remember every face. Especially faces that laugh at a goblin stuck in snow." },
-      },
-      choices = {
-        { text = "I would rather hear about something else.", next = "BACK" },
-      },
-    },
-  },
-  topics = {
-    greench = { { id = "ytp_greench", text = "The Greench is big, green and mean. He stole Winter Veil. Not all of it, but enough." } },
-    winter_veil = { { id = "ytp_winter_veil", text = "Winter Veil's the busiest season for Smokywood Pastures. Also the most dangerous, apparently." } },
-    _none = { { id = "tp_none", text = "Don't know, pal, I've been a snowman all week." } },
-  },
-}
-
 -- Captain Armando Ossex: Stormpike Guard captain in the cave at the Alterac Valley entrance.
 P:NPC {
   key = "hb_armando_ossex", id = 16392, name = "Captain Armando Ossex", gender = "male",
@@ -2290,4 +2172,396 @@ P:NPC {
     southshore = { { id = "xtp_ss", text = "They buy our ore and complain about the price. That's Southshore all over." } },
     _none = { { id = "tp_none", text = "Ask in Southshore. I only know rocks." } },
   },
+}
+
+-- Umpi — Elixir of Suffering
+P:NPC {
+  key = "road_umpi", id = TODO_NPC("Umpi"), name = "Umpi",
+  role = "beast", tier = "quest",
+  nonverbal = true,
+  impression = {
+    first = "A tiny frog sits among the apothecary's bottles.",
+    third = "{name} paused beside Umpi.",
+  },
+  greetings = {
+    { id = "g_first", text = "*Umpi blinks very slowly.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*The little creature stirs at your approach.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*Umpi blinks very slowly. The little frog has picked the one dry spot on the table.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*Umpi blinks up from the shelter of a row of bottles.*" },
+      },
+      again = { { id = "h_again", text = "*The movement subsides.*" }, { id = "h_more", text = "*All is quiet for a moment.*" } },
+      choices = {
+        { text = "I put a finger near her.", next = "detail" },
+        { text = "I listen for a croak.", next = "place" },
+        { text = "I inspect the tabletop.", next = "story" },
+        { text = "I let her see the elixir.", next = "closer", when = { questActive = TODO_QUEST("Elixir of Suffering") } },
+        { text = "I move away carefully.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*She draws her feet in close and looks past your hand towards the bottles.*" } },
+      choices = {
+        { text = "I move my hand aside.", next = "more" },
+        { text = "I take a closer look.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*Her throat swells once, but the clink of glass nearby cuts the sound short.*" } },
+      choices = {
+        { text = "I turn my attention elsewhere.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "*A trail of tiny prints crosses a dark stain and stops at the very edge.*" } },
+      choices = {
+        { text = "I look again.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "*Umpi springs into the narrow gap where your finger was, clutching the edge with all four feet.*" } },
+      choices = {
+        { text = "I step back a little.", next = "BACK" },
+        { text = "I move away carefully.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "*The frog flattens herself against the wood as the shadow of Lydon's vial falls over her.*" } },
+      choices = {
+        { text = "I take a closer look.", next = "BACK" },
+        { text = "I move away carefully.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*There is no answering sound.*" } } },
+}
+
+-- Stanley — Elixir of Pain
+P:NPC {
+  key = "road_stanley", id = TODO_NPC("Stanley"), name = "Stanley",
+  role = "beast", tier = "quest",
+  nonverbal = true,
+  impression = {
+    first = "A muddy paw lands on your boot.",
+    third = "{name} paused beside Stanley.",
+  },
+  greetings = {
+    { id = "g_first", text = "*Stanley gives your pack a hopeful sniff.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*A familiar scent draws a second look.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*Stanley gives your pack a hopeful sniff. His tail sweeps a little patch of ground clean.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*Stanley recognises your step and gives a hopeful wag.*" },
+      },
+      again = { { id = "h_again", text = "*An ear twitches.*" }, { id = "h_more", text = "*The animal waits.*" } },
+      choices = {
+        { text = "I scratch behind his ears.", next = "detail" },
+        { text = "I point back towards the farm.", next = "place" },
+        { text = "I stand still.", next = "story" },
+        { text = "I uncork the apothecary's bottle.", next = "closer", when = { questActive = TODO_QUEST("Elixir of Pain") } },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*His eyes close in bliss and a hind leg begins to twitch.*" } },
+      choices = {
+        { text = "I stop scratching.", next = "more" },
+        { text = "I take a closer look.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*The dog looks obediently in that direction, then checks your other hand for a treat.*" } },
+      choices = {
+        { text = "I turn my attention elsewhere.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "*Stanley leans against your knee with the easy trust of a well-fed farm dog.*" } },
+      choices = {
+        { text = "I look again.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "*A cold nose works its way under your hand and lifts it back into place.*" } },
+      choices = {
+        { text = "I step back a little.", next = "BACK" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "*The tail stops. Stanley sniffs the sharp air and turns his muzzle away.*" } },
+      choices = {
+        { text = "I take a closer look.", next = "BACK" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*Only the steady sound of breathing answers you.*" } } },
+}
+
+-- Hillsbrad Apprentice Blacksmith
+P:NPC {
+  key = "road_hillsbrad_apprentice_blacksmith", id = TODO_NPC("Hillsbrad Apprentice Blacksmith"), name = "Hillsbrad Apprentice Blacksmith",
+  role = "vendor", tier = "service",
+  impression = {
+    first = "A new burn shows above the leather cuff.",
+    third = "{name} spoke with Hillsbrad Apprentice Blacksmith.",
+  },
+  greetings = {
+    { id = "g_first", text = "Take the haft in both hands." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. Have you come to trade?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Take the haft in both hands. Master Verringtan likes us to watch how a customer holds a weapon." },
+        { id = "h_return", when = { metBefore = true }, narr = "A new burn shows above the leather cuff.", text = "Welcome back. Have you come to trade?" },
+      },
+      again = { { id = "h_again", text = "Take your time looking things over." }, { id = "h_more", text = "What else can I do for you?" } },
+      choices = {
+        { text = "What can you tell from that?", next = "detail" },
+        { text = "Who taught you to forge?", next = "place" },
+        { text = "What have you got for sale?", next = "BUSINESS" },
+        { text = "Good day to you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "If your hand creeps up towards the head, I've put too much weight there. Back to the grindstone it goes." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Verringtan put me to making nails till I could strike the same spot twice. There are a lot of nails in Hillsbrad." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "Good day to you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I keep my mind on my trade." } } },
+}
+
+-- Hemmit Armstrong
+P:NPC {
+  key = "road_hemmit_armstrong", id = TODO_NPC("Hemmit Armstrong"), name = "Hemmit Armstrong",
+  role = "citizen", tier = "service",
+  impression = {
+    first = "Sea salt has stiffened his cuffs.",
+    third = "{name} spoke with Hemmit Armstrong.",
+  },
+  greetings = {
+    { id = "g_first", text = "Hold on to your hat down by the water." },
+    { id = "g_back", when = { metBefore = true }, text = "It's good to see a familiar face." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Hold on to your hat down by the water. Southshore's wind has a taste for the good ones." },
+        { id = "h_return", when = { metBefore = true }, narr = "Sea salt has stiffened his cuffs.", text = "It's good to see a familiar face." },
+      },
+      again = { { id = "h_again", text = "What else did you want to ask?" }, { id = "h_more", text = "Go on, I'm listening." } },
+      choices = {
+        { text = "Did you lose yours?", next = "detail" },
+        { text = "Do you swim out that far?", next = "place" },
+        { text = "I'll be going now.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I watched it sail out past the end of the pier with a gull sitting in it." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "I used to. These days I count the fins before I put so much as a toe in." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll be going now.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I couldn't tell you, I'm afraid." } } },
+}
+
+-- Apprentice Honeywell
+P:NPC {
+  key = "road_apprentice_honeywell", id = TODO_NPC("Apprentice Honeywell"), name = "Apprentice Honeywell",
+  role = "worker", tier = "service",
+  impression = {
+    first = "Chalk smudges run from thumb to elbow.",
+    third = "{name} spoke with Apprentice Honeywell.",
+  },
+  greetings = {
+    { id = "g_first", text = "Don't let me keep you if you're in a hurry." },
+    { id = "g_back", when = { metBefore = true }, text = "It's good to see a familiar face." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Don't let me keep you if you're in a hurry. I'm trying to get this right before anyone comes to check." },
+        { id = "h_return", when = { metBefore = true }, narr = "Chalk smudges run from thumb to elbow.", text = "It's good to see a familiar face." },
+      },
+      again = { { id = "h_again", text = "What else did you want to ask?" }, { id = "h_more", text = "Go on, I'm listening." } },
+      choices = {
+        { text = "What's giving you trouble?", next = "detail" },
+        { text = "Could it be a seven?", next = "place" },
+        { text = "I'll be going now.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Every time I add the column up I get a different sum. Somebody's drawn a gull over one of the figures." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "It could, if the gull had one wing. That's the nearest I've come to making it balance." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll be going now.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I couldn't tell you, I'm afraid." } } },
+}
+
+-- Blacksmith Verringtan
+P:NPC {
+  key = "road_blacksmith_verringtan", id = TODO_NPC("Blacksmith Verringtan"), name = "Blacksmith Verringtan",
+  role = "blacksmith", tier = "service",
+  impression = {
+    first = "His good hammer has a newly fitted handle.",
+    third = "{name} spoke with Blacksmith Verringtan.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep your sleeve out of the sparks." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. Have you come to trade?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep your sleeve out of the sparks. I've got enough work in Hillsbrad without putting out a visitor." },
+        { id = "h_return", when = { metBefore = true }, narr = "His good hammer has a newly fitted handle.", text = "Welcome back. Have you come to trade?" },
+      },
+      again = { { id = "h_again", text = "Take your time looking things over." }, { id = "h_more", text = "What else can I do for you?" } },
+      choices = {
+        { text = "How are the apprentices coming along?", next = "detail" },
+        { text = "Who's buying so many weapons?", next = "place" },
+        { text = "May I see your wares?", next = "BUSINESS" },
+        { text = "Good day to you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "They can turn out a serviceable blade. Getting them to put the tongs back in the same place may take another year." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Farmers who used to come to me for ploughshares. Look up towards Tarren Mill and you'll know why." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "Good day to you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I keep my mind on my trade." } } },
+}
+
+-- Helcular's Remains
+P:NPC {
+  key = "road_helculars_remains", id = TODO_NPC("Helcular's Remains"), name = "Helcular's Remains",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "Loose soil spills from the folds of the robe.",
+    third = "{name} spoke with Helcular's Remains.",
+  },
+  greetings = {
+    { id = "g_first", text = "Southshore should have buried me deeper." },
+    { id = "g_back", when = { metBefore = true }, text = "You venture here again, mortal?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Southshore should have buried me deeper. Even through all that earth I could hear the call of my rod." },
+        { id = "h_return", when = { metBefore = true }, narr = "Loose soil spills from the folds of the robe.", text = "You venture here again, mortal?" },
+      },
+      again = { { id = "h_again", text = "Speak while you may." }, { id = "h_more", text = "I await your question." } },
+      choices = {
+        { text = "What do you remember of the grave?", next = "detail" },
+        { text = "Did the years change you?", next = "place" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The tread of people taking a pleasant walk above my head. I mean to spoil their walk." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "They sharpened my recollection of every face I saw before the end." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That knowledge is denied you." } } },
+}
+
+-- Shadowy Assassin
+P:NPC {
+  key = "road_shadowy_assassin", id = TODO_NPC("Shadowy Assassin"), name = "Shadowy Assassin",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "A plain cloak conceals a very fine blade.",
+    third = "{name} spoke with Shadowy Assassin.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep walking." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep walking. The crier has a loud enough voice without you adding to it." },
+        { id = "h_return", when = { metBefore = true }, narr = "A plain cloak conceals a very fine blade.", text = "I remember you. Come a little closer." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "What are you doing in Southshore?", next = "detail" },
+        { text = "Who sent you?", next = "place" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Waiting for the crowd to turn its head. It happens every time the man takes another breath." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Someone who paid good silver to be left out of conversations like this." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
 }

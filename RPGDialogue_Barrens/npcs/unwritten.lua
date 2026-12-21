@@ -4090,3 +4090,349 @@ P:NPC {
     _none = { { id = "tp_none", text = "Ask at the Crossroads. I just watch the road." } },
   },
 }
+
+-- Beaten Corpse
+P:NPC {
+  key = "road_beaten_corpse", id = TODO_NPC("Beaten Corpse"), name = "Beaten Corpse",
+  role = "corpse", tier = "service",
+  nonverbal = true,
+  impression = {
+    first = "The ground bears signs of a desperate fight.",
+    third = "{name} paused beside Beaten Corpse.",
+  },
+  greetings = {
+    { id = "g_first", text = "*An orc woman lies still among the trampled grass.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*Nothing has disturbed the body since your last visit.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*An orc woman lies still among the trampled grass. The broken shafts around her bear the marks of the quilboar.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*The wind has bent the grass over some of the broken shafts.*" },
+      },
+      again = { { id = "h_again", text = "*The body lies still.*" }, { id = "h_more", text = "*Silence settles over the spot.*" } },
+      choices = {
+        { text = "I study the ground around her.", next = "detail" },
+        { text = "I kneel beside her.", next = "place" },
+        { text = "I pay my respects and leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*Two sets of boots stood here against a great many hooves. Only one trail of bootprints leads away.*" } },
+      choices = {
+        { text = "I look again.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*There is nothing more to be done for her here. Someone at the Crossroads may still be waiting for word.*" } },
+      choices = {
+        { text = "I step back a little.", next = "BACK" },
+        { text = "I pay my respects and leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*The dead keep their counsel.*" } } },
+}
+
+-- Ratchet Bruiser
+P:NPC {
+  key = "road_ratchet_bruiser", id = TODO_NPC("Ratchet Bruiser"), name = "Ratchet Bruiser",
+  role = "guard", tier = "service",
+  impression = {
+    first = "The bruiser counts knives before faces.",
+    third = "{name} spoke with Ratchet Bruiser.",
+  },
+  greetings = {
+    { id = "g_first", text = "Settle your differences outside Ratchet, pal." },
+    { id = "g_back", when = { metBefore = true }, text = "Back for a better price, friend?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Settle your differences outside Ratchet, pal. A fight on the dock costs us a tide and you the price of every berth." },
+        { id = "h_return", when = { metBefore = true }, narr = "The bruiser counts knives before faces.", text = "Back for a better price, friend?" },
+      },
+      again = { { id = "h_again", text = "Go ahead, the first question's free." }, { id = "h_more", text = "I'm listening, pal." } },
+      choices = {
+        { text = "Does that go for both sides?", next = "detail" },
+        { text = "What about the pirates?", next = "place" },
+        { text = "Could you give me directions?", next = "BUSINESS" },
+        { text = "Good luck with business.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Sure does. The Cartel collects harbour fees in a dozen currencies and I've yet to meet a coin that picked a fight." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "A pirate with his blade out is trouble. A pirate with his purse out is a customer I'm watching very closely." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "Good luck with business.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That information would cost me more than I could charge you." } } },
+}
+
+-- Aean Swiftriver
+P:NPC {
+  key = "road_aean_swiftriver", id = TODO_NPC("Aean Swiftriver"), name = "Aean Swiftriver",
+  title = "Alliance Outrunner", role = "soldier", tier = "service",
+  impression = {
+    first = "She reads the dust at the roadside.",
+    third = "{name} spoke with Aean Swiftriver.",
+  },
+  greetings = {
+    { id = "g_first", text = "Leave the hard ground clear for the riders." },
+    { id = "g_back", when = { metBefore = true }, text = "I know your step now, friend." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Leave the hard ground clear for the riders. I want to see how many sets of tracks cross it before sundown." },
+        { id = "h_return", when = { metBefore = true }, narr = "She reads the dust at the roadside.", text = "I know your step now, friend." },
+      },
+      again = { { id = "h_again", text = "What else brings you here?" }, { id = "h_more", text = "I am listening." } },
+      choices = {
+        { text = "Can you distinguish the prints?", next = "detail" },
+        { text = "Who takes your report?", next = "place" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "A wolf turns its toes out on the slope. A kodo takes half the slope with it." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "My fellow Outrunners hear it first. A warning delayed till we reach home is little use in the Barrens." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I would sooner keep silent than lead you astray." } } },
+}
+
+-- Thora Feathermoon
+P:NPC {
+  key = "road_thora_feathermoon", id = TODO_NPC("Thora Feathermoon"), name = "Thora Feathermoon",
+  title = "Alliance Outrunner", role = "soldier", tier = "service",
+  impression = {
+    first = "Her eyes move from ridge to ridge.",
+    third = "{name} spoke with Thora Feathermoon.",
+  },
+  greetings = {
+    { id = "g_first", text = "See the line of the rise?" },
+    { id = "g_back", when = { metBefore = true }, text = "I know your step now, friend." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "See the line of the rise? Walk just below it and a watcher on the plain will miss you." },
+        { id = "h_return", when = { metBefore = true }, narr = "Her eyes move from ridge to ridge.", text = "I know your step now, friend." },
+      },
+      again = { { id = "h_again", text = "What else brings you here?" }, { id = "h_more", text = "I am listening." } },
+      choices = {
+        { text = "What if the watcher is above us?", next = "detail" },
+        { text = "Does the heat trouble you?", next = "place" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Then I hope Hannah saw the watcher first. We keep our eyes on different heights." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "At midday the land shimmers and a lone rider can look like three. I wait for the shadows to lengthen." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I would sooner keep silent than lead you astray." } } },
+}
+
+-- Hannah Bladeleaf
+P:NPC {
+  key = "road_hannah_bladeleaf", id = TODO_NPC("Hannah Bladeleaf"), name = "Hannah Bladeleaf",
+  title = "Alliance Outrunner", role = "soldier", tier = "service",
+  impression = {
+    first = "A thorn is caught in the hem of her cloak.",
+    third = "{name} spoke with Hannah Bladeleaf.",
+  },
+  greetings = {
+    { id = "g_first", text = "There is cover on these plains if you are willing to crawl." },
+    { id = "g_back", when = { metBefore = true }, text = "I know your step now, friend." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "There is cover on these plains if you are willing to crawl. I recommend a rather thicker cloak than mine." },
+        { id = "h_return", when = { metBefore = true }, narr = "A thorn is caught in the hem of her cloak.", text = "I know your step now, friend." },
+      },
+      again = { { id = "h_again", text = "What else brings you here?" }, { id = "h_more", text = "I am listening." } },
+      choices = {
+        { text = "What were you looking for?", next = "detail" },
+        { text = "How do you warn the others?", next = "place" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "A way around the last watchfire. The thorns came close to giving me away." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "One lifted hand is enough when Thora is watching. A whistle would carry to the very people we came to avoid." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I would sooner keep silent than lead you astray." } } },
+}
+
+-- Marcus Bel
+P:NPC {
+  key = "road_marcus_bel", id = TODO_NPC("Marcus Bel"), name = "Marcus Bel",
+  title = "Alliance Outrunner", role = "soldier", tier = "service",
+  impression = {
+    first = "Dust has settled deep in his collar.",
+    third = "{name} spoke with Marcus Bel.",
+  },
+  greetings = {
+    { id = "g_first", text = "I joined the Outrunners thinking I could keep pace with any scout in the Alliance." },
+    { id = "g_back", when = { metBefore = true }, text = "Back this way again? Keep your eyes open." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "I joined the Outrunners thinking I could keep pace with any scout in the Alliance. You should see these women move at night." },
+        { id = "h_return", when = { metBefore = true }, narr = "Dust has settled deep in his collar.", text = "Back this way again? Keep your eyes open." },
+      },
+      again = { { id = "h_again", text = "I can spare a moment." }, { id = "h_more", text = "Keep to this side where I can see you." } },
+      choices = {
+        { text = "How do you keep up?", next = "detail" },
+        { text = "What do you miss out here?", next = "place" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I follow the occasional sound of somebody waiting patiently for me to find the path." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "A door I can shut on the wind. I've shaken enough of the Barrens out of my shirt to plant a farm." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "You'll have to ask somebody off duty." } } },
+}
+
+-- Horde Elite
+P:NPC {
+  key = "road_horde_elite", id = TODO_NPC("Horde Elite"), name = "Horde Elite",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "A strip of bark is tied round the spear.",
+    third = "{name} spoke with Horde Elite.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep your voice down near Mor'shan." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it back. Speak, then." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep your voice down near Mor'shan. The trees begin a good way before the border if you're judging by what the elves can hear." },
+        { id = "h_return", when = { metBefore = true }, narr = "A strip of bark is tied round the spear.", text = "You made it back. Speak, then." },
+      },
+      again = { { id = "h_again", text = "My ears are open." }, { id = "h_more", text = "Say what you came to say." } },
+      choices = {
+        { text = "What are you watching for?", next = "detail" },
+        { text = "Why wrap the spear?", next = "place" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Riders coming back without their scouts. I can count the empty saddles from this side of the rampart." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Tap bare wood against this stone and the sound will carry into Ashenvale. Bark gives me a quieter watch." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Take that to someone who knows." } } },
+}
+
+-- Guard Taruc
+P:NPC {
+  key = "road_guard_taruc", id = TODO_NPC("Guard Taruc"), name = "Guard Taruc",
+  role = "guard", tier = "service",
+  impression = {
+    first = "A little broth darkens the front of his tunic.",
+    third = "{name} spoke with Guard Taruc.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep one eye on the road to Ratchet for me." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it back. Speak, then." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep one eye on the road to Ratchet for me. The cook finally made something worth eating hot." },
+        { id = "h_return", when = { metBefore = true }, narr = "A little broth darkens the front of his tunic.", text = "You made it back. Speak, then." },
+      },
+      again = { { id = "h_again", text = "My ears are open." }, { id = "h_more", text = "Say what you came to say." } },
+      choices = {
+        { text = "Are you on watch or at supper?", next = "detail" },
+        { text = "Who comes by this way?", next = "place" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Both. From this side of the hut I can see the road and smell when the pot starts to catch." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Carters, runners and the occasional goblin trying to sell us back a crate we saw go missing last week." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Take that to someone who knows." } } },
+}

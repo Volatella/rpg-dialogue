@@ -747,3 +747,46 @@ P:NPC {
     _none = { { id = "xtp_none", text = "The stones have not spoken of that, small one." } },
   },
 }
+
+-- Menethil Guard
+P:NPC {
+  key = "road_menethil_guard", id = TODO_NPC("Menethil Guard"), name = "Menethil Guard",
+  role = "guard", tier = "service",
+  impression = {
+    first = "A coil of dock rope hangs beside the sword.",
+    third = "{name} spoke with Menethil Guard.",
+  },
+  greetings = {
+    { id = "g_first", text = "Wait till the gangplank's down before you start running." },
+    { id = "g_back", when = { metBefore = true }, text = "Back this way again? Keep your eyes open." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Wait till the gangplank's down before you start running. Menethil harbour is deeper than it looks." },
+        { id = "h_return", when = { metBefore = true }, narr = "A coil of dock rope hangs beside the sword.", text = "Back this way again? Keep your eyes open." },
+      },
+      again = { { id = "h_again", text = "I can spare a moment." }, { id = "h_more", text = "Keep to this side where I can see you." } },
+      choices = {
+        { text = "Do many fall in?", next = "detail" },
+        { text = "How do you recognise the ships in fog?", next = "place" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Just enough to keep this rope wet. Plate armour gives a man some very odd ideas about how well he swims." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Each captain rings the bell a little differently. One of them rings till every dog in town joins in." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "You'll have to ask somebody off duty." } } },
+}

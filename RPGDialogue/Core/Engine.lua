@@ -101,6 +101,9 @@ function Engine.Gather(slot, info, ctx, nodeId)
   elseif slot == "bark" then
     if def then add(out, def.barks, own, "own") end
   end
+  -- Observations of animals and quest remains must not turn into generic speech
+  -- when the player has seen every line recently.
+  if info.nonverbal then return out end
   -- A named NPC with noticing moments of their own keeps to them: a role pool's "any
   -- blacksmith could say this" moment would fail the content guide's test (CONTENT_GUIDE §3).
   -- The same for reactions. Pooled NPCs and named NPCs without their own still use the pool's.

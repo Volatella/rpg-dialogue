@@ -450,7 +450,7 @@ P:NPC {
     },
     earth_mother = { { id = "tp_earth_mother", text = "My mother taught me to thank the Earth Mother for the water before I drank. When I was small and thirsty she would say the words for me." } },
     quilboar = { { id = "tp_quilboar", text = "The Bristleback think they can drive us from the well and take Narache. They are wrong, and every brave I send out proves it." } },
-    cairne = { { id = "tp_cairne", text = "Cairne sent word from the bluff when he heard of my mother's death, and his words carried me through the first nights. I will never forget that, and I will serve him until I die." } },
+    cairne = { { id = "tp_cairne", text = "Cairne could send any brave down here to hear our troubles. When he asks after my mother, he wants to know what she thinks we should do. That is a chief worth following." } },
     centaur = { { id = "tp_centaur", text = "The centaur raided us when we wandered, and they still raid the Barrens to the east. Mulgore is safe from them, and so long as I am chief, it will stay safe." } },
     _none = { { id = "tp_none", text = "Ask in Bloodhoof Village. Baine knows the wider world better than an old chief, and may the Earth Mother walk with you there." } },
   },

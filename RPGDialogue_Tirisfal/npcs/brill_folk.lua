@@ -383,3 +383,257 @@ P:NPC {
     _none = { { id = "tp_none", text = "Horses I know, and very little else. Ask Zachariah Post, or ask Magistrate Sevren." } },
   },
 }
+
+-- Darkcaller Yanka: Hallow's End, the Ruins of Lordaeron and the zeppelin towers.
+P:NPC {
+  key = "uc_darkcaller_yanka", id = TODO_NPC("Darkcaller Yanka"), name = "Darkcaller Yanka", gender = "female",
+  role = "questgiver", tier = "quest",
+  communities = { "brill" }, temper = { "grim", "proud" }, values = { "loyal", "ambitious" },
+  impression = {
+    first = "Darkcaller Yanka wears the black and orange of Hallow's End as if it were a uniform, and she speaks of the Wickerman the way a priest speaks of a cathedral.",
+    third = "{name} met Darkcaller Yanka, who calls the Forsaken to the burning of the Wickerman at Hallow's End.",
+  },
+  greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return for Hallow's End! You remember the day we broke the Lich King's chains, {class}, and I honour you for it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the Wickerman? Keep well away from it, and from me, until you show you understand what this festival means." },
+    { id = "g_default", text = "Hallow's End is upon us, {class}. Tonight the Forsaken remember the day we threw off the Lich King's chains, and the Wickerman burns for it." },
+    { id = "g_alliance", when = { faction = "Alliance" }, text = "A living thing from the south, at our festival? Keep well away from the Wickerman, or the guardians will make kindling of you." },
+  },
+  start = "hello",
+  nodes = {
+    w3_wands = {
+      lines = {
+        { id = "w3_wands_1", text = "Hallowed wands, sold by the innkeepers, that turn a friend into a bat or a skeleton or a ghost for a short while. The young ones in the city love them, and I'll admit there's a certain joy in turning a Deathguard into a pirate and watching him try to stay dignified." },
+      },
+      choices = {
+        { text = "A pirate? On Hallow's End?", next = "w3_pirate" },
+        { text = "Childish tricks, for a sacred night.", next = "BACK", reply = "Childish, yes. We were robbed of childish things by the plague, though, and if we take a few back on our night, I'll not stop us." },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    w3_pirate = {
+      lines = {
+        { id = "w3_pirate_1", text = "Don't ask me, {class}, I only light the fire. Some wandmaker in Booty Bay must have had a sense of humour, and now the Trade Quarter is full of parrots every autumn, and I've stopped trying to explain them to the Dark Lady's guards." },
+      },
+      choices = {
+        { text = "Fair enough. Something else.", next = "BACK" },
+      },
+    },
+    ylife = {
+      lines = { { id = "ylife_x", text = "A farmer's wife near Brill, who carved turnip lanterns every autumn and set them on the gate to scare off the spirits. Then I became the spirit. I still carve the lanterns, out of spite more than tradition." } },
+      choices = {
+        { text = "Do you miss the old festival?", next = "yold" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    yold = {
+      lines = { { id = "yold_x", text = "Miss it? The old festival was the living hiding from the dead. Ours is the dead laughing back. I like ours better, though I'll admit I miss the smell of the bread." } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
+    },
+    ywicker = {
+      lines = { { id = "ywicker_x", text = "It's the night we burned our bonds. The Lich King held us, and the Dark Lady broke his grip, and so every year we build him in wicker and set him alight. The Scarlets see it from their walls, and I hope they shiver." } },
+      choices = {
+        { text = "Some say it mocks the living's holy day.", next = "ymock" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    ymock = {
+      lines = { { id = "ymock_x", text = "Some say that, aye, mostly priests from Stormwind who never set foot in Tirisfal. Should we keep their festival as they kept it, or make it ours?" } },
+      choices = {
+        { text = "Make it yours. You paid for it in death.", next = "BACK", reply = "Exactly so. You'll have a good seat at the burning.", fx = { align = { light = -1 } } },
+        { text = "Keep some of the old prayers. They meant something.", next = "BACK", reply = "Perhaps. I'll say one for the farmer's wife, if no one's listening.", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ylady = {
+      lines = { { id = "ylady_x", text = "She lets it happen, which for the Dark Lady is the same as approval. I've never seen her at the fire, though I've heard she watches the smoke from the Royal Quarter. I'd like to think so." } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
+    },
+    hello = {
+      lines = {
+        { id = "h_default", text = "I am Darkcaller Yanka, and I keep the rites of Hallow's End for the Dark Lady's people. The humans made this a night of candles and sweets, but for us it is the night we were set free." },
+        { id = "yh_human", when = { race = "Human" }, text = "A living human, here for Hallow's End? You've come to the right fire. Mind you don't stand too close." },
+      },
+      again = { { id = "h_again", text = "The fire won't light itself, and neither will I, so what more of the festival?" }, { id = "h_again2", text = "Say it before the fires are lit, if there is more." } },
+      choices = {
+        { text = { normal = "What is the Wickerman?", polite = "Would you tell me what the Wickerman is?", blunt = "What's the Wickerman?" }, next = "wicker" },
+        { text = "Hallow's End is a human festival.", next = "human" },
+        { text = "How can I help with the celebration?", next = "help" },
+        { text = "Are you ready for the Wickerman's burning?", next = "ready", when = { questActive = TODO_QUEST("A Time to Build Up") } },
+        { text = "Who were you before you died?", next = "ylife" },
+        { text = "What does the Wickerman mean to you?", next = "ywicker" },
+        { text = "Does the Dark Lady approve of all this?", next = "ylady" },
+        { text = "What are those wands everyone's waving tonight?", next = "w3_wands" },
+        { text = "I'll come back when the fires burn.", next = "END" },
+      },
+    },
+    wicker = {
+      lines = { { id = "w_default", text = "A great figure of wood and straw that stands outside the Undercity, built by Forsaken hands. When we set it alight, every one of us remembers the moment our wills came back to us, and the Scourge's grip burned away." } },
+      choices = {
+        { text = "Do the Alliance know of it?", next = "alliance" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    alliance = {
+      lines = { { id = "a_default", text = "They know, and they send their soldiers from Southshore to douse it with their little buckets. The Wickerman guardians are there to see that they don't, and they do it with great enthusiasm." } },
+      choices = {
+        { text = "Let them try. They'll learn.", next = "BACK", reply = "Ha, one of us, through and through. I'll tell the guardians to save one for you.", fx = { align = { honor = -1 } } },
+        { text = "A festival shouldn't be a battlefield.", next = "BACK", reply = "Then tell that to Southshore, {class}, because we didn't start the custom.", fx = { align = { honor = 1 } } },
+      },
+    },
+    human = {
+      lines = { { id = "hu_default", text = "Once, and most of us were human when it was. We have kept what we liked of it and burned the rest, which is how the Forsaken deal with most of what we inherited." } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
+    },
+    help = {
+      lines = { { id = "he_default", text = "Every flame needs fuel, and every celebration needs hands. Speak to the innkeepers across the Horde's lands; they keep treats for those who carry the season's message, and I've a task or two of my own." } },
+      choices = {
+        { text = "What sort of task?", next = "task" },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    task = {
+      lines = { { id = "t_default", text = "The Wickerman must be built up before it can be burned, and the shipments of wood and straw have a way of going astray between here and Brill. Bring me what I ask for, and you will have your place at the fire." } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
+    },
+    ready = {
+      lines = { { id = "r_default", text = "Nearly, if you have brought what I asked. Once it's built, you'll stand with us when it burns, and you will understand why we celebrate as we do." } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
+    },
+  },
+  topics = {
+    hallows_end = { { id = "ytp_he", text = "Hallow's End is ours now. We died for it, after all." } },
+    wickerman = { { id = "ytp_wm", text = "The Wickerman burns at Brill. Come and watch, and bring a mask." } },
+    _none = { { id = "tp_none", text = "Ask me again after the burning. Tonight I've thought only for the fire." } },
+  },
+}
+
+-- Deathguard Tor — Dearest Elenia,
+P:NPC {
+  key = "event_deathguard_tor", id = TODO_NPC("Deathguard Tor"), name = "Deathguard Tor",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "A wax seal bears the print of a bare knuckle.",
+    third = "{name} spoke with Deathguard Tor.",
+  },
+  greetings = {
+    { id = "g_first", text = "I've watched three zeppelins come and go since I finished this letter to Elenia." },
+    { id = "g_back", when = { metBefore = true }, text = "Have you been to the bank since we spoke?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "I've watched three zeppelins come and go since I finished this letter to Elenia. Take it before I lose my nerve." },
+        { id = "h_return", when = { metBefore = true }, text = "I can hear another zeppelin overhead. I hope you've better news than the last one brought." },
+      },
+      again = { { id = "h_again", text = "We can speak freely here." }, { id = "h_more", text = "Did I forget something?" } },
+      choices = {
+        { text = "What's in it?", next = "detail" },
+        { text = "Will she know the seal?", next = "place" },
+        { text = "Where do I find her?", next = "story" },
+        { text = "Do you expect an answer?", next = "closer", when = { questActive = TODO_QUEST("Dearest Elenia,") } },
+        { text = "I'll leave you to it.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "An invitation to walk through Brill with me when my watch ends. I've managed to make it sound quite pleasant." } },
+      choices = {
+        { text = "Is Brill pleasant these days?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "She'll know the hand. She once spent half an hour fitting that knuckle back into place." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Near the bank in the Undercity. Try not to let the envelope get damp on the way down." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "There's a patch of moonlight by the inn where you can almost see the old road." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll leave you to it.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "If she comes, I'll be at the foot of the tower. If she doesn't, I'm posted there anyway." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll leave you to it.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I haven't given it a moment's thought today." } } },
+}
+
+-- Elder Graveborn — Graveborn the Elder
+P:NPC {
+  key = "road_elder_graveborn", id = TODO_NPC("Elder Graveborn"), name = "Elder Graveborn",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "The spirit brushes pine needles off a stone.",
+    third = "{name} paid respects to Elder Graveborn.",
+  },
+  greetings = {
+    { id = "g_first", text = "When you pass through Brill, look at the little paths between the graves." },
+    { id = "g_back", when = { metBefore = true }, text = "Aye, I know that step. Come closer to the light." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "When you pass through Brill, look at the little paths between the graves. Each one began with someone coming back." },
+        { id = "h_return", when = { metBefore = true }, text = "The needles have fallen across the carving again. Help me brush them away." },
+      },
+      again = { { id = "h_again", text = "An old stone has a tale or two left in it." }, { id = "h_more", text = "Ask away while the lanterns burn." } },
+      choices = {
+        { text = "Have you a grave here?", next = "detail" },
+        { text = "May I bring a friend to meet you?", next = "place" },
+        { text = "Do you mind strangers visiting?", next = "story" },
+        { text = "Did you hear me coming?", next = "closer", when = { class = "ROGUE" } },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "No, but a stone needn't bear my name for me to keep it clear. This one has a lovely bit of carving." } },
+      choices = {
+        { text = "What does it show?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Gladly. A friend may tell the tale very differently when you get home, and then you will remember twice as much." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "The last stranger who stopped here knew a song I had forgotten. I am always glad of strangers now." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "A pair of hands passing a loaf between them. I should like to know which was the baker." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "The stones gave you away, child. They know the weight of even the lightest foot." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Even a long life leaves a few mysteries." } } },
+}

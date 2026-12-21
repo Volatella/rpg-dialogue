@@ -2074,331 +2074,6 @@ P:NPC {
   },
 }
 
--- Senior Sergeant Kai'jin: jungle troll who gathers the Horde's war supplies for Ahn'Qiraj. In Classic 1.9-1.12 she stands in Orgrimmar's Valley of Strength during the War Effort (the file sits in the Silithus pack).
-P:NPC {
-  key = "sil_kaijin", id = 15704, name = "Senior Sergeant Kai'jin", gender = "female",
-  role = "questgiver", tier = "quest",
-  communities = { "horde_war_effort" }, temper = { "brisk", "proud" }, values = { "duty", "strength" },
-  notices = { "faction" },
-  impression = {
-    first = "A tall troll sergeant with a list as long as her arm and the patience of a coiled snake.",
-    third = "{name} met Senior Sergeant Kai'jin, who gathers supplies for the Horde's war against Ahn'Qiraj.",
-  },
-  greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ey, you come back, mon! De Horde needs strong hands like yours, and I be glad to see dem." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You here again, mon? I be busy with de war effort, so you make it quick or you go find somebody else." },
-    { id = "g_default", text = "Ya come to help the Horde, mon? Good. There be plenty of work." },
-    { id = "g_alliance", when = { faction = "Alliance" }, text = "Alliance. Go find your own sergeant; dis one be busy." },
-  },
-  notice = {
-    { id = "n_troll", cat = "faction", when = { race = "Troll" },
-      text = "A Darkspear! Da loa be smilin' on us both today." },
-  },
-  start = "hello",
-  nodes = {
-    kj_thief = {
-      lines = {
-        { id = "kj_thief_d", narr = "Her eyes narrow, and her tusks shift as she chews on the question.", text = "Once, mon, a young grunt, skinny as a raptor's leg. I count de dried meat three nights runnin' and three nights it come up short, so I sit up in de crates wit' my spear and wait. He come in at moonrise, eatin' wit' both hands, and he cry when he see me." },
-      },
-      choices = {
-        { text = "Was he stealing for someone else?", next = "kj_why" },
-        { text = "How do you keep count of so many crates?", next = "kj_count" },
-        { text = "Feed the boy and forgive him. He was hungry.", next = "kj_mercy", fx = { align = { light = 1 } } },
-        { text = "Punish him where the whole camp can watch.", next = "kj_harsh", fx = { align = { light = -1 } } },
-        { text = "I'd like to ask you about something else.", next = "BACK" },
-      },
-    },
-    kj_why = {
-      lines = { { id = "kj_why_d", text = "He been givin' his own rations to de wolves in de kennels, mon, 'cause de handlers be shortin' dem and he can't stand hearin' dem whine all night. So he starve himself for de wolves, and den he steal for himself. Dat be de softest crime I ever catch." } },
-      choices = {
-        { text = "A soft heart in a hungry body.", next = "BACK", reply = "Ya, mon, and both of dem be on my list now.", fx = { affinity = 1 } },
-        { text = "Let me ask about something else.", next = "BACK" },
-      },
-    },
-    kj_count = {
-      lines = { { id = "kj_count_d", text = "Knots, mon, on a long cord, de way my grandmother count fish in Stranglethorn. Every crate dat come in get a knot, every crate dat leave get one untied, and de cord never lie to me. Gorchuk want it all in ink, so I write it too, but I trust de cord." } },
-      choices = {
-        { text = "The cord sounds more honest than the ink.", next = "BACK", reply = "Ink can be scratched out, mon. A knot, you got to work to undo." },
-        { text = "Let's speak of something else.", next = "BACK" },
-      },
-    },
-    kj_mercy = {
-      lines = { { id = "kj_mercy_d", text = "Dat be what I did, mon, and don't you go tellin' de warlord. I give him a full ration and a job countin' crates next to me, where I can see his hands. He be de best counter I got now, and he never steal again, 'cause now it be his own count he'd be cheatin'." } },
-      choices = {
-        { text = "Clever and kind at once.", next = "BACK", reply = "De loa like both, mon. Dey just don't see dem together very often.", fx = { affinity = 1 } },
-        { text = "I want to ask about something else.", next = "BACK" },
-      },
-    },
-    kj_harsh = {
-      lines = { { id = "kj_harsh_d", text = "Dat be de orc way, and Gorchuk would have done it, mon, loud and in front of everybody. Maybe it keep de next thief away. But a grunt you shame before de whole camp fight for you a little less after, and I need every one of dem fightin' at de gates." } },
-      choices = {
-        { text = "Fear keeps the crates full, though.", next = "BACK", reply = "Ya, mon, and it keep de grunts thin. Dat be de trouble." },
-        { text = "Let me ask about something different.", next = "BACK" },
-      },
-    },
-    hello = {
-      lines = { { id = "h_default", text = "I be Kai'jin, senior sergeant of da Horde's war effort. Da gates of Ahn'Qiraj need an army, and armies need supplies." } },
-      again = { { id = "h_again", text = "Quick now, mon. What you need?" } },
-      choices = {
-        { text = "What does the Horde need?", next = "need" },
-        { text = "Does anybody ever steal from the war supplies?", next = "kj_thief" },
-        { text = "Why fight the qiraji at all?", next = "why" },
-        { text = "Who is Warlord Gorchuk?", next = "gorchuk" },
-        { text = "I want to help the Horde.", next = "task", when = { faction = "Horde" } },
-        { text = "What's it like working for Gorchuk?", next = "xgorchuk2" },
-        { text = "Where are you from, Sergeant?", next = "xfrom" },
-        { text = "You seem tired of counting crates.", next = "xtired" },
-        { text = "I'm a shaman. The spirits speak of this war?", next = "xshaman", when = { class = "SHAMAN" } },
-        { text = "What's the strangest thing anyone's donated?", next = "w9_odd" },
-        { text = "Farewell, Sergeant.", next = "END" },
-      },
-    },
-
-    w9_odd = {
-      lines = { { id = "w9_odd_d", text = "A goblin brought me forty crates of rockets, mon, and swore dey was for de war effort, and den asked for a receipt so he could charge de Cartel. A Forsaken brought a box of fingers once, for \"de surgeons,\" and I still not be sure what she meant by it." } },
-      choices = {
-        { text = "What did you do with the rockets?", next = "w9_odd2" },
-        { text = "Fingers?", next = "w9_odd2" },
-        { text = "I would rather hear about something else.", next = "BACK" },
-      },
-    },
-
-    w9_odd2 = {
-      lines = { { id = "w9_odd2_d", text = "The rockets went to the Legion, and two of dem went off in the crates on the way, so now the Legion got one less wagon. The fingers I gave back, mon, very politely, and I wash my hands every time I think about it." } },
-      choices = {
-        { text = "The Horde's generosity has strange shapes.", next = "BACK", reply = "Ya, mon, and I count every one of dem." },
-        { text = "Let me ask you about something else.", next = "BACK" },
-      },
-    },
-    need = {
-      lines = { { id = "n_default", text = "Food, bandages, herbs, hides and metal. Everything a soldier eats, wears or bleeds on. Da Alliance gathering too, and we not be lettin' dem do it faster." } },
-      choices = {
-        { text = "A race against the Alliance?", next = "race" },
-        { text = "Can we turn to something else?", next = "BACK" },
-      },
-    },
-    race = {
-      lines = { { id = "r_default", text = "Ya, and a friendly one, for once. We both want da bugs dead. But I'd rather da Horde be first through da gates." } },
-      choices = {
-        { text = "Glory for the Horde, then!", next = "BACK", reply = "Dat be da spirit!", fx = { align = { honor = -1 } } },
-        { text = "Victory matters more than who's first.", next = "BACK", reply = "Wise words. Still, I be wantin' us first.", fx = { align = { honor = 1 } } },
-      },
-    },
-    why = {
-      lines = { { id = "w_default", text = "Dey be swarmin' under da desert, and da Cenarion Circle say dey'll spill out over all of Kalimdor if nobody stops dem. Kalimdor be our home now." } },
-      choices = { { text = "Then we stop them. Something else.", next = "BACK" } },
-    },
-    gorchuk = {
-      lines = { { id = "gorchuk_default", text = "Da warlord who leads da war effort here in Orgrimmar. A hard orc and a fair one, and he remember every name dat bring supplies." } },
-      choices = { { text = "I'll speak to him. Something else.", next = "BACK" } },
-    },
-    task = {
-      lines = { { id = "t_default", text = "Den gather what I ask and bring it here to Orgrimmar. Every crate be one more soldier fed when da gates open." } },
-      choices = { { text = "I'll bring what you need.", next = "BACK" } },
-    },
-    xgorchuk2 = {
-      lines = { { id = "xxgorchuk2_d", text = "He be loud, he be proud, and he be right more often than I like to say. He tells me what de army needs, and I get it, and when I don't he yells at de crates, not at me." } },
-      choices = {
-        { text = "I'd like to talk about something else.", next = "BACK" },
-      },
-    },
-    xfrom = {
-      lines = { { id = "xxfrom_d", text = "Stranglethorn, mon, before de Darkspear came to Durotar. I grew up in de jungle with de vines and de tigers, and dis desert be very far from home, but de Horde be home now." } },
-      choices = {
-        { text = "Do you miss the jungle?", next = "xmiss" },
-        { text = "I would rather hear about something else.", next = "BACK" },
-      },
-    },
-    xmiss = {
-      lines = { { id = "xxmiss_d", text = "Every day. But Vol'jin says we be Horde first, and I believe him. Some trolls say we should go back to de islands, and some say we belong here now." } },
-      choices = {
-        { text = "You belong with the Horde. Thrall gave you a home.", next = "BACK", reply = "Dat be true, mon. De Warchief kept his word, and I keep mine.", fx = { align = { honor = 1 } } },
-        { text = "Go back to the islands. Your people first.", next = "BACK", reply = "Ha! Dat be a troll's heart talkin'. Maybe someday, mon.", fx = { align = { honor = -1 } } },
-      },
-    },
-    xtired = {
-      narr = "She taps her quill against a crate lid in a slow, impatient rhythm.",
-      lines = { { id = "xxtired_d", text = "Tired? I be exhausted, mon. But every crate means one more warrior with a full belly at de gates, so I count and I count and I don't complain where Gorchuk can hear." } },
-      choices = {
-        { text = "I'd like to talk about something else.", next = "BACK" },
-      },
-    },
-    xshaman = {
-      lines = { { id = "xxshaman_d", text = "The spirits be restless, mon, dey say somethin' old be wakin' under the sand. Listen to them close, and tell me if they say when the gates will open." } },
-      choices = {
-        { text = "I have another question for you.", next = "BACK" },
-      },
-    },
-  },
-  topics = {
-    war_effort = { { id = "tp_xwar_effort", text = "Copper, herbs, leather, bandages. De Horde needs everything, and quickly." } },
-    voljin = { { id = "tp_xvoljin", text = "Vol'jin be our leader, and he be wise. He says we fight for Thrall, so we fight." } },
-   
-    _none = { { id = "tp_none", text = "Don't know, mon. Ask da warlord." } },
-  },
-}
-
--- Warlord Gorchuk: orc warlord who leads the Horde's war effort against Ahn'Qiraj. In Classic 1.9-1.12 he stands in Orgrimmar during the War Effort (the file sits in the Silithus pack).
-P:NPC {
-  key = "sil_gorchuk", id = 15700, name = "Warlord Gorchuk", gender = "male",
-  role = "soldier", tier = "service",
-  communities = { "horde_war_effort" }, temper = { "grim", "proud" }, values = { "strength", "honor" },
-  notices = { "faction" },
-  impression = {
-    first = "A scarred orc warlord surrounded by war-effort crates, who talks of Ahn'Qiraj as if he means to tear its walls down by hand.",
-    third = "{name} met Warlord Gorchuk, who leads the Horde's war effort against Ahn'Qiraj.",
-  },
-  greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Lok'tar, warrior. You've earned your place at my side. Come to fight with me today?" },
-    { id = "g_disp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Have you come to fight, or to waste my time again?" },
-    { id = "g_default", text = "Lok'tar ogar. Have you come to fight, or only to look?" },
-    { id = "g_alliance", when = { faction = "Alliance" }, text = "Alliance. The bugs are a common enemy, so I'll not draw on you. Don't push me." },
-    { id = "g_done", when = { questDone = TODO_QUEST("The Horde Needs Your Help!") }, text = "Kai'jin sent you, and you answered. The Horde remembers those who carried its crates." },
-  },
-  start = "hello",
-  nodes = {
-    x8_legion = {
-      lines = {
-        { id = "x8_legion_1", text = "Krug Skullsplit and the Orgrimmar Legion, camped outside Cenarion Hold within sight of the hives. Krug is a hard orc and a good one, and he takes whatever I send him and asks for more, which is how I know he is fighting." },
-        { id = "x8_legion_2", when = { faction = "Alliance" }, text = "Krug Skullsplit and the Orgrimmar Legion, camped outside the Hold beside your dwarves, and I hear they quarrel over every waterhole. Krug is a hard orc and a good one, and he takes everything I send and asks for more." },
-      },
-      choices = {
-        { text = "Do the Legion and the Brigade fight each other?", next = "x8_legion2" },
-        { text = "An orc who always asks for more is a fighting orc.", next = "BACK", reply = "Just so. An orc who asks for nothing is either dead or idle." },
-        { text = "Krug can manage. I'll ask about something else.", next = "BACK" },
-      },
-    },
-    x8_legion2 = {
-      lines = {
-        { id = "x8_legion2_1", text = "With words, and with fists when the windcaller is not watching. The bugs do not care whose banner they kill, and Krug knows it, so his grunts and the dwarves hold the same dunes even while they hate each other." },
-      },
-      choices = {
-        { text = "Hate can wait while the bugs are coming.", next = "BACK", reply = "It can. It always comes back after, but it can wait." },
-      },
-    },
-    x8_after = {
-      lines = {
-        { id = "x8_after_1", text = "Win it first, and then ask me. But if you want an answer, I will go back to the Valley of Strength and drink with the grunts who carried the crates, because they are the reason any of us will still be standing." },
-        { id = "x8_after_2", when = { race = "Orc" }, text = "Win it first, warrior, and then ask me. But I will go back to the Valley of Strength and drink with the grunts who carried the crates, because they are the reason any of us are still standing, and you will drink with us." },
-      },
-      choices = {
-        { text = "The crate-carriers deserve that honour.", next = "BACK", reply = "And they never ask for it, which is why I will give it.", fx = { affinity = 1 } },
-        { text = "The warriors at the gate deserve it more.", next = "x8_after2" },
-      },
-    },
-    x8_after2 = {
-      lines = {
-        { id = "x8_after2_1", text = "The warriors at the gate will have their songs. The grunts who carried copper through Durotar in the heat will have nothing unless someone remembers them, and I have decided that someone will be me." },
-      },
-      choices = {
-        { text = "Then remember them well, Warlord.", next = "BACK" },
-      },
-    },
-
-    hello = {
-      lines = { { id = "h_default", text = "I am Gorchuk, warlord of the Horde's war effort. Every crate, every blade and every warrior that leaves Orgrimmar for Silithus goes through me." } },
-      again = { { id = "h_again", text = "Speak, then, and make it worth my time. The gates do not wait for talk." } },
-      choices = {
-        { text = "How goes the war?", next = "war" },
-        { text = "Will the gates open?", next = "gates" },
-        { text = "What is the Horde's greatest need right now?", next = "xneed" },
-        { text = "You must hate the qiraji, surely?", next = "xhate" },
-        { text = "Who fights beside the Horde against the bugs?", next = "xallies" },
-        { text = "I am an orc warrior. Point me at the enemy.", next = "xorc", when = { race = "Orc" } },
-        { text = "Those scars weren't all from bugs.", next = "w9_scars" },
-        { text = "Who leads the Horde's soldiers in Silithus itself?", next = "x8_legion" },
-        { text = "What will you do when this war is won?", next = "x8_after" },
-        { text = "I'll go.", next = "END" },
-      },
-    },
-
-    w9_scars = {
-      lines = {
-        { id = "w9_scars_d", text = "No. This one is from a Stormwind knight at Blackrock Spire, in the Second War, and this one from a camp guard's whip, after. The bugs gave me only the small ones, so far, though I expect they will try harder." },
-        { id = "w9_scars_v1", when = { race = "Orc" }, text = "You know the marks, then, as any orc of my age carries them. One from a Stormwind knight in the Second War, one from a camp guard's whip, and only the small ones from the bugs, so far." },
-      },
-      choices = {
-        { text = "What do you think of the camps now?", next = "w9_scars2" },
-        { text = "And what do you remember of the war?", next = "sa_war" },
-        { text = "Let me take this in another direction.", next = "BACK" },
-      },
-    },
-
-    sa_war = {
-      lines = {
-        { id = "sa_war_1", text = "I learned that the Horde was hungry, and that the warlocks fed it a fire it could not hold. I followed Doomhammer and I am not ashamed of it, but I do not mourn that war the way some old grunts do." },
-      },
-      choices = {
-        { text = "Then I'll not ask you to mourn it.", next = "BACK" },
-      },
-    },
-    w9_scars2 = {
-      lines = { { id = "w9_scars2_d", text = "I remember that the Warchief broke the camps, and that I swore I would never wear a chain again for any master. That is why I will fight these qiraji to the last orc, because they would make slaves of every living thing, and I have already been a slave once." } },
-      choices = {
-        { text = "Then lead us through the gates.", next = "BACK", reply = "I will, when the gong is struck. Lok'tar ogar." },
-        { text = "I have another question for you.", next = "BACK" },
-      },
-    },
-    war = {
-      lines = { { id = "w_default", text = "The Horde has gathered more than anyone thought we could. Everyone gave something, and now we are ready to give blood too." } },
-      choices = {
-        { text = "The Horde will be first through the gates.", next = "BACK", reply = "Good. I want to hear that.", fx = { align = { honor = -1 } } },
-        { text = "I'd fight alongside the Alliance if needed.", next = "BACK", reply = "Hmph. Perhaps it will come to that.", fx = { align = { honor = 1 } } },
-      },
-    },
-    gates = {
-      lines = { { id = "gates_default", text = "They will, when someone strikes the gong with the scepter. Then the bugs come out, and we kill them. Simple." } },
-      choices = {
-        { text = "What scepter?", next = "scepter" },
-        { text = "Let me ask you about something else.", next = "BACK" },
-      },
-    },
-    scepter = {
-      lines = { { id = "s_default", text = "The Scepter of the Shifting Sands. The bronze dragons know more of it than I do. Ask them, then bring it back and ring that gong." } },
-      choices = { { text = "I'll find out.", next = "BACK" } },
-    },
-    xneed = {
-      lines = { { id = "xxneed_d", text = "Warriors who will march when the gates open, and the copper bars, herbs and leather to arm them. The Horde has never fought an enemy that breeds faster than we can kill, and I mean to drown it in steel." } },
-      choices = {
-        { text = "Will the Horde be ready?", next = "xready" },
-        { text = "I have another question for you.", next = "BACK" },
-      },
-    },
-    xready = {
-      lines = { { id = "xxready_d", text = "If every orc, troll and tauren carries one more crate, yes. If they wait for others to do it, the bugs will be in Orgrimmar before the ink on my orders is dry." } },
-      choices = {
-        { text = "I have another question for you.", next = "BACK" },
-      },
-    },
-    xhate = {
-      narr = "He sets one heavy fist on the crate beside him, and it creaks.",
-      lines = { { id = "xxhate_d", text = "I do not hate them. Hate is for enemies who could choose otherwise, and the bugs are a sickness that knows only hunger. I fight them because something must, and the Horde does not run." } },
-      choices = {
-        { text = "I had something else on my mind.", next = "BACK" },
-      },
-    },
-    xallies = {
-      lines = { { id = "xxallies_d", text = "The Alliance, curse them, and the Cenarion Circle, and the dragons, if the rumours are true. Some in Orgrimmar say we should fight alone, and some say this war needs every blade, whatever banner it carries." } },
-      choices = {
-        { text = "This war needs every blade, even Alliance ones.", next = "BACK", reply = "Hmph. You sound like Thrall. He would agree with you, and I follow Thrall.", fx = { align = { honor = 1 } } },
-        { text = "The Horde needs no one. Let us win alone.", next = "BACK", reply = "Proud words. I like them, though I doubt the bugs will care whose hand kills them.", fx = { align = { honor = -1 } } },
-      },
-    },
-    xorc = {
-      lines = { { id = "xxorc_d", text = "Then go to the gates, warrior, and bring me back a qiraji head. Lok'tar ogar, and do not die before you have earned a song." } },
-      choices = {
-        { text = "Can we turn to something else?", next = "BACK" },
-      },
-    },
-  },
-  topics = {
-    ahnqiraj = { { id = "tp_xahnqiraj", text = "The gates will open, and the Horde will be at them. That is all I need to know." } },
-    thrall = { { id = "tp_xthrall", text = "The Warchief sends me his orders, and I see them done." } },
-   
-    _none = { { id = "tp_none", text = "Ask Kai'jin. She knows the lists." } },
-  },
-}
-
 -- Cenarion Scout Jalia: night elf scout reporting from inside Hive'Ashi.
 P:NPC {
   key = "sil_scout_jalia", id = 15611, name = "Cenarion Scout Jalia", gender = "female",
@@ -2852,4 +2527,263 @@ P:NPC {
     background = { { id = "tp_bg", text = "Dwarf, warrior, duke, an' veteran o' more wars than I care to count." } },
     _none = { { id = "tp_none", text = "How should I know? Ask a human; they love talkin'." } },
   },
+}
+
+-- Elder Primestone — Primestone the Elder
+P:NPC {
+  key = "road_elder_primestone", id = TODO_NPC("Elder Primestone"), name = "Elder Primestone",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "Sand streams through an open hand.",
+    third = "{name} paid respects to Elder Primestone.",
+  },
+  greetings = {
+    { id = "g_first", text = "Take a grain of sand from Silithus and look at it closely." },
+    { id = "g_back", when = { metBefore = true }, text = "Aye, I know that step. Come closer to the light." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Take a grain of sand from Silithus and look at it closely. There's a whole mountain in the making of it." },
+        { id = "h_return", when = { metBefore = true }, text = "I thought the wind might have carried you out of Silithus by now." },
+      },
+      again = { { id = "h_again", text = "An old stone has a tale or two left in it." }, { id = "h_more", text = "Ask away while the lanterns burn." } },
+      choices = {
+        { text = "Can you tell where it came from?", next = "detail" },
+        { text = "Where should I take the coins?", next = "place" },
+        { text = "Do you mind strangers visiting?", next = "story" },
+        { text = "Do the elements remember the dead?", next = "closer", when = { class = "SHAMAN" } },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Only that the wind has carried it far enough to wear the corners smooth. I know a few travellers like that." } },
+      choices = {
+        { text = "What wears a traveller smooth?", next = "more" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Take them to Nighthaven in Moonglade. Look for Valadar and Fariel Starsong among the lanterns." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "The last stranger who stopped here knew a song I had forgotten. I am always glad of strangers now." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Having to ask a stranger for water, in my experience." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Speak a name into the wind, shaman, and hear how far it will carry." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Even a long life leaves a few mysteries." } } },
+}
+
+-- Windcaller Yessendra — Signet of Unyielding Strength
+P:NPC {
+  key = "road_windcaller_yessendra", id = TODO_NPC("Windcaller Yessendra"), name = "Windcaller Yessendra",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "A row of unfinished rings catches the sun.",
+    third = "{name} spoke with Windcaller Yessendra.",
+  },
+  greetings = {
+    { id = "g_first", text = "Take a seat out of the wind." },
+    { id = "g_back", when = { metBefore = true }, text = "I know your step now, friend." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Take a seat out of the wind. A single grain of sand under a setting can spoil a week's work." },
+        { id = "h_return", when = { metBefore = true }, text = "There's still some daylight left for setting stones. Come and see." },
+      },
+      again = { { id = "h_again", text = "What else brings you here?" }, { id = "h_more", text = "I am listening." } },
+      choices = {
+        { text = "What do you need to fashion a ring?", next = "detail" },
+        { text = "Whom do you serve?", next = "place" },
+        { text = "Why work so near the ruins?", next = "story" },
+        { text = "Is there a ring for our order?", next = "closer", when = { class = "DRUID" } },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "A Qiraji ring, idols and scarabs suited to the work. Show me which ring you seek and I will name the parts." } },
+      choices = {
+        { text = "Are all scarabs alike?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "The Cenarion Circle. My hands serve here as well as they ever did beneath the trees." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Look at the packs that come out of Ahn'Qiraj. Every one could hold a piece somebody else needs." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Set two together in daylight. The colour of the metal matters as much as the shape." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Ask me about the Band of Unending Life. I like the sound of that name in a place so dry." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I would sooner keep silent than lead you astray." } } },
+}
+
+-- Nelson the Nice
+P:NPC {
+  key = "road_nelson_the_nice", id = TODO_NPC("Nelson the Nice"), name = "Nelson the Nice",
+  role = "citizen", tier = "service",
+  impression = {
+    first = "The little hunter's boots are strangely clean.",
+    third = "{name} spoke with Nelson the Nice.",
+  },
+  greetings = {
+    { id = "g_first", text = "Do come away from the road." },
+    { id = "g_back", when = { metBefore = true }, text = "It's good to see a familiar face." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Do come away from the road. A quiet hollow in Silithus is just the place for two hunters to compare their trophies." },
+        { id = "h_return", when = { metBefore = true }, narr = "The little hunter's boots are strangely clean.", text = "It's good to see a familiar face." },
+      },
+      again = { { id = "h_again", text = "What else did you want to ask?" }, { id = "h_more", text = "Go on, I'm listening." } },
+      choices = {
+        { text = "What are you hunting?", next = "detail" },
+        { text = "Where are your tracks?", next = "place" },
+        { text = "I'll be going now.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Something with the patience to stalk me all this way. I begin to think my wait may be nearly over." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "A professional secret, my friend. You should be much more concerned about the things moving under the sand." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll be going now.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I couldn't tell you, I'm afraid." } } },
+}
+
+-- Cenarion Outrider
+P:NPC {
+  key = "road_cenarion_outrider", id = TODO_NPC("Cenarion Outrider"), name = "Cenarion Outrider",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "The outrider's cloak is the colour of sand.",
+    third = "{name} spoke with Cenarion Outrider.",
+  },
+  greetings = {
+    { id = "g_first", text = "Leave the crest of the dune clear." },
+    { id = "g_back", when = { metBefore = true }, text = "I know your step now, friend." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Leave the crest of the dune clear. I need to see the line of our riders coming back to Cenarion Hold." },
+        { id = "h_return", when = { metBefore = true }, narr = "The outrider's cloak is the colour of sand.", text = "I know your step now, friend." },
+      },
+      again = { { id = "h_again", text = "What else brings you here?" }, { id = "h_more", text = "I am listening." } },
+      choices = {
+        { text = "How do you find a rider in this dust?", next = "detail" },
+        { text = "What happens when one is late?", next = "place" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Look for the shadow on the ground. The sand takes the shape of a mount away long before it takes the shadow." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "We ride the last stretch again in pairs. No one should have to spend a night alone in Silithus." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I would sooner keep silent than lead you astray." } } },
+}
+
+-- Orgrimmar Legion Grunt
+P:NPC {
+  key = "road_orgrimmar_legion_grunt", id = TODO_NPC("Orgrimmar Legion Grunt"), name = "Orgrimmar Legion Grunt",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "Sand grates between the links of his mail.",
+    third = "{name} spoke with Orgrimmar Legion Grunt.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep the path open for the Legion." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it back. Speak, then." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep the path open for the Legion. We marched a long way from Orgrimmar to stand before these gates." },
+        { id = "h_return", when = { metBefore = true }, narr = "Sand grates between the links of his mail.", text = "You made it back. Speak, then." },
+      },
+      again = { { id = "h_again", text = "My ears are open." }, { id = "h_more", text = "Say what you came to say." } },
+      choices = {
+        { text = "How do you fight something that comes from underfoot?", next = "detail" },
+        { text = "Do you ever miss the city?", next = "place" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Spread the line wide enough that one hole can't swallow a whole rank. Keep a rope close." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Every time I bite down on my supper and hear sand between my teeth." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Take that to someone who knows." } } },
 }

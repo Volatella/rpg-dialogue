@@ -645,3 +645,133 @@ P:NPC {
     _none = { { id = "tp__none", text = "I wish I knew. Most of what I know is about home." } },
   },
 }
+
+-- Elder Stonefort — Stonefort the Elder
+P:NPC {
+  key = "road_elder_stonefort", id = TODO_NPC("Elder Stonefort"), name = "Elder Stonefort",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "The spirit keeps a hand against the wall.",
+    third = "{name} paid respects to Elder Stonefort.",
+  },
+  greetings = {
+    { id = "g_first", text = "People come through the Spire looking up for enemies." },
+    { id = "g_back", when = { metBefore = true }, text = "Aye, I know that step. Come closer to the light." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "People come through the Spire looking up for enemies. Spare a glance for the stones under your feet." },
+        { id = "h_return", when = { metBefore = true }, text = "Walk softly on the steps and you can hear the echoes of those who went before." },
+      },
+      again = { { id = "h_again", text = "An old stone has a tale or two left in it." }, { id = "h_more", text = "Ask away while the lanterns burn." } },
+      choices = {
+        { text = "What's special about the floor?", next = "detail" },
+        { text = "Who keeps the festival in Moonglade?", next = "place" },
+        { text = "What if I knew none of my ancestors?", next = "story" },
+        { text = "Do the old paths through the wilds still lead home?", next = "closer", when = { class = "DRUID" } },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The steps are worn deeper on the left. Men climbed with their shields there and kept close to the wall." } },
+      choices = {
+        { text = "Which way did they come down?", next = "more" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "The Cenarion Circle welcomes the pilgrims there. Seek the Starsongs in Nighthaven when you have gathered your coins." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Someone carried you when you were small. Start there, and leave a little room beside the fire for the names you never learned." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Two abreast and carrying their friends, if the wear at the edges tells me true." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Follow the living roots, druid. Even when the road is lost they remember where the water runs." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Even a long life leaves a few mysteries." } } },
+}
+
+-- Spirit of Lord Valthalak — Return to Bodley
+P:NPC {
+  key = "road_spirit_of_lord_valthalak", id = TODO_NPC("Spirit of Lord Valthalak"), name = "Spirit of Lord Valthalak",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "The spirit studies the links of a familiar chain.",
+    third = "{name} spoke with Spirit of Lord Valthalak.",
+  },
+  greetings = {
+    { id = "g_first", text = "You have called Lord Valthalak and lived to stand before his spirit." },
+    { id = "g_back", when = { metBefore = true }, text = "You venture here again, mortal?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "You have called Lord Valthalak and lived to stand before his spirit. Speak while I still care to hear you." },
+        { id = "h_return", when = { metBefore = true }, text = "Again the air smells of that brazier. Has Bodley found another excuse?" },
+      },
+      again = { { id = "h_again", text = "Speak while you may." }, { id = "h_more", text = "I await your question." } },
+      choices = {
+        { text = "Does the amulet satisfy you?", next = "detail" },
+        { text = "What do I tell Bodley?", next = "place" },
+        { text = "Will your anger pass?", next = "story" },
+        { text = "I have come to make amends.", next = "closer", when = { questActive = TODO_QUEST("Mea Culpa, Lord Valthalak") } },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The pieces are together again. I have spent long years feeling the absence of each one." } },
+      choices = {
+        { text = "Can a theft follow a man beyond death?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Return his Brazier of Beckoning. Let the sight of it in your hands tell him how close he came to answering for himself." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Stone wears away under running water. I have had little of either patience or peace in this mountain." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Ask the spirit who sent you. He has more experience of the matter than most." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Then understand what was taken before you speak of forgiveness. The weight of the amulet is the least of it." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That knowledge is denied you." } } },
+}

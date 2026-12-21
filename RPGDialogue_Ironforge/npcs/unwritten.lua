@@ -4745,171 +4745,6 @@ P:NPC {
   },
 }
 
-
--- Festival Loremaster: the Ironforge keeper of Midsummer lore, who sends the bold to steal the Horde capitals' flames.
-P:NPC {
-  key = "if_festival_loremaster", id = 16817, name = "Festival Loremaster", gender = "male",
-  role = "questgiver", tier = "quest",
-  communities = { "ironforge" }, temper = { "jovial", "learned" }, values = { "tradition", "story" },
-  notices = { "race", "class" },
-  impression = {
-    first = "A white-bearded dwarf with a book under one arm and a torch in the other hand.",
-    third = "{name} met the Festival Loremaster, who keeps the old stories of the Midsummer Fire Festival.",
-  },
-  greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there's a face I'd hoped tae see by the fire! Sit down, {g:lad|lass}, for I've saved ye the best tale I know." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph, another listener. I'll tell ye a tale if ye've the patience for one, but I'll no' waste my good ones on folk who dinnae listen." },
-    { id = "g_default", text = "Welcome, welcome, {g:lad|lass}! The bonfires are lit and the summer's at its height, so pull up a stone and hear some old lore." },
-    { id = "g_festival", when = { holiday = "midsummer" }, text = "Midsummer's here, {g:lad|lass}, and the fires burn in every city! There's nae a better night for a good tale." },
-    { id = "g_back", when = { metBefore = true }, text = "Back for more tales, are ye? Good, I've a cartload of them and nae enough ears." },
-    { id = "g_quest", when = { questActive = TODO_QUEST("Stealing Orgrimmar's Flame") }, text = "Orgrimmar's flame, {g:lad|lass}! Have ye touched it yet, or are the grunts still glaring at ye?" },
-  },
-  notice = {
-    { id = "n_rogue", cat = "class", when = { class = "ROGUE" }, text = "Light fingers and soft boots, I'd wager. I may have a job that suits ye, all in the spirit of the festival." },
-  },
-  start = "hello",
-  nodes = {
-    q4_book = {
-      lines = {
-        { id = "q4_book_l", text = "Every fire tale I've ever been told, written down before the teller forgot it. There's a night elf one about the moon an' the flame bein' sisters, an' a human one about a farmer who kept his hearth lit through a whole winter for a son at war, an' a good many dwarven ones about beards catchin' alight." },
-      },
-      choices = {
-        { text = "Which tale is your favourite?", next = "q4_book2" },
-        { text = "That's a lot of singed beards.", next = "BACK", reply = "A good many, an' every one worth it. My favourite's the farmer's tale, for it ends wi' the son walkin' home toward the light in the window." },
-      },
-    },
-    q4_book2 = {
-      lines = {
-        { id = "q4_book2_l", text = "The farmer's, if I'm honest, for it's the one that ends with the son walkin' home toward the light in the window. Every people's fire tales come round tae the same thing in the end, {g:lad|lass}: a flame lit so somebody can find their way back." },
-      },
-      choices = {
-        { text = "That's a fine thing to keep in a book.", next = "BACK", reply = "Aye, it is. Bring me one o' yours sometime, an' I'll write it in.", fx = { affinity = 1 } },
-        { text = "I'd have guessed a beard story.", next = "BACK", reply = "Ha! Those are a close second, I'll admit." },
-      },
-    },
-    q4_grudge = {
-      lines = {
-        { id = "q4_grudge_l", text = "Ye could, an' ye should, for that's what the fire's for. Write it small, fold it twice, an' throw it in without lookin' back, for a grudge ye watch burn has a way o' crawlin' out again. So, is there someone ye'd be rid o' holdin' a grudge against?" },
-      },
-      choices = {
-        { text = "Aye. An old friend I wronged, or who wronged me.", next = "q4_grudge2", fx = { affinity = 1 } },
-        { text = "Plenty, but I'll keep them, thanks.", next = "q4_grudge2" },
-        { text = "A Dark Iron or two, but those stay with me.", next = "q4_grudge2", when = { race = "Dwarf" } },
-      },
-    },
-    q4_grudge2 = {
-      lines = {
-        { id = "q4_grudge2_l", text = "Then do as yer heart tells ye, for the fire doesnae force anybody. I'll only say that every Midsummer I burn one of my own, an' every year I walk home a wee bit lighter, an' there's still plenty left for next year." },
-      },
-      choices = {
-        { text = "Maybe I'll burn one next year.", next = "BACK", reply = "The fire will wait for ye. It always comes back round." },
-        { text = "A lighter walk home sounds good.", next = "BACK", reply = "Better than good, {g:lad|lass}. Try it an' see." },
-      },
-    },
-    w2_oldest = {
-      lines = {
-        { id = "w2_oldest_l0", text = "The oldest says the first flame was a gift tae the world from somethin' greater, before dwarves or elves or men, an' that every fire since is a wee piece o' that first one. Midsummer's when we remember it, an' feed it, so it doesnae forget us." },
-      },
-      choices = {
-        { text = "Do you believe it?", next = "w2_oldest_believe" },
-        { text = "Only a tale for children.", next = "BACK" },
-      },
-    },
-    w2_oldest_believe = {
-      lines = {
-        { id = "w2_oldest_believe_l0", text = "I believe that a good tale's worth keepin' whether it's true or no'. An' I'll say this: on Midsummer night, standin' by the bonfire, it's hard tae believe anythin' else." },
-      },
-      choices = {
-        { text = "Let me take this in another direction.", next = "BACK" },
-      },
-    },
-    hello = {
-      lines = { { id = "h_default", text = "Keeping the old tales of the flame from being forgotten is my duty as a loremaster of the Midsummer Fire Festival. Every people in this world lights fires on the longest day, ye know, even the Horde in their dusty cities." } },
-      again = { { id = "h_again", text = "The fire's hot, an' I've tales enough for the whole night. What would ye know?" } },
-      choices = {
-        { text = "What are the midsummer fires for?", next = "why" },
-        { text = "You mentioned the Horde cities?", next = "horde" },
-        { text = "Tell me a festival tale.", next = "tale" },
-        { text = "Do dwarves have their own fire tales?", next = "xf_dwarf" },
-        { text = "I'm a shaman. The flame speaks to me too.", next = "xf_shaman", when = { class = "SHAMAN" } },
-        { text = "What's the oldest fire tale you know?", next = "w2_oldest" },
-        { text = "What's in the book under your arm?", next = "q4_book" },
-        { text = "Could I burn a grudge in the fire tonight?", next = "q4_grudge" },
-        { text = "A good festival to you.", next = "END" },
-      },
-    },
-    why = {
-      lines = { { id = "w_default", text = "To honour the sun at its strongest, and to burn away the old troubles before the year turns cold. Dwarves light theirs to thank the forge-fire that warms the mountain, and the humans to keep the dark at bay a while longer." } },
-      choices = {
-        { text = "And what do the dwarves burn?", next = "burn" },
-        { text = "I have another question for you.", next = "BACK" },
-      },
-    },
-    burn = {
-      lines = { { id = "b_default", text = "Old grudges, if we're honest, written on scraps and tossed in the blaze. Mind, a dwarf has a great many grudges, so the bonfires at Ironforge burn longer than most." } },
-      choices = { { text = "That sounds healthy. Something else.", next = "BACK" } },
-    },
-    horde = {
-      lines = { { id = "ho_default", text = "Aye, Orgrimmar, Thunder Bluff and the Undercity all keep their own festival flames, guarded day and night. It's an old game for a brave soul to slip in and carry a piece of their fire home, and I'll reward anyone daft enough to manage it." } },
-      choices = {
-        { text = "I'll steal their flames. What do I do?", next = "steal" },
-        { text = "Isn't that just provoking a war?", next = "war" },
-        { text = "I had something else on my mind.", next = "BACK" },
-      },
-    },
-    steal = {
-      lines = { { id = "s_default", text = "Find the bonfire in the heart of their city, touch it, and come back with yer hands still on yer arms. Bring me proof of each, and the Alliance will drink to yer name till next summer." } },
-      choices = {
-        { text = "Showing up the Horde suits me fine.", next = "BACK", reply = "Ha! That's the spirit, {g:lad|lass}, though mind ye don't start a real war over a wee flame.", fx = { align = { honor = -1 } } },
-        { text = "I'll do it fairly. No needless blood.", next = "BACK", reply = "Good. It's a prank, not a raid, and the best thieves leave everyone alive to grumble about it.", fx = { align = { honor = 1 } } },
-      },
-    },
-    war = {
-      lines = { { id = "wa_default", text = "Nae more than a snowball provokes a blizzard, {g:lad|lass}. Their folk come sneaking for our flames just the same, and both sides laugh about it over a mug, or most of them do." } },
-      choices = { { text = "If you say so. Something else.", next = "BACK" } },
-    },
-    tale = {
-      lines = { { id = "t_default", text = "Here's one for ye: an old Bronzebeard smith once fell asleep beside the Midsummer bonfire, and woke with his beard singed clean off. He swore the fire was jealous of it, and he never lit another without a bucket of water beside him." } },
-      choices = {
-        { text = "A dwarf's beard is worth guarding.", next = "BACK", when = { race = "Dwarf" }, reply = "Guard it well, then, {g:son|daughter} of Khaz Modan. Keep it away from the sparks tonight." },
-        { text = "Ha! Now, something else I wanted to ask.", next = "BACK" },
-      },
-    },
-    xf_dwarf = {
-      lines = {
-        { id = "xfd_default", text = "Aye, the oldest of all! Our grandfathers say the first fire in Khaz Modan was lit by the titans themselves, deep in the mountain, and the Great Forge is its last ember. I cannae prove it, but I'll nae let anyone say otherwise on Midsummer." },
-      },
-      choices = {
-        { text = "And the Dark Irons' fire?", next = "xf_dark" },
-        { text = "I'd like to talk about something else.", next = "BACK" },
-      },
-    },
-    xf_dark = {
-      lines = {
-        { id = "xfdk_default", text = "That's a sorrier tale. Thaurissan called up a fire he couldnae command, and it swallowed his city and scorched the whole south. Every Midsummer I remind folk that a flame is a gift, nae a servant." },
-      },
-      choices = {
-        { text = "Fire must be respected. Never bound.", next = "BACK", reply = "Aye, well said. Ye'd make a fine loremaster.", fx = { align = { order = -1 } } },
-        { text = "Fire is a tool. Mastered, it serves us.", next = "BACK", reply = "Mastered by the Great Forge's keepers, aye. Mastered by a Thaurissan, never.", fx = { align = { order = 1 } } },
-        { text = "Let me take this in another direction.", next = "BACK" },
-      },
-    },
-    xf_shaman = {
-      lines = {
-        { id = "xfs_default", text = "Then ye'll know better than I that the flame has a temper. Honour it tonight, and it'll honour ye, or so the old tales say. I only write them down." },
-      },
-      choices = {
-        { text = "I'll honour it. Something else.", next = "BACK" },
-      },
-    },
-  },
-  topics = {
-    great_forge = { { id = "tp_forge", text = "The Forge burns every night of the year, but on Midsummer it feels like it's burnin' for all of us." } },
-    dark_iron = { { id = "tp_darkiron", text = "They lit a fire that swallowed them whole. Midsummer is partly for rememberin' that." } },
-    _none = { { id = "tp_none", text = "That's nae part of the festival lore, {g:lad|lass}. Try the Hall of Explorers; they've a book on everything." } },
-  },
-}
-
 -- Greatfather Winter's Helper: a goblin in festive colours standing beside Greatfather Winter in the Commons.
 P:NPC {
   key = "if_greatfather_winters_helper", id = 15745, name = "Greatfather Winter's Helper", gender = "male",
@@ -5744,4 +5579,1087 @@ P:NPC {
 
     gnomeregan = { { id = "tp_gnomer", text = "We'll take it back. We have to. There's no other choice for us." } },
     troggs = { { id = "tp_troggs", text = "Nasty creatures from below. They started all of this, and they'll pay for it eventually." } }, _none = { { id = "tp_none", text = "Not my field, I'm afraid. Try Tinker Town, someone there has probably built a machine that knows." } } },
+}
+
+-- Tormek Stoneriver — Dearest Colara,
+P:NPC {
+  key = "event_tormek_stoneriver", id = TODO_NPC("Tormek Stoneriver"), name = "Tormek Stoneriver",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "A coal stain marks the edge of his letter.",
+    third = "{name} spoke with Tormek Stoneriver.",
+  },
+  greetings = {
+    { id = "g_first", text = "Could ye carry this down to Stormwind?" },
+    { id = "g_back", when = { metBefore = true }, text = "Have you been to the bank since we spoke?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Could ye carry this down to Stormwind? Mind the crease where I sat on it." },
+        { id = "h_return", when = { metBefore = true }, text = "Did ye notice if the soot came off on yer fingers?" },
+      },
+      again = { { id = "h_again", text = "We can speak freely here." }, { id = "h_more", text = "Did I forget something?" } },
+      choices = {
+        { text = "How long was it in your pocket?", next = "detail" },
+        { text = "Whose name is on it?", next = "place" },
+        { text = "Where should I look?", next = "story" },
+        { text = "What's in that crease?", next = "closer", when = { questActive = TODO_QUEST("Dearest Colara,") } },
+        { text = "I'll leave you to it.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Three shifts at the forge and most of a fourth. I've been waiting on a brave soul to deliver it." } },
+      choices = {
+        { text = "Couldn't you deliver it yourself?", next = "more" },
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Colara Dean's, in the neatest hand I could manage with the anvils ringing." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Outside the bank in Stormwind. She'll know the letter's mine as soon as she sees the soot." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "I took the tram once, walked right past her, then rode the thing home again." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll leave you to it.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "A little gold dust from my cuff, I expect. Tell her it's the finest in Ironforge." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll leave you to it.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I haven't given it a moment's thought today." } } },
+}
+
+-- Elder Goldwell — Goldwell the Elder
+P:NPC {
+  key = "road_elder_goldwell", id = TODO_NPC("Elder Goldwell"), name = "Elder Goldwell",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "A fleck of gold gleams beneath the snow.",
+    third = "{name} paid respects to Elder Goldwell.",
+  },
+  greetings = {
+    { id = "g_first", text = "Look what the thaw has turned up outside Kharanos." },
+    { id = "g_back", when = { metBefore = true }, text = "Aye, I know that step. Come closer to the light." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Look what the thaw has turned up outside Kharanos. There's many a prospector would have followed that glint a mile." },
+        { id = "h_return", when = { metBefore = true }, text = "Sit a moment, friend. There's a patch of bare rock where the sun has been." },
+      },
+      again = { { id = "h_again", text = "An old stone has a tale or two left in it." }, { id = "h_more", text = "Ask away while the lanterns burn." } },
+      choices = {
+        { text = "Did you find much gold?", next = "detail" },
+        { text = "What is a Coin of Ancestry worth?", next = "place" },
+        { text = "Why return at the new year?", next = "story" },
+        { text = "Do the old paths through the wilds still lead home?", next = "closer", when = { class = "DRUID" } },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Enough to buy a good coat and a poor mule. It was the coat that got me back over the pass." } },
+      choices = {
+        { text = "What became of the mule?", next = "more" },
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "In Moonglade, the Starsongs will show you the festival goods they keep for those who have honoured the elders." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "The living are forever rushing on to tomorrow. At the turn of the year a few of you look back." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "She found her own way to the inn before I did. I may have judged her too harshly." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Follow the living roots, druid. Even when the road is lost they remember where the water runs." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Even a long life leaves a few mysteries." } } },
+}
+
+-- Elder Bronzebeard — Bronzebeard the Elder
+P:NPC {
+  key = "road_elder_bronzebeard", id = TODO_NPC("Elder Bronzebeard"), name = "Elder Bronzebeard",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "The old dwarf studies every passing beard.",
+    third = "{name} paid respects to Elder Bronzebeard.",
+  },
+  greetings = {
+    { id = "g_first", text = "I thought I'd recognise every clan in Ironforge by the braiding of their beards." },
+    { id = "g_back", when = { metBefore = true }, text = "Aye, I know that step. Come closer to the light." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "I thought I'd recognise every clan in Ironforge by the braiding of their beards. Then a lad went by with little bells in his." },
+        { id = "h_return", when = { metBefore = true }, text = "There's another fine beard gone by since ye were here. There's hope for the old fashions yet." },
+      },
+      again = { { id = "h_again", text = "An old stone has a tale or two left in it." }, { id = "h_more", text = "Ask away while the lanterns burn." } },
+      choices = {
+        { text = "Is that a new fashion?", next = "detail" },
+        { text = "May I bring a friend to meet you?", next = "place" },
+        { text = "How long may I stay?", next = "story" },
+        { text = "May my companion share the blessing?", next = "closer", when = { class = "HUNTER" } },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "An old one come round again. My own father wore bells at festival time and swore they helped him keep the beat." } },
+      choices = {
+        { text = "Did they help?", next = "more" },
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Gladly. A friend may tell the tale very differently when you get home, and then you will remember twice as much." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Long enough to warm another traveller with a welcome when I am gone. We elders must leave that part to you." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "They helped my mother find him when it was time to go home." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "All who walked beside you have earned a place at your side." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Even a long life leaves a few mysteries." } } },
+}
+
+-- Dame Twinbraid — The Alliance Needs Thorium Bars!
+P:NPC {
+  key = "event_dame_twinbraid", id = TODO_NPC("Dame Twinbraid"), name = "Dame Twinbraid",
+  title = "Thorium Bar Collector", role = "questgiver", tier = "quest",
+  impression = {
+    first = "A file hangs from her belt.",
+    third = "{name} spoke with Dame Twinbraid.",
+  },
+  greetings = {
+    { id = "g_first", text = "Set the thorium down gently." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the supply lines already?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Set the thorium down gently. Ye'll put it through the floor before ye put a dent in it." },
+        { id = "h_return", when = { metBefore = true }, text = "I've a stout plank under the thorium now. Ye can bring the next load straight over." },
+      },
+      again = { { id = "h_again", text = "Go on, I can count and listen." }, { id = "h_more", text = "Mind the stacks behind you." } },
+      choices = {
+        { text = "What takes so much thorium?", next = "detail" },
+        { text = "How much goes in a bundle?", next = "place" },
+        { text = "Where are the stores bound?", next = "story" },
+        { text = "Should I bring ore?", next = "closer", when = { profession = "Mining" } },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Armour for the first ranks. A smith can hammer out a new plate in camp if the bars get there with him." } },
+      choices = {
+        { text = "How do you judge a bar?", next = "more" },
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Twenty Thorium Bar at a time. Keep each lot together so I can mark it down as it comes in." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "South to Silithus. The men and beasts facing Ahn'Qiraj will need every wagon we can send." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "A stroke of this file tells me more than a polished face ever will." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Smelt it here in Ironforge. The smiths in the field need every hour at the anvil." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That hasn't come up on any of my lists." } } },
+}
+
+-- Private Draxlegauge — The Alliance Needs Stranglekelp!
+P:NPC {
+  key = "event_private_draxlegauge", id = TODO_NPC("Private Draxlegauge"), name = "Private Draxlegauge",
+  title = "Stranglekelp Collector", role = "questgiver", tier = "quest",
+  impression = {
+    first = "A puddle spreads under the scales.",
+    third = "{name} spoke with Private Draxlegauge.",
+  },
+  greetings = {
+    { id = "g_first", text = "If that's stranglekelp, kindly wring it out over the tub." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the supply lines already?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "If that's stranglekelp, kindly wring it out over the tub. I've stood in seawater since breakfast." },
+        { id = "h_return", when = { metBefore = true }, text = "Mind the puddle again. A little of the sea seems determined to stay in Ironforge." },
+      },
+      again = { { id = "h_again", text = "Go on, I can count and listen." }, { id = "h_more", text = "Mind the stacks behind you." } },
+      choices = {
+        { text = "Where does it all go?", next = "detail" },
+        { text = "How much goes in a bundle?", next = "place" },
+        { text = "Is the other side gathering supplies too?", next = "story" },
+        { text = "Any advice for a fellow gatherer?", next = "closer", when = { profession = "Herbalism" } },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "To the alchemists. They say the finest ingredients grow where a gnome has to hold his breath." } },
+      choices = {
+        { text = "Do you gather any yourself?", next = "more" },
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Twenty sprigs of Stranglekelp at a time. I count each bundle twice before I put my name to it." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "They have their own tally to fill. The gates of Ahn'Qiraj will take more than one army to face." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "I tried once. By the time I surfaced a crab had taken possession of my boots." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Watch the current. A bed of kelp looks very like a good place to rest until you get tangled." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That hasn't come up on any of my lists." } } },
+}
+
+-- Sergeant Major Germaine — The Alliance Needs Arthas' Tears!
+P:NPC {
+  key = "event_sergeant_major_germaine", id = TODO_NPC("Sergeant Major Germaine"), name = "Sergeant Major Germaine",
+  title = "Arthas' Tears Collector", role = "questgiver", tier = "quest",
+  impression = {
+    first = "His gloves are stained with crushed petals.",
+    third = "{name} spoke with Sergeant Major Germaine.",
+  },
+  greetings = {
+    { id = "g_first", text = "Arthas' Tears go in the shallow trays." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the supply lines already?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Arthas' Tears go in the shallow trays. Pile them deep and the bottom layer will spoil before we march." },
+        { id = "h_return", when = { metBefore = true }, text = "There is room on the top tray for another bundle of Arthas' Tears." },
+      },
+      again = { { id = "h_again", text = "Go on, I can count and listen." }, { id = "h_more", text = "Mind the stacks behind you." } },
+      choices = {
+        { text = "How do you keep them fresh?", next = "detail" },
+        { text = "How much goes in a bundle?", next = "place" },
+        { text = "Can someone who doesn't fight help?", next = "story" },
+        { text = "Where would you look for them?", next = "closer", when = { profession = "Herbalism" } },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I leave a finger's breadth between trays for the air and turn the whole lot every watch." } },
+      choices = {
+        { text = "Does the name bother you?", next = "more" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Twenty sprigs of Arthas' Tears at a time. Tie a strip of cloth around each lot and I can tell at a glance." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "A loaded wagon goes a long way towards keeping our fighters alive. Bring what you can make or gather." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Aye. I should like something bearing that name to do a little good for a change." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "I've seen them in the Plaguelands. Take a stout friend if you mean to go picking there." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That hasn't come up on any of my lists." } } },
+}
+
+-- Marta Finespindle — The Alliance Needs Thick Leather!
+P:NPC {
+  key = "event_marta_finespindle", id = TODO_NPC("Marta Finespindle"), name = "Marta Finespindle",
+  title = "Thick Leather Collector", role = "questgiver", tier = "quest",
+  impression = {
+    first = "She tests each hide against the light.",
+    third = "{name} spoke with Marta Finespindle.",
+  },
+  greetings = {
+    { id = "g_first", text = "Thick leather goes on my table, dear." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the supply lines already?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Thick leather goes on my table, dear. Leave the string on and I'll show you how I roll it." },
+        { id = "h_return", when = { metBefore = true }, text = "It's good to see you again, dear. Bring the leather over into the light." },
+      },
+      again = { { id = "h_again", text = "Go on, I can count and listen." }, { id = "h_more", text = "Mind the stacks behind you." } },
+      choices = {
+        { text = "What will you make?", next = "detail" },
+        { text = "How much goes in a bundle?", next = "place" },
+        { text = "Why gather it all here?", next = "story" },
+        { text = "Which hides do you favour?", next = "closer", when = { profession = "Skinning" } },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Straps, mostly. A man will carry a fine shield halfway across Silithus and lose it for want of a strap." } },
+      choices = {
+        { text = "Where do the scraps go?", next = "more" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Ten pieces of Thick Leather at a time. Keep each lot together so I can mark it down as it comes in." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "It's a long road to Silithus. Better to count it here than find we're a wagon short at the gates." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Under the buckles, where iron rubs against a shoulder on the march." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "I run my hand along the grain. A deep knife mark is the start of a tear when the pack gets heavy." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That hasn't come up on any of my lists." } } },
+}
+
+-- Sentinel Silversky — The Alliance Needs Linen Bandages!
+P:NPC {
+  key = "event_sentinel_silversky", id = TODO_NPC("Sentinel Silversky"), name = "Sentinel Silversky",
+  title = "Linen Bandage Collector", role = "questgiver", tier = "quest",
+  impression = {
+    first = "White linen covers the table.",
+    third = "{name} spoke with Sentinel Silversky.",
+  },
+  greetings = {
+    { id = "g_first", text = "Please wash your hands before touching the linen bandages." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the supply lines already?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Please wash your hands before touching the linen bandages. I have seen what a little dirt can do to a wound." },
+        { id = "h_return", when = { metBefore = true }, text = "The bandage table is ready. Let me have a look at those hands again." },
+      },
+      again = { { id = "h_again", text = "Go on, I can count and listen." }, { id = "h_more", text = "Mind the stacks behind you." } },
+      choices = {
+        { text = "Will linen be enough?", next = "detail" },
+        { text = "How much goes in a bundle?", next = "place" },
+        { text = "Where are the stores bound?", next = "story" },
+        { text = "How should I pack the rolls?", next = "closer", when = { profession = "First Aid" } },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "For the small cuts, yes. There will be more of those than our healers have hands to bind." } },
+      choices = {
+        { text = "Who taught you to dress wounds?", next = "more" },
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Twenty Linen Bandage at a time. I count each bundle twice before I put my name to it." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "South to Silithus. The men and beasts facing Ahn'Qiraj will need every wagon we can send." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "A Sentinel who made us practise on one another in the dark. I still tie the knot by feel." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Wrap them in clean cloth and keep them well away from the food. Grease travels through a pack." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That hasn't come up on any of my lists." } } },
+}
+
+-- Slicky Gastronome — The Alliance Needs Rainbow Fin Albacore!
+P:NPC {
+  key = "event_slicky_gastronome", id = TODO_NPC("Slicky Gastronome"), name = "Slicky Gastronome",
+  title = "Rainbow Fin Albacore Collector", role = "questgiver", tier = "quest",
+  impression = {
+    first = "A fork peeks out of a breast pocket.",
+    third = "{name} spoke with Slicky Gastronome.",
+  },
+  greetings = {
+    { id = "g_first", text = "I can smell rainbow fin albacore from the other end of the ward." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the supply lines already?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "I can smell rainbow fin albacore from the other end of the ward. Bring it over before the guards smell it too." },
+        { id = "h_return", when = { metBefore = true }, text = "Have you brought fish or an appetite? I'm rather better equipped to handle the fish." },
+      },
+      again = { { id = "h_again", text = "Go on, I can count and listen." }, { id = "h_more", text = "Mind the stacks behind you." } },
+      choices = {
+        { text = "How do you feed so many?", next = "detail" },
+        { text = "How much goes in a bundle?", next = "place" },
+        { text = "Is the other side gathering supplies too?", next = "story" },
+        { text = "Would raw fish do?", next = "closer", when = { profession = "Cooking" } },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Start with one pan, add a second when the first gets hot, then put the nearest volunteer in charge of both." } },
+      choices = {
+        { text = "Do you taste every batch?", next = "more" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Twenty portions of Rainbow Fin Albacore at a time. Tie a strip of cloth around each lot and I can tell at a glance." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "They have their own tally to fill. The gates of Ahn'Qiraj will take more than one army to face." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "It's a solemn duty. I bear it bravely and usually with a little lemon." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Cook it through first. I haven't room for another stove, even if I could find somebody to tend it." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That hasn't come up on any of my lists." } } },
+}
+
+-- Darnassus Commendation Officer — One Commendation Signet
+P:NPC {
+  key = "event_darnassus_commendation_officer", id = TODO_NPC("Darnassus Commendation Officer"), name = "Darnassus Commendation Officer",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "A purple ribbon marks the page.",
+    third = "{name} spoke with Darnassus Commendation Officer.",
+  },
+  greetings = {
+    { id = "g_first", text = "Darnassus would know who gathered these stores." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the supply lines already?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Darnassus would know who gathered these stores. Let me have your name while I can still hear over the anvils." },
+        { id = "h_return", when = { metBefore = true }, text = "You found the purple ribbon again. Has another shipment come in?" },
+      },
+      again = { { id = "h_again", text = "Go on, I can count and listen." }, { id = "h_more", text = "Mind the stacks behind you." } },
+      choices = {
+        { text = "Do the Sentinels need smiths?", next = "detail" },
+        { text = "Is a single signet enough?", next = "place" },
+        { text = "Where do the signets come from?", next = "story" },
+        { text = "Does my earlier service count?", next = "closer", when = { metBefore = true } },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Our archers go through arrowheads by the sack. Even the finest shaft needs a point." } },
+      choices = {
+        { text = "What is the ribbon for?", next = "more" },
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "One will do. If you've saved ten, I can put the whole lot through at once." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Start with the collectors in Ironforge. They need supplies for the march on Ahn'Qiraj." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "It marks the place where the names of the archers end and the names of their helpers begin." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Your name is still here in the book. I'll put the new entry beside it." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That hasn't come up on any of my lists." } } },
+}
+
+-- Gnomeregan Commendation Officer — One Commendation Signet
+P:NPC {
+  key = "event_gnomeregan_commendation_officer", id = TODO_NPC("Gnomeregan Commendation Officer"), name = "Gnomeregan Commendation Officer",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "A spring clicks with each entry.",
+    third = "{name} spoke with Gnomeregan Commendation Officer.",
+  },
+  greetings = {
+    { id = "g_first", text = "Please pass the signets for Gnomeregan across one at a time." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the supply lines already?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Please pass the signets for Gnomeregan across one at a time. I've almost got this counter working." },
+        { id = "h_return", when = { metBefore = true }, text = "I fixed the spring on the counter while you were away. Shall we give it a try?" },
+      },
+      again = { { id = "h_again", text = "Go on, I can count and listen." }, { id = "h_more", text = "Mind the stacks behind you." } },
+      choices = {
+        { text = "What goes wrong with it?", next = "detail" },
+        { text = "How many can I turn in?", next = "place" },
+        { text = "How do I earn a commendation?", next = "story" },
+        { text = "Do you remember me?", next = "closer", when = { metBefore = true } },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "At ten it rings a bell and throws the last one over my shoulder. I'm working on the second part." } },
+      choices = {
+        { text = "Who built the counter?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "We take them singly or ten together. Keep your loose ones apart from the full stacks." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Ask which materials are still needed in Ironforge. Supplying the army is service enough." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Three of us worked on it. None of us will admit to the bell." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "I remember the face. Spell the name again so I can check my writing." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That hasn't come up on any of my lists." } } },
+}
+
+-- Ironforge Commendation Officer — One Commendation Signet
+P:NPC {
+  key = "event_ironforge_commendation_officer", id = TODO_NPC("Ironforge Commendation Officer"), name = "Ironforge Commendation Officer",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "The ledger is bound in iron.",
+    third = "{name} spoke with Ironforge Commendation Officer.",
+  },
+  greetings = {
+    { id = "g_first", text = "If ye want Ironforge to hear of yer service, set yer signets here on the iron cover." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the supply lines already?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "If ye want Ironforge to hear of yer service, set yer signets here on the iron cover." },
+        { id = "h_return", when = { metBefore = true }, text = "Hear that little click? That's the lock on the book, and it means ye're next." },
+      },
+      again = { { id = "h_again", text = "Go on, I can count and listen." }, { id = "h_more", text = "Mind the stacks behind you." } },
+      choices = {
+        { text = "Why bind a book in iron?", next = "detail" },
+        { text = "Do I need a full set?", next = "place" },
+        { text = "Who issues these signets?", next = "story" },
+        { text = "Have you filled that page yet?", next = "closer", when = { metBefore = true } },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The last one came back from the forge with holes clean through the front. Sparks are hungry little things." } },
+      choices = {
+        { text = "How heavy is it?", next = "more" },
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "We keep a place in the book for a single signet as readily as for ten." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "The war effort collectors in Ironforge issue signets for supplies. Try the food stores or the smiths." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Heavy enough that the clerk carries the pages to the king and leaves the covers with me." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Almost. One more line and I'll be sharpening another quill." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That hasn't come up on any of my lists." } } },
+}
+
+-- Stormwind Commendation Officer — One Commendation Signet
+P:NPC {
+  key = "event_stormwind_commendation_officer", id = TODO_NPC("Stormwind Commendation Officer"), name = "Stormwind Commendation Officer",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "A lion is pressed into the seal.",
+    third = "{name} spoke with Stormwind Commendation Officer.",
+  },
+  greetings = {
+    { id = "g_first", text = "I'm taking names for Stormwind." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the supply lines already?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "I'm taking names for Stormwind. Spell yours slowly, there's a family back home that ought to see it written right." },
+        { id = "h_return", when = { metBefore = true }, text = "I remember how to spell your name. Give me a moment to find the page." },
+      },
+      again = { { id = "h_again", text = "Go on, I can count and listen." }, { id = "h_more", text = "Mind the stacks behind you." } },
+      choices = {
+        { text = "Do you take names of whole families?", next = "detail" },
+        { text = "Can I bring ten together?", next = "place" },
+        { text = "Can I earn one without a sword?", next = "story" },
+        { text = "Still keeping the count?", next = "closer", when = { metBefore = true } },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I've three generations on one page already. The youngest carried linen for the eldest to bind." } },
+      choices = {
+        { text = "Who reads these lists?", next = "more" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Of course. It saves a good deal of ink, though we take one at a time too." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Find the supply officers in Ironforge and ask what the next wagon lacks." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "More folk than you'd think. A mother can find one name in a hundred before I've unfolded the page." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Until the last supplies leave for Silithus. Come back then and I'll show you how far we've come." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That hasn't come up on any of my lists." } } },
+}
+
+-- Officer Porterhouse — One Commendation Signet
+P:NPC {
+  key = "event_officer_porterhouse", id = TODO_NPC("Officer Porterhouse"), name = "Officer Porterhouse",
+  title = "Gnomeregan Commendations", role = "questgiver", tier = "quest",
+  impression = {
+    first = "Several pencils are tucked behind one ear.",
+    third = "{name} spoke with Officer Porterhouse.",
+  },
+  greetings = {
+    { id = "g_first", text = "Mind the pencils, please." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the supply lines already?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Mind the pencils, please. I've just sharpened enough to record a whole company's service to Gnomeregan." },
+        { id = "h_return", when = { metBefore = true }, text = "I see you've caught me sharpening another pencil. This one's for the longer names." },
+      },
+      again = { { id = "h_again", text = "Go on, I can count and listen." }, { id = "h_more", text = "Mind the stacks behind you." } },
+      choices = {
+        { text = "How fast do you go through them?", next = "detail" },
+        { text = "Do I need a full set?", next = "place" },
+        { text = "Who issues these signets?", next = "story" },
+        { text = "Have we met before?", next = "closer", when = { metBefore = true } },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "A pencil lasts two pages. Three if the names are short and nobody insists on listing every invention." } },
+      choices = {
+        { text = "Do you list your own?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "We keep a place in the book for a single signet as readily as for ten." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "The war effort collectors in Ironforge issue signets for supplies. Try the food stores or the smiths." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "There's a second book for those. It's quite a small book so far." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Indeed we have. It's good to see a familiar face among so many new ones." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That hasn't come up on any of my lists." } } },
+}
+
+-- Officer Ironbeard — One Commendation Signet
+P:NPC {
+  key = "event_officer_ironbeard", id = TODO_NPC("Officer Ironbeard"), name = "Officer Ironbeard",
+  title = "Ironforge Commendations", role = "questgiver", tier = "quest",
+  impression = {
+    first = "Wax dots the ends of his beard.",
+    third = "{name} spoke with Officer Ironbeard.",
+  },
+  greetings = {
+    { id = "g_first", text = "Ironforge will have its tally before the forge fires dim." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the supply lines already?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Ironforge will have its tally before the forge fires dim. Give me yer signets and mind the hot wax." },
+        { id = "h_return", when = { metBefore = true }, text = "I moved the wax pot a little farther away." },
+      },
+      again = { { id = "h_again", text = "Go on, I can count and listen." }, { id = "h_more", text = "Mind the stacks behind you." } },
+      choices = {
+        { text = "Do the fires ever dim?", next = "detail" },
+        { text = "Can I bring ten together?", next = "place" },
+        { text = "Can I earn one without a sword?", next = "story" },
+        { text = "Still keeping the count?", next = "closer", when = { metBefore = true } },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Now ye see why I took the job. I've as long as I need to get the count right." } },
+      choices = {
+        { text = "Does the wax come out?", next = "more" },
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Of course. It saves a good deal of ink, though we take one at a time too." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Find the supply officers in Ironforge and ask what the next wagon lacks." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "With a hot comb and the patience of a saint, aye. My wife has the comb." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Until the last supplies leave for Silithus. Come back then and I'll show you how far we've come." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That hasn't come up on any of my lists." } } },
+}
+
+-- Lieutenant Nevell — Investigate the Scourge of Ironforge
+P:NPC {
+  key = "event_lieutenant_nevell", id = TODO_NPC("Lieutenant Nevell"), name = "Lieutenant Nevell",
+  title = "The Argent Dawn", role = "soldier", tier = "quest",
+  impression = {
+    first = "Tracks score the snow outside the gates.",
+    third = "{name} spoke with Lieutenant Nevell.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep your feet on the packed snow." },
+    { id = "g_back", when = { metBefore = true }, text = "Good to see you made it back in one piece." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep your feet on the packed snow. I need to see which tracks lead away from Ironforge and which come back." },
+        { id = "h_return", when = { metBefore = true }, text = "Stamp the snow off and come tell me what you've seen." },
+      },
+      again = { { id = "h_again", text = "What else do you need to know?" }, { id = "h_more", text = "Speak up while I have a moment." } },
+      choices = {
+        { text = "What do the tracks tell you?", next = "detail" },
+        { text = "What should I gather?", next = "place" },
+        { text = "Is there a sign of the cult?", next = "story" },
+        { text = "Will the stones alone do?", next = "closer", when = { questActive = TODO_QUEST("Investigate the Scourge of Ironforge") } },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "There are boot marks going out and bare bones coming in. It makes for unpleasant arithmetic." } },
+      choices = {
+        { text = "Can the mountaineers help?", next = "more" },
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Look for Dim Necrotic Stones on the invaders. Three should be enough for the Dawn to examine." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Find the glowing runic circle and study it. Remember what you see before you pull back." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "They're watching the slope. If anything moves against the white we'll hear a horn." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "I need an account of the circle too. Take another scout if the road looks bad." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "The Dawn has no report on that." } } },
+}
+
+-- War Effort Volunteer
+P:NPC {
+  key = "road_war_effort_volunteer", id = TODO_NPC("War Effort Volunteer"), name = "War Effort Volunteer",
+  role = "worker", tier = "service",
+  impression = {
+    first = "A red mark crosses each shoulder.",
+    third = "{name} spoke with War Effort Volunteer.",
+  },
+  greetings = {
+    { id = "g_first", text = "Ye can tell which of us drew the carrying work in the Military Ward." },
+    { id = "g_back", when = { metBefore = true }, text = "There ye are again. How's the road treating ye?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Ye can tell which of us drew the carrying work in the Military Ward. Look for the ones standing up to eat." },
+        { id = "h_return", when = { metBefore = true }, narr = "A red mark crosses each shoulder.", text = "There ye are again. How's the road treating ye?" },
+      },
+      again = { { id = "h_again", text = "Aye, what else is on yer mind?" }, { id = "h_more", text = "Go on, then. I'm listening." } },
+      choices = {
+        { text = "What weighs the most?", next = "detail" },
+        { text = "Do you get a turn at the desk?", next = "place" },
+        { text = "Safe travels to you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The metal bars, till some helpful soul packs a whole wet fishing net in with the kelp." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "I did yesterday. After an hour of adding figures I was glad to get back to the bars." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "Safe travels to you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Ye've got the wrong dwarf for that one." } } },
 }

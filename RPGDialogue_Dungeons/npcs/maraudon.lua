@@ -252,3 +252,133 @@ P:NPC {
     },
   },
 }
+
+-- Elder Splitrock — Splitrock the Elder
+P:NPC {
+  key = "road_elder_splitrock", id = TODO_NPC("Elder Splitrock"), name = "Elder Splitrock",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "One finger follows a seam in the rock.",
+    third = "{name} paid respects to Elder Splitrock.",
+  },
+  greetings = {
+    { id = "g_first", text = "Even in Maraudon the water finds a way through solid stone." },
+    { id = "g_back", when = { metBefore = true }, text = "Aye, I know that step. Come closer to the light." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Even in Maraudon the water finds a way through solid stone. Come close and listen to what a single drop can do." },
+        { id = "h_return", when = { metBefore = true }, text = "That drop is still falling, friend. Look how far the water has travelled." },
+      },
+      again = { { id = "h_again", text = "An old stone has a tale or two left in it." }, { id = "h_more", text = "Ask away while the lanterns burn." } },
+      choices = {
+        { text = "How long did that split take?", next = "detail" },
+        { text = "Where should I take the coins?", next = "place" },
+        { text = "What can I leave in return?", next = "story" },
+        { text = "Who remembers the ones who fell without a banner?", next = "closer", when = { class = "WARRIOR" } },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Long enough for me to wear through three good picks on a seam beside it. The water did the finer work." } },
+      choices = {
+        { text = "Were you proud of yours?", next = "more" },
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Take them to Nighthaven in Moonglade. Look for Valadar and Fariel Starsong among the lanterns." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Keep your hands empty for the climb ahead. When you come to another pilgrim, offer one." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Aye, until I saw a flower coming up through the other one." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "You do, warrior. You have brought them here among the honoured dead." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Even a long life leaves a few mysteries." } } },
+}
+
+-- Zaetar's Spirit — Seed of Life
+P:NPC {
+  key = "road_zaetars_spirit", id = TODO_NPC("Zaetar's Spirit"), name = "Zaetar's Spirit",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "A green shoot stirs at the spirit's feet.",
+    third = "{name} spoke with Zaetar's Spirit.",
+  },
+  greetings = {
+    { id = "g_first", text = "Come nearer, child of the living world." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Come nearer, child of the living world. A seed can make a journey that my spirit cannot." },
+        { id = "h_return", when = { metBefore = true }, text = "You have returned to my resting place. What more would you know of my brother?" },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "Where should the seed go?", next = "detail" },
+        { text = "What binds you here?", next = "place" },
+        { text = "What should I tell your brother?", next = "story" },
+        { text = "I have walked the dream paths. Can I guide you?", next = "closer", when = { class = "DRUID" } },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Seek my brother Remulos in Moonglade. Place the Seed of Life in his keeping." } },
+      choices = {
+        { text = "Will Remulos recognise it?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "The roots of Maraudon have grown deep about my resting place. Even now I know each turn of them." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Tell him that where the earth closed over me something living still reaches for the sun." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "We are sons of Cenarius. My brother will know the life in that small thing as surely as he knows my voice." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Guide what grows from my passing, druid. That will be the greater kindness." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}
