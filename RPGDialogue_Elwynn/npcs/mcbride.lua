@@ -118,7 +118,7 @@ P:NPC {
     hu_valley = {
       lines = {
         { id = "hum_valley", key = true,
-          text = "The Abbey's been teaching the Light longer than most noble houses have had names, recruit, and the kingdom likes its soldiers to start near the Light. It also likes them to start somewhere the kobolds can't kill too many of them, though nobody says that part aloud." },
+          text = "Someone at court thought soldiers ought to start their training close to the Light. The abbey had room, and those stone walls keep the kobolds out while the recruits learn which end of a sword to hold." },
       },
       choices = {
         { text = "And the Defias by the vineyards, Marshal?", next = "hu_valley2" },
@@ -176,12 +176,44 @@ P:NPC {
         { text = "That's all, Marshal.", next = "END" },
       },
     },
+    voice_letter = {
+      rotating = true,
+      lines = {
+        { id = "voice_letter_ask", narr = "McBride lays his forearm across the bottom half of the page.",
+          text = "Aye, and I write for the ones who never learned. One lad's mother wants to know if he's frightened. He is, and he's asked me what to put." },
+      },
+      choices = {
+        { text = "Tell her I'm frightened too. You can sign my name beside his.", next = "BACK",
+          reply = "He was sure he was the only one. I'll tell him you said that before I put another word on this page.",
+          fx = { affinity = 1, trait = { brave = 1 }, npcFlag = { set = { "mcbride_letter", "mcbride_letter_truth" } } } },
+        { text = "Tell her about his boots. Mothers always want to know if your feet are dry.", next = "BACK",
+          reply = "My mother used to send me fat for the seams, wrapped in the very letter asking after them. I'll see how his boots are holding up.",
+          fx = { affinity = 1, trait = { witty = 1 }, npcFlag = { set = { "mcbride_letter", "mcbride_letter_boots" } } } },
+        { text = "Give him the quill. Let her see one word in his own hand.", next = "BACK",
+          reply = "He only knows a few letters. I'll sit with him after drill and we'll see if we can get as far as 'Mother.'",
+          fx = { trait = { reserved = 1 }, npcFlag = { set = { "mcbride_letter", "mcbride_letter_privacy" } } } },
+        { text = "I'll teach him the prayer I say when my hands shake.", next = "BACK", when = { class = "PALADIN" },
+          reply = "Take him outside for that, paladin. He'll tell you quite a bit more once I'm out of earshot.",
+          fx = { affinity = 1, trait = { pious = 1 }, npcFlag = { set = { "mcbride_letter", "mcbride_letter_oath" } } } },
+        { text = "[Back]", next = "BACK" },
+      },
+    },
     hello = {
       narr = {
         { text = "He looks you over from boots to collar, the way he checks a sentry's kit before the night watch.", when = { metBefore = false } },
         { text = "He glances up from the map spread across the courtyard table, a stub of charcoal still between his fingers." },
       },
       lines = {
+        { id = "q_kobold_ready", priority = 25, when = { questReady = TODO_QUEST("Kobold Camp Cleanup") },
+          text = "How did you get on with those kobolds north of the abbey?" },
+        { id = "voice_letter_truth", once = true, priority = 32, when = { npcFlagBefore = "mcbride_letter_truth" },
+          text = "That lad's mother wrote back. She sent a blessing for each of you." },
+        { id = "voice_letter_boots", once = true, priority = 32, when = { npcFlagBefore = "mcbride_letter_boots" },
+          text = "You were right about the boots. She sent two pairs of stockings and a list of my failings as an officer." },
+        { id = "voice_letter_privacy", once = true, priority = 32, when = { npcFlagBefore = "mcbride_letter_privacy" },
+          text = "His mother sent the letter back with a word under each of his. He's working his way through it by candlelight." },
+        { id = "voice_letter_oath", once = true, priority = 32, when = { npcFlagBefore = "mcbride_letter_oath" },
+          text = "I heard your prayer coming from the ranks before drill. Had to wait a moment for them to finish." },
         { id = "hum_h1", when = { race = "Human" },
           text = "You'll have grown up hearing about Northshire, recruit, so you'll know the Abbey's more than a church. Stormwind's own learn their trade in this valley, and I'd like you to learn it properly." },
         { id = "dd_rolf", when = { questDone = TODO_QUEST("Discover Rolf's Fate") },
@@ -216,8 +248,6 @@ P:NPC {
           text = "There's a kobold camp in the woods north of here, and they're getting bold. I need it thinned." },
         { id = "q_kobold_progress", when = { questObjective = { TODO_QUEST("Kobold Camp Cleanup"), left = { min = 1 } } },
           text = "That count isn't done. They multiply in those woods faster than I can find recruits." },
-        { id = "q_kobold_ready", when = { questReady = TODO_QUEST("Kobold Camp Cleanup") },
-          text = "That's the count? Good, then hand it in properly and I'll sign it off." },
         { id = "q_kobold_recent", tags = { "news" }, key = true, when = { questRecent = { TODO_QUEST("Kobold Camp Cleanup"), days = 2 } },
           text = "The brothers have had their first quiet night in a week, and they'll pray for you. I'll settle for you staying sharp." },
         { id = "q_adventurer", when = { questActive = TODO_QUEST("The Adventurer") },
@@ -248,6 +278,7 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Warrior? Good, I'll put you where the line's thinnest, and in Northshire that's everywhere." },
       },
       again = {
+        { id = "voice_letter_again", text = "I've got time for another question while the ink dries." },
         { id = "h_again", text = "Be quick, recruit. What do you need?" },
         { id = "h_again2", text = "The maps aren't going anywhere, and neither, sadly, are the kobolds. What is it?" },
         { id = "h_again3", when = { minLevel = 20 }, text = "Something else? You've earned a few more minutes than most." },
@@ -256,7 +287,17 @@ P:NPC {
         { id = "h_tone_polite", when = { chance = 0.5, tone = "polite" }, text = "You can save the bowing for the brothers, recruit. Tell me what you need and I'll tell you what I can spare." },
       },
       choices = {
-        { text = "How did you come to be marshal of Northshire?", next = "mb_post" },
+        { text = "I got the ones you asked for. There are more in the woods.", next = "BACK",
+          when = { questReady = TODO_QUEST("Kobold Camp Cleanup"), ["not"] = { npcFlag = "mcbride_report" } },
+          reply = "Then I'll keep a patrol on the north road. You did well to look beyond the last one.",
+          fx = { trait = { cautious = 1 }, npcFlag = "mcbride_report" } },
+        { text = "I made the count, Marshal. Nobody said they'd throw the candles.", next = "BACK",
+          when = { questReady = TODO_QUEST("Kobold Camp Cleanup"), ["not"] = { npcFlag = "mcbride_report" } },
+          reply = "I had a recruit come back with one stuck to his shield last week. I see they're getting better at it.",
+          fx = { trait = { witty = 1 }, npcFlag = "mcbride_report" } },
+        { text = "Do the recruits get a chance to write home, Marshal?", next = "voice_letter",
+          when = { ["not"] = { npcFlag = "mcbride_letter" } } },
+        { text = "How'd you end up minding the likes of me, Marshal?", next = "mb_post" },
         { text = { normal = "I found Rolf's men by the lake, Marshal. I'm sorry.",
                  polite = "I found Rolf's men by the lake, Marshal. I'm truly sorry, sir.",
                  blunt = "Rolf's men are dead by the lake. I'm sorry." }, next = "dd_rolf", when = { questDone = TODO_QUEST("Discover Rolf's Fate") } },
@@ -325,7 +366,7 @@ P:NPC {
         { text = { normal = "The monks of Northshire seem to welcome travellers like us.",
                  polite = "The monks of Northshire have been very kind to travellers like us, sir.",
                  blunt = "The Northshire monks welcome travellers like us." }, next = "xpt_mcbride", when = { party = true } },
-        { text = "How did Northshire come to train Stormwind's recruits, Marshal?", next = "hu_valley", when = { race = "Human" } },
+        { text = "Why train soldiers at an abbey? Do the monks need guarding?", next = "hu_valley", when = { race = "Human" } },
         { text = "You expect more of humans than the others, Marshal.", next = "hu_expect", when = { race = "Human" } },
         { text = "What are humans like, Marshal, from the inside?", next = "hu_what", when = { race = { "Dwarf", "Gnome", "NightElf" } } },
         { text = { normal = "That's all, Marshal.",
@@ -336,7 +377,9 @@ P:NPC {
 
     mb_post = {
       lines = {
-        { id = "mbp_default", narr = "He straightens a little, as soldiers do when asked about their service.", text = "Twenty years in the Stormwind army, most of them in Lordaeron during the Second War. When I came home, the Highlord offered me a command at the front or a valley full of recruits and monks. I took the valley. I'd had enough of fronts." },
+        { id = "mbp_default", key = true, narr = "He straightens a little, as soldiers do when asked about their service.", text = "I gave Stormwind twenty years, including the Second War in Lordaeron. When I came home the Highlord offered me another command at the front or a valley full of monks and recruits. For once I took the quiet post." },
+        { id = "mbp_default_more", once = true, when = { heardLine = "mcbride.mbp_default" },
+          text = "After twenty years in the army I asked the Highlord for a post where I'd get to learn my men's names. Here I learn a new set every week." },
       },
       choices = {
         { text = "Do you ever regret it?", next = "mb_po_regret" },

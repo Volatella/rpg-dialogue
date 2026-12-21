@@ -2,6 +2,10 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.65.0 (2026-12-20): In Your Own Words
+- Report back to Marshal McBride about the kobolds, or tell Milly exactly how heavy her crates were.
+- Help McBride write a letter for a frightened recruit, taste Milly's grapes, challenge Dughan over the night watch or help Farley feed a hungry guest. Come back to hear what happened.
+
 ## 1.64.0 (2026-12-20): A Word in Your Ear
 - Dughan will hear a report about Remy's gold trade once you have a second lead. Your decision changes what Remy says and how he feels about you.
 

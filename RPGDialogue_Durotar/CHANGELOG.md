@@ -2,6 +2,10 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.56.0 (2026-12-20): In Your Own Words
+- Tell Thazz'ril the peons need a break or share the best excuse you heard while waking them.
+- Face Kaltunk's test, catch a woodcutter sleeping, help Gadrin greet a strange guest or take on Grosk's pepper stew. Ask again later to find out how your advice went over.
+
 ## 1.55.0 (2026-12-20): A Word in Your Ear
 - Galgar and Foreman Thazz'ril have a favor to ask in the Valley of Trials. How the peons get their supper is up to you.
 - The pack reader now recognizes the quest references for Pa'zula, Pal'juh and Turroc.

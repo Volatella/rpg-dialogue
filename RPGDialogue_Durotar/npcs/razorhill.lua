@@ -843,7 +843,11 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "The Kul Tirans at Tiragarde Keep, with their muskets and their sour faces, and the quilboar of Razormane Grounds, who smell worse but shoot less. Gar'Thok keeps the grunts busy against both, so the warriors who sleep here come in bruised and leave before dawn." } },
+      lines = {
+        { id = "xwarcl_default", key = true, text = "A Kul Tiran from Tiragarde Keep with a loaded musket. The Razormane quilboar come a close second, though at least I can smell them coming. Gar'Thok sends warriors against both." },
+        { id = "xwarcl_default_more", once = true, when = { heardLine = "grosk.xwarcl_default" },
+          text = "I'd take a dozen quilboar over one of those Kul Tiran riflemen. I've patched enough holes in the shutters to know what a musket can do." },
+      },
       choices = {
         { text = "I'll take the fight to Tiragarde Keep, Grosk.", next = "BACK", reply = "Then bring back their muskets if you can. The grunts love showing them off.", fx = { align = { honor = 1 } } },
         { text = "I'll fight whoever pays best, Kul Tiran or quilboar.", next = "BACK", reply = "Whoever pays best is usually Gar'Thok, so you'll be busy. Come back hungry.", fx = { align = { honor = -1 } } },
@@ -895,7 +899,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "Cactus, mostly, and the peons cut it for the fruit. There's a bit of green down by the coast and up in Thunder Ridge, but nobody who lives here calls this land kind." } },
+      lines = { { id = "dq_default", text = "Keep your boot. There's grass down by the coast and a little green up in Thunder Ridge. Around here even the fruit grows on cactus." } },
       choices = {
         { text = "Even a hard land deserves care.", next = "BACK", reply = "The trolls try, with their little gardens by the wall. But it'll take more than kindness to grow anything in this dirt.", fx = { align = { light = 1 } } },
         { text = "Kind land makes soft people. This one suits orcs.", next = "BACK", reply = "That's the way of it, and the land suits us well enough. Nobody ever came to Durotar for the soft grass.", fx = { align = { light = -1 } } },
@@ -913,8 +917,38 @@ P:NPC {
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
+    voice_spoon = {
+      rotating = true,
+      lines = {
+        { id = "voice_spoon_ask", narr = "Grosk tips the handle up. There is a neat row of cuts beneath it.",
+          text = "See the cuts in the wood under the spoon? Each one marks a traveler who finished my pepper stew without reaching for water. How badly do you want your name up there?" },
+      },
+      choices = {
+        { text = "Fill it to the brim. I want a cut you can see from Orgrimmar.", next = "BACK",
+          reply = "I'll bring the deep bowl, then. If you start to see your ancestors, ask them how much pepper they use.",
+          fx = { affinity = 1, trait = { brave = 1 }, npcFlag = { set = { "grosk_spoon", "grosk_spoon_dare" } } } },
+        { text = "You said water. I'll have a jug of milk.", next = "BACK",
+          reply = "That is exactly how the first cut got there. I was young and I thought I'd remember to change the rules.",
+          fx = { affinity = 1, trait = { witty = 1 }, npcFlag = { set = { "grosk_spoon", "grosk_spoon_milk" } } } },
+        { text = "I like my tongue. It's got me out of worse trouble than this.", next = "BACK",
+          reply = "It just did it again. I'll get you a bowl from the pot I keep for my own supper.",
+          fx = { trait = { cautious = 1 }, npcFlag = { set = { "grosk_spoon", "grosk_spoon_no" } } } },
+        { text = "How closely do you watch a mage's fingers during supper?", next = "BACK", when = { class = "MAGE" },
+          reply = "Quite closely, since I found a lump of ice the size of my fist in the last mage's bowl.",
+          fx = { affinity = 1, trait = { witty = 1 }, npcFlag = { set = { "grosk_spoon", "grosk_spoon_frost" } } } },
+        { text = "[Back]", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
+        { id = "voice_spoon_dare", once = true, priority = 32, when = { npcFlagBefore = "grosk_spoon_dare" },
+          text = "There you are. Another traveler wants the bowl you asked for, and I've told him he can wait until it cools." },
+        { id = "voice_spoon_milk", once = true, priority = 32, when = { npcFlagBefore = "grosk_spoon_milk" },
+          text = "I charge for milk now. Every time I pour a cup I think of you with great affection." },
+        { id = "voice_spoon_no", once = true, priority = 32, when = { npcFlagBefore = "grosk_spoon_no" },
+          text = "You can have a seat in the kitchen again. I've had enough of watching grown orcs weep over supper." },
+        { id = "voice_spoon_frost", once = true, priority = 32, when = { npcFlagBefore = "grosk_spoon_frost" },
+          text = "I've had a request for your ice trick. Would it work on a whole cask of ale?" },
         { id = "h_dd_benedict", tags = { "news" }, when = { killed = { name = "Benedict" } },
           text = "The grunts came in last night drinking to Lieutenant Benedict's death, and your name kept coming up between rounds. I can't tell if that makes you a hero or the reason my ale ran dry, but in an inn it's the same thing." },
         { id = "h_dd_tiragarde", tags = { "news" }, when = { questDone = TODO_QUEST("Vanquish the Betrayers") },
@@ -946,16 +980,19 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "A mage. You'll want a bed that isn't on fire, I suppose, so keep your spells outside." },
       },
       again = {
+        { id = "voice_spoon_again", text = "Pull your elbows in a little. That tray is hot enough to leave a mark." },
         { id = "h_again", text = "Something else? Ask, then, before the next caravan comes in thirsty." },
         { id = "h_again2", text = "The ale isn't going anywhere, and neither am I." },
       },
       choices = {
+        { text = "Grosk, why is there a spoon nailed to the wall?", next = "voice_spoon",
+          when = { ["not"] = { npcFlag = "grosk_spoon" } } },
         { text = "I hear the commander's been eating well, Grosk.", next = "dd_tiragarde", when = { questDone = TODO_QUEST("Vanquish the Betrayers") } },
         { text = "Do travellers ever come here needing more than a bed?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "I'd guess no spirits trouble your inn, Grosk.", next = "xhsham", when = { class = "SHAMAN" } },
-        { text = "Is there nothing green in Durotar, Grosk?", next = "druid_q", when = { class = "DRUID" } },
+        { text = "I'd give my left boot for a patch of grass. Any nearby?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Rogues must cause trouble at your inn.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
-        { text = "Who troubles Razor Hill most, Grosk?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
+        { text = "Whose face would you least like to see in that doorway?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "What do hunters bring you to cook, Grosk?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "I'd guess few folk of my sort stop at the inn.", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Do many mages stay at your inn, Grosk?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },

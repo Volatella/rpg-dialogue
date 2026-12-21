@@ -187,7 +187,9 @@ P:NPC {
     dg_nelf = {
       lines = {
         { id = "dgn_default", key = true,
-          text = "I fought the Horde from Lordaeron's coast to Blackrock Spire, and I buried friends in every county between. In all those years I never once saw a night elf on the line, and I'd be lying if I said that doesn't still sit badly with me." },
+          text = "I'd want to know who trained them. I fought the Horde from Lordaeron to Blackrock Spire and buried friends all along the way. I never saw a night elf on the line, and that still weighs on me." },
+        { id = "dgn_default_more", once = true, when = { heardLine = "dughan.dgn_default" },
+          text = "I'd still have my doubts about a night elf on watch. I spent the Second War looking down the road for help, and their people were nowhere to be seen." },
         { id = "dgn_dwarf", when = { race = "Dwarf" },
           text = "Your folk and mine held the passes of Khaz Modan together in the Second War, so you'll understand me. In all those years I never once saw a night elf on the line, and that still sits badly with me." },
       },
@@ -260,7 +262,7 @@ P:NPC {
     },
     dg_nsoft = {
       lines = {
-        { id = "dgns_default", text = "Twice, and the second time I had Hyjal right. Guard Thomas asked me whether your people really sleep for years on end, and I told him to ask you himself, because I'm done speaking for elves I don't understand." },
+        { id = "dgns_default", text = "You're tall enough to hit the rafters. I've told it twice and got the battle of Hyjal right the second time. Guard Thomas wants to know if your people sleep for years on end, so I told him to ask you himself." },
       },
       choices = {
         { text = "Tell Thomas only the druids do. Something else.", next = "BACK", fx = { affinity = 1 } },
@@ -359,8 +361,38 @@ P:NPC {
         { text = "Good day, Marshal.", next = "END" },
       },
     },
+    voice_watch = {
+      rotating = true,
+      lines = {
+        { id = "voice_watch_ask", narr = "Dughan moves a brass pin between two farms on his map.",
+          text = "Both, and I've one man to send. One family saw a bandit's red scarf in the trees. The other won't say what's wrong in front of the children." },
+      },
+      choices = {
+        { text = "Send him to the quiet house. I know that sort of silence.", next = "BACK",
+          reply = "So do I. I was halfway through asking the father a second time when I saw his little girl watching his mouth.",
+          fx = { affinity = 1, trait = { kind = 1 }, npcFlag = { set = { "dughan_watch", "dughan_watch_children" } } } },
+        { text = "Let the bandits settle in at the first farm. Then grab the whole lot.", next = "BACK",
+          reply = "And if they're comfortable enough to go inside? You can set a snare with your own family in it if you like.",
+          fx = { affinity = -1, trait = { cruel = 1 }, npcFlag = { set = { "dughan_watch", "dughan_watch_bait" } } } },
+        { text = "I count two guards, Marshal. Your sword still fits that belt, doesn't it?", next = "BACK",
+          reply = "It does, and I can still buckle it myself. I'll take the house with the children.",
+          fx = { affinity = 1, trait = { stern = 1 }, npcFlag = { set = { "dughan_watch", "dughan_watch_marshal" } } } },
+        { text = "I'd look for a boot print before I sent anyone chasing scarves.", next = "BACK", when = { class = "HUNTER" },
+          reply = "Then you'll appreciate this. The boy who saw it says the same branch was red the day before, in the same wind.",
+          fx = { affinity = 1, trait = { cautious = 1 }, npcFlag = { set = { "dughan_watch", "dughan_watch_trail" } } } },
+        { text = "[Back]", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
+        { id = "voice_watch_children", once = true, priority = 32, when = { npcFlagBefore = "dughan_watch_children" },
+          text = "The little girl let our man in by the dairy door. She'd put a stool up against the latch so she could reach." },
+        { id = "voice_watch_bait", once = true, priority = 32, when = { npcFlagBefore = "dughan_watch_bait" },
+          text = "That family slept in the barn. I've had your little plan going through my head every time I pass it." },
+        { id = "voice_watch_marshal", once = true, priority = 32, when = { npcFlagBefore = "dughan_watch_marshal" },
+          text = "Farley says I walked past his door at dawn with straw in my hair. One word from you and you're on stable duty." },
+        { id = "voice_watch_trail", once = true, priority = 32, when = { npcFlagBefore = "dughan_watch_trail" },
+          text = "I sent a tracker round by daylight. That scarf had been tied to a branch to frighten birds off the peas." },
         { id = "hum_h1", when = { race = "Human" },
           text = "Our own folk don't need Goldshire explained to them, and that's a mercy, because I've no time to explain it. Tell me what you need, and tell me straight, the way we do in Elwynn." },
         { id = "h_nelf", when = { race = "NightElf" },
@@ -430,6 +462,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, in Goldshire. Light's sake, the last shamans I saw were burning farms for the Horde, but I need hands, and yours look steady." },
       },
       again = {
+        { id = "voice_watch_again", text = "Stand to this side, will you? You're casting a shadow over the east road." },
         { id = "h_again", text = "Out with it; the desk isn't getting any emptier." },
         { id = "h_again2", text = "Next, and quickly, now." },
         { id = "h_again3", when = { townStanding = { town = "goldshire", min = 30 } }, text = "Go on; for you, I've a minute more." },
@@ -437,6 +470,8 @@ P:NPC {
         { id = "h_tone_blunt", when = { chance = 0.5, tone = "blunt" }, text = "You've a short way of talking, friend. I'll answer, but I earned this rank the hard way, and a 'Marshal' now and then wouldn't hurt." },
       },
       choices = {
+        { text = "Which of those two farms needs a guard, Marshal?", next = "voice_watch",
+          when = { ["not"] = { npcFlag = "dughan_watch" } } },
         { text = { normal = "McBride's kobolds won't trouble Northshire for a while, Marshal.",
                  polite = "If it pleases you, Marshal, McBride's kobolds won't trouble Northshire for a while.",
                  blunt = "McBride's kobolds won't trouble Northshire for a while." }, next = "dd_mcbride", when = { questDone = TODO_QUEST("Kobold Camp Cleanup") } },
@@ -511,9 +546,9 @@ P:NPC {
         { text = { normal = "Who's this other one you compare me to, Marshal?",
                  polite = "Who is this other one you compare me to, if I may ask, Marshal?",
                  blunt = "Who's this other one you compare me to?" }, next = "xalt_dughan", when = { alt = true } },
-        { text = "What do you make of the night elves, Marshal?", next = "dg_nelf" },
+        { text = "Would you trust a night elf to stand watch here?", next = "dg_nelf" },
         { text = "You don't care much for my people, Marshal.", next = "dg_xnelf", when = { race = "NightElf" } },
-        { text = "Still telling my story at the inn, Marshal?", next = "dg_nsoft", when = { race = "NightElf", npcFlagBefore = "dughan_nelf_soft" } },
+        { text = "How tall am I in your story at the inn now, Marshal?", next = "dg_nsoft", when = { race = "NightElf", npcFlagBefore = "dughan_nelf_soft" } },
         { text = "My family fought in the Second War too, Marshal.", next = "hu_war", when = { race = "Human" } },
         { text = "Folk say Stormwind's own are the worst of the lot, Marshal.", next = "hu_selfcrit", when = { race = "Human" } },
         { text = "What makes a human, to your mind, Marshal?", next = "hu_what", when = { race = { "Dwarf", "Gnome", "NightElf" } } },

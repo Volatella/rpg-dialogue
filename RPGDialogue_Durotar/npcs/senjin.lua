@@ -153,8 +153,38 @@ P:NPC {
         { text = "I have another question for you.", next = "BACK" },
       },
     },
+    voice_shell = {
+      rotating = true,
+      lines = {
+        { id = "voice_shell_ask", narr = "Gadrin scratches a circle around a tiny striped shell with his heel.",
+          text = "I leave it here when I go inside and find it at my door when I come out. Old Gadrin's got a visitor who won't show his face. How would you greet a guest like that?" },
+      },
+      choices = {
+        { text = "I'd leave a scrap of fish and turn my back.", next = "BACK",
+          reply = "A little tail of snapper ought to do. You turn around too, or we be standin' here till the moon comes up.",
+          fx = { affinity = 1, trait = { generous = 1 }, npcFlag = { set = { "gadrin_shell", "gadrin_shell_meal" } } } },
+        { text = "I'd sit in the doorway with a stick and wait.", next = "BACK",
+          reply = "You can have my stick, but you got to promise old Gadrin one thing. Give the guest a chance to speak first.",
+          fx = { trait = { skeptical = 1 }, npcFlag = { set = { "gadrin_shell", "gadrin_shell_watch" } } } },
+        { text = "I'd say my own name first. It's his sand as much as mine.", next = "BACK",
+          reply = "You got better manners than I had at your age. I've been telling him to go round the back.",
+          fx = { affinity = 1, trait = { pious = 1 }, npcFlag = { set = { "gadrin_shell", "gadrin_shell_invite" } } } },
+        { text = "My auntie sang for shy company. Do you know the one about the boat?", next = "BACK", when = { race = "Troll" },
+          reply = "Which auntie, child? Half the Darkspear sing that boat safe home and the other half sink it for the sake of the rhyme.",
+          fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "gadrin_shell", "gadrin_shell_song" } } } },
+        { text = "[Back]", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
+        { id = "voice_shell_meal", once = true, priority = 32, when = { npcFlagBefore = "gadrin_shell_meal" },
+          text = "A crab no bigger than my thumb dragged that fish halfway to the door. Had to help him over the sill." },
+        { id = "voice_shell_watch", once = true, priority = 32, when = { npcFlagBefore = "gadrin_shell_watch" },
+          text = "I sat up half the night for a crab. He took hold of my stick and wouldn't give it back." },
+        { id = "voice_shell_invite", once = true, priority = 32, when = { npcFlagBefore = "gadrin_shell_invite" },
+          text = "The little fellow came out of his shell when I gave my name. I never did learn how a crab says his." },
+        { id = "voice_shell_song", once = true, priority = 32, when = { npcFlagBefore = "gadrin_shell_song" },
+          text = "I sang the long verse and a little crab came walkin' out. Seems he belongs to the half that sinks the boat." },
         { id = "h_dd_drowned", when = { deathCause = "drowning" },
           text = "You come back to me smellin' of brine, and I know dat look on a face, mon. The water between here and the Echo Isles takes more Darkspear than Zalazane ever did, so don't you try to swim it again without your breath." },
         { id = "h_dd_deaths", when = { deaths = { min = 8 } },
@@ -183,13 +213,15 @@ P:NPC {
         { id = "h_echo", when = { origin = "troll_echo_isles" }, text = "You born on the isles, child, I remember, and you cry the whole way across the water when we leave. Now you come back with a weapon on your back, and Gadrin think maybe the isles be crying for you instead." },
       },
       choices = {
+        { text = "Is that shell by your door some kind of charm?", next = "voice_shell",
+          when = { ["not"] = { npcFlag = "gadrin_shell" } } },
         { text = "What do you make of humans, Master Gadrin?", next = "hu_view" },
         { text = "I've died more than once, Master. Does it change me?", next = "dd_deaths", when = { deaths = { min = 8 } } },
         { text = "You look at me the way you'd look at Zalazane's puppets.", next = "prej_gadrin", when = { prejudiced = true } },
         { text = "What did Zalazane do with the loa's gifts, Master Gadrin?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Can Zalazane's corruption be undone, Master Gadrin?", next = "druid_q", when = { class = "DRUID" } },
-        { text = "What happened on the Echo Isles?", next = "isles" },
-        { text = "So Vol'jin was your student.", next = "voljin" },
+        { text = "What did you leave behind on the Echo Isles, Master?", next = "isles" },
+        { text = "Was Vol'jin any easier to teach than I am?", next = "voljin" },
         { text = "What do the Darkspear remember of the night elves?", next = "kaldorei" },
         { text = "The loa been talking to me again, Master. Loudly.", next = "xloa", when = { origin = "troll_loa_speaker" } },
         { text = "What does the loa want from me, Master? I never asked.", next = "xwant", when = { origin = "troll_witch_doctor_apprentice" } },
@@ -205,6 +237,7 @@ P:NPC {
         { text = "Thank you, Master.", next = "END" },
       },
       again = {
+        { id = "voice_shell_again", text = "Sit upwind of the smoke, child. I need to see your face." },
         { id = "h_again", text = "Old Gadrin got nothin' but time and a warm fire, child." },
         { id = "h_again2", text = "Questions keep dis old head from rustin'." },
       },
@@ -290,7 +323,9 @@ P:NPC {
     isles = {
       big = true,
       lines = {
-        { id = "i_default", text = "Zalazane drink deep of power he shouldn't touch, and it drown him. He curse the isles and make our own people his puppets. We leave our home to save the rest." },
+        { id = "i_default", key = true, text = "My home, child, and people I knew by name. Zalazane used his magic to take their minds from them. We fled the Echo Isles before he could do the same to the rest of us." },
+        { id = "i_default_more", once = true, when = { heardLine = "gadrin.i_default" },
+          text = "I left my cooking pot on the fire. Funny what a man remembers about the day he ran from his own people. Zalazane had taken their minds, and he turned them against us." },
       },
       choices = {
         { text = "We'll take it back.", next = "END", reply = "Ya, child, one day we take them back, and Gadrin pray he live to see the Echo Isles again. Go with the loa.", fx = { affinity = 2, align = { honor = 1 }, learn = { "echo_isles" } } },
@@ -300,7 +335,7 @@ P:NPC {
     },
     voljin = {
       lines = {
-        { id = "vj_default", text = "Vol'jin be the best student I ever have. Zalazane listen too, but to the wrong voices. Now Vol'jin stand by the Warchief, and I watch the isles for him." },
+        { id = "vj_default", text = "Vol'jin always listened, even when he thought old Gadrin was wrong. Zalazane listened too, but to voices I couldn't hear. Now Vol'jin stands beside the Warchief and I watch the islands for him." },
       },
       choices = {
         { text = "He chose well.", next = "END", fx = { affinity = 2 } },

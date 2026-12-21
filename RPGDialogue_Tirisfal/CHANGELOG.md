@@ -2,6 +2,10 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.52.0 (2026-12-20): In Your Own Words
+- Tell Sarvis whether you listened to the mindless dead or offer to start the first stitch for Gretchen.
+- Choose what to put on a gravestone, join Sarvis in a mischievous sermon, sit by the fire with Gretchen or ask Renee about the noisy door. Each of them remembers how you answered.
+
 ## 1.51.0 (2026-12-19): Words in Their Own Mouths
 - NPC answers no longer echo the player's question in one stock shape.
 

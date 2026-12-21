@@ -3,14 +3,15 @@
 Short on purpose: current state and next step only. History is in `CHANGELOG.md` and git (the long version of this file, with every per-release test list back to 0.78.0, is `git show 171f6b69:HANDOFF.md`).
 
 ## The user
+- Write for the usual WoW visit. The player meets a stranger, does a few quests and moves on. Let them show character in short, clear choices and get a reaction right away. Treat return visits as a bonus. Show examples while editing.
 - Wants content for both factions and every class, race and gender, with relevant replies for each.
 - Wants conversations with real depth (many replies, deep branches) and people who talk like people (whole sentences, Warcraft's register, never clipped one-liners). Everything stays inside one box (ours or DialogueUI's) and never bounces to the game's window.
 - Wants quick, efficient sessions: no constant re-validation; follow `CLAUDE.md`'s checks.
 - Uses DialogueUI. Tests in game and sends screenshots.
 
-## State (0.139.0, awaiting release)
-- 0.138.0 “The Roads Between Us” shipped Dec 20. 0.139.0 “Three Sides to a Story” adds ten inn mysteries, 30 endings and 30 optional questions. Core and World 1.76.0 add new files. Fully restart the game.
-- Next in the client, try Belm in Kharanos or Renee in Brill at level 5 with DialogueUI. Log out mid-interview, finish two accounts, ask for a recap and take the lead to the last witness. Check the third ending, the follow-up in Stories and the inn's normal services. Merging publishes the release.
+## State (0.140.0, awaiting release)
+- 0.139.0 “Three Sides to a Story” shipped Dec 20. 0.140.0 “In Your Own Words” starts the writing overhaul with 24 people in six starting regions, new shared reactions, evidence-specific mystery dialogue and silent navigation. No new game files since 0.139.0.
+- Eight quests offer an optional pair of remarks when ready. In DialogueUI, bring Milly her grapes, try the joke, then use the normal hand-in. In Razor Hill, ask Grosk for directions and check the shield mystery and inn services afterward. Merging publishes the release.
 
 ## Previous work
 - 0.127.0-0.131.0 merged Dec 18. 0.132.0 "Telling Tongues": merged Dec 18. 0.133.0 "Who Goes There": merged Dec 19. 0.134.0 "Hearthside Manners": merged Dec 19 04:34 UTC. 0.135.0 "Words in Their Own Mouths": open; hourly phases land here, merged every 4 hours (next 08:34 UTC). Voice passes done through 0.132.0: duty-justification cadence (~750) and stock openers You're back/I'm glad/I'm listening/I'm afraid/You're right/I'm sorry (~620). Tokens are never capitalised: no line may start with {token}. Identity openers ("I'm a/You're a/I'm not/I'm only...") done in 0.133.0 (~840). "Oh, it's you."/"I don't know"/"You sound like"/"Now there's a" done in 0.133.0 (~910). "Then I'll/I hope/I was a/That is the/It is the/Some of the/Aye, that's the" done in 0.133.0 (~1,200). "I know/You have/You came/I hear/I keep/Mind the" done in 0.134.0 (~1,680). "Aye, an'/That the/Of course/You return/Keep your voice/Never heard of/Good to see/I am glad..." done in 0.134.0 (~1,270). Echo answers ("They did, and", "Perhaps, but", "No, and"...) done in 0.135.0 (~2,280; ~1,000 kept). Stock endings ("all the same", "so do I", "keep it that way", "for a week", "I said so", "glad of it") done in 0.135.0 (~830). Agents report many answers that "don't fit their question"; most are node ids reused across NPC blocks (ids are per-NPC), so check within the same P:NPC block before fixing. Next voice cadence: recount NPC openers; then consider player choice lines. Lore check: Kirith (BlastedLands kirith.lua:190) "lieutenant of Thrall's Grasp". To check: "Shaky" Phillipe is defined twice (Stranglethorn booty_bay.lua:2968 key "shaky" and unwritten.lua:1168 key "stv_shaky_phillipe").
