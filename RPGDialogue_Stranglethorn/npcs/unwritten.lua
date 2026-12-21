@@ -2513,3 +2513,176 @@ P:NPC {
     zul_gurub = { { id = "yservan_tp_zul_gurub", text = "Zul'Gurub be de old Gurubashi capital. Hakkar's priests hold it now, and de jungle bleeds." } },
  _none = { { id = "tp_none", text = "Dat is not for me to answer. Ask de Hand, if he will hear you." } } },
 }
+
+-- Fishbot 5000 — Rare Fish - Keefer's Angelfish
+P:NPC {
+  key = "road_fishbot_5000", id = TODO_NPC("Fishbot 5000"), name = "Fishbot 5000",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "A wet measuring arm unfolds with a click.",
+    third = "{name} spoke with Fishbot 5000.",
+  },
+  greetings = {
+    { id = "g_first", text = "Please present rare fish one at a time." },
+    { id = "g_back", when = { metBefore = true }, text = "Returning angler detected." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Please present rare fish one at a time. Fishbot 5000 has only one free clamp." },
+        { id = "h_return", when = { metBefore = true }, text = "Returning angler recognised. Please keep fingers clear of the measuring arm." },
+      },
+      again = { { id = "h_again", text = "Please state your next question." }, { id = "h_more", text = "The measuring arm is ready." } },
+      choices = {
+        { text = "Which fish do you recognise?", next = "detail" },
+        { text = "Where should I take speckled tastyfish?", next = "place" },
+        { text = "How do you measure a wriggling fish?", next = "story" },
+        { text = "Do you remember my last catch?", next = "closer", when = { metBefore = true } },
+        { text = "I'll be going now.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Keefer's Angelfish, Dezian Queenfish and Brownell's Blue Striped Racer are entered in my register." } },
+      choices = {
+        { text = "What about a boot?", next = "more" },
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Riggle Bassbait handles the contest catch. This clamp is reserved for uncommon specimens." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "I wait for the fish to straighten and then I measure very quickly." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "A boot has yet to display the required markings, however long it has spent underwater." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll be going now.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "My records are filed under the name of the fish. Please state its name and approximate length." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll be going now.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That specimen is absent from the register." } } },
+}
+
+-- Samantha Swifthoof
+P:NPC {
+  key = "road_samantha_swifthoof", id = TODO_NPC("Samantha Swifthoof"), name = "Samantha Swifthoof",
+  role = "citizen", tier = "service",
+  impression = {
+    first = "She walks with the patience of a long journey.",
+    third = "{name} spoke with Samantha Swifthoof.",
+  },
+  greetings = {
+    { id = "g_first", text = "If you walk beside me, keep your eyes on the trees." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "If you walk beside me, keep your eyes on the trees. I can watch the road well enough for us both." },
+        { id = "h_return", when = { metBefore = true }, narr = "She walks with the patience of a long journey.", text = "I remember you. Come a little closer." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "How far do you walk?", next = "detail" },
+        { text = "What watches from the trees?", next = "place" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "From the northern edge of the Vale down towards Booty Bay. The sea finds you by scent before you see a single mast." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Panthers, mostly. I am more concerned when the branches move and the monkeys make no sound." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}
+
+-- Bloodsail Traitor — Traitor to the Bloodsail
+P:NPC {
+  key = "road_bloodsail_traitor", id = TODO_NPC("Bloodsail Traitor"), name = "Bloodsail Traitor",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "A red stain runs down the seam of a cuff.",
+    third = "{name} spoke with Bloodsail Traitor.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep your voice down when you say Bloodsail around me." },
+    { id = "g_back", when = { metBefore = true }, text = "It's good to see a familiar face." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep your voice down when you say Bloodsail around me. I've still got friends on those decks and enemies on both shores." },
+        { id = "h_return", when = { metBefore = true }, text = "Mind who sees us talking. My old crew still have eyes in the Bay." },
+      },
+      again = { { id = "h_again", text = "What else did you want to ask?" }, { id = "h_more", text = "Go on, I'm listening." } },
+      choices = {
+        { text = "How do I get back in Booty Bay's good graces?", next = "detail" },
+        { text = "What will the Bloodsail think?", next = "place" },
+        { text = "Do you miss the sea?", next = "story" },
+        { text = "Which should I bring first?", next = "closer", when = { questActive = TODO_QUEST("Traitor to the Bloodsail") } },
+        { text = "I'll be going now.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Silk cloth and red dye will help make a start. The goblins have a great fondness for a gesture they can sell." } },
+      choices = {
+        { text = "Will one bundle settle it?", next = "more" },
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "About what they think of me. I keep my back to a wall whenever I can find one." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Every time the tide turns. I still wake up certain somebody's about to call my watch." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Depends how many goblins remember you by name. Some grudges take a great deal of cloth." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll be going now.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Bring both together. I'm already taking enough chances without having to find the rest myself." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll be going now.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I couldn't tell you, I'm afraid." } } },
+}

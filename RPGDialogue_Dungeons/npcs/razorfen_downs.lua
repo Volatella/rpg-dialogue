@@ -321,3 +321,47 @@ P:NPC {
     _none = { { id = "tp_none", text = "I'm afraid I only know about cooking, herbs, and how very much these ropes chafe." } },
   },
 }
+
+-- Sah'rhee
+P:NPC {
+  key = "road_sahrhee", id = TODO_NPC("Sah'rhee"), name = "Sah'rhee",
+  role = "corpse", tier = "service",
+  nonverbal = true,
+  impression = {
+    first = "A pair of large hands grips the bars.",
+    third = "{name} paused beside Sah'rhee.",
+  },
+  greetings = {
+    { id = "g_first", text = "*The ogre mage lies still inside the pen.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*Nothing has disturbed the body since your last visit.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*The ogre mage lies still inside the pen. A cold draught stirs the dust beneath the cage.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*Another cold draught slips between the bars of the pen.*" },
+      },
+      again = { { id = "h_again", text = "*The body lies still.*" }, { id = "h_more", text = "*Silence settles over the spot.*" } },
+      choices = {
+        { text = "I peer between the bars.", next = "detail" },
+        { text = "I listen without touching the cage.", next = "place" },
+        { text = "I pay my respects and leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*Heavy scratches mark the inside of the enclosure. Something pale flickers across the floor and fades.*" } },
+      choices = {
+        { text = "I turn my attention elsewhere.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*A low murmur rises beneath the grating of the bars. The body does not move.*" } },
+      choices = {
+        { text = "I look again.", next = "BACK" },
+        { text = "I pay my respects and leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*The dead keep their counsel.*" } } },
+}

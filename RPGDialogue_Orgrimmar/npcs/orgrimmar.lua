@@ -2503,3 +2503,160 @@ P:NPC {
     _none = { { id = "tp_none", text = "Not my concern. I guard the Warchief; ask someone with time to talk." } },
   },
 }
+
+-- High Overlord Saurfang
+P:NPC {
+  key = "og_saurfang", id = TODO_NPC("High Overlord Saurfang"), name = "High Overlord Saurfang",
+  race = "Orc", gender = "male", bible = "bibles/orgrimmar.md", role = "soldier", tier = "major",
+  communities = { "orgrimmar" }, temper = { "proud", "stern" }, values = { "honor", "duty" },
+  notices = { "class", "spirits" },
+  impression = {
+    first = "He counts the warriors who come home.",
+    third = "{name} stood before High Overlord Saurfang in the Valley of Strength.",
+  },
+  greetings = {
+    { id = "g_default", text = "Throm-ka. Speak while the watch changes." },
+    { id = "g_back", when = { metBefore = true }, text = "What did you learn beyond our gates, {class}?" },
+    { id = "g_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Come stand beside me, {name}. I want your eyes on this next file of grunts." },
+    { id = "g_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You've had your say before. Choose your next words with care." },
+  },
+  notice = {
+    { id = "n_class", cat = "class", when = { class = "WARRIOR" }, text = "A warrior learns much from the first dent in a shield. The second in the same place means a lesson wasted." },
+    { id = "n_spirits", cat = "spirits", when = { class = "SHAMAN" }, text = "When you call to the ancestors, shaman, leave room by the fire for those whose names we have lost." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      narr = "Saurfang counts under his breath, one finger closing against his palm with each pair.",
+      lines = {
+        { id = "hello_default", text = "Watch the grunts going out through the gate. You can tell who has led a patrol before. His head turns as the last pair go by, and his lips move." },
+        { id = "hello_lord", when = { questActive = TODO_QUEST("The Lord of Blackrock") }, tags = { "news" }, text = "Let Orgrimmar hear what was done on Blackrock Mountain. When the shouting dies down I would hear the names of those who stood beside you." },
+        { id = "hello_return", when = { questDone = TODO_QUEST("The Lord of Blackrock") }, tags = { "news" }, text = "They still speak of Nefarian in the Valley of Strength. Every time the tale is told, the dragon grows and the company that slew him gets smaller." },
+      },
+      again = {
+        { id = "h_again1", text = "The watch can spare another moment." },
+        { id = "h_again2", text = "You held something back. Speak it now." },
+      },
+      choices = {
+        { text = "You're counting them too.", next = "file" },
+        { text = "What does Thrall ask of you here?", next = "thrall" },
+        { text = "What do you remember of Hyjal?", next = "hyjal" },
+        { text = "You were Blackrock once.", next = "clan" },
+        { text = "I could hold that gate with half as many.", next = "drill", when = { class = "WARRIOR" } },
+        { text = "My people remember the camps too.", next = "names", when = { race = "Orc" } },
+        { text = "Strength and honor, High Overlord.", next = "END" },
+      },
+    },
+    file = {
+      big = true,
+      lines = { { id = "file_default", text = "I count them twice. I want the same number coming back as I sent out. Suppose you command six and a scout falls in sight of the enemy. He is still moving. What order do you give?" } },
+      choices = {
+        { text = "Two shields forward. I'll bring him back.", next = "cover", reply = "You have given the others a task. That will steady them when the arrows come.", fx = { align = { honor = 1 } } },
+        { text = "Hold the line. I won't risk five for one.", next = "hold", reply = "An order easily heard above the din. Now you must see it obeyed.", fx = { align = { honor = -1 } } },
+        { text = "I'd need to see the ground first.", next = "BACK", reply = "Good. A commander who cannot see the ground has no business spending lives on it." },
+      },
+    },
+    cover = {
+      lines = { { id = "cover_default", text = "Your shields reach him first. Now you see why he fell. The ground ahead is cut with pits. Who leads the way back?" } },
+      choices = {
+        { text = "The scout can guide us from the shields.", next = "BACK", reply = "He knows where he stepped. Keep him talking and you may bring all six home." },
+        { text = "We follow our own tracks out.", next = "BACK", reply = "At last, a use for the heavy feet of infantry." },
+      },
+    },
+    hold = {
+      lines = { { id = "hold_default", text = "His brother stands beside you. He has heard the order. If you cannot look him in the eye while you give it again, give him your place and take his." } },
+      choices = {
+        { text = "I'd owe him the order to his face.", next = "BACK", reply = "And his brother's name when you make your report." },
+        { text = "I'll remember that before I take command.", next = "BACK" },
+      },
+    },
+    thrall = {
+      lines = { { id = "thrall_default", text = "He has put a city where we once had a column of refugees. My task is to see that a child can run from the Drag to this gate without learning what a war cry means." } },
+      choices = {
+        { text = "Can an old soldier be content with that?", next = "peace" },
+        { text = "That's a watch worth keeping.", next = "BACK" },
+      },
+    },
+    peace = {
+      lines = { { id = "peace_default", text = "Listen to the noise from the market. I once took a whole company out to silence a racket half that loud. Here I would break the arm of anyone who tried." } },
+      choices = {
+        { text = "I'll listen on my way through.", next = "BACK" },
+      },
+    },
+    hyjal = {
+      lines = { { id = "hyjal_default", text = "For a time I knew the sound of the human shields beside us as well as I knew our own. When one side went quiet, the other closed the gap." } },
+      choices = {
+        { text = "Would you stand beside them again?", next = "allies" },
+        { text = "Something else from that battle stayed with you.", tag = "Persuade", next = "memory",
+          check = { pass = { any = { { disposition = { min = 65 } }, { trait = "discreet" }, { class = "WARRIOR" } } } },
+          fail = { next = "refusal", fx = { affinity = -1 } } },
+        { text = "I wish more of us remembered that line.", next = "BACK" },
+      },
+    },
+    allies = {
+      lines = { { id = "allies_default", text = "Against the Legion? Gladly. Against a blade drawn on the Horde, I will stand where I stand now. The warrior across from me may understand both answers." } },
+      choices = {
+        { text = "I'll remember who stood with us.", next = "BACK" },
+      },
+    },
+    memory = {
+      narr = "He opens his hand and looks down at the empty palm.",
+      lines = { { id = "memory_default", text = "When the fighting ended I called for the ranks to close. There was room enough to close them three times over. For a moment I was angry at the dead for leaving it." } },
+      choices = {
+        { text = "I'll keep that between us, Overlord.", next = "BACK" },
+      },
+    },
+    refusal = {
+      lines = { { id = "refusal_default", text = "There are names I will speak only before the spirits of those who bore them. Ask me of the living." } },
+      choices = {
+        { text = "I won't press you further.", next = "BACK" },
+      },
+    },
+    clan = {
+      lines = { { id = "clan_default", text = "Blackrock was my clan before the name of that mountain meant anything to me. I will answer for the blood on my own hands. Rend can answer for his." } },
+      choices = {
+        { text = "Who taught you to answer for it?", next = "past" },
+        { text = "I'll judge you by your own deeds.", next = "BACK" },
+      },
+    },
+    past = {
+      lines = { { id = "past_default", text = "Men who obeyed my orders. When the blood haze lifted they looked to me to tell them what we had done. I owed them the truth, however long it took to speak it." } },
+      choices = {
+        { text = "They deserved to hear it from you.", next = "BACK" },
+      },
+    },
+    drill = {
+      lines = { { id = "drill_default", text = "For an hour, perhaps. Who stands the second watch while your half sleeps? Bring me an answer to that and I will listen to your boast again." } },
+      choices = {
+        { text = "I'd best learn to count watches as well as shields.", next = "BACK" },
+      },
+    },
+    names = {
+      lines = { { id = "names_default", text = "We came out of the camps with fewer elders to speak the names of our clans. When an old orc begins a tale you have heard twice, sit down and hear it a third time." } },
+      choices = {
+        { text = "One day it will be mine to tell.", next = "BACK" },
+      },
+    },
+  },
+  persuade = {
+    admire = {
+      success = { { id = "s1", text = "You saw who held the line beside me. I will take praise from a warrior who remembers them." } },
+      fail = { { id = "f1", text = "Save your breath for the climb back to the gate in full mail." } },
+    },
+    taunt = {
+      success = { { id = "s1", text = "Ha! If my guard were as loose as my tongue you might have drawn blood." } },
+      fail = { { id = "f1", text = "I have heard better challenges shouted across a river in a language I barely knew." } },
+    },
+    intimidate = {
+      success = { { id = "s1", text = "You held my gaze and kept your hand off your weapon. I will hear the rest of it." } },
+      fail = { { id = "f1", text = "Look behind you. Even the youngest grunt has gone back to his drill." } },
+    },
+  },
+  topics = {
+    thrall = { { id = "tp_thrall", text = "The Warchief asks an old soldier for counsel and sometimes takes a younger warrior's instead. That is his right, and sometimes his wisdom." } },
+    burning_legion = { { id = "tp_burning_legion", text = "I have felt the strength the Legion offers. The first thing it takes in payment is the power to stay your hand." } },
+    knows = { { id = "tp_knows", text = "Ask me of the ground I have fought on and the warriors I have followed." } },
+    _gated = { { id = "tp__gated", text = "Earn a place at my fire before you ask me to speak of that." } },
+    _none = { { id = "tp__none", text = "I will not send you out of these gates armed with a guess." } },
+  },
+}

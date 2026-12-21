@@ -2093,3 +2093,804 @@ P:NPC {
     ghouls = { { id = "xtp_gh", text = "They still feed here. Kill them, and some of us go free." } },
   },
 }
+
+-- Elder Snowcrown — Snowcrown the Elder
+P:NPC {
+  key = "road_elder_snowcrown", id = TODO_NPC("Elder Snowcrown"), name = "Elder Snowcrown",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "A pale circlet shines through the haze.",
+    third = "{name} paid respects to Elder Snowcrown.",
+  },
+  greetings = {
+    { id = "g_first", text = "Many come to Light's Hope with the names of the fallen." },
+    { id = "g_back", when = { metBefore = true }, text = "Aye, I know that step. Come closer to the light." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Many come to Light's Hope with the names of the fallen. Sit with me and tell me what one of them liked for breakfast." },
+        { id = "h_return", when = { metBefore = true }, text = "I have another name for you to remember, if you've a moment by the chapel." },
+      },
+      again = { { id = "h_again", text = "An old stone has a tale or two left in it." }, { id = "h_more", text = "Ask away while the lanterns burn." } },
+      choices = {
+        { text = "Why ask about breakfast?", next = "detail" },
+        { text = "Why give a traveller a coin?", next = "place" },
+        { text = "How long may I stay?", next = "story" },
+        { text = "May my companion share the blessing?", next = "closer", when = { class = "HUNTER" } },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I can read a rank on a stone. It takes a friend to remember who always stole the crust off the loaf." } },
+      choices = {
+        { text = "Whose breakfast do you remember?", next = "more" },
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Years from now the sound of two coins striking together may bring this visit back to you. That is worth a little silver." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Long enough to warm another traveller with a welcome when I am gone. We elders must leave that part to you." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "A guard who liked his porridge so thick he could carry it to his post in a cloth." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "All who walked beside you have earned a place at your side." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Even a long life leaves a few mysteries." } } },
+}
+
+-- Korfax, Champion of the Light — Dreadnaught Breastplate
+P:NPC {
+  key = "event_korfax_champion_of_the_light", id = TODO_NPC("Korfax, Champion of the Light"), name = "Korfax, Champion of the Light",
+  title = "Brotherhood of the Light", role = "questgiver", tier = "quest",
+  impression = {
+    first = "He can bend a strip of iron between his fingers.",
+    third = "{name} spoke with Korfax, Champion of the Light.",
+  },
+  greetings = {
+    { id = "g_first", text = "Save the Dark Iron scraps when you clear those ruins." },
+    { id = "g_back", when = { metBefore = true }, text = "Good to see you made it back in one piece." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Save the Dark Iron scraps when you clear those ruins. The Dreadnaught plates need binding and ordinary buckles won't hold." },
+        { id = "h_return", when = { metBefore = true }, text = "Come to the bench and I'll show you how the bindings fit." },
+      },
+      again = { { id = "h_again", text = "What else do you need to know?" }, { id = "h_more", text = "Speak up while I have a moment." } },
+      choices = {
+        { text = "How much iron will you need?", next = "detail" },
+        { text = "What's a Dreadnaught meant to stand against?", next = "place" },
+        { text = "Who was Ramaladni?", next = "story" },
+        { text = "Where should my breastplate sit?", next = "closer", when = { class = "WARRIOR" } },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Thirty scraps make a useful bundle. I'll sort the sound pieces from the rest." } },
+      choices = {
+        { text = "What becomes of the brittle pieces?", next = "more" },
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Whatever comes down first on the man holding the door in Naxxramas. The rest of us depend on that door staying shut." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "A name I want accounted for. Bring me word if you find anything of Ramaladni's fate inside the necropolis." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "I bend them till they break. Better to hear that snap here than when a shield comes down." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Lift your shield to your chin. If the plate rides up with it, we'll have to move the straps." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "The Dawn has no report on that." } } },
+}
+
+-- Father Inigo Montoy — Robe of Faith
+P:NPC {
+  key = "event_father_inigo_montoy", id = TODO_NPC("Father Inigo Montoy"), name = "Father Inigo Montoy",
+  title = "Brotherhood of the Light", role = "questgiver", tier = "quest",
+  impression = {
+    first = "His fingertips smooth a wrinkle in white cloth.",
+    third = "{name} spoke with Father Inigo Montoy.",
+  },
+  greetings = {
+    { id = "g_first", text = "Come where the light falls through the door." },
+    { id = "g_back", when = { metBefore = true }, text = "Good to see you made it back in one piece." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Come where the light falls through the door. I must see every thread before I call a robe fit for a priest." },
+        { id = "h_return", when = { metBefore = true }, text = "You've found your way back to the chapel. Rest your hands a moment." },
+      },
+      again = { { id = "h_again", text = "What else do you need to know?" }, { id = "h_more", text = "Speak up while I have a moment." } },
+      choices = {
+        { text = "What are you looking for?", next = "detail" },
+        { text = "Who wears the vestments of Faith?", next = "place" },
+        { text = "Is the chapel safe?", next = "story" },
+        { text = "I sometimes lose the words in battle.", next = "closer", when = { class = "PRIEST" } },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "A trace of the taint that clings to vestments taken from Naxxramas. A clean surface can hide a great deal." } },
+      choices = {
+        { text = "Can the taint be lifted?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Those who tend the wounded while the fighting goes on about them. A priest needs more protection than most soldiers imagine." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Safe enough to take a breath and remember the words of a prayer. There are few such places left in the east." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "With the proper materials and patience. Tell me which piece you recovered and I'll tell you what it needs." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Take a breath with the one you are healing. In my experience the words follow soon enough." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "The Dawn has no report on that." } } },
+}
+
+-- Scarlet Commander Marjhan
+P:NPC {
+  key = "road_scarlet_commander_marjhan", id = TODO_NPC("Scarlet Commander Marjhan"), name = "Scarlet Commander Marjhan",
+  title = "The Scarlet Crusade", role = "soldier", tier = "service",
+  impression = {
+    first = "Scarlet cloth stands out among the Argent tabards.",
+    third = "{name} spoke with Scarlet Commander Marjhan.",
+  },
+  greetings = {
+    { id = "g_first", text = "If you have business with the Crusade, speak plainly." },
+    { id = "g_back", when = { metBefore = true }, text = "Back this way again? Keep your eyes open." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "If you have business with the Crusade, speak plainly. We have a common enemy close enough to hear us." },
+        { id = "h_return", when = { metBefore = true }, text = "The truce still holds. Say what you have come to say." },
+      },
+      again = { { id = "h_again", text = "I can spare a moment." }, { id = "h_more", text = "Keep to this side where I can see you." } },
+      choices = {
+        { text = "Do you trust the Argent Dawn?", next = "detail" },
+        { text = "Why meet at this chapel?", next = "place" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I trust them to face the Scourge. For as long as we stand here together, that will do." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Look up at the sky over the Plaguelands. We can argue over banners when that shadow is gone." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "You'll have to ask somebody off duty." } } },
+}
+
+-- Rohan the Assassin — Bonescythe Breastplate
+P:NPC {
+  key = "road_rohan_the_assassin", id = TODO_NPC("Rohan the Assassin"), name = "Rohan the Assassin",
+  title = "The Scarlet Crusade", role = "questgiver", tier = "quest",
+  impression = {
+    first = "His boots make less sound than the turning pages.",
+    third = "{name} spoke with Rohan the Assassin.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep the bone fragments you find." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep the bone fragments you find. I can use thirty at a time for the Bonescythe work." },
+        { id = "h_return", when = { metBefore = true }, text = "You made rather less noise on the way in this time. I approve." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "What use are bones to a rogue?", next = "detail" },
+        { text = "How do you move so quietly?", next = "place" },
+        { text = "Is the chapel watched?", next = "story" },
+        { text = "Where would you hide a second blade?", next = "closer", when = { class = "ROGUE" } },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "A narrow plate along a seam can turn a knife without catching when you twist. Try that in a soldier's breastplate." } },
+      choices = {
+        { text = "Won't the plates rattle?", next = "more" },
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "I choose where to put my weight before I take the step. Most people do it halfway down." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Always. I'd be offended if the Scourge thought so little of us that it left us alone." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Only if they're badly fitted. If you hear a click, bring the piece back before you go out again." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Where the other hand can reach it. Think how often the first hand is already occupied." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}
+
+-- Huntsman Leopold — Cryptstalker Tunic
+P:NPC {
+  key = "road_huntsman_leopold", id = TODO_NPC("Huntsman Leopold"), name = "Huntsman Leopold",
+  title = "The Scarlet Crusade", role = "questgiver", tier = "quest",
+  impression = {
+    first = "He lays chitin out in matching pairs.",
+    third = "{name} spoke with Huntsman Leopold.",
+  },
+  greetings = {
+    { id = "g_first", text = "Crypt fiends have armour enough for several hunters." },
+    { id = "g_back", when = { metBefore = true }, text = "Back this way again? Keep your eyes open." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Crypt fiends have armour enough for several hunters. Bring me thirty useful parts and I'll show you what I mean." },
+        { id = "h_return", when = { metBefore = true }, text = "Take a look at the way these plates overlap. Can you see the seam from there?" },
+      },
+      again = { { id = "h_again", text = "I can spare a moment." }, { id = "h_more", text = "Keep to this side where I can see you." } },
+      choices = {
+        { text = "What's worth bringing back?", next = "detail" },
+        { text = "Where do the hunters stand here?", next = "place" },
+        { text = "Can you tell how many are coming?", next = "story" },
+        { text = "My bowstring catches on the guard.", next = "closer", when = { class = "HUNTER" } },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Look for the hard curved pieces. You want the shell to slide over the next plate when you draw a bow." } },
+      choices = {
+        { text = "Is that how you make Cryptstalker armour?", next = "more" },
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Far enough out to hear the digging before the ground gives way. You'll spot the sentries if you look along the ridges." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "I've learned to count the silences. When the first fiend stops digging you can hear the next one behind it." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "It's a start. For a particular piece we'll need something more from inside Naxxramas." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Turn your elbow a little and draw again. If it still catches I'll know where to trim the plate." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "You'll have to ask somebody off duty." } } },
+}
+
+-- Mataus the Wrathcaster — Plagueheart Robe
+P:NPC {
+  key = "road_mataus_the_wrathcaster", id = TODO_NPC("Mataus the Wrathcaster"), name = "Mataus the Wrathcaster",
+  title = "The Scarlet Crusade", role = "questgiver", tier = "quest",
+  impression = {
+    first = "The candle flame leans away from his sleeve.",
+    third = "{name} spoke with Mataus the Wrathcaster.",
+  },
+  greetings = {
+    { id = "g_first", text = "Do you expect the Scarlet Crusade to turn down a weapon because it frightens us?" },
+    { id = "g_back", when = { metBefore = true }, text = "You venture here again, mortal?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Do you expect the Scarlet Crusade to turn down a weapon because it frightens us? Come, look at the work of a warlock." },
+        { id = "h_return", when = { metBefore = true }, text = "Draw nearer if you've come to talk about the Plagueheart work. Mind the candle." },
+      },
+      again = { { id = "h_again", text = "Speak while you may." }, { id = "h_more", text = "I await your question." } },
+      choices = {
+        { text = "What work do you do here?", next = "detail" },
+        { text = "Do the others approve?", next = "place" },
+        { text = "Can you guard against the cold?", next = "story" },
+        { text = "Would you trust a demon at your back?", next = "closer", when = { class = "WARLOCK" } },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I prepare the Plagueheart vestments. The cloth comes out of Naxxramas steeped in things most tailors would flee." } },
+      choices = {
+        { text = "Is it safe to wear?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Leopold looks at my hands when we speak. As long as his arrows fly straight he may stare all he likes." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Ask me about the Ice Guard. A man facing the frost of the necropolis has little use for a thicker cloak." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "After I've finished with it, yes. Until then keep your gloves on." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "I prefer it where I can see both its hands. You might consider the same arrangement." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That knowledge is denied you." } } },
+}
+
+-- Dispatch Commander Metz — They Call Me "The Rooster"
+P:NPC {
+  key = "event_dispatch_commander_metz", id = TODO_NPC("Dispatch Commander Metz"), name = "Dispatch Commander Metz",
+  title = "The Argent Dawn", role = "questgiver", tier = "quest",
+  impression = {
+    first = "His orders are stacked in order of departure.",
+    third = "{name} spoke with Dispatch Commander Metz.",
+  },
+  greetings = {
+    { id = "g_first", text = "If you've come for a craftsman's writ, have your Argent Dawn Valor Token ready." },
+    { id = "g_back", when = { metBefore = true }, text = "Good to see you made it back in one piece." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "If you've come for a craftsman's writ, have your Argent Dawn Valor Token ready. The next dispatch goes out shortly." },
+        { id = "h_return", when = { metBefore = true }, text = "There you are. The ink's still wet on the latest dispatch." },
+      },
+      again = { { id = "h_again", text = "What else do you need to know?" }, { id = "h_more", text = "Speak up while I have a moment." } },
+      choices = {
+        { text = "What's on a writ?", next = "detail" },
+        { text = "Who calls you the Rooster?", next = "place" },
+        { text = "How does a message get through?", next = "story" },
+        { text = "Where do you want the token?", next = "closer", when = { questActive = TODO_QUEST("They Call Me \"The Rooster\"") } },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "A request for goods the front needs and a count of how many. Read it before you start buying materials." } },
+      choices = {
+        { text = "What if I don't know the trade?", next = "more" },
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Ask the poor sods I wake to make the first delivery of the morning." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Two riders take different roads. I sleep better on the nights both come home." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Find someone who does. The whole point of a dispatch is to put work in the right hands." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "On the corner of the map, if you please. The wind keeps trying to take Eastwall Tower." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "The Dawn has no report on that." } } },
+}
+
+-- Keeper of the Rolls — Light's Hope Chapel
+P:NPC {
+  key = "event_keeper_of_the_rolls", id = TODO_NPC("Keeper of the Rolls"), name = "Keeper of the Rolls",
+  title = "The Argent Dawn", role = "questgiver", tier = "quest",
+  impression = {
+    first = "A strip of black cloth marks an unfinished page.",
+    third = "{name} spoke with Keeper of the Rolls.",
+  },
+  greetings = {
+    { id = "g_first", text = "Give me a moment with this name." },
+    { id = "g_back", when = { metBefore = true }, text = "Good to see you made it back in one piece." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Give me a moment with this name. Two brothers came up from the south and I've only one account of the journey." },
+        { id = "h_return", when = { metBefore = true }, text = "I have your place in the book. What news shall I put beside your name?" },
+      },
+      again = { { id = "h_again", text = "What else do you need to know?" }, { id = "h_more", text = "Speak up while I have a moment." } },
+      choices = {
+        { text = "Are these the rolls of the Dawn?", next = "detail" },
+        { text = "Do you keep letters from the front?", next = "place" },
+        { text = "Who reads the black pages?", next = "story" },
+        { text = "I have the call to arms.", next = "closer", when = { questActive = TODO_QUEST("Light's Hope Chapel") } },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Everyone who answers our call has a place in them. I try to put the names of kin together." } },
+      choices = {
+        { text = "What happens when the other brother arrives?", next = "more" },
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Every one. A few words in a familiar hand can settle a question six formal reports leave open." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "I do, at evening. I like to think somebody might do the same for me." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "He'll find a blank line waiting. I always leave one until I know." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Let me see where they sent you from. A long road ends here for you today." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "The Dawn has no report on that." } } },
+}
+
+-- Commander Thomas Helleran — Shadows of Doom
+P:NPC {
+  key = "event_commander_thomas_helleran", id = TODO_NPC("Commander Thomas Helleran"), name = "Commander Thomas Helleran",
+  title = "The Argent Dawn", role = "questgiver", tier = "quest",
+  impression = {
+    first = "A dozen pins pierce the map of the front.",
+    third = "{name} spoke with Commander Thomas Helleran.",
+  },
+  greetings = {
+    { id = "g_first", text = "Look beneath the necropolis." },
+    { id = "g_back", when = { metBefore = true }, text = "Good to see you made it back in one piece." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Look beneath the necropolis. Every creature feeding power to those shards is a target we can reach." },
+        { id = "h_return", when = { metBefore = true }, text = "You've come back under your own power. That puts you ahead of half my scouts." },
+      },
+      again = { { id = "h_again", text = "What else do you need to know?" }, { id = "h_more", text = "Speak up while I have a moment." } },
+      choices = {
+        { text = "How do we strike something in the sky?", next = "detail" },
+        { text = "What should I bring back?", next = "place" },
+        { text = "What about the summoning circles?", next = "story" },
+        { text = "How will I know a Shadow of Doom?", next = "closer", when = { questActive = TODO_QUEST("Shadows of Doom") } },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Break the force gathered at a shard and watch the crystal weaken. Keep your people together when the cultists come." } },
+      choices = {
+        { text = "Will the cultists fight?", next = "more" },
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Ten Necrotic Runes from the invaders will tell me enough about the force you faced." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "A Shadow of Doom is more than a match for a lone recruit. Gather a company before you try to face one." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "They mean to repair the damage. Drive them off or you'll be fighting over the same patch of ground all night." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "When a cultist gives way to something that towers over the circle, you'll know. Have your shield ready." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "The Dawn has no report on that." } } },
+}
+
+-- Kriss Goldenlight
+P:NPC {
+  key = "road_kriss_goldenlight", id = TODO_NPC("Kriss Goldenlight"), name = "Kriss Goldenlight",
+  role = "citizen", tier = "service",
+  impression = {
+    first = "She scans the rise below the lodge.",
+    third = "{name} spoke with Kriss Goldenlight.",
+  },
+  greetings = {
+    { id = "g_first", text = "Give Aurora a little room to think." },
+    { id = "g_back", when = { metBefore = true }, text = "I know your step now, friend." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Give Aurora a little room to think. There's a great deal to remember when you look towards Quel'Lithien." },
+        { id = "h_return", when = { metBefore = true }, narr = "She scans the rise below the lodge.", text = "I know your step now, friend." },
+      },
+      again = { { id = "h_again", text = "What else brings you here?" }, { id = "h_more", text = "I am listening." } },
+      choices = {
+        { text = "What do you remember?", next = "detail" },
+        { text = "Why stay so close?", next = "place" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The sound of boots coming down the path to meet us. It was once possible to know every ranger by that sound." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "From farther away I find myself imagining the worst. Here at least I can see the road." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I would sooner keep silent than lead you astray." } } },
+}
+
+-- Davil Crokford
+P:NPC {
+  key = "road_davil_crokford", id = TODO_NPC("Davil Crokford"), name = "Davil Crokford",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "His shield bears the mark of the Silver Hand.",
+    third = "{name} spoke with Davil Crokford.",
+  },
+  greetings = {
+    { id = "g_first", text = "Darrowshire must hold long enough to get the families clear." },
+    { id = "g_back", when = { metBefore = true }, text = "Back this way again? Keep your eyes open." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Darrowshire must hold long enough to get the families clear. Find a place beside me if you have a shield." },
+        { id = "h_return", when = { metBefore = true }, narr = "His shield bears the mark of the Silver Hand.", text = "Back this way again? Keep your eyes open." },
+      },
+      again = { { id = "h_again", text = "I can spare a moment." }, { id = "h_more", text = "Keep to this side where I can see you." } },
+      choices = {
+        { text = "Where is the line weakest?", next = "detail" },
+        { text = "How long can we hold?", next = "place" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "At the turn between the houses. A man stepping back there can find his heel against a doorstep." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Long enough for one more family to get away. Ask me again after that." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "You'll have to ask somebody off duty." } } },
+}
+
+-- Bloodletter
+P:NPC {
+  key = "road_bloodletter", id = TODO_NPC("Bloodletter"), name = "Bloodletter",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "A dark blade trails through the dust.",
+    third = "{name} spoke with Bloodletter.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep out of my path." },
+    { id = "g_back", when = { metBefore = true }, text = "You venture here again, mortal?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep out of my path. There are still lights in the houses of Darrowshire." },
+        { id = "h_return", when = { metBefore = true }, narr = "A dark blade trails through the dust.", text = "You venture here again, mortal?" },
+      },
+      again = { { id = "h_again", text = "Speak while you may." }, { id = "h_more", text = "I await your question." } },
+      choices = {
+        { text = "What draws you to the houses?", next = "detail" },
+        { text = "Who calls you to battle?", next = "place" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The sound behind the doors. They think a little wood will keep the dead from hearing them." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "A voice that carries through the grave. Even now it drowns out the bells." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That knowledge is denied you." } } },
+}
+
+-- William Kielar
+P:NPC {
+  key = "road_william_kielar", id = TODO_NPC("William Kielar"), name = "William Kielar",
+  title = "Spectral Gryphon Master", role = "flightmaster", tier = "service",
+  impression = {
+    first = "The outlines of folded wings shimmer behind him.",
+    third = "{name} spoke with William Kielar.",
+  },
+  greetings = {
+    { id = "g_first", text = "Speak gently to the gryphons." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Speak gently to the gryphons. They still know the way from Plaguewood Tower even if the wind passes through their wings." },
+        { id = "h_return", when = { metBefore = true }, narr = "The outlines of folded wings shimmer behind him.", text = "I remember you. Come a little closer." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "Which towers can they reach?", next = "detail" },
+        { text = "What holds a rider in the saddle?", next = "place" },
+        { text = "Show me the flight paths.", next = "BUSINESS" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Tell me which post you need. Before we fly we'll see which towers are in friendly hands." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "The same trust that kept us aloft in life. Hold fast when the ground falls away and let the gryphon find the wind." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}

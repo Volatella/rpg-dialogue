@@ -51,7 +51,7 @@ P:Pool {
     { id = "ynarach_b1", text = "Listen to the wind in the grass. The ancestors are restless tonight." },
   },
   greetings = {
-    { id = "g_camp", text = "Camp Narache welcomes you. Walk tall here, as the Greatmother would have wanted." },
+    { id = "g_camp", text = "Camp Narache welcomes you. Walk tall here, as the Greatmother taught us." },
   },
   notice = {
     { id = "n_green", cat = "greenness", when = { maxLevel = 4 },
@@ -59,7 +59,7 @@ P:Pool {
   },
   react = { { id = "r_stealth", on = "stealth", text = "Who hides in the camp? If you're quilboar, you're a clever one." } },
   lines = {
-    { id = "l_default", text = "The quilboar came out of the hills and took the Greatmother from us. We don't forget, and we don't let them forget either." },
+    { id = "l_default", text = "We have braves watching the trail to the well. The Bristleback know that even our youngest walk it." },
     { id = "l_x_young", text = "Every young tauren of Mulgore walks through Camp Narache before the plains take them. We guard them until they are ready to guard themselves." },
     { id = "l_x_class", when = { class = "SHAMAN" }, text = "The young shaman come here to hear the earth for the first time. Listen well, and do not be afraid when it answers." },
       { id = "ynarach_l0", text = "Grull Hawkwind sets the Rites, and he is hard, but he is fair. Every brave of Mulgore has stood before him." },
@@ -70,7 +70,7 @@ P:Pool {
     { text = "Hunt the quilboar back into the hills.", next = "END", reply = "So the hunters say, and so they do, every season.", fx = { align = { honor = 1 } } },
     { text = "Guard the young, but don't hunt for vengeance.", next = "END", reply = "Wise words. Vengeance never filled a tauren's belly.", fx = { align = { honor = -1 } } },
     { text = "Earth Mother keep you.", next = "END", fx = { standing = { narache = 1 } } },
-   { text = "What happened to the Greatmother?", next = "END", reply = "Greatmother Hawkwind fell to the quilboar raiders, and the whole camp mourned. Her grandson Grull keeps her memory, and her bow." } },
+   { text = "Where can I find the Greatmother?", next = "END", reply = "Take the path southeast to the well. If you pass her on the way, offer to carry a pitcher." } },
   topics = {
     grull = { { id = "ynarach_tp_grull", text = "Grull Hawkwind sets the Rite of Strength. Do not argue with him, he enjoys it too much." } },
     red_cloud_mesa = { { id = "ynarach_tp_red_cloud_mesa", text = "Red Cloud Mesa is the first land every young tauren learns. It holds Camp Narache, and the old bones." } },

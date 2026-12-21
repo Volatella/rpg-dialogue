@@ -365,3 +365,68 @@ P:NPC {
     arthas = { { id = "yt_arthas", text = "The prince burned my city to save it. I still don't know whether to hate him or pity him." } },
   },
 }
+
+-- Elder Farwhisper — Farwhisper the Elder
+P:NPC {
+  key = "event_elder_farwhisper", id = TODO_NPC("Elder Farwhisper"), name = "Elder Farwhisper",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "The spirit speaks just above a whisper.",
+    third = "{name} paid respects to Elder Farwhisper.",
+  },
+  greetings = {
+    { id = "g_first", text = "Even in Stratholme a quiet word will carry through an open door." },
+    { id = "g_back", when = { metBefore = true }, text = "You remembered the way to me. Come and sit awhile." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Even in Stratholme a quiet word will carry through an open door. There were whole streets here where neighbours spoke that way." },
+        { id = "h_return", when = { metBefore = true }, text = "You have come back through Stratholme for a quiet word. I will remember that." },
+      },
+      again = { { id = "h_again", text = "The moon is still high enough for another tale." }, { id = "h_more", text = "What else would you carry with you?" } },
+      choices = {
+        { text = "What did they say?", next = "detail" },
+        { text = "Who keeps the festival in Moonglade?", next = "place" },
+        { text = "What can I leave in return?", next = "story" },
+        { text = "Who remembers the ones who fell without a banner?", next = "closer", when = { class = "WARRIOR" } },
+        { text = "May we meet again next year.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "One called down to ask if the bread was ready. Three houses away another voice asked her to save a loaf." } },
+      choices = {
+        { text = "What did you hear today?", next = "more" },
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "The Cenarion Circle welcomes the pilgrims there. Seek the Starsongs in Nighthaven when you have gathered your coins." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Keep your hands empty for the climb ahead. When you come to another pilgrim, offer one." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Your footsteps, and then your voice. I have waited a long time for the second sound." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "May we meet again next year.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "You do, warrior. You have brought them here among the honoured dead." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "May we meet again next year.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That memory belongs to another elder, child." } } },
+}

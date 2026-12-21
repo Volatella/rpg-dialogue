@@ -38,3 +38,9 @@ The Undercity's service people: no quests, little or no gossip in the game. Buil
 
 ## What they notice
 - Maulray: a hunter's named pet. Archibald: warriors' grip. Van Brunt, Killian, Crowe, Cromwell: skill in their own profession; Van Brunt and Edras: battered armour. Crowe: mages. Ward: stealth.
+
+## Sir Malory Wheeler (`uc_wheeler`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Sir_Malory_Wheeler) — Forsaken battlemaster of the Defilers in the Royal Quarter during the call to Arathi Basin.
+- Quests — No quest used. He leaves entry to the normal battlemaster interface.
+- Voice — Old courtesy applied to very dirty work. He notices fellow Forsaken and warriors. The objection to muddy boots is original.

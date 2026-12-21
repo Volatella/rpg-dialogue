@@ -844,3 +844,165 @@ P:NPC {
     _none = { { id = "tp_none", text = "That one's not for sale, an' the trouble is, I don't have it." } },
   },
 }
+
+-- Gnome Pit Boss
+P:NPC {
+  key = "tn_gnome_pit_boss", id = TODO_NPC("Gnome Pit Boss"), name = "Gnome Pit Boss",
+  race = "Gnome", gender = "male", bible = "bibles/thousandneedles.md", role = "questgiver", tier = "quest",
+  communities = { "mirage_raceway" }, temper = { "precise", "eager" }, values = { "craft", "ingenuity" },
+  notices = { "craft", "class" },
+  impression = {
+    first = "He times the crew by the fall of a spanner.",
+    third = "{name} met the Gnome Pit Boss, who times repairs on the Shimmering Flats.",
+  },
+  greetings = {
+    { id = "g_default", text = "Please step over the line. We've just got the footprints in the right places." },
+    { id = "g_back", when = { metBefore = true }, text = "Back in less time than it takes to change an axle, I hope!" },
+  },
+  notice = {
+    { id = "n_craft", cat = "craft", when = { profession = "Engineering" }, text = "Another engineer! Perhaps you can settle a question about the ideal distance between a mechanic and a spanner." },
+    { id = "n_class", cat = "class", when = { class = "MAGE" }, text = "If you conjure any water, please keep it well away from the timing marks. They're drawn in chalk." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "hello_default", text = "Fizzle wants a faster car. My crew can give him three more seconds without touching the engine, provided everybody puts the tools back exactly where they picked them up." },
+        { id = "hello_beer", when = { questActive = TODO_QUEST("Get the Gnomes Drunk") }, tags = { "news" }, text = "Is that stout for the crew? Excellent! We can drink a toast to our fastest wheel change, just as soon as I've recorded the time." },
+        { id = "hello_morning", when = { questDone = TODO_QUEST("Get the Gnomes Drunk") }, tags = { "news" }, text = "I've checked the clock twice since that toast. It seems to be ticking much louder than it used to." },
+      },
+      again = {
+        { id = "h_again1", text = "I can listen while I reset the clock." },
+        { id = "h_again2", text = "You have until the next practice stop." },
+      },
+      choices = {
+        { text = "Show me where the three seconds go.", next = "seconds" },
+        { text = "What does the salt do to the wheels?", next = "salt" },
+        { text = "The goblins look ready to start.", next = "rival" },
+        { text = "I'd put the spanners on a belt.", next = "tools", when = { profession = "Engineering" } },
+        { text = "I'll stay behind the line.", next = "END" },
+      },
+    },
+    seconds = {
+      lines = { { id = "seconds_default", text = "Drop a spanner from waist height. Before it hits the ground, the next pair of hands should be closing around a fresh one. Now do that six times." } },
+      choices = {
+        { text = "Who picks up the first one?", next = "drop" },
+        { text = "I can see how that adds up.", next = "BACK" },
+      },
+    },
+    drop = {
+      lines = { { id = "drop_default", text = "That's the clever part. It lands in a sling. The sling tips it into a tray, and the tray slides straight back to the first mechanic." } },
+      choices = {
+        { text = "What happens if the tray sticks?", next = "jam" },
+        { text = "Fizzle ought to see that.", next = "BACK" },
+      },
+    },
+    jam = {
+      lines = { { id = "jam_default", text = "Then I crawl under the car and fetch it. The three seconds are an average, you understand." } },
+      choices = {
+        { text = "I'll stand clear of the tray.", next = "BACK" },
+      },
+    },
+    salt = {
+      lines = { { id = "salt_default", text = "It packs itself into every little gap. We brushed the hubs clean yesterday and had enough left over to draw the line you're standing beside." } },
+      choices = {
+        { text = "I'll be careful where I step.", next = "BACK" },
+      },
+    },
+    rival = {
+      lines = { { id = "rival_default", text = "They always look ready. Pozzik sends a fellow out to polish the nose of the car while the rest are still arguing over which way the wheels turn." } },
+      choices = {
+        { text = "I'd better check on the other pit.", next = "BACK" },
+      },
+    },
+    tools = {
+      lines = { { id = "tools_default", text = "We tried that. A short mechanic leaning over a spinning wheel should have absolutely nothing dangling from a belt. I'll spare you the figures." } },
+      choices = {
+        { text = "The tray sounds safer.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    gnomeregan = { { id = "tp_gnomeregan", text = "We used to time the trip between workshops by the tram bells. I miss having a clock the whole city could hear." } },
+    _none = { { id = "tp__none", text = "We haven't tried that yet. Give me a pencil and about four heats." } },
+  },
+}
+
+-- Goblin Pit Boss
+P:NPC {
+  key = "tn_goblin_pit_boss", id = TODO_NPC("Goblin Pit Boss"), name = "Goblin Pit Boss",
+  race = "Goblin", gender = "male", bible = "bibles/thousandneedles.md", role = "questgiver", tier = "quest",
+  communities = { "mirage_raceway" }, temper = { "bold", "shrewd" }, values = { "profit", "speed" },
+  notices = { "craft", "class" },
+  impression = {
+    first = "He sells the same patch of paint twice.",
+    third = "{name} discussed the price of speed with the Goblin Pit Boss.",
+  },
+  greetings = {
+    { id = "g_default", text = "If you're standin' in the pit, pal, I need a wrench in your hand or a sponsor on your shirt." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are! I thought the gnomes had signed you while my back was turned." },
+  },
+  notice = {
+    { id = "n_craft", cat = "craft", when = { profession = "Engineering" }, text = "You look handy with a wrench. How do you feel about gettin' paid in tickets?" },
+    { id = "n_class", cat = "class", when = { class = "ROGUE" }, text = "Those are quick hands, friend. Use 'em on our wheels and keep 'em out of my till." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "hello_default", text = "See that little bare spot on the side of Pozzik's car? For a reasonable sum I can put your name there, big enough to read all the way across the Flats." },
+        { id = "hello_beer", when = { questActive = TODO_QUEST("Get the Goblins Drunk") }, tags = { "news" }, text = "You're bringing my crew stout and you don't want a single copper? Somebody get this fine customer a cup before they change their mind!" },
+        { id = "hello_after", when = { questDone = TODO_QUEST("Get the Goblins Drunk") }, tags = { "news" }, text = "Listen, pal, could you keep it down? I've got six mechanics asking for shade and a seventh trying to crawl under the salt." },
+      },
+      again = {
+        { id = "h_again1", text = "Make it quick, the paint's drying." },
+        { id = "h_again2", text = "Keep talking, pal. I can count copper by feel." },
+      },
+      choices = {
+        { text = "That spot already has a name on it.", next = "spot" },
+        { text = "Is that wheel meant to be over there?", next = "wheel" },
+        { text = "The gnomes have a new way to save time.", next = "rivals" },
+        { text = "I charge by the hour for repairs.", next = "wrench", when = { profession = "Engineering" } },
+        { text = "I'll leave you to the race.", next = "END" },
+      },
+    },
+    spot = {
+      lines = { { id = "spot_default", text = "That's the morning sponsor. Turn the plate over and you're looking at the afternoon rate. Now, how would you like to own the sunset?" } },
+      choices = {
+        { text = "Who can read a name at that speed?", next = "view" },
+        { text = "I'll pass on the sunset.", next = "BACK" },
+      },
+    },
+    view = {
+      lines = { { id = "view_default", text = "Everybody, if the engine goes. Last time we broke down in front of the stands the sponsor sent flowers." } },
+      choices = {
+        { text = "I'll think about it if you stall again.", next = "BACK" },
+      },
+    },
+    wheel = {
+      big = true,
+      lines = { { id = "wheel_default", text = "That depends. If it's ours, I'd appreciate a hand rolling it back. If it's Fizzle's, I can get a tidy sum for express delivery." } },
+      choices = {
+        { text = "I'd give it straight back. A race ought to be fair.", next = "BACK", reply = "Fine, fine, I'll waive the delivery fee. They'll still owe me for storage.", fx = { align = { honor = 1 } } },
+        { text = "Charge them double once the flag goes up.", next = "BACK", reply = "You ever thought about a career in management, pal?", fx = { align = { honor = -1 } } },
+        { text = "I'll take a look at the hub first.", next = "BACK" },
+      },
+    },
+    rivals = {
+      lines = { { id = "rivals_default", text = "Good for them. Every minute they spend explaining it to spectators is another minute I can sell those spectators a seat." } },
+      choices = {
+        { text = "I'll let them know you're grateful.", next = "BACK" },
+      },
+    },
+    wrench = {
+      lines = { { id = "wrench_default", text = "An hour? Buddy, if the car's still in the pit in an hour, you're gonna have to pay me rent." } },
+      choices = {
+        { text = "I suppose we can talk about a flat fee.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    steamwheedle = { { id = "tp_steamwheedle", text = "The Cartel likes a fast car, but they love a crowd with nowhere else to spend its money." } },
+    _none = { { id = "tp__none", text = "I could find out for a small fee, but you'd get a better price asking around yourself." } },
+  },
+}

@@ -1,6 +1,7 @@
 # Winterspring  (keys: vizzie, umi, gregor, donova, mauari, legacki, felnok, jessica, malyfous, storm, yugrek, maethrya)
 
 ## Sources
+- [The Matron Protectorate](https://warcraft.wiki.gg/wiki/The_Matron_Protectorate) and [Wrath of the Blue Flight](https://warcraft.wiki.gg/wiki/Wrath_of_the_Blue_Flight_%282%29) — Haleh can read Awbee's scale and direct the player to Jeziba in Andorhal. The faint voice is an authored detail from Awbee's conversation in Blackrock Spire.
 - https://warcraft.wiki.gg/wiki/Everlook (Steamwheedle Cartel trading post at Winterspring's crossroads; no formal leader; Argent Dawn sends Gregor Greystone; Everlook Bruiser guards; Classic NPCs Gregor Greystone, Jessica Redpath, Storm Shadowhoof)
 - https://warcraft.wiki.gg/wiki/Innkeeper_Vizzie (female goblin innkeeper in Everlook; afraid of insects; playful)
 - https://warcraft.wiki.gg/wiki/Umi_Rumplesnicker (female goblin engineering trainer in Everlook; playful, whimsical, scatterbrained, mischievous; Are We There, Yeti? (three parts): build a Mechanical Yeti from gathered parts and frighten goblin friends with it; A Yeti of Your Own for engineers)

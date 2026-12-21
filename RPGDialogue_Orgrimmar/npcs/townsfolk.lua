@@ -2233,3 +2233,69 @@ P:NPC {
     _none = { { id = "tp_none", text = "Dat one be a mystery to me, mon. Ask the beasts, maybe; they know more than they say." } },
   },
 }
+
+-- Sergeant Ba'sha
+P:NPC {
+  key = "og_basha", id = TODO_NPC("Sergeant Ba'sha"), name = "Sergeant Ba'sha", title = "Accessories Quartermaster",
+  race = "Orc", gender = "female", bible = "bibles/townsfolk.md", role = "vendor", tier = "service",
+  communities = { "orgrimmar" }, temper = { "brisk", "proud" }, values = { "honor", "discipline" },
+  notices = { "craft", "class" },
+  impression = {
+    first = "She looks for the repairs on a tabard first.",
+    third = "{name} met Sergeant Ba'sha, who inspects the Horde's colours with a practised eye.",
+  },
+  greetings = {
+    { id = "g_default", text = "If you want to try a tabard, take your shoulders off first. The plates, {class}." },
+    { id = "g_back", when = { metBefore = true }, text = "Back for another look? Pick it up by the hem this time." },
+  },
+  notice = {
+    { id = "n_craft", cat = "craft", when = { profession = "Tailoring" }, text = "A tailor can tell me how well the cloth will take a patch. That's the part I'm interested in." },
+    { id = "n_class", cat = "class", when = { class = "WARRIOR" }, text = "A warrior who wears spikes on both shoulders had better know someone with a needle." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = { { id = "hello_default", text = "Every recruit wants the colours bright enough for the Warchief to see from his hall. By the second campaign they're asking me how to get old blood out of red cloth." } },
+      again = {
+        { id = "h_again1", text = "I've a few stitches left to finish." },
+        { id = "h_again2", text = "Hold that corner down while we talk." },
+      },
+      choices = {
+        { text = "You kept the torn one.", next = "patch" },
+        { text = "How do you keep an insignia close in a fight?", next = "insignia" },
+        { text = "I could put a finer stitch in that.", next = "sew", when = { profession = "Tailoring" } },
+        { text = "Show me what you have, Sergeant.", next = "BUSINESS" },
+        { text = "For the Horde.", next = "END" },
+      },
+    },
+    patch = {
+      lines = { { id = "patch_default", text = "See the black thread? A troll put that in. The leather behind it is tauren work. The last fellow to wear it was an orc who couldn't sew a sack shut." } },
+      choices = {
+        { text = "Which of them owned it?", next = "wear" },
+        { text = "That's a fine piece of work.", next = "BACK" },
+      },
+    },
+    wear = {
+      lines = { { id = "wear_default", text = "Each one in turn. I'd put it on the next grunt myself if I could find an inch of the original cloth to sew his name into." } },
+      choices = {
+        { text = "It's earned its rest.", next = "BACK" },
+      },
+    },
+    insignia = {
+      lines = { { id = "insignia_default", text = "Put it where either hand can find it without looking. Now close your eyes and try it. It's a long reach when there's a shield in the way." } },
+      choices = {
+        { text = "I'll practise with my shield on.", next = "BACK" },
+      },
+    },
+    sew = {
+      lines = { { id = "sew_default", text = "You could. Leave the black ones where they are, though. That troll had two fingers to work with and he made every stitch hold." } },
+      choices = {
+        { text = "I won't touch a thread.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    horde = { { id = "tp_horde", text = "I can tell how far the Horde has marched by the dust in a single hem." } },
+    _none = { { id = "tp__none", text = "I know what the army wears. You'll need another sergeant for the rest." } },
+  },
+}

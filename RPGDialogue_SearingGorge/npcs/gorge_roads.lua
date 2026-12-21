@@ -232,3 +232,111 @@ P:NPC {
     _none = { { id = "tp_none", text = "I couldnae tell ye. Ask me about stones, or the Dark Irons." } },
   },
 }
+
+-- Elder Ironband — Ironband the Elder
+P:NPC {
+  key = "road_elder_ironband", id = TODO_NPC("Elder Ironband"), name = "Elder Ironband",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "A ghostly thumb measures the width of a band.",
+    third = "{name} paid respects to Elder Ironband.",
+  },
+  greetings = {
+    { id = "g_first", text = "A barrel hoop from the Gorge once held all my worldly goods together." },
+    { id = "g_back", when = { metBefore = true }, text = "Aye, I know that step. Come closer to the light." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "A barrel hoop from the Gorge once held all my worldly goods together. The iron has lasted longer than I have." },
+        { id = "h_return", when = { metBefore = true }, text = "Aye, that's the same iron hoop. They made them to last in those days." },
+      },
+      again = { { id = "h_again", text = "An old stone has a tale or two left in it." }, { id = "h_more", text = "Ask away while the lanterns burn." } },
+      choices = {
+        { text = "What was in the barrel?", next = "detail" },
+        { text = "Who keeps the festival in Moonglade?", next = "place" },
+        { text = "Why return at the new year?", next = "story" },
+        { text = "Could a spell preserve your voice?", next = "closer", when = { class = "MAGE" } },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "My hammers, my bedding and a particularly fine cheese. By journey's end the bedding had taken on the flavour." } },
+      choices = {
+        { text = "Did the cheese survive?", next = "more" },
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "The Cenarion Circle welcomes the pilgrims there. Seek the Starsongs in Nighthaven when you have gathered your coins." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "The living are forever rushing on to tomorrow. At the turn of the year a few of you look back." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Aye, though I never got the dents from the hammers out of it." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Learn the tale and tell it in your own voice. I would like to hear what you make of it." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Even a long life leaves a few mysteries." } } },
+}
+
+-- Slave Worker
+P:NPC {
+  key = "road_slave_worker", id = TODO_NPC("Slave Worker"), name = "Slave Worker",
+  role = "worker", tier = "service",
+  impression = {
+    first = "Raw wrists show beneath a layer of soot.",
+    third = "{name} spoke with Slave Worker.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep your voice low." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep your voice low. If the overseer hears two people talking he'll expect the work of two picks." },
+        { id = "h_return", when = { metBefore = true }, narr = "Raw wrists show beneath a layer of soot.", text = "I remember you. Come a little closer." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "How long have you been down here?", next = "detail" },
+        { text = "Can you get out with a cart?", next = "place" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I used to count the carts that went up full. After a while I started counting the ones that came back empty instead." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "They check the loads at the top. Look at me when I say that, please, and keep your eyes off the cart." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}

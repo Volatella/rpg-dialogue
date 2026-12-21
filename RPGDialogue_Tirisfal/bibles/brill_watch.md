@@ -32,3 +32,9 @@ Never says: anything of Varimathras's later betrayal or what the New Plague is r
 - Burgess: rings go to the Undercity in a box and Varimathras looks at each; he may have known Crusaders in life.
 - Linnea: she was one of the mindless "out east" before Brill was retaken; burning Balnir was refused because "the Crusade burns farms and we don't"; Scourge slip through the woods south of the wall and along the river. Her post's exact place is left vague (retail puts her at a Cataclysm-era waystation).
 - Zealot: the apothecaries bring a new potion every few days; a sister at the monastery.
+
+## Deathguard Gavin (`tir_gavin`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Deathguard_Gavin) — Forsaken guard giving directions in Brill.
+- Quests — No Classic quest used. Avoid later prisoner scenes and speculation about his family.
+- Voice — Old civic manners turned to dry amusement. He notices the newly risen and late arrivals. The altered directions are original.

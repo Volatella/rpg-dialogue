@@ -863,573 +863,6 @@ P:NPC {
   },
 }
 
--- Elder Dreamseer: an ancestor spirit honoured during the Lunar Festival. In Classic he keeps his vigil in Gadgetzan, Tanaris, far from the plains.
-P:NPC {
-  key = "mul_elder_dreamseer", id = 15586, name = "Elder Dreamseer", gender = "male",
-  role = "questgiver", tier = "quest",
-  temper = { "serene", "patient" }, values = { "ancestors", "tradition" },
-  notices = { "race", "travel" },
-  impression = {
-    first = "His eyes are half shut, as if he is listening to something far away.",
-    third = "{name} paid respects to Elder Dreamseer, an elder spirit honoured at the Lunar Festival.",
-  },
-  greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the dreamer returns to the dreamer. I dreamed of you again, young one, and in the dream you were welcome here." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Dreamer, you return. I saw you in a dream, but it was not a kind one, so speak, and we will see whether it was true." },
-    { id = "g_default", text = "Ah, a dreamer comes to the dreamer. Sit, if the wind allows it, and tell me what you have seen." },
-    { id = "g_festival", when = { holiday = "lunar" }, text = "The new moon of the year has risen over the dunes, dreamer, and it has carried me back among the living. You came a long way through the sand to find an old seer, and I dreamed that you would." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back, which I dreamed you might. The dreams are not always wrong." },
-    { id = "g_done", when = { questDone = TODO_QUEST("Dreamseer the Elder") }, text = "Your respect has been paid, and my coin rests with you. May your sleep be kind tonight." },
-  },
-  notice = {
-    { id = "n_race", cat = "race", when = { race = "Tauren" }, text = "The Earth Mother sends you dreams too, child, whether you listen to them or not." },
-  },
-  start = "hello",
-  nodes = {
-    hello = {
-      narr = "The spirit tilts his great head, as if something only he can hear has spoken.",
-      lines = { { id = "h_default", text = "I am Elder Dreamseer, and in life I read the dreams of my people for the signs the Earth Mother gave them. Now, for a few nights in the new year, I am the one who visits their sleep." } },
-      again = { { id = "h_again", text = "I am listening, dreamer, even when my eyes are closed." } },
-      choices = {
-        { text = "Can dreams be trusted, Elder?", next = "ds_trust" },
-        { text = "Who were you, in life?", next = "life" },
-        { text = "What is the Lunar Festival, Elder?", next = "festival" },
-        { text = "I have come to pay my respects.", next = "respects" },
-        { text = "The spirits speak to me as well, Elder.", next = "kin", when = { class = "SHAMAN" } },
-        { text = "Tell me something no one remembers.", next = "ymem" },
-        { text = "Should the elders be remembered forever?", next = "yforget" },
-        { text = "What happens when the festival ends?", next = "ymoon" },
-        { text = "Do you dream, even now?", next = "w7_dream" },
-        { text = "Rest well, Elder.", next = "END" },
-      },
-    },
-    ds_trust = {
-      lines = {
-        { id = "dst_default", narr = "The spirit smiles, and the sand at his hooves stirs in a breeze that isn't there.", text = "Dreams never lie, young one. But they rarely tell the truth plainly, either. A dream of fire may mean a war, or a hearth, or only that you slept too near the coals. The dream is honest. The dreamer is the one who gets it wrong." },
-      },
-      choices = {
-        { text = "What did you dream of me?", next = "ds_tr_me" },
-        { text = "How do you know which meaning is true?", next = "ds_tr_how" },
-        { text = "Dreams are the Earth Mother's voice. Heed them.", next = "ds_tr_heed", fx = { align = { order = 1 } } },
-        { text = "Dreams are just dreams. Trust what you can see.", next = "ds_tr_see", fx = { align = { order = -1 } } },
-        { text = "Let me ask you about something else.", next = "BACK" },
-      },
-    },
-    ds_tr_me = {
-      lines = {
-        { id = "dstm_default", text = "A road through tall grass, and you walking it alone, and then not alone. I do not know who joined you. Perhaps you will tell me, next festival." },
-      },
-      choices = {
-        { text = "I'll come back and tell you.", next = "BACK", reply = "Good. An old spirit likes to know how his dreams end.", fx = { affinity = 1 } },
-        { text = "I'd like to talk about something else.", next = "BACK" },
-      },
-    },
-    ds_tr_how = {
-      lines = {
-        { id = "dsth_default", text = "You wait. The true meaning reveals itself in time, usually just after it would have been useful. That is the great joke of dreaming. The Earth Mother has a fine sense of humor." },
-      },
-      choices = {
-        { text = "That's frustrating.", next = "BACK", fx = { affinity = 1 } },
-        { text = "I have another question for you.", next = "BACK" },
-      },
-    },
-    ds_tr_heed = {
-      lines = {
-        { id = "dsthe_default", narr = "He nods, pleased.", text = "The world will speak to you more than you knew. Keep a stone by your bed, and hold it when you wake, so you remember what you saw before the morning steals it." },
-      },
-      choices = {
-        { text = "I'll try that.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Can we turn to something else?", next = "BACK" },
-      },
-    },
-    ds_tr_see = {
-      lines = {
-        { id = "dsts_default", text = "Ha! A practical one. That is no bad thing. But one night you will dream something you cannot explain, and it will come true, and you will remember an old spirit in the desert who told you so." },
-      },
-      choices = {
-        { text = "We'll see.", next = "BACK" },
-        { text = "Let me take this in another direction.", next = "BACK" },
-      },
-    },
-    w7_dream = {
-      lines = {
-        { id = "w7_dream_l1", text = "Always, dreamer. The dead dream more than the living, I think, because we have nothing else to do. I dream of the herds crossing the Barrens, and of young ones I never met, and lately of a great dark tree whose roots go down into fire." },
-      },
-      choices = {
-        { text = "What does the tree mean?", next = "w7_dream2" },
-        { text = "Dreams are only dreams.", next = "w7_dream3" },
-        { text = "Let me ask you about something else, Elder.", next = "BACK" },
-      },
-    },
-    w7_dream2 = {
-      lines = {
-        { id = "w7_dream2_l1", text = "I do not know, and I have stopped pretending to. In life I would have read it for the chieftain and given him an answer. In death I have learned that some dreams are only questions, and the honest seer leaves them so." },
-        { id = "w7_dream2_l2", when = { class = { "SHAMAN", "DRUID" } }, text = "I do not know. You walk with the spirits, so perhaps you will dream it too, someday. If you do, do not hurry to read it. Some dreams wait years to be understood." },
-      },
-      choices = {
-        { text = "I'll remember it.", next = "BACK", reply = "Remember it softly. Dreams do not like to be held too tight." },
-        { text = "I had something else on my mind.", next = "BACK" },
-      },
-    },
-    w7_dream3 = {
-      lines = {
-        { id = "w7_dream3_l1", text = "So the young shaman tell me, and they may be right. But they still wake in the night and wonder." },
-      },
-      choices = {
-        { text = "Can we turn to something else?", next = "BACK" },
-      },
-    },
-    life = {
-      lines = { { id = "l_default", text = "In the old tribes I was a seer, and the hunters came to me before a long hunt to know if the herd would run true. I saw the coming of the green-skinned strangers in a dream long before Cairne ever met their Warchief." } },
-      choices = {
-        { text = "And what holds you here now?", next = "holds" },
-        { text = "Can we turn to something else?", next = "BACK" },
-      },
-    },
-    holds = {
-      lines = { { id = "ho_default", text = "The dreams hold me, child, and the ones who still dream of me. When a tauren wakes and remembers an old voice telling them to be careful, that was probably me." } },
-      choices = {
-        { text = "The old ways deserve honour. I'm glad they're kept.", next = "BACK", reply = "You will dream well, child. The old ways are only dreams that many people agreed to keep.", fx = { align = { order = 1 } } },
-        { text = "The dead should rest. The living make their own way.", next = "BACK", reply = "The living dream of us whether they mean to or not. Ask your own sleep tonight and see.", fx = { align = { order = -1 } } },
-      },
-    },
-    festival = {
-      lines = { { id = "f_default", text = "The Lunar Festival marks the turning of the year, when Mu'sha's light is full and the veil between the living and their elders is thin. We are honoured with lanterns and red envelopes, and in return we offer what wisdom we kept." } },
-      choices = {
-        { text = "Is it true the elders all gather in Moonglade?", next = "moonglade" },
-        { text = "Let me take this in another direction.", next = "BACK" },
-      },
-    },
-    moonglade = {
-      lines = { { id = "m_default", text = "In Moonglade the druids light the great festival, and the Moonclaw sleep there under the moon. Every elder who is honoured feels the pull of it, the way a herd feels the rain coming." } },
-      choices = { { text = "Then I'll look for you there. Something else.", next = "BACK" } },
-    },
-    respects = {
-      lines = { { id = "r_default", text = "Your respect is a good dream, and I thank you for it. Take this coin of my line, and when you are troubled, remember that an old seer once thought kindly of you." } },
-      choices = {
-        { text = "Your memory will be kept, Elder.", next = "END", fx = { affinity = 1 } },
-        { text = "Something else first.", next = "BACK" },
-      },
-    },
-    kin = {
-      lines = { { id = "k_default", text = "Then we are of one craft, shaman. Listen most when they are quietest, because a spirit that shouts is usually lying." } },
-      choices = { { text = "I'll remember that. Something else.", next = "BACK" } },
-    },
-  
-    ymem = {
-      lines = {
-        { id = "yelderd_ymem_d", text = "I dreamed once of a great tree burning, and of a people who walked out of the fire with green skin and wolves at their side. I told the elders, and they laughed. Then the orcs came, and Thrall with them." },
-        { id = "yelderd_ymem_v0", when = { race = "Tauren" }, text = "I dreamed once of a great tree burning, and of a people who walked out of the fire with green skin and wolves at their side. You carry the same blood, child, so carry the memory for me as well." },
-      },
-      choices = {
-        { text = "I have another question for you.", next = "BACK" },
-      },
-    },
-    yforget = {
-      lines = {
-        { id = "yelderd_yforget_d", text = "There are young shaman who say dreams are only dreams, and that the old seers spoke too much of things they could not prove. Others say the dreams are the Earth Mother's own voice." },
-      },
-      choices = {
-        { text = "Remember them. The elders guide the living.", next = "BACK", reply = "A little longer in your waking, then, and gladly. You have given an old dreamer a reason to stay.", fx = { align = { light = 1 } } },
-        { text = "Let the dead go. The young need room to grow.", next = "BACK", reply = "Perhaps. But every dream the young have was dreamed first by someone older, child, and they do not know whose sleep they borrow.", fx = { align = { light = -1 } } },
-        { text = "Can we turn to something else?", next = "BACK" },
-      },
-    },
-    ymoon = {
-      lines = {
-        { id = "yelderd_ymoon_d", text = "When the festival ends, I sink back into the long dream, where the living are only shapes on the edge of sleep. Each year I dream that someone will wake me, and each year I wonder whether the dream will be true." },
-      },
-      choices = {
-        { text = "Can we turn to something else?", next = "BACK" },
-      },
-    },
-  },
-  topics = {
-    dreams = { { id = "yelderd_tp_dreams", text = "Dreams are the Earth Mother speaking slowly, for she knows we are slow to listen." } },
-    thrall = { { id = "yelderd_tp_thrall", text = "I dreamed of him before he came. A green-skinned chieftain with a hammer, and a storm at his back." } },
-
-    _none = { { id = "tp_none", text = "I have not dreamed of that, child. Ask me again after you have slept." } },
-  },
-}
-
--- Elder Skyseer: an ancestor spirit honoured during the Lunar Festival. In Classic he stands at Freewind Post, high on the mesas of Thousand Needles.
-P:NPC {
-  key = "mul_elder_skyseer", id = 15584, name = "Elder Skyseer", gender = "male",
-  role = "questgiver", tier = "quest",
-  temper = { "serene", "patient" }, values = { "ancestors", "tradition" },
-  notices = { "race", "travel" },
-  impression = {
-    first = "He keeps looking upward, as if counting the stars.",
-    third = "{name} paid respects to Elder Skyseer, an elder spirit honoured at the Lunar Festival.",
-  },
-  greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've come back to read the sky with me! Sit, {class}, and let an old seer show you the stars he loved best." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned, {class}. The sky is wide enough for both of us, I suppose, but I'll ask you to look up quietly this time." },
-    { id = "g_default", text = "The sky is wide tonight, and every star in it is an old friend. Come, look up with me, {class}." },
-    { id = "g_festival", when = { holiday = "lunar" }, text = "The new moon hangs over the needles tonight, {class}, as bright as I ever saw it from the plains. The festival has brought me back to read one more sky, and I am glad you came to read it with me." },
-    { id = "g_back", when = { metBefore = true }, text = "We meet again under the same sky. It changes less than the living, which is a comfort." },
-    { id = "g_done", when = { questDone = TODO_QUEST("Skyseer the Elder") }, text = "Already you have honoured me, and my coin is yours. Look up when you are lost." },
-  },
-  notice = {
-    { id = "n_race", cat = "race", when = { race = "NightElf" }, text = "A child of the moon atop the mesas of Freewind Post? The festival makes strange and welcome neighbours." },
-  },
-  start = "hello",
-  nodes = {
-    hello = {
-      narr = "He lifts one ghostly hand and traces a line between two stars.",
-      lines = { { id = "h_default", text = "I am Elder Skyseer, and I watched the sky over Mulgore for all of my long life. I read the weather for the hunters and the seasons for the planters, and now I come back each year to see if the stars have kept their places." } },
-      again = { { id = "h_again", text = "Stars will wait for us, {class}." } },
-      choices = {
-        { text = "What do you read in the stars, Elder?", next = "sy_stars" },
-        { text = "Who were you, in life?", next = "life" },
-        { text = "What is the Lunar Festival, Elder?", next = "festival" },
-        { text = "I have come to pay my respects.", next = "respects" },
-        { text = "My grandmother read the sky as you did.", next = "kin", when = { race = "Tauren" } },
-        { text = "Tell me something no one remembers.", next = "ymem" },
-        { text = "Should the elders be remembered forever?", next = "yforget" },
-        { text = "What happens when the festival ends?", next = "ymoon" },
-        { text = "Which star did you love most?", next = "w7_star" },
-        { text = "Rest well, Elder.", next = "END" },
-      },
-    },
-    sy_stars = {
-      lines = {
-        { id = "sys_default", narr = "He tilts his great head back, and his clouded eyes fix on the darkening sky.", text = "The same things every seer reads, {class}. When to move the herds, when the rains will come, when a calf will be born strong. The stars are not prophecy. They are a calendar, written by the Earth Mother in a very large hand." },
-      },
-      choices = {
-        { text = "So the stars don't tell the future?", next = "sy_st_future" },
-        { text = "Which star is your favorite?", next = "sy_st_fav" },
-        { text = "The heavens are a sign. Read them and obey.", next = "sy_st_obey", fx = { align = { order = 1 } } },
-        { text = "The stars only show what is. Our choices are our own.", next = "sy_st_choice", fx = { align = { order = -1 } } },
-        { text = "Let me ask you about something else.", next = "BACK" },
-      },
-    },
-    sy_st_future = {
-      lines = {
-        { id = "syst_default", text = "Only the near future, and only the weather. Anyone who tells you the stars foretell kings and wars is selling you something, usually a charm. I never sold a charm in my life, and I died poor, which is how you know I was honest." },
-      },
-      choices = {
-        { text = "Ha! A fair test.", next = "BACK", reply = "The only one that never fails.", fx = { affinity = 1 } },
-        { text = "I'd like to talk about something else.", next = "BACK" },
-      },
-    },
-    sy_st_fav = {
-      lines = {
-        { id = "syfv_default", text = "That one, low in the east. The calf-star, my mother called it, because it rises when the spring calves are born. I watched for it every year of my life. Now I watch for it every year of my death, too." },
-      },
-      choices = {
-        { text = "That's a lovely thing to watch for.", next = "BACK", fx = { affinity = 1 } },
-        { text = "I have another question for you.", next = "BACK" },
-      },
-    },
-    sy_st_obey = {
-      lines = {
-        { id = "syso_default", narr = "He chuckles softly.", text = "Obey? The stars give no orders, {class}. They only tell the time. But a hunter who ignores the time is a hungry hunter, so perhaps that is the same thing." },
-      },
-      choices = {
-        { text = "Perhaps it is.", next = "BACK" },
-        { text = "Can we turn to something else?", next = "BACK" },
-      },
-    },
-    sy_st_choice = {
-      lines = {
-        { id = "sysc_default", text = "Yes. The sky tells you the season. What you do in it is yours alone. That is what my mother taught me, and it is the only teaching I ever needed." },
-      },
-      choices = {
-        { text = "Good teaching.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Let me take this in another direction.", next = "BACK" },
-      },
-    },
-    w7_star = {
-      lines = {
-        { id = "w7_star_l1", text = "The red one low in the south, which the planters called the Seed Star, because when it rose at dusk it was time to put seed in the ground. I watched for it every spring of my life, and the tribe planted by my word." },
-      },
-      choices = {
-        { text = "Is it still there?", next = "w7_star2" },
-        { text = "You'd trust a star over the weather?", next = "w7_star3" },
-        { text = "Let's speak of something else, Elder.", next = "BACK" },
-      },
-    },
-    w7_star2 = {
-      lines = {
-        { id = "w7_star2_l1", text = "Still there, {class}, and it rises over these needles a little later than it did over Mulgore. Look for it at dusk in the spring, and when you see it, you will know what an old seer saw, and the planters will be glad." },
-        { id = "w7_star2_l2", when = { race = "Tauren" }, text = "Every spring. Your grandmother would have watched for it too. When you see it next spring, look for it the way she did, and tell your herd the planting has begun." },
-      },
-      choices = {
-        { text = "I'll look for it.", next = "BACK", reply = "Do, and say my name when you see it. That is all an elder asks." },
-        { text = "Let's speak of something else for a moment.", next = "BACK" },
-      },
-    },
-    w7_star3 = {
-      lines = {
-        { id = "w7_star3_l1", text = "The weather changes, but the stars keep their appointments. A wise planter listens to both, and trusts the star a little more." },
-      },
-      choices = {
-        { text = "Can we turn to something else?", next = "BACK" },
-      },
-    },
-    life = {
-      lines = { { id = "l_default", text = "I read the clouds and the stars for my tribe, and when the rain would come and when it would not. A tauren who knows the sky knows when to move the herd, and that kept many of us alive in the dry years." } },
-      choices = {
-        { text = "And what holds you here now?", next = "holds" },
-        { text = "Can we turn to something else?", next = "BACK" },
-      },
-    },
-    holds = {
-      lines = { { id = "ho_default", text = "The sky holds me, the same as it holds everything. When the living look up at night and feel small, they are looking where I spent my life." } },
-      choices = {
-        { text = "The old ways deserve honour. I'm glad they're kept.", next = "BACK", reply = "Good. The stars are the oldest tradition of all, and they never once forgot their places.", fx = { align = { order = 1 } } },
-        { text = "The dead should rest. The living make their own way.", next = "BACK", reply = "The young always say so, until they need to know when the rain is coming. Then they come looking for an old skywatcher.", fx = { align = { order = -1 } } },
-      },
-    },
-    festival = {
-      lines = { { id = "f_default", text = "We mark the new year by the moon, and the turning of the sky's great wheel. The living honour their elders, set off bright fireworks to frighten away the dark, and remember that they are part of something older than themselves." } },
-      choices = {
-        { text = "Tell me about the gathering in Moonglade.", next = "moonglade" },
-        { text = "Can we turn to something else?", next = "BACK" },
-      },
-    },
-    moonglade = {
-      lines = { { id = "m_default", text = "Moonglade is where the sky comes closest to the earth, or so it seems to me. Elune's light falls on the festival there, and the elders of every people are called to it." } },
-      choices = { { text = "Then I'll look for you there. Something else.", next = "BACK" } },
-    },
-    respects = {
-      lines = { { id = "r_default", text = "Then I give you my thanks and the coin of my line. Look for my star on a clear night; I will not tell you which one it is." } },
-      choices = {
-        { text = "Your memory will be kept, Elder.", next = "END", fx = { affinity = 1 } },
-        { text = "Something else first.", next = "BACK" },
-      },
-    },
-    kin = {
-      lines = { { id = "k_default", text = "Then she and I would have argued about the clouds for hours, and enjoyed every moment. Honour her tonight as you honour me." } },
-      choices = { { text = "I'll remember that. Something else.", next = "BACK" } },
-    },
-  
-    ymem = {
-      lines = {
-        { id = "yesk_ymem_d", text = "I saw the night the sky burned red over the north, long ago, and the hunters said it was a sign of war. It was, and they were right, but I was the only one who saw the stars weep afterwards." },
-        { id = "yesk_ymem_v0", when = { race = "Tauren" }, text = "I saw the night the sky burned red over the north, long ago, and the hunters said it was a sign of war. You carry the same blood, child, so carry the memory for me as well." },
-      },
-      choices = {
-        { text = "I had something else on my mind.", next = "BACK" },
-      },
-    },
-    yforget = {
-      lines = {
-        { id = "yesk_yforget_d", text = "Some say the sky shows nothing, and the old readers were only guessing. Others say the sky remembers everything that happens beneath it." },
-      },
-      choices = {
-        { text = "Remember them. The elders guide the living.", next = "BACK", reply = "A few more stars with you, then, and gladly. A sky is always better shared.", fx = { align = { light = 1 } } },
-        { text = "Let the dead go. The young need room to grow.", next = "BACK", reply = "Perhaps. But the young read tomorrow's weather from clouds their grandmothers named, and do not know it.", fx = { align = { light = -1 } } },
-        { text = "Let me take this in another direction.", next = "BACK" },
-      },
-    },
-    ymoon = {
-      lines = {
-        { id = "yesk_ymoon_d", text = "When the festival ends, I go back beyond the clouds, where the stars keep me company. I watch the sky from the other side, and each year I wonder whether anyone below will look up and remember me." },
-      },
-      choices = {
-        { text = "Let me take this in another direction.", next = "BACK" },
-      },
-    },
-  },
-  topics = {
-    stars = { { id = "yesk_tp_stars", text = "The stars are the eyes of the ancestors. Look up on a clear night and you will feel them looking back." } },
-    an_she = { { id = "yesk_tp_an_she", text = "An'she is the sun, and Mu'sha the moon. They are the eyes of the Earth Mother, open in turn." } },
-
-    _none = { { id = "tp_none", text = "That is not written in the sky, {class}, or if it is, I never read that part." } },
-  },
-}
-
--- Elder Stonespire: an ancestor spirit honoured during the Lunar Festival. In Classic he waits in Everlook, Winterspring, far from his old stones.
-P:NPC {
-  key = "mul_elder_stonespire", id = 15574, name = "Elder Stonespire", gender = "male",
-  role = "questgiver", tier = "quest",
-  temper = { "serene", "patient" }, values = { "ancestors", "tradition" },
-  notices = { "race", "travel" },
-  impression = {
-    first = "He stands as still as the stone he was named for, untroubled by the snow.",
-    third = "{name} paid respects to Elder Stonespire, an elder spirit honoured at the Lunar Festival.",
-  },
-  greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came through the snow again, young one, and an old stoneworker's heart is warmed by it. Stand with me, and let us remember together." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back through the snow. The stones remember everything, child, and they remember how you came before, so honor the old ones properly." },
-    { id = "g_default", text = "Welcome, young one. The stones remember everything, and so do I, at least for tonight." },
-    { id = "g_festival", when = { holiday = "lunar" }, text = "The moon has turned the year over these cold peaks, child, and the frost has not kept you away. An old stoneworker is glad to see a face that came through the snow to find him." },
-    { id = "g_back", when = { metBefore = true }, text = "You return to the stones, and they are glad of it, in their slow way." },
-    { id = "g_done", when = { questDone = TODO_QUEST("Stonespire the Elder") }, text = "My coin is already in your keeping. Let it be as steady as the stone." },
-  },
-  notice = {
-    { id = "n_race", cat = "race", when = { race = "Tauren" }, text = "You have the hooves of the plains, child, and they stand well on old ground." },
-  },
-  start = "hello",
-  nodes = {
-    hello = {
-      narr = "He sets one broad hand against the frozen ground, as if feeling for a heartbeat.",
-      lines = { { id = "h_default", text = "I am Elder Stonespire, and I raised the standing stones my people still gather around. I am honoured each Lunar Festival, and this year it has carried me to the snows of Everlook, far from my stones." } },
-      again = { { id = "h_again", text = "Child, I have all the patience of rock." } },
-      choices = {
-        { text = "What do the stones remember, Elder?", next = "ss_stones" },
-        { text = "Who were you, in life?", next = "life" },
-        { text = "What is the Lunar Festival, Elder?", next = "festival" },
-        { text = "I have come to pay my respects.", next = "respects" },
-        { text = "My people are new to Kalimdor, Elder.", next = "kin", when = { race = { "Orc", "Troll", "Scourge" } } },
-        { text = "Tell me something no one remembers.", next = "ymem" },
-        { text = "Should the elders be remembered forever?", next = "yforget" },
-        { text = "What happens when the festival ends?", next = "ymoon" },
-        { text = "How did you raise the standing stones?", next = "w7_raise" },
-        { text = "Rest well, Elder.", next = "END" },
-      },
-    },
-    ss_stones = {
-      lines = {
-        { id = "sss_default", narr = "He presses a broad, translucent palm against a frost-rimed boulder.", text = "Every hoof that ever crossed them, young one. I carved stone in life, totems for the villages, and I learned to feel the old marks in the rock. These peaks remember the furbolgs singing, the night elves passing, and winters so long the furbolgs still sing about them." },
-      },
-      choices = {
-        { text = "Tell me of those winters.", next = "ss_st_cold" },
-        { text = "Do you still carve, as a spirit?", next = "ss_st_carve" },
-        { text = "Some memories are best left in the stone.", next = "ss_st_leave", fx = { align = { order = 1 } } },
-        { text = "Every memory should be told, even the hard ones.", next = "ss_st_tell", fx = { align = { order = -1 } } },
-        { text = "Let me ask you about something else.", next = "BACK" },
-      },
-    },
-    ss_st_cold = {
-      lines = {
-        { id = "ssc_default", text = "Winters when the snow buried the trees to their crowns and the frostsabers came down to the furbolg dens to sleep beside them for warmth. The stone remembers that kindness more than the cold." },
-      },
-      choices = {
-        { text = "That's a gentle memory.", next = "BACK", reply = "It is. You understand stone better than most.", fx = { affinity = 1 } },
-        { text = "I'd like to talk about something else.", next = "BACK" },
-      },
-    },
-    ss_st_carve = {
-      lines = {
-        { id = "ssca_default", text = "Not with my hands. With my patience. On festival nights I sit by one stone and think of the shape inside it, and by next year, the frost has carved a little of that shape for me. The Earth Mother is a fine apprentice." },
-      },
-      choices = {
-        { text = "That's beautiful.", next = "BACK", fx = { affinity = 1 } },
-        { text = "I have another question for you.", next = "BACK" },
-      },
-    },
-    ss_st_leave = {
-      lines = {
-        { id = "ssl_default", narr = "He nods slowly.", text = "Yes. A carver learns which marks to keep and which to smooth away. Not every memory is a gift to the young." },
-      },
-      choices = {
-        { text = "Wise words.", next = "BACK" },
-        { text = "Can we turn to something else?", next = "BACK" },
-      },
-    },
-    ss_st_tell = {
-      lines = {
-        { id = "sst_default", text = "Perhaps you are right. The hard memories are the ones that teach. But choose your listener carefully, young one. A story told too soon is a stone dropped on a sleeping calf." },
-      },
-      choices = {
-        { text = "I'll remember that.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Let me take this in another direction.", next = "BACK" },
-      },
-    },
-    w7_raise = {
-      lines = {
-        { id = "w7_raise_l1", text = "With ropes of kodo hide, rollers of ironwood, and every tauren of the tribe pulling together on the same song. One stone took a whole summer, and when it stood at last, the youngest calf touched it first, and the oldest elder last." },
-      },
-      choices = {
-        { text = "The youngest goes first? I'd have thought the eldest.", next = "w7_raise2" },
-        { text = "That's a lot of work for a stone.", next = "w7_raise3" },
-        { text = "I'd like to talk about something else, Elder.", next = "BACK" },
-      },
-    },
-    w7_raise2 = {
-      lines = {
-        { id = "w7_raise2_l1", text = "A stone is a promise to those who come after. The calf will see it standing the longest, and the elder has already seen enough, so it is right that the young should touch it first." },
-        { id = "w7_raise2_l2", when = { race = { "Orc", "Troll", "Scourge" } }, text = "The stone is for those who come after. Your people are new to Kalimdor, so you understand that: what you build here, you build for your young. Let the young touch it first, and your elders last." },
-      },
-      choices = {
-        { text = "A wise custom.", next = "BACK", reply = "It was my mother's. I only carried it on." },
-        { text = "Let me ask you about something else.", next = "BACK" },
-      },
-    },
-    w7_raise3 = {
-      lines = {
-        { id = "w7_raise3_l1", text = "A great deal, child. That is why it still stands. Easy things do not last." },
-      },
-      choices = {
-        { text = "Let me take this in another direction.", next = "BACK" },
-      },
-    },
-    life = {
-      lines = { { id = "l_default", text = "In life I worked stone and kept the high places, where the tauren went to speak with the Earth Mother. My hands set the stones, and my voice taught the young which ones must never be moved." } },
-      choices = {
-        { text = "And what holds you here now?", next = "holds" },
-        { text = "Let me take this in another direction.", next = "BACK" },
-      },
-    },
-    holds = {
-      lines = { { id = "ho_default", text = "My stones hold me, and the hands of those who touch them. A tauren who leans on an old stone to rest is leaning on me, though they rarely know it." } },
-      choices = {
-        { text = "The old ways deserve honour. I'm glad they're kept.", next = "BACK", reply = "Well said. The old ways are like stones: heavy, slow, and still standing when the tents are gone.", fx = { align = { order = 1 } } },
-        { text = "The dead should rest. The living make their own way.", next = "BACK", reply = "The living will make their own way, true. But they will walk it on ground someone else cleared.", fx = { align = { order = -1 } } },
-      },
-    },
-    festival = {
-      lines = { { id = "f_default", text = "The Lunar Festival turns the year and honours the elders of every people. The living bring us their respect, and we lend them a little of our long patience in return." } },
-      choices = {
-        { text = "Why do the elders gather in Moonglade?", next = "moonglade" },
-        { text = "Let me take this in another direction.", next = "BACK" },
-      },
-    },
-    moonglade = {
-      lines = { { id = "m_default", text = "Moonglade belongs to the druids and to Elune, and the festival is grandest there. Even a tauren who has never left Mulgore feels the pull of it at the turning of the year." } },
-      choices = { { text = "Then I'll look for you there. Something else.", next = "BACK" } },
-    },
-    respects = {
-      lines = { { id = "r_default", text = "Your respect is welcome, young one, and here is the coin of my line in return. Keep it close and keep your footing sure." } },
-      choices = {
-        { text = "Your memory will be kept, Elder.", next = "END", fx = { affinity = 1 } },
-        { text = "Something else first.", next = "BACK" },
-      },
-    },
-    kin = {
-      lines = { { id = "k_default", text = "Then walk softly here, and listen to the land before you speak to it. The Horde has given us much, and the Earth Mother welcomes friends of the tauren." } },
-      choices = { { text = "I'll remember that. Something else.", next = "BACK" } },
-    },
-  
-    ymem = {
-      lines = {
-        { id = "yess_ymem_d", text = "I raised the standing stones on the high ridge with my own hands, three summers of carrying. My sons helped, and the youngest crushed his foot under the third stone. He walked with a limp all his life, and never complained." },
-        { id = "yess_ymem_v0", when = { race = "Tauren" }, text = "I raised the standing stones on the high ridge with my own hands, three summers of carrying. You carry the same blood, child, so carry the memory for me as well." },
-      },
-      choices = {
-        { text = "I'd like to talk about something else.", next = "BACK" },
-      },
-    },
-    yforget = {
-      lines = {
-        { id = "yess_yforget_d", text = "A few of the young say the old stones should be moved, so the new roads run straight. Others say a stone set by an elder's hand should never be shifted." },
-      },
-      choices = {
-        { text = "Remember them. The elders guide the living.", next = "BACK", reply = "Then I will stand here a little longer, as my stones do, and gladly. You honour the work of old hands.", fx = { align = { light = 1 } } },
-        { text = "Let the dead go. The young need room to grow.", next = "BACK", reply = "Perhaps. But the young build their lodges on stones that were set before they were born, and never ask who set them.", fx = { align = { light = -1 } } },
-        { text = "Let me ask you about something else.", next = "BACK" },
-      },
-    },
-    ymoon = {
-      lines = {
-        { id = "yess_ymoon_d", text = "When the festival ends, I go back into the stone, child, and wait the way a standing stone waits for the next herd to pass. Each year I wonder if anyone will come and lay a hand on me." },
-      },
-      choices = {
-        { text = "I have another question for you.", next = "BACK" },
-      },
-    },
-  },
-  topics = {
-    stones = { { id = "yess_tp_stones", text = "A standing stone is a promise to the Earth Mother. My stones have kept theirs for a long time." } },
-    high_places = { { id = "yess_tp_high_places", text = "The high places are where the earth comes closest to the sky. Speak softly there." } },
-
-    _none = { { id = "tp_none", text = "The stones do not know that, child, and I know no more than they do." } },
-  },
-}
-
 -- Hulfnar Stonetotem: a Bloodhoof Village tauren, broad and slow to anger.
 P:NPC {
   key = "mul_hulfnar_stonetotem", id = 10599, name = "Hulfnar Stonetotem", gender = "male",
@@ -1904,5 +1337,93 @@ P:NPC {
     cairne = { { id = "tp_xcairne", text = "Cairne led the tribes to Mulgore. The ancestors are proud of him." } },
     red_rocks = { { id = "tp_xred_rocks", text = "The Red Rocks hold the bones of our honoured dead. Walk softly there." } },
     _none = { { id = "tp_none", text = "That is a matter for the living. Ask in Bloodhoof Village." } },
+  },
+}
+
+-- Seer Wiserunner
+P:NPC {
+  key = "mul_wiserunner", id = TODO_NPC("Seer Wiserunner"), name = "Seer Wiserunner",
+  race = "Tauren", gender = "male", bible = "bibles/mulgore.md", role = "questgiver", tier = "quest",
+  communities = { "bloodhoof" }, temper = { "quiet", "patient" }, values = { "wisdom", "tradition" },
+  notices = { "class", "hour" },
+  impression = {
+    first = "He waits for the echo before answering.",
+    third = "{name} met Seer Wiserunner, who receives those who follow the wolf from Bloodhoof.",
+  },
+  greetings = {
+    { id = "g_default", text = "Let your eyes grow used to the shade. We have time." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back, {name}. What have you seen on the plains since we last spoke?" },
+    { id = "g_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "There is a place beside me where the wind comes through the stone. Come and sit." },
+  },
+  notice = {
+    { id = "n_class", cat = "class", when = { class = "DRUID" }, text = "You know how much nearer the grass is to a beast's eyes. Remember that when you judge the path a wolf takes." },
+    { id = "n_hour", cat = "hour", when = { timeOfDay = "night" }, text = "At night you can hear the hooves of the herds long before you see them on the plain." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "hello_default", text = "A hunter entering this cave looks first for bones. A seeker looks for a wolf. You'd be surprised how often the hunter stays to speak with me." },
+        { id = "hello_vision", when = { questActive = TODO_QUEST("Rite of Vision") }, tags = { "news" }, text = "Zarlman's water has done its work. The wolf has brought you from the fire at Bloodhoof to my door, and now you must choose where to set your own feet." },
+        { id = "hello_wisdom", when = { questActive = TODO_QUEST("Rite of Wisdom") }, tags = { "news" }, text = "Go east of Thunder Bluff to Red Rocks. The Ancestral Spirit waits among the graves, and the gnolls have no reverence for that ground." },
+        { id = "hello_blessing", when = { questDone = TODO_QUEST("Rite of Wisdom") }, tags = { "news" }, text = "The ancestors have given you their blessing. Of all the sounds that reach you from the bluffs, which would you most miss if it fell silent?" },
+      },
+      again = {
+        { id = "h_again1", text = "We can talk until the light leaves the mouth of the cave." },
+        { id = "h_again2", text = "What else followed you up the hill?" },
+      },
+      choices = {
+        { text = "How does a wolf choose its path?", next = "wolf" },
+        { text = "What awaits me at Red Rocks?", next = "rocks" },
+        { text = "Your voice carries a long way in here.", next = "cave" },
+        { text = "I lost sight of the wolf by the fire.", next = "fire", when = { questActive = TODO_QUEST("Rite of Vision") } },
+        { text = "I'd miss the sound of the lifts.", next = "bluff", when = { questDone = TODO_QUEST("Rite of Wisdom") } },
+        { text = "I should be on my way, Seer.", next = "END" },
+      },
+    },
+    wolf = {
+      big = true,
+      lines = { { id = "wolf_default", text = "A wolf looks back to see who is still with it. Two hunters set out for this cave once, and the faster arrived alone while the other waited for a limping brave. Which would you choose to lead a hunt?" } },
+      choices = {
+        { text = "I'd choose the one who waited for the others.", next = "BACK", reply = "And on a long march, even the slowest hunter would have followed you gladly.", fx = { align = { honor = 1 } } },
+        { text = "The swiftest should lead. The rest must keep pace.", next = "BACK", reply = "A swift scout is a fine thing. A chief must turn around once in a while.", fx = { align = { honor = -1 } } },
+        { text = "I'd like to meet them both first.", next = "BACK" },
+      },
+    },
+    rocks = {
+      lines = { { id = "rocks_default", text = "The dead who stood for Thunder Bluff have a blessing to give. Some young ones go there hoping to hear what the ancestors can do for them." } },
+      choices = {
+        { text = "What should they listen for?", next = "burden" },
+        { text = "I'll approach the graves with care.", next = "BACK" },
+      },
+    },
+    burden = {
+      lines = { { id = "burden_default", text = "Listen for the duty they lay upon you. When a child sleeps safely on the bluffs, someone is keeping watch below. In time that someone will be you." } },
+      choices = {
+        { text = "I'll remember the watch below.", next = "BACK" },
+      },
+    },
+    cave = {
+      lines = { { id = "cave_default", text = "Try counting the echoes of a single word. Most hear two, then begin to tell me so just as the third comes back." } },
+      choices = {
+        { text = "I'll keep still for the third one.", next = "BACK" },
+      },
+    },
+    fire = {
+      lines = { { id = "fire_default", text = "You found me all the same. Sometimes the last glimpse of a tail among the grasses gives you enough to go on. Tell Zarlman where you lost it when you next see him." } },
+      choices = {
+        { text = "I was afraid I'd failed the rite.", next = "BACK", reply = "You stood by the fire, drank the water and found the cave. What more could the wolf have asked of you?" },
+      },
+    },
+    bluff = {
+      lines = { { id = "bluff_default", text = "So would I. The creak carries down to the plain, and even in a fog a weary traveller knows which way is home." } },
+      choices = {
+        { text = "I hadn't thought of the sound reaching so far.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    earth_mother = { { id = "tp_earth_mother", text = "When I thank the Earth Mother at dusk I name one thing I nearly passed by that day. Some nights it takes a while." } },
+    _none = { { id = "tp__none", text = "You have brought me a question for which the cave gives back only my own voice." } },
   },
 }

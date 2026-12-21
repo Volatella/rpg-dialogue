@@ -1931,3 +1931,46 @@ P:NPC {
     jaina = { { id = "tp_xjaina", text = "The Lady Jaina built this city. Every man on these walls would die for her, and some have." } },
     _none = { { id = "tp_none", text = "Couldn't say, traveller. Ask at the inn by the docks, someone there will know." } } },
 }
+
+-- Varian Wrynn
+P:NPC {
+  key = "road_varian_wrynn", id = TODO_NPC("Varian Wrynn"), name = "Varian Wrynn",
+  title = "King of Stormwind", role = "noble", tier = "service",
+  impression = {
+    first = "A prisoner's bearing belies his chains.",
+    third = "{name} spoke with Varian Wrynn.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep your voice down." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep your voice down. A word carried over water can reach the wrong ears long before a boat reaches shore." },
+        { id = "h_return", when = { metBefore = true }, narr = "A prisoner's bearing belies his chains.", text = "I remember you. Come a little closer." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "What message would you send?", next = "detail" },
+        { text = "Are you hurt?", next = "place" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "That Stormwind's king lives. I have a son who deserves to hear that much from a friend." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "I can stand and I can walk. What troubles me is the distance between this island and my people." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}

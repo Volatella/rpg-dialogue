@@ -702,3 +702,96 @@ P:NPC {
     _none = { { id = "tp_none", text = "Can't help you there. Ask me about engines, or ask someone else." } },
   },
 }
+
+-- Hydraxian Honor Guard
+P:NPC {
+  key = "road_hydraxian_honor_guard", id = TODO_NPC("Hydraxian Honor Guard"), name = "Hydraxian Honor Guard",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "A crest of foam hangs motionless above the water.",
+    third = "{name} spoke with Hydraxian Honor Guard.",
+  },
+  greetings = {
+    { id = "g_first", text = "Speak before the tide turns." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Speak before the tide turns. Duke Hydraxis has little patience for those who bring the stink of flame into his waters." },
+        { id = "h_return", when = { metBefore = true }, narr = "A crest of foam hangs motionless above the water.", text = "I remember you. Come a little closer." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "Whom do you guard against?", next = "detail" },
+        { text = "Can fire reach this far?", next = "place" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The servants of Ragnaros would boil away the sea if they could. They have found the sea willing to fight back." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Even here the tide carries ash from distant shores. Crush it between your fingers and tell me you feel no heat." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}
+
+-- Spirit of Azuregos
+P:NPC {
+  key = "road_spirit_of_azuregos", id = TODO_NPC("Spirit of Azuregos"), name = "Spirit of Azuregos",
+  role = "citizen", tier = "service",
+  impression = {
+    first = "The spectral dragon seems to be suppressing a yawn.",
+    third = "{name} spoke with Spirit of Azuregos.",
+  },
+  greetings = {
+    { id = "g_first", text = "I had hoped that being a spirit might discourage visitors." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "I had hoped that being a spirit might discourage visitors. Apparently the living will go to extraordinary lengths to interrupt my studies." },
+        { id = "h_return", when = { metBefore = true }, text = "You again. Do you have any idea how much study I could have accomplished by now?" },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "Did you really entrust a shard to a fish?", next = "detail" },
+        { text = "How would anyone find it again?", next = "place" },
+        { text = "Was it at least a large minnow?", next = "story" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "A minnow is a splendid custodian. No pockets to pick, no taste for treasure and an entire ocean in which to disappear." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "That is precisely the quality I prized in the arrangement. You might consult a very good engineer if you insist on spoiling it." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "It was a very special minnow. I suspect you will find the distinction significant when you meet." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}

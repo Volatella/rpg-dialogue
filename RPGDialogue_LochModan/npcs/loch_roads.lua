@@ -916,3 +916,412 @@ P:NPC {
     stonewrought_dam = { { id = "tp_stonewrought_dam", text = "The dam is a lovely bit of engineering, and Chief Engineer Hinderweir won't let me near it with anything that goes bang. I can't think why!" } },
   },
 }
+
+-- Elder Silvervein — Silvervein the Elder
+P:NPC {
+  key = "road_elder_silvervein", id = TODO_NPC("Elder Silvervein"), name = "Elder Silvervein",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "Silver light runs along the elder's palm.",
+    third = "{name} paid respects to Elder Silvervein.",
+  },
+  greetings = {
+    { id = "g_first", text = "Thelsamar has grown since I last counted its chimneys." },
+    { id = "g_back", when = { metBefore = true }, text = "Aye, I know that step. Come closer to the light." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Thelsamar has grown since I last counted its chimneys. How much of the loch can you see from the road now?" },
+        { id = "h_return", when = { metBefore = true }, text = "I've counted another chimney since we spoke. Come see if you can find it." },
+      },
+      again = { { id = "h_again", text = "An old stone has a tale or two left in it." }, { id = "h_more", text = "Ask away while the lanterns burn." } },
+      choices = {
+        { text = "What did you see from here?", next = "detail" },
+        { text = "Does every elder carry a coin?", next = "place" },
+        { text = "Why return at the new year?", next = "story" },
+        { text = "Could a spell preserve your voice?", next = "closer", when = { class = "MAGE" } },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "On a still day I could pick out a single fishing boat by the red patch on its sail." } },
+      choices = {
+        { text = "Who sailed it?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Each of us has a Coin of Ancestry for those who come to honour us. Keep yours safe on the road to Moonglade." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "The living are forever rushing on to tomorrow. At the turn of the year a few of you look back." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "A friend who owed me a silver piece. I'd have paid him two just to come ashore and talk." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Learn the tale and tell it in your own voice. I would like to hear what you make of it." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Even a long life leaves a few mysteries." } } },
+}
+
+-- Gradok
+P:NPC {
+  key = "road_gradok", id = TODO_NPC("Gradok"), name = "Gradok",
+  title = "Horde Runner", role = "soldier", tier = "service",
+  impression = {
+    first = "A running strap holds his axe tight.",
+    third = "{name} spoke with Gradok.",
+  },
+  greetings = {
+    { id = "g_first", text = "If you mean to follow Haren, keep up." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it back. Speak, then." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "If you mean to follow Haren, keep up. I'm tired of doubling back for stragglers." },
+        { id = "h_return", when = { metBefore = true }, narr = "A running strap holds his axe tight.", text = "You made it back. Speak, then." },
+      },
+      again = { { id = "h_again", text = "My ears are open." }, { id = "h_more", text = "Say what you came to say." } },
+      choices = {
+        { text = "How does he set the pace?", next = "detail" },
+        { text = "What do you carry?", next = "place" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "He takes one look at the longest hill and saves his breath for it. Thragomm and I do the same when we remember." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Enough steel to make the dwarves think twice about opening our packs." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Take that to someone who knows." } } },
+}
+
+-- Haren Swifthoof
+P:NPC {
+  key = "road_haren_swifthoof", id = TODO_NPC("Haren Swifthoof"), name = "Haren Swifthoof",
+  title = "Horde Runner", role = "soldier", tier = "service",
+  impression = {
+    first = "His stride barely changes on the slopes.",
+    third = "{name} spoke with Haren Swifthoof.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep the loch on one side and the high ground on the other." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep the loch on one side and the high ground on the other. We have little time to spare for wrong turns." },
+        { id = "h_return", when = { metBefore = true }, narr = "His stride barely changes on the slopes.", text = "I remember you. Come a little closer." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "Are Gradok and Thragomm with you?", next = "detail" },
+        { text = "What would you see across the water?", next = "place" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "One listens behind us while the other looks ahead. I watch the water for reflections on the far bank." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "The flash of a rifle barrel. Sometimes the sun warns a runner before the scout can whistle." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}
+
+-- Thragomm
+P:NPC {
+  key = "road_thragomm", id = TODO_NPC("Thragomm"), name = "Thragomm",
+  title = "Horde Runner", role = "soldier", tier = "service",
+  impression = {
+    first = "His shield bears the scars of low branches.",
+    third = "{name} spoke with Thragomm.",
+  },
+  greetings = {
+    { id = "g_first", text = "Let Haren choose the trail." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it back. Speak, then." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Let Haren choose the trail. The last time I found a shorter way we spent the afternoon climbing out of a ditch." },
+        { id = "h_return", when = { metBefore = true }, narr = "His shield bears the scars of low branches.", text = "You made it back. Speak, then." },
+      },
+      again = { { id = "h_again", text = "My ears are open." }, { id = "h_more", text = "Say what you came to say." } },
+      choices = {
+        { text = "Did Gradok help you out?", next = "detail" },
+        { text = "Do the dwarves follow you?", next = "place" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "He hauled up the packs first. He's never been uncertain about what we're here to guard." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "They know these hills better than we do. If you see one he's probably the one you're meant to see." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Take that to someone who knows." } } },
+}
+
+-- Mountaineer Haggis
+P:NPC {
+  key = "road_mountaineer_haggis", id = TODO_NPC("Mountaineer Haggis"), name = "Mountaineer Haggis",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "The dwarf smells of pepper and woodsmoke.",
+    third = "{name} spoke with Mountaineer Haggis.",
+  },
+  greetings = {
+    { id = "g_first", text = "If ye've come to see the dam, stand upwind of my breakfast." },
+    { id = "g_back", when = { metBefore = true }, text = "There ye are again. How's the road treating ye?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "If ye've come to see the dam, stand upwind of my breakfast. I've barely had a bite and the gulls are circling." },
+        { id = "h_return", when = { metBefore = true }, narr = "The dwarf smells of pepper and woodsmoke.", text = "There ye are again. How's the road treating ye?" },
+      },
+      again = { { id = "h_again", text = "Aye, what else is on yer mind?" }, { id = "h_more", text = "Go on, then. I'm listening." } },
+      choices = {
+        { text = "Is it always this windy?", next = "detail" },
+        { text = "What do you shout?", next = "place" },
+        { text = "Safe travels to you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "On a still day ye can shout from one end of the dam to the other. I've had two such days." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Usually I ask who's bringing the next meal. Sound carries better when ye've a purpose." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "Safe travels to you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Ye've got the wrong dwarf for that one." } } },
+}
+
+-- Mountaineer Barn
+P:NPC {
+  key = "road_mountaineer_barn", id = TODO_NPC("Mountaineer Barn"), name = "Mountaineer Barn",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "A length of knotted rope lies neatly coiled.",
+    third = "{name} spoke with Mountaineer Barn.",
+  },
+  greetings = {
+    { id = "g_first", text = "Mind the lip of the dam." },
+    { id = "g_back", when = { metBefore = true }, text = "There ye are again. How's the road treating ye?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Mind the lip of the dam. Pulling a soaked traveller back over it takes three of us and a good deal of swearing." },
+        { id = "h_return", when = { metBefore = true }, narr = "A length of knotted rope lies neatly coiled.", text = "There ye are again. How's the road treating ye?" },
+      },
+      again = { { id = "h_again", text = "Aye, what else is on yer mind?" }, { id = "h_more", text = "Go on, then. I'm listening." } },
+      choices = {
+        { text = "Have you had to do it often?", next = "detail" },
+        { text = "What were they doing up there?", next = "place" },
+        { text = "Safe travels to you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Often enough to put a knot every foot along this rope. Cold hands have a poor grip." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Most wanted a better view. One said he was trying to see his reflection, which took some believing." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "Safe travels to you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Ye've got the wrong dwarf for that one." } } },
+}
+
+-- Mountaineer Morlic
+P:NPC {
+  key = "road_mountaineer_morlic", id = TODO_NPC("Mountaineer Morlic"), name = "Mountaineer Morlic",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "He holds an ear to the masonry.",
+    third = "{name} spoke with Mountaineer Morlic.",
+  },
+  greetings = {
+    { id = "g_first", text = "Hold yer step a moment." },
+    { id = "g_back", when = { metBefore = true }, text = "There ye are again. How's the road treating ye?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Hold yer step a moment. The Stonewrought Dam sounds different when the loch is high." },
+        { id = "h_return", when = { metBefore = true }, narr = "He holds an ear to the masonry.", text = "There ye are again. How's the road treating ye?" },
+      },
+      again = { { id = "h_again", text = "Aye, what else is on yer mind?" }, { id = "h_more", text = "Go on, then. I'm listening." } },
+      choices = {
+        { text = "What sound do you listen for?", next = "detail" },
+        { text = "Who fixes it?", next = "place" },
+        { text = "Safe travels to you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Water whistling where it ought to be quiet. A thin stream can worry a joint loose given time." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "The masons come up with wedges and mallets. I stand well back and pretend I can't hear what they call me." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "Safe travels to you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Ye've got the wrong dwarf for that one." } } },
+}
+
+-- Mountaineer Angst
+P:NPC {
+  key = "road_mountaineer_angst", id = TODO_NPC("Mountaineer Angst"), name = "Mountaineer Angst",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "He keeps checking the straps of his pack.",
+    third = "{name} spoke with Mountaineer Angst.",
+  },
+  greetings = {
+    { id = "g_first", text = "I've counted the stones to the far end twice and come up one short." },
+    { id = "g_back", when = { metBefore = true }, text = "There ye are again. How's the road treating ye?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "I've counted the stones to the far end twice and come up one short. It's been that sort of watch." },
+        { id = "h_return", when = { metBefore = true }, narr = "He keeps checking the straps of his pack.", text = "There ye are again. How's the road treating ye?" },
+      },
+      again = { { id = "h_again", text = "Aye, what else is on yer mind?" }, { id = "h_more", text = "Go on, then. I'm listening." } },
+      choices = {
+        { text = "Has one gone missing?", next = "detail" },
+        { text = "What else do you count?", next = "place" },
+        { text = "Safe travels to you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "More likely I've counted the same stone twice where the path turns. I'd still like another pair of eyes on it." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Rifle shots from the hills. When two come together like that I stop counting stones." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "Safe travels to you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Ye've got the wrong dwarf for that one." } } },
+}
+
+-- Mountaineer Haggil
+P:NPC {
+  key = "road_mountaineer_haggil", id = TODO_NPC("Mountaineer Haggil"), name = "Mountaineer Haggil",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "A spyglass is polished bright at both ends.",
+    third = "{name} spoke with Mountaineer Haggil.",
+  },
+  greetings = {
+    { id = "g_first", text = "Take a look down from the dam if ye've a head for heights." },
+    { id = "g_back", when = { metBefore = true }, text = "There ye are again. How's the road treating ye?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Take a look down from the dam if ye've a head for heights. From here I can see weather coming up from the Wetlands." },
+        { id = "h_return", when = { metBefore = true }, narr = "A spyglass is polished bright at both ends.", text = "There ye are again. How's the road treating ye?" },
+      },
+      again = { { id = "h_again", text = "Aye, what else is on yer mind?" }, { id = "h_more", text = "Go on, then. I'm listening." } },
+      choices = {
+        { text = "How can you tell it'll rain?", next = "detail" },
+        { text = "Can you see Thelsamar?", next = "place" },
+        { text = "Safe travels to you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The mist climbs the rock face before the clouds come over. Gives me time to wrap my powder." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "On a clear morning I can pick out chimney smoke. By supper I like to imagine I can smell it." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "Safe travels to you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Ye've got the wrong dwarf for that one." } } },
+}

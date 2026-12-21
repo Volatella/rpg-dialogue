@@ -14578,3 +14578,1341 @@ P:NPC {
     _none = { { id = "tp_none", text = "That is for the living to answer, and the ancestors do not meddle with it." } },
   },
 }
+
+-- Draka
+P:NPC {
+  key = "road_draka", id = TODO_NPC("Draka"), name = "Draka",
+  role = "beast", tier = "service",
+  nonverbal = true,
+  impression = {
+    first = "Frost clings to the wolf's whiskers.",
+    third = "{name} paused beside Draka.",
+  },
+  greetings = {
+    { id = "g_first", text = "*Draka watches the entrance to the hall.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*A familiar scent draws a second look.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*Draka watches the entrance to the hall. Only the slow turn of an ear betrays any interest in you.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*Draka raises a muzzle dusted with snow as you return.*" },
+      },
+      again = { { id = "h_again", text = "*An ear twitches.*" }, { id = "h_more", text = "*The animal waits.*" } },
+      choices = {
+        { text = "I glance towards Drek'Thar.", next = "detail" },
+        { text = "I listen for Duros.", next = "place" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*The wolf shifts half a pace to keep you in view, close enough to brush the old shaman's robes.*" } },
+      choices = {
+        { text = "I step back a little.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*Two sets of claws click on stone as both wolves turn to the same distant sound.*" } },
+      choices = {
+        { text = "I take a closer look.", next = "BACK" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*Only the steady sound of breathing answers you.*" } } },
+}
+
+-- Duros
+P:NPC {
+  key = "road_duros", id = TODO_NPC("Duros"), name = "Duros",
+  role = "beast", tier = "service",
+  nonverbal = true,
+  impression = {
+    first = "The wolf sleeps with one eye half open.",
+    third = "{name} paused beside Duros.",
+  },
+  greetings = {
+    { id = "g_first", text = "*At the sound of boots on stone, Duros raises a heavy head and sniffs twice.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*A familiar scent draws a second look.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*At the sound of boots on stone, Duros raises a heavy head and sniffs twice.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*Duros watches your approach from beneath heavy eyelids.*" },
+      },
+      again = { { id = "h_again", text = "*An ear twitches.*" }, { id = "h_more", text = "*The animal waits.*" } },
+      choices = {
+        { text = "I let the wolf catch my scent.", next = "detail" },
+        { text = "I follow his gaze.", next = "place" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*The nose wrinkles at the smell of cold leather. Duros settles back down, chin between his paws.*" } },
+      choices = {
+        { text = "I take a closer look.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*He can see the door and Drek'Thar from where he lies. There is little room to pass between them.*" } },
+      choices = {
+        { text = "I turn my attention elsewhere.", next = "BACK" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*Only the steady sound of breathing answers you.*" } } },
+}
+
+-- Captain Galvangar
+P:NPC {
+  key = "road_captain_galvangar", id = TODO_NPC("Captain Galvangar"), name = "Captain Galvangar",
+  title = "Frostwolf Captain", role = "soldier", tier = "service",
+  impression = {
+    first = "His voice carries easily over the wind.",
+    third = "{name} spoke with Captain Galvangar.",
+  },
+  greetings = {
+    { id = "g_first", text = "If you can still feel your fingers, take a turn at the door." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it back. Speak, then." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "If you can still feel your fingers, take a turn at the door. Iceblood needs eyes on the approach." },
+        { id = "h_return", when = { metBefore = true }, narr = "His voice carries easily over the wind.", text = "You made it back. Speak, then." },
+      },
+      again = { { id = "h_again", text = "My ears are open." }, { id = "h_more", text = "Say what you came to say." } },
+      choices = {
+        { text = "What comes first in an assault?", next = "detail" },
+        { text = "What if they reach the garrison?", next = "place" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "One rider close enough to draw the guards out. Let him jeer till his throat freezes. The others are behind him." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Then we fight where they have to come through two at a time. I've room for two on the end of my axe." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Take that to someone who knows." } } },
+}
+
+-- Coldmine Guard
+P:NPC {
+  key = "road_coldmine_guard", id = TODO_NPC("Coldmine Guard"), name = "Coldmine Guard",
+  role = "guard", tier = "service",
+  impression = {
+    first = "A lantern lights the floor of the tunnel.",
+    third = "{name} spoke with Coldmine Guard.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep the track free for the ore carts." },
+    { id = "g_back", when = { metBefore = true }, text = "You found your way back through the snow." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep the track free for the ore carts. I can stop a dwarf quicker than I can stop one of those." },
+        { id = "h_return", when = { metBefore = true }, narr = "A lantern lights the floor of the tunnel.", text = "You found your way back through the snow." },
+      },
+      again = { { id = "h_again", text = "Come out of the wind a moment." }, { id = "h_more", text = "What else do you need?" } },
+      choices = {
+        { text = "Where's the danger in here?", next = "detail" },
+        { text = "What if a cart gets loose?", next = "place" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Every bend between the daylight and the first lamp. Your eyes take too long to change." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Press yourself into the nearest cut in the wall. Somebody else can argue over the brake." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I've heard nothing of it this far up the valley." } } },
+}
+
+-- Coldmine Surveyor
+P:NPC {
+  key = "road_coldmine_surveyor", id = TODO_NPC("Coldmine Surveyor"), name = "Coldmine Surveyor",
+  role = "worker", tier = "service",
+  impression = {
+    first = "Pale chalk lines cross the rock.",
+    third = "{name} spoke with Coldmine Surveyor.",
+  },
+  greetings = {
+    { id = "g_first", text = "See this crack above the seam?" },
+    { id = "g_back", when = { metBefore = true }, text = "You found your way back through the snow." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "See this crack above the seam? It was a finger wide when the last shift went down." },
+        { id = "h_return", when = { metBefore = true }, narr = "Pale chalk lines cross the rock.", text = "You found your way back through the snow." },
+      },
+      again = { { id = "h_again", text = "Come out of the wind a moment." }, { id = "h_more", text = "What else do you need?" } },
+      choices = {
+        { text = "Is the roof giving way?", next = "detail" },
+        { text = "Who tells the peons to stop?", next = "place" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "It will if we take much more out without timbering it. I have a support marked out here." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "I do. They find it easier to believe a man who's standing under the same rock." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I've heard nothing of it this far up the valley." } } },
+}
+
+-- Lieutenant Rugba
+P:NPC {
+  key = "road_lieutenant_rugba", id = TODO_NPC("Lieutenant Rugba"), name = "Lieutenant Rugba",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "He studies gaps between the grave markers.",
+    third = "{name} spoke with Lieutenant Rugba.",
+  },
+  greetings = {
+    { id = "g_first", text = "Take the high side of Iceblood Graveyard." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it back. Speak, then." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Take the high side of Iceblood Graveyard. A shield is worth twice as much when the enemy has to climb to reach it." },
+        { id = "h_return", when = { metBefore = true }, narr = "He studies gaps between the grave markers.", text = "You made it back. Speak, then." },
+      },
+      again = { { id = "h_again", text = "My ears are open." }, { id = "h_more", text = "Say what you came to say." } },
+      choices = {
+        { text = "What about the lower path?", next = "detail" },
+        { text = "Can you hold it?", next = "place" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Leave me a pair of archers with a clear view of the bend. I'll hear them loose before I see the enemy." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Give me warriors who know when to stay put and I can make the Stormpikes climb all day." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Take that to someone who knows." } } },
+}
+
+-- Commander Dardosh
+P:NPC {
+  key = "road_commander_dardosh", id = TODO_NPC("Commander Dardosh"), name = "Commander Dardosh",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "A torn pennant is wound round his wrist.",
+    third = "{name} spoke with Commander Dardosh.",
+  },
+  greetings = {
+    { id = "g_first", text = "Stay within sight of the banner." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it back. Speak, then." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Stay within sight of the banner. A fight at the foot of the hill won't matter if we lose the flag behind us." },
+        { id = "h_return", when = { metBefore = true }, narr = "A torn pennant is wound round his wrist.", text = "You made it back. Speak, then." },
+      },
+      again = { { id = "h_again", text = "My ears are open." }, { id = "h_more", text = "Say what you came to say." } },
+      choices = {
+        { text = "Who keeps watch while we fight?", next = "detail" },
+        { text = "When do you give chase?", next = "place" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I do. The fellow who slips behind your shield with a knife is usually looking at me." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "When another officer has a hand on this pole and Galvangar gives the word." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Take that to someone who knows." } } },
+}
+
+-- Lieutenant Stronghoof
+P:NPC {
+  key = "road_lieutenant_stronghoof", id = TODO_NPC("Lieutenant Stronghoof"), name = "Lieutenant Stronghoof",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "A broad hoof tests the frozen slope.",
+    third = "{name} spoke with Lieutenant Stronghoof.",
+  },
+  greetings = {
+    { id = "g_first", text = "Step where I've broken the crust." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Step where I've broken the crust. A bad fall at Iceblood can carry you halfway down to the fighting." },
+        { id = "h_return", when = { metBefore = true }, narr = "A broad hoof tests the frozen slope.", text = "I remember you. Come a little closer." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "How do you stand on this ice?", next = "detail" },
+        { text = "What if riders come up fast?", next = "place" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I break a little ledge for each hoof before I settle my weight. See the steps behind me?" } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "The first mount that loses its footing will turn the rest. Leave them a way down and hold the crest." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}
+
+-- Lieutenant Vol'talar
+P:NPC {
+  key = "road_lieutenant_voltalar", id = TODO_NPC("Lieutenant Vol'talar"), name = "Lieutenant Vol'talar",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "Bright feathers mark the ends of his spears.",
+    third = "{name} spoke with Lieutenant Vol'talar.",
+  },
+  greetings = {
+    { id = "g_first", text = "Stand there in the lee of the garrison and tell me which way the snow is blowing." },
+    { id = "g_back", when = { metBefore = true }, text = "You found your way back through the snow." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Stand there in the lee of the garrison and tell me which way the snow is blowing." },
+        { id = "h_return", when = { metBefore = true }, narr = "Bright feathers mark the ends of his spears.", text = "You found your way back through the snow." },
+      },
+      again = { { id = "h_again", text = "Come out of the wind a moment." }, { id = "h_more", text = "What else do you need?" } },
+      choices = {
+        { text = "Which way would you say?", next = "detail" },
+        { text = "Can you hit anything in this wind?", next = "place" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Out here it cuts across my face. Where you stand it goes straight down, and that's the trouble with throwing from cover." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "I aim for the front rider. The one behind him often gets a nasty surprise." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I've heard nothing of it this far up the valley." } } },
+}
+
+-- Lieutenant Murp
+P:NPC {
+  key = "road_lieutenant_murp", id = TODO_NPC("Lieutenant Murp"), name = "Lieutenant Murp",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "The lieutenant has a spare pair of elbows.",
+    third = "{name} spoke with Lieutenant Murp.",
+  },
+  greetings = {
+    { id = "g_first", text = "Murp wants the little ones to walk in front." },
+    { id = "g_back", when = { metBefore = true }, text = "Murp knows you. You came back." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Murp wants the little ones to walk in front. Hard to keep count when they hide behind us." },
+        { id = "h_return", when = { metBefore = true }, narr = "The lieutenant has a spare pair of elbows.", text = "Murp knows you. You came back." },
+      },
+      again = { { id = "h_again", text = "Murp is listening." }, { id = "h_more", text = "What else do you need?" } },
+      choices = {
+        { text = "How many can you count?", next = "detail" },
+        { text = "Do you feel the cold?", next = "place" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "We put one hand on each head. When we run out of hands somebody gets to be a sergeant." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "One foot does. We put two socks on that one." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Murp forgot that bit." } } },
+}
+
+-- Syndicate Master Ryson — Master Ryson's All Seeing Eye
+P:NPC {
+  key = "road_syndicate_master_ryson", id = TODO_NPC("Syndicate Master Ryson"), name = "Syndicate Master Ryson",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "His hands stay well inside his coat.",
+    third = "{name} spoke with Syndicate Master Ryson.",
+  },
+  greetings = {
+    { id = "g_first", text = "The Winterax have something of mine." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "The Winterax have something of mine. Recover my All Seeing Eye and I may overlook the way you found my hiding place." },
+        { id = "h_return", when = { metBefore = true }, text = "I had hoped the next visitor would come bearing my property. Have you news of it?" },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "Where did you lose the Eye?", next = "detail" },
+        { text = "What does the Syndicate want here?", next = "place" },
+        { text = "Would you deal with either army?", next = "story" },
+        { text = "How should I carry it?", next = "closer", when = { questActive = TODO_QUEST("Master Ryson's All Seeing Eye") } },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Look in the Winterax caves. The trolls have a regrettable habit of collecting objects whose value they cannot begin to understand." } },
+      choices = {
+        { text = "Is the curse real?", next = "more" },
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "The same thing any sensible man wants when two armies are occupied with each other. A little privacy." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "I deal with whoever returns my property. The colour of the hand that holds it is a matter of indifference." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "A wise courier spends as little time as possible in possession of the Eye. I recommend a brisk walk." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Wrap it well and resist the temptation to look into it. Curiosity makes for a very slow courier." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}
+
+-- Commander Mulfort — Fallen Sky Lords
+P:NPC {
+  key = "road_commander_mulfort", id = TODO_NPC("Commander Mulfort"), name = "Commander Mulfort",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "Three flight paths end in blank snow.",
+    third = "{name} spoke with Commander Mulfort.",
+  },
+  greetings = {
+    { id = "g_first", text = "I have riders unaccounted for." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "I have riders unaccounted for. Until I know what became of them I will hear every report from the north." },
+        { id = "h_return", when = { metBefore = true }, text = "Has anyone seen a shadow over the pass? I keep looking up for my riders." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "Who is missing?", next = "detail" },
+        { text = "What should I watch for?", next = "place" },
+        { text = "Why risk a patrol for three riders?", next = "story" },
+        { text = "Do you need word of all three?", next = "closer", when = { questActive = TODO_QUEST("Fallen Sky Lords") } },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Wing Commanders Guse, Jeztor and Mulverick. Remember all three names when you pass a prisoner on the way through a tower." } },
+      choices = {
+        { text = "Can a wing commander make it back alone?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "A broken harness, a wyvern track, a guard posted where there is nothing to defend. Look up as often as you look down." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Each has flown through a storm to answer a call from the ground. Today the call comes from them." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "They know the way home. Clearing a path to open sky might be the greater kindness." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Yes. A commander who has two riders safe and one missing still has a rider to find." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}
+
+-- Grunnda Wolfheart
+P:NPC {
+  key = "road_grunnda_wolfheart", id = TODO_NPC("Grunnda Wolfheart"), name = "Grunnda Wolfheart",
+  title = "Frostwolf Supply Officer", role = "vendor", tier = "service",
+  impression = {
+    first = "Wolf hair clings to every folded blanket.",
+    third = "{name} spoke with Grunnda Wolfheart.",
+  },
+  greetings = {
+    { id = "g_first", text = "Pick what you can carry back up the slope." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. Have you come to trade?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Pick what you can carry back up the slope. I've no spare wolves to haul a warrior's shopping." },
+        { id = "h_return", when = { metBefore = true }, narr = "Wolf hair clings to every folded blanket.", text = "Welcome back. Have you come to trade?" },
+      },
+      again = { { id = "h_again", text = "Take your time looking things over." }, { id = "h_more", text = "What else can I do for you?" } },
+      choices = {
+        { text = "What runs out first?", next = "detail" },
+        { text = "How do the supplies reach you?", next = "place" },
+        { text = "Let me see your stock.", next = "BUSINESS" },
+        { text = "Good day to you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Dry wrappings for feet. Everyone thinks of a second blade and nobody thinks of a second pair of socks." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "On the backs of people who know every turn in the snow. Give a laden wolf the right of way if you pass one." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "Good day to you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I keep my mind on my trade." } } },
+}
+
+-- Coldmine Peon
+P:NPC {
+  key = "road_coldmine_peon", id = TODO_NPC("Coldmine Peon"), name = "Coldmine Peon",
+  role = "worker", tier = "service",
+  impression = {
+    first = "A candle stub is wedged in a helmet.",
+    third = "{name} spoke with Coldmine Peon.",
+  },
+  greetings = {
+    { id = "g_first", text = "You want ore, you bring a cart." },
+    { id = "g_back", when = { metBefore = true }, text = "You found your way back through the snow." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "You want ore, you bring a cart. I've carried enough of this hill out on my back." },
+        { id = "h_return", when = { metBefore = true }, narr = "A candle stub is wedged in a helmet.", text = "You found your way back through the snow." },
+      },
+      again = { { id = "h_again", text = "Come out of the wind a moment." }, { id = "h_more", text = "What else do you need?" } },
+      choices = {
+        { text = "How much is left?", next = "detail" },
+        { text = "What do you do when the fighting starts?", next = "place" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Every time I find the end of one seam that fellow with the chalk finds me another." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "I take my candle and get behind the cart. Somebody has to keep the light going." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I've heard nothing of it this far up the valley." } } },
+}
+
+-- Irondeep Miner
+P:NPC {
+  key = "road_irondeep_miner", id = TODO_NPC("Irondeep Miner"), name = "Irondeep Miner",
+  role = "worker", tier = "service",
+  impression = {
+    first = "The miner's breath clouds the lantern glass.",
+    third = "{name} spoke with Irondeep Miner.",
+  },
+  greetings = {
+    { id = "g_first", text = "Hold that lamp away from your face." },
+    { id = "g_back", when = { metBefore = true }, text = "You found your way back through the snow." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Hold that lamp away from your face. Irondeep's got holes in the floor big enough to swallow the pair of us." },
+        { id = "h_return", when = { metBefore = true }, narr = "The miner's breath clouds the lantern glass.", text = "You found your way back through the snow." },
+      },
+      again = { { id = "h_again", text = "Come out of the wind a moment." }, { id = "h_more", text = "What else do you need?" } },
+      choices = {
+        { text = "Who dug those?", next = "detail" },
+        { text = "What keeps you here?", next = "place" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "A dozen crews before mine. Some days I think the only thing holding this valley up is a handful of beams." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "The lads at Dun Baldar need iron. I know a few of them by name." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I've heard nothing of it this far up the valley." } } },
+}
+
+-- Irondeep Peon
+P:NPC {
+  key = "road_irondeep_peon", id = TODO_NPC("Irondeep Peon"), name = "Irondeep Peon",
+  role = "worker", tier = "service",
+  impression = {
+    first = "A dented helmet rides low over both eyes.",
+    third = "{name} spoke with Irondeep Peon.",
+  },
+  greetings = {
+    { id = "g_first", text = "If the dwarves want Irondeep back, they can start by showing me how they get these carts round the corner." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it back. Speak, then." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "If the dwarves want Irondeep back, they can start by showing me how they get these carts round the corner." },
+        { id = "h_return", when = { metBefore = true }, narr = "A dented helmet rides low over both eyes.", text = "You made it back. Speak, then." },
+      },
+      again = { { id = "h_again", text = "My ears are open." }, { id = "h_more", text = "Say what you came to say." } },
+      choices = {
+        { text = "What's the trick?", next = "detail" },
+        { text = "How can you be sure?", next = "place" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I think they lift one end and swing it round. I know for certain they don't push it straight through." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "That dent in the wall is the same shape as the one in my helmet." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Take that to someone who knows." } } },
+}
+
+-- Champion Coldmine Guard
+P:NPC {
+  key = "road_champion_coldmine_guard", id = TODO_NPC("Champion Coldmine Guard"), name = "Champion Coldmine Guard",
+  role = "guard", tier = "service",
+  impression = {
+    first = "An old pick scar crosses the shield.",
+    third = "{name} spoke with Champion Coldmine Guard.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep the lamp behind you at the entrance." },
+    { id = "g_back", when = { metBefore = true }, text = "You found your way back through the snow." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep the lamp behind you at the entrance. Let the first thing a raider sees be my shield." },
+        { id = "h_return", when = { metBefore = true }, narr = "An old pick scar crosses the shield.", text = "You found your way back through the snow." },
+      },
+      again = { { id = "h_again", text = "Come out of the wind a moment." }, { id = "h_more", text = "What else do you need?" } },
+      choices = {
+        { text = "Do they often get this far?", next = "detail" },
+        { text = "What if the singing starts again?", next = "place" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Now and then one gets past the bend. I've learned to listen for the moment the miners stop singing." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Then I know the miners got there before I did. A pick has a good reach in a low tunnel." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I've heard nothing of it this far up the valley." } } },
+}
+
+-- Irondeep Raider
+P:NPC {
+  key = "road_irondeep_raider", id = TODO_NPC("Irondeep Raider"), name = "Irondeep Raider",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "A wolfskin is wrapped around the shield rim.",
+    third = "{name} spoke with Irondeep Raider.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep the shield low till we're past the first bend." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it back. Speak, then." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep the shield low till we're past the first bend. Irondeep has a way of announcing visitors." },
+        { id = "h_return", when = { metBefore = true }, narr = "A wolfskin is wrapped around the shield rim.", text = "You made it back. Speak, then." },
+      },
+      again = { { id = "h_again", text = "My ears are open." }, { id = "h_more", text = "Say what you came to say." } },
+      choices = {
+        { text = "What gives us away?", next = "detail" },
+        { text = "What if we meet a cart?", next = "place" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "A metal rim scraping the wall. The dwarves hear it all the way down the gallery." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Let it pass. Nobody ever won a place of honour wrestling a load of ore." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Take that to someone who knows." } } },
+}
+
+-- War Rider
+P:NPC {
+  key = "road_war_rider", id = TODO_NPC("War Rider"), name = "War Rider",
+  role = "beast", tier = "service",
+  nonverbal = true,
+  impression = {
+    first = "A barbed tail curls clear of the saddle.",
+    third = "{name} paused beside War Rider.",
+  },
+  greetings = {
+    { id = "g_first", text = "*The wyvern fans snow from the ground with one slow beat of its wings.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*A familiar scent draws a second look.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*The wyvern fans snow from the ground with one slow beat of its wings. The empty stirrup swings within reach.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*A familiar scent draws a second look.*" },
+      },
+      again = { { id = "h_again", text = "*An ear twitches.*" }, { id = "h_more", text = "*The animal waits.*" } },
+      choices = {
+        { text = "I check the saddle.", next = "detail" },
+        { text = "I watch the sky.", next = "place" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*The leather is scarred where talons have caught it. A heavy strap holds the seat close behind the wings.*" } },
+      choices = {
+        { text = "I take a closer look.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*The wyvern answers a distant cry and leans into the wind. Its claws dig furrows in the snow.*" } },
+      choices = {
+        { text = "I turn my attention elsewhere.", next = "BACK" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*Only the steady sound of breathing answers you.*" } } },
+}
+
+-- Lokholar the Ice Lord
+P:NPC {
+  key = "road_lokholar_the_ice_lord", id = TODO_NPC("Lokholar the Ice Lord"), name = "Lokholar the Ice Lord",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "The snow rises to meet the giant's feet.",
+    third = "{name} spoke with Lokholar the Ice Lord.",
+  },
+  greetings = {
+    { id = "g_first", text = "Your call has reached the ice beneath the valley." },
+    { id = "g_back", when = { metBefore = true }, text = "You venture here again, mortal?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Your call has reached the ice beneath the valley. Now stand clear of the path you have opened." },
+        { id = "h_return", when = { metBefore = true }, narr = "The snow rises to meet the giant's feet.", text = "You venture here again, mortal?" },
+      },
+      again = { { id = "h_again", text = "Speak while you may." }, { id = "h_more", text = "I await your question." } },
+      choices = {
+        { text = "What did you hear below?", next = "detail" },
+        { text = "Where will you go?", next = "place" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Blood sinking through snow and voices rising together. The glaciers remember an older silence." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Where the battle burns hottest. There I shall lay down the cold that slept beneath your feet." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That knowledge is denied you." } } },
+}
+
+-- Champion Reaver
+P:NPC {
+  key = "road_champion_reaver", id = TODO_NPC("Champion Reaver"), name = "Champion Reaver",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "Notches crowd the leather grip.",
+    third = "{name} spoke with Champion Reaver.",
+  },
+  greetings = {
+    { id = "g_first", text = "Rest that arm while you can." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it back. Speak, then." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Rest that arm while you can. The next rush across the field will take more than a sharp axe." },
+        { id = "h_return", when = { metBefore = true }, narr = "Notches crowd the leather grip.", text = "You made it back. Speak, then." },
+      },
+      again = { { id = "h_again", text = "My ears are open." }, { id = "h_more", text = "Say what you came to say." } },
+      choices = {
+        { text = "What else does it take?", next = "detail" },
+        { text = "How do you know when to move?", next = "place" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "A shield at your left and a fool brave enough to carry it. Take turns being the fool." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Watch the wolves. They see the line opening before the riders do." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Take that to someone who knows." } } },
+}
+
+-- Seasoned Coldmine Guard
+P:NPC {
+  key = "road_seasoned_coldmine_guard", id = TODO_NPC("Seasoned Coldmine Guard"), name = "Seasoned Coldmine Guard",
+  role = "guard", tier = "service",
+  impression = {
+    first = "A dented lamp throws a narrow beam.",
+    third = "{name} spoke with Seasoned Coldmine Guard.",
+  },
+  greetings = {
+    { id = "g_first", text = "I've asked the miners to leave that puddle alone." },
+    { id = "g_back", when = { metBefore = true }, text = "You found your way back through the snow." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "I've asked the miners to leave that puddle alone. It tells me when anyone comes running down the passage." },
+        { id = "h_return", when = { metBefore = true }, narr = "A dented lamp throws a narrow beam.", text = "You found your way back through the snow." },
+      },
+      again = { { id = "h_again", text = "Come out of the wind a moment." }, { id = "h_more", text = "What else do you need?" } },
+      choices = {
+        { text = "How can you tell?", next = "detail" },
+        { text = "What about the carts?", next = "place" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The surface shakes under a bootfall long before I hear it. Watch the reflection of the lamp." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "They shake the whole tunnel. When one goes by I put my back to the wall and draw steel." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I've heard nothing of it this far up the valley." } } },
+}
+
+-- Veteran Coldmine Guard
+P:NPC {
+  key = "road_veteran_coldmine_guard", id = TODO_NPC("Veteran Coldmine Guard"), name = "Veteran Coldmine Guard",
+  role = "guard", tier = "service",
+  impression = {
+    first = "An old scar divides one eyebrow.",
+    third = "{name} spoke with Veteran Coldmine Guard.",
+  },
+  greetings = {
+    { id = "g_first", text = "If you hear a pick strike twice and then nothing, come back here." },
+    { id = "g_back", when = { metBefore = true }, text = "You found your way back through the snow." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "If you hear a pick strike twice and then nothing, come back here. That's the warning we use down the mine." },
+        { id = "h_return", when = { metBefore = true }, narr = "An old scar divides one eyebrow.", text = "You found your way back through the snow." },
+      },
+      again = { { id = "h_again", text = "Come out of the wind a moment." }, { id = "h_more", text = "What else do you need?" } },
+      choices = {
+        { text = "Why only twice?", next = "detail" },
+        { text = "What happened to your brow?", next = "place" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "A third blow takes time a miner might need to get out of the way." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "I was waiting for a third blow. We've kept it simple ever since." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I've heard nothing of it this far up the valley." } } },
+}
+
+-- Champion Irondeep Explorer
+P:NPC {
+  key = "road_champion_irondeep_explorer", id = TODO_NPC("Champion Irondeep Explorer"), name = "Champion Irondeep Explorer",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "A rough map covers the inside of a shield.",
+    third = "{name} spoke with Champion Irondeep Explorer.",
+  },
+  greetings = {
+    { id = "g_first", text = "Every time we enter Irondeep I find another turn the last patrol missed." },
+    { id = "g_back", when = { metBefore = true }, text = "You found your way back through the snow." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Every time we enter Irondeep I find another turn the last patrol missed. Come see what my scouts have marked." },
+        { id = "h_return", when = { metBefore = true }, narr = "A rough map covers the inside of a shield.", text = "You found your way back through the snow." },
+      },
+      again = { { id = "h_again", text = "Come out of the wind a moment." }, { id = "h_more", text = "What else do you need?" } },
+      choices = {
+        { text = "What do the circles mean?", next = "detail" },
+        { text = "What about that little cross?", next = "place" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Places a man can stand upright and swing an axe. There are fewer than I'd like." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "That's where I found a dwarf studying a map of his own. We both got quite a surprise." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I've heard nothing of it this far up the valley." } } },
+}
+
+-- Frostwolf Explosives Expert
+P:NPC {
+  key = "road_frostwolf_explosives_expert", id = TODO_NPC("Frostwolf Explosives Expert"), name = "Frostwolf Explosives Expert",
+  role = "worker", tier = "service",
+  impression = {
+    first = "A pair of thick gloves rests on a sealed box.",
+    third = "{name} spoke with Frostwolf Explosives Expert.",
+  },
+  greetings = {
+    { id = "g_first", text = "Leave the stores alone and keep your torch on the far wall." },
+    { id = "g_back", when = { metBefore = true }, text = "You found your way back through the snow." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Leave the stores alone and keep your torch on the far wall. The garrison has already lost one roof this winter." },
+        { id = "h_return", when = { metBefore = true }, narr = "A pair of thick gloves rests on a sealed box.", text = "You found your way back through the snow." },
+      },
+      again = { { id = "h_again", text = "Come out of the wind a moment." }, { id = "h_more", text = "What else do you need?" } },
+      choices = {
+        { text = "Was it your fault?", next = "detail" },
+        { text = "Do you ever fight out in the open?", next = "place" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The snow came through while I was at supper. First time in years nobody blamed me for the noise." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Every time I have to take a wagon through the valley. I'd rather be anywhere else." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll see you on the field.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I've heard nothing of it this far up the valley." } } },
+}
+
+-- Stormpike Explosives Expert
+P:NPC {
+  key = "road_stormpike_explosives_expert", id = TODO_NPC("Stormpike Explosives Expert"), name = "Stormpike Explosives Expert",
+  role = "worker", tier = "service",
+  impression = {
+    first = "Snow has collected on the rim of his goggles.",
+    third = "{name} spoke with Stormpike Explosives Expert.",
+  },
+  greetings = {
+    { id = "g_first", text = "Stamp the snow off yer boots before ye come in." },
+    { id = "g_back", when = { metBefore = true }, text = "There ye are again. How's the road treating ye?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Stamp the snow off yer boots before ye come in. I've spent all morning drying the stores." },
+        { id = "h_return", when = { metBefore = true }, narr = "Snow has collected on the rim of his goggles.", text = "There ye are again. How's the road treating ye?" },
+      },
+      again = { { id = "h_again", text = "Aye, what else is on yer mind?" }, { id = "h_more", text = "Go on, then. I'm listening." } },
+      choices = {
+        { text = "How do you keep warm without a fire?", next = "detail" },
+        { text = "Do the goggles help?", next = "place" },
+        { text = "Safe travels to you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I think about the walk back across the Field of Strife. Makes this tower feel like a good inn." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "They keep the wind out nicely. Trouble is I have to take them off to see where I'm going." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "Safe travels to you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Ye've got the wrong dwarf for that one." } } },
+}
+
+-- Icewing Warmaster
+P:NPC {
+  key = "road_icewing_warmaster", id = TODO_NPC("Icewing Warmaster"), name = "Icewing Warmaster",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "A shard of timber hangs from his belt.",
+    third = "{name} spoke with Icewing Warmaster.",
+  },
+  greetings = {
+    { id = "g_first", text = "Icewing has fallen." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it back. Speak, then." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Icewing has fallen. My place is with Drek'Thar now, and no dwarf will pass me to reach him." },
+        { id = "h_return", when = { metBefore = true }, narr = "A shard of timber hangs from his belt.", text = "You made it back. Speak, then." },
+      },
+      again = { { id = "h_again", text = "My ears are open." }, { id = "h_more", text = "Say what you came to say." } },
+      choices = {
+        { text = "Why carry that piece of wood?", next = "detail" },
+        { text = "What if the Stormpikes reach the hall?", next = "place" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "It's from the bunker. When this is over I'll put it on the fire and tell the young ones who took it." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "They'll have walked the length of the valley to meet warriors who have had time to rest. Let them come." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Take that to someone who knows." } } },
+}
+
+-- Ivus the Forest Lord
+P:NPC {
+  key = "road_ivus_the_forest_lord", id = TODO_NPC("Ivus the Forest Lord"), name = "Ivus the Forest Lord",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "The giant's footfall shakes snow from the pines.",
+    third = "{name} spoke with Ivus the Forest Lord.",
+  },
+  greetings = {
+    { id = "g_first", text = "I have heard the call of the grove through the frozen ground." },
+    { id = "g_back", when = { metBefore = true }, text = "I know your step now, friend." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "I have heard the call of the grove through the frozen ground. Walk clear of my roots while I rise." },
+        { id = "h_return", when = { metBefore = true }, narr = "The giant's footfall shakes snow from the pines.", text = "I know your step now, friend." },
+      },
+      again = { { id = "h_again", text = "What else brings you here?" }, { id = "h_more", text = "I am listening." } },
+      choices = {
+        { text = "What did the druids ask of you?", next = "detail" },
+        { text = "Does winter weaken you?", next = "place" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "That I lend the strength of the old trees to those who stand with them. The valley has heard their plea." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Winter teaches a tree to keep its strength deep below the snow. Feel the earth move and judge for yourself." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I would sooner keep silent than lead you astray." } } },
+}
+
+-- Frostwolf Wolf Rider
+P:NPC {
+  key = "road_frostwolf_wolf_rider", id = TODO_NPC("Frostwolf Wolf Rider"), name = "Frostwolf Wolf Rider",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "A rider bends low over a frost wolf.",
+    third = "{name} spoke with Frostwolf Wolf Rider.",
+  },
+  greetings = {
+    { id = "g_first", text = "Watch the ears before you try to pass us." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it back. Speak, then." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Watch the ears before you try to pass us. This wolf knows a Stormpike patrol by scent alone." },
+        { id = "h_return", when = { metBefore = true }, narr = "A rider bends low over a frost wolf.", text = "You made it back. Speak, then." },
+      },
+      again = { { id = "h_again", text = "My ears are open." }, { id = "h_more", text = "Say what you came to say." } },
+      choices = {
+        { text = "How do you guide him through a storm?", next = "detail" },
+        { text = "How long have you ridden together?", next = "place" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I let him guide me. He can smell the fires of the keep through a mile of driving snow." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Since he was small enough to ride in my arms. He has carried me farther since." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "Strength and honor.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Take that to someone who knows." } } },
+}
+
+-- Stormpike Shredder Unit
+P:NPC {
+  key = "road_stormpike_shredder_unit", id = TODO_NPC("Stormpike Shredder Unit"), name = "Stormpike Shredder Unit",
+  role = "worker", tier = "service",
+  impression = {
+    first = "A metal claw flexes above the snow.",
+    third = "{name} spoke with Stormpike Shredder Unit.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep clear of the treads, pal." },
+    { id = "g_back", when = { metBefore = true }, text = "Back for a better price, friend?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep clear of the treads, pal. The Stormpikes paid for the machine and I'm still negotiating what my toes are worth." },
+        { id = "h_return", when = { metBefore = true }, narr = "A metal claw flexes above the snow.", text = "Back for a better price, friend?" },
+      },
+      again = { { id = "h_again", text = "Go ahead, the first question's free." }, { id = "h_more", text = "I'm listening, pal." } },
+      choices = {
+        { text = "Does the cold bother the engine?", next = "detail" },
+        { text = "What's the claw for?", next = "place" },
+        { text = "Good luck with business.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "It makes a noise like a dwarf clearing his throat till the oil warms up. Around here nobody notices." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Moving timber and anything else blocking the road. If it waves back, I generally put it down." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "Good luck with business.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That information would cost me more than I could charge you." } } },
+}

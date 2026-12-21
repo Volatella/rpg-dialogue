@@ -1557,3 +1557,178 @@ P:NPC {
     _none = { { id = "tp_none", text = "I pass through, nothing more, as my people have passed through forests since long before the maps were drawn, so ask in the village." } },
   },
 }
+
+-- Elder Bladeleaf — Bladeleaf the Elder
+P:NPC {
+  key = "event_elder_bladeleaf", id = TODO_NPC("Elder Bladeleaf"), name = "Elder Bladeleaf",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "A sliver of green light rests on one fingertip.",
+    third = "{name} paid respects to Elder Bladeleaf.",
+  },
+  greetings = {
+    { id = "g_first", text = "Take care where you stand in Dolanaar." },
+    { id = "g_back", when = { metBefore = true }, text = "You remembered the way to me. Come and sit awhile." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Take care where you stand in Dolanaar. Beneath that curled leaf a shoot is unfolding for the first time." },
+        { id = "h_return", when = { metBefore = true }, text = "Step around the little shoot, friend. I think it has grown since you were here." },
+      },
+      again = { { id = "h_again", text = "The moon is still high enough for another tale." }, { id = "h_more", text = "What else would you carry with you?" } },
+      choices = {
+        { text = "How did you see it?", next = "detail" },
+        { text = "Why give a traveller a coin?", next = "place" },
+        { text = "Must I know a prayer?", next = "story" },
+        { text = "May I offer a blessing in return?", next = "closer", when = { class = "PRIEST" } },
+        { text = "May we meet again next year.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I knelt to look for a beetle with a back like beaten gold. It is a pleasure to have time for such pursuits again." } },
+      choices = {
+        { text = "Did you catch it?", next = "more" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Years from now the sound of two coins striking together may bring this visit back to you. That is worth a little silver." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Say the name of someone who taught you a kindness. That is a good beginning." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "It flew away when the leaf opened. For an instant it looked as though the tree itself had blossomed." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "May we meet again next year.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Speak it aloud, priest. Let those still on the road hear a friendly voice." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "May we meet again next year.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That memory belongs to another elder, child." } } },
+}
+
+-- Mist — Mist
+P:NPC {
+  key = "road_mist", id = TODO_NPC("Mist"), name = "Mist",
+  role = "beast", tier = "quest",
+  nonverbal = true,
+  impression = {
+    first = "The nightsaber keeps glancing towards the moonwell.",
+    third = "{name} paused beside Mist.",
+  },
+  greetings = {
+    { id = "g_first", text = "*Mist pads close enough for you to hear a low, questioning trill.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*A familiar scent draws a second look.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*Mist pads close enough for you to hear a low, questioning trill. She turns towards the trees and waits.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*Mist brushes past your leg, then turns towards the forest path.*" },
+      },
+      again = { { id = "h_again", text = "*An ear twitches.*" }, { id = "h_more", text = "*The animal waits.*" } },
+      choices = {
+        { text = "I take a few steps along the path.", next = "detail" },
+        { text = "I call softly for Arynia.", next = "place" },
+        { text = "I check her paws.", next = "story" },
+        { text = "I lead the way towards the Oracle Tree.", next = "closer", when = { questActive = TODO_QUEST("Mist") } },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*She slips through the ferns beside you, looking up each time a branch stirs overhead.*" } },
+      choices = {
+        { text = "I stop to let her catch up.", next = "more" },
+        { text = "I look again.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*Both ears turn forward at the sound of the Sentinel's name. A soft rumble comes from deep in her chest.*" } },
+      choices = {
+        { text = "I step back a little.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "*There are burrs between the pads and a little mud, but she puts her weight on all four feet.*" } },
+      choices = {
+        { text = "I take a closer look.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "*Mist closes the last few steps in a single bound and brushes against your leg.*" } },
+      choices = {
+        { text = "I turn my attention elsewhere.", next = "BACK" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "*She tests the air for the scent of the moonwell and moves to your side.*" } },
+      choices = {
+        { text = "I look again.", next = "BACK" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*Only the steady sound of breathing answers you.*" } } },
+}
+
+-- Teldrassil Sentinel
+P:NPC {
+  key = "road_teldrassil_sentinel", id = TODO_NPC("Teldrassil Sentinel"), name = "Teldrassil Sentinel",
+  role = "guard", tier = "service",
+  impression = {
+    first = "Her bowstring is tucked under a fold of cloth.",
+    third = "{name} spoke with Teldrassil Sentinel.",
+  },
+  greetings = {
+    { id = "g_first", text = "Welcome to Dolanaar." },
+    { id = "g_back", when = { metBefore = true }, text = "I know your step now, friend." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Welcome to Dolanaar. Let me know if you need a path through the trees." },
+        { id = "h_return", when = { metBefore = true }, narr = "Her bowstring is tucked under a fold of cloth.", text = "I know your step now, friend." },
+      },
+      again = { { id = "h_again", text = "What else brings you here?" }, { id = "h_more", text = "I am listening." } },
+      choices = {
+        { text = "How do you find your way after dark?", next = "detail" },
+        { text = "What do you watch for?", next = "place" },
+        { text = "Could you give me directions?", next = "BUSINESS" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Look beyond the first pool of lantern light. The next one shows through the leaves when you give your eyes time." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Webs across a path that was clear at dusk. Where one spider comes down the trunk, others follow." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I would sooner keep silent than lead you astray." } } },
+}

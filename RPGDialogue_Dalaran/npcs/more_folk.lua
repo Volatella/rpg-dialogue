@@ -951,151 +951,6 @@ P:NPC {
   },
 }
 
--- Wonderform Operator: a Smokywood Pastures goblin running a Winter Wondervolt machine during the Feast of Winter Veil.
-P:NPC {
-  key = "dal_wonderform_operator", id = 15732, name = "Wonderform Operator", gender = "male",
-  role = "operator", tier = "quest",
-  temper = { "brisk", "salesy" }, values = { "coin", "machinery" },
-  notices = { "race", "class" },
-  impression = {
-    first = "A goblin in a Smokywood apron tends a humming, crackling machine strung with lights.",
-    third = "{name} met a Wonderform Operator and his Winter Wondervolt during the Feast of Winter Veil.",
-  },
-  greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, my favourite customer! Step right up, pal, your hair's still standing up from the last one, and it looks great, it really does." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Heh. Step right up for a zap, I guess, but don't go blaming Smokywood if your eyebrows end up somewhere else this time." },
-    { id = "g_default", text = "Step right up to the Winter Wondervolt! One zap and you're a Little Helper, courtesy of Smokywood Pastures." },
-    { id = "g_back", when = { metBefore = true }, text = "Back for another zap? Your hair's still standing up from the last one, pal." },
-  },
-  notice = {
-    { id = "n_gnome", cat = "race", when = { race = "Gnome" }, text = "A gnome! Don't touch the coils, all right? Last gnome I let near it tried to improve it." },
-    { id = "n_mage", cat = "class", when = { class = "MAGE" }, text = "Don't go telling the Kirin Tor about this thing, mage. It's perfectly safe, and fully licensed." },
-  },
-  start = "hello",
-  nodes = {
-    w8_worst = {
-      lines = { { id = "w8_worst_a", text = "A dwarf stepped on the pad holdin' a mug of ale, pal, and the machine turned the mug into a Little Helper too, and it ran off. We found it two streets away, singin', and nobody's been able to explain the singin'." } },
-      choices = {
-        { text = "Did the dwarf get his ale back?", next = "w8_worst2" },
-        { text = "That's not 'perfectly safe'.", next = "BACK", reply = "Perfectly safe for people, pal. Nobody said nothin' about mugs." },
-        { text = "I'm an engineer. That's a field-boundary fault.", next = "w8_worst2_g", when = { profession = "Engineering" } },
-        { text = "I would rather hear about something else.", next = "BACK" },
-      },
-    },
-    w8_worst2 = {
-      lines = {
-        { id = "w8_worst2_a", text = "Eventually, pal, and it was still full, which he said was the real miracle of the season. Smokywood had me put up a sign, No Drinks On The Pad, which nobody reads, so mostly I just shout it." },
-      },
-      choices = {
-        { text = "No drinks on the pad. Got it.", next = "BACK" },
-        { text = "Let's speak of something else for a moment.", next = "BACK" },
-      },
-    },
-    w8_worst2_g = {
-      lines = {
-        { id = "w8_worst2_eng", when = { profession = "Engineering" }, text = "Field boundary, sure, sure, that's what I wrote in the report too, pal, word for word. Don't go tellin' Smokywood you fixed it, though, 'cause then they'll want to know why I didn't." },
-      },
-      choices = {
-        { text = "No drinks on the pad. Got it.", next = "BACK" },
-        { text = "Let's speak of something else for a moment.", next = "BACK" },
-      },
-    },
-
-    hello = {
-      lines = { { id = "h_default", text = "This beauty is the PX-238 Winter Wondervolt, finest holiday machine Smokywood money can buy. Step on the pad, and you'll be dressed for the season in a flash." } },
-      again = {
-        { id = "h_again", text = "The line's getting long behind you." },
-        { id = "h_again2", text = "Make it quick, pal. The coils need to cool." },
-      },
-      choices = {
-        { text = "How did you get this job?", next = "ywon_job" },
-        { text = "You're a goblin too, pal? Which cartel?", next = "ywon_goblin", when = { race = "Goblin" } },
-        { text = "What does the machine actually do?", next = "machine" },
-        { text = "Who runs Smokywood Pastures?", next = "smokywood" },
-        { text = "That thing looks dangerous.", next = "danger" },
-        { text = "I'm an engineer. How is it powered?", next = "power", when = { profession = "Engineering" } },
-        { text = "What's the worst thing that's happened at this machine?", next = "w8_worst" },
-        { text = "Maybe later.", next = "END" },
-      },
-    },
-    machine = {
-      lines = { { id = "m_default", text = "It turns you into a Little Helper for a while, red or green, our choice not yours. Then you wear off and go back to being whatever you were." } },
-      choices = {
-        { text = "Who would want that?", next = "why" },
-        { text = "Sounds fun. Something else.", next = "BACK" },
-      },
-    },
-    why = {
-      lines = { { id = "w_default", text = "Holiday cheer, pal! Folk like to look festive, and Smokywood likes folk walking about in our colours. Everybody wins." } },
-      choices = {
-        { text = "That's just walking advertising.", next = "BACK", reply = "Shh! Don't say it so loud.", fx = { align = { order = 1 } } },
-        { text = "Clever marketing. I'll take a zap.", next = "BACK", reply = "Great choice! Hold still.", fx = { align = { order = -1 } } },
-      },
-    },
-    smokywood = {
-      lines = { { id = "s_default", text = "A goblin outfit that sells treats, trees and trimmings for the Winter Veil. They hire folks like me to keep the cheer flowing and the coin with it." } },
-      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
-    },
-    danger = {
-      lines = { { id = "d_default", text = "Dangerous? Nah. Hardly anybody's been turned into a sheep, and that was only the one time." } },
-      choices = {
-        { text = "That's not reassuring.", next = "sheep" },
-        { text = "I would rather hear about something else.", next = "BACK" },
-      },
-    },
-    sheep = {
-      lines = { { id = "sh_default", text = "Fine, fine. It was a mage nearby practising polymorph, not the machine. The machine's perfectly safe, mostly." } },
-      choices = { { text = "Mostly safe. Got it. Something else.", next = "BACK" } },
-    },
-    power = {
-      lines = { { id = "p_default", text = "Trade secret, pal, but I'll say this much: it's a lot of copper coil and a little bit of something sparkly. Don't open the panel." } },
-      choices = { { text = "Your secret's safe. Something else.", next = "BACK" } },
-    },
-    ywon_job = {
-      lines = {
-        { id = "yywon_job_d", text = "Answered a notice in Booty Bay, pal, Seasonal Help Wanted, No Experience Necessary, Eyebrows Optional. I figured the eyebrows bit was a joke, and I'm still waitin' for the left one to grow back, but the pay's good and the hot cider's free." },
-      },
-      choices = {
-        { text = "Dalaran, of all places?", next = "ywon_dalaran" },
-        { text = "Let's speak of something else for a moment.", next = "BACK" },
-      },
-    },
-    ywon_dalaran = {
-      narr = "The goblin glances up at the violet towers and lowers his voice.",
-      lines = {
-        { id = "yywon_dalaran_d", text = "Smokywood figured a city full of mages would love a machine full of sparks, and they figured right, mostly. But the Kirin Tor keep sendin' fellas in purple robes to inspect the coils, and every time one of 'em leans in close, I get real sweaty." },
-      },
-      choices = {
-        { text = "What are you hiding in there?", next = "ywon_hiding" },
-        { text = "Let me ask you about something else.", next = "BACK" },
-      },
-    },
-    ywon_hiding = {
-      lines = {
-        { id = "yywon_hiding_d", text = "Hidin'? Me? Okay, okay, listen, there's a little crystal in the core that my supervisor picked up cheap from a fella in Stranglethorn. He swore it's perfectly safe, but it hums at night, and I'm startin' to think the Kirin Tor would want to know about it." },
-      },
-      choices = {
-        { text = "Tell the Kirin Tor. Better safe than sheep.", next = "BACK", reply = "Yeah, yeah, you're right. I'll tell 'em, and Smokywood can sue me.", fx = { align = { order = 1 } } },
-        { text = "Keep quiet. It's not your problem.", next = "BACK", reply = "Smart, pal! What they don't know won't polymorph 'em.", fx = { align = { order = -1 } } },
-        { text = "I'd like to talk about something else.", next = "BACK" },
-      },
-    },
-    ywon_goblin = {
-      lines = {
-        { id = "yywon_goblin_d", text = "Smokywood Pastures, friend, which is neither Steamwheedle nor Venture, and that's the beauty of it. Seasonal work, seasonal profits, and no trade prince breathin' down my neck. Just my supervisor, who breathes louder." },
-      },
-      choices = {
-        { text = "I'd like to talk about something else.", next = "BACK" },
-      },
-    },
-  },
-  topics = {
-    booty_bay = { { id = "tp_ybooty_bay", text = "Where I got hired, pal. Lost an eyebrow the same week." } },
-    kirin_tor = { { id = "tp_ykirin_tor", text = "Fellas in purple who keep inspectin' my coils. I sweat a lot around 'em." } },
-    _none = { { id = "tp_none", text = "Couldn't tell you, pal. I just work the machine." } },
-  },
-}
-
 -- Arcane Sentry: an animated Kirin Tor construct on watch in the streets. Not a person; it speaks in
 -- flat, formal statements about wards, permits and patrol orders, and never pretends to feel anything.
 P:NPC {
@@ -1154,4 +1009,187 @@ P:NPC {
     },
   },
   topics = { _none = { { id = "t_none", text = "That subject is outside this unit's instructions. Please ask a magus of the Kirin Tor." } } },
+}
+
+-- Strange Snowman: outside Growless Cave at Winter Veil; a frozen Smokywood agent named Sacks.
+P:NPC {
+  key = "hb_strange_snowman", id = TODO_NPC("Strange Snowman"), name = "Strange Snowman",
+  role = "questgiver", tier = "quest",
+  communities = { "alterac" }, temper = { "anxious", "loud" }, values = { "ambitious" },
+  impression = {
+    first = "The snowman outside Growless Cave has a goblin's nose poking out of its face and is, quite unmistakably, muttering.",
+    third = "{name} met a strange snowman in the Alterac Mountains, who turned out to be a goblin frozen in snow.",
+  },
+  greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Psst, pal, it's you! Thank the Cartel, you're the one person who ever stopped to help a goblin in a snowsuit. Come closer." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Psst. Oh, it's you. Keep walkin', pal, and don't tell anybody the snowman talks, 'cause I can't afford the bad press." },
+    { id = "g_default", text = "Psst! Hey, pal, yeah, you, the one with legs that work! Don't scream, I'm not a snowman, I just play one in a crisis." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = { { id = "h_default", text = "Name's Sacks, Smokywood Pastures, field agent. I came up here lookin' for a missin' shipment of Winter Veil treats, and somethin' big and green and grumpy buried me in a snowdrift." } },
+      again = { { id = "h_again", text = "Quick, before my nose freezes off!" }, { id = "h_again2", text = "Talk faster, pal, I'm losin' feelin' in places." } },
+      choices = {
+        { text = { normal = "What buried you?", polite = "What buried you, if you don't mind me asking?", blunt = "What did this?" }, next = "greench" },
+        { text = "What shipment?", next = "shipment" },
+        { text = "I've dealt with the Greench.", next = "done", when = { questDone = TODO_QUEST("You're a Mean One...") } },
+        { text = "That is the worst disguise I've ever seen.", next = "disguise", when = { class = "ROGUE" } },
+        { text = "Dwarves don't hate dry kegs. We mourn them.", next = "keg", when = { race = "Dwarf" } },
+        { text = "How long have you been buried?", next = "ylong" },
+        { text = "Can you feel your feet?", next = "yfeet" },
+        { text = "What has the Greench got against Winter Veil?", next = "yhate" },
+        { text = "I'm a goblin. This is hilarious.", next = "ygob", when = { race = "Goblin" } },
+        { text = "Good luck with that.", next = "END" },
+      },
+    },
+    greench = {
+      lines = { { id = "greench_default", text = "The Abominable Greench, a big ugly brute who hates Winter Veil more than a dwarf hates a dry keg. He lives up in Growless Cave with all the stolen treats, and he don't share." } },
+      choices = {
+        { text = "I'll handle the Greench.", next = "handle" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    handle = {
+      lines = { { id = "h2_default", text = "That's the spirit, buddy, and I'll owe ya one, which in goblin terms is a big deal. Bring back the treats, and Smokywood will make it worth your while." } },
+      choices = {
+        { text = "I'll do it for the holiday spirit.", next = "BACK", reply = "Aw, a sentimental type. Bless ya, pal.", fx = { align = { light = 1 } } },
+        { text = "I'll do it for the reward.", next = "BACK", reply = "Now you're talkin' my language, friend.", fx = { align = { light = -1 } } },
+      },
+    },
+    shipment = {
+      lines = { { id = "s_default", text = "Cookies, cocoa, gift wrap, the works, all bound for Smokywood's stalls across the cities. The whole season's margin was in those crates, and I ain't goin' home without it." } },
+      choices = {
+        { text = "Who's Smokywood Pastures, then?", next = "smokywood" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    done = {
+      lines = { { id = "d_default", text = "You did? Sparks and sprockets, you're a hero! Now dig me out of here, 'cause I've been a snowman so long I'm startin' to like carrots." } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
+    },
+    smokywood = {
+      lines = { { id = "sm_default", text = "Only the finest seasonal goods outfit from here to Booty Bay, pal, sellin' to the Alliance and the Horde both, because cocoa don't care whose army you march in. Wulmort in Ironforge runs the show, and if I come back empty-handed he'll dock it from my wages till next Veil." } },
+      choices = {
+        { text = "Would he really dock a frozen goblin's pay?", next = "docked" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    docked = {
+      lines = { { id = "dk_default", text = "Would he? Buddy, he docked my cousin for the eyebrows he lost when a firework went off in the warehouse, on account of the eyebrows bein' company time. Lovely fella, Wulmort, but he reads the small print in his sleep." } },
+      choices = { { text = "Then let's get you paid. Something else.", next = "BACK" } },
+    },
+    disguise = {
+      lines = { { id = "di_default", text = "Hey, it fooled the Greench, didn't it, and he lives in a cave full of snow, so he's practically an expert. You sneaky types are hard to please, I'll tell ya that for free." } },
+      choices = { { text = "Fair point. Something else.", next = "BACK" } },
+    },
+    keg = {
+      lines = { { id = "kg_default", text = "Mourn 'em, huh? Well, put that on the list of things the Greench'll answer for, pal, because I'm pretty sure he drank the whole crate of Winter Veil brew we had bound for Ironforge." } },
+      choices = { { text = "Now it's personal. Something else.", next = "BACK" } },
+    },
+    ylong = {
+      lines = {
+        { id = "yylong_d", text = "Since yesterday mornin', maybe the day before. Time's funny when you're inside a snowdrift. I've counted every snowflake on my nose twice, and I'm now an expert in snow." },
+      },
+      choices = {
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    yfeet = {
+      lines = {
+        { id = "yyfeet_d", text = "Feet? I had feet once, I'm pretty sure. Right now everything below my nose is either very cold or very gone. Either way, I'm billing Smokywood Pastures for it." },
+      },
+      choices = {
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    yhate = {
+      lines = {
+        { id = "yyhate_d", text = "Some say he's jealous, 'cause nobody ever gave him a present. Others say he's just a mean old troll-thing who likes stompin' on joy. Me, I think he just needs a hug and a club to the head." },
+      },
+      choices = {
+        { text = "Give him a present. Maybe he'll change.", next = "BACK", reply = "Ha! You're a softie. I like that. It won't work, but I like it.", fx = { align = { light = 1 } } },
+        { text = "Some creatures just need to be put down.", next = "BACK", reply = "Now you're talkin' my language, pal. Bring the club.", fx = { align = { light = -1 } } },
+      },
+    },
+    ygob = {
+      lines = {
+        { id = "yygob_v0", when = { race = "Goblin" }, text = "Don't you dare laugh, cousin. I remember every face, and especially goblin faces that laugh at a goblin stuck in snow." },
+        { id = "yygob_d", text = "Don't you dare laugh, cousin. I'll be out of here soon, and I remember every face. Especially faces that laugh at a goblin stuck in snow." },
+      },
+      choices = {
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    greench = { { id = "ytp_greench", text = "The Greench is big, green and mean. He stole Winter Veil. Not all of it, but enough." } },
+    winter_veil = { { id = "ytp_winter_veil", text = "Winter Veil's the busiest season for Smokywood Pastures. Also the most dangerous, apparently." } },
+    _none = { { id = "tp_none", text = "Don't know, pal, I've been a snowman all week." } },
+  },
+}
+
+-- Apothecary Staffron Lerent — The Source Revealed
+P:NPC {
+  key = "event_apothecary_staffron_lerent", id = TODO_NPC("Apothecary Staffron Lerent"), name = "Apothecary Staffron Lerent",
+  title = "Royal Apothecary Society", role = "questgiver", tier = "quest",
+  impression = {
+    first = "The apothecary has set his bottles well upwind.",
+    third = "{name} spoke with Apothecary Staffron Lerent.",
+  },
+  greetings = {
+    { id = "g_first", text = "You came all this way over a little perfume?" },
+    { id = "g_back", when = { metBefore = true }, text = "There you are. Has there been any word?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "You came all this way over a little perfume? My customers generally prefer to send flowers." },
+        { id = "h_return", when = { metBefore = true }, text = "You've climbed all the way up here again. Such devotion does my heart good." },
+      },
+      again = { { id = "h_again", text = "Go on, I'm listening." }, { id = "h_more", text = "You can ask me, if you like." } },
+      choices = {
+        { text = "What have you put in those bottles?", next = "detail" },
+        { text = "Why work behind Ravenholdt?", next = "place" },
+        { text = "Does the Society know?", next = "story" },
+        { text = "People are getting hurt.", next = "closer", when = { questActive = TODO_QUEST("The Source Revealed") } },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Just enough to make a passing fancy difficult to forget. The rest is supplied by the wearer." } },
+      choices = {
+        { text = "Can the wearer tell the difference?", next = "more" },
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "The air moves freely up here. One wants a clear head when measuring the last few drops." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "I doubt the Royal Apothecary Society takes much interest in the price of cologne." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "How often have you stopped in the middle of a kiss to consider the ingredients?" } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Then perhaps they should read the label before dousing themselves. You seem to have plenty of breath left for complaints." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I wouldn't trust the gossip going round today." } } },
 }

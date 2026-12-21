@@ -2364,3 +2364,243 @@ P:NPC {
     satyrs = { { id = "tp_xsatyrs", text = "Felfire Hill is theirs now. Do not go there alone, whatever you think you can do." } },
  _none = { { id = "tp_none", text = "I cannot say. Ask the Sentinel captain." } } },
 }
+
+-- Shadumbra
+P:NPC {
+  key = "road_shadumbra", id = TODO_NPC("Shadumbra"), name = "Shadumbra",
+  role = "beast", tier = "service",
+  nonverbal = true,
+  impression = {
+    first = "A patch of shadow has opened its eyes.",
+    third = "{name} paused beside Shadumbra.",
+  },
+  greetings = {
+    { id = "g_first", text = "*Shadumbra pauses beneath the branches, tail moving slowly above the leaves.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*A familiar scent draws a second look.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*Shadumbra pauses beneath the branches, tail moving slowly above the leaves.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*A pair of eyes glints from the shade of a different branch.*" },
+      },
+      again = { { id = "h_again", text = "*An ear twitches.*" }, { id = "h_more", text = "*The animal waits.*" } },
+      choices = {
+        { text = "I follow the line of her gaze.", next = "detail" },
+        { text = "I ease back a pace.", next = "place" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*Between the trunks a strip of path leads towards Raynewood. The great cat can see every step of it.*" } },
+      choices = {
+        { text = "I step back a little.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*The tail disappears first. A moment later only the faint pressure of paws remains in the moss.*" } },
+      choices = {
+        { text = "I take a closer look.", next = "BACK" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*Only the steady sound of breathing answers you.*" } } },
+}
+
+-- Ursangous
+P:NPC {
+  key = "road_ursangous", id = TODO_NPC("Ursangous"), name = "Ursangous",
+  role = "beast", tier = "service",
+  nonverbal = true,
+  impression = {
+    first = "Old claw marks score the nearest trunk.",
+    third = "{name} paused beside Ursangous.",
+  },
+  greetings = {
+    { id = "g_first", text = "*Ursangous lifts a massive head above the ferns.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*A familiar scent draws a second look.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*Ursangous lifts a massive head above the ferns. The wet nose works at a scent on the wind.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*Ursangous turns over another piece of wood, scarcely sparing you a glance.*" },
+      },
+      again = { { id = "h_again", text = "*An ear twitches.*" }, { id = "h_more", text = "*The animal waits.*" } },
+      choices = {
+        { text = "I stay downwind.", next = "detail" },
+        { text = "I study the marks on the tree.", next = "place" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*The bear settles to turning over rotten wood, prising it apart with a single deliberate stroke.*" } },
+      choices = {
+        { text = "I take a closer look.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*The highest cuts lie a good arm's length above your head. Sap glistens in the fresh ones.*" } },
+      choices = {
+        { text = "I turn my attention elsewhere.", next = "BACK" },
+        { text = "I give the animal some room.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*Only the steady sound of breathing answers you.*" } } },
+}
+
+-- Teronis' Corpse — Raene's Cleansing
+P:NPC {
+  key = "road_teronis_corpse", id = TODO_NPC("Teronis' Corpse"), name = "Teronis' Corpse",
+  role = "corpse", tier = "quest",
+  nonverbal = true,
+  impression = {
+    first = "A leather journal lies close to one hand.",
+    third = "{name} paused beside Teronis' Corpse.",
+  },
+  greetings = {
+    { id = "g_first", text = "*The night elf lies motionless on the island.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*Nothing has disturbed the body since your last visit.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*The night elf lies motionless on the island. The edge of a journal rests just above the water of Lake Falathim.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*The water laps against the edge of Teronis' journal.*" },
+      },
+      again = { { id = "h_again", text = "*The body lies still.*" }, { id = "h_more", text = "*Silence settles over the spot.*" } },
+      choices = {
+        { text = "I look for a name.", next = "detail" },
+        { text = "I look towards the shore.", next = "place" },
+        { text = "I pay my respects.", next = "story" },
+        { text = "I think of Raene's search.", next = "closer", when = { questActive = TODO_QUEST("Raene's Cleansing") } },
+        { text = "I pay my respects and leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*The leather is swollen with water, but the name Teronis is cut deep into the cover.*" } },
+      choices = {
+        { text = "I study the last legible marks.", next = "more" },
+        { text = "I turn my attention elsewhere.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*Webbed tracks lead down to the water. A murloc call carries across the lake.*" } },
+      choices = {
+        { text = "I look again.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "*A ripple breaks against the bank and the reeds settle again around the fallen scout.*" } },
+      choices = {
+        { text = "I step back a little.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "*There is a reference to a glowing gem. No such light shines through the reeds here.*" } },
+      choices = {
+        { text = "I take a closer look.", next = "BACK" },
+        { text = "I pay my respects and leave.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "*Raene Wolfrunner waits in Astranaar. The journal can tell her what happened on this island.*" } },
+      choices = {
+        { text = "I turn my attention elsewhere.", next = "BACK" },
+        { text = "I pay my respects and leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*The dead keep their counsel.*" } } },
+}
+
+-- Ashenvale Sentinel
+P:NPC {
+  key = "road_ashenvale_sentinel", id = TODO_NPC("Ashenvale Sentinel"), name = "Ashenvale Sentinel",
+  role = "guard", tier = "service",
+  impression = {
+    first = "Moonlight catches the edge of a glaive.",
+    third = "{name} spoke with Ashenvale Sentinel.",
+  },
+  greetings = {
+    { id = "g_first", text = "Listen between the bird calls." },
+    { id = "g_back", when = { metBefore = true }, text = "I know your step now, friend." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Listen between the bird calls. A stretch of silence moving through the trees can tell you where a patrol is walking." },
+        { id = "h_return", when = { metBefore = true }, narr = "Moonlight catches the edge of a glaive.", text = "I know your step now, friend." },
+      },
+      again = { { id = "h_again", text = "What else brings you here?" }, { id = "h_more", text = "I am listening." } },
+      choices = {
+        { text = "Can you tell whose patrol?", next = "detail" },
+        { text = "Where can I cross safely?", next = "place" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Ours stop when the birds fall quiet. The ones carrying axes usually keep going." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Find a bridge with a Sentinel on it. There are things in these woods I would hesitate to face in deep water." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I would sooner keep silent than lead you astray." } } },
+}
+
+-- Wandering Protector
+P:NPC {
+  key = "road_wandering_protector", id = TODO_NPC("Wandering Protector"), name = "Wandering Protector",
+  role = "guard", tier = "service",
+  impression = {
+    first = "A bird rides high on one mossy shoulder.",
+    third = "{name} spoke with Wandering Protector.",
+  },
+  greetings = {
+    { id = "g_first", text = "I move slowly enough for the birds to keep their nests." },
+    { id = "g_back", when = { metBefore = true }, text = "I know your step now, friend." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "I move slowly enough for the birds to keep their nests. You will have to slow your steps to speak with me." },
+        { id = "h_return", when = { metBefore = true }, narr = "A bird rides high on one mossy shoulder.", text = "I know your step now, friend." },
+      },
+      again = { { id = "h_again", text = "What else brings you here?" }, { id = "h_more", text = "I am listening." } },
+      choices = {
+        { text = "Where are you going?", next = "detail" },
+        { text = "Does the bird ever leave?", next = "place" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Along the edge of Raynewood, where the little trees stand nearest to the axe. They have no bark to spare." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "At daybreak she flies ahead. She knows where I will be by the time her young grow hungry." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I would sooner keep silent than lead you astray." } } },
+}

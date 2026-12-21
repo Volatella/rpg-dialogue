@@ -312,3 +312,288 @@ P:NPC {
     hadrec = { { id = "xtp_ha", text = "High Executor Hadrec. He runs the Sepulcher like a tomb, which I suppose it is." } },
   },
 }
+
+-- Elder Obsidian — Obsidian the Elder
+P:NPC {
+  key = "road_elder_obsidian", id = TODO_NPC("Elder Obsidian"), name = "Elder Obsidian",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "A black shard turns between translucent fingers.",
+    third = "{name} paid respects to Elder Obsidian.",
+  },
+  greetings = {
+    { id = "g_first", text = "The pines have grown up thick around the Sepulcher." },
+    { id = "g_back", when = { metBefore = true }, text = "Aye, I know that step. Come closer to the light." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "The pines have grown up thick around the Sepulcher. In the old days I could see the evening light strike this glass." },
+        { id = "h_return", when = { metBefore = true }, text = "Every year the pines come a little closer. I'm glad you found me among them." },
+      },
+      again = { { id = "h_again", text = "An old stone has a tale or two left in it." }, { id = "h_more", text = "Ask away while the lanterns burn." } },
+      choices = {
+        { text = "Is that a piece of obsidian?", next = "detail" },
+        { text = "May I bring a friend to meet you?", next = "place" },
+        { text = "Can you hear the fireworks?", next = "story" },
+        { text = "Do the elements remember the dead?", next = "closer", when = { class = "SHAMAN" } },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Aye, and sharp enough to trim a quill. I used it to mend pens for people who had letters to write." } },
+      choices = {
+        { text = "Did they pay well?", next = "more" },
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Gladly. A friend may tell the tale very differently when you get home, and then you will remember twice as much." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Indeed I can. Every year some little soul asks whether the elders are hard of hearing, and sets off another just in case." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "I took my wages in news from the far end of the road." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Speak a name into the wind, shaman, and hear how far it will carry." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Even a long life leaves a few mysteries." } } },
+}
+
+-- Pyrewood Armorer
+P:NPC {
+  key = "road_pyrewood_armorer", id = TODO_NPC("Pyrewood Armorer"), name = "Pyrewood Armorer",
+  role = "vendor", tier = "service",
+  impression = {
+    first = "The shop shutters have heavy inside bolts.",
+    third = "{name} spoke with Pyrewood Armorer.",
+  },
+  greetings = {
+    { id = "g_first", text = "Try the mail while the light's good." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. Have you come to trade?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Try the mail while the light's good. I close up early in Pyrewood." },
+        { id = "h_return", when = { metBefore = true }, narr = "The shop shutters have heavy inside bolts.", text = "Welcome back. Have you come to trade?" },
+      },
+      again = { { id = "h_again", text = "Take your time looking things over." }, { id = "h_more", text = "What else can I do for you?" } },
+      choices = {
+        { text = "Does the village get much custom?", next = "detail" },
+        { text = "Why so many bolts?", next = "place" },
+        { text = "May I see your wares?", next = "BUSINESS" },
+        { text = "Good day to you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Fewer travellers every month. The ones who do come want something thick between themselves and a set of teeth." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "When the sun goes down in Silverpine, folk find all sorts of reasons to stay indoors." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "Good day to you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I keep my mind on my trade." } } },
+}
+
+-- Pyrewood Tailor
+P:NPC {
+  key = "road_pyrewood_tailor", id = TODO_NPC("Pyrewood Tailor"), name = "Pyrewood Tailor",
+  role = "vendor", tier = "service",
+  impression = {
+    first = "The last length of cloth is already folded.",
+    third = "{name} spoke with Pyrewood Tailor.",
+  },
+  greetings = {
+    { id = "g_first", text = "Give me your measure now and come back in daylight for the fitting." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. Have you come to trade?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Give me your measure now and come back in daylight for the fitting. My hands are steadier in the morning." },
+        { id = "h_return", when = { metBefore = true }, narr = "The last length of cloth is already folded.", text = "Welcome back. Have you come to trade?" },
+      },
+      again = { { id = "h_again", text = "Take your time looking things over." }, { id = "h_more", text = "What else can I do for you?" } },
+      choices = {
+        { text = "Can you mend this sleeve?", next = "detail" },
+        { text = "Do you work by candlelight?", next = "place" },
+        { text = "Let me see your stock.", next = "BUSINESS" },
+        { text = "Good day to you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I can put in a little extra at the shoulder. A tight seam tears the moment you reach for something." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "I gave that up after I found claw marks all the way down a bolt of good wool." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "Good day to you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I keep my mind on my trade." } } },
+}
+
+-- Pyrewood Leatherworker
+P:NPC {
+  key = "road_pyrewood_leatherworker", id = TODO_NPC("Pyrewood Leatherworker"), name = "Pyrewood Leatherworker",
+  role = "vendor", tier = "service",
+  impression = {
+    first = "A row of cut straps hangs beside the door.",
+    third = "{name} spoke with Pyrewood Leatherworker.",
+  },
+  greetings = {
+    { id = "g_first", text = "Choose a glove you can pull off with one hand." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. Have you come to trade?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Choose a glove you can pull off with one hand. You'll see the sense of it if you ever have to run for a latch." },
+        { id = "h_return", when = { metBefore = true }, narr = "A row of cut straps hangs beside the door.", text = "Welcome back. Have you come to trade?" },
+      },
+      again = { { id = "h_again", text = "Take your time looking things over." }, { id = "h_more", text = "What else can I do for you?" } },
+      choices = {
+        { text = "What do you make most often?", next = "detail" },
+        { text = "Where do the hides come from?", next = "place" },
+        { text = "May I see your wares?", next = "BUSINESS" },
+        { text = "Good day to you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "New straps for old doors and thick guards for the forearm. Both wear through quickly here." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Silverpine has wolves enough. I leave the hunting to folk who know when to turn back." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "Good day to you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I keep my mind on my trade." } } },
+}
+
+-- Dalaran Brewmaster
+P:NPC {
+  key = "road_dalaran_brewmaster", id = TODO_NPC("Dalaran Brewmaster"), name = "Dalaran Brewmaster",
+  role = "vendor", tier = "service",
+  impression = {
+    first = "A ring of froth crowns a tasting cup.",
+    third = "{name} spoke with Dalaran Brewmaster.",
+  },
+  greetings = {
+    { id = "g_first", text = "Let the head settle before you judge Ambermill ale." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. Have you come to trade?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Let the head settle before you judge Ambermill ale. Even a magus has to wait for the bubbles." },
+        { id = "h_return", when = { metBefore = true }, narr = "A ring of froth crowns a tasting cup.", text = "Welcome back. Have you come to trade?" },
+      },
+      again = { { id = "h_again", text = "Take your time looking things over." }, { id = "h_more", text = "What else can I do for you?" } },
+      choices = {
+        { text = "Do the wizards ever help?", next = "detail" },
+        { text = "What do the miners drink?", next = "place" },
+        { text = "What have you got for sale?", next = "BUSINESS" },
+        { text = "Good day to you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "One tried to chill an entire cask at once. We served it by the slice till sundown." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Whatever's nearest the door at the end of a shift. I put the lighter brew there for a reason." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "Good day to you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I keep my mind on my trade." } } },
+}
+
+-- Dalaran Miner
+P:NPC {
+  key = "road_dalaran_miner", id = TODO_NPC("Dalaran Miner"), name = "Dalaran Miner",
+  role = "vendor", tier = "service",
+  impression = {
+    first = "Grit sparkles along the seams of a leather apron.",
+    third = "{name} spoke with Dalaran Miner.",
+  },
+  greetings = {
+    { id = "g_first", text = "Leave your pick by the door if you bring it in." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. Have you come to trade?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Leave your pick by the door if you bring it in. The last one took a chip out of the step." },
+        { id = "h_return", when = { metBefore = true }, narr = "Grit sparkles along the seams of a leather apron.", text = "Welcome back. Have you come to trade?" },
+      },
+      again = { { id = "h_again", text = "Take your time looking things over." }, { id = "h_more", text = "What else can I do for you?" } },
+      choices = {
+        { text = "Do the mages buy much ore?", next = "detail" },
+        { text = "What's the ground like here?", next = "place" },
+        { text = "Let me see your stock.", next = "BUSINESS" },
+        { text = "Good day to you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "They'll go through a whole cart for one bit of stone with a blue streak in it. I save those separately now." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Wet, and full of roots near the surface. I spend as much time cutting timber as breaking rock." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "Good day to you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I keep my mind on my trade." } } },
+}

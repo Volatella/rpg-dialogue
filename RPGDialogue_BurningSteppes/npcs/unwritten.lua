@@ -348,3 +348,111 @@ P:NPC {
     _none = { { id = "tp_none", text = "I never walked that road, {class}. Perhaps you will." } },
   },
 }
+
+-- Elder Rumblerock — Rumblerock the Elder
+P:NPC {
+  key = "road_elder_rumblerock", id = TODO_NPC("Elder Rumblerock"), name = "Elder Rumblerock",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "A low rumble accompanies each chuckle.",
+    third = "{name} paid respects to Elder Rumblerock.",
+  },
+  greetings = {
+    { id = "g_first", text = "A little ash on the tongue tells you the wind has turned." },
+    { id = "g_back", when = { metBefore = true }, text = "Aye, I know that step. Come closer to the light." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "A little ash on the tongue tells you the wind has turned. On the Burning Steppes we used to taste our way home." },
+        { id = "h_return", when = { metBefore = true }, text = "There's ash on your shoulders again. Turn and let the wind take it." },
+      },
+      again = { { id = "h_again", text = "An old stone has a tale or two left in it." }, { id = "h_more", text = "Ask away while the lanterns burn." } },
+      choices = {
+        { text = "Could you really find your way in all this smoke?", next = "detail" },
+        { text = "How should I honour the elders?", next = "place" },
+        { text = "How long may I stay?", next = "story" },
+        { text = "May my companion share the blessing?", next = "closer", when = { class = "HUNTER" } },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I could follow the slope of the land with my boots. One foot higher than the other meant I was on the right path." } },
+      choices = {
+        { text = "Did you ever get lost?", next = "more" },
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Make the journey and greet each one in person. A coin is a little reminder of the road you shared." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Long enough to warm another traveller with a welcome when I am gone. We elders must leave that part to you." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Once I walked straight into a neighbour's supper. We both agreed I ought to get lost more often." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "All who walked beside you have earned a place at your side." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Even a long life leaves a few mysteries." } } },
+}
+
+-- Franklin the Friendly
+P:NPC {
+  key = "road_franklin_the_friendly", id = TODO_NPC("Franklin the Friendly"), name = "Franklin the Friendly",
+  role = "citizen", tier = "service",
+  impression = {
+    first = "His smile never reaches his eyes.",
+    third = "{name} spoke with Franklin the Friendly.",
+  },
+  greetings = {
+    { id = "g_first", text = "A fine day for a solitary walk in the Burning Steppes." },
+    { id = "g_back", when = { metBefore = true }, text = "It's good to see a familiar face." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "A fine day for a solitary walk in the Burning Steppes. You are travelling alone, I hope?" },
+        { id = "h_return", when = { metBefore = true }, narr = "His smile never reaches his eyes.", text = "It's good to see a familiar face." },
+      },
+      again = { { id = "h_again", text = "What else did you want to ask?" }, { id = "h_more", text = "Go on, I'm listening." } },
+      choices = {
+        { text = "Does the company trouble you?", next = "detail" },
+        { text = "Aren't you afraid out here?", next = "place" },
+        { text = "I'll be going now.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I do my best thinking when there is nobody about to interrupt. A hunter with a bow will understand that." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Of what, precisely? *Franklin's smile widens as a gust of hot wind lifts the ash between you.*" } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll be going now.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I couldn't tell you, I'm afraid." } } },
+}

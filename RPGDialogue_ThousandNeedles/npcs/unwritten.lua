@@ -2504,3 +2504,192 @@ P:NPC {
     _none = { { id = "tp_none", text = "Bawk. I'm a chicken; I don't know much. Ask the goblins." } },
   },
 }
+
+-- Elder Skyseer: an ancestor spirit honoured during the Lunar Festival. In Classic he stands at Freewind Post, high on the mesas of Thousand Needles.
+P:NPC {
+  key = "mul_elder_skyseer", id = 15584, name = "Elder Skyseer", gender = "male",
+  role = "questgiver", tier = "quest",
+  temper = { "serene", "patient" }, values = { "ancestors", "tradition" },
+  notices = { "race", "travel" },
+  impression = {
+    first = "He keeps looking upward, as if counting the stars.",
+    third = "{name} paid respects to Elder Skyseer, an elder spirit honoured at the Lunar Festival.",
+  },
+  greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've come back to read the sky with me! Sit, {class}, and let an old seer show you the stars he loved best." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned, {class}. The sky is wide enough for both of us, I suppose, but I'll ask you to look up quietly this time." },
+    { id = "g_default", text = "The sky is wide tonight, and every star in it is an old friend. Come, look up with me, {class}." },
+    { id = "g_festival", when = { holiday = "lunar" }, text = "The new moon hangs over the needles tonight, {class}, as bright as I ever saw it from the plains. The festival has brought me back to read one more sky, and I am glad you came to read it with me." },
+    { id = "g_back", when = { metBefore = true }, text = "We meet again under the same sky. It changes less than the living, which is a comfort." },
+    { id = "g_done", when = { questDone = TODO_QUEST("Skyseer the Elder") }, text = "Already you have honoured me, and my coin is yours. Look up when you are lost." },
+  },
+  notice = {
+    { id = "n_race", cat = "race", when = { race = "NightElf" }, text = "A child of the moon atop the mesas of Freewind Post? The festival makes strange and welcome neighbours." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      narr = "He lifts one ghostly hand and traces a line between two stars.",
+      lines = { { id = "h_default", text = "I am Elder Skyseer, and I watched the sky over Mulgore for all of my long life. I read the weather for the hunters and the seasons for the planters, and now I come back each year to see if the stars have kept their places." } },
+      again = { { id = "h_again", text = "Stars will wait for us, {class}." } },
+      choices = {
+        { text = "What do you read in the stars, Elder?", next = "sy_stars" },
+        { text = "Who were you, in life?", next = "life" },
+        { text = "What is the Lunar Festival, Elder?", next = "festival" },
+        { text = "I have come to pay my respects.", next = "respects" },
+        { text = "My grandmother read the sky as you did.", next = "kin", when = { race = "Tauren" } },
+        { text = "Tell me something no one remembers.", next = "ymem" },
+        { text = "Should the elders be remembered forever?", next = "yforget" },
+        { text = "What happens when the festival ends?", next = "ymoon" },
+        { text = "Which star did you love most?", next = "w7_star" },
+        { text = "Rest well, Elder.", next = "END" },
+      },
+    },
+    sy_stars = {
+      lines = {
+        { id = "sys_default", narr = "He tilts his great head back, and his clouded eyes fix on the darkening sky.", text = "The same things every seer reads, {class}. When to move the herds, when the rains will come, when a calf will be born strong. The stars are not prophecy. They are a calendar, written by the Earth Mother in a very large hand." },
+      },
+      choices = {
+        { text = "So the stars don't tell the future?", next = "sy_st_future" },
+        { text = "Which star is your favorite?", next = "sy_st_fav" },
+        { text = "The heavens are a sign. Read them and obey.", next = "sy_st_obey", fx = { align = { order = 1 } } },
+        { text = "The stars only show what is. Our choices are our own.", next = "sy_st_choice", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    sy_st_future = {
+      lines = {
+        { id = "syst_default", text = "Only the near future, and only the weather. Anyone who tells you the stars foretell kings and wars is selling you something, usually a charm. I never sold a charm in my life, and I died poor, which is how you know I was honest." },
+      },
+      choices = {
+        { text = "Ha! A fair test.", next = "BACK", reply = "The only one that never fails.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    sy_st_fav = {
+      lines = {
+        { id = "syfv_default", text = "That one, low in the east. The calf-star, my mother called it, because it rises when the spring calves are born. I watched for it every year of my life. Now I watch for it every year of my death, too." },
+      },
+      choices = {
+        { text = "That's a lovely thing to watch for.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    sy_st_obey = {
+      lines = {
+        { id = "syso_default", narr = "He chuckles softly.", text = "Obey? The stars give no orders, {class}. They only tell the time. But a hunter who ignores the time is a hungry hunter, so perhaps that is the same thing." },
+      },
+      choices = {
+        { text = "Perhaps it is.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    sy_st_choice = {
+      lines = {
+        { id = "sysc_default", text = "Yes. The sky tells you the season. What you do in it is yours alone. That is what my mother taught me, and it is the only teaching I ever needed." },
+      },
+      choices = {
+        { text = "Good teaching.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    w7_star = {
+      lines = {
+        { id = "w7_star_l1", text = "The red one low in the south, which the planters called the Seed Star, because when it rose at dusk it was time to put seed in the ground. I watched for it every spring of my life, and the tribe planted by my word." },
+      },
+      choices = {
+        { text = "Is it still there?", next = "w7_star2" },
+        { text = "You'd trust a star over the weather?", next = "w7_star3" },
+        { text = "Let's speak of something else, Elder.", next = "BACK" },
+      },
+    },
+    w7_star2 = {
+      lines = {
+        { id = "w7_star2_l1", text = "Still there, {class}, and it rises over these needles a little later than it did over Mulgore. Look for it at dusk in the spring, and when you see it, you will know what an old seer saw, and the planters will be glad." },
+        { id = "w7_star2_l2", when = { race = "Tauren" }, text = "Every spring. Your grandmother would have watched for it too. When you see it next spring, look for it the way she did, and tell your herd the planting has begun." },
+      },
+      choices = {
+        { text = "I'll look for it.", next = "BACK", reply = "Do, and say my name when you see it. That is all an elder asks." },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    w7_star3 = {
+      lines = {
+        { id = "w7_star3_l1", text = "The weather changes, but the stars keep their appointments. A wise planter listens to both, and trusts the star a little more." },
+      },
+      choices = {
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    life = {
+      lines = { { id = "l_default", text = "I read the clouds and the stars for my tribe, and when the rain would come and when it would not. A tauren who knows the sky knows when to move the herd, and that kept many of us alive in the dry years." } },
+      choices = {
+        { text = "And what holds you here now?", next = "holds" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    holds = {
+      lines = { { id = "ho_default", text = "The sky holds me, the same as it holds everything. When the living look up at night and feel small, they are looking where I spent my life." } },
+      choices = {
+        { text = "The old ways deserve honour. I'm glad they're kept.", next = "BACK", reply = "Good. The stars are the oldest tradition of all, and they never once forgot their places.", fx = { align = { order = 1 } } },
+        { text = "The dead should rest. The living make their own way.", next = "BACK", reply = "The young always say so, until they need to know when the rain is coming. Then they come looking for an old skywatcher.", fx = { align = { order = -1 } } },
+      },
+    },
+    festival = {
+      lines = { { id = "f_default", text = "We mark the new year by the moon, and the turning of the sky's great wheel. The living honour their elders, set off bright fireworks to frighten away the dark, and remember that they are part of something older than themselves." } },
+      choices = {
+        { text = "Tell me about the gathering in Moonglade.", next = "moonglade" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    moonglade = {
+      lines = { { id = "m_default", text = "Moonglade is where the sky comes closest to the earth, or so it seems to me. Elune's light falls on the festival there, and the elders of every people are called to it." } },
+      choices = { { text = "Then I'll look for you there. Something else.", next = "BACK" } },
+    },
+    respects = {
+      lines = { { id = "r_default", text = "Then I give you my thanks and the coin of my line. Look for my star on a clear night; I will not tell you which one it is." } },
+      choices = {
+        { text = "Your memory will be kept, Elder.", next = "END", fx = { affinity = 1 } },
+        { text = "Something else first.", next = "BACK" },
+      },
+    },
+    kin = {
+      lines = { { id = "k_default", text = "Then she and I would have argued about the clouds for hours, and enjoyed every moment. Honour her tonight as you honour me." } },
+      choices = { { text = "I'll remember that. Something else.", next = "BACK" } },
+    },
+
+    ymem = {
+      lines = {
+        { id = "yesk_ymem_d", text = "I saw the night the sky burned red over the north, long ago, and the hunters said it was a sign of war. It was, and they were right, but I was the only one who saw the stars weep afterwards." },
+        { id = "yesk_ymem_v0", when = { race = "Tauren" }, text = "I saw the night the sky burned red over the north, long ago, and the hunters said it was a sign of war. You carry the same blood, child, so carry the memory for me as well." },
+      },
+      choices = {
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    yforget = {
+      lines = {
+        { id = "yesk_yforget_d", text = "Some say the sky shows nothing, and the old readers were only guessing. Others say the sky remembers everything that happens beneath it." },
+      },
+      choices = {
+        { text = "Remember them. The elders guide the living.", next = "BACK", reply = "A few more stars with you, then, and gladly. A sky is always better shared.", fx = { align = { light = 1 } } },
+        { text = "Let the dead go. The young need room to grow.", next = "BACK", reply = "Perhaps. But the young read tomorrow's weather from clouds their grandmothers named, and do not know it.", fx = { align = { light = -1 } } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    ymoon = {
+      lines = {
+        { id = "yesk_ymoon_d", text = "When the festival ends, I go back beyond the clouds, where the stars keep me company. I watch the sky from the other side, and each year I wonder whether anyone below will look up and remember me." },
+      },
+      choices = {
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    stars = { { id = "yesk_tp_stars", text = "The stars are the eyes of the ancestors. Look up on a clear night and you will feel them looking back." } },
+    an_she = { { id = "yesk_tp_an_she", text = "An'she is the sun, and Mu'sha the moon. They are the eyes of the Earth Mother, open in turn." } },
+
+    _none = { { id = "tp_none", text = "That is not written in the sky, {class}, or if it is, I never read that part." } },
+  },
+}

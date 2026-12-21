@@ -1701,3 +1701,133 @@ P:NPC {
     _none = { { id = "tp_none", text = "That, I do not know." } },
   },
 }
+
+-- Camp Mojache Brave
+P:NPC {
+  key = "road_camp_mojache_brave", id = TODO_NPC("Camp Mojache Brave"), name = "Camp Mojache Brave",
+  role = "guard", tier = "service",
+  impression = {
+    first = "A carved horn hangs within easy reach.",
+    third = "{name} spoke with Camp Mojache Brave.",
+  },
+  greetings = {
+    { id = "g_first", text = "You have reached Camp Mojache." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "You have reached Camp Mojache. Let your mount catch its breath before you take the forest road again." },
+        { id = "h_return", when = { metBefore = true }, narr = "A carved horn hangs within easy reach.", text = "I remember you. Come a little closer." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "What waits on that road?", next = "detail" },
+        { text = "Will the horn carry through the trees?", next = "place" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Ogres have little care for trails. Look for broken branches above your head where one has pushed through." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "As far as the next brave. Our warnings travel from breath to breath through Feralas." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}
+
+-- Screecher Spirit
+P:NPC {
+  key = "road_screecher_spirit", id = TODO_NPC("Screecher Spirit"), name = "Screecher Spirit",
+  role = "beast", tier = "service",
+  nonverbal = true,
+  impression = {
+    first = "A pale pair of wings beats against empty air.",
+    third = "{name} paused beside Screecher Spirit.",
+  },
+  greetings = {
+    { id = "g_first", text = "*The screecher's spirit coils above the ground where the wind serpent fell.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*The little creature stirs at your approach.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*The screecher's spirit coils above the ground where the wind serpent fell. The air stirs without a sound.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*The little creature stirs at your approach.*" },
+      },
+      again = { { id = "h_again", text = "*The movement subsides.*" }, { id = "h_more", text = "*All is quiet for a moment.*" } },
+      choices = {
+        { text = "I watch the wings.", next = "detail" },
+        { text = "I hold the bramble still.", next = "place" },
+        { text = "I move away carefully.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*Light passes through the feathers and falls in bars across the grass. The shadow of the serpent is gone.*" } },
+      choices = {
+        { text = "I look again.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*The coils draw closer to Yeh'kinya's bramble. A faint shimmer runs along the thorns.*" } },
+      choices = {
+        { text = "I step back a little.", next = "BACK" },
+        { text = "I move away carefully.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*There is no answering sound.*" } } },
+}
+
+-- Raschal the Courier
+P:NPC {
+  key = "road_raschal_the_courier", id = TODO_NPC("Raschal the Courier"), name = "Raschal the Courier",
+  role = "citizen", tier = "service",
+  impression = {
+    first = "His courier's pouch is clutched against his ribs.",
+    third = "{name} spoke with Raschal the Courier.",
+  },
+  greetings = {
+    { id = "g_first", text = "I set out for Thalanaar with a message." },
+    { id = "g_back", when = { metBefore = true }, text = "I know your step now, friend." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "I set out for Thalanaar with a message. If I get clear of this hive I shall never complain of a long road again." },
+        { id = "h_return", when = { metBefore = true }, narr = "His courier's pouch is clutched against his ribs.", text = "I know your step now, friend." },
+      },
+      again = { { id = "h_again", text = "What else brings you here?" }, { id = "h_more", text = "I am listening." } },
+      choices = {
+        { text = "Does Ginro know where you are?", next = "detail" },
+        { text = "Can you hear the insects?", next = "place" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "He'll have counted me missing by now. Let him know you found Raschal in the Writhing Deep." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "I feel them through the soles of my boots. When the ground goes still I worry about what's overhead." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I would sooner keep silent than lead you astray." } } },
+}

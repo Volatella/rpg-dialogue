@@ -1247,153 +1247,6 @@ P:NPC {
   },
 }
 
--- Lunar Festival Harbinger: a tauren herald at the moonwell who sends travellers to Moonglade for the Lunar Festival.
-P:NPC {
-  key = "darn_lunar_festival_harbinger", id = 15895, name = "Lunar Festival Harbinger", gender = "male",
-  role = "questgiver", tier = "quest",
-  communities = { "darnassus" }, temper = { "serene", "welcoming" }, values = { "ancestors", "tradition" },
-  notices = { "race", "class" },
-  impression = {
-    first = "A tauren in festival colours, oddly at home among the night elves.",
-    third = "{name} met a Lunar Festival Harbinger in Darnassus, who called the faithful to Moonglade.",
-  },
-  greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, friend! The festival lanterns are brighter for every face that returns, and yours is one I hoped to see." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come again. The festival welcomes everyone, and so must I, but I'd ask you to honor the elders properly this time." },
-    { id = "g_default", text = "The year turns, friend, and the moon is full over Teldrassil. Have you heard the call of the Lunar Festival?" },
-    { id = "g_festival", when = { holiday = "lunar" }, text = "The Lunar Festival has begun! The lanterns are lit in Moonglade, and the elders are waiting to be honoured." },
-    { id = "g_quest", when = { questActive = TODO_QUEST("The Lunar Festival") }, text = "Valadar Starsong waits for you in Moonglade. Go when you are ready, and go with a light heart." },
-  },
-  notice = {
-    { id = "n_druid", cat = "class", when = { class = "DRUID" }, text = "You need no directions to Moonglade, druid, I think; your own wings will carry you there." },
-  },
-  start = "hello",
-  nodes = {
-    hello = {
-      narr = "The harbinger bows, horns low, and the lantern at his belt sways.",
-      lines = { { id = "h_default", text = "Each year the Lunar Festival sends me to the great cities to remind their people that the elders are waiting. The druids of the Cenarion Circle keep the festival in Moonglade, and all who come in peace are welcome there." } },
-      again = { { id = "h_again_x", text = "The moon is patient, and so am I. Ask, friend." }, { id = "h_again", text = "The moon will not set while we talk, friend." } },
-      choices = {
-        { text = "What is the Lunar Festival?", next = "festival" },
-        { text = "How does a tauren come to herald in Darnassus?", next = "tauren" },
-        { text = "How do I reach Moonglade?", next = "travel" },
-        { text = "What tribe are you from?", next = "x_tribe" },
-        { text = "Tell me about Omen.", next = "x_omen" },
-        { text = "I'm tauren too, far from Mulgore.", next = "x_ta", when = { race = "Tauren" } },
-        { text = "Which elders should a kaldorei seek?", next = "x_ne", when = { race = "NightElf" } },
-        { text = "What will you do when the festival ends?", next = "w_after" },
-        { text = "Moonlight on your path, harbinger.", next = "END" },
-      },
-    },
-    festival = {
-      lines = { { id = "f_default", text = "The festival marks the turning of the year beneath the full moon, when every people honours its ancestors. The spirits of the elders return to the places they loved, and those who seek them out receive the blessing of their line." } },
-      choices = {
-        { text = "Where can the elders be found?", next = "elders" },
-        { text = "I would rather hear about something else.", next = "BACK" },
-      },
-    },
-    elders = {
-      lines = { { id = "e_default", text = "Everywhere, friend: in the cities, on the plains, in the deep places under the mountains and even in the burnt lands. Elder Bladeswift stands here in Darnassus, and many more wait for those willing to walk far." } },
-      choices = {
-        { text = "Honouring the dead is a sacred duty.", next = "BACK", reply = "The elders feel it when it is done with a true heart.", fx = { align = { light = 1 } } },
-        { text = "I'll go for the coins and the fireworks.", next = "BACK", reply = "Ha! Then you will still go, and the elders are not proud. Perhaps you will find more than coins.", fx = { align = { light = -1 } } },
-      },
-    },
-    tauren = {
-      lines = { { id = "t_default", text = "The Cenarion Circle has tauren druids as well as Kaldorei, and in Moonglade we keep the peace together. The festival belongs to no single people, so its heralds come from many." } },
-      choices = {
-        { text = "The night elves don't mind?", next = "mind" },
-        { text = "I would rather hear about something else.", next = "BACK" },
-      },
-    },
-    mind = {
-      lines = { { id = "m_default", text = "A few mind. They watch my horns as if I might trample their gardens. But the Priestess allows the festival heralds in the city, and the moon shines on everyone alike, so I bear the looks gladly." } },
-      choices = { { text = "That's generous of you. Something else.", next = "BACK" } },
-    },
-    travel = {
-      lines = { { id = "tr_default", text = "Moonglade lies in the mountains between Felwood and Winterspring, and the road there is long and dangerous. During the festival, though, the moonwells carry those who stand in them and ask for Elune's blessing, so you need not walk at all." } },
-      choices = {
-        { text = "I'll go to Moonglade, then.", next = "END", reply = "Then seek out Valadar Starsong when you arrive. He will show you the way of the festival." },
-        { text = "I will take the druid's road myself.", next = "BACK", when = { class = "DRUID" }, reply = "Of course you will. Fly or teleport as you like; the festival waits." },
-        { text = "I'd like to talk about something else.", next = "BACK" },
-      },
-    },
-    x_tribe = {
-      lines = {
-        { id = "xt1", text = "The Runetotem, the druids' tribe, who have studied with the kaldorei in Moonglade for longer than most of my people remember. Hamuul Runetotem is my teacher's teacher." },
-      },
-      choices = {
-        { text = "What did the kaldorei teach you?", next = "x_tribe2" },
-        { text = "I would rather hear about something else.", next = "BACK" },
-      },
-    },
-    x_tribe2 = {
-      lines = {
-        { id = "xt2", text = "The tauren believe the Earth Mother and the moon goddess are not so different, and that a green field and a great tree are tended in the same way. They taught us patience, and we taught them to laugh a little." },
-      },
-      choices = {
-        { text = "Did the elves need teaching?", next = "x_tribe3" },
-        { text = "I have another question for you.", next = "BACK" },
-      },
-    },
-    x_tribe3 = {
-      lines = {
-        { id = "xt3", text = "Ha! A little, my friend, only a little. They have lived so long that they forget how short a joke is, but Moonglade has softened even the sternest druid during the festival." },
-      },
-      choices = {
-        { text = "It sounds wonderful. Something else.", next = "BACK" },
-      },
-    },
-    x_omen = {
-      lines = {
-        { id = "xo1", text = "An ancient of war, driven mad by the demons long ago, who sleeps in Lake Elune'ara. Once a year he wakes, and the druids light the sky with fireworks to drive him back to sleep." },
-      },
-      choices = {
-        { text = "A strange custom. Something else.", next = "BACK" },
-      },
-    },
-    x_ta = {
-      lines = {
-        { id = "xa1", text = "Ah, a child of the plains. You know the Earth Mother is everywhere, even in this great tree. Go to the elders of Mulgore and Thunder Bluff as well, and they will be glad to see you honour them." },
-      },
-      choices = {
-        { text = "I will. Something else.", next = "BACK" },
-      },
-    },
-    x_ne = {
-      lines = {
-        { id = "xn1", text = "Your own, in Ashenvale and Teldrassil, and the old ones in Feralas and Winterspring. They wait under stones and among trees, and each has a blessing and a little coin for those who remember." },
-      },
-      choices = {
-        { text = "I'll find them. Something else.", next = "BACK" },
-      },
-    },
-    w_after = {
-      lines = {
-        { id = "w_after_default", text = "Walk home to Thunder Bluff the long way, through the Stonetalon Mountains, and listen to the wind for a few weeks before anyone asks me to speak again. A harbinger uses up a great many words in a season." },
-      },
-      choices = {
-        { text = "Is the walk safe, alone?", next = "w_after2" },
-        { text = "That sounds like a peaceful road.", next = "BACK", reply = "Peaceful, if you walk as slowly as I do. The wind has never once asked me to speak." },
-      },
-    },
-    w_after2 = {
-      lines = {
-        { id = "w_after2_default", text = "Safe enough for a tauren who walks slowly and carries a staff. The Venture Company are loud in Stonetalon these days, and their machines frighten the deer, but they do not trouble an old herald. I think they are afraid I might try to convert them." },
-        { id = "w_after2_w1", when = { race = "Tauren" }, text = "You know that road, then, and the smell of the high passes after rain. May the Earth Mother keep you on it as she keeps me." },
-      },
-      choices = {
-        { text = "Walk with the Earth Mother.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Can we turn to something else, harbinger?", next = "BACK" },
-      },
-    },
-  },
-  topics = {
-    cenarion_circle = { { id = "tp_cc", text = "The Cenarion Circle keeps Moonglade, and they open its gates for the festival. Tauren and kaldorei sit there together, as they should." } },
-    _none = { { id = "tp_none", text = "I carry no message about that, friend. Mine is only the moon and the festival." } },
-  },
-}
-
 ---------------------------------------------------------------------------
 -- Ancient of Lore: an ancient who keeps the old memories of the kaldorei.
 -- Treant voice like dar_protector: slow, Hmmm/Hroom, patient.
@@ -1726,339 +1579,6 @@ P:NPC {
 }
 
 ---------------------------------------------------------------------------
--- Lunar Festival Emissary: sends folk to Moonglade during the Lunar Festival.
----------------------------------------------------------------------------
-P:NPC {
-  key = "dar_lunar_emissary", id = 15892, name = "Lunar Festival Emissary",
-  role = "questgiver", tier = "service",
-  communities = { "darnassus" }, temper = { "warm", "festive" }, values = { "tradition", "the ancestors" },
-  impression = {
-    first = "A cheerful druid in festival red and gold, a lantern of moonlight hanging from her staff.",
-    third = "{name} met a Lunar Festival Emissary inviting travellers to Moonglade.",
-  },
-  greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Greetings, friend! Moonglade is waiting, and so am I." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Greetings. Moonglade waits. Go, if you like." },
-    { id = "g_default", text = "Greetings, friend. The moon is turning, and Moonglade is waiting for you." },
-    { id = "g_festival", when = { holiday = "lunar" }, text = "The Lunar Festival is upon us! Have you been to Moonglade yet? You must, you simply must." },
-  },
-  start = "hello",
-  nodes = {
-    x5_omen = {
-      lines = {
-        { id = "x5_omen_default", text = "He rises every year at the festival's height, and the druids and their friends beat him back down into Lake Elune'ara. The fireworks are partly to call him, so that he rises when we are ready for him and not some winter night when we are not." },
-      },
-      choices = {
-        { text = "Can't he be destroyed for good?", next = "x5_omen2" },
-      },
-    },
-    x5_omen2 = {
-      lines = {
-        { id = "x5_omen2_default", text = "Nobody pretends it is a perfect answer. He cannot be destroyed while the moon's light holds him, and the light holds him only while he is in the lake. So each year we beat him, and each year he sleeps again." },
-      },
-      choices = {
-        { text = "Some battles must be fought every year.", next = "BACK", reply = "So Remulos says, and he has fought this one longer than any of us." },
-        { text = "Long fight. Tell me more about the festival.", next = "BACK" },
-      },
-    },
-    x5_ask = {
-      lines = {
-        { id = "x5_ask_default", text = "Every year since I was a girl, and every year I cry at the lighting of the elders' fires, which my teachers find very funny. Have you any elders of your own you would honour, if you went?" },
-      },
-      choices = {
-        { text = "My grandmother. She raised me.", next = "x5_ask2" },
-        { text = "None worth remembering, honestly.", next = "x5_ask2" },
-      },
-    },
-    x5_ask2 = {
-      lines = {
-        { id = "x5_ask2_default", text = "Then go and honour the ones the festival keeps, and think of yours while you do, whatever kind they were. The festival is not only for the good ones; it is for remembering that we come from somewhere." },
-      },
-      choices = {
-        { text = "I'll think on that. Something else?", next = "BACK" },
-        { text = "You make it sound almost worth the trip.", next = "BACK" },
-      },
-    },
-    hello = {
-      lines = {
-        { id = "h_default", key = true, text = "I am an emissary of the Cenarion Circle. Each year, at the Lunar Festival, we call all peoples to Moonglade to honour their elders and remember the defeat of Omen." },
-        { id = "h_q", when = { questActive = TODO_QUEST("The Lunar Festival") }, text = "Go to the moonlight at the city's edge and it will carry you to Moonglade. Find Valadar Starsong there; he'll tell you the rest." },
-      },
-      again = { { id = "h_again_x", text = "More questions? Good. The festival loves the curious." }, { id = "h_again", text = "Anything else about the festival? I could talk about it all night." } },
-      choices = {
-        { text = "The Lunar Festival honors our ancestors.", next = "BACK", reply = "It does! Join us!", fx = { align = { light = 1 } } },
-        { text = "Festivals are a waste of time.", next = "BACK", reply = "Then miss it.", fx = { align = { light = -1 } } },
-        { text = "Who was Omen?", next = "omen" },
-        { text = "Where are these elders I should honour?", next = "elders" },
-        { text = "How do I reach Moonglade?", next = "x_how" },
-        { text = "What happens at the festival?", next = "x_fest" },
-        { text = "I'm a druid. Should I go?", next = "x_dr", when = { class = "DRUID" } },
-        { text = "Do tauren come to the festival?", next = "x_ta", when = { faction = "Alliance" } },
-        { text = "Who gave you that moonlight lantern?", next = "w_lantern" },
-        { text = "Has Omen ever stirred again?", next = "x5_omen" },
-        { text = "Have you ever been to the festival yourself?", next = "x5_ask" },
-        { text = "I'll go to Moonglade.", next = "END" },
-      },
-    },
-    omen = {
-      lines = { { id = "om_default", text = "A great demon beast who served the Legion in the War of the Ancients. He came to Moonglade, years later, and was driven into Elune's lake, where he sleeps still. Each year we light the sky so he does not wake." } },
-      choices = { { text = "I have another question for you.", next = "BACK" } },
-    },
-    elders = {
-      lines = { { id = "el_default", text = "Everywhere, friend: in cities and wild places across Azeroth, where their spirits wait. Their wisdom kept our peoples alive, and those who seek them out are given coins of ancestry." } },
-      choices = {
-        { text = "The old ways deserve honour.", next = "BACK", reply = "The elders will thank you for saying so.", fx = { align = { order = 1 } } },
-        { text = "The young should make their own way.", next = "BACK", reply = "They will. But no tree grows without roots.", fx = { align = { order = -1 } } },
-        { text = "I'd like to talk about something else.", next = "BACK" },
-      },
-    },
-    x_how = {
-      lines = {
-        { id = "xh1", text = "Through the Timbermaw tunnels from Felwood, or by the druid's road if you are one of us. Some travellers simply follow the lights in the sky, which is less advisable but very pretty." },
-      },
-      choices = {
-        { text = "Are the Timbermaw friendly?", next = "x_how2" },
-        { text = "Can we turn to something else?", next = "BACK" },
-      },
-    },
-    x_how2 = {
-      lines = {
-        { id = "xh2", text = "To those who earn it, and they do not ask much, only that you stop killing their cousins. The festival brings many through their tunnels, and they grumble, but they let us pass." },
-      },
-      choices = {
-        { text = "And if they don't trust me?", next = "x_how3" },
-        { text = "I would rather hear about something else.", next = "BACK" },
-      },
-    },
-    x_how3 = {
-      lines = {
-        { id = "xh3", text = "Then go carefully, and say Elune's name and Cenarius's if they stop you. The Timbermaw remember both, and they are kinder to the old names than to new faces." },
-      },
-      choices = {
-        { text = "I'll remember that. Something else.", next = "BACK" },
-      },
-    },
-    x_fest = {
-      lines = {
-        { id = "xf1", text = "Feasts, fireworks, gifts, and the honouring of elders. Everyone gathers at Nighthaven, Alliance and Horde both, and for those days we remember we were all children of the same world once." },
-      },
-      choices = {
-        { text = "A fine thought. Something else.", next = "BACK" },
-      },
-    },
-    x_dr = {
-      lines = {
-        { id = "xd1", text = "You must! Keeper Remulos will be there, and the druids of the Circle open their homes. And you can fly, which saves you a long walk through Felwood. Lucky." },
-      },
-      choices = {
-        { text = "I'll go. Something else.", next = "BACK" },
-      },
-    },
-    x_ta = {
-      lines = {
-        { id = "xt1", text = "Many! The Runetotem have been friends of the Cenarion Circle for years. At the festival, we put down our swords and eat together, whatever the generals say." },
-      },
-      choices = {
-        { text = "I'm glad. Something else.", next = "BACK" },
-      },
-    },
-    w_lantern = {
-      lines = {
-        { id = "w_lantern_default", text = "Keeper Remulos himself, my first year as an emissary, and he lit it with a word I could not hear. It has not gone out once since, not in rain, not in wind, not even when I dropped it in the lake at Nighthaven." },
-      },
-      choices = {
-        { text = "You dropped it in the lake?", next = "w_lantern2" },
-        { text = "Remulos must trust you.", next = "BACK", reply = "He trusts the lantern more than me, I think. It has never once failed, which is more than I can say for my hands." },
-      },
-    },
-    w_lantern2 = {
-      lines = {
-        { id = "w_lantern2_default", text = "Straight in. It lay on the bottom glowing like a fallen star until a tauren druid swam down for it. He laughed so hard he nearly drowned, and now every year at the festival he asks if I have brought my lake lantern, and I always have." },
-        { id = "w_lantern2_w1", when = { class = "DRUID" }, text = "You are of the Circle, so you may meet him in Nighthaven, a big Runetotem with braids. Tell him the lantern says hello." },
-      },
-      choices = {
-        { text = "I'll pass that on.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Let me take this another way, emissary.", next = "BACK" },
-      },
-    },
-  },
-  topics = {
-    cenarion_circle = { { id = "tp_cc", text = "The Circle keeps the festival, and the festival keeps us all a little kinder." } },
-    _none = { { id = "tp_none", text = "Oh, that's not one I know, I'm afraid. Ask me about the festival, though, and I'll talk all night." } },
-  },
-}
-
----------------------------------------------------------------------------
--- Lunar Festival Vendor: sells fireworks, lanterns and festive goods.
----------------------------------------------------------------------------
-P:NPC {
-  key = "dar_lunar_vendor", id = 15898, name = "Lunar Festival Vendor",
-  role = "vendor", tier = "service",
-  communities = { "darnassus" }, temper = { "bright", "chatty" }, values = { "celebration", "trade" },
-  impression = {
-    first = "A vendor surrounded by paper lanterns, firework rockets and little red envelopes, all smelling faintly of gunpowder.",
-    third = "{name} browsed the wares of a Lunar Festival Vendor.",
-  },
-  greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Fireworks, friend! The best ones are for you!" },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Fireworks, lanterns. Buy, please." },
-    { id = "g_default", text = "Fireworks, lanterns and festive dress! Everything a soul needs to light the sky." },
-    { id = "g_festival", when = { holiday = "lunar" }, text = "It's the Lunar Festival! Buy a rocket, buy a lantern, and send the old year off with a bang." },
-  },
-  start = "hello",
-  nodes = {
-    x5_where = {
-      lines = {
-        { id = "x5_where_default", text = "Back to Moonglade, mostly, to pack up, and then I winter in Auberdine where the rents are kind. I spend most of the year mending lanterns and arguing with the dwarf about his prices." },
-      },
-      choices = {
-        { text = "What keeps you selling here in Darnassus?", next = "x5_where2" },
-      },
-    },
-    x5_where2 = {
-      lines = {
-        { id = "x5_where2_default", text = "Half the Alliance begins the festival here, at my lanterns. A pilgrim who has bought one is a pilgrim who will make the journey, and I like to think I send a few people to Moonglade who would never have gone." },
-      },
-      choices = {
-        { text = "That's a good reason to sell anything.", next = "BACK" },
-        { text = "Smart selling. What else have you got?", next = "BACK" },
-      },
-    },
-    x5_coin = {
-      lines = {
-        { id = "x5_coin_default", text = "The elders give them, one to each honoured visitor, and the elders get them from the moon, if you ask a druid, or from a very old purse, if you ask me. I've never seen an elder run short, so I don't ask." },
-      },
-      choices = {
-        { text = "Do you ever get offered coins you can't take?", next = "x5_coin2" },
-      },
-    },
-    x5_coin2 = {
-      lines = {
-        { id = "x5_coin2_default", text = "Once, a child tried to pay me with a copper painted silver, and I took it and gave her a lantern anyway. The festival is about generosity, and I'm told it's about ancestors too, but mostly I just like the children." },
-      },
-      choices = {
-        { text = "That was kind of you.", next = "BACK", reply = "Don't tell the dwarf. He'd charge me for it.", fx = { align = { light = 1 } } },
-        { text = "You'll go broke that way.", next = "BACK", reply = "Probably, friend, but not this year.", fx = { align = { light = -1 } } },
-        { text = "Let me see what else there is.", next = "BACK" },
-      },
-    },
-    hello = {
-      lines = {
-        { id = "h_default", key = true, text = "I sell for the festival: rockets, clusters of fireworks, lanterns and festive clothing. You pay in coins of ancestry for the good things, and coin of the realm for the rest." },
-      },
-      again = { { id = "h_again_x", text = "Back for more? I've plenty of rockets left." }, { id = "h_again", text = "See anything you like? The rockets are very popular this year." } },
-      choices = {
-        { text = "Fireworks light the sky for everyone.", next = "BACK", reply = "They do! Elder or child, everyone looks up when the rockets go.", fx = { align = { light = 1 } } },
-        { text = "Fireworks are dangerous.", next = "BACK", reply = "Only if you light them facing the wrong way. Point them at the moon, please, not at the moonwell.", fx = { align = { light = -1 } } },
-        { text = "Let me see your wares.", next = "BUSINESS" },
-        { text = "Why fireworks, of all things?", next = "why" },
-        { text = "What are the little red envelopes for?", next = "envelopes" },
-        { text = "What's your best firework?", next = "x_best" },
-        { text = "Isn't fire forbidden in Darnassus?", next = "x_fire" },
-        { text = "Got anything a gnome would love?", next = "x_gn", when = { race = "Gnome" } },
-        { text = "Fireworks? I'm an engineer.", next = "x_en", when = { profession = "Engineering" } },
-        { text = "What do the Darnassians buy from you?", next = "w_buy" },
-        { text = "Where do you go when the festival ends?", next = "x5_where" },
-        { text = "Coins of ancestry. Where do they actually come from?", next = "x5_coin" },
-        { text = "Goodbye.", next = "END" },
-      },
-    },
-    envelopes = {
-      lines = { { id = "en_default", text = "Those are for giving, friend, not keeping. You tuck a gift inside and hand it to someone you're glad of, and the luck of the new year goes with it. I sell a great many to Sentinels, oddly enough." } },
-      choices = {
-        { text = "Where do the coins of ancestry come from?", next = "coins" },
-        { text = "I would rather hear about something else.", next = "BACK" },
-      },
-    },
-    coins = {
-      lines = { { id = "co_default", text = "From the elders, of course! Find their spirits across the world, honour them, and each one gives you a coin. Bring those to me and you'll find I have very fine things indeed." } },
-      choices = { { text = "Then I'd better start looking.", next = "BACK" } },
-    },
-    why = {
-      lines = { { id = "wh_default", text = "The druids say the lights keep Omen asleep under the lake. Personally, I think people simply like explosions." } },
-      choices = {
-        { text = "It's a sacred tradition. Respect it.", next = "BACK", reply = "Of course, of course. Sacred explosions, then.", fx = { align = { order = 1 } } },
-        { text = "You're right. Explosions are the best part.", next = "BACK", reply = "Finally, someone who understands! Here, look at this one.", fx = { align = { order = -1 } } },
-        { text = "Let me take this in another direction.", next = "BACK" },
-      },
-    },
-    x_best = {
-      lines = {
-        { id = "xb1", text = "The cluster rocket, without a doubt. It goes up, it splits, it bursts in colours, and then everyone below says ooh, and I sell three more. It's the best kind of business." },
-      },
-      choices = {
-        { text = "Where do you get them?", next = "x_best2" },
-        { text = "I would rather hear about something else.", next = "BACK" },
-      },
-    },
-    x_best2 = {
-      lines = {
-        { id = "xb2", text = "From a dwarf in Ironforge who makes them in the winter, and he gets the powder from a goblin, and the goblin gets it from somewhere I'd rather not ask about. It all works out." },
-      },
-      choices = {
-        { text = "Sounds a little dangerous.", next = "x_best3" },
-        { text = "I had something else on my mind.", next = "BACK" },
-      },
-    },
-    x_best3 = {
-      lines = {
-        { id = "xb3", text = "Only a little! I've lost an eyebrow, a hat, and a very good scarf, but never a customer. That's my rule, and I keep it." },
-      },
-      choices = {
-        { text = "A good rule. Something else.", next = "BACK" },
-      },
-    },
-    x_fire = {
-      lines = {
-        { id = "xf1", text = "It's frowned on, so I sell them only in Moonglade and only to light the sky. The Sentinels watch me closely, and I watch my rockets even more closely." },
-      },
-      choices = {
-        { text = "Wise of you. Something else.", next = "BACK" },
-      },
-    },
-    x_gn = {
-      lines = {
-        { id = "xg1", text = "The festive rocket pack, which I'm told your people take apart to see how it works. Please don't do that in the shop. The last gnome who tried did set off half my stock." },
-      },
-      choices = {
-        { text = "I'll be careful. Something else.", next = "BACK" },
-      },
-    },
-    x_en = {
-      lines = {
-        { id = "xe1", text = "An engineer! Then you'll appreciate the craftsmanship, and maybe you'll stop pointing out the flaws. Everyone with a wrench tells me what's wrong with my rockets." },
-      },
-      choices = {
-        { text = "No promises. Something else.", next = "BACK" },
-      },
-    },
-    w_buy = {
-      lines = {
-        { id = "w_buy_default", text = "Lanterns, mostly, and they look at the rockets the way a cat looks at a bath. A priestess bought one cluster rocket last year, very solemnly, and told me it was for a lesson on humility, and she would not tell me who was going to be humbled." },
-      },
-      choices = {
-        { text = "Did you ever find out?", next = "w_buy2" },
-        { text = "Lanterns are a safer choice.", next = "BACK", reply = "Safer, and duller. The kaldorei buy lanterns by the dozen and rockets one at a time." },
-      },
-    },
-    w_buy2 = {
-      lines = {
-        { id = "w_buy2_default", text = "A novice told me later that she set it off over the lake for her students, and when they had finished gasping she said that was how small they were next to the stars. It's the best use anyone's ever found for my stock, if you ask me." },
-        { id = "w_buy2_w1", when = { race = "Gnome" }, text = "Your folk would have taken it apart first, I know. I sold one to a gnome in Moonglade, and he came back with three rockets made out of it." },
-      },
-      choices = {
-        { text = "A lesson with a bang.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "I'd like to talk about something else.", next = "BACK" },
-      },
-    },
-  },
-  topics = {
-    darkmoon_faire = { { id = "tp_dmf", text = "The Darkmoon Faire's got better fireworks than me, I'll admit, but they don't do the Lunar Festival, do they?" } },
-    _none = { { id = "tp_none", text = "No idea, friend. Ask me about rockets." } },
-  },
-}
-
----------------------------------------------------------------------------
 -- Treant Ally: a young treant called up to fight beside the kaldorei.
 ---------------------------------------------------------------------------
 P:NPC {
@@ -2202,4 +1722,242 @@ P:NPC {
     cenarion_circle = { { id = "tp_cc", text = "Hroom. The Circle druids are my friends. They woke me, and they tell me who to help." } },
     _none = { { id = "tp_none", text = "Hmmm. I do not know that. I am very new. Ask an old tree. Hroom." } },
   },
+}
+
+-- Aldris Fourclouds — Dearest Colara,
+P:NPC {
+  key = "event_aldris_fourclouds", id = TODO_NPC("Aldris Fourclouds"), name = "Aldris Fourclouds",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "Even the folds in his letter match perfectly.",
+    third = "{name} spoke with Aldris Fourclouds.",
+  },
+  greetings = {
+    { id = "g_first", text = "Could you carry a letter to Colara Dean in Stormwind?" },
+    { id = "g_back", when = { metBefore = true }, text = "Have you been to the bank since we spoke?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Could you carry a letter to Colara Dean in Stormwind? I have folded it so the rain will run off." },
+        { id = "h_return", when = { metBefore = true }, text = "I keep thinking of another colour I should have used for the water." },
+      },
+      again = { { id = "h_again", text = "We can speak freely here." }, { id = "h_more", text = "Did I forget something?" } },
+      choices = {
+        { text = "What did you write?", next = "detail" },
+        { text = "Why such care with the paper?", next = "place" },
+        { text = "Where will I find her?", next = "story" },
+        { text = "Should I wait for a reply?", next = "closer", when = { questActive = TODO_QUEST("Dearest Colara,") } },
+        { text = "I'll leave you to it.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I tried to describe the Temple Gardens at moonrise. She once asked what colour the water was after dark." } },
+      choices = {
+        { text = "What colour is it?", next = "more" },
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "One careless thumbprint would spoil the little pool of silver I painted at the bottom." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Look outside the bank in Stormwind. She likes to see the people come and go." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Tonight it was the colour of the inside of a shell. Tomorrow I might give another answer." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll leave you to it.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "No, let her read it at her leisure. Moonrise comes again tomorrow." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll leave you to it.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I haven't given it a moment's thought today." } } },
+}
+
+-- Officer Lunalight — One Commendation Signet
+P:NPC {
+  key = "event_officer_lunalight", id = TODO_NPC("Officer Lunalight"), name = "Officer Lunalight",
+  title = "Darnassus Commendations", role = "questgiver", tier = "quest",
+  impression = {
+    first = "The ink glints like moonlight.",
+    third = "{name} spoke with Officer Lunalight.",
+  },
+  greetings = {
+    { id = "g_first", text = "Welcome to Darnassus." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the supply lines already?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Welcome to Darnassus. Let me read the marks on your signets before you put them away." },
+        { id = "h_return", when = { metBefore = true }, text = "The moon has come round to light my work. How have you fared?" },
+      },
+      again = { { id = "h_again", text = "Go on, I can count and listen." }, { id = "h_more", text = "Mind the stacks behind you." } },
+      choices = {
+        { text = "Can you read them in this light?", next = "detail" },
+        { text = "How many can I turn in?", next = "place" },
+        { text = "How do I earn a commendation?", next = "story" },
+        { text = "Do you remember me?", next = "closer", when = { metBefore = true } },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I can read them better by moonlight. Tilt the metal and every line stands out." } },
+      choices = {
+        { text = "What if the marks are worn?", next = "more" },
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "We take them singly or ten together. Keep your loose ones apart from the full stacks." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Ask which materials are still needed in Ironforge. Supplying the army is service enough." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "A worn edge tells me the bearer travelled far. I take a little more time with those." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "I remember the face. Spell the name again so I can check my writing." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That hasn't come up on any of my lists." } } },
+}
+
+-- Lieutenant Beitha — Investigate the Scourge of Darnassus
+P:NPC {
+  key = "event_lieutenant_beitha", id = TODO_NPC("Lieutenant Beitha"), name = "Lieutenant Beitha",
+  title = "The Argent Dawn", role = "soldier", tier = "quest",
+  impression = {
+    first = "An orcish axe rests against a moonlit tree.",
+    third = "{name} spoke with Lieutenant Beitha.",
+  },
+  greetings = {
+    { id = "g_first", text = "I know what an orc with an axe means to Darnassus." },
+    { id = "g_back", when = { metBefore = true }, text = "Good to see you made it back in one piece." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "I know what an orc with an axe means to Darnassus. Tonight the Sentinels and I watch the same road." },
+        { id = "h_return", when = { metBefore = true }, text = "The Sentinels saw you first, as usual. What have you learned?" },
+      },
+      again = { { id = "h_again", text = "What else do you need to know?" }, { id = "h_more", text = "Speak up while I have a moment." } },
+      choices = {
+        { text = "Who asked you to come?", next = "detail" },
+        { text = "How many stones do you need?", next = "place" },
+        { text = "Is there a sign of the cult?", next = "story" },
+        { text = "What if I'm seen at the circle?", next = "closer", when = { questActive = TODO_QUEST("Investigate the Scourge of Darnassus") } },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The Argent Dawn sent me. The first Sentinel I met made me walk ahead of her most of the way." } },
+      choices = {
+        { text = "Do you blame her?", next = "more" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Bring back three Dim Necrotic Stones. You can leave the rest where they fall." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Find the glowing runic circle and study it. Remember what you see before you pull back." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "No. I would have done the same with a stranger at the gates of Orgrimmar." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Break away and find the nearest patrol. You can give me a report once you're clear." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "The Dawn has no report on that." } } },
+}
+
+-- Ancient of War
+P:NPC {
+  key = "road_ancient_of_war", id = TODO_NPC("Ancient of War"), name = "Ancient of War",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "Old axe wounds have filled with green moss.",
+    third = "{name} spoke with Ancient of War.",
+  },
+  greetings = {
+    { id = "g_first", text = "Lay a hand against my bark and feel how deeply a wound can close." },
+    { id = "g_back", when = { metBefore = true }, text = "I know your step now, friend." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Lay a hand against my bark and feel how deeply a wound can close. I have stood through many battles." },
+        { id = "h_return", when = { metBefore = true }, narr = "Old axe wounds have filled with green moss.", text = "I know your step now, friend." },
+      },
+      again = { { id = "h_again", text = "What else brings you here?" }, { id = "h_more", text = "I am listening." } },
+      choices = {
+        { text = "What became of the axe?", next = "detail" },
+        { text = "What do you teach the Sentinels?", next = "place" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Its haft went back into the soil long ago. The iron is still somewhere inside my shoulder." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "To stand close enough to shelter one another and far enough apart to let the light through." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "Walk in peace.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I would sooner keep silent than lead you astray." } } },
 }

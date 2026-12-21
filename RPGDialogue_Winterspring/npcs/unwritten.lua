@@ -784,3 +784,235 @@ P:NPC {
     frostsabers = { { id = "tp_xsabers", text = "Proud cats of the snow. The Sentinels prize them above all mounts." } },
   },
 }
+
+-- Elder Stonespire: an ancestor spirit honoured during the Lunar Festival. In Classic he waits in Everlook, Winterspring, far from his old stones.
+P:NPC {
+  key = "mul_elder_stonespire", id = 15574, name = "Elder Stonespire", gender = "male",
+  role = "questgiver", tier = "quest",
+  temper = { "serene", "patient" }, values = { "ancestors", "tradition" },
+  notices = { "race", "travel" },
+  impression = {
+    first = "He stands as still as the stone he was named for, untroubled by the snow.",
+    third = "{name} paid respects to Elder Stonespire, an elder spirit honoured at the Lunar Festival.",
+  },
+  greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came through the snow again, young one, and an old stoneworker's heart is warmed by it. Stand with me, and let us remember together." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back through the snow. The stones remember everything, child, and they remember how you came before, so honor the old ones properly." },
+    { id = "g_default", text = "Welcome, young one. The stones remember everything, and so do I, at least for tonight." },
+    { id = "g_festival", when = { holiday = "lunar" }, text = "The moon has turned the year over these cold peaks, child, and the frost has not kept you away. An old stoneworker is glad to see a face that came through the snow to find him." },
+    { id = "g_back", when = { metBefore = true }, text = "You return to the stones, and they are glad of it, in their slow way." },
+    { id = "g_done", when = { questDone = TODO_QUEST("Stonespire the Elder") }, text = "My coin is already in your keeping. Let it be as steady as the stone." },
+  },
+  notice = {
+    { id = "n_race", cat = "race", when = { race = "Tauren" }, text = "You have the hooves of the plains, child, and they stand well on old ground." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      narr = "He sets one broad hand against the frozen ground, as if feeling for a heartbeat.",
+      lines = { { id = "h_default", text = "I am Elder Stonespire, and I raised the standing stones my people still gather around. I am honoured each Lunar Festival, and this year it has carried me to the snows of Everlook, far from my stones." } },
+      again = { { id = "h_again", text = "Child, I have all the patience of rock." } },
+      choices = {
+        { text = "What do the stones remember, Elder?", next = "ss_stones" },
+        { text = "Who were you, in life?", next = "life" },
+        { text = "What is the Lunar Festival, Elder?", next = "festival" },
+        { text = "I have come to pay my respects.", next = "respects" },
+        { text = "My people are new to Kalimdor, Elder.", next = "kin", when = { race = { "Orc", "Troll", "Scourge" } } },
+        { text = "Tell me something no one remembers.", next = "ymem" },
+        { text = "Should the elders be remembered forever?", next = "yforget" },
+        { text = "What happens when the festival ends?", next = "ymoon" },
+        { text = "How did you raise the standing stones?", next = "w7_raise" },
+        { text = "Rest well, Elder.", next = "END" },
+      },
+    },
+    ss_stones = {
+      lines = {
+        { id = "sss_default", narr = "He presses a broad, translucent palm against a frost-rimed boulder.", text = "Every hoof that ever crossed them, young one. I carved stone in life, totems for the villages, and I learned to feel the old marks in the rock. These peaks remember the furbolgs singing, the night elves passing, and winters so long the furbolgs still sing about them." },
+      },
+      choices = {
+        { text = "Tell me of those winters.", next = "ss_st_cold" },
+        { text = "Do you still carve, as a spirit?", next = "ss_st_carve" },
+        { text = "Some memories are best left in the stone.", next = "ss_st_leave", fx = { align = { order = 1 } } },
+        { text = "Every memory should be told, even the hard ones.", next = "ss_st_tell", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ss_st_cold = {
+      lines = {
+        { id = "ssc_default", text = "Winters when the snow buried the trees to their crowns and the frostsabers came down to the furbolg dens to sleep beside them for warmth. The stone remembers that kindness more than the cold." },
+      },
+      choices = {
+        { text = "That's a gentle memory.", next = "BACK", reply = "It is. You understand stone better than most.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ss_st_carve = {
+      lines = {
+        { id = "ssca_default", text = "Not with my hands. With my patience. On festival nights I sit by one stone and think of the shape inside it, and by next year, the frost has carved a little of that shape for me. The Earth Mother is a fine apprentice." },
+      },
+      choices = {
+        { text = "That's beautiful.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ss_st_leave = {
+      lines = {
+        { id = "ssl_default", narr = "He nods slowly.", text = "Yes. A carver learns which marks to keep and which to smooth away. Not every memory is a gift to the young." },
+      },
+      choices = {
+        { text = "Wise words.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ss_st_tell = {
+      lines = {
+        { id = "sst_default", text = "Perhaps you are right. The hard memories are the ones that teach. But choose your listener carefully, young one. A story told too soon is a stone dropped on a sleeping calf." },
+      },
+      choices = {
+        { text = "I'll remember that.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    w7_raise = {
+      lines = {
+        { id = "w7_raise_l1", text = "With ropes of kodo hide, rollers of ironwood, and every tauren of the tribe pulling together on the same song. One stone took a whole summer, and when it stood at last, the youngest calf touched it first, and the oldest elder last." },
+      },
+      choices = {
+        { text = "The youngest goes first? I'd have thought the eldest.", next = "w7_raise2" },
+        { text = "That's a lot of work for a stone.", next = "w7_raise3" },
+        { text = "I'd like to talk about something else, Elder.", next = "BACK" },
+      },
+    },
+    w7_raise2 = {
+      lines = {
+        { id = "w7_raise2_l1", text = "A stone is a promise to those who come after. The calf will see it standing the longest, and the elder has already seen enough, so it is right that the young should touch it first." },
+        { id = "w7_raise2_l2", when = { race = { "Orc", "Troll", "Scourge" } }, text = "The stone is for those who come after. Your people are new to Kalimdor, so you understand that: what you build here, you build for your young. Let the young touch it first, and your elders last." },
+      },
+      choices = {
+        { text = "A wise custom.", next = "BACK", reply = "It was my mother's. I only carried it on." },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    w7_raise3 = {
+      lines = {
+        { id = "w7_raise3_l1", text = "A great deal, child. That is why it still stands. Easy things do not last." },
+      },
+      choices = {
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    life = {
+      lines = { { id = "l_default", text = "In life I worked stone and kept the high places, where the tauren went to speak with the Earth Mother. My hands set the stones, and my voice taught the young which ones must never be moved." } },
+      choices = {
+        { text = "And what holds you here now?", next = "holds" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    holds = {
+      lines = { { id = "ho_default", text = "My stones hold me, and the hands of those who touch them. A tauren who leans on an old stone to rest is leaning on me, though they rarely know it." } },
+      choices = {
+        { text = "The old ways deserve honour. I'm glad they're kept.", next = "BACK", reply = "Well said. The old ways are like stones: heavy, slow, and still standing when the tents are gone.", fx = { align = { order = 1 } } },
+        { text = "The dead should rest. The living make their own way.", next = "BACK", reply = "The living will make their own way, true. But they will walk it on ground someone else cleared.", fx = { align = { order = -1 } } },
+      },
+    },
+    festival = {
+      lines = { { id = "f_default", text = "The Lunar Festival turns the year and honours the elders of every people. The living bring us their respect, and we lend them a little of our long patience in return." } },
+      choices = {
+        { text = "Why do the elders gather in Moonglade?", next = "moonglade" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    moonglade = {
+      lines = { { id = "m_default", text = "Moonglade belongs to the druids and to Elune, and the festival is grandest there. Even a tauren who has never left Mulgore feels the pull of it at the turning of the year." } },
+      choices = { { text = "Then I'll look for you there. Something else.", next = "BACK" } },
+    },
+    respects = {
+      lines = { { id = "r_default", text = "Your respect is welcome, young one, and here is the coin of my line in return. Keep it close and keep your footing sure." } },
+      choices = {
+        { text = "Your memory will be kept, Elder.", next = "END", fx = { affinity = 1 } },
+        { text = "Something else first.", next = "BACK" },
+      },
+    },
+    kin = {
+      lines = { { id = "k_default", text = "Then walk softly here, and listen to the land before you speak to it. The Horde has given us much, and the Earth Mother welcomes friends of the tauren." } },
+      choices = { { text = "I'll remember that. Something else.", next = "BACK" } },
+    },
+
+    ymem = {
+      lines = {
+        { id = "yess_ymem_d", text = "I raised the standing stones on the high ridge with my own hands, three summers of carrying. My sons helped, and the youngest crushed his foot under the third stone. He walked with a limp all his life, and never complained." },
+        { id = "yess_ymem_v0", when = { race = "Tauren" }, text = "I raised the standing stones on the high ridge with my own hands, three summers of carrying. You carry the same blood, child, so carry the memory for me as well." },
+      },
+      choices = {
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    yforget = {
+      lines = {
+        { id = "yess_yforget_d", text = "A few of the young say the old stones should be moved, so the new roads run straight. Others say a stone set by an elder's hand should never be shifted." },
+      },
+      choices = {
+        { text = "Remember them. The elders guide the living.", next = "BACK", reply = "Then I will stand here a little longer, as my stones do, and gladly. You honour the work of old hands.", fx = { align = { light = 1 } } },
+        { text = "Let the dead go. The young need room to grow.", next = "BACK", reply = "Perhaps. But the young build their lodges on stones that were set before they were born, and never ask who set them.", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ymoon = {
+      lines = {
+        { id = "yess_ymoon_d", text = "When the festival ends, I go back into the stone, child, and wait the way a standing stone waits for the next herd to pass. Each year I wonder if anyone will come and lay a hand on me." },
+      },
+      choices = {
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    stones = { { id = "yess_tp_stones", text = "A standing stone is a promise to the Earth Mother. My stones have kept theirs for a long time." } },
+    high_places = { { id = "yess_tp_high_places", text = "The high places are where the earth comes closest to the sky. Speak softly there." } },
+
+    _none = { { id = "tp_none", text = "The stones do not know that, child, and I know no more than they do." } },
+  },
+}
+
+-- Everlook Bruiser
+P:NPC {
+  key = "road_everlook_bruiser", id = TODO_NPC("Everlook Bruiser"), name = "Everlook Bruiser",
+  role = "guard", tier = "service",
+  impression = {
+    first = "His club has a thick mitten on the grip.",
+    third = "{name} spoke with Everlook Bruiser.",
+  },
+  greetings = {
+    { id = "g_first", text = "Welcome to Everlook, pal." },
+    { id = "g_back", when = { metBefore = true }, text = "Back for a better price, friend?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Welcome to Everlook, pal. If you start trouble in the snow, you're paying for the shovel we use to dig you out." },
+        { id = "h_return", when = { metBefore = true }, narr = "His club has a thick mitten on the grip.", text = "Back for a better price, friend?" },
+      },
+      again = { { id = "h_again", text = "Go ahead, the first question's free." }, { id = "h_more", text = "I'm listening, pal." } },
+      choices = {
+        { text = "Do you ever put the club down?", next = "detail" },
+        { text = "Who's allowed through the gates?", next = "place" },
+        { text = "Good luck with business.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Once. Come spring I'm hoping to find it again." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Anybody who's got business with the Cartel and the sense to leave old grudges out in the cold." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "Good luck with business.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That information would cost me more than I could charge you." } } },
+}

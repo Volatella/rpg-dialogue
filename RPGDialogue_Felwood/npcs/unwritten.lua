@@ -654,3 +654,46 @@ P:NPC {
     jaedenar = { { id = "tp_yjaedenar", text = "The Shadow Council's stronghold, where he died." } },
   },
 }
+
+-- Bloodvenom Post Brave
+P:NPC {
+  key = "road_bloodvenom_post_brave", id = TODO_NPC("Bloodvenom Post Brave"), name = "Bloodvenom Post Brave",
+  role = "guard", tier = "service",
+  impression = {
+    first = "A strip of clean cloth covers the muzzle.",
+    third = "{name} spoke with Bloodvenom Post Brave.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep your waterskin closed near the river." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep your waterskin closed near the river. At Bloodvenom Post we carry every drop we mean to drink." },
+        { id = "h_return", when = { metBefore = true }, narr = "A strip of clean cloth covers the muzzle.", text = "I remember you. Come a little closer." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "Does the cloth help?", next = "detail" },
+        { text = "What gives you hope here?", next = "place" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "It keeps the worst of the smell away when the wind changes. I would trust it for little else." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "A new leaf on a branch I took for dead. I pass it twice each watch to be certain." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}

@@ -438,3 +438,68 @@ P:NPC {
     _none = { { id = "tp_none", text = "Ask Primal Torntusk, mon. I just drum." } },
   },
 }
+
+-- Elder Highpeak — Highpeak the Elder
+P:NPC {
+  key = "road_elder_highpeak", id = TODO_NPC("Elder Highpeak"), name = "Elder Highpeak",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "The elder faces into the wind.",
+    third = "{name} paid respects to Elder Highpeak.",
+  },
+  greetings = {
+    { id = "g_first", text = "Stand with your back to mine and between us we'll see half the Hinterlands." },
+    { id = "g_back", when = { metBefore = true }, text = "Aye, I know that step. Come closer to the light." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Stand with your back to mine and between us we'll see half the Hinterlands. I used to share a watch that way." },
+        { id = "h_return", when = { metBefore = true }, text = "Come take the other half of my watch again. The wind has changed." },
+      },
+      again = { { id = "h_again", text = "An old stone has a tale or two left in it." }, { id = "h_more", text = "Ask away while the lanterns burn." } },
+      choices = {
+        { text = "What were you watching for?", next = "detail" },
+        { text = "Why give a traveller a coin?", next = "place" },
+        { text = "Do you mind strangers visiting?", next = "story" },
+        { text = "Did you hear me coming?", next = "closer", when = { class = "ROGUE" } },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The shadow of a gryphon coming home low over the trees. A wounded rider can't always blow a horn." } },
+      choices = {
+        { text = "How could you help from up here?", next = "more" },
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Years from now the sound of two coins striking together may bring this visit back to you. That is worth a little silver." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "The last stranger who stopped here knew a song I had forgotten. I am always glad of strangers now." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "One flash from a mirror brought folk running to the landing with blankets." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "The stones gave you away, child. They know the weight of even the lightest foot." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Even a long life leaves a few mysteries." } } },
+}

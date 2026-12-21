@@ -14,3 +14,9 @@
 
 ## Never
 - Anything Cataclysm or later.
+
+## Mountaineer Gravelgaw (`lm_gravelgaw`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Mountaineer_Gravelgaw) — Dwarven mountaineer in the Valley of Kings.
+- Quests — [In Defense of the King's Lands](https://warcraft.wiki.gg/wiki/In_Defense_of_the_King%27s_Lands_%28Classic_2%29) follows Cobbleflint and leads to Wallbang. The repeated title covers several assignments, so his directions distinguish the seers and skullthumpers.
+- Voice — He counts time by the relief his patrols need. He notices scouts and warriors. The pebble tally is original.

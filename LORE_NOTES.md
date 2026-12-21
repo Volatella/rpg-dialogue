@@ -467,8 +467,8 @@ Classic facts; levels 18–30. Quest IDs come from capture only.
 
 | Fact used | Source |
 |---|---|
-| Camp Narache: the Hawkwind tribe's village; Greatmother Hawkwind honored by the trainers; the Battleboar Pen; braves | [Camp Narache](https://warcraft.wiki.gg/wiki/Camp_Narache) |
-| Chief Hawkwind: his mother slain in the Bristleback invasion; his son Grull; Classic quests | [Chief Hawkwind](https://warcraft.wiki.gg/wiki/Chief_Hawkwind) |
+| Camp Narache is the Hawkwind tribe's village on Red Cloud Mesa. | [Camp Narache](https://warcraft.wiki.gg/wiki/Camp_Narache) |
+| Chief Hawkwind sends help to his mother at the well in A Humble Task. Grull is his son. | [Chief Hawkwind](https://warcraft.wiki.gg/wiki/Chief_Hawkwind), [Greatmother Hawkwind](https://warcraft.wiki.gg/wiki/Greatmother_Hawkwind), [A Humble Task](https://warcraft.wiki.gg/wiki/A_Humble_Task_%282%29) |
 | Grull Hawkwind: will one day lead the camp; fierce against the quilboar; Classic quests and class notes | [Grull Hawkwind](https://warcraft.wiki.gg/wiki/Grull_Hawkwind) |
 | Bloodhoof Village: Baine leads; Zarlman tends the spirits; the quest givers, Innkeeper Kauth; braves named "Brave ..." give directions | [Bloodhoof Village](https://warcraft.wiki.gg/wiki/Bloodhoof_Village) |
 | Baine Bloodhoof: in Classic at Bloodhoof with Cairne; the Venture Company east, the Palemane west, the dwarves at Bael'dun warned about the earth's spirits; a diplomat | [Baine Bloodhoof](https://warcraft.wiki.gg/wiki/Baine_Bloodhoof) |

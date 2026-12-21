@@ -1407,3 +1407,191 @@ P:NPC {
     elune = { { id = "yelderm_tp_elune", text = "Elune watches over even this place, though her light is very faint here." } },
   },
 }
+
+-- Jeziba
+P:NPC {
+  key = "wpl_jeziba", id = TODO_NPC("Jeziba"), name = "Jeziba",
+  race = "HighElf", gender = "male", bible = "bibles/westernplaguelands.md", role = "scholar", tier = "quest",
+  communities = {}, temper = { "patient", "exacting" }, values = { "wisdom", "courage" },
+  notices = { "class", "craft" },
+  impression = {
+    first = "He watches the reader more closely than the page.",
+    third = "{name} met Jeziba beside the Catalogue of the Wayward in Andorhal.",
+  },
+  greetings = {
+    { id = "g_default", text = "Take a moment for your eyes to settle. The hand grows very small toward the bottom of the page." },
+    { id = "g_back", when = { metBefore = true }, text = "Has a passage troubled you enough to bring you back?" },
+  },
+  notice = {
+    { id = "n_class", cat = "class", when = { class = "MAGE" }, text = "A mage often begins by trying to decipher the symbols. Consider the spaces the scribe left between them." },
+    { id = "n_craft", cat = "craft", when = { profession = "Blacksmithing" }, text = "A smith will recognise some of the marks here. A curious place to find the language of the forge, is it not?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "hello_default", text = "I am Jeziba. Many have come through Andorhal in search of a book. Very few have sat down to read once they learned what the reading might cost." },
+        { id = "hello_haleh", when = { questActive = TODO_QUEST("Wrath of the Blue Flight") }, tags = { "news" }, text = "If Haleh has sent you to Andorhal, you have come far indeed. Let us see what use you can make of the trust of the blue flight." },
+        { id = "hello_book", when = { questActive = TODO_QUEST("Catalogue of the Wayward") }, tags = { "news" }, text = "The Catalogue lies ready for you. Read it for yourself, even where the signs escape you. I should like to know where your hand stops turning the pages." },
+      },
+      again = {
+        { id = "h_again1", text = "You may keep your place with a finger." },
+        { id = "h_again2", text = "We have time for another question." },
+      },
+      choices = {
+        { text = "What can reading a book cost me?", next = "cost" },
+        { text = "How do you know Haleh?", next = "flight" },
+        { text = "Someone has written in the margin.", next = "margin" },
+        { text = "I know that mark from the forge.", next = "smith", when = { profession = "Blacksmithing" } },
+        { text = "I'll leave you to your reading.", next = "END" },
+      },
+    },
+    cost = {
+      big = true,
+      lines = { { id = "cost_default", text = "Once you know what is happening under Blackrock Mountain, you must decide what to do with the knowledge. Would you have preferred to pass by this door in ignorance?" } },
+      choices = {
+        { text = "I'd rather know, even if I have to go back there.", next = "BACK", reply = "Then read slowly. The mountain will demand a good deal more of you than haste.", fx = { align = { honor = 1 } } },
+        { text = "I'd sooner leave that burden to the dragons.", next = "BACK", reply = "A reasonable wish. It was a small dragon that bore it first.", fx = { align = { honor = -1 } } },
+        { text = "I'd like to read before I answer.", next = "BACK" },
+      },
+    },
+    flight = {
+      lines = { { id = "flight_default", text = "I have the good fortune to be useful to her. Where the blue flight has difficulty reaching, a mortal with a book may sometimes go quite unremarked." } },
+      choices = {
+        { text = "Even here in Andorhal?", next = "inn" },
+        { text = "I won't pry into her affairs.", next = "BACK" },
+      },
+    },
+    inn = {
+      lines = { { id = "inn_default", text = "Especially here. The dead have little interest in an innkeeper's accounts, and a closed book looks much like a ledger from the street." } },
+      choices = {
+        { text = "I'll keep my voice down.", next = "BACK" },
+      },
+    },
+    margin = {
+      lines = { { id = "margin_default", text = "A reader long ago marked every passage he meant to return to. See how fresh the ink looks on the last page he reached." } },
+      choices = {
+        { text = "I'll be careful with the pages.", next = "BACK" },
+      },
+    },
+    smith = {
+      lines = { { id = "smith_default", text = "Then you have an advantage over the scholars. You know the difference between drawing a perfect curve and persuading metal to keep it under a blow." } },
+      choices = {
+        { text = "I'd want to see the work tested.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    nefarian = { { id = "tp_nefarian", text = "He has set himself to combine powers that even their keepers do not entirely understand. The cost falls first on the young." } },
+    _none = { { id = "tp__none", text = "I should need a different volume to give you a trustworthy answer." } },
+  },
+}
+
+-- The Scourge Cauldron
+P:NPC {
+  key = "road_the_scourge_cauldron", id = TODO_NPC("The Scourge Cauldron"), name = "The Scourge Cauldron",
+  role = "quiet", tier = "service",
+  nonverbal = true,
+  impression = {
+    first = "A greasy film coats the nearest leaves.",
+    third = "{name} paused beside The Scourge Cauldron.",
+  },
+  greetings = {
+    { id = "g_first", text = "*A bubble breaks on the surface of the Scourge cauldron.*" },
+    { id = "g_back", when = { metBefore = true }, text = "*You recognise the markings.*" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "*A bubble breaks on the surface of the Scourge cauldron. The wind pushes the vapour out across the field.*" },
+        { id = "h_return", when = { metBefore = true }, text = "*A fresh plume of vapour rolls down the side of the cauldron.*" },
+      },
+      again = { { id = "h_again", text = "*You draw back for a better view.*" }, { id = "h_more", text = "*There is more to see.*" } },
+      choices = {
+        { text = "I move upwind.", next = "detail" },
+        { text = "I inspect the fittings from a distance.", next = "place" },
+        { text = "I step away.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "*The air clears a little. A dark line of residue marks the path the vapour takes through the crops.*" } },
+      choices = {
+        { text = "I look again.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "*A heavy lock holds the mechanism in place. The metal around the keyhole has been rubbed bright.*" } },
+      choices = {
+        { text = "I step back a little.", next = "BACK" },
+        { text = "I step away.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "*Nothing here sheds light on that.*" } } },
+}
+
+-- Lord Tirion Fordring — In Dreams
+P:NPC {
+  key = "road_lord_tirion_fordring", id = TODO_NPC("Lord Tirion Fordring"), name = "Lord Tirion Fordring",
+  title = "Order of the Silver Hand", role = "noble", tier = "quest",
+  impression = {
+    first = "His hand trembles against his son's armour.",
+    third = "{name} spoke with Lord Tirion Fordring.",
+  },
+  greetings = {
+    { id = "g_first", text = "Give me a moment here with Taelan." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Give me a moment here with Taelan. I have spent years choosing what to say to my son and now every word seems small." },
+        { id = "h_return", when = { metBefore = true }, text = "Stay with me a little longer, if you can spare the time. It helps to speak of him." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "Did he know you were coming?", next = "detail" },
+        { text = "What will you do now?", next = "place" },
+        { text = "What should I tell his friends?", next = "story" },
+        { text = "How do we serve the Light after this?", next = "closer", when = { class = "PALADIN" } },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I hoped to tell him myself. A father can be very foolish about the time he thinks he has left." } },
+      choices = {
+        { text = "What would you have said?", next = "more" },
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "There are others who still believe in the good my son sought. I have been absent from their company too long." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Tell them he found the courage to turn from a lie even when everyone around him called it truth." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "That I was proud of him. I should have found a way to say it long ago." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Stand beside the next soul who tries to turn back. No one should have to make that walk alone." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}

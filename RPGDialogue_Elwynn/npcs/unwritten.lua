@@ -910,166 +910,6 @@ P:NPC {
   },
 }
 
--- Chronos: a Forsaken with the Darkmoon Faire who takes leather goods and armour kits while the Faire camps by Goldshire.
-P:NPC {
-  key = "elw_chronos", id = 14833, name = "Chronos", title = "He Who Never Forgets!", gender = "male",
-  role = "questgiver", tier = "quest",
-  communities = {}, temper = { "dry", "showman" }, values = { "practical", "memory" },
-  notices = { "craft", "race" },
-  impression = {
-    first = "A Forsaken in a carnival coat, ledger open, who seems to recall every face that passes.",
-    third = "{name} met Chronos, the Forsaken of the Darkmoon Faire who never forgets.",
-  },
-  greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Step right up, and welcome back to the Faire. I never forget a face, friend, though yours is one I'm actually glad to remember." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, a returning patron. I never forget a face, as you know, and I've a particularly clear memory of yours, I'm afraid." },
-    { id = "g_default", text = "Step closer, friend, and don't flinch, because the Faire makes room for every sort of face, even one like mine." },
-    { id = "g_back", when = { metBefore = true }, text = "A familiar face, as promised. I told you I never forget, and I meant it, though I'll admit it's less a gift than a habit of the grave." },
-  },
-  notice = {
-    { id = "n_lw", cat = "craft", when = { profession = "Leatherworking" },
-      text = "Leather on your fingers and a knife at your belt, so you're exactly the sort of guest I hoped the Faire would bring me." },
-    { id = "n_undead", cat = "race", when = { race = "Scourge" },
-      text = "One of the Dark Lady's, this far into human country? We are a pair of curiosities, you and I, and the crowd will stare twice." },
-  },
-  start = "hello",
-  nodes = {
-    hello = {
-      lines = { { id = "h_default", text = "Chronos, He Who Never Forgets, at your service. I keep the Faire's accounts of leather and hide, which means I remember every boot and jerkin owed to Silas Darkmoon, and every worker who sold his own in a game of chance." } },
-      narr = "He taps a long grey finger on a ledger crowded with tiny, careful script.",
-      again = {
-        { id = "h_again", text = "Something more? I have all the time in the world, which is rather the point of being dead." },
-        { id = "h_again2", text = "I'll remember the question long after you've forgotten it." },
-      },
-      choices = {
-        { text = "What work do you have for me?", next = "work" },
-        { text = "A Forsaken with a travelling carnival?", next = "dead" },
-        { text = "Do you truly never forget?", next = "forget" },
-        { text = "I work leather myself. Can I help?", next = "lw", when = { profession = "Leatherworking" } },
-        { text = "What do you remember of Lordaeron's fall?", next = "yfall" },
-        { text = "Do you ever wish you could forget?", next = "ywish" },
-        { text = "What's the oldest entry in your ledger?", next = "e3_ledger" },
-        { text = "Where does the Faire travel, between seasons?", next = "q7_route" },
-        { text = "What will you remember of me?", next = "q7_mem" },
-        { text = "Enjoy the Faire, Chronos.", next = "END" },
-      },
-    },
-    work = {
-      lines = { { id = "w_default", text = "The carnies wear through their boots and jerkins faster than you'd credit, and the Faire's tents need patching besides. Bring me leather goods and armour kits, and I'll mark you down for Darkmoon prize tickets in a hand that never fades.", fx = { learn = { "darkmoon_faire" } } } },
-      choices = {
-        { text = "Do the carnies really go through that much?", next = "carnies" },
-        { text = "I'll bring what I can.", next = "BACK" },
-      },
-    },
-    carnies = {
-      lines = { { id = "c_default", text = "Stilts, crocolisks and angry customers, friend, and leather is the first thing to give. Last season the Crocolisk Boy wore out four jerkins in a week, and the Bearded Murloc chewed a fifth." } },
-      choices = {
-        { text = "Hard work deserves good gear, paid fairly.", next = "BACK", reply = "An honest tradesman talking. Silas would like you; he pays fairly too, after his fashion.", fx = { align = { honor = 1 } } },
-        { text = "Fools who wrestle crocolisks deserve what they get.", next = "BACK", reply = "Deserve it? Possibly. Fools also fill the tents, and full tents keep me in ledgers.", fx = { align = { honor = -1 } } },
-      },
-    },
-    dead = {
-      lines = { { id = "d_default", text = "The Faire asks no questions about where you came from, only whether you can work, and I could. Stormwind's guards don't love me, but they don't trouble anyone under Silas Darkmoon's flag, and so I travel safer here than I ever could alone." } },
-      choices = {
-        { text = "Do you remember your life before?", next = "before" },
-        { text = "Let's speak of something else for a moment.", next = "BACK" },
-      },
-    },
-    before = {
-      lines = { { id = "b_default", text = "Every hour of it, which is the trouble with my particular gift. I was a clerk in Lordaeron, counting grain for men who are all dead now, and I remember their names even though none of them would remember mine." } },
-      narr = "He closes the ledger gently, as though it might wake something.",
-      choices = {
-        { text = "Some things are worth carrying forward.", next = "BACK", reply = "Kindly said, and I'll remember that you said it.", fx = { align = { order = 1 } } },
-        { text = "Better to let the dead past go.", next = "BACK", reply = "Easy advice from someone with a heartbeat, but I'll consider it.", fx = { align = { order = -1 } } },
-      },
-    },
-    forget = {
-      lines = { { id = "f_default", text = "Never, not a face, not a debt, not a promise. Ask me the colour of the shirt the third customer wore on the Faire's first night in Goldshire, and I'll tell you it was mustard, and badly darned at the elbow." } },
-      choices = { { text = "Remarkable. Something else.", next = "BACK" } },
-    },
-    lw = {
-      lines = { { id = "lw_default", text = "Gladly! Carnival boots and jerkins are plain enough work, and armour kits plainer still, but the Faire is always short of hands who can make them." } },
-      choices = { { text = "Then I'll get stitching.", next = "BACK", fx = { affinity = 1 } } },
-    },
-    yfall = {
-      narr = "His jaw, more wire than bone, works silently for a moment.",
-      lines = {
-        { id = "yf_default", text = "Everything, which is precisely the trouble. The grain carts stopped coming, then the grain came tainted, then the people who ate it stopped being people. I counted the dead in my ledger until I was one of them, and then I simply kept counting." },
-        { id = "yf_human", when = { race = "Human" }, text = "Everything. The tainted grain, the neighbours who ate it, the ledger I kept until I joined the column of the dead. Your kind ask me that more than anyone, as if I might tell them it wasn't so bad. It was worse." },
-      },
-      choices = { { text = "I'm sorry. Something else.", next = "BACK" } },
-    },
-    ywish = {
-      lines = { { id = "yw_default", text = "Every night, if the dead may be said to have nights. Some of my kind drink the Apothecaries' draughts to dull it. I could, and the ledgers would suffer for it. Should I keep the memories, or be free of them?" } },
-      choices = {
-        { text = "Keep them. Someone must remember.", next = "BACK", reply = "I shall, and I'll curse you a little for it.", fx = { align = { light = 1 } } },
-        { text = "Be free. You owe the dead nothing.", next = "BACK", reply = "A cold comfort, but comfort nonetheless. I'll think on it.", fx = { align = { light = -1 } } },
-      },
-    },
-    e3_ledger = {
-      lines = {
-        { id = "e3_ledger_l0", text = "A pair of boots, resoled for a juggler in the Faire's first season with me, priced at four coppers and still unpaid. He fell from his stilts in Mulgore and broke his neck, and I keep the debt open because closing it would mean he'd been forgotten." },
-      },
-      choices = {
-        { text = "That's almost sentimental, for a Forsaken.", next = "e3_ledger2" },
-        { text = "Four coppers is a small debt.", next = "BACK" },
-      },
-    },
-    e3_ledger2 = {
-      lines = {
-        { id = "e3_ledger2_l0", text = "Almost, yes, and I'll thank you not to spread it about the Faire. The dead are supposed to be past such things, and I prefer to be thought efficient rather than fond." },
-      },
-      choices = {
-        { text = "Your secret is kept. Something else.", next = "BACK" },
-        { text = "Efficient suits you better.", next = "BACK" },
-      },
-    },
-    q7_route = {
-      lines = {
-        { id = "q7_route_l0", text = "From Goldshire to Mulgore and back again, a wagon's season apart, and the Faire asks no one's leave to cross from one to the other. How Silas manages it I have never been told, and it is the only gap in my books." },
-      },
-      choices = {
-        { text = "Doesn't that gap trouble you?", next = "q7_route2" },
-        { text = "Even Chronos has a blank page. Comforting.", next = "BACK", reply = "For you, perhaps. For me it is a draught under a door I cannot find." },
-      },
-    },
-    q7_route2 = {
-      lines = {
-        { id = "q7_route2_l0", text = "Every night, in a small way, like a pebble in a boot. I have decided it is Silas's one kindness to me, to leave me a thing I cannot remember because I was never told it." },
-      },
-      choices = {
-        { text = "An odd kindness, but a kindness.", next = "BACK" },
-        { text = "Some gaps are best left. I've another question.", next = "BACK" },
-      },
-    },
-    q7_mem = {
-      lines = {
-        { id = "q7_mem_l0", text = "Everything, of course, but I may choose what to write beside your name. So tell me, living one: what would you have me write?" },
-      },
-      choices = {
-        { text = "That I paid my debts.", next = "q7_mem2", fx = { trait = { stern = 1 } }, reply = "A rare entry. I shall underline it." },
-        { text = "That I was kind to a dead man.", next = "q7_mem2", fx = { trait = { kind = 1 } }, reply = "How very living of you. I shall write it, and pretend I was not touched." },
-        { text = "Nothing. Leave my page blank.", next = "q7_mem2", fx = { trait = { discreet = 1 } }, reply = "A blank page in my ledger. You have no idea how rare that is." },
-      },
-    },
-    q7_mem2 = {
-      lines = {
-        { id = "q7_mem2_l0", text = "It is written, and it will outlast us both, which is a small comfort to one of us. When the Faire comes back this way, I shall read it to you, and you may tell me whether you were honest." },
-      },
-      choices = {
-        { text = "I'll look forward to it, oddly.", next = "BACK" },
-        { text = "We'll see if it holds. Something else, Chronos.", next = "BACK" },
-      },
-    },
-  },
-  topics = {
-    lordaeron = { { id = "yt_lord", text = "I counted grain in Lordaeron's granaries for twelve years. I remember every sack, and which ones killed us." } },
-    silas = { { id = "yt_silas", text = "Silas Darkmoon hired a dead clerk without blinking. I've never quite worked out whether that was kindness or salesmanship." } },
-    darkmoon_faire = { { id = "tp_dmf", text = "A travelling city of tents and tricks, and the only place in the world I've been welcomed since my death." } },
-    _none = { { id = "tp_none", text = "Not a thing I've ever heard, and I'd know, believe me." } },
-  },
-}
-
 -- Servant of Azora: gnome apprentices who keep the Tower of Azora for Archmage Theocritus.
 P:NPC {
   key = "elw_servant_of_azora", id = 1949, name = "Servant of Azora", gender = "male",
@@ -1397,4 +1237,69 @@ P:NPC {
     goldshire = { { id = "tp_xgoldshire", text = "A fine town. Stop at the Lion's Pride for a rest." } },
     _none = { { id = "tp_none", text = "Couldn't tell you, citizen. Ask at the Lion's Pride in Goldshire, someone there will know." } },
   },
+}
+
+-- Elder Stormbrow — Stormbrow the Elder
+P:NPC {
+  key = "road_elder_stormbrow", id = TODO_NPC("Elder Stormbrow"), name = "Elder Stormbrow",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "Thick brows rise at every roll of thunder.",
+    third = "{name} paid respects to Elder Stormbrow.",
+  },
+  greetings = {
+    { id = "g_first", text = "It's good to see a light in the windows of Goldshire." },
+    { id = "g_back", when = { metBefore = true }, text = "Aye, I know that step. Come closer to the light." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "It's good to see a light in the windows of Goldshire. A wayfarer in a storm can follow one farther than you'd think." },
+        { id = "h_return", when = { metBefore = true }, text = "It does my heart good to see you on the road to Goldshire again." },
+      },
+      again = { { id = "h_again", text = "An old stone has a tale or two left in it." }, { id = "h_more", text = "Ask away while the lanterns burn." } },
+      choices = {
+        { text = "Did you shelter at the inn?", next = "detail" },
+        { text = "Does every elder carry a coin?", next = "place" },
+        { text = "What can I leave in return?", next = "story" },
+        { text = "Who remembers the ones who fell without a banner?", next = "closer", when = { class = "WARRIOR" } },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I once shared a stable with a mule that had better sense than I did. He'd come in before the rain." } },
+      choices = {
+        { text = "Was he good company?", next = "more" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Each of us has a Coin of Ancestry for those who come to honour us. Keep yours safe on the road to Moonglade." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Keep your hands empty for the climb ahead. When you come to another pilgrim, offer one." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "He listened to everything I said, which is more than my kin ever managed." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "You do, warrior. You have brought them here among the honoured dead." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Even a long life leaves a few mysteries." } } },
 }

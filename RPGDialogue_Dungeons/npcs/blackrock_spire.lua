@@ -399,3 +399,379 @@ P:NPC {
     _none = { { id = "tp_none", text = "Honestly, I've been inside a monster. Ask me about hides or stomachs, not that." } },
   },
 }
+
+-- Bijou
+P:NPC {
+  key = "dg_bijou", id = TODO_NPC("Bijou"), name = "Bijou",
+  race = "Goblin", gender = "female", bible = "bibles/blackrock_spire.md", role = "questgiver", tier = "quest",
+  communities = {}, temper = { "quick", "wary" }, values = { "profit", "survival" },
+  notices = { "class", "craft" },
+  impression = {
+    first = "She can make two sales from one set of notes.",
+    third = "{name} met Bijou, a goblin selling information deep inside Blackrock Spire.",
+  },
+  greetings = {
+    { id = "g_default", text = "Down here, pal! Keep your head low and your purse handy." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it back in one piece. I'm gonna have to revise my estimate of the odds." },
+    { id = "g_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite business partner. I was just figuring your share of the expenses." },
+  },
+  notice = {
+    { id = "n_class", cat = "class", when = { class = "ROGUE" }, text = "A rogue! If you spot any wire across the floor, do me a favour and point it out before we get to it." },
+    { id = "n_craft", cat = "craft", when = { profession = "Engineering" }, text = "You know tripwires, right? Remind me to describe one to you when my hands stop shaking." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "hello_default", text = "I spent all night counting Blackrock troops, and now the figures are sitting in a pack on the wrong side of a whole lot of angry orcs. How much of a hurry are you in?" },
+        { id = "hello_find", when = { questActive = TODO_QUEST("Operative Bijou") }, tags = { "news" }, text = "Lexlort sent you? Good, then we can put this whole conversation down as time spent on official business." },
+        { id = "hello_gear", when = { questActive = TODO_QUEST("Bijou's Belongings") }, tags = { "news" }, text = "Keep an eye out for my recon gear. If the notes are still in there I can get a report out of this mountain and maybe even get paid." },
+        { id = "hello_report", when = { questActive = TODO_QUEST("Bijou's Reconnaissance Report") }, tags = { "news" }, text = "Get that report back to Lexlort in Kargath. If he asks about the spider eggs, you never met a goblin named Kibler." },
+        { id = "hello_maxwell", when = { questActive = TODO_QUEST("Message to Maxwell") }, tags = { "news" }, text = "Maxwell's at Morgan's Vigil in the Burning Steppes. Tell him I put the dangerous bits up front in case he's a busy man." },
+      },
+      again = {
+        { id = "h_again1", text = "Keep talking while I total this column." },
+        { id = "h_again2", text = "I'm listening, pal. The scratching is just my pencil." },
+      },
+      choices = {
+        { text = "How did you lose the pack?", next = "wire" },
+        { text = "Who pays for a head count down here?", next = "price" },
+        { text = "Are those spider eggs part of the job?", next = "eggs" },
+        { text = "Lexlort won't like a second buyer.", next = "lex", when = { faction = "Horde" } },
+        { text = "What makes you think the Alliance would buy it?", next = "maxwell", when = { faction = "Alliance" } },
+        { text = "I'll keep my head down.", next = "END" },
+      },
+    },
+    wire = {
+      lines = { { id = "wire_default", text = "I stepped over one tripwire in Firebrand territory and caught the next one with my pack. By the time I got the straps off, everybody in the place was awake." } },
+      choices = {
+        { text = "You left the notes to save your skin.", next = "straps" },
+        { text = "I'll watch for the second wire.", next = "BACK" },
+      },
+    },
+    straps = {
+      lines = { { id = "straps_default", text = "Sure did. You ever try collecting on a contract when you're dead? The fine print gets real unfriendly." } },
+      choices = {
+        { text = "I'll take your word for it.", next = "BACK" },
+      },
+    },
+    price = {
+      big = true,
+      lines = { { id = "price_default", text = "Kargath paid for the first copy. The Blackrocks are a problem on both sides of the mountain, so there's a market for a second. You think that's dishonest?" } },
+      choices = {
+        { text = "They paid for your work. Give them the only copy.", next = "BACK", reply = "That's a mighty expensive conscience you've got there. Does it cover ink?", fx = { align = { honor = 1 } } },
+        { text = "Sell the copy. Both armies need to know.", next = "BACK", reply = "Now you're talking, pal. Two customers and twice the trouble for the Blackrocks.", fx = { align = { honor = -1 } } },
+        { text = "I'd have to read the contract.", next = "BACK" },
+      },
+    },
+    eggs = {
+      lines = { { id = "eggs_default", text = "Kibler at Flame Crest has a buyer's interest in spiders. My interest ends at the shell, preferably before anything with legs comes out." } },
+      choices = {
+        { text = "I won't put that on the report.", next = "BACK" },
+      },
+    },
+    lex = {
+      lines = { { id = "lex_default", text = "Lexlort doesn't like the price of parchment either. He'll like the part where somebody else's troops take a few swings at the Blackrocks for free." } },
+      choices = {
+        { text = "I'll leave the accounting to you.", next = "BACK" },
+      },
+    },
+    maxwell = {
+      lines = { { id = "maxwell_default", text = "Maxwell has men at Morgan's Vigil who'd like to know what's waiting for them up here. The map alone ought to be worth the trip." } },
+      choices = {
+        { text = "I can see the value of that.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    blackrock = { { id = "tp_blackrock", text = "You can count a patrol two ways. Count the boots and divide by two, or count the shouts when you trip the wire. I prefer the boots." } },
+    _none = { { id = "tp__none", text = "That wasn't in the brief, and I'm already over budget." } },
+  },
+}
+
+-- Warosh
+P:NPC {
+  key = "dg_warosh", id = TODO_NPC("Warosh"), name = "Warosh", title = "The Cursed",
+  gender = "male", bible = "bibles/blackrock_spire.md", role = "questgiver", tier = "quest",
+  communities = {}, temper = { "proud", "angry" }, values = { "honor", "strength" },
+  notices = { "class", "soldier" },
+  impression = {
+    first = "He practises the reach of hands he once had.",
+    third = "{name} met Warosh, an ogre mage under Urok Doomhowl's curse.",
+  },
+  greetings = {
+    { id = "g_default", text = "Look at Warosh when he speaks. It costs him much to say a word." },
+    { id = "g_back", when = { metBefore = true }, text = "You remembered the name. Warosh thanks you." },
+  },
+  notice = {
+    { id = "n_class", cat = "class", when = { class = "MAGE" }, text = "You have a mage's fingers. Warosh had fingers that knew a hundred shapes." },
+    { id = "n_soldier", cat = "soldier", when = { class = "WARRIOR" }, text = "A warrior knows when a weapon sits wrong in the hand. All of Warosh feels wrong." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      narr = "He presses one finger against the edge of the scroll to keep it from curling.",
+      lines = {
+        { id = "hello_default", text = "Warosh was a mage of the Spirestone. Urok took his mojo and left him this shape. You can read the rest more swiftly than Warosh can speak it." },
+        { id = "hello_mojo", when = { questActive = TODO_QUEST("Urok Doomhowl") }, tags = { "news" }, text = "Read the scroll before you seek Urok. Bring back the mojo he stole from Warosh, and take care that he steals nothing of yours." },
+        { id = "hello_done", when = { questDone = TODO_QUEST("Urok Doomhowl") }, tags = { "news" }, text = "You have done what Warosh asked. When they tell of Urok in the Spire, let them say who stood against him." },
+      },
+      again = {
+        { id = "h_again1", text = "Warosh has breath for another answer." },
+        { id = "h_again2", text = "Wait a moment while Warosh finds the words." },
+      },
+      choices = {
+        { text = "Why keep saying your own name?", next = "name" },
+        { text = "What did you challenge Urok for?", next = "urok" },
+        { text = "You trust a stranger with that scroll?", next = "scroll" },
+        { text = "I saw you tracing a spell.", next = "hands", when = { class = "MAGE" } },
+        { text = "I won't forget your name.", next = "END" },
+      },
+    },
+    name = {
+      lines = { { id = "name_default", text = "The troggs hear one of their own when Warosh calls out. The ogres hear a beast. So Warosh says his name until someone hears a mage." } },
+      choices = {
+        { text = "I hear a mage.", next = "mage" },
+        { text = "I'll use your name when I speak of you.", next = "BACK" },
+      },
+    },
+    mage = {
+      lines = { { id = "mage_default", text = "Then Urok has lost a little of what he stole, even before you reach him." } },
+      choices = {
+        { text = "I'm glad I stopped to listen.", next = "BACK" },
+      },
+    },
+    urok = {
+      lines = { { id = "urok_default", text = "Warosh thought himself stronger. Urok wanted all the Spirestone to see how wrong he was. A dead rival makes a poor show after the first day." } },
+      choices = {
+        { text = "He meant you to live with it.", next = "BACK" },
+      },
+    },
+    scroll = {
+      lines = { { id = "scroll_default", text = "A stranger stopped to read. Warosh's own clan laughed and went on walking. Which would you trust?" } },
+      choices = {
+        { text = "I'd trust the one who stopped.", next = "BACK" },
+      },
+    },
+    hands = {
+      big = true,
+      lines = { { id = "hands_default", text = "The hand remembers how far to reach. The fingers end too soon. Would you still practise a spell that failed every morning?" } },
+      choices = {
+        { text = "I'd begin again each morning.", next = "BACK", reply = "Then you know why Warosh is still a mage.", fx = { align = { order = 1 } } },
+        { text = "I'd make a new spell for these hands.", next = "BACK", reply = "A new spell takes time. Warosh has had plenty of that.", fx = { align = { order = -1 } } },
+        { text = "I need to think about that.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    _none = { { id = "tp__none", text = "There are too many hard words in that answer. Let Warosh rest." } },
+  },
+}
+
+-- Awbee
+P:NPC {
+  key = "dg_awbee", id = TODO_NPC("Awbee"), name = "Awbee",
+  bible = "bibles/blackrock_spire.md", role = "questgiver", tier = "quest",
+  communities = {}, temper = { "frightened", "brave" }, values = { "family", "duty" },
+  notices = { "class", "magic" },
+  impression = {
+    first = "Awbee keeps count of the other little voices.",
+    third = "{name} listened to Awbee, a blue whelp stolen from Winterspring.",
+  },
+  greetings = {
+    { id = "g_default", text = "Please don't stand in the doorway. I want to see if they come back." },
+    { id = "g_back", when = { metBefore = true }, text = "I knew your step before I saw you. Will you stay a little?" },
+  },
+  notice = {
+    { id = "n_class", cat = "class", when = { class = "PRIEST" }, text = "Your light is warm, priest. I had almost forgotten there was a kind of warmth that didn't hurt." },
+    { id = "n_magic", cat = "magic", when = { class = "MAGE" }, text = "I can feel the magic around your hands. It reminds me of the air in Mazthoril." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      narr = "A small blue wing folds tight against the whelp's side.",
+      lines = {
+        { id = "hello_default", text = "My name is Awbee. There were more of us when they brought us here. If you put your ear near the stone you can sometimes hear the others calling." },
+        { id = "hello_scale", when = { questActive = TODO_QUEST("The Matron Protectorate") }, tags = { "news" }, text = "Keep my scale close until you reach Mazthoril in Winterspring. Stand on a blue rune in the ice with it, and you can reach Haleh." },
+        { id = "hello_after", when = { questDone = TODO_QUEST("The Matron Protectorate") }, tags = { "news" }, text = "Haleh has seen what happened here, then. I'm glad I don't have to remember it all by myself anymore." },
+      },
+      again = {
+        { id = "h_again1", text = "I can still hear you from there." },
+        { id = "h_again2", text = "Please keep talking for a little while." },
+      },
+      choices = {
+        { text = "Are the other whelps blue too?", next = "kin" },
+        { text = "Tell me about Winterspring.", next = "home" },
+        { text = "How will Haleh know what happened?", next = "haleh" },
+        { text = "I can feel magic in the stone here.", next = "magic", when = { class = "MAGE" } },
+        { text = "Rest now, Awbee.", next = "END" },
+      },
+    },
+    kin = {
+      lines = { { id = "kin_default", text = "Some are red, and some are green. At first we called out our colours so we could find each other. Now we call out our names." } },
+      choices = {
+        { text = "Do they answer?", next = "calls" },
+        { text = "I'll listen for their names.", next = "BACK" },
+      },
+    },
+    calls = {
+      lines = { { id = "calls_default", key = true, text = "Sometimes. I always wait a little longer after the last one. There's a very small voice that takes a long time to get through the stone." } },
+      choices = {
+        { text = "I'll wait here and listen with you.", next = "BACK", reply = "There it is. Did you hear how high that one was?" },
+      },
+    },
+    home = {
+      lines = { { id = "home_default", text = "Snow falls so quietly you have to look outside to know it's coming. When I shut my eyes here I try to make the ash fall that quietly too." } },
+      choices = {
+        { text = "I'd like to see the snow over Mazthoril.", next = "BACK" },
+      },
+    },
+    haleh = {
+      lines = { { id = "haleh_default", text = "She can look into a scale and see what its owner saw. Do you think she'll be angry when she knows how frightened I was?" } },
+      choices = {
+        { text = "She'll see how hard you tried to help the others.", next = "BACK", reply = "I did try. I called back even when the orcs were listening." },
+        { text = "I was frightened coming in here too.", next = "BACK", reply = "You were? I couldn't tell at all." },
+      },
+    },
+    magic = {
+      lines = { { id = "magic_default", text = "They want to put the gifts of all the flights into one brood for Nefarian. Can you feel how the spells pull against each other? It makes my teeth ache." } },
+      choices = {
+        { text = "I can feel it now.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    nefarian = { { id = "tp_nefarian", text = "The orcs use his name when they want the others to work faster. Even the big ones hurry when they hear it." } },
+    _none = { { id = "tp__none", text = "I wish I knew. Most of what I know is about home." } },
+  },
+}
+
+-- Elder Stonefort — Stonefort the Elder
+P:NPC {
+  key = "road_elder_stonefort", id = TODO_NPC("Elder Stonefort"), name = "Elder Stonefort",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "The spirit keeps a hand against the wall.",
+    third = "{name} paid respects to Elder Stonefort.",
+  },
+  greetings = {
+    { id = "g_first", text = "People come through the Spire looking up for enemies." },
+    { id = "g_back", when = { metBefore = true }, text = "Aye, I know that step. Come closer to the light." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "People come through the Spire looking up for enemies. Spare a glance for the stones under your feet." },
+        { id = "h_return", when = { metBefore = true }, text = "Walk softly on the steps and you can hear the echoes of those who went before." },
+      },
+      again = { { id = "h_again", text = "An old stone has a tale or two left in it." }, { id = "h_more", text = "Ask away while the lanterns burn." } },
+      choices = {
+        { text = "What's special about the floor?", next = "detail" },
+        { text = "Who keeps the festival in Moonglade?", next = "place" },
+        { text = "What if I knew none of my ancestors?", next = "story" },
+        { text = "Do the old paths through the wilds still lead home?", next = "closer", when = { class = "DRUID" } },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The steps are worn deeper on the left. Men climbed with their shields there and kept close to the wall." } },
+      choices = {
+        { text = "Which way did they come down?", next = "more" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "The Cenarion Circle welcomes the pilgrims there. Seek the Starsongs in Nighthaven when you have gathered your coins." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Someone carried you when you were small. Start there, and leave a little room beside the fire for the names you never learned." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Two abreast and carrying their friends, if the wear at the edges tells me true." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Follow the living roots, druid. Even when the road is lost they remember where the water runs." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Even a long life leaves a few mysteries." } } },
+}
+
+-- Spirit of Lord Valthalak — Return to Bodley
+P:NPC {
+  key = "road_spirit_of_lord_valthalak", id = TODO_NPC("Spirit of Lord Valthalak"), name = "Spirit of Lord Valthalak",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "The spirit studies the links of a familiar chain.",
+    third = "{name} spoke with Spirit of Lord Valthalak.",
+  },
+  greetings = {
+    { id = "g_first", text = "You have called Lord Valthalak and lived to stand before his spirit." },
+    { id = "g_back", when = { metBefore = true }, text = "You venture here again, mortal?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "You have called Lord Valthalak and lived to stand before his spirit. Speak while I still care to hear you." },
+        { id = "h_return", when = { metBefore = true }, text = "Again the air smells of that brazier. Has Bodley found another excuse?" },
+      },
+      again = { { id = "h_again", text = "Speak while you may." }, { id = "h_more", text = "I await your question." } },
+      choices = {
+        { text = "Does the amulet satisfy you?", next = "detail" },
+        { text = "What do I tell Bodley?", next = "place" },
+        { text = "Will your anger pass?", next = "story" },
+        { text = "I have come to make amends.", next = "closer", when = { questActive = TODO_QUEST("Mea Culpa, Lord Valthalak") } },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The pieces are together again. I have spent long years feeling the absence of each one." } },
+      choices = {
+        { text = "Can a theft follow a man beyond death?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Return his Brazier of Beckoning. Let the sight of it in your hands tell him how close he came to answering for himself." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Stone wears away under running water. I have had little of either patience or peace in this mountain." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Ask the spirit who sent you. He has more experience of the matter than most." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Then understand what was taken before you speak of forgiveness. The weight of the amulet is the least of it." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I've heard enough.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That knowledge is denied you." } } },
+}

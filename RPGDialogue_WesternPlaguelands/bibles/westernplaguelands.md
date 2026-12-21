@@ -123,3 +123,9 @@ Persuade/Intimidate/Deceive checks: what a success reveals (authored, not canon,
 ## Humans (human patch)
 - Valorfist, humans: Stormwind bleeds for Lordaeron because Lordaeron bled first; the Scourge are plagued farmers from Andorhal's grain; believes the priests that the dead don't remember.
 - MacDonnell, humans: these fields were the north's breadbasket, poisoned on purpose; turning the plague back is her justice for families like the Dalsons. Non-humans: humans won't leave their dead.
+
+## Jeziba (`wpl_jeziba`)
+
+- [Warcraft Wiki](https://warcraft.wiki.gg/wiki/Jeziba) — High elf at the inn in Andorhal. Haleh calls him mortal. Do not speculate about his identity.
+- Quests — [Wrath of the Blue Flight](https://warcraft.wiki.gg/wiki/Wrath_of_the_Blue_Flight_%282%29) brings the player to him. [Catalogue of the Wayward](https://warcraft.wiki.gg/wiki/Catalogue_of_the_Wayward_%28quest%29) directs them to the book.
+- Voice — A patient reader who tests the reader in turn. He notices mages and blacksmiths. The marginal notes are original.

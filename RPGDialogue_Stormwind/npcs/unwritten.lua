@@ -2834,3 +2834,610 @@ P:NPC {
     defias = { { id = "yswstormwindcityguard5", text = "The Defias Brotherhood. They were stonemasons once, some of them my friends." } },
     walls = { { id = "yswstormwindcityguard6", text = "I helped build them. Six years ago, as an apprentice." } }, _none = { { id = "tp_none", text = "Couldn't say, citizen. Try the Pig and Whistle, they gossip about everything there." } } },
 }
+
+-- Jesper — Hallow's End Treats for Jesper!
+P:NPC {
+  key = "event_jesper", id = TODO_NPC("Jesper"), name = "Jesper",
+  role = "child", tier = "quest",
+  impression = {
+    first = "His pillow hides a paper bag folded very flat.",
+    third = "{name} spoke with Jesper.",
+  },
+  greetings = {
+    { id = "g_first", text = "The others are out tricking the innkeepers and I'm stuck here." },
+    { id = "g_back", when = { metBefore = true }, text = "You came back! Did you see anything good on the way?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "The others are out tricking the innkeepers and I'm stuck here. If you went in my place you could tell me what they made you do." },
+        { id = "h_return", when = { metBefore = true }, text = "Tell me what everybody's wearing outside. I can only see the tops of their hats from here." },
+      },
+      again = { { id = "h_again", text = "I can keep talking if you can." }, { id = "h_more", text = "What else do you want to know?" } },
+      choices = {
+        { text = "Where do I start?", next = "detail" },
+        { text = "Are you feeling poorly?", next = "place" },
+        { text = "What's the bag for?", next = "story" },
+        { text = "How will you divide up the nougat?", next = "closer", when = { questActive = TODO_QUEST("Hallow's End Treats for Jesper!") } },
+        { text = "I'll see you later.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Right here in Stormwind, at the inn. Then there's Ironforge and Darnassus, and you have to see Talvash del Kissel too." } },
+      choices = {
+        { text = "Does Talvash keep an inn?", next = "more" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Only when I get up. When I lie still and think about sweets I feel heaps better." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "I'm saving half for the little ones. I drew a line down the middle so I won't forget." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "He's a gnome in Ironforge. Someone said he gives out gumdrops and I thought you'd want to know." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll see you later.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "You pull on one end and I pull on the other. I'll let you choose first if it breaks crooked." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll see you later.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I've never heard of that. Is it far from here?" } } },
+}
+
+-- Lieutenant Jocryn Heldric — Dearest Colara,
+P:NPC {
+  key = "event_lieutenant_jocryn_heldric", id = TODO_NPC("Lieutenant Jocryn Heldric"), name = "Lieutenant Jocryn Heldric",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "The pen sits awkwardly in a swordsman's grip.",
+    third = "{name} spoke with Lieutenant Jocryn Heldric.",
+  },
+  greetings = {
+    { id = "g_first", text = "I've written to Colara Dean." },
+    { id = "g_back", when = { metBefore = true }, text = "Have you been to the bank since we spoke?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "I've written to Colara Dean. Could you deliver it before I think of another improvement?" },
+        { id = "h_return", when = { metBefore = true }, text = "You needn't salute. I'd rather hear what happened at the bank." },
+      },
+      again = { { id = "h_again", text = "We can speak freely here." }, { id = "h_more", text = "Did I forget something?" } },
+      choices = {
+        { text = "What needs improving?", next = "detail" },
+        { text = "Where's Colara?", next = "place" },
+        { text = "Do you always write so neatly?", next = "story" },
+        { text = "Anything to add in person?", next = "closer", when = { questActive = TODO_QUEST("Dearest Colara,") } },
+        { text = "I'll leave you to it.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I signed it with my rank. Now it reads like an order to appear before the watch." } },
+      choices = {
+        { text = "How did you address her?", next = "more" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "She'll be outside the Stormwind bank. You could walk there in less time than I've spent on the first line." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "A blurred name on a duty roster can cost a man his night off. I learned that lesson early." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "I began with Dearest Colara. I hope that makes up for the lieutenant at the bottom." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll leave you to it.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "If she laughs at the signature, tell her she's free to call me Jocryn." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll leave you to it.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I haven't given it a moment's thought today." } } },
+}
+
+-- Colara Dean — Dearest Colara,
+P:NPC {
+  key = "event_colara_dean", id = TODO_NPC("Colara Dean"), name = "Colara Dean",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "She reads each signature before unfolding the letter.",
+    third = "{name} spoke with Colara Dean.",
+  },
+  greetings = {
+    { id = "g_first", text = "If you've brought another letter, give me a moment to finish this one." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are. Has there been any word?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "If you've brought another letter, give me a moment to finish this one. I like to hear the writer's voice in my head." },
+        { id = "h_return", when = { metBefore = true }, text = "I was wondering when that familiar step would reach the bank again." },
+      },
+      again = { { id = "h_again", text = "Go on, I'm listening." }, { id = "h_more", text = "You can ask me, if you like." } },
+      choices = {
+        { text = "Can you tell who wrote it?", next = "detail" },
+        { text = "Why wait by the bank?", next = "place" },
+        { text = "Will you answer them all?", next = "story" },
+        { text = "Would you like some privacy?", next = "closer", when = { questActive = TODO_QUEST("Dearest Colara,") } },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Sometimes before I open it. One arrived so neatly folded I felt quite wicked breaking the seal." } },
+      choices = {
+        { text = "And the creased ones?", next = "more" },
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Every second person in Stormwind passes this way sooner or later. It saves the messengers a long search." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Of course. Imagine gathering the courage to write and hearing nothing back." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Those have usually been carried next to somebody's heart. I like them just as much." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Just long enough to read the first line twice. That's usually the one they worked hardest on." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I wouldn't trust the gossip going round today." } } },
+}
+
+-- Aristan Mottar — Dangerous Love
+P:NPC {
+  key = "event_aristan_mottar", id = TODO_NPC("Aristan Mottar"), name = "Aristan Mottar",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "He's comparing two cards against the light.",
+    third = "{name} spoke with Aristan Mottar.",
+  },
+  greetings = {
+    { id = "g_first", text = "Have you noticed how the guards are behaving?" },
+    { id = "g_back", when = { metBefore = true }, text = "There you are. Has there been any word?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Have you noticed how the guards are behaving? Half the watch seems to have fallen in love on the same morning." },
+        { id = "h_return", when = { metBefore = true }, text = "I've been watching the guard since we spoke. One of them just gave his lunch to a pigeon." },
+      },
+      again = { { id = "h_again", text = "Go on, I'm listening." }, { id = "h_more", text = "You can ask me, if you like." } },
+      choices = {
+        { text = "What would convince you?", next = "detail" },
+        { text = "Who could examine it?", next = "place" },
+        { text = "Where are the bottles coming from?", next = "story" },
+        { text = "Do you need the guard's name?", next = "closer", when = { questActive = TODO_QUEST("Dangerous Love") } },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "A card from a Stormwind guard. I want to see whether there's something on the paper." } },
+      choices = {
+        { text = "What am I looking for?", next = "more" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Morgan Pestle understands scents and mixtures. He'll want to compare the perfume with the cologne." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Start at the Gilded Rose. Innkeeper Allison knows who delivers her stock." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Hold it by a corner. If you can smell it at arm's length, that's the sort I mean." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Keep that to yourself. Whoever wrote it deserves a little dignity." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I wouldn't trust the gossip going round today." } } },
+}
+
+-- Evert Sorisam — The Source Revealed
+P:NPC {
+  key = "event_evert_sorisam", id = TODO_NPC("Evert Sorisam"), name = "Evert Sorisam",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "His sleeves smell faintly of expensive cologne.",
+    third = "{name} spoke with Evert Sorisam.",
+  },
+  greetings = {
+    { id = "g_first", text = "If Allison sent you about the scent, do mind where you put that bottle." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are. Has there been any word?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "If Allison sent you about the scent, do mind where you put that bottle. A drop on silk lasts forever." },
+        { id = "h_return", when = { metBefore = true }, text = "The smell is still in the silk, if you can believe it. I've aired it twice." },
+      },
+      again = { { id = "h_again", text = "Go on, I'm listening." }, { id = "h_more", text = "You can ask me, if you like." } },
+      choices = {
+        { text = "Where did it come from?", next = "detail" },
+        { text = "Where is he now?", next = "place" },
+        { text = "Have you worn any?", next = "story" },
+        { text = "How will I recognise him?", next = "closer", when = { questActive = TODO_QUEST("The Source Revealed") } },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "An apothecary named Staffron Lerent supplied it. I took him at his word about the strength." } },
+      choices = {
+        { text = "What exactly did he promise?", next = "more" },
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Look beyond Ravenholdt Manor, up in the hills. He favours a little distance from his customers." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "I spilled some on a cuff. Three people followed me home and one of them asked for the cuff." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "He said my customers would come back for more. He was quite right about that." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Ask for Lerent by name. I doubt you'll find two apothecaries hiding behind the same manor." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I wish you luck.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I wouldn't trust the gossip going round today." } } },
+}
+
+-- Elder Hammershout — Hammershout the Elder
+P:NPC {
+  key = "road_elder_hammershout", id = TODO_NPC("Elder Hammershout"), name = "Elder Hammershout",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "Each syllable rings like a hammer blow.",
+    third = "{name} paid respects to Elder Hammershout.",
+  },
+  greetings = {
+    { id = "g_first", text = "I'd meant to speak softly for once, but the masons of Stormwind left me such fine walls for an echo." },
+    { id = "g_back", when = { metBefore = true }, text = "Aye, I know that step. Come closer to the light." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "I'd meant to speak softly for once, but the masons of Stormwind left me such fine walls for an echo." },
+        { id = "h_return", when = { metBefore = true }, text = "I had best keep my voice down this time. I think I woke a child on the other side of the wall." },
+      },
+      again = { { id = "h_again", text = "An old stone has a tale or two left in it." }, { id = "h_more", text = "Ask away while the lanterns burn." } },
+      choices = {
+        { text = "What did you shout in life?", next = "detail" },
+        { text = "What is a Coin of Ancestry worth?", next = "place" },
+        { text = "What if I knew none of my ancestors?", next = "story" },
+        { text = "May I kneel here a moment?", next = "closer", when = { class = "PALADIN" } },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "The count for the hammermen. Get six arms moving together and a block as big as a house will split clean." } },
+      choices = {
+        { text = "Did anyone ever miss a beat?", next = "more" },
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "In Moonglade, the Starsongs will show you the festival goods they keep for those who have honoured the elders." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Someone carried you when you were small. Start there, and leave a little room beside the fire for the names you never learned." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "The youngest would rush ahead, so I taught them to sing the count. Nobody wants to spoil a good chorus." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Rest your shield against the earth as well. Your arm deserves a moment of peace." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll remember you, Elder.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "Even a long life leaves a few mysteries." } } },
+}
+
+-- Officer Maloof — One Commendation Signet
+P:NPC {
+  key = "event_officer_maloof", id = TODO_NPC("Officer Maloof"), name = "Officer Maloof",
+  title = "Stormwind Commendations", role = "questgiver", tier = "quest",
+  impression = {
+    first = "He mouths the letters as he writes.",
+    third = "{name} spoke with Officer Maloof.",
+  },
+  greetings = {
+    { id = "g_first", text = "Come to have your service to Stormwind recorded?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the supply lines already?" },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Come to have your service to Stormwind recorded? I'll make room on this page beside the last company out." },
+        { id = "h_return", when = { metBefore = true }, text = "Back to find your name in the book? I can turn straight to it." },
+      },
+      again = { { id = "h_again", text = "Go on, I can count and listen." }, { id = "h_more", text = "Mind the stacks behind you." } },
+      choices = {
+        { text = "Are they all soldiers?", next = "detail" },
+        { text = "How many can I turn in?", next = "place" },
+        { text = "How do I earn a commendation?", next = "story" },
+        { text = "Do you remember me?", next = "closer", when = { metBefore = true } },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Half the names belong to tradesfolk. The cobbler alone kept a dozen men on their feet." } },
+      choices = {
+        { text = "Is his name there too?", next = "more" },
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "We take them singly or ten together. Keep your loose ones apart from the full stacks." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Ask which materials are still needed in Ironforge. Supplying the army is service enough." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "Right at the top, under a little drawing of a boot. He can't read his letters." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "I remember the face. Spell the name again so I can check my writing." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll let you get back to the count.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That hasn't come up on any of my lists." } } },
+}
+
+-- Lieutenant Orrin — Investigate the Scourge of Stormwind
+P:NPC {
+  key = "event_lieutenant_orrin", id = TODO_NPC("Lieutenant Orrin"), name = "Lieutenant Orrin",
+  title = "The Argent Dawn", role = "soldier", tier = "quest",
+  impression = {
+    first = "A gauntlet pins a street map to the wall.",
+    third = "{name} spoke with Lieutenant Orrin.",
+  },
+  greetings = {
+    { id = "g_first", text = "Stand clear of the road into Stormwind." },
+    { id = "g_back", when = { metBefore = true }, text = "Good to see you made it back in one piece." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Stand clear of the road into Stormwind. The watch needs a clean run from the gate to the Scourge camp." },
+        { id = "h_return", when = { metBefore = true }, text = "The road's still open. Did you see anything moving near the camp?" },
+      },
+      again = { { id = "h_again", text = "What else do you need to know?" }, { id = "h_more", text = "Speak up while I have a moment." } },
+      choices = {
+        { text = "Have they reached the bridge?", next = "detail" },
+        { text = "What proof do you need?", next = "place" },
+        { text = "What am I looking for at the camp?", next = "story" },
+        { text = "Must I clear the whole camp?", next = "closer", when = { questActive = TODO_QUEST("Investigate the Scourge of Stormwind") } },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "I can still see folk coming in from Elwynn. I want to keep it that way." } },
+      choices = {
+        { text = "What about the carts?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Three Dim Necrotic Stones from the Scourge outside the city. Bring them back with your account of the camp." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "A circle of glowing runes near the encampment. Get close enough to see the pattern, then report back." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "We're bringing the drivers in first. Stone can wait and people can't." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Leave the fighting to the patrol once you've seen the circle and gathered the stones. I need you back alive." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "Light keep you.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "The Dawn has no report on that." } } },
+}
+
+-- Stormwind City Patroller
+P:NPC {
+  key = "road_stormwind_city_patroller", id = TODO_NPC("Stormwind City Patroller"), name = "Stormwind City Patroller",
+  role = "guard", tier = "service",
+  impression = {
+    first = "A whistle swings from a blue cord.",
+    third = "{name} spoke with Stormwind City Patroller.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep moving on the bridges, please." },
+    { id = "g_back", when = { metBefore = true }, text = "Back this way again? Keep your eyes open." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep moving on the bridges, please. One stopped cart can hold up half the Trade District." },
+        { id = "h_return", when = { metBefore = true }, narr = "A whistle swings from a blue cord.", text = "Back this way again? Keep your eyes open." },
+      },
+      again = { { id = "h_again", text = "I can spare a moment." }, { id = "h_more", text = "Keep to this side where I can see you." } },
+      choices = {
+        { text = "Do you walk the whole city?", next = "detail" },
+        { text = "Which bridge gives you trouble?", next = "place" },
+        { text = "Could you give me directions?", next = "BUSINESS" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "By the end of a watch I've crossed every canal twice and usually fished somebody out of one." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Whichever one the cheese cart stops on. Even the horses want a look." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "You'll have to ask somebody off duty." } } },
+}
+
+-- Marshal Reginald Windsor
+P:NPC {
+  key = "road_marshal_reginald_windsor", id = TODO_NPC("Marshal Reginald Windsor"), name = "Marshal Reginald Windsor",
+  role = "soldier", tier = "service",
+  impression = {
+    first = "He studies the city gates in silence.",
+    third = "{name} spoke with Marshal Reginald Windsor.",
+  },
+  greetings = {
+    { id = "g_first", text = "These streets have seen me come home from war before." },
+    { id = "g_back", when = { metBefore = true }, text = "Back this way again? Keep your eyes open." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "These streets have seen me come home from war before. Today I would have every guard remember who gave him his oath." },
+        { id = "h_return", when = { metBefore = true }, narr = "He studies the city gates in silence.", text = "Back this way again? Keep your eyes open." },
+      },
+      again = { { id = "h_again", text = "I can spare a moment." }, { id = "h_more", text = "Keep to this side where I can see you." } },
+      choices = {
+        { text = "Will the guard stand aside?", next = "detail" },
+        { text = "What do you need from me?", next = "place" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Some of those men trained beside me. I trust them to know the difference between loyalty to Stormwind and obedience to a lie." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Stay close and watch the faces as we pass. I want a witness when I speak before the court." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll be on my way.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "You'll have to ask somebody off duty." } } },
+}

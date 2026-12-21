@@ -1,4 +1,4 @@
--- Camp Narache: the Hawkwind tribe's camp, still grieving the Greatmother. Voice: bibles/mulgore.md
+-- Camp Narache: the Hawkwind tribe's camp on Red Cloud Mesa. Voice: bibles/mulgore.md
 local P = RPGDialogueAPI:Pack("rpgd.mulgore")
 local TODO_NPC, TODO_QUEST = P.TODO_NPC, P.TODO_QUEST
 
@@ -9,7 +9,7 @@ P:NPC {
   prejudice = { class = "WARLOCK", amount = 10, why = "Guards the young of Narache; a demon-caller near the calves is a danger he won't allow." },
   notices = { "greenness", "race", "origin", "lock_shards", "lock_soulstone" },
   impression = {
-    first = "He mourns his mother, the Greatmother, by standing straighter.",
+    first = "He still straightens up when his mother speaks.",
     third = "{name} met Chief Hawkwind at Camp Narache, who leads the young of his tribe through their first rites.",
   },
 
@@ -17,7 +17,7 @@ P:NPC {
     { id = "g_camp", text = "Welcome to the Hawkwind's fire. Sit if you're tired, or stand if you're ready to work." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned to the fire, and the tribe notices, as the herd notices one of its own coming home." },
     { id = "g_away", when = { away = 14 }, text = "The young ones asked whether you'd return, all the {away} you were away from the fire. I told them you would, and here you stand." },
-    { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You came to my fire young and untried, and now you stand straighter than many of my own hunters. The Greatmother would have been glad to see it." },
+    { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You came to my fire young and untried, and now you stand straighter than many of my own hunters. Go and let the Greatmother see how you've grown." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The camp tells me of the work you've done for us. You honour the Hawkwind's fire, and we will remember it." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "I'm told one of your words in this camp was found false. The young learn from what they see, so I'd ask you to show them better." },
     { id = "g_narache", when = { origin = "tauren_narache_hunter" }, text = "Your mother's child, come back to the fire. She brought in more plainstriders off Red Cloud Mesa than any hunter of her season, and she thanked the Earth Mother for every one, loud enough that the whole camp heard." },
@@ -32,9 +32,9 @@ P:NPC {
     { id = "n_walk", cat = "origin", when = { origin = "tauren_long_migration" },
       text = "You were a calf on the long walk, weren't you? I can always tell, because those who crossed the Barrens with the centaur behind them still look over their shoulder before they sit down." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
-      text = "A child of the plains. Every one of you who stands up makes the Greatmother's absence lighter." },
+      text = "My mother would know you for a child of the plains by the way you turn your ear to the wind." },
     { id = "n_lock_shards", cat = "lock_shards", when = { class = "WARLOCK", carrying = { id = 6265, min = 10 } },
-      text = "Those stones in your bag hold souls, and I can feel them as cold as the night my mother died. Tell me they were Bristleback, warlock, because I'll not have the spirits of Narache kept in a sack." },
+      text = "Those stones in your bag hold souls, and I can feel them as cold as the stones beneath a burial platform. Tell me they were Bristleback, warlock, because I'll not have the spirits of Narache kept in a sack." },
     { id = "n_lock_soulstone", cat = "lock_soulstone", when = { class = "WARLOCK", carrying = { 5232, 16892, 16893, 16895, 16896 } },
       text = "You carry an empty stone meant to hold a soul until it's needed, and I find that a cold thing to keep in a pouch. Among my people a spirit goes to the Earth Mother when it's called, and nobody holds it back." },
   },
@@ -63,7 +63,7 @@ P:NPC {
     },
     op_grimtotem_r2 = {
       lines = {
-        { id = "op_grimtotem_r2", text = "The Greatmother believed that, and she'd have been glad to hear you say it. I'm less sure, but I'll keep the fire lit for any who try." },
+        { id = "op_grimtotem_r2", text = "My mother says much the same whenever we speak of the Grimtotem. I'm less sure, but I'll keep the fire lit for any who try." },
       },
       choices = {
         { text = "Let me ask you about something else, Chief.", next = "BACK" },
@@ -87,37 +87,37 @@ P:NPC {
     },
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "She would have been curious, and not afraid. She taught that every creature walks the path the Earth Mother gave it, even those whose path was broken. Yours was broken by death, and still you walk it, straighter than some of the living." } },
+      lines = { { id = "xfpala_default", text = "She'll want to hear how you came to the Light. My mother can draw a tale out of a stranger before the first pitcher is full." } },
       choices = {
-        { text = "Then I'll walk it straight, Chief, for her sake.", next = "BACK", reply = "Then my mother would have been glad to meet you. Walk it straight, and Narache will know you for a friend.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "My path is my own, Chief, not the Earth Mother's.", next = "BACK", reply = "Perhaps it is, and I will not argue with the dead about their roads. Still, she gave every road its grass, even the ones that wander far from her.", fx = { align = { honor = -1 } } },
+        { text = "I'll tell her the whole of it, Chief.", next = "BACK", reply = "Make yourself comfortable by the well. She'll have questions enough to keep you there until dusk.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "How I came to the Light is my own affair.", next = "BACK", reply = "She'll respect your silence. I ask you to show the same courtesy to our ways.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhpriest = {
       big = true,
-      lines = { { id = "xhpriest_default", text = "My people have sung her to the Earth Mother already, but a prayer from a stranger would honour her too, because she always said the Horde would teach us new ways of honouring the dead. Say it standing straight, and she will hear it." } },
+      lines = { { id = "xhpriest_default", text = "Ask her yourself by the well. She likes to hear the prayers of our allies, and she'll ask you to stand straight so the wind can carry your words." } },
       choices = {
-        { text = "I'll say it gladly, Chief, standing straight.", next = "BACK", reply = "Stand straight, then, stranger, and she hears you too, I think. The Horde has already taught us one new way, and it sounds like yours.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Your rites are enough. She has no need of mine.", next = "BACK", reply = "I'll not press you, then, and she'll not miss it. Our songs carried her well enough, though I would have welcomed yours.", fx = { align = { light = -1 } } },
+        { text = "I'll say it gladly, Chief, standing straight.", next = "BACK", reply = "You may find a few of our calves standing beside you. They like to learn new words.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Your rites are enough. She has no need of mine.", next = "BACK", reply = "I'll not press you, then, and she'll not miss it. She has songs enough of her own to carry her through the day.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Chief?", next = "BACK" },
       },
     },
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "Then they'll know how my mother felt when they came for her. I want them to suffer, I'll not deny it, but a tauren grieves standing up, so do your work in Brambleblade Ravine and let the camp see you come back with your head high." },
+        { id = "xrogue_default", text = "Then use that gift in Brambleblade Ravine. Find out where their scouts go when they leave the thorns, and come back with your head high." },
       },
       choices = {
         { text = "I'll come back with my head high, Chief.", next = "BACK", reply = "Then the camp will see it, and they'll stand a little taller for it. Go, and come back to us whole.", fx = { align = { honor = 1 } } },
-        { text = "Grief can wait. The quilboar die first, unseen.", next = "BACK", reply = "Grief doesn't wait, I've learned, it only hides. Kill them unseen if you must, but come back and stand where my people can see you.", fx = { align = { honor = -1 } } },
-        { text = "What was the Greatmother like?", next = "greatmother" },
+        { text = "Dead scouts tell their chief nothing.", next = "BACK", reply = "They tell us nothing either. I would give a good bow to know which trail they favour.", fx = { align = { honor = -1 } } },
+        { text = "What is the Greatmother like?", next = "greatmother" },
       },
     },
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "Nothing would have saved her that night but more spears and better luck. The arcane is a strange power to my people, and I'll not curse it, but I'll not wish it here either, because Narache is a place for the young to learn the old ways first." },
+        { id = "xmage_default", text = "Offer to conjure water for my mother and she'll have you drawing it all morning. The arcane is a strange power to my people, and I'll not curse it, but I'll not wish it here either, because Narache is a place for the young to learn the old ways first." },
       },
       choices = {
         { text = "The old ways first. I understand, Chief.", next = "BACK", reply = "That is all I ask. When they're grown, they may learn whatever they like, but they start with the earth beneath them.", fx = { align = { order = 1 } } },
@@ -128,7 +128,7 @@ P:NPC {
     xwarlock = {
       big = true,
       lines = {
-        { id = "xwarlock_default", text = "I'll trust what you do, not what you carry, because my mother taught me that much before the Bristleback took her. The orcs say their dark casters once nearly destroyed them, so serve the Horde and I'll remember it, and if you serve something else, I'll remember that too." },
+        { id = "xwarlock_default", text = "I'll trust what you do, not what you carry, because my mother taught me that much when I was young. The orcs say their dark casters once nearly destroyed them, so serve the Horde and I'll remember it, and if you serve something else, I'll remember that too." },
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "I'll trust what you do, not what you carry, though I'll admit what you carry is staring at me, and I don't like it. The orcs say their warlocks once nearly destroyed them, so serve the Horde and I'll remember it, and keep that thing from wandering among my people." },
       },
       choices = {
@@ -175,11 +175,11 @@ P:NPC {
           text = "Another young one with your face came through Camp Narache, the one called {alt}. Our elders say the spirits send kin along the same trail, and I think they've done it again." },
         { id = "h_alt_higher", tags = { "news" }, when = { alt = { higher = true } },
           text = "I remember {alt} as a youngling chasing plainstriders below the camp, and now I hear that {altclass} spoken of in Thunder Bluff. Walk as far as that one has, and remember the camp that raised you." },
-        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken carrying the Light. My mother would have wanted to hear your story, and I will listen in her place." },
+        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "The Light has brought you far from home, paladin. Come and rest by our fire." },
         { id = "h_default", key = true,
-          text = "I am Hawkwind, chief of this camp. The Bristleback took my mother from us, the Greatmother of this tribe, and we mourn her by standing straighter, not by bending." },
+          text = "I am Hawkwind, chief of Camp Narache. My son Grull will ask what you can hunt, and my mother will ask what you can carry. You would do well to give both questions some thought." },
         { id = "h_humble", tags = { "news" }, when = { questActive = TODO_QUEST("A Humble Task") },
-          text = "A humble task first, for every great hunter's first task was humble. Do it well anyway." },
+          text = "My mother draws water at the well southeast of camp. If she has given you a pitcher to carry, let me take it from you." },
         { id = "h_rites", when = { questActive = TODO_QUEST("Rites of the Earthmother") },
           text = "The rites of the Earthmother are older than this camp, older than the bluffs. Walk them with respect." },
         { id = "h_strength", when = { questActive = TODO_QUEST("Rite of Strength"), ["not"] = { questReady = TODO_QUEST("Rite of Strength") } },
@@ -187,13 +187,13 @@ P:NPC {
         { id = "h_adventurer", when = { questActive = TODO_QUEST("The Adventurer") },
           text = "Before you leave Mulgore, take this bundle to Kaga Wildhoof, camped outside Bloodhoof. She helped us when we needed it. I'd like to repay her." },
         { id = "h_attack", when = { questActive = TODO_QUEST("Attack on Camp Narache") },
-          text = "They came to our camp with fire and spears, and now we go to theirs. Make them remember the Hawkwind." },
-        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "The spirits have touched you, young one, and I can see it in the way you stand. My mother would have wanted you beside her at the rites." },
-        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest of the Horde at Narache. My mother would have welcomed you, because the Greatmother believed every healer was a gift from the Earth Mother, whatever name they gave it." },
-        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "My mother would have welcomed any stranger to Narache, so I will too. But there's a smell of old ash on you, and I will be watching." },
-        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "Whatever my mother would have done, I know what you carry, and the young ones sleep a stone's throw from here. Be brief with me." },
+          text = "Let me see those plans. If the Bristleback mean to lay siege to Narache, we must send word to Bloodhoof at once." },
+        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "The spirits have touched you, young one, and I can see it in the way you stand. My mother will be glad to have you beside her at the rites." },
+        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest of the Horde at Narache. My mother will welcome you, for she believes every healer is a gift from the Earth Mother, whatever name they give it." },
+        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "My mother welcomes any stranger to Narache, so I will too. But there's a smell of old ash on you, and I will be watching." },
+        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "For all my mother's hospitality, I know what you carry, and the young ones sleep a stone's throw from here. Be brief with me." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You have kept your dark craft away from the calves every time, and I'm grateful for it. Speak, then." },
-        { id = "h_kills", tags = { "news" }, when = { killed = { name = "Bristleback", min = 30 } }, text = "The braves say the Bristleback have gone quiet in the hills since you went among them. My mother would have been proud of you, and so am I." },
+        { id = "h_kills", tags = { "news" }, when = { killed = { name = "Bristleback", min = 30 } }, text = "The braves say the Bristleback have gone quiet in the hills since you went among them. My mother speaks proudly of you, and so do I." },
       },
       choices = {
         { text = "I stood my ground, Chief. I'd do it again.", next = "BACK",
@@ -207,18 +207,18 @@ P:NPC {
         { text = "Why did you walk round those little hoofprints, Chief?", next = "voice_prints",
           when = { ["not"] = { npcFlag = "hawkwind_prints" } } },
         { text = "Do you remember your first day as chief?", next = "hk_age" },
-        { text = "I'd like to know the Greatmother as you remember her.", next = "greatmother" },
+        { text = "What was the Greatmother like when you were young?", next = "greatmother" },
         { text = "I'm ready for the Rite of Strength, Chief.", next = "warrior", when = { class = "WARRIOR" } },
         { text = "Where should a hunter go first, Chief?", next = "hunter", when = { class = "HUNTER" } },
         { text = "The trainer says I'm to be a druid.", next = "druid", when = { race = "Tauren", class = "DRUID" } },
         { text = "I was born Grimtotem, Chief. I chose Bloodhoof.", next = "grimtotem", when = { origin = "tauren_grimtotem_born" } },
         { text = "My mother hunted the mesa for this camp, Chief.", next = "xmother", when = { origin = "tauren_narache_hunter" } },
-        { text = "The Greatmother must have walked with the spirits, Chief.", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "What does the Greatmother teach about the spirits?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "The Bristleback won't see me coming, Chief.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
-        { text = "Perhaps the arcane could have saved the Greatmother.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
+        { text = "I could spare your mother a walk. I can conjure water.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Would you want a prayer said for the Greatmother, Chief?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Will you trust me in your camp, Chief, knowing what I carry?", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
-        { text = "What would the Greatmother have made of me, Chief?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
+        { text = "What will the Greatmother make of me, Chief?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "I'll remember that, Chief.", next = "END", fx = { affinity = 2, standing = { narache = 1 } } },
       },
       again = {
@@ -243,7 +243,7 @@ P:NPC {
     },
     hk_age_step = {
       lines = {
-        { id = "hkas_default", text = "When the Earth Mother tells me to, or when my legs do, whichever speaks first. Grull would make a fine chief, but he has his own village to keep at Bloodhoof, and I would not take that from him." },
+        { id = "hkas_default", text = "When the Earth Mother tells me to, or when my legs do, whichever speaks first. Grull would make a fine chief, once he learns to let someone else take the lead on a hunt." },
       },
       choices = {
         { text = "Then the camp is lucky to keep you.", next = "BACK", reply = "Lucky, or stuck with me. The calves have not decided which.", fx = { affinity = 1 } },
@@ -279,10 +279,10 @@ P:NPC {
     },
     warrior = {
       big = true,
-      lines = { { id = "wa_default", text = "Are you? The rite doesn't ask how hard you hit; it asks whether you'll keep going when the boars hit back. My mother fell to the Bristleback, and this tribe honors her by standing up again each morning; that is the strength the rite looks for." } },
+      lines = { { id = "wa_default", text = "The rite asks whether you'll keep going when the boars hit back. My mother has hauled water up that hill longer than I have carried a spear. Ask her about strength." } },
       choices = {
-        { text = "Then I'll stand as she stood.", next = "BACK", reply = "Then she would be proud, and so would I. Go to the ravine, and stand up again each time they knock you down.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "I'd rather live to fight again than fall like that.", next = "BACK", reply = "Living to fight again is no shame, and she would not want you dead for her sake. But the rite will ask you to stand, and it will not ask twice.", fx = { align = { honor = -1 } } },
+        { text = "I'll stand my ground, Chief.", next = "BACK", reply = "You'll make us both proud. Go to the ravine, and stand up again each time they knock you down.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "I'll withdraw if the fighting turns against me.", next = "BACK", reply = "Living to fight again is no shame, and I would not have you die for pride. But the rite will ask you to stand, and it will not ask twice.", fx = { align = { honor = -1 } } },
       },
     },
     hunter = {
@@ -317,7 +317,7 @@ P:NPC {
     },
     xmother_boar = {
       lines = {
-        { id = "xmb_default", text = "That a boar is a boar whether it walks on two legs or four, and that you thank the Earth Mother for neither of those. She was never a gentle woman about the quilboar, and after what they did to the Greatmother, I find I agree with her more every year." },
+        { id = "xmb_default", text = "That a boar is a boar whether it walks on two legs or four, and that you thank the Earth Mother for neither of those. She was never a gentle woman about the quilboar, and with their scouts so near the well, I find I agree with her more every year." },
       },
       choices = {
         { text = "Then I'll hunt them the way she would.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
@@ -327,20 +327,20 @@ P:NPC {
     greatmother = {
       big = true,
       lines = {
-        { id = "gm_default", text = "My mother could tell which child had slipped away from camp by the way the dogs held their ears. The Bristleback took her from us. I still catch myself turning to her when one of the young ones goes missing." },
+        { id = "gm_default", text = "When the Bristleback first came near the well I sent two braves to bring her home. She handed each of them a pitcher and came up the path behind them carrying a third." },
       },
       choices = {
         { text = "What do your braves say about the Grimtotem?", next = "op_grimtotem" },
         { text = "She sounds brave.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Then let's make them pay.", next = "BACK", fx = { affinity = 1, trait = { stern = 1 } } },
+        { text = "Those scouts need driving back.", next = "BACK", fx = { affinity = 1, trait = { stern = 1 } } },
       },
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "The elements answered her more readily than they answer most elders on the bluffs. When the Bristleback came, she called on the earth against them, and it was not enough, so learn faster than she was given time to." } },
+      lines = { { id = "xhsham_default", text = "She tells our young shaman to listen to the water as they draw it. In their haste to hear a spirit speak, some have failed to hear the rope fraying. She makes them start again." } },
       choices = {
-        { text = "I'll learn the rites properly, step by step, as she did.", next = "BACK", reply = "Good, then she'd be proud of you, and so would the elders. Step by step is slower, but it doesn't break when the boars come.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Then I'll find my own way to strength, and quicker.", next = "BACK", reply = "Quicker is not always stronger, and she learned that too late. Find your way, but don't skip the steps she was never given time to finish.", fx = { align = { order = -1 } } },
+        { text = "I'll learn the rites properly, step by step, as she did.", next = "BACK", reply = "Good, then you'll make her and the elders proud. Step by step is slower, but it doesn't break when the boars come.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll find my own way to strength, and quicker.", next = "BACK", reply = "Find your way, then, but remember who must climb down the well if you lose the bucket.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -386,13 +386,13 @@ P:NPC {
   blurts = {
     { id = "bl1", text = "The Bristleback make their lair at the far end of Brambleblade Ravine, and they keep their chieftain deep inside it where my braves cannot easily reach him." },
     { id = "bl2", text = "Grull is braver than he is wise, and I fear for him every time he leads a hunt past the ravine. I have never said so to his face." },
-    { id = "bl3", text = "Since my mother died, some of the elders in Bloodhoof Village think Narache needs a wiser chief than I am. Perhaps they are right, but they will not hear me admit it." },
+    { id = "bl3", text = "Since the raids began, some of the elders in Bloodhoof Village think Narache needs a wiser chief than I am. Perhaps they are right, but they will not hear me admit it." },
   },
   topics = {
     regard = {
       { id = "rg_1", text = "There is strength in you that the young ones of Narache should learn from, {name}. You protect what is yours, and you do not boast of it." },
       { id = "rg_2", when = { fondness = "earned" }, text = "The young of Narache had your help when you could have walked on, and that is what my mother would have done. I honor you for it." },
-      { id = "rg_3", when = { race = "Tauren" }, text = "You carry yourself like a true child of the plains, and my mother would have been proud to call you one of hers. I am proud to know you." },
+      { id = "rg_3", when = { race = "Tauren" }, text = "You carry yourself like a true child of the plains, and my mother is proud to call you one of hers. I am proud to know you." },
       { id = "rg_al", when = { alignment = { axis = "light", min = 30 } }, text = "There is a light in you that the young ones look to, {name}. Guard it, because Narache needs examples like you." },
     },
     confide = {
@@ -401,14 +401,14 @@ P:NPC {
     },
     trust = {
       { id = "tr_1", text = "Trust Baine in Bloodhoof Village, who listens before he judges. Trust my mother's old friends among the elders too, even the ones who doubt me, because they doubt me honestly." },
-      { id = "tr_2", text = "Trust the braves of Narache, every one, for they have stood beside me since my mother passed. They are the best of us." },
+      { id = "tr_2", text = "Trust the braves of Narache, every one, for they have stood beside me since the first raids. They are the best of us." },
     },
     watchout = {
       { id = "wo_1", text = "Watch the Bristleback in Brambleblade Ravine, and do not go deep without others beside you. Their chieftain keeps to the far end of the ravine." },
       { id = "wo_2", text = "The plainstriders near Narache are gentle, but the bears in the woods are not. Stay on the open plain when you can." },
     },
     worries = {
-      { id = "wy_1", text = "I worry I am not wise enough to lead Narache, and the elders think it too. My mother would have known what to say to them." },
+      { id = "wy_1", text = "I worry I am not wise enough to lead Narache, and the elders think it too. My mother knows just what to say to them, but I must find the words myself." },
       { id = "wy_2", text = "I worry for Grull, who is braver than he is wise, and for the young who follow him into the ravine. If I lose them, I lose Narache." },
     },
     hopes = {
@@ -421,10 +421,10 @@ P:NPC {
     },
     friendship = {
       { id = "fr_1", text = "I do, {name}. You have helped Narache and its young, and among the tauren that makes you kin to this camp." },
-      { id = "fr_2", when = { fondness = { best = "earned" } }, text = "You have stood beside the young when they needed someone, and my mother would have called you friend. I call you one too." },
+      { id = "fr_2", when = { fondness = { best = "earned" } }, text = "You have stood beside the young when they needed someone, and my mother calls you friend. I call you one too." },
     },
     never_told = {
-      { id = "nt_1", text = "When my mother died, I was out on a hunt and did not come back in time. I have never forgiven myself, and I have never told anyone how late I was." },
+      { id = "nt_1", text = "Once I let a hunt take me so far from the mesa that my mother had to lead the search for me. I dread the day Grull thinks to ask her why I insist he be home by dusk." },
       { id = "nt_2", text = "I sometimes wish Narache had chosen another chief, someone wiser and older. I took the role because no one else would, and I have doubted it every day since." },
     },
     grievance = {
@@ -438,7 +438,7 @@ P:NPC {
       { id = "am_prej", when = { grudge = "prejudice" }, text = "Keep your demon far from my fire and far from the young ones. Do that long enough, and I may stop counting your steps." },
     },
     spite = {
-      { id = "sp1", text = "My mother would have sent you away from this fire, and she would have been right. I am only slower to do it than she was." },
+      { id = "sp1", text = "My mother would have sent you away from this fire, and she would have been right. I am only slower to do it than she is." },
       { id = "sp_prej", when = { grudge = { worst = "prejudice" } }, text = "I think whatever you have bound to you will turn on you one day, and I pray to the Earth Mother that no calf of Narache is near when it does." },
     },
     _gated = {
@@ -448,9 +448,9 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "The hunters bring word back to this fire, and some of it is worth hearing. Ask about these, and I'll tell you what the tribe knows." },
     },
-    earth_mother = { { id = "tp_earth_mother", text = "My mother is with the Earth Mother now, and I speak to them both when I stand on the hill above Narache. Neither answers, but I feel them listening." } },
-    quilboar = { { id = "tp_quilboar", text = "The Bristleback killed my mother, and they think they can take Narache next. They are wrong, and every brave I send out proves it." } },
-    cairne = { { id = "tp_cairne", text = "Cairne sent word from the bluff when he heard of my mother's death, and his words carried me through the first nights. I will never forget that, and I will serve him until I die." } },
+    earth_mother = { { id = "tp_earth_mother", text = "My mother taught me to thank the Earth Mother for the water before I drank. When I was small and thirsty she would say the words for me." } },
+    quilboar = { { id = "tp_quilboar", text = "The Bristleback think they can drive us from the well and take Narache. They are wrong, and every brave I send out proves it." } },
+    cairne = { { id = "tp_cairne", text = "Cairne could send any brave down here to hear our troubles. When he asks after my mother, he wants to know what she thinks we should do. That is a chief worth following." } },
     centaur = { { id = "tp_centaur", text = "The centaur raided us when we wandered, and they still raid the Barrens to the east. Mulgore is safe from them, and so long as I am chief, it will stay safe." } },
     _none = { { id = "tp_none", text = "Ask in Bloodhoof Village. Baine knows the wider world better than an old chief, and may the Earth Mother walk with you there." } },
   },
@@ -517,7 +517,7 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "You could, because the plainstriders spook at every tauren hoof and you'd get close enough to count them. Watch the Bristleback camps for me too, because they've been bold since they killed my grandmother, and I want to know where they sleep." },
+        { id = "xrogue_default", text = "You could, because the plainstriders spook at every tauren hoof and you'd get close enough to count them. Watch the Bristleback camps for me too, because they've been coming close to my grandmother's well, and I want to know where they sleep." },
       },
       choices = {
         { text = "I'll scout, and let your hunters take the kill fairly.", next = "BACK", reply = "Then my hunters will thank you, and so will I. Bring me their numbers and I'll bring the spears.", fx = { align = { honor = 1 } } },
@@ -623,7 +623,7 @@ P:NPC {
     lead = {
       lines = { { id = "l_default", text = "I'll lead the way my grandmother did, from the front. If that's wrong, the tribe can tell me so." } },
       choices = {
-        { text = "I believe you.", next = "BACK", reply = "I'll try to deserve it. My grandmother would have liked to hear it too.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "I believe you.", next = "BACK", reply = "I'll try to deserve it. Say that to my grandmother and see if she agrees.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "A wise chief leads from where the spears can't reach.", next = "BACK", reply = "Then he's no chief of mine, and no Hawkwind either. I'll lead from the front, and if I fall, the next will lead from the front too.", fx = { align = { honor = -1 } } },
       },
     },
@@ -676,7 +676,7 @@ P:NPC {
     },
     look = {
       lines = {
-        { id = "look_d", text = "So the elders keep telling me, usually just before they tell me I have none of his patience. I would rather have my grandmother's look, if I am honest, because she was the one the Bristleback feared." },
+        { id = "look_d", text = "So the elders keep telling me, usually just before they tell me I have none of his patience. I would rather have my grandmother's look, if I am honest, because even the Bristleback know to keep clear of her." },
       },
       choices = {
         { text = "Then earn her look on the hunt.", next = "BACK", fx = { affinity = 1 } },
@@ -690,5 +690,92 @@ P:NPC {
     quilboar = { { id = "tp_quilboar", text = "The Bristleback are cowards who strike from the brush and run. I hunt them, and I am faster than they are." } },
     cairne = { { id = "tp_cairne", text = "Cairne is the greatest hunter of our people, and I want to be like him. My father says I am too eager, and Cairne says the same, so I suppose they are both right." } },
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother gives the hunt its meaning, and I thank her for every kill. My father taught me that, and I have never forgotten it." } },
+  },
+}
+
+-- Greatmother Hawkwind
+P:NPC {
+  key = "mul_greatmother", id = TODO_NPC("Greatmother Hawkwind"), name = "Greatmother Hawkwind",
+  race = "Tauren", gender = "female", bible = "bibles/mulgore.md", role = "questgiver", tier = "quest",
+  communities = { "narache" }, temper = { "patient", "wry" }, values = { "family", "duty" },
+  notices = { "class", "greenness" },
+  impression = {
+    first = "She can hear a hurried step in a water pitcher.",
+    third = "{name} carried on a conversation with Greatmother Hawkwind at the well.",
+  },
+  greetings = {
+    { id = "g_default", text = "Come around to this side, child. The wind blows the spray away from us here." },
+    { id = "g_back", when = { metBefore = true }, text = "I wondered whose feet I heard coming down the path. How far have they taken you?" },
+    { id = "g_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Sit by me, {name}. The water will be just as cool when we've finished talking." },
+  },
+  notice = {
+    { id = "n_class", cat = "class", when = { class = "SHAMAN" }, text = "When you speak to the water, put in a good word for my old knees." },
+    { id = "n_greenness", cat = "greenness", when = { maxLevel = 4 }, text = "You can loosen your grip on that handle. The pitcher has no wish to escape." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      narr = "She dips a cracked pitcher sideways into the water and watches the bubbles rise.",
+      lines = {
+        { id = "hello_default", text = "My son sends the swiftest young hunters in Narache to help me here. By the time they reach the camp again, most have learned to walk very slowly." },
+        { id = "hello_task", when = { questActive = TODO_QUEST("A Humble Task") }, tags = { "news" }, text = "So the chief has found me another pair of hands. Take a pitcher from the well and carry it northwest to him in Camp Narache. I'll follow at my own pace." },
+      },
+      again = {
+        { id = "h_again1", text = "I can listen while I draw another." },
+        { id = "h_again2", text = "Come closer if the wind is swallowing my words." },
+      },
+      choices = {
+        { text = "I could run that far with a pitcher.", next = "pace" },
+        { text = "That one has a crack in it.", next = "crack" },
+        { text = "Does the chief ever draw water himself?", next = "chief" },
+        { text = "Grull sends the newest hunter for water too.", next = "hunt", when = { class = "HUNTER" } },
+        { text = "May the Earth Mother ease your walk home.", next = "END" },
+      },
+    },
+    pace = {
+      big = true,
+      lines = { { id = "pace_default", text = "You could, and every little flower along the trail would thank you. Tell me, if a calf came thirsty to your side on the way up, how much would you give it?" } },
+      choices = {
+        { text = "The calf drinks first. I can always come back.", next = "BACK", reply = "I was hoping you would say that. Now you know why these old legs are so tired.", fx = { align = { light = 1 } } },
+        { text = "The camp needs the water. The calf can follow me here.", next = "BACK", reply = "Walk slowly enough for it to keep up, then. A calf can be a very small thing in this grass.", fx = { align = { light = -1 } } },
+        { text = "I should think on that a little.", next = "BACK" },
+      },
+    },
+    crack = {
+      lines = { { id = "crack_default", text = "Watch where the bubbles stop. I fill it to there, and the clay above the water stays dry. Grull has offered to break it for me a dozen times." } },
+      choices = {
+        { text = "Why keep it?", next = "grull" },
+        { text = "I see the mark now.", next = "BACK" },
+      },
+    },
+    grull = {
+      lines = { { id = "grull_default", text = "It holds just enough for me to carry up the hill without resting. If I let him bring me a fine new one, I shall fill it to the lip out of pride." } },
+      choices = {
+        { text = "I'll leave that pitcher to you, Greatmother.", next = "BACK" },
+      },
+    },
+    chief = {
+      lines = { { id = "chief_default", text = "When he was a calf, he would race down here at dawn to see who had come to drink in the night. He still looks for tracks before he looks at the water." } },
+      choices = {
+        { text = "Whose tracks does he hope to find?", next = "tracks" },
+        { text = "I can picture him doing that.", next = "BACK" },
+      },
+    },
+    tracks = {
+      lines = { { id = "tracks_default", text = "Once he hoped for a great cat. Now he looks for the split hoof of a Bristleback, and takes great pleasure in finding nothing at all." } },
+      choices = {
+        { text = "I'll watch the path on my way up.", next = "BACK" },
+      },
+    },
+    hunt = {
+      lines = { { id = "hunt_default", text = "Then my grandson has learned something. You remember every hunter's face once you have gone down the line with a ladle and seen who takes a little less for the next one." } },
+      choices = {
+        { text = "I'll pay attention on the next hunt.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    grull = { { id = "tp_grull", text = "Grull was all knees when he first came hunting with us. He can still trip over them when he's eager enough." } },
+    _none = { { id = "tp__none", text = "That tale hasn't come down to the well yet. Give it a few mornings." } },
   },
 }

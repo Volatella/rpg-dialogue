@@ -957,3 +957,73 @@ P:NPC {
     _none = { { id = "tp_none", text = "Couldn't tell you, friend. Ask up at Sentinel Hill, they've got the news out here." } },
   },
 }
+
+-- Defias Profiteer
+P:NPC {
+  key = "wfl_profiteer", id = TODO_NPC("Defias Profiteer"), name = "Defias Profiteer", title = "Free Wheeling Merchant",
+  race = "Human", gender = "male", bible = "bibles/hills_and_shore.md", role = "vendor", tier = "service",
+  communities = {}, temper = { "wary", "shrewd" }, values = { "profit", "survival" },
+  notices = { "craft", "faction" },
+  impression = {
+    first = "He estimates a customer's size by the sound of the stairs.",
+    third = "{name} found the Defias Profiteer selling leather upstairs in Moonbrook.",
+  },
+  greetings = {
+    { id = "g_default", text = "Pull the door to, will you? Sound carries downstairs." },
+    { id = "g_back", when = { metBefore = true }, text = "Those boots again! I'd know that loose heel anywhere." },
+    { id = "g_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep your hands where I can see them. Mine are busy counting." },
+  },
+  notice = {
+    { id = "n_craft", cat = "craft", when = { profession = "Leatherworking" }, text = "You know leather. Turn the cuff inside out and tell me if you've seen a straighter seam in Westfall." },
+    { id = "n_faction", cat = "faction", when = { faction = "Horde" }, text = "Horde coin spends well enough here. Getting it up the stairs is usually the hard part." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = { { id = "hello_default", text = "I heard you on the third step. Heavy on one side, so either you're carrying a purse worth my trouble or you're in desperate need of new boots. I do well either way." } },
+      again = {
+        { id = "h_again1", text = "We've got until the next creak." },
+        { id = "h_again2", text = "I'm still listening, with one ear at least." },
+      },
+      choices = {
+        { text = "Do the Defias know whom you sell to?", next = "trade" },
+        { text = "What's special about the third step?", next = "stairs" },
+        { text = "I could mend these boots myself.", next = "stitch", when = { profession = "Leatherworking" } },
+        { text = "Let's see the leather.", next = "BUSINESS" },
+        { text = "You never saw me.", next = "END" },
+      },
+    },
+    trade = {
+      big = true,
+      lines = { { id = "trade_default", text = "They know I pay my share. Would you turn away good silver because you didn't care for the hand offering it?" } },
+      choices = {
+        { text = "I'd want to know where the silver came from.", next = "BACK", reply = "Then you'd spend a long time asking questions in Westfall, friend.", fx = { align = { honor = 1 } } },
+        { text = "I'd take the silver and forget the face.", next = "BACK", reply = "Now there's a customer I can do business with twice.", fx = { align = { honor = -1 } } },
+        { text = "I'll keep my own accounts.", next = "BACK" },
+      },
+    },
+    stairs = {
+      lines = { { id = "stairs_default", text = "It complains under anything heavier than a cat. It makes the best watchman in Moonbrook, and all I have to do is keep the carpenter away." } },
+      choices = {
+        { text = "And if someone steps over it?", next = "quiet" },
+        { text = "I won't mention it downstairs.", next = "BACK" },
+      },
+    },
+    quiet = {
+      lines = { { id = "quiet_default", text = "Then I charge a little extra. Anyone who knows the trick has either been here before or had a very interesting talk with someone who has." } },
+      choices = {
+        { text = "I'll make plenty of noise on my way out.", next = "BACK" },
+      },
+    },
+    stitch = {
+      lines = { { id = "stitch_default", text = "You could, but by the time you've got the awl out and both boots off, you'll want a friend watching the door. I charge more for that." } },
+      choices = {
+        { text = "I'll keep my boots on for now.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    defias = { { id = "tp_defias", text = "A red cloth tells you who a man rides with. For what he really thinks, ask him when he last got paid." } },
+    _none = { { id = "tp__none", text = "That sort of talk travels down the stairs faster than I can run." } },
+  },
+}

@@ -306,3 +306,68 @@ P:NPC {
     _none = { { id = "tp_none", text = "Dunno! Is it flammable? If not, I didn't pay attention." } },
   },
 }
+
+-- Elder Wildmane — Wildmane the Elder
+P:NPC {
+  key = "event_elder_wildmane", id = TODO_NPC("Elder Wildmane"), name = "Elder Wildmane",
+  role = "elder", tier = "quest",
+  impression = {
+    first = "A phantom mane lifts in the desert breeze.",
+    third = "{name} paid respects to Elder Wildmane.",
+  },
+  greetings = {
+    { id = "g_first", text = "I can hear the wind outside Zul'Farrak even through these walls." },
+    { id = "g_back", when = { metBefore = true }, text = "You remembered the way to me. Come and sit awhile." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "I can hear the wind outside Zul'Farrak even through these walls. It once carried the smell of a distant herd to me." },
+        { id = "h_return", when = { metBefore = true }, text = "You have found me behind these walls again. The wind knows your step almost as well as I do." },
+      },
+      again = { { id = "h_again", text = "The moon is still high enough for another tale." }, { id = "h_more", text = "What else would you carry with you?" } },
+      choices = {
+        { text = "How did you follow it?", next = "detail" },
+        { text = "How should I honour the elders?", next = "place" },
+        { text = "What if I knew none of my ancestors?", next = "story" },
+        { text = "May I kneel here a moment?", next = "closer", when = { class = "PALADIN" } },
+        { text = "May we meet again next year.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "We walked into the wind till a calf answered my call. The mother took a dim view of my imitation." } },
+      choices = {
+        { text = "Did she charge?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Make the journey and greet each one in person. A coin is a little reminder of the road you shared." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Someone carried you when you were small. Start there, and leave a little room beside the fire for the names you never learned." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "She drove me up the only tree for miles. My companions thanked her for finding us shade." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "May we meet again next year.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Rest your shield against the earth as well. Your arm deserves a moment of peace." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "May we meet again next year.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "That memory belongs to another elder, child." } } },
+}

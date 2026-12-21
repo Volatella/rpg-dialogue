@@ -641,3 +641,83 @@ P:NPC {
     _none = { { id = "tp_none", text = "Fascinating! I know nothing about it, so tell me everything." } },
   },
 }
+
+-- Hammertoe Grez
+P:NPC {
+  key = "bad_hammertoe", id = TODO_NPC("Hammertoe Grez"), name = "Hammertoe Grez",
+  race = "Dwarf", gender = "male", bible = "bibles/badlands.md", role = "questgiver", tier = "quest",
+  communities = { "explorers_league" }, temper = { "weary", "stubborn" }, values = { "duty", "knowledge" },
+  notices = { "race", "craft" },
+  impression = {
+    first = "He worries more about the scrolls than his wounds.",
+    third = "{name} found Hammertoe Grez behind a barricade in the outer dig at Uldaman.",
+  },
+  greetings = {
+    { id = "g_default", text = "Come round behind the crates. I'd rather the Shadowforge didn't hear us." },
+    { id = "g_back", when = { metBefore = true }, text = "Have ye news from the dig? Come close enough that I can hear it." },
+  },
+  notice = {
+    { id = "n_race", cat = "race", when = { race = "Dwarf" }, text = "A face from home does me good. I'd begun to think every beard in these tunnels belonged to the Shadowforge." },
+    { id = "n_craft", cat = "craft", when = { profession = "Mining" }, text = "Ye know a sounding hammer from a pick, I see. There's fine work in these walls if ever ye get time to look." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "hello_default", text = "Hammertoe Grez of the Explorers' League, at your service, though there's precious little of me fit for service just now. Did Ryedol get my message?" },
+        { id = "hello_map", when = { questActive = TODO_QUEST("A Sign of Hope") }, tags = { "news" }, text = "Ye found me from that scrap of a map? Wait till I tell Ryedol. He's been complaining about my penmanship since the day we met." },
+        { id = "hello_amulet", when = { questActive = TODO_QUEST("Amulet of Secrets") }, tags = { "news" }, text = "Magregan Deepshadow has my amulet. Find him in the ruins before he works out how it leads to the scrolls." },
+        { id = "hello_faith", when = { questActive = TODO_QUEST("Prospect of Faith") }, tags = { "news" }, text = "Take the amulet out to Ryedol in the Badlands. He'll know where to carry the work from here." },
+      },
+      again = {
+        { id = "h_again1", text = "Give me a breath and I'll tell ye." },
+        { id = "h_again2", text = "The crates will hold a little longer." },
+      },
+      choices = {
+        { text = "What makes those scrolls so dangerous?", next = "scrolls" },
+        { text = "Ryedol hasn't given up on you.", next = "partner" },
+        { text = "How did you leave a message under their noses?", next = "map" },
+        { text = "Is this about where our people came from?", next = "kin", when = { race = "Dwarf" } },
+        { text = "Save your strength, Hammertoe.", next = "END" },
+      },
+    },
+    scrolls = {
+      lines = { { id = "scrolls_default", text = "There's magic in these ruins that can set stone walking. The Shadowforge want stronger golems, and the thought of them marching out of here keeps me awake." } },
+      choices = {
+        { text = "Would you destroy the scrolls to stop them?", next = "destroy" },
+        { text = "I'll take care whom I tell.", next = "BACK" },
+      },
+    },
+    destroy = {
+      big = true,
+      lines = { { id = "destroy_default", text = "I've spent my life looking for the words on those scrolls. If the next hand to turn a page were Magregan's, what would ye do?" } },
+      choices = {
+        { text = "I'd burn the lot before he could use them.", next = "BACK", reply = "Aye, and I'd help ye light the fire. I'd want a moment alone afterward.", fx = { align = { order = -1 } } },
+        { text = "I'd hide them for the next expedition.", next = "BACK", reply = "Then take care where ye leave the map. A clever dwarf can find a trail in very little ink.", fx = { align = { order = 1 } } },
+        { text = "I hope we have time for a better answer.", next = "BACK" },
+      },
+    },
+    partner = {
+      lines = { { id = "partner_default", text = "He once sat through a whole dust storm holding down a corner of my map. I told him a rock would do, and he said a rock couldn't tell me I had north wrong." } },
+      choices = {
+        { text = "He sounds like the right dwarf for the job.", next = "BACK" },
+      },
+    },
+    map = {
+      lines = { { id = "map_default", text = "Crumple a good map in front of a dwarf and he'll watch where ye throw it. Do the same with what looks like a bad one and he'll laugh. I can draw a very bad map." } },
+      choices = {
+        { text = "It was good enough to bring me here.", next = "BACK" },
+      },
+    },
+    kin = {
+      lines = { { id = "kin_default", text = "Aye. Every time I see a face carved into the stone down here I catch myself looking for the shape of my father's nose." } },
+      choices = {
+        { text = "I'd be looking for my own.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    uldaman = { { id = "tp_uldaman", text = "If ye get farther in than I did, take the time to look up. The ceilings survived where the floors gave way." } },
+    _none = { { id = "tp__none", text = "Ye'll have to put that one to Ryedol. I need what breath I have for the dig." } },
+  },
+}

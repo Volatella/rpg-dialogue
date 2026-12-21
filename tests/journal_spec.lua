@@ -236,6 +236,32 @@ describe("Journal pages (0.35.0)", function()
 end)
 
 describe("Citizens (0.35.0)", function()
+  it("keeps a named critter's own observations on repeat visits", function()
+    local ns = bootReal()
+    Mock.state.units.npc = { guid = "Creature-0-1-0-1-14866-AB", name = "Flik's Frog", level = 1, reaction = 5, ctype = "Critter" }
+    for i = 1, 4 do
+      ns.Conversation.Start("talk", "npc")
+      local s = ns.Conversation.session
+      eq(s.info.key, "event_fliks_frog")
+      ok(s.lastLine:find("^event_fliks_frog%."), "a frog should never switch to a spoken greeting")
+      eq(ns.Conversation.PersuadeState(), nil)
+      ns.Conversation.Finish()
+    end
+  end)
+
+  it("distinguishes a quest body from a slain character", function()
+    local ns = Loader.Boot({ packs = { "RPGDialogue_World", "RPGDialogue_Ashenvale" } })
+    Mock.state.zone = "Ashenvale"
+    ns.Packs.LoadForZone()
+    ns.Compat.UnitDead = function() return true end
+    local function identify(name, id)
+      Mock.state.units.npc = { guid = "Creature-0-1-0-1-" .. id .. "-AB", name = name, level = 21, reaction = 5 }
+      return ns.Conversation.Identify("npc", ns.Context.New({ unit = "npc" }))
+    end
+    eq(identify("Teronis' Corpse", 3891).key, "road_teronis_corpse")
+    eq(identify("Flik", 14860).key, "pool:corpse")
+  end)
+
   it("a friendly person with no title or file is a citizen, and the box opens for them", function()
     local ns = bootReal()
     Mock.state.units.npc = { guid = "Creature-0-1-0-1-9200-AB", name = "Some Passerby", level = 10, reaction = 5, ctype = "Humanoid" }

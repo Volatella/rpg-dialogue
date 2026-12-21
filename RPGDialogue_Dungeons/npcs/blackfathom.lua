@@ -178,3 +178,46 @@ P:NPC {
     _none = { { id = "tp_none", text = "Not now, friend; my mind is on the water. Ask me again somewhere drier." } },
   },
 }
+
+-- Morridune
+P:NPC {
+  key = "road_morridune", id = TODO_NPC("Morridune"), name = "Morridune",
+  role = "citizen", tier = "service",
+  impression = {
+    first = "A flicker of light plays over his palms.",
+    third = "{name} spoke with Morridune.",
+  },
+  greetings = {
+    { id = "g_first", text = "I had almost forgotten how it felt to hear footsteps that belonged to neither cultist nor beast." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "I had almost forgotten how it felt to hear footsteps that belonged to neither cultist nor beast. Come away from the water." },
+        { id = "h_return", when = { metBefore = true }, narr = "A flicker of light plays over his palms.", text = "I remember you. Come a little closer." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "Why did the Twilight's Hammer leave you here?", next = "detail" },
+        { text = "Is there another way out?", next = "place" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "They called my doubts treason and thought Aku'mai would settle the matter. I have had a long time to consider my doubts." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "I can open a way to Darnassus for the Alliance. Even the thought of daylight seems strange to me now." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}

@@ -587,3 +587,198 @@ P:NPC {
     _none = { { id = "tp_none", text = "Of that I know little. My thoughts stay with the Temple." } },
   },
 }
+
+-- Merithra of the Dream — Imperial Qiraji Regalia
+P:NPC {
+  key = "road_merithra_of_the_dream", id = TODO_NPC("Merithra of the Dream"), name = "Merithra of the Dream",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "Her eyes close against the light of the chamber.",
+    third = "{name} spoke with Merithra of the Dream.",
+  },
+  greetings = {
+    { id = "g_first", text = "For a thousand years I have tried to remember the green beyond these walls." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "For a thousand years I have tried to remember the green beyond these walls. Tell me the forests still dream." },
+        { id = "h_return", when = { metBefore = true }, text = "Come close again. You bring a little of the waking world with you." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "What holds you in Ahn'Qiraj?", next = "detail" },
+        { text = "What can be done with Imperial Qiraji Regalia?", next = "place" },
+        { text = "Whom do you remember best?", next = "story" },
+        { text = "Can you still touch the Dream?", next = "closer", when = { class = "DRUID" } },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "We remained behind so the gate could close. I knew the price when I turned back towards the swarm." } },
+      choices = {
+        { text = "Were you afraid?", next = "more" },
+        { text = "May I ask something else?", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "Bring the regalia and three pieces of elementium ore. I can draw something from them worthy of the hands that carried them here." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "My companions. It is a great comfort in the dark to hear a voice that remembers the same sky." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "I remember wanting one more breath of the air outside. Then there was work to do." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Sometimes a leaf turns in my sleep and I know the season has changed." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}
+
+-- Caelestrasz — The Savior of Kalimdor
+P:NPC {
+  key = "road_caelestrasz", id = TODO_NPC("Caelestrasz"), name = "Caelestrasz",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "A warm breath stirs the dust.",
+    third = "{name} spoke with Caelestrasz.",
+  },
+  greetings = {
+    { id = "g_first", text = "Keep the Eye of C'Thun covered." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "Keep the Eye of C'Thun covered. I would spare you even a moment of looking into it." },
+        { id = "h_return", when = { metBefore = true }, text = "I have felt the stone move again. Do you have news from the others?" },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "Who can judge what remains of C'Thun?", next = "detail" },
+        { text = "What did you see when the gate closed?", next = "place" },
+        { text = "How did you bear the captivity?", next = "story" },
+        { text = "Can the Eye still do harm?", next = "closer", when = { questActive = TODO_QUEST("C'Thun's Legacy") } },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "Anachronos waits by the Caverns of Time in Tanaris. Take the Eye to him when you leave this place." } },
+      choices = {
+        { text = "Why Anachronos?", next = "more" },
+        { text = "One more thing, if I may.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "A last line of sun across the sand. I watched it narrow until I could fit it beneath one claw." } },
+      choices = {
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "I counted the lives that might go on beyond the wall. There were always more than I could count." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "He knows what we gave to seal this place. He should see with his own eyes what that sacrifice bought." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "We have learned what comes of trusting silence here. Keep it wrapped and let Anachronos examine it." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}
+
+-- Arygos — Imperial Qiraji Armaments
+P:NPC {
+  key = "road_arygos", id = TODO_NPC("Arygos"), name = "Arygos",
+  role = "questgiver", tier = "quest",
+  impression = {
+    first = "A blue gleam follows the edges of the metal.",
+    third = "{name} spoke with Arygos.",
+  },
+  greetings = {
+    { id = "g_first", text = "You carry the scent of the outer air." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you. Come a little closer." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", text = "You carry the scent of the outer air. For a moment I thought it was another trick of this place." },
+        { id = "h_return", when = { metBefore = true }, text = "I wondered whether the passages would turn you back to me." },
+      },
+      again = { { id = "h_again", text = "There's time yet." }, { id = "h_more", text = "What would you know?" } },
+      choices = {
+        { text = "What can you tell me about Imperial Qiraji Armaments?", next = "detail" },
+        { text = "How do you mark time here?", next = "place" },
+        { text = "Do you remember the other dragons?", next = "story" },
+        { text = "Can a mage help with the weaving?", next = "closer", when = { class = "MAGE" } },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    detail = {
+      lines = { { id = "detail_answer", text = "With three pieces of elementium ore and the armaments themselves I can reshape their power for a different master." } },
+      choices = {
+        { text = "Why use elementium?", next = "more" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    place = {
+      lines = { { id = "place_answer", text = "By the intervals between tremors in the stone. Once I could have told you the hour from the length of a shadow." } },
+      choices = {
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    story = {
+      lines = { { id = "story_answer", text = "Merithra and Caelestrasz chose to remain with me. Few ever have cause to learn so much of their friends." } },
+      choices = {
+        { text = "There was something else.", next = "BACK" },
+      },
+    },
+    more = {
+      lines = { { id = "more_answer", text = "It will bear enchantments that leave lesser metals running like wax. I have little wish to waste your prize." } },
+      choices = {
+        { text = "May I ask something else?", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+    closer = {
+      lines = { { id = "closer_answer", text = "Watch where the lines of power cross. If they bend towards you, step back and leave the rest to me." } },
+      choices = {
+        { text = "One more thing, if I may.", next = "BACK" },
+        { text = "I'll take my leave.", next = "END" },
+      },
+    },
+  },
+  topics = { _none = { { id = "tp_none", text = "I have no answer to give you." } } },
+}

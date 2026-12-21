@@ -1676,3 +1676,69 @@ P:NPC {
     _none = { { id = "tp_none", text = "I don't sell that kind of information. Or any kind, to you, today." } },
   },
 }
+
+-- Officer Areyn
+P:NPC {
+  key = "sw_areyn", id = TODO_NPC("Officer Areyn"), name = "Officer Areyn", title = "Accessories Quartermaster",
+  race = "Human", gender = "female", bible = "bibles/old_town.md", role = "vendor", tier = "service",
+  communities = { "stormwind" }, temper = { "formal", "observant" }, values = { "duty", "honor" },
+  notices = { "class", "greenness" },
+  impression = {
+    first = "She can fasten a clasp with her eyes shut.",
+    third = "{name} met Officer Areyn outside Champions' Hall in Old Town.",
+  },
+  greetings = {
+    { id = "g_default", text = "If you're here for an insignia, bring it into the light before you leave." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. Are the fastenings holding up?" },
+  },
+  notice = {
+    { id = "n_class", cat = "class", when = { class = "PALADIN" }, text = "The edge of a libram can catch a loose chain, paladin. I've seen a whole row of links go that way." },
+    { id = "n_greenness", cat = "greenness", when = { maxLevel = 15 }, text = "There's no harm in looking before you've earned the right to wear something. Most of us did." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = { { id = "hello_default", text = "A soldier once marched all the way from the gates to Champions' Hall with his hand pressed to his heart. Half of Old Town saluted him before I could get to him with a new clasp." } },
+      again = {
+        { id = "h_again1", text = "I've another moment before the next inspection." },
+        { id = "h_again2", text = "We can speak here, clear of the doorway." },
+      },
+      choices = {
+        { text = "He was holding his insignia on?", next = "clasp" },
+        { text = "Who comes through the Hall?", next = "hall" },
+        { text = "I've taken an oath to serve the Alliance.", next = "oath", when = { class = "PALADIN" } },
+        { text = "May I see your stock, Officer?", next = "BUSINESS" },
+        { text = "Light keep you safe.", next = "END" },
+      },
+    },
+    clasp = {
+      lines = { { id = "clasp_default", text = "With all the dignity of a man receiving a knighthood. He was afraid it would roll down a drain, and I'd spent the morning fishing one out of a canal, so I quite understood." } },
+      choices = {
+        { text = "How do you test a clasp?", next = "trick" },
+        { text = "I'd have saluted him too.", next = "BACK" },
+      },
+    },
+    trick = {
+      lines = { { id = "trick_default", text = "Fasten it, close your eyes and give the cloth a sharp tug. If you hear a little ringing sound, it's a great comfort to be standing on a rug." } },
+      choices = {
+        { text = "I'll try that indoors.", next = "BACK" },
+      },
+    },
+    hall = {
+      lines = { { id = "hall_default", text = "Some of the finest soldiers in the Alliance. The ones I remember are those who stop at the door to scrape the mud off their boots. You'd be surprised how few do." } },
+      choices = {
+        { text = "I'll remember to wipe mine.", next = "BACK" },
+      },
+    },
+    oath = {
+      lines = { { id = "oath_default", text = "Then you'll know how light an insignia feels the morning you put it on, and how heavy it can grow by nightfall. May the Light steady you." } },
+      choices = {
+        { text = "And you, Officer.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    stormwind = { { id = "tp_stormwind", text = "Old Town knows who slipped out before dawn and who came home after dark. The rest of Stormwind hears about it at breakfast." } },
+    _none = { { id = "tp__none", text = "I'm afraid that falls outside my duties at the Hall." } },
+  },
+}
